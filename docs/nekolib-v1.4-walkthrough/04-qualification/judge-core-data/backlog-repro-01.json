@@ -1,0 +1,57 @@
+{
+  "Utc": "2026-11-24T23:44:27.5226074+00:00",
+  "Runtime": ".NET 9.0.22",
+  "Architecture": "X64",
+  "Reproduced": false,
+  "ProductCoreSha256": "8143BF25F545E0A859D1AE9D41AD38BF43A58591BF229ED2D05E5068E4A63830",
+  "ProductPersistenceSha256": "A526C0BD1312F0A7E6EBAA2D12E30B4DF6381913FB670CE5411F950B5D072703",
+  "Fixture": "Real ACE sender schema with synthetic outbox; remote receipt sink is a substitute, zero SQL/hardware/GUI",
+  "Blocked": {
+    "Name": "blocked-4096",
+    "BlockedDescendants": 4096,
+    "Ticks": 2,
+    "RemoteCalls": 2,
+    "IndependentEventId": "34287910-85af-4eca-9dca-c8c5e3beb325",
+    "IndependentStates": [
+      2,
+      2
+    ],
+    "Statuses": [
+      {
+        "PendingCount": 4095,
+        "ConflictCount": 1,
+        "OldestPendingUtc": "2026-11-24T23:42:33.0954441+00:00",
+        "LastSuccessUtc": "2026-11-24T23:43:02.4476024+00:00",
+        "Running": false
+      },
+      {
+        "PendingCount": 4095,
+        "ConflictCount": 1,
+        "OldestPendingUtc": "2026-11-24T23:42:33.0954441+00:00",
+        "LastSuccessUtc": "2026-11-24T23:43:02.4476024+00:00",
+        "Running": false
+      }
+    ],
+    "StoreDegraded": false
+  },
+  "Control": {
+    "Name": "control-4095",
+    "BlockedDescendants": 4095,
+    "Ticks": 1,
+    "RemoteCalls": 2,
+    "IndependentEventId": "3f9bcf54-480e-4326-8c66-fca24f5ac09b",
+    "IndependentStates": [
+      2
+    ],
+    "Statuses": [
+      {
+        "PendingCount": 4094,
+        "ConflictCount": 1,
+        "OldestPendingUtc": "2026-11-24T23:43:38.780972+00:00",
+        "LastSuccessUtc": "2026-11-24T23:44:08.921235+00:00",
+        "Running": false
+      }
+    ],
+    "StoreDegraded": false
+  }
+}

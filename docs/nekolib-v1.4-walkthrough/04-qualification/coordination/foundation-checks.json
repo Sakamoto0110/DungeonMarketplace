@@ -1,0 +1,32 @@
+{
+  "CheckedUtc": "2026-11-24T22:03:18.3714044Z",
+  "Wave": "T00-delta-and-T01-foundation-20261124",
+  "CodeAndBuildSnapshotSha256": "9B6AF5F52331A9565FC657C99DAD102FDFBCF335FB2139AD96ED39C05E907018",
+  "Checks": [
+    {
+      "Group": "CodeAndBuildFiles",
+      "Count": 27,
+      "HashFailures": 0
+    },
+    {
+      "Group": "QualifiedPublishedFiles",
+      "Count": 69,
+      "HashFailures": 0
+    },
+    {
+      "Group": "FinalProbeFiles",
+      "Count": 45,
+      "HashFailures": 0
+    },
+    {
+      "Group": "QualificationArtifacts",
+      "Count": 44,
+      "HashFailures": 0
+    }
+  ],
+  "RuntimeRerunByCoordinator": false,
+  "IndependentJudge": "In progress; no acceptance yet",
+  "OriginalFailuresPreserved": true,
+  "PreventiveIsolation": "NOT ESTABLISHED",
+  "CompleteReadAudit": "UNKNOWN"
+}

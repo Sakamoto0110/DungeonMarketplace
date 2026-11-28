@@ -1,0 +1,594 @@
+{
+  "Utc": "2026-11-26T07:01:48.0976210+00:00",
+  "Root": "C:\\Users\\Nekovih\\Documents\\Codex\\2026-11-25\\dungeonmarketplace-demo-coordination\\outputs\\source-organization-adoption-12",
+  "Excludes": [
+    "delivery-output-manifest.json"
+  ],
+  "Files": [
+    {
+      "Path": "actual-release-binding-check.json",
+      "Bytes": 2545,
+      "Sha256": "A842DDE7ED598AEF2239AF5D9B2FFB81EF2E1AD2EE22FAF098AC621E0F722420"
+    },
+    {
+      "Path": "coordinator-final-validation.json",
+      "Bytes": 1578,
+      "Sha256": "8651A8E086E277B6D6C98FE243C7DE967D2C869A0F42B669EFCC41443B1D1EB6"
+    },
+    {
+      "Path": "coordinator-move-ledger-validation.json",
+      "Bytes": 937,
+      "Sha256": "785F9C2B971FA4820BC3A8009D773677121992EC510B4AF2383E09085206454F"
+    },
+    {
+      "Path": "coordinator-own-data-preservation.json",
+      "Bytes": 3757,
+      "Sha256": "AB875AB8D85F25F69C11BBFCE3D551E6078EBC596D8743757D1B08A3737A3DF2"
+    },
+    {
+      "Path": "coordinator-packet-validation-initial-wrong-base.json",
+      "Bytes": 10942,
+      "Sha256": "99301400733F04DF1D99BDA9FCFBE781555082F7A7926E1229820CDA604026FA"
+    },
+    {
+      "Path": "coordinator-packet-validation-initial.json",
+      "Bytes": 998,
+      "Sha256": "1E1AEBB6EBE690BAF34E52C1C80FF93D5F1F05F1060AC8C7CB89015415AD5F8B"
+    },
+    {
+      "Path": "coordinator-packet-validation.json",
+      "Bytes": 1366,
+      "Sha256": "D1A64DAD2299CEC8374081E8F6B6A71210694373BADBDBC1928DB90722442A26"
+    },
+    {
+      "Path": "coordinator-prejudge-runtime.json",
+      "Bytes": 183,
+      "Sha256": "38245547E94F08F9D80F9E3207656BB35F5A8FFC57ED70AFFC263018564B0529"
+    },
+    {
+      "Path": "coordinator-resume-identity.json",
+      "Bytes": 1366,
+      "Sha256": "24C44A95B637FE49F6E1F20ECA4F3999EA6FB749E36E233C72A3C4C6D61B26E9"
+    },
+    {
+      "Path": "coordinator-sql-closure-final.json",
+      "Bytes": 463,
+      "Sha256": "248ADA798629B90B4E923C221776A610CB3D150E604ADE0FD766181441079354"
+    },
+    {
+      "Path": "delivery-link-validation.json",
+      "Bytes": 105,
+      "Sha256": "2C522C6735869FBC37FD098B819B6E42309977987D7F6153203E4223D8CD7F68"
+    },
+    {
+      "Path": "disposition10.json",
+      "Bytes": 7777,
+      "Sha256": "AE3EED465986F39C1FF79B3F5A7C6CEF494F48E4A62F0DA26F58A2BDD9BE4597"
+    },
+    {
+      "Path": "evidence-manifest.json",
+      "Bytes": 13276,
+      "Sha256": "5334862855B4913258FB7B043B47421018A25CC20BA06BA4B7DB50F67DB2353C"
+    },
+    {
+      "Path": "final-verification.json",
+      "Bytes": 10107,
+      "Sha256": "8E003DB8C8F873E3A4714C1FBA2FFBE5122370B8AAB90B94361E09B4FF4374B6"
+    },
+    {
+      "Path": "implementation12/accepted11-source-binding.json",
+      "Bytes": 35447,
+      "Sha256": "82334F52A4FE2DC3E9FBF5123DEF1D4D954FF141118057247446EE4F9D7FA0B9"
+    },
+    {
+      "Path": "implementation12/evidence-manifest.json",
+      "Bytes": 14216,
+      "Sha256": "A539F26F437764C24A14165FED644E69C7418348409D62DD0A23EAED612C2780"
+    },
+    {
+      "Path": "implementation12/final-solution-build.log",
+      "Bytes": 1558,
+      "Sha256": "8E0D75D21AA48A84A76577DFA52A6D5F4741B17C1DBD0E632CA2310C34EEDF34"
+    },
+    {
+      "Path": "implementation12/freeze.json",
+      "Bytes": 945,
+      "Sha256": "97F6117FD95F5AA1EF37D5C3602E6574D72F298E3FB6D7B77CC039ABC515A86D"
+    },
+    {
+      "Path": "implementation12/move-ledger.json",
+      "Bytes": 52490,
+      "Sha256": "106B34F96BD46EDAC41D155EA90F0570065495AD0FF10BFDA40106F255C0597D"
+    },
+    {
+      "Path": "implementation12/native-observation-scope.json",
+      "Bytes": 804,
+      "Sha256": "70E58A7B36EFBC1BCCCF163AB7A38E36792EE2A3FD9CCB424005FBE4BF4464A8"
+    },
+    {
+      "Path": "implementation12/output-delta-from11.json",
+      "Bytes": 1141,
+      "Sha256": "925A4D33E487AF3809F9659CB71501979D784F6CC3077ADDC9521D4DDEE3E9BB"
+    },
+    {
+      "Path": "implementation12/output-manifest.json",
+      "Bytes": 12735,
+      "Sha256": "BA6DE8986E8426785CB63B8F90BF0A17D8193FDDA30DF472FF5E734848ADD456"
+    },
+    {
+      "Path": "implementation12/packet-seal.json",
+      "Bytes": 787,
+      "Sha256": "C5B018D038EEF1DE6621901BD7F505BC1774F6DDB3CE75E6255201A97845B21E"
+    },
+    {
+      "Path": "implementation12/reconciliation.json",
+      "Bytes": 229,
+      "Sha256": "5E22188B12FCC72D4B167D52E5327599D9110B7AADAAB67FC32F109793D10632"
+    },
+    {
+      "Path": "implementation12/REPORT.md",
+      "Bytes": 12754,
+      "Sha256": "EE78D07B2D4E9DFB8B127E2A5BC3CEB5F6B4F18E0602365F7BB6EAD32E70A878"
+    },
+    {
+      "Path": "implementation12/retained-state-comparison.json",
+      "Bytes": 514,
+      "Sha256": "EDA995B7B86FD9E1408308F67E5A9F903CAD2634E17C158855527589F85C8019"
+    },
+    {
+      "Path": "implementation12/runtime-handoff.json",
+      "Bytes": 1400,
+      "Sha256": "F7FAFFDCC09D8E288B09AC24F8AC675AF6970C9AC10758E40781D33D04B8651C"
+    },
+    {
+      "Path": "implementation12/source-manifest.json",
+      "Bytes": 33302,
+      "Sha256": "CB523DD75FFC98387502B9CA51F00BAB4F9129B3EF5A7FE02D0035CD4581BD5C"
+    },
+    {
+      "Path": "independent-review.md",
+      "Bytes": 9271,
+      "Sha256": "1CF4478D69C78875B6DA4C30AE52FA8B6D1DA0AB6094AD294A3B5597D09BA655"
+    },
+    {
+      "Path": "independent-runtime-closure.json",
+      "Bytes": 817,
+      "Sha256": "DA967CA2410833E6B11821AC5C8B5052789772778FEA9863FC3344CC726849E3"
+    },
+    {
+      "Path": "index.html",
+      "Bytes": 7912,
+      "Sha256": "4D71887359DEE824DE2138FD01836B406657FC4555822D350B5D0FC185A3689F"
+    },
+    {
+      "Path": "judge12-evidence/actual-release-binding-check.json",
+      "Bytes": 2545,
+      "Sha256": "A842DDE7ED598AEF2239AF5D9B2FFB81EF2E1AD2EE22FAF098AC621E0F722420"
+    },
+    {
+      "Path": "judge12-evidence/after-native-final-external.json",
+      "Bytes": 30927,
+      "Sha256": "7C74F1AC2BB8403E79B5965DDD6187CBEB086D69C8EFA299A75B7D6D7A51729D"
+    },
+    {
+      "Path": "judge12-evidence/after-query-external.json",
+      "Bytes": 30927,
+      "Sha256": "F234CE61AFC672353BD92CC0F37B0A0101B75DA1D142324E0D95A0B5D232623B"
+    },
+    {
+      "Path": "judge12-evidence/archive-check.json",
+      "Bytes": 19076,
+      "Sha256": "A296BA3B7A30F669BD75E750613F2F57CED545B8A60C98ACC216363A1885E071"
+    },
+    {
+      "Path": "judge12-evidence/before-query-external.json",
+      "Bytes": 30927,
+      "Sha256": "F91E25D81418A2266134473F9CA3BAE581623381C0E0C6B18F94C2EDBE1777B0"
+    },
+    {
+      "Path": "judge12-evidence/Build-FinalVerification.ps1",
+      "Bytes": 9593,
+      "Sha256": "C445CC350E660A7D2ADCDB8210529B93C14941A50083B1A8E2827C94D017A223"
+    },
+    {
+      "Path": "judge12-evidence/Compare-FinalSplits.ps1",
+      "Bytes": 6409,
+      "Sha256": "321F44B0667DD71FDEFE31157A31DDB92E9E0D271B217BD7DC1C6D957F01C11D"
+    },
+    {
+      "Path": "judge12-evidence/compile-physical-reconciliation.json",
+      "Bytes": 1927,
+      "Sha256": "4DA8767BAABF2964432F532275B47950B9E68A843326B0C2019B06E729BC6386"
+    },
+    {
+      "Path": "judge12-evidence/disposition10.json",
+      "Bytes": 7777,
+      "Sha256": "AE3EED465986F39C1FF79B3F5A7C6CEF494F48E4A62F0DA26F58A2BDD9BE4597"
+    },
+    {
+      "Path": "judge12-evidence/evaluated-summary.json",
+      "Bytes": 2073,
+      "Sha256": "AE8C69FED94E6FC4E942251F3B306684FF391F9936F8994CCCA114661749D368"
+    },
+    {
+      "Path": "judge12-evidence/evaluated/DungeonMarketplace.AdoptionProbe.json",
+      "Bytes": 4166,
+      "Sha256": "1FF87F87994A6ADBB59544ACFA0772DE7BEAF039D897FD822B582CAB2099D69D"
+    },
+    {
+      "Path": "judge12-evidence/evaluated/DungeonMarketplace.Core.Data.Tests.json",
+      "Bytes": 16552,
+      "Sha256": "09778D5FEAC551484B98B92BF14F121DD287EA044FE790A4A6B4CD6BF24E9290"
+    },
+    {
+      "Path": "judge12-evidence/evaluated/DungeonMarketplace.Core.json",
+      "Bytes": 11724,
+      "Sha256": "96E4EAD3858947D5A62FD5D20FF44B5A2025FD9710D0DA411BF4268F06233897"
+    },
+    {
+      "Path": "judge12-evidence/evaluated/DungeonMarketplace.Desktop.json",
+      "Bytes": 55193,
+      "Sha256": "884328677D9B70715AB98E2625BBB50CCB903F060494905AA40FCFA99AAD3426"
+    },
+    {
+      "Path": "judge12-evidence/evaluated/DungeonMarketplace.FoundationProbe.json",
+      "Bytes": 4154,
+      "Sha256": "DC6E1A038B3702DB03FA9969CB434F30EB3EE58B223C07EA756470F15E7E2678"
+    },
+    {
+      "Path": "judge12-evidence/evaluated/DungeonMarketplace.FunctionalProbe.json",
+      "Bytes": 1262,
+      "Sha256": "5C84571F10E7F636E330428EFE57DB6E50EE777B340565AD49CAE45A2A903DE2"
+    },
+    {
+      "Path": "judge12-evidence/evaluated/DungeonMarketplace.Integrations.json",
+      "Bytes": 5203,
+      "Sha256": "32F5684CB4CB70C4243C37062E546E54CB66CB0A5A882CA4B9BF378F37F59463"
+    },
+    {
+      "Path": "judge12-evidence/evaluated/DungeonMarketplace.Persistence.json",
+      "Bytes": 27315,
+      "Sha256": "60A9F1F2FFECB1A4C7B0281DA6B64DC9CD40F8ADA7C0EDDECE64409FAB7D9A0D"
+    },
+    {
+      "Path": "judge12-evidence/final-identity/archive-check.json",
+      "Bytes": 19076,
+      "Sha256": "A296BA3B7A30F669BD75E750613F2F57CED545B8A60C98ACC216363A1885E071"
+    },
+    {
+      "Path": "judge12-evidence/final-identity/ledger-check.json",
+      "Bytes": 31233,
+      "Sha256": "BABA9242A1727B7D7527AE662C76C4020173F606756277060AF6DEF6C3CC44D2"
+    },
+    {
+      "Path": "judge12-evidence/final-identity/output-check.json",
+      "Bytes": 6321,
+      "Sha256": "182E832D503DAC25BA3537097ACCF426932105CAFDC82EF683E796E180C29DA9"
+    },
+    {
+      "Path": "judge12-evidence/final-identity/source-check.json",
+      "Bytes": 19076,
+      "Sha256": "A296BA3B7A30F669BD75E750613F2F57CED545B8A60C98ACC216363A1885E071"
+    },
+    {
+      "Path": "judge12-evidence/final-identity/static-identity.json",
+      "Bytes": 1299,
+      "Sha256": "A43EE93CA098C85BDA5FC2A6B4C0B7EA305B77BEC9B8E5C5F8B6760AE5F1C58D"
+    },
+    {
+      "Path": "judge12-evidence/final-identity/Verify-StaticArtifact.ps1",
+      "Bytes": 4452,
+      "Sha256": "2B12B75411AD9AB47ED7418C20BF966A42391303CB0A249B4938FD663763E77E"
+    },
+    {
+      "Path": "judge12-evidence/final-preservation.json",
+      "Bytes": 3281,
+      "Sha256": "1C4C2D55E16FC00C224552A4AACB6197E2395F35FB40BADD8F0FB40CFE662B96"
+    },
+    {
+      "Path": "judge12-evidence/final-split-review.json",
+      "Bytes": 6987,
+      "Sha256": "E9D045674A5342E3175156CD584B8A89B12C9A35FF6E913339FF76A8D0C7AE0A"
+    },
+    {
+      "Path": "judge12-evidence/final-verification.json",
+      "Bytes": 10107,
+      "Sha256": "8E003DB8C8F873E3A4714C1FBA2FFBE5122370B8AAB90B94361E09B4FF4374B6"
+    },
+    {
+      "Path": "judge12-evidence/identity-closure.json",
+      "Bytes": 488,
+      "Sha256": "68D60A210A7380D923485889367917A51784971CD029D60207EB8CA9C5B9EA09"
+    },
+    {
+      "Path": "judge12-evidence/identity/result.json",
+      "Bytes": 19522,
+      "Sha256": "830BB45A89D0D5CAEDC5378D40DBDAFDAC756EF03174DD00CCBC44039C4B966E"
+    },
+    {
+      "Path": "judge12-evidence/independent-review.md",
+      "Bytes": 9271,
+      "Sha256": "1CF4478D69C78875B6DA4C30AE52FA8B6D1DA0AB6094AD294A3B5597D09BA655"
+    },
+    {
+      "Path": "judge12-evidence/ledger-check.json",
+      "Bytes": 31233,
+      "Sha256": "BABA9242A1727B7D7527AE662C76C4020173F606756277060AF6DEF6C3CC44D2"
+    },
+    {
+      "Path": "judge12-evidence/native-input-interruption.json",
+      "Bytes": 1240,
+      "Sha256": "E8EDBCE81A1F05D1F262608F243F3D849F71749D700B8DF69F981133D0DBF429"
+    },
+    {
+      "Path": "judge12-evidence/native-normal/application-cleanup.32952.json",
+      "Bytes": 180,
+      "Sha256": "91E9E35AFEFF67E9C0A3943BF31CF7E33BDE3FFC11D191B113DA48D526684632"
+    },
+    {
+      "Path": "judge12-evidence/native-normal/application-cleanup.json",
+      "Bytes": 180,
+      "Sha256": "91E9E35AFEFF67E9C0A3943BF31CF7E33BDE3FFC11D191B113DA48D526684632"
+    },
+    {
+      "Path": "judge12-evidence/native-normal/application-smoke.32952.json",
+      "Bytes": 5096,
+      "Sha256": "175E68370161F6BF5F40A4267F59574032592AECCCF77224A79829F4E81BC957"
+    },
+    {
+      "Path": "judge12-evidence/native-normal/application-smoke.json",
+      "Bytes": 5096,
+      "Sha256": "175E68370161F6BF5F40A4267F59574032592AECCCF77224A79829F4E81BC957"
+    },
+    {
+      "Path": "judge12-evidence/native-normal/home-after-helper-input-guard.jpg",
+      "Bytes": 74766,
+      "Sha256": "9248D9D0A4EE17B86BCCD52AF5E2D96674A6895D1DB4D99C1FCFB0E0CDEEA08A"
+    },
+    {
+      "Path": "judge12-evidence/native-normal/idle-media-lifecycle.32952.json",
+      "Bytes": 22684,
+      "Sha256": "EF8A535B998D7E0CD38C182BFCD918823508CC5DAA23A9F487BC7F1B53BEED71"
+    },
+    {
+      "Path": "judge12-evidence/native-normal/idle-media-lifecycle.json",
+      "Bytes": 22684,
+      "Sha256": "EF8A535B998D7E0CD38C182BFCD918823508CC5DAA23A9F487BC7F1B53BEED71"
+    },
+    {
+      "Path": "judge12-evidence/native-normal/initial-idle.jpg",
+      "Bytes": 115768,
+      "Sha256": "BE515298B4CB5B03CBC751128B3A073EEFFECF74EE2214765760F5432A53F97A"
+    },
+    {
+      "Path": "judge12-evidence/native-normal/launcher-ownership.json",
+      "Bytes": 678,
+      "Sha256": "293B25EDC07EE1E15625E914B6FAC28D4C20F80B4381B089A9967A1DA1882F7C"
+    },
+    {
+      "Path": "judge12-evidence/native-normal/native-input-log.json",
+      "Bytes": 8738,
+      "Sha256": "8AB58BB604588B5B60BB4A22B3623DE24CA5E9FDB18E6EEB8506186E36E4BAF5"
+    },
+    {
+      "Path": "judge12-evidence/native-normal/native-wake-home.jpg",
+      "Bytes": 73559,
+      "Sha256": "7C60BC0222DFD6A2E014C154EE9D9E1261F21FC7375EFE201052F09C18DB3F63"
+    },
+    {
+      "Path": "judge12-evidence/native-normal/operations-cleanup.json",
+      "Bytes": 324,
+      "Sha256": "023475F517B5D7F3FD5BE7262E586FAF40402660CE95C79BF43968CAE948DFD8"
+    },
+    {
+      "Path": "judge12-evidence/native-normal/serial-lifecycle.32952.json",
+      "Bytes": 2,
+      "Sha256": "4F53CDA18C2BAA0C0354BB5F9A3ECBE5ED12AB4D8E11BA873C2F11161202B945"
+    },
+    {
+      "Path": "judge12-evidence/native-normal/serial-lifecycle.json",
+      "Bytes": 2,
+      "Sha256": "4F53CDA18C2BAA0C0354BB5F9A3ECBE5ED12AB4D8E11BA873C2F11161202B945"
+    },
+    {
+      "Path": "judge12-evidence/native-normal/ui-completions.32952.json",
+      "Bytes": 2,
+      "Sha256": "4F53CDA18C2BAA0C0354BB5F9A3ECBE5ED12AB4D8E11BA873C2F11161202B945"
+    },
+    {
+      "Path": "judge12-evidence/native-normal/ui-completions.json",
+      "Bytes": 2,
+      "Sha256": "4F53CDA18C2BAA0C0354BB5F9A3ECBE5ED12AB4D8E11BA873C2F11161202B945"
+    },
+    {
+      "Path": "judge12-evidence/native-observer/native-observation.json",
+      "Bytes": 6615,
+      "Sha256": "1AE048FF500A764F0B1972195AD6A378306A82464231771B6ACF5A8D615E9B79"
+    },
+    {
+      "Path": "judge12-evidence/native-observer/observation.partial.json",
+      "Bytes": 4013,
+      "Sha256": "40C625C614569E6189D1B64652AF374C4B5AD79B926EF80EFF745C17EC12F480"
+    },
+    {
+      "Path": "judge12-evidence/native-observer/ready.json",
+      "Bytes": 549,
+      "Sha256": "CAC630BCF03EB8D40DD98B0385E888F74EA7C6764EE83FB9B1ACA046E8F5C958"
+    },
+    {
+      "Path": "judge12-evidence/native-resume/home-maximized.jpg",
+      "Bytes": 102003,
+      "Sha256": "1D37E1C19D4917CD24D7AD14EB57D99AC8E334E53E6358BD6F1A2670483E3E94"
+    },
+    {
+      "Path": "judge12-evidence/native-resume/native-a1-selected.jpg",
+      "Bytes": 124755,
+      "Sha256": "8CAAB7783A8FA27F0E4B8F981BE72D91ECB8AEA7A422B6603728F803D2C520EB"
+    },
+    {
+      "Path": "judge12-evidence/native-resume/native-a2-selected.jpg",
+      "Bytes": 124788,
+      "Sha256": "C6B9A7B409BF29353E9BCCBBF70E1B6E23CD8B88FFD85969EBB476EDD0A6F627"
+    },
+    {
+      "Path": "judge12-evidence/native-resume/native-input-log.json",
+      "Bytes": 23135,
+      "Sha256": "271464FA3FFA625FB2E5B70F377CC792FB22C339728A0AEBD210CCB664F45FD6"
+    },
+    {
+      "Path": "judge12-evidence/native-resume/native-locker-open.jpg",
+      "Bytes": 123259,
+      "Sha256": "7274B27EC834FC2CACB8650857D47B7DD5BF0B5EC63E87FAEBA2A57F3C73DEA9"
+    },
+    {
+      "Path": "judge12-evidence/native-resume/resumed-home-before-maximize.jpg",
+      "Bytes": 72391,
+      "Sha256": "394E39477B763C7471F6C60C91AB8D2FDDD5A48422AF2B322F8936FC041CA4C1"
+    },
+    {
+      "Path": "judge12-evidence/observer-launch.json",
+      "Bytes": 873,
+      "Sha256": "A941A0DFEFE8A2967389D77952670D6C745321CF12FA2044038E5C5438F8F37C"
+    },
+    {
+      "Path": "judge12-evidence/output-check.json",
+      "Bytes": 6321,
+      "Sha256": "182E832D503DAC25BA3537097ACCF426932105CAFDC82EF683E796E180C29DA9"
+    },
+    {
+      "Path": "judge12-evidence/own-closure.json",
+      "Bytes": 817,
+      "Sha256": "DA967CA2410833E6B11821AC5C8B5052789772778FEA9863FC3344CC726849E3"
+    },
+    {
+      "Path": "judge12-evidence/own-solution-build.log",
+      "Bytes": 1558,
+      "Sha256": "6D52D35AC0E4C320E6CFF491BDAF24B506D4F85A1E8FF20FE0C8EBB1313F6190"
+    },
+    {
+      "Path": "judge12-evidence/owner-evidence-check.json",
+      "Bytes": 7175,
+      "Sha256": "4C408F2489EBF496C3F7531BC3358B40166EE0490B2264C224EA642AC6C8F87C"
+    },
+    {
+      "Path": "judge12-evidence/owner-evidence-final-check.json",
+      "Bytes": 7175,
+      "Sha256": "4C408F2489EBF496C3F7531BC3358B40166EE0490B2264C224EA642AC6C8F87C"
+    },
+    {
+      "Path": "judge12-evidence/query-preservation.json",
+      "Bytes": 3281,
+      "Sha256": "1C4C2D55E16FC00C224552A4AACB6197E2395F35FB40BADD8F0FB40CFE662B96"
+    },
+    {
+      "Path": "judge12-evidence/query/result.json",
+      "Bytes": 7608,
+      "Sha256": "57575A2E578A12496BC604DA9A3E70C513780C4A329B183320D6B87A2CB2D308"
+    },
+    {
+      "Path": "judge12-evidence/regressions/result.json",
+      "Bytes": 9025,
+      "Sha256": "B37397D9673E3BF982A4C832BBD83C883233266E155994355C4E5F21E0B722C4"
+    },
+    {
+      "Path": "judge12-evidence/regressions/telemetry/operations/marketplace.log",
+      "Bytes": 2175,
+      "Sha256": "57C88826A0D707B900E9778E9BDEFABCB5EB36EB938A99F585FD9B162DDC8405"
+    },
+    {
+      "Path": "judge12-evidence/resource-source-identity.json",
+      "Bytes": 2587,
+      "Sha256": "B996BA2478658513248709F40CEBC6E683F1AAE61463792ECC30B11C63BA4D94"
+    },
+    {
+      "Path": "judge12-evidence/resources/result.json",
+      "Bytes": 4287,
+      "Sha256": "960F3E727AB4F6E24E593AE22DA48266C78BE8AE4535A3405AB1158414477417"
+    },
+    {
+      "Path": "judge12-evidence/retained-receipt-reconciliation.json",
+      "Bytes": 2384,
+      "Sha256": "F992B51AED1F188D5368753CC1F677E2F38C3CCF38F3E74B78D3D28C02816FA6"
+    },
+    {
+      "Path": "judge12-evidence/runtime-blocked-checkpoint.md",
+      "Bytes": 3569,
+      "Sha256": "2D9A0C098601B6F59E30776709DBF0EA45DA1BC5912F2F76643476B11D734747"
+    },
+    {
+      "Path": "judge12-evidence/Seal-Evidence.ps1",
+      "Bytes": 3989,
+      "Sha256": "BAD91724A613424C3446B44B9C56C715896344B5BB7014396687B6B1E93A8C2E"
+    },
+    {
+      "Path": "judge12-evidence/source-check.json",
+      "Bytes": 19076,
+      "Sha256": "A296BA3B7A30F669BD75E750613F2F57CED545B8A60C98ACC216363A1885E071"
+    },
+    {
+      "Path": "judge12-evidence/static-identity.json",
+      "Bytes": 1299,
+      "Sha256": "F674511CE8338AC0ED2E896E3436BDBF7C7F835301E4638AB64C6BF138DF578E"
+    },
+    {
+      "Path": "judge12-evidence/Verify-StaticArtifact.ps1",
+      "Bytes": 4452,
+      "Sha256": "2B12B75411AD9AB47ED7418C20BF966A42391303CB0A249B4938FD663763E77E"
+    },
+    {
+      "Path": "launcher-validation.json",
+      "Bytes": 391,
+      "Sha256": "3F7F73033F2C1005742EAE1654A45401191D3ED9F6F338CC26932F4BC048EB11"
+    },
+    {
+      "Path": "locker-a4-native-owner.jpg",
+      "Bytes": 147716,
+      "Sha256": "2BED11B96D3C0BC6CB613DC295B3F4EBF9F76BF429823E5849EB1EF3176C02B4"
+    },
+    {
+      "Path": "native-a1-selected-judge.jpg",
+      "Bytes": 124755,
+      "Sha256": "8CAAB7783A8FA27F0E4B8F981BE72D91ECB8AEA7A422B6603728F803D2C520EB"
+    },
+    {
+      "Path": "native-a2-selected-judge.jpg",
+      "Bytes": 124788,
+      "Sha256": "C6B9A7B409BF29353E9BCCBBF70E1B6E23CD8B88FFD85969EBB476EDD0A6F627"
+    },
+    {
+      "Path": "origin-notification.json",
+      "Bytes": 536,
+      "Sha256": "72A03BEF552F418CEA14D78B8D0CD27BB8DC761DFE09B3E75A8670E5D02225F9"
+    },
+    {
+      "Path": "owner-engine-identification.json",
+      "Bytes": 19533,
+      "Sha256": "C4DB5B6F74AFA2BFCD1A5C819D297C6173893EF87F5A561E21F5829C92F637A2"
+    },
+    {
+      "Path": "owner-http-telemetry.json",
+      "Bytes": 9022,
+      "Sha256": "E52373C4A63AEBE2134B58AFFDBAD6FE64EB4D03212B1EAE0FD1AB578BA0493E"
+    },
+    {
+      "Path": "owner-querybuilder.json",
+      "Bytes": 7647,
+      "Sha256": "607C8C521E77D3A62A787B88A9B49C69CA3DB3B6E2FA933BC31BA29F60AC6A10"
+    },
+    {
+      "Path": "report-identity.json",
+      "Bytes": 2114,
+      "Sha256": "CC34039A4A5FD4D526C1FB731E047DF26CF5CE8FF2233AE5249359F1C0E6B65A"
+    },
+    {
+      "Path": "source-files.txt",
+      "Bytes": 8336,
+      "Sha256": "7184DFF2A2B00C40A1D200E1A18D7AC5B84C86380613AC1B77F4762DFAAFDA24"
+    },
+    {
+      "Path": "Start Demo.cmd",
+      "Bytes": 694,
+      "Sha256": "415E39228A461DCBE6E4FAAA165011EF2C517878DA18C657DAC01E483027827E"
+    }
+  ]
+}

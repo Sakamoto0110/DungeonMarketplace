@@ -1,0 +1,40 @@
+{
+  "Utc": "2026-11-24T22:05:54.6394312+00:00",
+  "TestId": "JUDGE-REUSED-DIRECTORY",
+  "ExpectedExit": 1,
+  "ExitCode": 1,
+  "PriorFileHashesUnchanged": true,
+  "Before": [
+    {
+      "Name": "application-cleanup.json",
+      "Sha256": "178EBC1A30D4869D9670DF20E96A0D998DFD83A681D9D25A8162ABA37743D6A7"
+    },
+    {
+      "Name": "application-smoke.json",
+      "Sha256": "1D1DECF718D25E153182C2468325FEB59AB4ECBCFBF39D317C6E62938542CCB8"
+    },
+    {
+      "Name": "external-window-and-cleanup.json",
+      "Sha256": "20C6E56BB471D5D2920E1D325A7B2F0B6008847CC76116EBFF56D8F5DADAB221"
+    }
+  ],
+  "After": [
+    {
+      "Name": "application-cleanup.json",
+      "Sha256": "178EBC1A30D4869D9670DF20E96A0D998DFD83A681D9D25A8162ABA37743D6A7"
+    },
+    {
+      "Name": "application-smoke.json",
+      "Sha256": "1D1DECF718D25E153182C2468325FEB59AB4ECBCFBF39D317C6E62938542CCB8"
+    },
+    {
+      "Name": "external-window-and-cleanup.json",
+      "Sha256": "20C6E56BB471D5D2920E1D325A7B2F0B6008847CC76116EBFF56D8F5DADAB221"
+    }
+  ],
+  "SafeOutput": [
+    "{\"Passed\":false,\"SafeError\":\"InvalidOperationException\",\"HResult\":-2146233079,\"Runtime\":\".NET 9.0.22\"}"
+  ],
+  "Passed": true,
+  "GuiLaunchExpected": false
+}

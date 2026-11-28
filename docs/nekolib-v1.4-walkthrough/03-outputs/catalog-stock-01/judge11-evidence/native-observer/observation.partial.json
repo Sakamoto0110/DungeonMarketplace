@@ -1,0 +1,607 @@
+{
+  "StartedUtc": "2026-11-25T22:02:03.893622+00:00",
+  "ObservedUtc": "2026-11-25T22:18:02.871096+00:00",
+  "ObserverPid": 27280,
+  "ExactExecutablePaths": [
+    "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\work\\desktop-publish\\fresh-demo-delivery-20261125-11\\DungeonMarketplace.Desktop.exe"
+  ],
+  "HookInstalled": true,
+  "PerMonitorV2ThreadContext": true,
+  "TargetAnchorX": 2700,
+  "TargetAnchorY": -200,
+  "TargetMonitorHandle": 131073,
+  "TargetMonitorRead": true,
+  "TargetMonitorBounds": {
+    "Left": 2560,
+    "Top": -348,
+    "Right": 3640,
+    "Bottom": 1572
+  },
+  "TargetWorkArea": {
+    "Left": 2560,
+    "Top": -348,
+    "Right": 3640,
+    "Bottom": 1524
+  },
+  "SamplingIntervalMs": 20,
+  "SampleCount": 20016,
+  "MaximumVisiblePrimaryWindows": 1,
+  "CurrentVisiblePrimaryWindows": [],
+  "ProcessIdentities": [
+    {
+      "Pid": 39924,
+      "Executable": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\work\\desktop-publish\\fresh-demo-delivery-20261125-11\\DungeonMarketplace.Desktop.exe",
+      "StartUtc": "2026-11-25T22:02:14.1324433Z"
+    },
+    {
+      "Pid": 12280,
+      "Executable": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\work\\desktop-publish\\fresh-demo-delivery-20261125-11\\DungeonMarketplace.Desktop.exe",
+      "StartUtc": "2026-11-25T22:16:16.864243Z"
+    }
+  ],
+  "WindowEvents": [
+    {
+      "Utc": "2026-11-25T22:02:15.1644301+00:00",
+      "NativeEventTimeMs": 98170921,
+      "Event": "SHOW",
+      "IsRootWindow": true,
+      "IsUnowned": true,
+      "Visible": true,
+      "Pid": 39924,
+      "ProcessStartUtc": "2026-11-25T22:02:14.1324433Z",
+      "Executable": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\work\\desktop-publish\\fresh-demo-delivery-20261125-11\\DungeonMarketplace.Desktop.exe",
+      "Hwnd": 17963954,
+      "RectRead": true,
+      "Left": 2552,
+      "Top": -356,
+      "Right": 3648,
+      "Bottom": 1532,
+      "Dpi": 96,
+      "IsZoomed": true,
+      "MonitorHandle": 131073,
+      "IsTargetMonitor": true,
+      "MonitorInfoRead": true,
+      "MonitorBounds": {
+        "Left": 2560,
+        "Top": -348,
+        "Right": 3640,
+        "Bottom": 1572
+      },
+      "WorkArea": {
+        "Left": 2560,
+        "Top": -348,
+        "Right": 3640,
+        "Bottom": 1524
+      },
+      "ExtendedFrameRead": true,
+      "ExtendedFrameBounds": {
+        "Left": 2560,
+        "Top": -348,
+        "Right": 3640,
+        "Bottom": 1524
+      },
+      "NativeRectCoversWorkArea": true,
+      "ExtendedFrameMatchesWorkArea": true,
+      "WindowPlacementRead": true,
+      "WindowPlacementShowCommand": 3,
+      "NormalPlacementWorkspaceRaw": {
+        "Left": 2700,
+        "Top": -200,
+        "Right": 3800,
+        "Bottom": 700
+      }
+    },
+    {
+      "Utc": "2026-11-25T22:02:49.1383597+00:00",
+      "NativeEventTimeMs": 98205015,
+      "Event": "SHOW",
+      "IsRootWindow": true,
+      "IsUnowned": false,
+      "Visible": true,
+      "Pid": 39924,
+      "ProcessStartUtc": "2026-11-25T22:02:14.1324433Z",
+      "Executable": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\work\\desktop-publish\\fresh-demo-delivery-20261125-11\\DungeonMarketplace.Desktop.exe",
+      "Hwnd": 1579768,
+      "RectRead": true,
+      "Left": 2708,
+      "Top": -170,
+      "Right": 2893,
+      "Bottom": -23,
+      "Dpi": 96,
+      "IsZoomed": false,
+      "MonitorHandle": 131073,
+      "IsTargetMonitor": true,
+      "MonitorInfoRead": true,
+      "MonitorBounds": {
+        "Left": 2560,
+        "Top": -348,
+        "Right": 3640,
+        "Bottom": 1572
+      },
+      "WorkArea": {
+        "Left": 2560,
+        "Top": -348,
+        "Right": 3640,
+        "Bottom": 1524
+      },
+      "ExtendedFrameRead": true,
+      "ExtendedFrameBounds": {
+        "Left": 2708,
+        "Top": -170,
+        "Right": 2893,
+        "Bottom": -23
+      },
+      "NativeRectCoversWorkArea": false,
+      "ExtendedFrameMatchesWorkArea": false,
+      "WindowPlacementRead": true,
+      "WindowPlacementShowCommand": 1,
+      "NormalPlacementWorkspaceRaw": {
+        "Left": 2708,
+        "Top": -170,
+        "Right": 2893,
+        "Bottom": -23
+      }
+    },
+    {
+      "Utc": "2026-11-25T22:04:33.7084011+00:00",
+      "NativeEventTimeMs": 98309562,
+      "Event": "SHOW",
+      "IsRootWindow": true,
+      "IsUnowned": false,
+      "Visible": true,
+      "Pid": 39924,
+      "ProcessStartUtc": "2026-11-25T22:02:14.1324433Z",
+      "Executable": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\work\\desktop-publish\\fresh-demo-delivery-20261125-11\\DungeonMarketplace.Desktop.exe",
+      "Hwnd": 3281988,
+      "RectRead": true,
+      "Left": 2615,
+      "Top": 749,
+      "Right": 3573,
+      "Bottom": 1114,
+      "Dpi": 96,
+      "IsZoomed": false,
+      "MonitorHandle": 131073,
+      "IsTargetMonitor": true,
+      "MonitorInfoRead": true,
+      "MonitorBounds": {
+        "Left": 2560,
+        "Top": -348,
+        "Right": 3640,
+        "Bottom": 1572
+      },
+      "WorkArea": {
+        "Left": 2560,
+        "Top": -348,
+        "Right": 3640,
+        "Bottom": 1524
+      },
+      "ExtendedFrameRead": true,
+      "ExtendedFrameBounds": {
+        "Left": 2615,
+        "Top": 749,
+        "Right": 3573,
+        "Bottom": 1114
+      },
+      "NativeRectCoversWorkArea": false,
+      "ExtendedFrameMatchesWorkArea": false,
+      "WindowPlacementRead": true,
+      "WindowPlacementShowCommand": 1,
+      "NormalPlacementWorkspaceRaw": {
+        "Left": 2615,
+        "Top": 749,
+        "Right": 3573,
+        "Bottom": 1114
+      }
+    },
+    {
+      "Utc": "2026-11-25T22:04:54.4873364+00:00",
+      "NativeEventTimeMs": 98330359,
+      "Event": "HIDE",
+      "IsRootWindow": true,
+      "IsUnowned": false,
+      "Visible": false,
+      "Pid": 39924,
+      "ProcessStartUtc": "2026-11-25T22:02:14.1324433Z",
+      "Executable": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\work\\desktop-publish\\fresh-demo-delivery-20261125-11\\DungeonMarketplace.Desktop.exe",
+      "Hwnd": 3281988,
+      "RectRead": true,
+      "Left": 2615,
+      "Top": 749,
+      "Right": 3573,
+      "Bottom": 1114,
+      "Dpi": 96,
+      "IsZoomed": false,
+      "MonitorHandle": 131073,
+      "IsTargetMonitor": true,
+      "MonitorInfoRead": true,
+      "MonitorBounds": {
+        "Left": 2560,
+        "Top": -348,
+        "Right": 3640,
+        "Bottom": 1572
+      },
+      "WorkArea": {
+        "Left": 2560,
+        "Top": -348,
+        "Right": 3640,
+        "Bottom": 1524
+      },
+      "ExtendedFrameRead": true,
+      "ExtendedFrameBounds": {
+        "Left": 2615,
+        "Top": 749,
+        "Right": 3573,
+        "Bottom": 1114
+      },
+      "NativeRectCoversWorkArea": false,
+      "ExtendedFrameMatchesWorkArea": false,
+      "WindowPlacementRead": true,
+      "WindowPlacementShowCommand": 1,
+      "NormalPlacementWorkspaceRaw": {
+        "Left": 2615,
+        "Top": 749,
+        "Right": 3573,
+        "Bottom": 1114
+      }
+    },
+    {
+      "Utc": "2026-11-25T22:05:46.8391362+00:00",
+      "NativeEventTimeMs": 98382687,
+      "Event": "SHOW",
+      "IsRootWindow": true,
+      "IsUnowned": false,
+      "Visible": true,
+      "Pid": 39924,
+      "ProcessStartUtc": "2026-11-25T22:02:14.1324433Z",
+      "Executable": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\work\\desktop-publish\\fresh-demo-delivery-20261125-11\\DungeonMarketplace.Desktop.exe",
+      "Hwnd": 13506772,
+      "RectRead": true,
+      "Left": 2615,
+      "Top": 503,
+      "Right": 3573,
+      "Bottom": 626,
+      "Dpi": 96,
+      "IsZoomed": false,
+      "MonitorHandle": 131073,
+      "IsTargetMonitor": true,
+      "MonitorInfoRead": true,
+      "MonitorBounds": {
+        "Left": 2560,
+        "Top": -348,
+        "Right": 3640,
+        "Bottom": 1572
+      },
+      "WorkArea": {
+        "Left": 2560,
+        "Top": -348,
+        "Right": 3640,
+        "Bottom": 1524
+      },
+      "ExtendedFrameRead": true,
+      "ExtendedFrameBounds": {
+        "Left": 2615,
+        "Top": 503,
+        "Right": 3573,
+        "Bottom": 626
+      },
+      "NativeRectCoversWorkArea": false,
+      "ExtendedFrameMatchesWorkArea": false,
+      "WindowPlacementRead": true,
+      "WindowPlacementShowCommand": 1,
+      "NormalPlacementWorkspaceRaw": {
+        "Left": 2615,
+        "Top": 503,
+        "Right": 3573,
+        "Bottom": 626
+      }
+    },
+    {
+      "Utc": "2026-11-25T22:05:55.8266107+00:00",
+      "NativeEventTimeMs": 98391703,
+      "Event": "HIDE",
+      "IsRootWindow": true,
+      "IsUnowned": false,
+      "Visible": false,
+      "Pid": 39924,
+      "ProcessStartUtc": "2026-11-25T22:02:14.1324433Z",
+      "Executable": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\work\\desktop-publish\\fresh-demo-delivery-20261125-11\\DungeonMarketplace.Desktop.exe",
+      "Hwnd": 13506772,
+      "RectRead": true,
+      "Left": 2615,
+      "Top": 503,
+      "Right": 3573,
+      "Bottom": 626,
+      "Dpi": 96,
+      "IsZoomed": false,
+      "MonitorHandle": 131073,
+      "IsTargetMonitor": true,
+      "MonitorInfoRead": true,
+      "MonitorBounds": {
+        "Left": 2560,
+        "Top": -348,
+        "Right": 3640,
+        "Bottom": 1572
+      },
+      "WorkArea": {
+        "Left": 2560,
+        "Top": -348,
+        "Right": 3640,
+        "Bottom": 1524
+      },
+      "ExtendedFrameRead": true,
+      "ExtendedFrameBounds": {
+        "Left": 2615,
+        "Top": 503,
+        "Right": 3573,
+        "Bottom": 626
+      },
+      "NativeRectCoversWorkArea": false,
+      "ExtendedFrameMatchesWorkArea": false,
+      "WindowPlacementRead": true,
+      "WindowPlacementShowCommand": 1,
+      "NormalPlacementWorkspaceRaw": {
+        "Left": 2615,
+        "Top": 503,
+        "Right": 3573,
+        "Bottom": 626
+      }
+    },
+    {
+      "Utc": "2026-11-25T22:06:26.1173136+00:00",
+      "NativeEventTimeMs": 98421984,
+      "Event": "SHOW",
+      "IsRootWindow": true,
+      "IsUnowned": false,
+      "Visible": true,
+      "Pid": 39924,
+      "ProcessStartUtc": "2026-11-25T22:02:14.1324433Z",
+      "Executable": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\work\\desktop-publish\\fresh-demo-delivery-20261125-11\\DungeonMarketplace.Desktop.exe",
+      "Hwnd": 5706246,
+      "RectRead": true,
+      "Left": 2615,
+      "Top": 749,
+      "Right": 3573,
+      "Bottom": 1114,
+      "Dpi": 96,
+      "IsZoomed": false,
+      "MonitorHandle": 131073,
+      "IsTargetMonitor": true,
+      "MonitorInfoRead": true,
+      "MonitorBounds": {
+        "Left": 2560,
+        "Top": -348,
+        "Right": 3640,
+        "Bottom": 1572
+      },
+      "WorkArea": {
+        "Left": 2560,
+        "Top": -348,
+        "Right": 3640,
+        "Bottom": 1524
+      },
+      "ExtendedFrameRead": true,
+      "ExtendedFrameBounds": {
+        "Left": 2615,
+        "Top": 749,
+        "Right": 3573,
+        "Bottom": 1114
+      },
+      "NativeRectCoversWorkArea": false,
+      "ExtendedFrameMatchesWorkArea": false,
+      "WindowPlacementRead": true,
+      "WindowPlacementShowCommand": 1,
+      "NormalPlacementWorkspaceRaw": {
+        "Left": 2615,
+        "Top": 749,
+        "Right": 3573,
+        "Bottom": 1114
+      }
+    },
+    {
+      "Utc": "2026-11-25T22:09:36.0139924+00:00",
+      "NativeEventTimeMs": 98611859,
+      "Event": "SHOW",
+      "IsRootWindow": true,
+      "IsUnowned": false,
+      "Visible": true,
+      "Pid": 39924,
+      "ProcessStartUtc": "2026-11-25T22:02:14.1324433Z",
+      "Executable": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\work\\desktop-publish\\fresh-demo-delivery-20261125-11\\DungeonMarketplace.Desktop.exe",
+      "Hwnd": 44177880,
+      "RectRead": true,
+      "Left": 2708,
+      "Top": -170,
+      "Right": 2893,
+      "Bottom": -23,
+      "Dpi": 96,
+      "IsZoomed": false,
+      "MonitorHandle": 131073,
+      "IsTargetMonitor": true,
+      "MonitorInfoRead": true,
+      "MonitorBounds": {
+        "Left": 2560,
+        "Top": -348,
+        "Right": 3640,
+        "Bottom": 1572
+      },
+      "WorkArea": {
+        "Left": 2560,
+        "Top": -348,
+        "Right": 3640,
+        "Bottom": 1524
+      },
+      "ExtendedFrameRead": true,
+      "ExtendedFrameBounds": {
+        "Left": 2708,
+        "Top": -170,
+        "Right": 2893,
+        "Bottom": -23
+      },
+      "NativeRectCoversWorkArea": false,
+      "ExtendedFrameMatchesWorkArea": false,
+      "WindowPlacementRead": true,
+      "WindowPlacementShowCommand": 1,
+      "NormalPlacementWorkspaceRaw": {
+        "Left": 2708,
+        "Top": -170,
+        "Right": 2893,
+        "Bottom": -23
+      }
+    },
+    {
+      "Utc": "2026-11-25T22:14:35.2779017+00:00",
+      "NativeEventTimeMs": 98911140,
+      "Event": "SHOW",
+      "IsRootWindow": true,
+      "IsUnowned": false,
+      "Visible": true,
+      "Pid": 39924,
+      "ProcessStartUtc": "2026-11-25T22:02:14.1324433Z",
+      "Executable": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\work\\desktop-publish\\fresh-demo-delivery-20261125-11\\DungeonMarketplace.Desktop.exe",
+      "Hwnd": 41750828,
+      "RectRead": true,
+      "Left": 2708,
+      "Top": -170,
+      "Right": 2893,
+      "Bottom": -23,
+      "Dpi": 96,
+      "IsZoomed": false,
+      "MonitorHandle": 131073,
+      "IsTargetMonitor": true,
+      "MonitorInfoRead": true,
+      "MonitorBounds": {
+        "Left": 2560,
+        "Top": -348,
+        "Right": 3640,
+        "Bottom": 1572
+      },
+      "WorkArea": {
+        "Left": 2560,
+        "Top": -348,
+        "Right": 3640,
+        "Bottom": 1524
+      },
+      "ExtendedFrameRead": true,
+      "ExtendedFrameBounds": {
+        "Left": 2708,
+        "Top": -170,
+        "Right": 2893,
+        "Bottom": -23
+      },
+      "NativeRectCoversWorkArea": false,
+      "ExtendedFrameMatchesWorkArea": false,
+      "WindowPlacementRead": true,
+      "WindowPlacementShowCommand": 1,
+      "NormalPlacementWorkspaceRaw": {
+        "Left": 2708,
+        "Top": -170,
+        "Right": 2893,
+        "Bottom": -23
+      }
+    },
+    {
+      "Utc": "2026-11-25T22:16:17.8161582+00:00",
+      "NativeEventTimeMs": 99013656,
+      "Event": "SHOW",
+      "IsRootWindow": true,
+      "IsUnowned": true,
+      "Visible": true,
+      "Pid": 12280,
+      "ProcessStartUtc": "2026-11-25T22:16:16.864243Z",
+      "Executable": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\work\\desktop-publish\\fresh-demo-delivery-20261125-11\\DungeonMarketplace.Desktop.exe",
+      "Hwnd": 40506992,
+      "RectRead": true,
+      "Left": 2552,
+      "Top": -356,
+      "Right": 3648,
+      "Bottom": 1532,
+      "Dpi": 96,
+      "IsZoomed": true,
+      "MonitorHandle": 131073,
+      "IsTargetMonitor": true,
+      "MonitorInfoRead": true,
+      "MonitorBounds": {
+        "Left": 2560,
+        "Top": -348,
+        "Right": 3640,
+        "Bottom": 1572
+      },
+      "WorkArea": {
+        "Left": 2560,
+        "Top": -348,
+        "Right": 3640,
+        "Bottom": 1524
+      },
+      "ExtendedFrameRead": true,
+      "ExtendedFrameBounds": {
+        "Left": 2560,
+        "Top": -348,
+        "Right": 3640,
+        "Bottom": 1524
+      },
+      "NativeRectCoversWorkArea": true,
+      "ExtendedFrameMatchesWorkArea": true,
+      "WindowPlacementRead": true,
+      "WindowPlacementShowCommand": 3,
+      "NormalPlacementWorkspaceRaw": {
+        "Left": 2700,
+        "Top": -200,
+        "Right": 3800,
+        "Bottom": 700
+      }
+    },
+    {
+      "Utc": "2026-11-25T22:16:55.145258+00:00",
+      "NativeEventTimeMs": 99050984,
+      "Event": "SHOW",
+      "IsRootWindow": true,
+      "IsUnowned": false,
+      "Visible": true,
+      "Pid": 12280,
+      "ProcessStartUtc": "2026-11-25T22:16:16.864243Z",
+      "Executable": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\work\\desktop-publish\\fresh-demo-delivery-20261125-11\\DungeonMarketplace.Desktop.exe",
+      "Hwnd": 10295268,
+      "RectRead": true,
+      "Left": 2708,
+      "Top": -170,
+      "Right": 2893,
+      "Bottom": -23,
+      "Dpi": 96,
+      "IsZoomed": false,
+      "MonitorHandle": 131073,
+      "IsTargetMonitor": true,
+      "MonitorInfoRead": true,
+      "MonitorBounds": {
+        "Left": 2560,
+        "Top": -348,
+        "Right": 3640,
+        "Bottom": 1572
+      },
+      "WorkArea": {
+        "Left": 2560,
+        "Top": -348,
+        "Right": 3640,
+        "Bottom": 1524
+      },
+      "ExtendedFrameRead": true,
+      "ExtendedFrameBounds": {
+        "Left": 2708,
+        "Top": -170,
+        "Right": 2893,
+        "Bottom": -23
+      },
+      "NativeRectCoversWorkArea": false,
+      "ExtendedFrameMatchesWorkArea": false,
+      "WindowPlacementRead": true,
+      "WindowPlacementShowCommand": 1,
+      "NormalPlacementWorkspaceRaw": {
+        "Left": 2708,
+        "Top": -170,
+        "Right": 2893,
+        "Bottom": -23
+      }
+    }
+  ],
+  "IdentityResolutionFailures": 40355,
+  "Scope": "External native SHOW/HIDE/DESTROY hook plus 20 ms enumeration; exact executable path filter; no input or window mutation"
+}

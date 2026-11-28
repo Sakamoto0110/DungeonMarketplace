@@ -1,0 +1,42 @@
+{
+  "Id": "status-expiry-off-no-finance",
+  "Passed": true,
+  "Utc": "2026-11-25T16:19:35.2952845+00:00",
+  "Evidence": {
+    "ExpiredState": {
+      "Address": 2,
+      "On": false,
+      "Rgba": 0,
+      "RemainingMs": 0,
+      "ObservedUtc": "2026-11-25T16:19:35.2849746+00:00"
+    },
+    "Counters": [
+      {
+        "BoardId": "PCB-A",
+        "ActuationCommands": 3,
+        "ReadOnlyProbes": 1,
+        "ActuationTxBytes": 90,
+        "ProbeTxBytes": 7,
+        "ResynchronizationTxBytes": 0,
+        "RxBytes": 76,
+        "Quarantined": false,
+        "StatusCommands": 1,
+        "StatusTxBytes": 30,
+        "TotalLedCommands": 4
+      },
+      {
+        "BoardId": "PCB-B",
+        "ActuationCommands": 0,
+        "ReadOnlyProbes": 5,
+        "ActuationTxBytes": 0,
+        "ProbeTxBytes": 35,
+        "ResynchronizationTxBytes": 0,
+        "RxBytes": 759,
+        "Quarantined": false,
+        "StatusCommands": 2,
+        "StatusTxBytes": 28,
+        "TotalLedCommands": 2
+      }
+    ]
+  }
+}

@@ -1,0 +1,18 @@
+[
+  {
+    "Path": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\work\\desktop-publish\\fresh-demo-delivery-20261128-17-candidate02\\DungeonMarketplace.Desktop.dll",
+    "Hash": "F8183F68681BA633231B03465ACBFCC6FA27B8B9355D20BED87F1776F5591292"
+  },
+  {
+    "Path": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\work\\desktop-publish\\fresh-demo-delivery-20261128-17-candidate02\\DungeonMarketplace.Core.dll",
+    "Hash": "6C77CD9248384348C71116DC156FC1855B0B05F2D6D2B5C16AAB835146F60DE1"
+  },
+  {
+    "Path": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\work\\desktop-publish\\fresh-demo-delivery-20261128-17-candidate02\\DungeonMarketplace.Persistence.dll",
+    "Hash": "A306E86FB85EF1CF244ADAE9480F32376D1FB7094C76895D143C82A34FC30FD5"
+  },
+  {
+    "Path": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\work\\desktop-publish\\fresh-demo-delivery-20261128-17-candidate02\\DungeonMarketplace.Integrations.dll",
+    "Hash": "6FCE02057C404454409E894E36100B06EE3EB0DDFE1A684B9BD2CD4EA61B9DB4"
+  }
+]

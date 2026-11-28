@@ -1,0 +1,31 @@
+{
+  "Utc": "2026-11-28T07:14:29.2985567+00:00",
+  "Scope": "Root independent final15b report/evidence/seal and saved-call/closure validation, no provider access",
+  "Passed": true,
+  "Disposition": "ACCEPTED_SCOPED_MCP_NAVIGATION_MAINTENANCE_HISTORY_15B",
+  "EvidenceFiles": 107,
+  "Failures": [],
+  "Top": [
+    {
+      "Path": "independent-review-seal.json",
+      "Passed": true
+    },
+    {
+      "Path": "independent-review.md",
+      "Passed": true
+    },
+    {
+      "Path": "evidence-manifest.json",
+      "Passed": true
+    },
+    {
+      "Path": "report-identity.json",
+      "Passed": true
+    }
+  ],
+  "ActualCalls": 137,
+  "ExpectedPass": 132,
+  "RetainedFailed": 5,
+  "ClosureChecks": 91,
+  "ClosurePassed": true
+}

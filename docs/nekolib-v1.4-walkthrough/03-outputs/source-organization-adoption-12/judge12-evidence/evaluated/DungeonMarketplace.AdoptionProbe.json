@@ -1,0 +1,84 @@
+{
+  "Properties": {
+    "TargetFramework": "net9.0-windows",
+    "PlatformTarget": "x64",
+    "RootNamespace": "DungeonMarketplace.AdoptionProbe",
+    "AssemblyName": "DungeonMarketplace.AdoptionProbe"
+  },
+  "Items": {
+    "Compile": [
+      {
+        "Identity": "Data\\QueryExperiment.cs",
+        "FullPath": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\tools\\DungeonMarketplace.AdoptionProbe\\Data\\QueryExperiment.cs",
+        "RootDir": "C:\\",
+        "Filename": "QueryExperiment",
+        "Extension": ".cs",
+        "RelativeDir": "Data\\",
+        "Directory": "Users\\Nekovih\\dev\\DungeonMarketplace\\tools\\DungeonMarketplace.AdoptionProbe\\Data\\",
+        "RecursiveDir": "Data\\",
+        "ModifiedTime": "",
+        "CreatedTime": "",
+        "AccessedTime": "",
+        "DefiningProjectFullPath": "C:\\Program Files\\dotnet\\sdk\\9.0.319\\Sdks\\Microsoft.NET.Sdk\\targets\\Microsoft.NET.Sdk.DefaultItems.props",
+        "DefiningProjectDirectory": "C:\\Program Files\\dotnet\\sdk\\9.0.319\\Sdks\\Microsoft.NET.Sdk\\targets\\",
+        "DefiningProjectName": "Microsoft.NET.Sdk.DefaultItems",
+        "DefiningProjectExtension": ".props"
+      },
+      {
+        "Identity": "Devices\\IdentityExperiment.cs",
+        "FullPath": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\tools\\DungeonMarketplace.AdoptionProbe\\Devices\\IdentityExperiment.cs",
+        "RootDir": "C:\\",
+        "Filename": "IdentityExperiment",
+        "Extension": ".cs",
+        "RelativeDir": "Devices\\",
+        "Directory": "Users\\Nekovih\\dev\\DungeonMarketplace\\tools\\DungeonMarketplace.AdoptionProbe\\Devices\\",
+        "RecursiveDir": "Devices\\",
+        "ModifiedTime": "",
+        "CreatedTime": "",
+        "AccessedTime": "",
+        "DefiningProjectFullPath": "C:\\Program Files\\dotnet\\sdk\\9.0.319\\Sdks\\Microsoft.NET.Sdk\\targets\\Microsoft.NET.Sdk.DefaultItems.props",
+        "DefiningProjectDirectory": "C:\\Program Files\\dotnet\\sdk\\9.0.319\\Sdks\\Microsoft.NET.Sdk\\targets\\",
+        "DefiningProjectName": "Microsoft.NET.Sdk.DefaultItems",
+        "DefiningProjectExtension": ".props"
+      },
+      {
+        "Identity": "Program.cs",
+        "FullPath": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\tools\\DungeonMarketplace.AdoptionProbe\\Program.cs",
+        "RootDir": "C:\\",
+        "Filename": "Program",
+        "Extension": ".cs",
+        "RelativeDir": "",
+        "Directory": "Users\\Nekovih\\dev\\DungeonMarketplace\\tools\\DungeonMarketplace.AdoptionProbe\\",
+        "RecursiveDir": "",
+        "ModifiedTime": "",
+        "CreatedTime": "",
+        "AccessedTime": "",
+        "DefiningProjectFullPath": "C:\\Program Files\\dotnet\\sdk\\9.0.319\\Sdks\\Microsoft.NET.Sdk\\targets\\Microsoft.NET.Sdk.DefaultItems.props",
+        "DefiningProjectDirectory": "C:\\Program Files\\dotnet\\sdk\\9.0.319\\Sdks\\Microsoft.NET.Sdk\\targets\\",
+        "DefiningProjectName": "Microsoft.NET.Sdk.DefaultItems",
+        "DefiningProjectExtension": ".props"
+      },
+      {
+        "Identity": "Regressions\\ReleaseRegressions.cs",
+        "FullPath": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\tools\\DungeonMarketplace.AdoptionProbe\\Regressions\\ReleaseRegressions.cs",
+        "RootDir": "C:\\",
+        "Filename": "ReleaseRegressions",
+        "Extension": ".cs",
+        "RelativeDir": "Regressions\\",
+        "Directory": "Users\\Nekovih\\dev\\DungeonMarketplace\\tools\\DungeonMarketplace.AdoptionProbe\\Regressions\\",
+        "RecursiveDir": "Regressions\\",
+        "ModifiedTime": "",
+        "CreatedTime": "",
+        "AccessedTime": "",
+        "DefiningProjectFullPath": "C:\\Program Files\\dotnet\\sdk\\9.0.319\\Sdks\\Microsoft.NET.Sdk\\targets\\Microsoft.NET.Sdk.DefaultItems.props",
+        "DefiningProjectDirectory": "C:\\Program Files\\dotnet\\sdk\\9.0.319\\Sdks\\Microsoft.NET.Sdk\\targets\\",
+        "DefiningProjectName": "Microsoft.NET.Sdk.DefaultItems",
+        "DefiningProjectExtension": ".props"
+      }
+    ],
+    "Page": [],
+    "ApplicationDefinition": [],
+    "EmbeddedResource": [],
+    "Content": []
+  }
+}

@@ -1,0 +1,68 @@
+[
+  {
+    "Table": "AccountRow",
+    "Before": 3,
+    "After": 3,
+    "Exact": true
+  },
+  {
+    "Table": "ProductRow",
+    "Before": 3,
+    "After": 3,
+    "Exact": true
+  },
+  {
+    "Table": "SlotRow",
+    "Before": 41,
+    "After": 41,
+    "Exact": true
+  },
+  {
+    "Table": "ExemplarRow",
+    "Before": 1,
+    "After": 1,
+    "Exact": true
+  },
+  {
+    "Table": "MovementRow",
+    "Before": 2,
+    "After": 2,
+    "Exact": true
+  },
+  {
+    "Table": "LedgerRow",
+    "Before": 0,
+    "After": 0,
+    "Exact": true
+  },
+  {
+    "Table": "PurchaseRow",
+    "Before": 0,
+    "After": 0,
+    "Exact": true
+  },
+  {
+    "Table": "UnitRow",
+    "Before": 0,
+    "After": 0,
+    "Exact": true
+  },
+  {
+    "Table": "HoldRow",
+    "Before": 0,
+    "After": 0,
+    "Exact": true
+  },
+  {
+    "Table": "AttemptRow",
+    "Before": 0,
+    "After": 0,
+    "Exact": true
+  },
+  {
+    "Table": "ResolutionRow",
+    "Before": 0,
+    "After": 0,
+    "Exact": true
+  }
+]

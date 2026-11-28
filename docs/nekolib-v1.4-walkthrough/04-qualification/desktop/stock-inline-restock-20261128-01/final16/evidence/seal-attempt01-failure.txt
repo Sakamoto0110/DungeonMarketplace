@@ -1,0 +1,1 @@
+Seal attempt01 failed before producing packet-seal.json: ValueError in entry(): publication DLL path is outside packet-relative evidence root. Product/source/runtime remained frozen; no application/provider operation occurred. Fixed by recording explicit publication filenames/bytes/hash in provider binding.

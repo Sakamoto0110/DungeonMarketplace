@@ -1,0 +1,13 @@
+{
+  "Code": 0,
+  "Value": {
+    "EntryId": "ae6ff4ec-32a3-49b3-8de8-18c21cb899ef",
+    "UserId": "f361cb83-56d9-4309-8576-963a0c1d9287",
+    "Amount": 17,
+    "Kind": "Adjustment",
+    "EffectKey": "adjust:d7a16b32-faa3-4126-91c9-a49f35cd0988",
+    "OriginalChargeId": null,
+    "PostedUtc": "2026-11-25T14:56:11.4508323+00:00"
+  },
+  "SafeMessage": null
+}

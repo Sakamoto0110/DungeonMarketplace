@@ -1,0 +1,15 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net9.0-windows</TargetFramework>
+    <UseWPF>true</UseWPF>
+    <PlatformTarget>x64</PlatformTarget>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="FrozenDelivery" HintPath="..\..\..\..\work\desktop-publish\fresh-demo-delivery-20261125-02\DungeonMarketplace.Desktop.dll" />
+    <Reference Include="FrozenCore" HintPath="..\..\..\..\work\desktop-publish\fresh-demo-delivery-20261125-02\DungeonMarketplace.Core.dll" />
+    <Reference Include="ProtectedData" HintPath="..\..\..\..\work\desktop-publish\fresh-demo-delivery-20261125-02\System.Security.Cryptography.ProtectedData.dll" />
+  </ItemGroup>
+</Project>

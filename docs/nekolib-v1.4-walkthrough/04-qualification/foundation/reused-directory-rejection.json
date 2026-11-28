@@ -1,0 +1,8 @@
+{
+  "Utc": "2026-11-24T21:58:08.1591616Z",
+  "TestId": "T01-REUSED-EVIDENCE-REJECTION",
+  "ExitCode": 1,
+  "PriorEvidenceUnchanged": true,
+  "Passed": true,
+  "NoLaunchByGuard": true
+}

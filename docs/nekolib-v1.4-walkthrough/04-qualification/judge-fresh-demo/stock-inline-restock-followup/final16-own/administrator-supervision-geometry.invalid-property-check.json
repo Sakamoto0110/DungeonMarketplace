@@ -1,0 +1,61 @@
+{
+  "Passed": true,
+  "Buttons": [
+    {
+      "Label": "Ajuda sobre retiradas e reconciliação",
+      "Width": 708,
+      "Height": 64,
+      "Horizontal": "Center",
+      "Vertical": "Center",
+      "TextCentered": true,
+      "TextHeight": 23,
+      "IsEnabled": true,
+      "IsVisible": true
+    },
+    {
+      "Label": "Verificar supervisão",
+      "Width": 708,
+      "Height": 64,
+      "Horizontal": "Center",
+      "Vertical": "Center",
+      "TextCentered": true,
+      "TextHeight": 23,
+      "IsEnabled": true,
+      "IsVisible": true
+    },
+    {
+      "Label": "Verificar conexão dos controladores",
+      "Width": 708,
+      "Height": 64,
+      "Horizontal": "Center",
+      "Vertical": "Center",
+      "TextCentered": true,
+      "TextHeight": 23,
+      "IsEnabled": true,
+      "IsVisible": true
+    },
+    {
+      "Label": "Abrir posição selecionada no Estoque",
+      "Width": 708,
+      "Height": 64,
+      "Horizontal": "Center",
+      "Vertical": "Center",
+      "TextCentered": true,
+      "TextHeight": 23,
+      "IsEnabled": true,
+      "IsVisible": true
+    },
+    {
+      "Label": "Histórico",
+      "Width": 708,
+      "Height": 64,
+      "Horizontal": "Center",
+      "Vertical": "Center",
+      "TextCentered": true,
+      "TextHeight": 23,
+      "IsEnabled": true,
+      "IsVisible": true
+    }
+  ],
+  "Scope": "Actual five Administrator page action controls; responsive recalculation source-reviewed, no physical resize/touch/hover injected."
+}

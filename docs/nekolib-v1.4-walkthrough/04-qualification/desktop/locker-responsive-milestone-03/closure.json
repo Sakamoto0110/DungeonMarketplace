@@ -1,0 +1,9 @@
+{
+  "Utc": "2026-11-25T12:26:37.1181163+00:00",
+  "OwnedProcesses": [],
+  "AccessLockFiles": [],
+  "WriterFileLeaseReleased": true,
+  "PublishedFilesChecked": 76,
+  "PublicationMismatches": [],
+  "Disposition": "Frozen candidate03; no further implementation/runtime before review direction"
+}

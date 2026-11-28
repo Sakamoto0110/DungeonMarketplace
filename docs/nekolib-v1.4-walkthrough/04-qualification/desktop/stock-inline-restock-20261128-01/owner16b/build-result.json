@@ -1,0 +1,5 @@
+{
+  "ElapsedMilliseconds": 8199,
+  "Command": "dotnet publish src/DungeonMarketplace.Desktop/DungeonMarketplace.Desktop.csproj -c Release --no-restore -o work/desktop-publish/fresh-demo-delivery-20261128-16b -v minimal -nologo",
+  "ExitCode": 0
+}

@@ -1,0 +1,455 @@
+{
+  "Passed": true,
+  "Scope": "Existing marked fixture read-only business verification with actual ACE and SQL projections. Normal existing-credential login only creates an in-memory session; no recovery/provisioning/setup/grant/write commands.",
+  "TerminalId": "DMP-FRESH-f5b8eebb3d8a4fe7",
+  "DatabaseName": "DungeonMarketplace_FreshDemo_f5b8eebb3d8a4fe7",
+  "History": {
+    "Entries": [
+      {
+        "Id": "ae9c778e-af15-4003-b6a8-0f0fdfa47eec",
+        "Kind": "Adjustment",
+        "OccurredUtc": "2026-11-28T05:23:58.4469408+00:00",
+        "UserId": "bf50df31-d847-4a80-96fb-41299d55d1de",
+        "Username": "history-customer",
+        "PersonalName": "Aventureiro do hist\u00F3rico",
+        "Amount": 25,
+        "ActorId": "53e0a171-6b43-4da1-a3d7-9be3cb20592f",
+        "ActorUsername": "neko-adm",
+        "Reason": "Corre\u00E7\u00E3o sint\u00E9tica de hist\u00F3rico",
+        "OperationId": "2b61e7e5-a944-40f9-8d47-4a96b93e102f",
+        "OriginalChargeId": null,
+        "Withdrawal": null,
+        "RelatedItem": null
+      },
+      {
+        "Id": "b9fc02d5-93fe-48e2-994e-0b2ea2e2135f",
+        "Kind": "Refund",
+        "OccurredUtc": "2026-11-28T05:23:58.4469408+00:00",
+        "UserId": "bf50df31-d847-4a80-96fb-41299d55d1de",
+        "Username": "history-customer",
+        "PersonalName": "Aventureiro do hist\u00F3rico",
+        "Amount": 4,
+        "ActorId": "53e0a171-6b43-4da1-a3d7-9be3cb20592f",
+        "ActorUsername": "neko-adm",
+        "Reason": "Estorno parcial de qualifica\u00E7\u00E3o",
+        "OperationId": "45c37480-8505-469c-9dc8-7ece7d4278fe",
+        "OriginalChargeId": "1db9155f-c3e7-4aed-b8a1-61f3e9dde38d",
+        "Withdrawal": null,
+        "RelatedItem": {
+          "PurchaseId": "3e7ca9e8-6755-4f74-b609-ca233e2a73db",
+          "UnitId": "0e51c67a-876b-4b22-a228-89c77f7c87c2",
+          "UnitIndex": 1,
+          "Position": "S1",
+          "ProductName": "Po\u00E7\u00E3o \u2022 qualifica\u00E7\u00E3o de hist\u00F3rico",
+          "ExemplarName": null,
+          "OriginalUnitPrice": 10
+        }
+      },
+      {
+        "Id": "3c1478cc-d0f7-4025-b42d-76b625662783",
+        "Kind": "Charge",
+        "OccurredUtc": "2026-11-28T05:23:50.9469408+00:00",
+        "UserId": "bf50df31-d847-4a80-96fb-41299d55d1de",
+        "Username": "history-customer",
+        "PersonalName": "Aventureiro do hist\u00F3rico",
+        "Amount": -80,
+        "ActorId": "bf50df31-d847-4a80-96fb-41299d55d1de",
+        "ActorUsername": "history-customer",
+        "Reason": "Established simulated fulfillment",
+        "OperationId": "dac94e74-3b9c-42ee-846d-dd148df8cf7f",
+        "OriginalChargeId": null,
+        "Withdrawal": null,
+        "RelatedItem": {
+          "PurchaseId": "104014cd-4cef-43fb-a55a-f69c569a98a3",
+          "UnitId": "492cf19b-0438-476b-99e0-bc44eed7cc81",
+          "UnitIndex": 1,
+          "Position": "A1",
+          "ProductName": "Goblin \u2022 qualifica\u00E7\u00E3o de hist\u00F3rico",
+          "ExemplarName": "Grik \u2022 hist\u00F3rico",
+          "OriginalUnitPrice": 80
+        }
+      },
+      {
+        "Id": "104014cd-4cef-43fb-a55a-f69c569a98a3",
+        "Kind": "Withdrawal",
+        "OccurredUtc": "2026-11-28T05:23:50.9469408+00:00",
+        "UserId": "bf50df31-d847-4a80-96fb-41299d55d1de",
+        "Username": "history-customer",
+        "PersonalName": "Aventureiro do hist\u00F3rico",
+        "Amount": 0,
+        "ActorId": "bf50df31-d847-4a80-96fb-41299d55d1de",
+        "ActorUsername": "history-customer",
+        "Reason": "",
+        "OperationId": "dac94e74-3b9c-42ee-846d-dd148df8cf7f",
+        "OriginalChargeId": null,
+        "Withdrawal": {
+          "PurchaseId": "104014cd-4cef-43fb-a55a-f69c569a98a3",
+          "Kind": 1,
+          "Position": "A1",
+          "ProductId": "77b1eb4b-e1af-4990-92fb-d57249add3b2",
+          "ProductName": "Goblin \u2022 qualifica\u00E7\u00E3o de hist\u00F3rico",
+          "ExemplarId": "0a322c9a-536b-4c67-8715-27f6accdda28",
+          "ExemplarName": "Grik \u2022 hist\u00F3rico",
+          "Quantity": 1,
+          "State": 2,
+          "AuthorizedCredits": 80,
+          "ChargedCredits": 80,
+          "HeldCredits": 0,
+          "Units": [
+            {
+              "UnitId": "492cf19b-0438-476b-99e0-bc44eed7cc81",
+              "Index": 1,
+              "State": 2,
+              "OriginalUnitPrice": 80,
+              "ChargedCredits": 80,
+              "HeldCredits": 0,
+              "ChargeId": "3c1478cc-d0f7-4025-b42d-76b625662783"
+            }
+          ]
+        },
+        "RelatedItem": null
+      },
+      {
+        "Id": "6bddf200-5c0c-45e8-a97d-eb8d1d468a5b",
+        "Kind": "Withdrawal",
+        "OccurredUtc": "2026-11-28T05:23:50.9469408+00:00",
+        "UserId": "bf50df31-d847-4a80-96fb-41299d55d1de",
+        "Username": "history-customer",
+        "PersonalName": "Aventureiro do hist\u00F3rico",
+        "Amount": 0,
+        "ActorId": "bf50df31-d847-4a80-96fb-41299d55d1de",
+        "ActorUsername": "history-customer",
+        "Reason": "",
+        "OperationId": "38cf5eff-6f55-4aad-a6dc-c978626424e1",
+        "OriginalChargeId": null,
+        "Withdrawal": {
+          "PurchaseId": "6bddf200-5c0c-45e8-a97d-eb8d1d468a5b",
+          "Kind": 0,
+          "Position": "S2",
+          "ProductId": "9a1b84af-94dc-4248-bd24-e986ca094a81",
+          "ProductName": "Po\u00E7\u00E3o \u2022 qualifica\u00E7\u00E3o de hist\u00F3rico",
+          "ExemplarId": null,
+          "ExemplarName": null,
+          "Quantity": 1,
+          "State": 3,
+          "AuthorizedCredits": 10,
+          "ChargedCredits": 0,
+          "HeldCredits": 0,
+          "Units": [
+            {
+              "UnitId": "1acdaccd-120c-4918-9b93-8e03c7e66987",
+              "Index": 1,
+              "State": 3,
+              "OriginalUnitPrice": 10,
+              "ChargedCredits": 0,
+              "HeldCredits": 0,
+              "ChargeId": null
+            }
+          ]
+        },
+        "RelatedItem": null
+      },
+      {
+        "Id": "c50b2f9c-f18d-4f19-b24a-c8976cf10bb8",
+        "Kind": "Withdrawal",
+        "OccurredUtc": "2026-11-28T05:23:50.9469408+00:00",
+        "UserId": "bf50df31-d847-4a80-96fb-41299d55d1de",
+        "Username": "history-customer",
+        "PersonalName": "Aventureiro do hist\u00F3rico",
+        "Amount": 0,
+        "ActorId": "bf50df31-d847-4a80-96fb-41299d55d1de",
+        "ActorUsername": "history-customer",
+        "Reason": "",
+        "OperationId": "6aecd4a8-2688-4484-acc6-71e066dcd91a",
+        "OriginalChargeId": null,
+        "Withdrawal": {
+          "PurchaseId": "c50b2f9c-f18d-4f19-b24a-c8976cf10bb8",
+          "Kind": 0,
+          "Position": "S3",
+          "ProductId": "9a1b84af-94dc-4248-bd24-e986ca094a81",
+          "ProductName": "Po\u00E7\u00E3o \u2022 qualifica\u00E7\u00E3o de hist\u00F3rico",
+          "ExemplarId": null,
+          "ExemplarName": null,
+          "Quantity": 2,
+          "State": 6,
+          "AuthorizedCredits": 20,
+          "ChargedCredits": 0,
+          "HeldCredits": 10,
+          "Units": [
+            {
+              "UnitId": "ef4fc909-8678-46af-9562-ea5573352b7f",
+              "Index": 1,
+              "State": 5,
+              "OriginalUnitPrice": 10,
+              "ChargedCredits": 0,
+              "HeldCredits": 10,
+              "ChargeId": null
+            },
+            {
+              "UnitId": "fbfdb09c-2aac-454d-bf67-c26482411201",
+              "Index": 2,
+              "State": 4,
+              "OriginalUnitPrice": 10,
+              "ChargedCredits": 0,
+              "HeldCredits": 0,
+              "ChargeId": null
+            }
+          ]
+        },
+        "RelatedItem": null
+      },
+      {
+        "Id": "f56f7327-d1d7-40ea-a335-a02a9d58368c",
+        "Kind": "Charge",
+        "OccurredUtc": "2026-11-28T05:23:45.9469408+00:00",
+        "UserId": "bf50df31-d847-4a80-96fb-41299d55d1de",
+        "Username": "history-customer",
+        "PersonalName": "Aventureiro do hist\u00F3rico",
+        "Amount": -10,
+        "ActorId": "bf50df31-d847-4a80-96fb-41299d55d1de",
+        "ActorUsername": "history-customer",
+        "Reason": "Established simulated fulfillment",
+        "OperationId": "96a98c72-4960-4fdd-8278-eb08f95a4df8",
+        "OriginalChargeId": null,
+        "Withdrawal": null,
+        "RelatedItem": {
+          "PurchaseId": "3e7ca9e8-6755-4f74-b609-ca233e2a73db",
+          "UnitId": "f98d420e-1a23-400e-9c0f-360debe188d3",
+          "UnitIndex": 2,
+          "Position": "S1",
+          "ProductName": "Po\u00E7\u00E3o \u2022 qualifica\u00E7\u00E3o de hist\u00F3rico",
+          "ExemplarName": null,
+          "OriginalUnitPrice": 10
+        }
+      },
+      {
+        "Id": "1db9155f-c3e7-4aed-b8a1-61f3e9dde38d",
+        "Kind": "Charge",
+        "OccurredUtc": "2026-11-28T05:23:40.9469408+00:00",
+        "UserId": "bf50df31-d847-4a80-96fb-41299d55d1de",
+        "Username": "history-customer",
+        "PersonalName": "Aventureiro do hist\u00F3rico",
+        "Amount": -10,
+        "ActorId": "bf50df31-d847-4a80-96fb-41299d55d1de",
+        "ActorUsername": "history-customer",
+        "Reason": "Established simulated fulfillment",
+        "OperationId": "96a98c72-4960-4fdd-8278-eb08f95a4df8",
+        "OriginalChargeId": null,
+        "Withdrawal": null,
+        "RelatedItem": {
+          "PurchaseId": "3e7ca9e8-6755-4f74-b609-ca233e2a73db",
+          "UnitId": "0e51c67a-876b-4b22-a228-89c77f7c87c2",
+          "UnitIndex": 1,
+          "Position": "S1",
+          "ProductName": "Po\u00E7\u00E3o \u2022 qualifica\u00E7\u00E3o de hist\u00F3rico",
+          "ExemplarName": null,
+          "OriginalUnitPrice": 10
+        }
+      },
+      {
+        "Id": "a9958873-1055-4679-9ca8-56324d0ab863",
+        "Kind": "InitialCredit",
+        "OccurredUtc": "2026-11-28T05:23:40.9469408+00:00",
+        "UserId": "d3c47a15-a4f4-40d0-acc2-7cbe77c4d268",
+        "Username": "history-initial",
+        "PersonalName": "Aventureiro do hist\u00F3rico",
+        "Amount": 37,
+        "ActorId": "53e0a171-6b43-4da1-a3d7-9be3cb20592f",
+        "ActorUsername": "neko-adm",
+        "Reason": "Initial credits at authorized account registration",
+        "OperationId": "9da2423b-cde8-42b8-a46c-cba42cec8ef8",
+        "OriginalChargeId": null,
+        "Withdrawal": null,
+        "RelatedItem": null
+      },
+      {
+        "Id": "aa1383eb-d6d1-4877-ae4a-0fc5dfa1b79c",
+        "Kind": "Welcome",
+        "OccurredUtc": "2026-11-28T05:23:40.9469408+00:00",
+        "UserId": "bf50df31-d847-4a80-96fb-41299d55d1de",
+        "Username": "history-customer",
+        "PersonalName": "Aventureiro do hist\u00F3rico",
+        "Amount": 1000,
+        "ActorId": "bf50df31-d847-4a80-96fb-41299d55d1de",
+        "ActorUsername": "history-customer",
+        "Reason": "Public registration welcome grant",
+        "OperationId": "dd10da6e-c733-4362-b530-a368e1a1d99a",
+        "OriginalChargeId": null,
+        "Withdrawal": null,
+        "RelatedItem": null
+      },
+      {
+        "Id": "3e7ca9e8-6755-4f74-b609-ca233e2a73db",
+        "Kind": "Withdrawal",
+        "OccurredUtc": "2026-11-28T05:23:40.9469408+00:00",
+        "UserId": "bf50df31-d847-4a80-96fb-41299d55d1de",
+        "Username": "history-customer",
+        "PersonalName": "Aventureiro do hist\u00F3rico",
+        "Amount": 0,
+        "ActorId": "bf50df31-d847-4a80-96fb-41299d55d1de",
+        "ActorUsername": "history-customer",
+        "Reason": "",
+        "OperationId": "96a98c72-4960-4fdd-8278-eb08f95a4df8",
+        "OriginalChargeId": null,
+        "Withdrawal": {
+          "PurchaseId": "3e7ca9e8-6755-4f74-b609-ca233e2a73db",
+          "Kind": 0,
+          "Position": "S1",
+          "ProductId": "9a1b84af-94dc-4248-bd24-e986ca094a81",
+          "ProductName": "Po\u00E7\u00E3o \u2022 qualifica\u00E7\u00E3o de hist\u00F3rico",
+          "ExemplarId": null,
+          "ExemplarName": null,
+          "Quantity": 2,
+          "State": 2,
+          "AuthorizedCredits": 20,
+          "ChargedCredits": 20,
+          "HeldCredits": 0,
+          "Units": [
+            {
+              "UnitId": "0e51c67a-876b-4b22-a228-89c77f7c87c2",
+              "Index": 1,
+              "State": 2,
+              "OriginalUnitPrice": 10,
+              "ChargedCredits": 10,
+              "HeldCredits": 0,
+              "ChargeId": "1db9155f-c3e7-4aed-b8a1-61f3e9dde38d"
+            },
+            {
+              "UnitId": "f98d420e-1a23-400e-9c0f-360debe188d3",
+              "Index": 2,
+              "State": 2,
+              "OriginalUnitPrice": 10,
+              "ChargedCredits": 10,
+              "HeldCredits": 0,
+              "ChargeId": "f56f7327-d1d7-40ea-a335-a02a9d58368c"
+            }
+          ]
+        },
+        "RelatedItem": null
+      }
+    ],
+    "TotalCount": 11,
+    "Offset": 0,
+    "PageSize": 100,
+    "Revision": "60dc9ef9ebc70d85370dff474ba40b926de888b3377ca8d17db699412d83d34c",
+    "ResetRequired": false,
+    "HasMore": false
+  },
+  "SqlLedger": [
+    {
+      "Id": "1db9155f-c3e7-4aed-b8a1-61f3e9dde38d",
+      "Kind": "Charge",
+      "Amount": -10,
+      "ActorUsername": "history-customer",
+      "Reason": "Established simulated fulfillment",
+      "OriginalChargeId": null,
+      "RelatedItem": {
+        "PurchaseId": "3e7ca9e8-6755-4f74-b609-ca233e2a73db",
+        "UnitId": "0e51c67a-876b-4b22-a228-89c77f7c87c2",
+        "UnitIndex": 1,
+        "Position": "S1",
+        "ProductName": "Po\u00E7\u00E3o \u2022 qualifica\u00E7\u00E3o de hist\u00F3rico",
+        "ExemplarName": null,
+        "OriginalUnitPrice": 10
+      }
+    },
+    {
+      "Id": "3c1478cc-d0f7-4025-b42d-76b625662783",
+      "Kind": "Charge",
+      "Amount": -80,
+      "ActorUsername": "history-customer",
+      "Reason": "Established simulated fulfillment",
+      "OriginalChargeId": null,
+      "RelatedItem": {
+        "PurchaseId": "104014cd-4cef-43fb-a55a-f69c569a98a3",
+        "UnitId": "492cf19b-0438-476b-99e0-bc44eed7cc81",
+        "UnitIndex": 1,
+        "Position": "A1",
+        "ProductName": "Goblin \u2022 qualifica\u00E7\u00E3o de hist\u00F3rico",
+        "ExemplarName": "Grik \u2022 hist\u00F3rico",
+        "OriginalUnitPrice": 80
+      }
+    },
+    {
+      "Id": "a9958873-1055-4679-9ca8-56324d0ab863",
+      "Kind": "InitialCredit",
+      "Amount": 37,
+      "ActorUsername": "neko-adm",
+      "Reason": "Initial credits at authorized account registration",
+      "OriginalChargeId": null,
+      "RelatedItem": null
+    },
+    {
+      "Id": "aa1383eb-d6d1-4877-ae4a-0fc5dfa1b79c",
+      "Kind": "Welcome",
+      "Amount": 1000,
+      "ActorUsername": "history-customer",
+      "Reason": "Public registration welcome grant",
+      "OriginalChargeId": null,
+      "RelatedItem": null
+    },
+    {
+      "Id": "ae9c778e-af15-4003-b6a8-0f0fdfa47eec",
+      "Kind": "Adjustment",
+      "Amount": 25,
+      "ActorUsername": "neko-adm",
+      "Reason": "Corre\u00E7\u00E3o sint\u00E9tica de hist\u00F3rico",
+      "OriginalChargeId": null,
+      "RelatedItem": null
+    },
+    {
+      "Id": "b9fc02d5-93fe-48e2-994e-0b2ea2e2135f",
+      "Kind": "Refund",
+      "Amount": 4,
+      "ActorUsername": "neko-adm",
+      "Reason": "Estorno parcial de qualifica\u00E7\u00E3o",
+      "OriginalChargeId": "1db9155f-c3e7-4aed-b8a1-61f3e9dde38d",
+      "RelatedItem": {
+        "PurchaseId": "3e7ca9e8-6755-4f74-b609-ca233e2a73db",
+        "UnitId": "0e51c67a-876b-4b22-a228-89c77f7c87c2",
+        "UnitIndex": 1,
+        "Position": "S1",
+        "ProductName": "Po\u00E7\u00E3o \u2022 qualifica\u00E7\u00E3o de hist\u00F3rico",
+        "ExemplarName": null,
+        "OriginalUnitPrice": 10
+      }
+    },
+    {
+      "Id": "f56f7327-d1d7-40ea-a335-a02a9d58368c",
+      "Kind": "Charge",
+      "Amount": -10,
+      "ActorUsername": "history-customer",
+      "Reason": "Established simulated fulfillment",
+      "OriginalChargeId": null,
+      "RelatedItem": {
+        "PurchaseId": "3e7ca9e8-6755-4f74-b609-ca233e2a73db",
+        "UnitId": "f98d420e-1a23-400e-9c0f-360debe188d3",
+        "UnitIndex": 2,
+        "Position": "S1",
+        "ProductName": "Po\u00E7\u00E3o \u2022 qualifica\u00E7\u00E3o de hist\u00F3rico",
+        "ExemplarName": null,
+        "OriginalUnitPrice": 10
+      }
+    }
+  ],
+  "SqlReceipts": 76,
+  "Assemblies": [
+    {
+      "Location": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\tests\\DungeonMarketplace.Core.Data.Tests\\bin\\Release\\net9.0-windows\\win-x64\\DungeonMarketplace.Core.Data.Tests.dll",
+      "Sha256": "6F59F0157A1C1FD1008202ABBA56CAAC31A639D5C8AFA7AE5928876F0524D022",
+      "Mvid": "61455d21-83f2-4965-b1ea-9127eb980d5e"
+    },
+    {
+      "Location": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\tests\\DungeonMarketplace.Core.Data.Tests\\bin\\Release\\net9.0-windows\\win-x64\\DungeonMarketplace.Core.dll",
+      "Sha256": "D14F1F5149C48EAF60B39F44BB9C9E2B3A6FE6E4BA5927CFD5A0D194E7616F8E",
+      "Mvid": "a694048c-294e-4ad4-aeb1-2da711e11ac3"
+    },
+    {
+      "Location": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\tests\\DungeonMarketplace.Core.Data.Tests\\bin\\Release\\net9.0-windows\\win-x64\\DungeonMarketplace.Persistence.dll",
+      "Sha256": "CD9013655304D9A9DC2E0FAE0ECA337EB759B4CCF62D2CF0A93535693E27F22D",
+      "Mvid": "2801da0e-893a-4df7-8147-0f8505554960"
+    }
+  ],
+  "CatalogCalls": 0,
+  "BoardHandoffs": 0
+}

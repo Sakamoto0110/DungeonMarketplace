@@ -1,0 +1,32 @@
+{
+  "Utc": "2026-11-28T01:09:07.6544061-03:00",
+  "TopIdentities": [
+    {
+      "Path": "REPORT.md",
+      "Expected": "F2E8782855282B96B6BD711F11FDA23D90717B101CB2B82C0ACFD92B0806A2A2",
+      "Actual": "F2E8782855282B96B6BD711F11FDA23D90717B101CB2B82C0ACFD92B0806A2A2",
+      "Match": true
+    },
+    {
+      "Path": "evidence-manifest.json",
+      "Expected": "D5BE88CF447610EC7E4486C75AD5A83528FD437A507E224B12D0DACA80E697E8",
+      "Actual": "D5BE88CF447610EC7E4486C75AD5A83528FD437A507E224B12D0DACA80E697E8",
+      "Match": true
+    },
+    {
+      "Path": "packet-seal.json",
+      "Expected": "5F4B0F82C24699FC9F8A787CA8A1C6F02D9E1D911F225CBB4F9DF964E41C0301",
+      "Actual": "5F4B0F82C24699FC9F8A787CA8A1C6F02D9E1D911F225CBB4F9DF964E41C0301",
+      "Match": true
+    }
+  ],
+  "Bindings": [
+    {
+      "Path": null,
+      "Match": false
+    }
+  ],
+  "EvidenceEntries": null,
+  "Passed": false,
+  "ValidationStatus": "Invalid initial utility schema assumption (BoundFiles/EvidenceEntries); actual final14 seal uses Bindings/EvidenceFiles. Superseded by corrected verification."
+}

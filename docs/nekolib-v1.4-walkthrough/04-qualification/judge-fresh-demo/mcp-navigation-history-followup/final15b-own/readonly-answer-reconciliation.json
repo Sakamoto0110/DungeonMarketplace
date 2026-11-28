@@ -1,0 +1,216 @@
+{
+  "Utc": "2026-11-28T07:03:12.9971860Z",
+  "Passed": true,
+  "Checks": [
+    {
+      "Name": "Exact feed identities equal independently selected ledger plus purchases",
+      "Passed": true,
+      "Detail": [
+        "ae9c778e-af15-4003-b6a8-0f0fdfa47eec",
+        "b9fc02d5-93fe-48e2-994e-0b2ea2e2135f",
+        "3c1478cc-d0f7-4025-b42d-76b625662783",
+        "104014cd-4cef-43fb-a55a-f69c569a98a3",
+        "6bddf200-5c0c-45e8-a97d-eb8d1d468a5b",
+        "c50b2f9c-f18d-4f19-b24a-c8976cf10bb8",
+        "f56f7327-d1d7-40ea-a335-a02a9d58368c",
+        "1db9155f-c3e7-4aed-b8a1-61f3e9dde38d",
+        "a9958873-1055-4679-9ca8-56324d0ab863",
+        "aa1383eb-d6d1-4877-ae4a-0fc5dfa1b79c",
+        "3e7ca9e8-6755-4f74-b609-ca233e2a73db"
+      ]
+    },
+    {
+      "Name": "Seven ledger rows, four zero-amount summaries, signed sum966",
+      "Passed": true,
+      "Detail": null
+    },
+    {
+      "Name": "SQL/local ledger detail ae9c778e-af15-4003-b6a8-0f0fdfa47eec",
+      "Passed": true,
+      "Detail": "Adjustment"
+    },
+    {
+      "Name": "SQL/local ledger detail b9fc02d5-93fe-48e2-994e-0b2ea2e2135f",
+      "Passed": true,
+      "Detail": "Refund"
+    },
+    {
+      "Name": "Exact credit item link b9fc02d5-93fe-48e2-994e-0b2ea2e2135f",
+      "Passed": true,
+      "Detail": {
+        "PurchaseId": "3e7ca9e8-6755-4f74-b609-ca233e2a73db",
+        "UnitId": "0e51c67a-876b-4b22-a228-89c77f7c87c2",
+        "UnitIndex": 1,
+        "Position": "S1",
+        "ProductName": "Poção • qualificação de histórico",
+        "ExemplarName": null,
+        "OriginalUnitPrice": 10
+      }
+    },
+    {
+      "Name": "SQL/local ledger detail 3c1478cc-d0f7-4025-b42d-76b625662783",
+      "Passed": true,
+      "Detail": "Charge"
+    },
+    {
+      "Name": "Exact credit item link 3c1478cc-d0f7-4025-b42d-76b625662783",
+      "Passed": true,
+      "Detail": {
+        "PurchaseId": "104014cd-4cef-43fb-a55a-f69c569a98a3",
+        "UnitId": "492cf19b-0438-476b-99e0-bc44eed7cc81",
+        "UnitIndex": 1,
+        "Position": "A1",
+        "ProductName": "Goblin • qualificação de histórico",
+        "ExemplarName": "Grik • histórico",
+        "OriginalUnitPrice": 80
+      }
+    },
+    {
+      "Name": "SQL/local ledger detail f56f7327-d1d7-40ea-a335-a02a9d58368c",
+      "Passed": true,
+      "Detail": "Charge"
+    },
+    {
+      "Name": "Exact credit item link f56f7327-d1d7-40ea-a335-a02a9d58368c",
+      "Passed": true,
+      "Detail": {
+        "PurchaseId": "3e7ca9e8-6755-4f74-b609-ca233e2a73db",
+        "UnitId": "f98d420e-1a23-400e-9c0f-360debe188d3",
+        "UnitIndex": 2,
+        "Position": "S1",
+        "ProductName": "Poção • qualificação de histórico",
+        "ExemplarName": null,
+        "OriginalUnitPrice": 10
+      }
+    },
+    {
+      "Name": "SQL/local ledger detail 1db9155f-c3e7-4aed-b8a1-61f3e9dde38d",
+      "Passed": true,
+      "Detail": "Charge"
+    },
+    {
+      "Name": "Exact credit item link 1db9155f-c3e7-4aed-b8a1-61f3e9dde38d",
+      "Passed": true,
+      "Detail": {
+        "PurchaseId": "3e7ca9e8-6755-4f74-b609-ca233e2a73db",
+        "UnitId": "0e51c67a-876b-4b22-a228-89c77f7c87c2",
+        "UnitIndex": 1,
+        "Position": "S1",
+        "ProductName": "Poção • qualificação de histórico",
+        "ExemplarName": null,
+        "OriginalUnitPrice": 10
+      }
+    },
+    {
+      "Name": "SQL/local ledger detail a9958873-1055-4679-9ca8-56324d0ab863",
+      "Passed": true,
+      "Detail": "InitialCredit"
+    },
+    {
+      "Name": "SQL/local ledger detail aa1383eb-d6d1-4877-ae4a-0fc5dfa1b79c",
+      "Passed": true,
+      "Detail": "Welcome"
+    },
+    {
+      "Name": "Exact withdrawal summary 104014cd-4cef-43fb-a55a-f69c569a98a3",
+      "Passed": true,
+      "Detail": "A1"
+    },
+    {
+      "Name": "Exact one-based unit identity/state/price/charge/hold 492cf19b-0438-476b-99e0-bc44eed7cc81",
+      "Passed": true,
+      "Detail": 1
+    },
+    {
+      "Name": "Exact withdrawal summary 6bddf200-5c0c-45e8-a97d-eb8d1d468a5b",
+      "Passed": true,
+      "Detail": "S2"
+    },
+    {
+      "Name": "Exact one-based unit identity/state/price/charge/hold 1acdaccd-120c-4918-9b93-8e03c7e66987",
+      "Passed": true,
+      "Detail": 1
+    },
+    {
+      "Name": "Exact withdrawal summary c50b2f9c-f18d-4f19-b24a-c8976cf10bb8",
+      "Passed": true,
+      "Detail": "S3"
+    },
+    {
+      "Name": "Exact one-based unit identity/state/price/charge/hold ef4fc909-8678-46af-9562-ea5573352b7f",
+      "Passed": true,
+      "Detail": 1
+    },
+    {
+      "Name": "Exact one-based unit identity/state/price/charge/hold fbfdb09c-2aac-454d-bf67-c26482411201",
+      "Passed": true,
+      "Detail": 2
+    },
+    {
+      "Name": "Exact withdrawal summary 3e7ca9e8-6755-4f74-b609-ca233e2a73db",
+      "Passed": true,
+      "Detail": "S1"
+    },
+    {
+      "Name": "Exact one-based unit identity/state/price/charge/hold 0e51c67a-876b-4b22-a228-89c77f7c87c2",
+      "Passed": true,
+      "Detail": 1
+    },
+    {
+      "Name": "Exact one-based unit identity/state/price/charge/hold f98d420e-1a23-400e-9c0f-360debe188d3",
+      "Passed": true,
+      "Detail": 2
+    },
+    {
+      "Name": "Exact six permitted account identities",
+      "Passed": true,
+      "Detail": 6
+    },
+    {
+      "Name": "Account role and wallet bf50df31-d847-4a80-96fb-41299d55d1de",
+      "Passed": true,
+      "Detail": "history-customer"
+    },
+    {
+      "Name": "Account role and wallet d3c47a15-a4f4-40d0-acc2-7cbe77c4d268",
+      "Passed": true,
+      "Detail": "history-initial"
+    },
+    {
+      "Name": "Account role and wallet c7beecaf-1a3d-4dc9-b62b-ab49e57ccc70",
+      "Passed": true,
+      "Detail": "history-zero-super"
+    },
+    {
+      "Name": "Account role and wallet 53e0a171-6b43-4da1-a3d7-9be3cb20592f",
+      "Passed": true,
+      "Detail": "neko-adm"
+    },
+    {
+      "Name": "Account role and wallet f0a6b47b-5a3a-41cd-9592-6f36716f0b7e",
+      "Passed": true,
+      "Detail": "neko-op"
+    },
+    {
+      "Name": "Account role and wallet f11c5ad9-2dc5-46a8-85ac-35aaa2664bf4",
+      "Passed": true,
+      "Detail": "neko-su"
+    },
+    {
+      "Name": "Exact half-open one-tick boundary identities",
+      "Passed": true,
+      "Detail": [
+        "aa1383eb-d6d1-4877-ae4a-0fc5dfa1b79c",
+        "a9958873-1055-4679-9ca8-56324d0ab863",
+        "1db9155f-c3e7-4aed-b8a1-61f3e9dde38d",
+        "3e7ca9e8-6755-4f74-b609-ca233e2a73db"
+      ]
+    },
+    {
+      "Name": "Deterministic timestamp descending, kind/id tie ordering",
+      "Passed": true,
+      "Detail": null
+    }
+  ],
+  "Scope": "Pure saved-evidence comparison after MCP closure; no provider/process execution. Own actual18-tool readonly MCP answers against own actual ACE/SQL selected exports. E10 exposed initial-operation relation partial; unexposed audit/idempotency/receipt-read capability remains PENDING, not a tool expansion. The rejected original15 display evidence remains preserved; corrected15b formatting and native images are verified in separate records."
+}

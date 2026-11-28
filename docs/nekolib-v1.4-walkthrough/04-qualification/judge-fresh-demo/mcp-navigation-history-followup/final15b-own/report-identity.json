@@ -1,0 +1,43 @@
+{
+  "Utc": "2026-11-28T07:12:53.7674565Z",
+  "Disposition": "ACCEPTED_SCOPED_MCP_NAVIGATION_MAINTENANCE_HISTORY_15B",
+  "Report": "independent-review.md",
+  "ReportSha256": "2BAD4302FC099B332E214FF13E390B7D5CA55AD65C1DFBEE92C461C509401777",
+  "DesktopSha256": "C2AB022C72671F72A67596C99F091B843C792A82B8AB9AC4B1A58F4B76BBA2EC",
+  "SourceEntries": 215,
+  "ArchiveEntries": 215,
+  "ApplicationFiles": 76,
+  "ReusedToolsFiles": 66,
+  "OwnerEvidenceEntries": 23,
+  "OwnerPacketBindings": 14,
+  "McpTools": 18,
+  "ActualMcpCalls": 137,
+  "PassedExpectedCalls": 132,
+  "FailedStaleArrangementCalls": 5,
+  "PreAdmissionClientScriptShapeFailure": 1,
+  "CorrectedDisplayChecks": 16,
+  "ReadonlyDataChecks": 32,
+  "ClosureChecks": 91,
+  "NativeAcceptedStateFrames": 9,
+  "NativeObservedIdleFrames": 1,
+  "HistoryEventsBefore": 88,
+  "HistoryEventsAfter": 92,
+  "HistoryExactReceiptsAfter": 92,
+  "RetainedAccounts": 213,
+  "RetainedEvents": 342,
+  "ProtectedFilesUnchanged": 6,
+  "AppSessionsNormallyClosed": 2,
+  "RuntimeAbsent": true,
+  "SourceEditsByJudge": false,
+  "FinancialStockActuationCommandsByJudge": 0,
+  "PendingNonGates": [
+    "Exact15b registration-modal image: unsupported typed MCP action; unchanged code/prior14 native evidence reviewed.",
+    "E10 unexposed audit/idempotency/receipt-count tool fields; partial evaluation only.",
+    "Physical touch/real hardware/native wheel and large-volume History performance unqualified."
+  ],
+  "Deferred": [
+    "Catalog redesign",
+    "Old-install migration maintenance",
+    "Broad historical campaigns"
+  ]
+}

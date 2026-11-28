@@ -1,0 +1,74 @@
+{
+  "Passed": true,
+  "Scenario": "functional-operator-system-setup",
+  "Pid": 29968,
+  "ElapsedMs": 1609,
+  "Steps": [
+    {
+      "Id": "system-setup-normal-providers",
+      "Passed": true,
+      "Utc": "2026-11-28T02:06:47.2172675+00:00",
+      "Evidence": {
+        "DevelopmentToolsEnabled": false,
+        "SerialOpened": false,
+        "Scope": "Explicit new fixture setup; normal real ACE/SQL/public HTTP; zero hardware."
+      }
+    },
+    {
+      "Id": "system-setup-customer-welcome-once",
+      "Passed": true,
+      "Utc": "2026-11-28T02:06:47.3753489+00:00",
+      "Evidence": {
+        "LastAuthenticationResult": 0,
+        "Wallet": {
+          "UserId": "21eb6bb4-479a-4f45-8316-59629bbd4ea7",
+          "PostedCredits": 1000,
+          "HeldCredits": 0,
+          "AvailableCredits": 1000
+        }
+      }
+    },
+    {
+      "Id": "login-neko-adm-2",
+      "Passed": true,
+      "Utc": "2026-11-28T02:06:47.4783097+00:00",
+      "Evidence": {
+        "LastAuthenticationResult": 0,
+        "User": {
+          "UserId": "066cd669-2603-4330-a5c9-cdaa7d3b5dc8",
+          "Username": "neko-adm",
+          "Role": 2
+        }
+      }
+    },
+    {
+      "Id": "system-setup-product-no-units",
+      "Passed": true,
+      "Utc": "2026-11-28T02:06:48.3459097+00:00",
+      "Evidence": {
+        "ProductId": "4b8505b9-7f5a-4c4f-a189-cf181e539d0e",
+        "Source": {
+          "Provider": "dnd5eapi",
+          "Ruleset": "2014",
+          "Collection": "equipment",
+          "Index": "rope-silk-50-feet"
+        },
+        "Price": 23,
+        "Scope": "Fixture-only import/approval/price; no allocation, replenishment, purchase or diagnostic command."
+      }
+    },
+    {
+      "Id": "real-sql-convergence",
+      "Passed": true,
+      "Utc": "2026-11-28T02:06:48.8234021+00:00",
+      "Evidence": {
+        "PendingCount": 0,
+        "ConflictCount": 0,
+        "OldestPendingUtc": null,
+        "LastSuccessUtc": "2026-11-28T02:06:48.7921498+00:00",
+        "Running": false
+      }
+    }
+  ],
+  "Mode": "In-process normal WPF actions with explicit synthetic confirmation; not native UI input"
+}

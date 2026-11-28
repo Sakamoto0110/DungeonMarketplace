@@ -1,0 +1,52 @@
+<Window x:Class="DungeonMarketplace.Desktop.MainWindow"
+ xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+ xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+ Title="NEKO MARKETPLACE — Demonstração" Width="1100" Height="900" MinWidth="820" MinHeight="700"
+ UseLayoutRounding="True" TextOptions.TextFormattingMode="Display" WindowStartupLocation="Manual" Left="2700" Top="-200" Background="#1C1004" Foreground="{StaticResource TextBrush}">
+ <Window.Resources>
+  <Style x:Key="TerminalButton" TargetType="Button" BasedOn="{StaticResource {x:Type Button}}">
+   <Setter Property="FontSize" Value="15"/><Setter Property="MinHeight" Value="44"/><Setter Property="Padding" Value="16,9"/>
+  </Style>
+  <Style x:Key="BottomButton" TargetType="Button" BasedOn="{StaticResource TerminalButton}">
+   <Setter Property="Background" Value="Transparent"/><Setter Property="BorderThickness" Value="0"/><Setter Property="MinHeight" Value="54"/><Setter Property="FontSize" Value="15"/>
+  </Style>
+ </Window.Resources>
+ <Grid Background="#1C1004">
+  <Grid x:Name="ShellRoot" MaxWidth="1240" HorizontalAlignment="Stretch" Background="#1C1004">
+   <Grid.RowDefinitions><RowDefinition Height="Auto"/><RowDefinition Height="Auto"/><RowDefinition Height="*"/><RowDefinition Height="Auto"/><RowDefinition Height="Auto"/></Grid.RowDefinitions>
+   <Grid x:Name="HeaderChrome" Background="#170D03" Height="112">
+    <Border BorderBrush="#6E4A1E" BorderThickness="0,0,0,0.6"/>
+    <Border Width="32" Height="32" BorderBrush="#A9782D" BorderThickness="1" CornerRadius="4" HorizontalAlignment="Left" VerticalAlignment="Top" Margin="30,25,0,0" RenderTransformOrigin="0.5,0.5">
+     <Border.RenderTransform><RotateTransform Angle="45"/></Border.RenderTransform>
+     <TextBlock Text="N" FontFamily="Georgia" FontSize="24" HorizontalAlignment="Center" VerticalAlignment="Center" Foreground="#E8AD43" RenderTransformOrigin="0.5,0.5"><TextBlock.RenderTransform><RotateTransform Angle="-45"/></TextBlock.RenderTransform></TextBlock>
+    </Border>
+    <StackPanel Margin="80,23,0,0" HorizontalAlignment="Left" VerticalAlignment="Top"><TextBlock Text="NEKO" FontSize="21" FontWeight="SemiBold" Foreground="#F6E4C3"/><TextBlock Text="MARKETPLACE" FontSize="11" Margin="0,3,0,0" Foreground="#B9A27D"/></StackPanel>
+    <Button x:Name="AccountButton" Style="{StaticResource TerminalButton}" Content="♙ Entrar" Click="Account_Click" HorizontalAlignment="Right" VerticalAlignment="Top" Margin="0,20,28,0" MinWidth="100"/>
+    <TextBlock Text="POSTO DA GUILDA · TERMINAL 01" FontSize="11" Foreground="#E9AC41" VerticalAlignment="Bottom" HorizontalAlignment="Left" Margin="28,0,0,16"/>
+    <Border BorderBrush="#AB7A2B" BorderThickness="1" CornerRadius="2" HorizontalAlignment="Right" VerticalAlignment="Bottom" Margin="0,0,28,13" Padding="7,3"><TextBlock Text="DEMONSTRAÇÃO" Foreground="#F7D88F" FontSize="10"/></Border>
+   </Grid>
+   <Grid x:Name="ModeChrome" Grid.Row="1" Margin="28,16,28,8" Height="70">
+    <Grid.ColumnDefinitions><ColumnDefinition/><ColumnDefinition/></Grid.ColumnDefinitions>
+    <Button x:Name="SpringModeButton" Style="{StaticResource TerminalButton}" Click="Spring_Click" HorizontalContentAlignment="Left" Margin="0,0,10,0" Padding="18,10">
+     <StackPanel Orientation="Horizontal"><TextBlock Text="♧" FontSize="21" VerticalAlignment="Center" Margin="0,0,16,0"/><StackPanel><TextBlock Text="Spring" FontSize="16" FontWeight="SemiBold"/><TextBlock Text="Suprimentos" FontSize="12" Foreground="#E8BB68" Margin="0,5,0,0"/></StackPanel></StackPanel>
+    </Button>
+    <Button x:Name="LockerModeButton" Grid.Column="1" Style="{StaticResource TerminalButton}" Click="Locker_Click" HorizontalContentAlignment="Left" Margin="0" Padding="18,10">
+     <StackPanel Orientation="Horizontal"><TextBlock Text="▦" FontSize="22" Foreground="#E9AC41" VerticalAlignment="Center" Margin="0,0,16,0"/><StackPanel><TextBlock Text="Locker" FontSize="16" FontWeight="SemiBold"/><TextBlock Text="Exemplares" FontSize="12" Foreground="#E8BB68" Margin="0,5,0,0"/></StackPanel></StackPanel>
+    </Button>
+   </Grid>
+   <Grid x:Name="PageHost" Grid.Row="2"/>
+   <Border x:Name="FeedbackNotice" Grid.Row="2" Panel.ZIndex="10" VerticalAlignment="Bottom" Margin="28,12" Padding="18,12" Background="#49300F" BorderBrush="#D29A3C" BorderThickness="1" CornerRadius="6" Visibility="Collapsed"><TextBlock x:Name="FeedbackText" FontSize="15" Foreground="#FFF1D1" TextWrapping="Wrap" AutomationProperties.LiveSetting="Polite"/></Border>
+   <Grid x:Name="NavigationChrome" Grid.Row="3" Background="#301D0D" Height="62">
+    <Border BorderBrush="#815420" BorderThickness="0,0.6,0,0.6"/>
+    <UniformGrid x:Name="BottomNavigationItems" Columns="3"><Button x:Name="BackButton" Style="{StaticResource BottomButton}" Content="←  Voltar" Click="Back_Click"/><Button Style="{StaticResource BottomButton}" Content="⌂  Início" Click="Home_Click"/><Button Style="{StaticResource BottomButton}" Content="♙  Minha conta" Click="Wallet_Click"/></UniformGrid>
+   </Grid>
+   <Grid x:Name="FooterChrome" Grid.Row="4" Background="#301D0D" Margin="0" Height="48">
+    <TextBlock Text="AMBIENTE DE DEMONSTRAÇÃO" FontSize="10" Foreground="#D8AD66" VerticalAlignment="Center" HorizontalAlignment="Left" Margin="28,0,0,0"/>
+    <Button Style="{StaticResource TerminalButton}" Content="↓" Click="Idle_Click" FontSize="19" Padding="4,0" Width="40" Height="40" MinHeight="40" BorderBrush="#65543D" Background="#17120E" HorizontalAlignment="Center" VerticalAlignment="Center"/>
+    <StackPanel Orientation="Horizontal" HorizontalAlignment="Right" Margin="0,0,22,0"><Button x:Name="SignOutButton" Style="{StaticResource BottomButton}" Content="Sair da conta" Click="SignOut_Click" FontSize="12" MinHeight="44" Visibility="Collapsed"/><Button x:Name="StaffButton" Style="{StaticResource BottomButton}" Content="⌁ Sistema" Click="Staff_Click" FontSize="12" MinHeight="44"/></StackPanel>
+    <TextBlock x:Name="StatusLine" Visibility="Collapsed"/><TextBlock x:Name="ConnectionLine" Visibility="Collapsed"/>
+   </Grid>
+   <Border x:Name="ModalChromeScrim" Grid.RowSpan="5" Background="#B0000000" Visibility="Collapsed" Panel.ZIndex="20"/>
+  </Grid>
+ </Grid>
+</Window>

@@ -1,0 +1,352 @@
+{
+  "Scope": "Root read-only review of owner history-ui01 MCP transcript; not independent execution or final artifact acceptance",
+  "Transcript": "qualification/desktop/mcp-navigation-history-20261128-01/history-ui01/mcp-transcript.json",
+  "Sha256": "4475DDCD3FE156FB69C2BF61BE29CA37379C905441D901ECCB44276F30BBA5E4",
+  "Passed": true,
+  "Complete": true,
+  "ToolCount": 17,
+  "CallCount": 33,
+  "Calls": [
+    {
+      "Id": "actual-binding",
+      "Tool": "market_snapshot",
+      "Passed": true,
+      "Checks": {
+        "ExpectedProtocolOutcome": true,
+        "ExpectedOutcome": true,
+        "data.TerminalId": true,
+        "data.Authenticated": true
+      }
+    },
+    {
+      "Id": "anonymous-correct-contract",
+      "Tool": "market_history",
+      "Passed": true,
+      "Checks": {
+        "ExpectedProtocolOutcome": true,
+        "ExpectedOutcome": true,
+        "ExpectedCode": true
+      }
+    },
+    {
+      "Id": "unknown-tool-protocol-rejection",
+      "Tool": "market_missing_tool",
+      "Passed": true,
+      "Checks": null
+    },
+    {
+      "Id": "missing-required-argument-protocol-rejection",
+      "Tool": "market_navigate",
+      "Passed": true,
+      "Checks": {
+        "ExpectedProtocolOutcome": true
+      }
+    },
+    {
+      "Id": "home",
+      "Tool": "market_navigate",
+      "Passed": true,
+      "Checks": {
+        "ExpectedProtocolOutcome": true,
+        "ExpectedOutcome": true
+      }
+    },
+    {
+      "Id": "admin-login",
+      "Tool": "market_login",
+      "Passed": true,
+      "Checks": {
+        "ExpectedProtocolOutcome": true,
+        "ExpectedOutcome": true,
+        "data.Role": true
+      }
+    },
+    {
+      "Id": "supervision",
+      "Tool": "market_navigate",
+      "Passed": true,
+      "Checks": {
+        "ExpectedProtocolOutcome": true,
+        "ExpectedOutcome": true
+      }
+    },
+    {
+      "Id": "history-real-page",
+      "Tool": "market_navigate",
+      "Passed": true,
+      "Checks": {
+        "ExpectedProtocolOutcome": true,
+        "ExpectedOutcome": true,
+        "data.Page": true,
+        "data.History.Total": true
+      }
+    },
+    {
+      "Id": "actual-history-headings",
+      "Tool": "market_controls",
+      "Passed": true,
+      "Checks": {
+        "ExpectedProtocolOutcome": true,
+        "ExpectedOutcome": true,
+        "data.Headings.0": true
+      }
+    },
+    {
+      "Id": "continuous-load-more",
+      "Tool": "market_invoke",
+      "Passed": true,
+      "Checks": {
+        "ExpectedProtocolOutcome": true,
+        "ExpectedOutcome": true,
+        "data.History.Loaded": true,
+        "data.History.Total": true
+      }
+    },
+    {
+      "Id": "bounded-completion",
+      "Tool": "market_wait",
+      "Passed": true,
+      "Checks": {
+        "ExpectedProtocolOutcome": true,
+        "ExpectedOutcome": true,
+        "data.History.Loaded": true
+      }
+    },
+    {
+      "Id": "scroll-history-list",
+      "Tool": "market_scroll",
+      "Passed": true,
+      "Checks": {
+        "ExpectedProtocolOutcome": true,
+        "ExpectedOutcome": true
+      }
+    },
+    {
+      "Id": "all-persisted-history",
+      "Tool": "market_history",
+      "Passed": true,
+      "Checks": {
+        "ExpectedProtocolOutcome": true,
+        "ExpectedOutcome": true,
+        "data.Page.TotalCount": true
+      }
+    },
+    {
+      "Id": "unknown-original-reserve",
+      "Tool": "market_history",
+      "Passed": true,
+      "Checks": {
+        "ExpectedProtocolOutcome": true,
+        "ExpectedOutcome": true,
+        "data.Page.Entries.0.Withdrawal.ChargedCredits": true,
+        "data.Page.TotalCount": true,
+        "data.Page.Entries.0.Withdrawal.HeldCredits": true,
+        "data.Page.Entries.0.Withdrawal.Units.0.OriginalUnitPrice": true,
+        "data.Page.Entries.0.Amount": true
+      }
+    },
+    {
+      "Id": "no-effect-no-debit",
+      "Tool": "market_history",
+      "Passed": true,
+      "Checks": {
+        "ExpectedProtocolOutcome": true,
+        "ExpectedOutcome": true,
+        "data.Page.Entries.0.Withdrawal.ChargedCredits": true,
+        "data.Page.TotalCount": true,
+        "data.Page.Entries.0.Withdrawal.HeldCredits": true,
+        "data.Page.Entries.0.Amount": true
+      }
+    },
+    {
+      "Id": "refund-human-link",
+      "Tool": "market_history",
+      "Passed": true,
+      "Checks": {
+        "ExpectedProtocolOutcome": true,
+        "ExpectedOutcome": true,
+        "data.Page.Entries.0.RelatedItem.OriginalUnitPrice": true,
+        "data.Page.TotalCount": true,
+        "data.Page.Entries.0.RelatedItem.Position": true,
+        "data.Page.Entries.0.Amount": true,
+        "data.Page.Entries.0.ActorUsername": true
+      }
+    },
+    {
+      "Id": "locker-charge-human-link",
+      "Tool": "market_history",
+      "Passed": true,
+      "Checks": {
+        "ExpectedProtocolOutcome": true,
+        "ExpectedOutcome": true,
+        "data.Page.Entries.0.RelatedItem.ExemplarName": true,
+        "data.Page.TotalCount": true,
+        "data.Page.Entries.0.RelatedItem.Position": true,
+        "data.Page.Entries.0.Amount": true
+      }
+    },
+    {
+      "Id": "visible-kind-radio",
+      "Tool": "market_set_field",
+      "Passed": true,
+      "Checks": {
+        "ExpectedProtocolOutcome": true,
+        "ExpectedOutcome": true,
+        "data.History.SelectedKind": true,
+        "data.History.Kind": true
+      }
+    },
+    {
+      "Id": "visible-filter-apply",
+      "Tool": "market_invoke",
+      "Passed": true,
+      "Checks": {
+        "ExpectedProtocolOutcome": true,
+        "ExpectedOutcome": true,
+        "data.History.Loaded": true,
+        "data.History.Total": true
+      }
+    },
+    {
+      "Id": "invalid-date-field",
+      "Tool": "market_set_field",
+      "Passed": true,
+      "Checks": {
+        "ExpectedProtocolOutcome": true,
+        "ExpectedOutcome": true
+      }
+    },
+    {
+      "Id": "invalid-filter-pauses",
+      "Tool": "market_invoke",
+      "Passed": true,
+      "Checks": {
+        "ExpectedProtocolOutcome": true,
+        "ExpectedOutcome": true,
+        "data.History.Paused": true,
+        "data.History.Loaded": true
+      }
+    },
+    {
+      "Id": "restore-date",
+      "Tool": "market_set_field",
+      "Passed": true,
+      "Checks": {
+        "ExpectedProtocolOutcome": true,
+        "ExpectedOutcome": true
+      }
+    },
+    {
+      "Id": "all-kind-visible-radio",
+      "Tool": "market_set_field",
+      "Passed": true,
+      "Checks": {
+        "ExpectedProtocolOutcome": true,
+        "ExpectedOutcome": true,
+        "data.History.SelectedKind": true
+      }
+    },
+    {
+      "Id": "valid-filter-restores",
+      "Tool": "market_invoke",
+      "Passed": true,
+      "Checks": {
+        "ExpectedProtocolOutcome": true,
+        "ExpectedOutcome": true,
+        "data.History.Total": true
+      }
+    },
+    {
+      "Id": "expire-real-own-session",
+      "Tool": "market_invoke",
+      "Passed": true,
+      "Checks": {
+        "ExpectedProtocolOutcome": true,
+        "ExpectedOutcome": true
+      }
+    },
+    {
+      "Id": "expired-service-denial",
+      "Tool": "market_history",
+      "Passed": true,
+      "Checks": {
+        "ExpectedProtocolOutcome": true,
+        "ExpectedOutcome": true,
+        "ExpectedCode": true
+      }
+    },
+    {
+      "Id": "expired-ui-clears-private-rows",
+      "Tool": "market_invoke",
+      "Passed": true,
+      "Checks": {
+        "ExpectedProtocolOutcome": true,
+        "ExpectedOutcome": true,
+        "data.History.Loaded": true,
+        "data.History.Paused": true
+      }
+    },
+    {
+      "Id": "logout",
+      "Tool": "market_logout",
+      "Passed": true,
+      "Checks": {
+        "ExpectedProtocolOutcome": true,
+        "ExpectedOutcome": true,
+        "data.Authenticated": true
+      }
+    },
+    {
+      "Id": "retired-history-correlation-redacted",
+      "Tool": "market_navigate",
+      "Passed": true,
+      "Checks": {
+        "ExpectedProtocolOutcome": true,
+        "ExpectedOutcome": true,
+        "ExpectedCode": true,
+        "data.PayloadRedacted": true
+      }
+    },
+    {
+      "Id": "retired-login-does-not-signin",
+      "Tool": "market_login",
+      "Passed": true,
+      "Checks": {
+        "ExpectedProtocolOutcome": true,
+        "ExpectedOutcome": true,
+        "ExpectedCode": true,
+        "data.PayloadRedacted": true
+      }
+    },
+    {
+      "Id": "no-reauthorization-on-replay",
+      "Tool": "market_snapshot",
+      "Passed": true,
+      "Checks": {
+        "ExpectedProtocolOutcome": true,
+        "ExpectedOutcome": true,
+        "data.Page": true,
+        "data.Authenticated": true
+      }
+    },
+    {
+      "Id": "correlation-conflict",
+      "Tool": "market_navigate",
+      "Passed": true,
+      "Checks": {
+        "ExpectedProtocolOutcome": true,
+        "ExpectedOutcome": true,
+        "ExpectedCode": true
+      }
+    },
+    {
+      "Id": "close",
+      "Tool": "market_close",
+      "Passed": true,
+      "Checks": {
+        "ExpectedProtocolOutcome": true,
+        "ExpectedOutcome": true
+      }
+    }
+  ]
+}

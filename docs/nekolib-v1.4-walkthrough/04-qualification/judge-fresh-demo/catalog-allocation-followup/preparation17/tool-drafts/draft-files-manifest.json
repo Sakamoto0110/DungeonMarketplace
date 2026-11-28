@@ -1,0 +1,85 @@
+{
+  "Status": "MUTABLE_PREPARATION_ONLY_NOT_FROZEN_OR_EXECUTED",
+  "Files": [
+    {
+      "Path": "01-role-routes-admin.draft.calls.json",
+      "Bytes": 6605,
+      "SHA256": "78E0F18A7A2EAB049183AD537AE00B5F3E510E6A0EF4926FE5E4E3C994CFF07B"
+    },
+    {
+      "Path": "02-admin-local-drafts-combo.draft.calls.json",
+      "Bytes": 4538,
+      "SHA256": "A8007B1BB4E4D489374708146CD9D78783CA8CE6E37923C326BF8AF7CD16DACF"
+    },
+    {
+      "Path": "03-admin-locker-readonly.draft.calls.json",
+      "Bytes": 1077,
+      "SHA256": "D9635ADFDC14730B8BA6D535BAB4B5148E1E2EEB8B7471B8F781201B6A4BAE38"
+    },
+    {
+      "Path": "04-superuser-API-search.draft.calls.json",
+      "Bytes": 3427,
+      "SHA256": "6F76E1946EAFE0ABC36131BFDC7C7E2B83B98B44819C49EDE8DFC08E71F40605"
+    },
+    {
+      "Path": "05-API-selection-and-real-Back.draft.calls.json",
+      "Bytes": 2868,
+      "SHA256": "F221F322365DC2BD1B362DBBC3D626744A0B8B4C78FF1A08D4A51FEC16EC702E"
+    },
+    {
+      "Path": "06-authorized-readonly-facts-and-replay.draft.calls.json",
+      "Bytes": 2959,
+      "SHA256": "E9239F1AB6CDC42D2E553CB54A5F92CC95675B51926DB1DD41B30B18FECC051B"
+    },
+    {
+      "Path": "07-customer-door-price-readonly.draft.calls.json",
+      "Bytes": 1882,
+      "SHA256": "7967223767C05F054C507F143FCA708FA6ED05CF19A28F938AE9A25B685C0C9F"
+    },
+    {
+      "Path": "08-normal-close.draft.calls.json",
+      "Bytes": 986,
+      "SHA256": "03817C19713711FE9F3197B20AECDB84A858CF5FC3AE86F7816F860F78CE65DB"
+    },
+    {
+      "Path": "parameters.pending.json",
+      "Bytes": 2420,
+      "SHA256": "619DDEAE0C4C383B4EE4EA4A7EF3C768B8407010F1D1DD24AF7E83C00950697E"
+    },
+    {
+      "Path": "README.md",
+      "Bytes": 7937,
+      "SHA256": "04502961C1B203CDAE6E0177CDA058692113B9CA83F3DA21A348FDAF31EE2BDF"
+    },
+    {
+      "Path": "reference-schema-provenance.json",
+      "Bytes": 243,
+      "SHA256": "F31CBFE3945A99D4D091BEB43DA45502CBAD8D77966A32C10D018EB8D5DCC4F7"
+    },
+    {
+      "Path": "reference-tools25.json",
+      "Bytes": 37464,
+      "SHA256": "25BB14DF00791CE0001394F5970492AB7CB6A872BF6458D229D3567508685ABC"
+    },
+    {
+      "Path": "static-draft-validation.invalid-null-required-date-autoparse.json",
+      "Bytes": 2516,
+      "SHA256": "5D298F2095EE4A3C5FF3865B2B88CA77C043EF9651351C767D385D1DB6673FB6"
+    },
+    {
+      "Path": "static-draft-validation.json",
+      "Bytes": 2345,
+      "SHA256": "396939F1635FC0D04F005593AFBA19B14D51DFC77859B7DF20D0E3138828B7B9"
+    },
+    {
+      "Path": "Validate-Drafts.ps1",
+      "Bytes": 4351,
+      "SHA256": "5601233BEA4411EF66D0645101CC9BE51D1126C3004E9A331EFECCA267C30A50"
+    }
+  ],
+  "DraftCalls": 69,
+  "ReferenceSchemaTools": 25,
+  "McpCallsExecuted": 0,
+  "ProvidersOpened": 0,
+  "AdditionalFinancialOrStockEffects": 0
+}

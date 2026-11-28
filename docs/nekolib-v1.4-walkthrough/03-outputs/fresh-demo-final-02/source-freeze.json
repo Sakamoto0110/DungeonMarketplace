@@ -1,0 +1,17 @@
+{
+  "Utc": "2026-11-25T16:35:08.2840152+00:00",
+  "ProductToolsTestsSourceFrozen": true,
+  "RuntimeCount": 0,
+  "Runtime": [],
+  "PublicationFiles": [
+    {
+      "Name": "DungeonMarketplace.Desktop.exe",
+      "Sha256": "05D0ED9FC26EDE382F502D49C0268AB1056FD920916C8241E5F14F882189D322"
+    },
+    {
+      "Name": "DungeonMarketplace.Desktop.dll",
+      "Sha256": "03C311B2B63EF182D98CF759E00CE2C89B23AEE81D2D49686327C97CBCC01E75"
+    }
+  ],
+  "RemainingWork": "Evidence-only manifests/report; no product, tools, tests, schemas or runtime changes planned"
+}

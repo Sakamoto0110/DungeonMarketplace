@@ -1,0 +1,32 @@
+{
+  "Id": "INTEG-KEY-001",
+  "Severity": "P1",
+  "Status": "STATIC_CONFIRMED_PATH; executable reproduction pending release",
+  "Title": "Wrong but decryptable identity key permits a new email identity index after maintenance",
+  "Trigger": "Supply an existing DPAPI-protected key ring from another consumer store under the same Windows user with matching numeric key version to OpenUpgradedAsync, then open IdentityKeys from that path and register an existing email with a fresh username and operation ID.",
+  "ObservedStatically": [
+    "AccessStore upgrade checks key file existence and copies bytes; it does not bind key material to original ciphertext/index rows before replacement.",
+    "IdentityKeys.OpenAsync accepts any decryptable KeyRing, and HasVersion checks only dictionary key presence.",
+    "RegisterAsync accepts HasVersion(schema.IdentityKeyVersion), protects email using the supplied search key, and checks uniqueness only against that newly computed EmailIndex.",
+    "No startup/recovery validation decrypts existing email ciphertext or recomputes existing email indexes before registration. UnprotectEmail is invoked only in key rotation."
+  ],
+  "Expected": "An invalid database/key pair must fail closed before identity writes or welcome grants. A known compatible pair must remain usable, and original recoverable material must remain retained.",
+  "Consequence": "An unrelated V1 search key generates another HMAC index for an existing email, allowing a second account and welcome credit under another username; original email ciphertext is not recoverable by the supplied wrong key.",
+  "SourceLocations": [
+    "src/DungeonMarketplace.Persistence/AccessStore.cs:103",
+    "src/DungeonMarketplace.Persistence/IdentityKeys.cs:17",
+    "src/DungeonMarketplace.Persistence/IdentityKeys.cs:36",
+    "src/DungeonMarketplace.Persistence/Marketplace.Identity.cs:67",
+    "src/DungeonMarketplace.Persistence/Marketplace.Identity.cs:75"
+  ],
+  "Execution": {
+    "ProductExecuted": false,
+    "ProvidersOpened": false,
+    "Reproduced": false,
+    "Reason": "Coordinator requested static-only review while owner full36 campaign runs."
+  },
+  "Limits": "This finding concerns a different but DPAPI-decryptable consumer key ring with the same numeric version; the prior missing-key and known-paired-backup tests remain valid and preserved. No claim of data loss from File.Replace: original DB is retained, but the supplied backup may be mismatched.",
+  "Isolation": "NOT ESTABLISHED",
+  "CompleteIndependentReadAudit": "UNKNOWN",
+  "ObservedUtc": "2026-11-25T01:36:36.9893688+00:00"
+}

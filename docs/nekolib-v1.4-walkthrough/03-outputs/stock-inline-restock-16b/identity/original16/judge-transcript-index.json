@@ -1,0 +1,170 @@
+[
+  {
+    "File": "01-admin-supervision-transcript.json",
+    "Passed": true,
+    "Complete": true,
+    "Calls": 12,
+    "Failed": 0
+  },
+  {
+    "File": "02-admin-modal-transcript.json",
+    "Passed": true,
+    "Complete": true,
+    "Calls": 7,
+    "Failed": 0
+  },
+  {
+    "File": "03-stock-draft-checks-transcript.json",
+    "Passed": false,
+    "Complete": false,
+    "Calls": 6,
+    "Failed": 1
+  },
+  {
+    "File": "04-stock-guard-state-corrected-transcript.json",
+    "Passed": false,
+    "Complete": false,
+    "Calls": 1,
+    "Failed": 1
+  },
+  {
+    "File": "05-normal-close-session1-transcript.json",
+    "Passed": true,
+    "Complete": true,
+    "Calls": 1,
+    "Failed": 0
+  },
+  {
+    "File": "06-spring-prep-transcript.json",
+    "Passed": true,
+    "Complete": true,
+    "Calls": 21,
+    "Failed": 0
+  },
+  {
+    "File": "07-note-limit-open-transcript.json",
+    "Passed": true,
+    "Complete": true,
+    "Calls": 5,
+    "Failed": 0
+  },
+  {
+    "File": "08-note-cancel-and-reprepare-transcript.json",
+    "Passed": true,
+    "Complete": true,
+    "Calls": 11,
+    "Failed": 0
+  },
+  {
+    "File": "09-S1-single-save-transcript.json",
+    "Passed": true,
+    "Complete": true,
+    "Calls": 1,
+    "Failed": 0
+  },
+  {
+    "File": "10-S1-replay-and-stale-transcript.json",
+    "Passed": true,
+    "Complete": true,
+    "Calls": 8,
+    "Failed": 0
+  },
+  {
+    "File": "11-normal-close-session2-transcript.json",
+    "Passed": true,
+    "Complete": true,
+    "Calls": 1,
+    "Failed": 0
+  },
+  {
+    "File": "12-S16-allocation-draft-and-popup-transcript.json",
+    "Passed": true,
+    "Complete": true,
+    "Calls": 12,
+    "Failed": 0
+  },
+  {
+    "File": "13-S16-product-popup-transcript.json",
+    "Passed": true,
+    "Complete": true,
+    "Calls": 3,
+    "Failed": 0
+  },
+  {
+    "File": "14-S16-allocation-capacity5-transcript.json",
+    "Passed": true,
+    "Complete": true,
+    "Calls": 2,
+    "Failed": 0
+  },
+  {
+    "File": "15-S16-single-allocation-transcript.json",
+    "Passed": true,
+    "Complete": true,
+    "Calls": 1,
+    "Failed": 0
+  },
+  {
+    "File": "16-A2-allocation-prep-transcript.json",
+    "Passed": true,
+    "Complete": true,
+    "Calls": 3,
+    "Failed": 0
+  },
+  {
+    "File": "17-A2-single-allocation-transcript.json",
+    "Passed": true,
+    "Complete": true,
+    "Calls": 1,
+    "Failed": 0
+  },
+  {
+    "File": "18-A2-draft-cancel-and-prepare-transcript.json",
+    "Passed": true,
+    "Complete": true,
+    "Calls": 14,
+    "Failed": 0
+  },
+  {
+    "File": "19-A2-single-entry-transcript.json",
+    "Passed": true,
+    "Complete": true,
+    "Calls": 1,
+    "Failed": 0
+  },
+  {
+    "File": "20-occupied-zero-and-super-modal-transcript.json",
+    "Passed": true,
+    "Complete": true,
+    "Calls": 18,
+    "Failed": 0
+  },
+  {
+    "File": "21-super-cancel-sync-close-transcript.json",
+    "Passed": true,
+    "Complete": true,
+    "Calls": 5,
+    "Failed": 0
+  },
+  {
+    "File": "22-retained-16rows-scroll-transcript.json",
+    "Passed": true,
+    "Complete": true,
+    "Calls": 11,
+    "Failed": 0
+  },
+  {
+    "File": "23-retained-context-and-back-transcript.json",
+    "Passed": false,
+    "Complete": false,
+    "Calls": 3,
+    "Failed": 1
+  },
+  {
+    "File": "24-retained-explicit-catalog-selection-transcript.json",
+    "Passed": true,
+    "Complete": true,
+    "Calls": 13,
+    "Failed": 0
+  }
+]

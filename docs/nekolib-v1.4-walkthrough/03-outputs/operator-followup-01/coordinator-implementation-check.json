@@ -1,0 +1,29 @@
+{
+  "utc": "2026-11-25T20:17:49.255568+00:00",
+  "checks": [
+    {
+      "scope": "live consumer inputs",
+      "files": 151,
+      "mismatches": []
+    },
+    {
+      "scope": "publication",
+      "files": 76,
+      "mismatches": []
+    },
+    {
+      "scope": "evidence",
+      "files": 378,
+      "mismatches": []
+    },
+    {
+      "scope": "source zip",
+      "files": 151,
+      "mismatches": []
+    }
+  ],
+  "copyFiles": 15,
+  "failures": [],
+  "passed": true,
+  "scope": "Independent coordinator packet/archive identity checks; targeted judge still owns runtime/independent verdict"
+}

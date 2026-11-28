@@ -1,0 +1,101 @@
+{
+  "Properties": {
+    "TargetFramework": "net9.0-windows",
+    "PlatformTarget": "x64",
+    "RootNamespace": "DungeonMarketplace.Integrations",
+    "AssemblyName": "DungeonMarketplace.Integrations"
+  },
+  "Items": {
+    "Compile": [
+      {
+        "Identity": "Catalog\\DndCatalogSource.cs",
+        "FullPath": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\src\\DungeonMarketplace.Integrations\\Catalog\\DndCatalogSource.cs",
+        "RootDir": "C:\\",
+        "Filename": "DndCatalogSource",
+        "Extension": ".cs",
+        "RelativeDir": "Catalog\\",
+        "Directory": "Users\\Nekovih\\dev\\DungeonMarketplace\\src\\DungeonMarketplace.Integrations\\Catalog\\",
+        "RecursiveDir": "Catalog\\",
+        "ModifiedTime": "",
+        "CreatedTime": "",
+        "AccessedTime": "",
+        "DefiningProjectFullPath": "C:\\Program Files\\dotnet\\sdk\\9.0.319\\Sdks\\Microsoft.NET.Sdk\\targets\\Microsoft.NET.Sdk.DefaultItems.props",
+        "DefiningProjectDirectory": "C:\\Program Files\\dotnet\\sdk\\9.0.319\\Sdks\\Microsoft.NET.Sdk\\targets\\",
+        "DefiningProjectName": "Microsoft.NET.Sdk.DefaultItems",
+        "DefiningProjectExtension": ".props"
+      },
+      {
+        "Identity": "Devices\\Protocols\\PcbCodecs.cs",
+        "FullPath": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\src\\DungeonMarketplace.Integrations\\Devices\\Protocols\\PcbCodecs.cs",
+        "RootDir": "C:\\",
+        "Filename": "PcbCodecs",
+        "Extension": ".cs",
+        "RelativeDir": "Devices\\Protocols\\",
+        "Directory": "Users\\Nekovih\\dev\\DungeonMarketplace\\src\\DungeonMarketplace.Integrations\\Devices\\Protocols\\",
+        "RecursiveDir": "Devices\\Protocols\\",
+        "ModifiedTime": "",
+        "CreatedTime": "",
+        "AccessedTime": "",
+        "DefiningProjectFullPath": "C:\\Program Files\\dotnet\\sdk\\9.0.319\\Sdks\\Microsoft.NET.Sdk\\targets\\Microsoft.NET.Sdk.DefaultItems.props",
+        "DefiningProjectDirectory": "C:\\Program Files\\dotnet\\sdk\\9.0.319\\Sdks\\Microsoft.NET.Sdk\\targets\\",
+        "DefiningProjectName": "Microsoft.NET.Sdk.DefaultItems",
+        "DefiningProjectExtension": ".props"
+      },
+      {
+        "Identity": "Devices\\SerialControllerAdapter.cs",
+        "FullPath": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\src\\DungeonMarketplace.Integrations\\Devices\\SerialControllerAdapter.cs",
+        "RootDir": "C:\\",
+        "Filename": "SerialControllerAdapter",
+        "Extension": ".cs",
+        "RelativeDir": "Devices\\",
+        "Directory": "Users\\Nekovih\\dev\\DungeonMarketplace\\src\\DungeonMarketplace.Integrations\\Devices\\",
+        "RecursiveDir": "Devices\\",
+        "ModifiedTime": "",
+        "CreatedTime": "",
+        "AccessedTime": "",
+        "DefiningProjectFullPath": "C:\\Program Files\\dotnet\\sdk\\9.0.319\\Sdks\\Microsoft.NET.Sdk\\targets\\Microsoft.NET.Sdk.DefaultItems.props",
+        "DefiningProjectDirectory": "C:\\Program Files\\dotnet\\sdk\\9.0.319\\Sdks\\Microsoft.NET.Sdk\\targets\\",
+        "DefiningProjectName": "Microsoft.NET.Sdk.DefaultItems",
+        "DefiningProjectExtension": ".props"
+      },
+      {
+        "Identity": "Devices\\SerialPairProbe.cs",
+        "FullPath": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\src\\DungeonMarketplace.Integrations\\Devices\\SerialPairProbe.cs",
+        "RootDir": "C:\\",
+        "Filename": "SerialPairProbe",
+        "Extension": ".cs",
+        "RelativeDir": "Devices\\",
+        "Directory": "Users\\Nekovih\\dev\\DungeonMarketplace\\src\\DungeonMarketplace.Integrations\\Devices\\",
+        "RecursiveDir": "Devices\\",
+        "ModifiedTime": "",
+        "CreatedTime": "",
+        "AccessedTime": "",
+        "DefiningProjectFullPath": "C:\\Program Files\\dotnet\\sdk\\9.0.319\\Sdks\\Microsoft.NET.Sdk\\targets\\Microsoft.NET.Sdk.DefaultItems.props",
+        "DefiningProjectDirectory": "C:\\Program Files\\dotnet\\sdk\\9.0.319\\Sdks\\Microsoft.NET.Sdk\\targets\\",
+        "DefiningProjectName": "Microsoft.NET.Sdk.DefaultItems",
+        "DefiningProjectExtension": ".props"
+      },
+      {
+        "Identity": "Media\\CatalogMediaCache.cs",
+        "FullPath": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\src\\DungeonMarketplace.Integrations\\Media\\CatalogMediaCache.cs",
+        "RootDir": "C:\\",
+        "Filename": "CatalogMediaCache",
+        "Extension": ".cs",
+        "RelativeDir": "Media\\",
+        "Directory": "Users\\Nekovih\\dev\\DungeonMarketplace\\src\\DungeonMarketplace.Integrations\\Media\\",
+        "RecursiveDir": "Media\\",
+        "ModifiedTime": "",
+        "CreatedTime": "",
+        "AccessedTime": "",
+        "DefiningProjectFullPath": "C:\\Program Files\\dotnet\\sdk\\9.0.319\\Sdks\\Microsoft.NET.Sdk\\targets\\Microsoft.NET.Sdk.DefaultItems.props",
+        "DefiningProjectDirectory": "C:\\Program Files\\dotnet\\sdk\\9.0.319\\Sdks\\Microsoft.NET.Sdk\\targets\\",
+        "DefiningProjectName": "Microsoft.NET.Sdk.DefaultItems",
+        "DefiningProjectExtension": ".props"
+      }
+    ],
+    "Page": [],
+    "ApplicationDefinition": [],
+    "EmbeddedResource": [],
+    "Content": []
+  }
+}

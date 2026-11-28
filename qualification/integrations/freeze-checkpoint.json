@@ -1,0 +1,45 @@
+{
+  "FrozenUtc": "2026-11-25T01:28:02.879610+00:00",
+  "BuildId": "integrations-final-20261125-01",
+  "Status": "Product/source/DDL/binaries frozen for read-only review; full36-case canonical regression next, same exact publish",
+  "PreRunBinaryHashes": [
+    {
+      "Path": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\work\\core-data-publish\\integrations-final-20261125-01\\DungeonMarketplace.Core.dll",
+      "Bytes": 112640,
+      "Sha256": "B3A4678A12B71B93507E635CBA19932F601CA7B44B123A25AFC96B14336E9589"
+    },
+    {
+      "Path": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\work\\core-data-publish\\integrations-final-20261125-01\\DungeonMarketplace.Persistence.dll",
+      "Bytes": 354816,
+      "Sha256": "C5135ABED66EF8E0391463889C0B35823152563988BC874A981DAEB40139D687"
+    },
+    {
+      "Path": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\work\\core-data-publish\\integrations-final-20261125-01\\DungeonMarketplace.Integrations.dll",
+      "Bytes": 85504,
+      "Sha256": "AB0225D05B59F3EF6B8F53392A0707031CAB42C7B0698EBF8CE839BF948E1556"
+    },
+    {
+      "Path": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\work\\core-data-publish\\integrations-final-20261125-01\\DungeonMarketplace.Core.Data.Tests.dll",
+      "Bytes": 538112,
+      "Sha256": "D934C9A709509BC398AB862D0E2791998E1F40FA4BF3F3251762491F3458405A"
+    },
+    {
+      "Path": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\work\\core-data-publish\\integrations-final-20261125-01\\DungeonMarketplace.Core.Data.Tests.exe",
+      "Bytes": 156672,
+      "Sha256": "247422B6A9F349364F45C02CB6D9A0CB8B2BD6999863F8514FEF3DA29A995E00"
+    }
+  ],
+  "ClosedRealEmulatorGate": "qualification/core-data/integrations-freeze-emulator-01/results.json",
+  "ClosedCombinedSerialGate": "qualification/core-data/integrations-serial-sub-attempt-02/results.json",
+  "Closure": "qualification/core-data/integrations-freeze-emulator-01/closure-observation-01.json",
+  "SourceManifest": {
+    "Path": "qualification/integrations/source-manifest.json",
+    "Bytes": 13274,
+    "Sha256": "BA9DD49579CD30EDA12114614945F9733DD3230B3980FF9B58B60EDC76F67094"
+  },
+  "PublishedManifest": {
+    "Path": "qualification/integrations/published-output-manifest.json",
+    "Bytes": 11765,
+    "Sha256": "436320A8CC6300134316D93CD7B9F451F8B0CD390654B796787EA86F1A151392"
+  }
+}

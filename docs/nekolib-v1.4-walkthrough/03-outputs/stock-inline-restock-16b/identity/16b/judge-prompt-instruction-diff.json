@@ -1,0 +1,10 @@
+[
+  {
+    "SideIndicator": "=>",
+    "InputObject": "        var body = new StackPanel(); body.Children.Add(Ui.Heading(\"Observação da reposição\")); body.Children.Add(Ui.Text(_context.Position + \" • opcional. Usar observação prepara o texto; a entrada só é registrada ao Salvar na posição.\", 16));"
+  },
+  {
+    "SideIndicator": "<=",
+    "InputObject": "        var body = new StackPanel(); body.Children.Add(Ui.Heading(\"Observação da reposição\")); body.Children.Add(Ui.Text(_context.Position + \" • opcional. Salvar prepara a observação; não registra entrada no estoque.\", 16));"
+  }
+]

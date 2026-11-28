@@ -1,0 +1,57 @@
+{
+  "Schema": "DungeonMarketplace.NormalPreflightSeal/1",
+  "Utc": "2026-11-28T12:59:04.531333+00:00",
+  "Files": [
+    {
+      "Path": "activation-effect-budget.json",
+      "Bytes": 4695,
+      "Sha256": "EAF8DE05A8DE79E19EEF70310A571E28A7BCD8803284F2EC0B5811B911915C76"
+    },
+    {
+      "Path": "closed-baseline.json",
+      "Bytes": 2615,
+      "Sha256": "680BC441882D775EFC94C5845ACCBE4E9F53619973E274F54267EBFB6111CDEA"
+    },
+    {
+      "Path": "execution.json",
+      "Bytes": 299,
+      "Sha256": "34FA747A9976DEFE30E8B9D8C8B0420B5FEF668705F8A81227C28FAE87EAD6F7"
+    },
+    {
+      "Path": "frozen-bindings-check.json",
+      "Bytes": 218,
+      "Sha256": "E2D9268640DDAA423D019DCB6CA44DAEFCEDF72F694AF4167FE88D81FFFF94C3"
+    },
+    {
+      "Path": "observer-stderr.log",
+      "Bytes": 0,
+      "Sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+    },
+    {
+      "Path": "observer-stdout.log",
+      "Bytes": 39,
+      "Sha256": "AA6BB88C7D852D0AD2D0759C4F7F243A96F87A9B872C2A687167D284B7E99836"
+    },
+    {
+      "Path": "preflight-analysis.json",
+      "Bytes": 3239,
+      "Sha256": "A1489E81266C55A1B2069006F5549DEA033F37FA3B516326821D5A14BDFA3350"
+    },
+    {
+      "Path": "private-row-digests.json",
+      "Bytes": 3841,
+      "Sha256": "3FFDDEA26E06859E9D00A2668709339BE4B5EBD72ABD338CDE0E41AB91A4803B"
+    },
+    {
+      "Path": "provider-closure.json",
+      "Bytes": 1858,
+      "Sha256": "A5FA09A386EA950F9646CFA86D829C5FB62A6DCE5562360937293210FDE2A8E3"
+    }
+  ],
+  "PrivateExport": {
+    "Path": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\qualification\\desktop\\catalog-allocation-20261128-01\\normal-observer17\\private-exports\\before-activation01.json",
+    "Sha256": "A2D2EAE43595F8593A2F123B7FE66FFC3034E6BFBBB9C7396DAE7A772BF75121",
+    "ContainsNormalNames": "PRIVATE; not copied to user outputs"
+  },
+  "State": "Readonly preflight PASS, closed; no activation. Wait explicit root GO."
+}

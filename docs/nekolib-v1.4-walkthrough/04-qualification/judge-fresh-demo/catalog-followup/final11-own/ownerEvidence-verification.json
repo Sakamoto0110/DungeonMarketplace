@@ -1,0 +1,302 @@
+[
+  {
+    "Path": "qualification\\desktop\\catalog-stock-followup-20261125-01\\final11\\archive-verification.json",
+    "Hash": "6C7457F5F8046CE8286E0ACE632DBB6443F40299CDE66FF10F4308A0F559A837",
+    "Match": true
+  },
+  {
+    "Path": "qualification\\desktop\\catalog-stock-followup-20261125-01\\final11\\delta-from-held10.json",
+    "Hash": "F1598A0011A6E29B8EAEB6E9144418EAD0EEAD26878D572BD564D40F2B298BD5",
+    "Match": true
+  },
+  {
+    "Path": "qualification\\desktop\\catalog-stock-followup-20261125-01\\final11\\freeze.json",
+    "Hash": "F7F3319AC3B7B08C751A24BC2DB008544CC6ECF99A4FA2A4A97093EA3AEAEEC1",
+    "Match": true
+  },
+  {
+    "Path": "qualification\\desktop\\catalog-stock-followup-20261125-01\\final11\\output-manifest.json",
+    "Hash": "7D477F2648EEEE167B70FED8677C30A74FCF830539E66B14105FDE44DCE6E685",
+    "Match": true
+  },
+  {
+    "Path": "qualification\\desktop\\catalog-stock-followup-20261125-01\\final11\\prior-evidence-roots.json",
+    "Hash": "90CB3C2AC1C7FD8F03F539FF944722A7DC91AB0A6877BA395DFBFD98A6B8A6D0",
+    "Match": true
+  },
+  {
+    "Path": "qualification\\desktop\\catalog-stock-followup-20261125-01\\final11\\reconciliation.json",
+    "Hash": "7DB6779E2B2B8A2ACB880B009C1C352067695B60D4ECA59CC42EDCA366637BFD",
+    "Match": true
+  },
+  {
+    "Path": "qualification\\desktop\\catalog-stock-followup-20261125-01\\final11\\REPORT.md",
+    "Hash": "70F041F232EAB15FF1504AC68BECDBA7A7B65800F122577F47638A0B91880526",
+    "Match": true
+  },
+  {
+    "Path": "qualification\\desktop\\catalog-stock-followup-20261125-01\\final11\\retained-state-selectonly.json",
+    "Hash": "864CFC4DA8FBE20F6E0051E6FEF69C06441528CE2FD27AFA04E800C55056E067",
+    "Match": true
+  },
+  {
+    "Path": "qualification\\desktop\\catalog-stock-followup-20261125-01\\final11\\reviewed-source.zip",
+    "Hash": "CEE106F1F477C1CC4FA85D797DD0755C4AC6251AA655FDBA1B6A460A6620DD34",
+    "Match": true
+  },
+  {
+    "Path": "qualification\\desktop\\catalog-stock-followup-20261125-01\\final11\\runtime-handoff.json",
+    "Hash": "369586E147A3BDEB639D75A718F0096AA3FDF0AFF7005422E6C71F4314DF38AA",
+    "Match": true
+  },
+  {
+    "Path": "qualification\\desktop\\catalog-stock-followup-20261125-01\\final11\\source-manifest.json",
+    "Hash": "D72B37E4AD8090C289AB5326530D6201F5625E28FE99D8C7FA3BD4A4F40B8FC0",
+    "Match": true
+  },
+  {
+    "Path": "qualification\\desktop\\catalog-stock-followup-20261125-01\\final11\\unchanged-input-binding.json",
+    "Hash": "5892BA7D5554346716B44F0588D387E6D4904E08425303F5BFD6EEBB7F845F83",
+    "Match": true
+  },
+  {
+    "Path": "qualification\\desktop\\catalog-stock-followup-20261125-01\\import-fence11-inputs.json",
+    "Hash": "479EBF060C8CA90174A7763AD177F7EB724BDEC5E2928A75DCABFA9DC26D658D",
+    "Match": true
+  },
+  {
+    "Path": "qualification\\desktop\\catalog-stock-followup-20261125-01\\import-fence11\\application-cleanup.9644.json",
+    "Hash": "C062F8415A5A48D05C48C8161A41DEB6F5AFC7DAA64543C3F74BFAF9B1361C1A",
+    "Match": true
+  },
+  {
+    "Path": "qualification\\desktop\\catalog-stock-followup-20261125-01\\import-fence11\\application-cleanup.json",
+    "Hash": "C062F8415A5A48D05C48C8161A41DEB6F5AFC7DAA64543C3F74BFAF9B1361C1A",
+    "Match": true
+  },
+  {
+    "Path": "qualification\\desktop\\catalog-stock-followup-20261125-01\\import-fence11\\application-smoke.9644.json",
+    "Hash": "435461FA40F0E30EE6E1D48A50655B333321315BB59CD8DAD50831859838331D",
+    "Match": true
+  },
+  {
+    "Path": "qualification\\desktop\\catalog-stock-followup-20261125-01\\import-fence11\\application-smoke.json",
+    "Hash": "435461FA40F0E30EE6E1D48A50655B333321315BB59CD8DAD50831859838331D",
+    "Match": true
+  },
+  {
+    "Path": "qualification\\desktop\\catalog-stock-followup-20261125-01\\import-fence11\\campaign-traffic.json",
+    "Hash": "4F53CDA18C2BAA0C0354BB5F9A3ECBE5ED12AB4D8E11BA873C2F11161202B945",
+    "Match": true
+  },
+  {
+    "Path": "qualification\\desktop\\catalog-stock-followup-20261125-01\\import-fence11\\exact-old-installed-invalidated-interval.json",
+    "Hash": "7A8EFDC86AA1640D7A684C74EFE29244768B765309932CB9A60DE69C6A9D1983",
+    "Match": true
+  },
+  {
+    "Path": "qualification\\desktop\\catalog-stock-followup-20261125-01\\import-fence11\\idle-media-lifecycle.9644.json",
+    "Hash": "D437DC9B8038F5C6465C1BA348551235C353457303E057FC9CDE06A00E1E745E",
+    "Match": true
+  },
+  {
+    "Path": "qualification\\desktop\\catalog-stock-followup-20261125-01\\import-fence11\\idle-media-lifecycle.json",
+    "Hash": "D437DC9B8038F5C6465C1BA348551235C353457303E057FC9CDE06A00E1E745E",
+    "Match": true
+  },
+  {
+    "Path": "qualification\\desktop\\catalog-stock-followup-20261125-01\\import-fence11\\import-fence-composition.json",
+    "Hash": "1A2EE1F1285A7187D1CE8FCA5AC1658248E99C78D8D1E6EE0D21FE4DB253FE63",
+    "Match": true
+  },
+  {
+    "Path": "qualification\\desktop\\catalog-stock-followup-20261125-01\\import-fence11\\import-fence-http-observations.json",
+    "Hash": "9FE9D9C073714972346F648464B2DB5D3B2E60942A8C2CD939AEF155A5D68891",
+    "Match": true
+  },
+  {
+    "Path": "qualification\\desktop\\catalog-stock-followup-20261125-01\\import-fence11\\import-fence-no-duplicate-stock-or-financial-effect.json",
+    "Hash": "1F1308B31EE19E596D8880384C5F0588CA60E25FEAFC28DB09B1A5875BDA4C2D",
+    "Match": true
+  },
+  {
+    "Path": "qualification\\desktop\\catalog-stock-followup-20261125-01\\import-fence11\\launcher-ownership.json",
+    "Hash": "F72DC5948C33E39006E9047A65B1541D3288D980DABCF10B2D215DD446F13C7C",
+    "Match": true
+  },
+  {
+    "Path": "qualification\\desktop\\catalog-stock-followup-20261125-01\\import-fence11\\login-neko-adm-1.json",
+    "Hash": "239B3F8614F65B580DF9253CE38B3F329350788534421FF0238691C2AFC871C0",
+    "Match": true
+  },
+  {
+    "Path": "qualification\\desktop\\catalog-stock-followup-20261125-01\\import-fence11\\old-import-result-cannot-mutate-shared-target-or-draft.json",
+    "Hash": "2E836F7A395AA5E4ABF4FBC7E5C42EE155E965120BB8E45BD40D6354FEB0F158",
+    "Match": true
+  },
+  {
+    "Path": "qualification\\desktop\\catalog-stock-followup-20261125-01\\import-fence11\\operations-cleanup.json",
+    "Hash": "023475F517B5D7F3FD5BE7262E586FAF40402660CE95C79BF43968CAE948DFD8",
+    "Match": true
+  },
+  {
+    "Path": "qualification\\desktop\\catalog-stock-followup-20261125-01\\import-fence11\\real-sql-convergence.json",
+    "Hash": "D0340555B7D82D3B01F43D7CD769DE33CB2812084D05BE4CEED815FF4DB6CF39",
+    "Match": true
+  },
+  {
+    "Path": "qualification\\desktop\\catalog-stock-followup-20261125-01\\import-fence11\\replacement-keeps-newer-selection-and-draft.json",
+    "Hash": "7EE5ED46AE542C6E1F0C040DAF3D6E7940BBAF4C3D9740D2F06EE3ADD2A999C7",
+    "Match": true
+  },
+  {
+    "Path": "qualification\\desktop\\catalog-stock-followup-20261125-01\\import-fence11\\scenario-progress.json",
+    "Hash": "30B2422F164C150E83B7CFA98B51C24BDF4FE1D0DDF5D2F55427D319C693BAC8",
+    "Match": true
+  },
+  {
+    "Path": "qualification\\desktop\\catalog-stock-followup-20261125-01\\import-fence11\\scenario-results.json",
+    "Hash": "97DD0A2A4E7702BC4072760AFC43539C40D416ED0BFC84A504C6879067771AEE",
+    "Match": true
+  },
+  {
+    "Path": "qualification\\desktop\\catalog-stock-followup-20261125-01\\import-fence11\\serial-lifecycle.9644.json",
+    "Hash": "4F53CDA18C2BAA0C0354BB5F9A3ECBE5ED12AB4D8E11BA873C2F11161202B945",
+    "Match": true
+  },
+  {
+    "Path": "qualification\\desktop\\catalog-stock-followup-20261125-01\\import-fence11\\serial-lifecycle.json",
+    "Hash": "4F53CDA18C2BAA0C0354BB5F9A3ECBE5ED12AB4D8E11BA873C2F11161202B945",
+    "Match": true
+  },
+  {
+    "Path": "qualification\\desktop\\catalog-stock-followup-20261125-01\\import-fence11\\startup-and-serial.json",
+    "Hash": "085C292E56AD0BD8E6E740C9E965884FEEBA5E7B2645C0BF9EF73F86CAA6409F",
+    "Match": true
+  },
+  {
+    "Path": "qualification\\desktop\\catalog-stock-followup-20261125-01\\import-fence11\\ui-completions.9644.json",
+    "Hash": "4F53CDA18C2BAA0C0354BB5F9A3ECBE5ED12AB4D8E11BA873C2F11161202B945",
+    "Match": true
+  },
+  {
+    "Path": "qualification\\desktop\\catalog-stock-followup-20261125-01\\import-fence11\\ui-completions.json",
+    "Hash": "4F53CDA18C2BAA0C0354BB5F9A3ECBE5ED12AB4D8E11BA873C2F11161202B945",
+    "Match": true
+  },
+  {
+    "Path": "qualification\\desktop\\catalog-stock-followup-20261125-01\\import-valid11\\application-cleanup.28492.json",
+    "Hash": "AAAD33B7098BD49EF1C75E8CE8990117F385FDF6DF3592D101B85A2A6C4A5B2F",
+    "Match": true
+  },
+  {
+    "Path": "qualification\\desktop\\catalog-stock-followup-20261125-01\\import-valid11\\application-cleanup.json",
+    "Hash": "AAAD33B7098BD49EF1C75E8CE8990117F385FDF6DF3592D101B85A2A6C4A5B2F",
+    "Match": true
+  },
+  {
+    "Path": "qualification\\desktop\\catalog-stock-followup-20261125-01\\import-valid11\\application-smoke.28492.json",
+    "Hash": "C5E3E161FC298425C8157F7E743987C0F93089C084B8ED35CB287CBB8B15FEDD",
+    "Match": true
+  },
+  {
+    "Path": "qualification\\desktop\\catalog-stock-followup-20261125-01\\import-valid11\\application-smoke.json",
+    "Hash": "C5E3E161FC298425C8157F7E743987C0F93089C084B8ED35CB287CBB8B15FEDD",
+    "Match": true
+  },
+  {
+    "Path": "qualification\\desktop\\catalog-stock-followup-20261125-01\\import-valid11\\campaign-traffic.json",
+    "Hash": "4F53CDA18C2BAA0C0354BB5F9A3ECBE5ED12AB4D8E11BA873C2F11161202B945",
+    "Match": true
+  },
+  {
+    "Path": "qualification\\desktop\\catalog-stock-followup-20261125-01\\import-valid11\\idle-media-lifecycle.28492.json",
+    "Hash": "DBFD2992F5257EFC40D3C65DA582FD9AD5F2E708B028CA2E840D66947CEAF8A7",
+    "Match": true
+  },
+  {
+    "Path": "qualification\\desktop\\catalog-stock-followup-20261125-01\\import-valid11\\idle-media-lifecycle.json",
+    "Hash": "DBFD2992F5257EFC40D3C65DA582FD9AD5F2E708B028CA2E840D66947CEAF8A7",
+    "Match": true
+  },
+  {
+    "Path": "qualification\\desktop\\catalog-stock-followup-20261125-01\\import-valid11\\import-fence-composition.json",
+    "Hash": "230A25484C3B5A8507E5FEE8C542DB5D71B0A341848E1F99AAB3E552EC5CA03E",
+    "Match": true
+  },
+  {
+    "Path": "qualification\\desktop\\catalog-stock-followup-20261125-01\\import-valid11\\import-fence-http-observations.json",
+    "Hash": "618A7BDB6D6DEC429713E3BA1DFFD39DB253DA06D3798091E2C276E18C48C49B",
+    "Match": true
+  },
+  {
+    "Path": "qualification\\desktop\\catalog-stock-followup-20261125-01\\import-valid11\\import-fence-no-duplicate-stock-or-financial-effect.json",
+    "Hash": "EAB5CE5BFCA5C19563498FD28F3ACF71F4F870A1994BE13183BBE6E89EEDC189",
+    "Match": true
+  },
+  {
+    "Path": "qualification\\desktop\\catalog-stock-followup-20261125-01\\import-valid11\\launcher-ownership.json",
+    "Hash": "83BACA334EC12FFE015AE281A316950D03B273C57E3DDCD0ED304E86D97C3DE8",
+    "Match": true
+  },
+  {
+    "Path": "qualification\\desktop\\catalog-stock-followup-20261125-01\\import-valid11\\login-neko-adm-1.json",
+    "Hash": "2C290B4886152C2A877602C4C0192CED8805EDAFBBD7433E1A056EE8C450D2BF",
+    "Match": true
+  },
+  {
+    "Path": "qualification\\desktop\\catalog-stock-followup-20261125-01\\import-valid11\\operations-cleanup.json",
+    "Hash": "023475F517B5D7F3FD5BE7262E586FAF40402660CE95C79BF43968CAE948DFD8",
+    "Match": true
+  },
+  {
+    "Path": "qualification\\desktop\\catalog-stock-followup-20261125-01\\import-valid11\\real-sql-convergence.json",
+    "Hash": "C62185B1AFAC7FC62A02B91B069939EB32AE110810657C34BC368F5979D0B1C6",
+    "Match": true
+  },
+  {
+    "Path": "qualification\\desktop\\catalog-stock-followup-20261125-01\\import-valid11\\scenario-progress.json",
+    "Hash": "B64E76D32B3AD9B67639721C73735A1832693EE4C656B863FB0CD4520811427E",
+    "Match": true
+  },
+  {
+    "Path": "qualification\\desktop\\catalog-stock-followup-20261125-01\\import-valid11\\scenario-results.json",
+    "Hash": "D05C4BB2BB379B2D1E59F62B9FF2F00014A3BE675271AA71714F59355E6C8900",
+    "Match": true
+  },
+  {
+    "Path": "qualification\\desktop\\catalog-stock-followup-20261125-01\\import-valid11\\serial-lifecycle.28492.json",
+    "Hash": "4F53CDA18C2BAA0C0354BB5F9A3ECBE5ED12AB4D8E11BA873C2F11161202B945",
+    "Match": true
+  },
+  {
+    "Path": "qualification\\desktop\\catalog-stock-followup-20261125-01\\import-valid11\\serial-lifecycle.json",
+    "Hash": "4F53CDA18C2BAA0C0354BB5F9A3ECBE5ED12AB4D8E11BA873C2F11161202B945",
+    "Match": true
+  },
+  {
+    "Path": "qualification\\desktop\\catalog-stock-followup-20261125-01\\import-valid11\\startup-and-serial.json",
+    "Hash": "085C292E56AD0BD8E6E740C9E965884FEEBA5E7B2645C0BF9EF73F86CAA6409F",
+    "Match": true
+  },
+  {
+    "Path": "qualification\\desktop\\catalog-stock-followup-20261125-01\\import-valid11\\ui-completions.28492.json",
+    "Hash": "4F53CDA18C2BAA0C0354BB5F9A3ECBE5ED12AB4D8E11BA873C2F11161202B945",
+    "Match": true
+  },
+  {
+    "Path": "qualification\\desktop\\catalog-stock-followup-20261125-01\\import-valid11\\ui-completions.json",
+    "Hash": "4F53CDA18C2BAA0C0354BB5F9A3ECBE5ED12AB4D8E11BA873C2F11161202B945",
+    "Match": true
+  },
+  {
+    "Path": "qualification\\desktop\\catalog-stock-followup-20261125-01\\import-valid11\\valid-current-import-selects-real-target.json",
+    "Hash": "1C3DE94BA20E703D1585D619E34DE4ED2DFDC895B27171A2398A3B25B1D66438",
+    "Match": true
+  },
+  {
+    "Path": "qualification\\desktop\\catalog-stock-followup-20261125-01\\import-valid11\\valid-import-keeps-other-product-draft.json",
+    "Hash": "BB8C3321CC0812FE972C0FFF6CF9B78A29F1D2EA28C39C8B9AB11952F565DA9F",
+    "Match": true
+  }
+]

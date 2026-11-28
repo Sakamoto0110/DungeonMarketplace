@@ -1,0 +1,32 @@
+[
+  {
+    "Original": "C:\\Users\\Nekovih\\Downloads\\Screenshot_37.png",
+    "Copy": "home-mock.png",
+    "Bytes": 25212,
+    "Sha256": "F43EB2C73681C0A4AF6E35C2219B3A93DC25DE29ED59F831BFAF85AD9567AF65"
+  },
+  {
+    "Original": "C:\\Users\\Nekovih\\Downloads\\Screenshot_38.png",
+    "Copy": "spring-mock.png",
+    "Bytes": 31601,
+    "Sha256": "13B83377D5EA3346893082E518EF79EE968E91E90213B00F88BD810BB6CBDDF7"
+  },
+  {
+    "Original": "C:\\Users\\Nekovih\\Downloads\\Screenshot_39.png",
+    "Copy": "login-mock.png",
+    "Bytes": 30700,
+    "Sha256": "705688181BDCEAA2ADC7934EAE04CBAC66640A5E4930CB6B432645AEC7DA033A"
+  },
+  {
+    "Original": "C:\\Users\\Nekovih\\Downloads\\Screenshot_40.png",
+    "Copy": "signup-mock.png",
+    "Bytes": 30428,
+    "Sha256": "807AE99A80C069DB169CE8350AA04A4A18EBF2A690CD204695BDAAF183CE9A42"
+  },
+  {
+    "Original": "C:\\Users\\Nekovih\\Downloads\\Screenshot_41.png",
+    "Copy": "locker-mock.png",
+    "Bytes": 34822,
+    "Sha256": "FCB0848DCE0519A458B79A7364261A4DC4A2FF8ED36EF566A50B93DB47E48BC5"
+  }
+]

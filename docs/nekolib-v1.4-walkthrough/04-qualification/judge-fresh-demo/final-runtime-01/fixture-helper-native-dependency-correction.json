@@ -1,0 +1,8 @@
+{
+  "Utc": "2026-11-25T16:54:56.2916164+00:00",
+  "Source": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\work\\desktop-publish\\fresh-demo-delivery-20261125-02\\Microsoft.Data.SqlClient.SNI.dll",
+  "Destination": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\qualification\\judge-fresh-demo\\final-runtime-01\\fixture-helper\\bin\\Release\\net9.0-windows\\win-x64\\Microsoft.Data.SqlClient.SNI.dll",
+  "SourceSha256": "148451836C0D3D5B2076C095140FC770062B93E0969C840C33446FFF6E528DE1",
+  "CopySha256": "148451836C0D3D5B2076C095140FC770062B93E0969C840C33446FFF6E528DE1",
+  "Scope": "Evidence-only helper deployment correction; frozen product untouched; previous failed result retained."
+}

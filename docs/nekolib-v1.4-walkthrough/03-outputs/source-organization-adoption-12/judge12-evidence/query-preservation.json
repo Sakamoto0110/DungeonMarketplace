@@ -1,0 +1,170 @@
+[
+  {
+    "Side": "Local",
+    "SelectedColumnset": "AccountRow",
+    "RowsBefore": 3,
+    "RowsAfter": 3,
+    "Equal": true
+  },
+  {
+    "Side": "Local",
+    "SelectedColumnset": "LedgerRow",
+    "RowsBefore": 0,
+    "RowsAfter": 0,
+    "Equal": true
+  },
+  {
+    "Side": "Local",
+    "SelectedColumnset": "SlotRow",
+    "RowsBefore": 41,
+    "RowsAfter": 41,
+    "Equal": true
+  },
+  {
+    "Side": "Local",
+    "SelectedColumnset": "HoldRow",
+    "RowsBefore": 0,
+    "RowsAfter": 0,
+    "Equal": true
+  },
+  {
+    "Side": "Local",
+    "SelectedColumnset": "PurchaseRow",
+    "RowsBefore": 0,
+    "RowsAfter": 0,
+    "Equal": true
+  },
+  {
+    "Side": "Local",
+    "SelectedColumnset": "UnitRow",
+    "RowsBefore": 0,
+    "RowsAfter": 0,
+    "Equal": true
+  },
+  {
+    "Side": "Local",
+    "SelectedColumnset": "AttemptRow",
+    "RowsBefore": 0,
+    "RowsAfter": 0,
+    "Equal": true
+  },
+  {
+    "Side": "Local",
+    "SelectedColumnset": "OutboxRow",
+    "RowsBefore": 11,
+    "RowsAfter": 11,
+    "Equal": true
+  },
+  {
+    "Side": "Local",
+    "SelectedColumnset": "MovementRow",
+    "RowsBefore": 1,
+    "RowsAfter": 1,
+    "Equal": true
+  },
+  {
+    "Side": "Local",
+    "SelectedColumnset": "ResolutionRow",
+    "RowsBefore": 0,
+    "RowsAfter": 0,
+    "Equal": true
+  },
+  {
+    "Side": "Local",
+    "SelectedColumnset": "AuditRow",
+    "RowsBefore": 11,
+    "RowsAfter": 11,
+    "Equal": true
+  },
+  {
+    "Side": "Local",
+    "SelectedColumnset": "OperationRow",
+    "RowsBefore": 11,
+    "RowsAfter": 11,
+    "Equal": true
+  },
+  {
+    "Side": "Local",
+    "SelectedColumnset": "ProductRow",
+    "RowsBefore": 2,
+    "RowsAfter": 2,
+    "Equal": true
+  },
+  {
+    "Side": "Local",
+    "SelectedColumnset": "ExemplarRow",
+    "RowsBefore": 0,
+    "RowsAfter": 0,
+    "Equal": true
+  },
+  {
+    "Side": "Remote",
+    "SelectedColumnset": "DmpInbox",
+    "RowsBefore": 11,
+    "RowsAfter": 11,
+    "Equal": true
+  },
+  {
+    "Side": "Remote",
+    "SelectedColumnset": "DmpLedgerRow",
+    "RowsBefore": 0,
+    "RowsAfter": 0,
+    "Equal": true
+  },
+  {
+    "Side": "Remote",
+    "SelectedColumnset": "DmpMovementRow",
+    "RowsBefore": 1,
+    "RowsAfter": 1,
+    "Equal": true
+  },
+  {
+    "Side": "Remote",
+    "SelectedColumnset": "DmpPurchaseRow",
+    "RowsBefore": 0,
+    "RowsAfter": 0,
+    "Equal": true
+  },
+  {
+    "Side": "Remote",
+    "SelectedColumnset": "DmpUnitRow",
+    "RowsBefore": 0,
+    "RowsAfter": 0,
+    "Equal": true
+  },
+  {
+    "Side": "Remote",
+    "SelectedColumnset": "DmpHoldRow",
+    "RowsBefore": 0,
+    "RowsAfter": 0,
+    "Equal": true
+  },
+  {
+    "Side": "Remote",
+    "SelectedColumnset": "DmpSlotRow",
+    "RowsBefore": 1,
+    "RowsAfter": 1,
+    "Equal": true
+  },
+  {
+    "Side": "Remote",
+    "SelectedColumnset": "DmpProductRow",
+    "RowsBefore": 2,
+    "RowsAfter": 2,
+    "Equal": true
+  },
+  {
+    "Side": "Remote",
+    "SelectedColumnset": "DmpCatalogMaster",
+    "RowsBefore": 2,
+    "RowsAfter": 2,
+    "Equal": true
+  },
+  {
+    "Side": "Remote",
+    "SelectedColumnset": "DmpExemplarRow",
+    "RowsBefore": 0,
+    "RowsAfter": 0,
+    "Equal": true
+  }
+]

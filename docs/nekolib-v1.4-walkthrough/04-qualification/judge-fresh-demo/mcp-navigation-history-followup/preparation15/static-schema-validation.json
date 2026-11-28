@@ -1,0 +1,754 @@
+[
+  {
+    "Script": "01-profile-navigation.draft.calls.json",
+    "Id": "N01-binding-anonymous",
+    "Known": true,
+    "Missing": null,
+    "DeliberateProtocolNegative": false,
+    "Valid": true
+  },
+  {
+    "Script": "01-profile-navigation.draft.calls.json",
+    "Id": "N02-anonymous-menu-disabled",
+    "Known": true,
+    "Missing": null,
+    "DeliberateProtocolNegative": false,
+    "Valid": true
+  },
+  {
+    "Script": "01-profile-navigation.draft.calls.json",
+    "Id": "N03-anonymous-history-service",
+    "Known": true,
+    "Missing": null,
+    "DeliberateProtocolNegative": false,
+    "Valid": true
+  },
+  {
+    "Script": "01-profile-navigation.draft.calls.json",
+    "Id": "N04-customer-existing-login",
+    "Known": true,
+    "Missing": null,
+    "DeliberateProtocolNegative": false,
+    "Valid": true
+  },
+  {
+    "Script": "01-profile-navigation.draft.calls.json",
+    "Id": "N05-customer-home",
+    "Known": true,
+    "Missing": null,
+    "DeliberateProtocolNegative": false,
+    "Valid": true
+  },
+  {
+    "Script": "01-profile-navigation.draft.calls.json",
+    "Id": "N06-customer-menu-disabled",
+    "Known": true,
+    "Missing": null,
+    "DeliberateProtocolNegative": false,
+    "Valid": true
+  },
+  {
+    "Script": "01-profile-navigation.draft.calls.json",
+    "Id": "N07-customer-history-forbidden",
+    "Known": true,
+    "Missing": null,
+    "DeliberateProtocolNegative": false,
+    "Valid": true
+  },
+  {
+    "Script": "01-profile-navigation.draft.calls.json",
+    "Id": "N08-customer-history-framework-guard",
+    "Known": true,
+    "Missing": null,
+    "DeliberateProtocolNegative": false,
+    "Valid": true
+  },
+  {
+    "Script": "01-profile-navigation.draft.calls.json",
+    "Id": "N09-customer-logout",
+    "Known": true,
+    "Missing": null,
+    "DeliberateProtocolNegative": false,
+    "Valid": true
+  },
+  {
+    "Script": "01-profile-navigation.draft.calls.json",
+    "Id": "N10-operator-login",
+    "Known": true,
+    "Missing": null,
+    "DeliberateProtocolNegative": false,
+    "Valid": true
+  },
+  {
+    "Script": "01-profile-navigation.draft.calls.json",
+    "Id": "N11-operator-home",
+    "Known": true,
+    "Missing": null,
+    "DeliberateProtocolNegative": false,
+    "Valid": true
+  },
+  {
+    "Script": "01-profile-navigation.draft.calls.json",
+    "Id": "N12-operator-permitted-menu",
+    "Known": true,
+    "Missing": null,
+    "DeliberateProtocolNegative": false,
+    "Valid": true
+  },
+  {
+    "Script": "01-profile-navigation.draft.calls.json",
+    "Id": "N13-operator-supervision",
+    "Known": true,
+    "Missing": null,
+    "DeliberateProtocolNegative": false,
+    "Valid": true
+  },
+  {
+    "Script": "01-profile-navigation.draft.calls.json",
+    "Id": "N14-operator-supervision-controls",
+    "Known": true,
+    "Missing": null,
+    "DeliberateProtocolNegative": false,
+    "Valid": true
+  },
+  {
+    "Script": "01-profile-navigation.draft.calls.json",
+    "Id": "N15-operator-history-service",
+    "Known": true,
+    "Missing": null,
+    "DeliberateProtocolNegative": false,
+    "Valid": true
+  },
+  {
+    "Script": "01-profile-navigation.draft.calls.json",
+    "Id": "N16-operator-history-framework-guard",
+    "Known": true,
+    "Missing": null,
+    "DeliberateProtocolNegative": false,
+    "Valid": true
+  },
+  {
+    "Script": "01-profile-navigation.draft.calls.json",
+    "Id": "N17-operator-spring-maintenance-guard",
+    "Known": true,
+    "Missing": null,
+    "DeliberateProtocolNegative": false,
+    "Valid": true
+  },
+  {
+    "Script": "01-profile-navigation.draft.calls.json",
+    "Id": "N18-operator-locker-maintenance-guard",
+    "Known": true,
+    "Missing": null,
+    "DeliberateProtocolNegative": false,
+    "Valid": true
+  },
+  {
+    "Script": "01-profile-navigation.draft.calls.json",
+    "Id": "N19-operator-back-parent",
+    "Known": true,
+    "Missing": null,
+    "DeliberateProtocolNegative": false,
+    "Valid": true
+  },
+  {
+    "Script": "01-profile-navigation.draft.calls.json",
+    "Id": "N20-operator-logout",
+    "Known": true,
+    "Missing": null,
+    "DeliberateProtocolNegative": false,
+    "Valid": true
+  },
+  {
+    "Script": "01-profile-navigation.draft.calls.json",
+    "Id": "N21-administrator-login",
+    "Known": true,
+    "Missing": null,
+    "DeliberateProtocolNegative": false,
+    "Valid": true
+  },
+  {
+    "Script": "01-profile-navigation.draft.calls.json",
+    "Id": "N22-administrator-home",
+    "Known": true,
+    "Missing": null,
+    "DeliberateProtocolNegative": false,
+    "Valid": true
+  },
+  {
+    "Script": "01-profile-navigation.draft.calls.json",
+    "Id": "N23-administrator-menu",
+    "Known": true,
+    "Missing": null,
+    "DeliberateProtocolNegative": false,
+    "Valid": true
+  },
+  {
+    "Script": "01-profile-navigation.draft.calls.json",
+    "Id": "N24-administrator-supervision",
+    "Known": true,
+    "Missing": null,
+    "DeliberateProtocolNegative": false,
+    "Valid": true
+  },
+  {
+    "Script": "01-profile-navigation.draft.calls.json",
+    "Id": "N25-administrator-history-child",
+    "Known": true,
+    "Missing": null,
+    "DeliberateProtocolNegative": false,
+    "Valid": true
+  },
+  {
+    "Script": "01-profile-navigation.draft.calls.json",
+    "Id": "N26-administrator-history-back",
+    "Known": true,
+    "Missing": null,
+    "DeliberateProtocolNegative": false,
+    "Valid": true
+  },
+  {
+    "Script": "01-profile-navigation.draft.calls.json",
+    "Id": "N27-administrator-maintenance-guard",
+    "Known": true,
+    "Missing": null,
+    "DeliberateProtocolNegative": false,
+    "Valid": true
+  },
+  {
+    "Script": "01-profile-navigation.draft.calls.json",
+    "Id": "N28-administrator-logout",
+    "Known": true,
+    "Missing": null,
+    "DeliberateProtocolNegative": false,
+    "Valid": true
+  },
+  {
+    "Script": "01-profile-navigation.draft.calls.json",
+    "Id": "N29-superuser-login",
+    "Known": true,
+    "Missing": null,
+    "DeliberateProtocolNegative": false,
+    "Valid": true
+  },
+  {
+    "Script": "01-profile-navigation.draft.calls.json",
+    "Id": "N30-superuser-home",
+    "Known": true,
+    "Missing": null,
+    "DeliberateProtocolNegative": false,
+    "Valid": true
+  },
+  {
+    "Script": "01-profile-navigation.draft.calls.json",
+    "Id": "N31-superuser-menu",
+    "Known": true,
+    "Missing": null,
+    "DeliberateProtocolNegative": false,
+    "Valid": true
+  },
+  {
+    "Script": "01-profile-navigation.draft.calls.json",
+    "Id": "N32-superuser-supervision",
+    "Known": true,
+    "Missing": null,
+    "DeliberateProtocolNegative": false,
+    "Valid": true
+  },
+  {
+    "Script": "01-profile-navigation.draft.calls.json",
+    "Id": "N33-enter-emulator",
+    "Known": true,
+    "Missing": null,
+    "DeliberateProtocolNegative": false,
+    "Valid": true
+  },
+  {
+    "Script": "01-profile-navigation.draft.calls.json",
+    "Id": "N37-back-emulator",
+    "Known": true,
+    "Missing": null,
+    "DeliberateProtocolNegative": false,
+    "Valid": true
+  },
+  {
+    "Script": "01-profile-navigation.draft.calls.json",
+    "Id": "N33-enter-spring",
+    "Known": true,
+    "Missing": null,
+    "DeliberateProtocolNegative": false,
+    "Valid": true
+  },
+  {
+    "Script": "01-profile-navigation.draft.calls.json",
+    "Id": "N34-spring-sixteen",
+    "Known": true,
+    "Missing": null,
+    "DeliberateProtocolNegative": false,
+    "Valid": true
+  },
+  {
+    "Script": "01-profile-navigation.draft.calls.json",
+    "Id": "N35-spring-missing-reason-no-mutation",
+    "Known": true,
+    "Missing": null,
+    "DeliberateProtocolNegative": false,
+    "Valid": true
+  },
+  {
+    "Script": "01-profile-navigation.draft.calls.json",
+    "Id": "N37-back-spring",
+    "Known": true,
+    "Missing": null,
+    "DeliberateProtocolNegative": false,
+    "Valid": true
+  },
+  {
+    "Script": "01-profile-navigation.draft.calls.json",
+    "Id": "N33-enter-locker",
+    "Known": true,
+    "Missing": null,
+    "DeliberateProtocolNegative": false,
+    "Valid": true
+  },
+  {
+    "Script": "01-profile-navigation.draft.calls.json",
+    "Id": "N36-locker-twentyfive",
+    "Known": true,
+    "Missing": null,
+    "DeliberateProtocolNegative": false,
+    "Valid": true
+  },
+  {
+    "Script": "01-profile-navigation.draft.calls.json",
+    "Id": "N37-back-locker",
+    "Known": true,
+    "Missing": null,
+    "DeliberateProtocolNegative": false,
+    "Valid": true
+  },
+  {
+    "Script": "01-profile-navigation.draft.calls.json",
+    "Id": "N33-enter-history",
+    "Known": true,
+    "Missing": null,
+    "DeliberateProtocolNegative": false,
+    "Valid": true
+  },
+  {
+    "Script": "01-profile-navigation.draft.calls.json",
+    "Id": "N37-back-history",
+    "Known": true,
+    "Missing": null,
+    "DeliberateProtocolNegative": false,
+    "Valid": true
+  },
+  {
+    "Script": "01-profile-navigation.draft.calls.json",
+    "Id": "N38-supervision-back-public",
+    "Known": true,
+    "Missing": null,
+    "DeliberateProtocolNegative": false,
+    "Valid": true
+  },
+  {
+    "Script": "01-profile-navigation.draft.calls.json",
+    "Id": "N39-final-supervision-for-visual",
+    "Known": true,
+    "Missing": null,
+    "DeliberateProtocolNegative": false,
+    "Valid": true
+  },
+  {
+    "Script": "02-history-display.draft.calls.json",
+    "Id": "H01-current-binding",
+    "Known": true,
+    "Missing": null,
+    "DeliberateProtocolNegative": false,
+    "Valid": true
+  },
+  {
+    "Script": "02-history-display.draft.calls.json",
+    "Id": "H02-open-history-real-child",
+    "Known": true,
+    "Missing": null,
+    "DeliberateProtocolNegative": false,
+    "Valid": true
+  },
+  {
+    "Script": "02-history-display.draft.calls.json",
+    "Id": "H03-loaded-controls",
+    "Known": true,
+    "Missing": null,
+    "DeliberateProtocolNegative": false,
+    "Valid": true
+  },
+  {
+    "Script": "02-history-display.draft.calls.json",
+    "Id": "H04-load-tail",
+    "Known": true,
+    "Missing": null,
+    "DeliberateProtocolNegative": false,
+    "Valid": true
+  },
+  {
+    "Script": "02-history-display.draft.calls.json",
+    "Id": "H05-bounded-complete",
+    "Known": true,
+    "Missing": null,
+    "DeliberateProtocolNegative": false,
+    "Valid": true
+  },
+  {
+    "Script": "02-history-display.draft.calls.json",
+    "Id": "H06-complete-authorized-read",
+    "Known": true,
+    "Missing": null,
+    "DeliberateProtocolNegative": false,
+    "Valid": true
+  },
+  {
+    "Script": "02-history-display.draft.calls.json",
+    "Id": "H07-kind-Welcome",
+    "Known": true,
+    "Missing": null,
+    "DeliberateProtocolNegative": false,
+    "Valid": true
+  },
+  {
+    "Script": "02-history-display.draft.calls.json",
+    "Id": "H07-kind-InitialCredit",
+    "Known": true,
+    "Missing": null,
+    "DeliberateProtocolNegative": false,
+    "Valid": true
+  },
+  {
+    "Script": "02-history-display.draft.calls.json",
+    "Id": "H07-kind-Charge",
+    "Known": true,
+    "Missing": null,
+    "DeliberateProtocolNegative": false,
+    "Valid": true
+  },
+  {
+    "Script": "02-history-display.draft.calls.json",
+    "Id": "H07-kind-Adjustment",
+    "Known": true,
+    "Missing": null,
+    "DeliberateProtocolNegative": false,
+    "Valid": true
+  },
+  {
+    "Script": "02-history-display.draft.calls.json",
+    "Id": "H07-kind-Refund",
+    "Known": true,
+    "Missing": null,
+    "DeliberateProtocolNegative": false,
+    "Valid": true
+  },
+  {
+    "Script": "02-history-display.draft.calls.json",
+    "Id": "H07-kind-Withdrawal",
+    "Known": true,
+    "Missing": null,
+    "DeliberateProtocolNegative": false,
+    "Valid": true
+  },
+  {
+    "Script": "02-history-display.draft.calls.json",
+    "Id": "H08-unknown-original-reservation",
+    "Known": true,
+    "Missing": null,
+    "DeliberateProtocolNegative": false,
+    "Valid": true
+  },
+  {
+    "Script": "02-history-display.draft.calls.json",
+    "Id": "H09-failed-no-effect-no-charge",
+    "Known": true,
+    "Missing": null,
+    "DeliberateProtocolNegative": false,
+    "Valid": true
+  },
+  {
+    "Script": "02-history-display.draft.calls.json",
+    "Id": "H10-refund-keeps-original-item",
+    "Known": true,
+    "Missing": null,
+    "DeliberateProtocolNegative": false,
+    "Valid": true
+  },
+  {
+    "Script": "02-history-display.draft.calls.json",
+    "Id": "H11-locker-charge-keeps-exemplar",
+    "Known": true,
+    "Missing": null,
+    "DeliberateProtocolNegative": false,
+    "Valid": true
+  },
+  {
+    "Script": "02-history-display.draft.calls.json",
+    "Id": "H12-visible-refund-kind",
+    "Known": true,
+    "Missing": null,
+    "DeliberateProtocolNegative": false,
+    "Valid": true
+  },
+  {
+    "Script": "02-history-display.draft.calls.json",
+    "Id": "H13-visible-filter-applied",
+    "Known": true,
+    "Missing": null,
+    "DeliberateProtocolNegative": false,
+    "Valid": true
+  },
+  {
+    "Script": "02-history-display.draft.calls.json",
+    "Id": "H14-invalid-from-entered",
+    "Known": true,
+    "Missing": null,
+    "DeliberateProtocolNegative": false,
+    "Valid": true
+  },
+  {
+    "Script": "02-history-display.draft.calls.json",
+    "Id": "H15-invalid-filter-pause",
+    "Known": true,
+    "Missing": null,
+    "DeliberateProtocolNegative": false,
+    "Valid": true
+  },
+  {
+    "Script": "02-history-display.draft.calls.json",
+    "Id": "H16-restore-from",
+    "Known": true,
+    "Missing": null,
+    "DeliberateProtocolNegative": false,
+    "Valid": true
+  },
+  {
+    "Script": "02-history-display.draft.calls.json",
+    "Id": "H17-restore-kind",
+    "Known": true,
+    "Missing": null,
+    "DeliberateProtocolNegative": false,
+    "Valid": true
+  },
+  {
+    "Script": "02-history-display.draft.calls.json",
+    "Id": "H18-restore-all-filter",
+    "Known": true,
+    "Missing": null,
+    "DeliberateProtocolNegative": false,
+    "Valid": true
+  },
+  {
+    "Script": "02-history-display.draft.calls.json",
+    "Id": "H19-reload-tail",
+    "Known": true,
+    "Missing": null,
+    "DeliberateProtocolNegative": false,
+    "Valid": true
+  },
+  {
+    "Script": "02-history-display.draft.calls.json",
+    "Id": "H20-tail-loaded",
+    "Known": true,
+    "Missing": null,
+    "DeliberateProtocolNegative": false,
+    "Valid": true
+  },
+  {
+    "Script": "02-history-display.draft.calls.json",
+    "Id": "H21-history-scroll-target",
+    "Known": true,
+    "Missing": null,
+    "DeliberateProtocolNegative": false,
+    "Valid": true
+  },
+  {
+    "Script": "02-history-display.draft.calls.json",
+    "Id": "H22-top-return-for-visual",
+    "Known": true,
+    "Missing": null,
+    "DeliberateProtocolNegative": false,
+    "Valid": true
+  },
+  {
+    "Script": "02-history-display.draft.calls.json",
+    "Id": "H23-anchor-menu-over-history-for-read-evals",
+    "Known": true,
+    "Missing": null,
+    "DeliberateProtocolNegative": false,
+    "Valid": true
+  },
+  {
+    "Script": "03-readonly-evaluations.draft.calls.json",
+    "Id": "E01-frozen-artifact-and-terminal-binding",
+    "Known": true,
+    "Missing": null,
+    "DeliberateProtocolNegative": false,
+    "Valid": true
+  },
+  {
+    "Script": "03-readonly-evaluations.draft.calls.json",
+    "Id": "E02-real-history-parent-state",
+    "Known": true,
+    "Missing": null,
+    "DeliberateProtocolNegative": false,
+    "Valid": true
+  },
+  {
+    "Script": "03-readonly-evaluations.draft.calls.json",
+    "Id": "E03-current-profile-menu",
+    "Known": true,
+    "Missing": null,
+    "DeliberateProtocolNegative": false,
+    "Valid": true
+  },
+  {
+    "Script": "03-readonly-evaluations.draft.calls.json",
+    "Id": "E04-physical-inventory-addresses",
+    "Known": true,
+    "Missing": null,
+    "DeliberateProtocolNegative": false,
+    "Valid": true
+  },
+  {
+    "Script": "03-readonly-evaluations.draft.calls.json",
+    "Id": "E05-full-small-fixture-account-population",
+    "Known": true,
+    "Missing": null,
+    "DeliberateProtocolNegative": false,
+    "Valid": true
+  },
+  {
+    "Script": "03-readonly-evaluations.draft.calls.json",
+    "Id": "E06-complete-credit-and-withdrawal-feed",
+    "Known": true,
+    "Missing": null,
+    "DeliberateProtocolNegative": false,
+    "Valid": true
+  },
+  {
+    "Script": "03-readonly-evaluations.draft.calls.json",
+    "Id": "E07-standalone-adjustment-actor-reason",
+    "Known": true,
+    "Missing": null,
+    "DeliberateProtocolNegative": false,
+    "Valid": true
+  },
+  {
+    "Script": "03-readonly-evaluations.draft.calls.json",
+    "Id": "E08-unknown-reserve-original-price",
+    "Known": true,
+    "Missing": null,
+    "DeliberateProtocolNegative": false,
+    "Valid": true
+  },
+  {
+    "Script": "03-readonly-evaluations.draft.calls.json",
+    "Id": "E09-exact-earliest-timestamp-boundary",
+    "Known": true,
+    "Missing": null,
+    "DeliberateProtocolNegative": false,
+    "Valid": true
+  },
+  {
+    "Script": "03-readonly-evaluations.draft.calls.json",
+    "Id": "E10-initial-credit-operation-partial-only",
+    "Known": true,
+    "Missing": null,
+    "DeliberateProtocolNegative": false,
+    "Valid": true
+  },
+  {
+    "Script": "04-protocol-expiry.draft.calls.json",
+    "Id": "P01-unknown-tool",
+    "Known": false,
+    "Missing": null,
+    "DeliberateProtocolNegative": true,
+    "Valid": true
+  },
+  {
+    "Script": "04-protocol-expiry.draft.calls.json",
+    "Id": "P02-missing-route",
+    "Known": true,
+    "Missing": "route",
+    "DeliberateProtocolNegative": true,
+    "Valid": true
+  },
+  {
+    "Script": "04-protocol-expiry.draft.calls.json",
+    "Id": "P03-unknown-action-not-executable",
+    "Known": true,
+    "Missing": null,
+    "DeliberateProtocolNegative": false,
+    "Valid": true
+  },
+  {
+    "Script": "04-protocol-expiry.draft.calls.json",
+    "Id": "P04-invalid-credential-reference",
+    "Known": true,
+    "Missing": null,
+    "DeliberateProtocolNegative": false,
+    "Valid": true
+  },
+  {
+    "Script": "04-protocol-expiry.draft.calls.json",
+    "Id": "P05-expire-only-real-current-session",
+    "Known": true,
+    "Missing": null,
+    "DeliberateProtocolNegative": false,
+    "Valid": true
+  },
+  {
+    "Script": "04-protocol-expiry.draft.calls.json",
+    "Id": "P06-expired-history-read-refused",
+    "Known": true,
+    "Missing": null,
+    "DeliberateProtocolNegative": false,
+    "Valid": true
+  },
+  {
+    "Script": "04-protocol-expiry.draft.calls.json",
+    "Id": "P07-expired-history-ui-clear",
+    "Known": true,
+    "Missing": null,
+    "DeliberateProtocolNegative": false,
+    "Valid": true
+  },
+  {
+    "Script": "04-protocol-expiry.draft.calls.json",
+    "Id": "P08-normal-signout",
+    "Known": true,
+    "Missing": null,
+    "DeliberateProtocolNegative": false,
+    "Valid": true
+  },
+  {
+    "Script": "04-protocol-expiry.draft.calls.json",
+    "Id": "P09-invalid-ref-while-anonymous",
+    "Known": true,
+    "Missing": null,
+    "DeliberateProtocolNegative": false,
+    "Valid": true
+  },
+  {
+    "Script": "04-protocol-expiry.draft.calls.json",
+    "Id": "P10-final-safe-anonymous-state",
+    "Known": true,
+    "Missing": null,
+    "DeliberateProtocolNegative": false,
+    "Valid": true
+  },
+  {
+    "Script": "05-normal-close.draft.calls.json",
+    "Id": "C01-normal-bridge-close",
+    "Known": true,
+    "Missing": null,
+    "DeliberateProtocolNegative": false,
+    "Valid": true
+  }
+]

@@ -1,0 +1,9 @@
+{
+  "Utc": "2026-11-28T06:30:12.2595769Z",
+  "Disposition": "NOT_ACCEPTED_DISPLAY_UNIT_INDEX",
+  "ReportSha256": "70162883D9C137E4735A28A35A91D8E915BBEC32D50F34DA79A726EDB2DCD205",
+  "IdentitySha256": "355D83E3B0DC9C8D9AF236782618DB413EE895464A6470D647300E0AAF98974B",
+  "EvidenceManifestSha256": "3FAA82B8511640352E904CFD49AC635F74B149A16B36BF73C91F4A2002273BFB",
+  "EvidenceFiles": 47,
+  "Scope": "Rejected original15 bounded independent run. Manifest excludes only itself and this seal. No overall acceptance or15b claims."
+}

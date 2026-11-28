@@ -1,0 +1,154 @@
+{
+  "Schema": "DungeonMarketplace.IndependentPacketSeal/1",
+  "Delivery": "17",
+  "Utc": "2026-11-28T12:49:56.5874761Z",
+  "Disposition": "ACCEPTED_SCOPED_WITH_DECLARED_LIMITS",
+  "RuntimeProviderOwnership": "EXPLICITLY_RELEASED_ACCEPTED_BEFORE_REPORT_SEAL",
+  "NormalPreparedActivation": "PENDING_COORDINATOR_AFTER_VALIDATING_REPORT",
+  "EvidenceManifest": {
+    "Path": "evidence-manifest.json",
+    "SHA256": "EC9AD86A8F53BCA9166FD4F53AAA5AAF68EF58E19D9C9920A5BD80F51316C6C1",
+    "Files": 92
+  },
+  "Bindings": [
+    {
+      "Name": "Report",
+      "RepositoryRelativePath": "qualification/judge-fresh-demo/catalog-allocation-followup/final17-own/independent-review.md",
+      "SHA256": "8CD549626E6DC688123AA73C627C6BF9450361517F984C34D8122F0E3A88C4B3"
+    },
+    {
+      "Name": "AcceptanceMatrix",
+      "RepositoryRelativePath": "qualification/judge-fresh-demo/catalog-allocation-followup/final17-own/acceptance-matrix.json",
+      "SHA256": "0990EC3EAD0A37085D877864874AFDC46E9FDCB924DC37CB5D3A4260EE5BDE01"
+    },
+    {
+      "Name": "FinalClosure153",
+      "RepositoryRelativePath": "qualification/judge-fresh-demo/catalog-allocation-followup/final17-own/final-closure.json",
+      "SHA256": "878EE0AFEB7E59EF80F086464F26006536BCAE30B0E44DFC9A48DF2D2B520025"
+    },
+    {
+      "Name": "OwnTranscripts89",
+      "RepositoryRelativePath": "qualification/judge-fresh-demo/catalog-allocation-followup/final17-own/transcript-index.json",
+      "SHA256": "E925E9DF2A98CDDFB1AA50E4431B04A5396AE6B93E6B172ABE426D1291B12E74"
+    },
+    {
+      "Name": "OriginalNative10",
+      "RepositoryRelativePath": "qualification/judge-fresh-demo/catalog-allocation-followup/final17-own/native-frame-index.json",
+      "SHA256": "E1F80A2E6A74CCF0224DDA67F044F78A4328948695B552456F108CE267562A2B"
+    },
+    {
+      "Name": "BoundBeforeFacts",
+      "RepositoryRelativePath": "qualification/judge-fresh-demo/catalog-allocation-followup/final17-own/before-app-bound.json",
+      "SHA256": "FF392A552658497416AD711890071ED93E1B31BEB1A20C782DBA33D410B7B4A6"
+    },
+    {
+      "Name": "BoundAfterFacts",
+      "RepositoryRelativePath": "qualification/judge-fresh-demo/catalog-allocation-followup/final17-own/after-app-bound.json",
+      "SHA256": "CD5BCF2AC629E44F9B5F5D0E5F0F1E182F4472AA3BE9C8574363B07AFC32AFC1"
+    },
+    {
+      "Name": "OwnActualModules",
+      "RepositoryRelativePath": "qualification/judge-fresh-demo/catalog-allocation-followup/final17-own/own-loaded-module-bindings.json",
+      "SHA256": "CBBC6EC775959A9856BB2CFE4484B4CC68380CE329FBEB3AA4E6A2A8E9B9B990"
+    },
+    {
+      "Name": "BeforeArtifact",
+      "RepositoryRelativePath": "qualification/judge-fresh-demo/catalog-allocation-followup/final17-own/before-artifact.json",
+      "SHA256": "C6BD876C27047F1E0AF25A2AA05120922A63ABBAA1F95383526D851DF55D4FD9"
+    },
+    {
+      "Name": "AfterArtifact",
+      "RepositoryRelativePath": "qualification/judge-fresh-demo/catalog-allocation-followup/final17-own/after-artifact.json",
+      "SHA256": "C4BCD5F0F8C127FA6A8F07208F42F4E093FF8718235BEB0099B05DF9E56D9FC6"
+    },
+    {
+      "Name": "AdditiveReaderIdentity",
+      "RepositoryRelativePath": "qualification/judge-fresh-demo/catalog-allocation-followup/final17-own/bound-reader-identity.json",
+      "SHA256": "7E305D554466BDCE456E5CE67C698CED4CFD31F01302DF83ADB956F1A4A555F5"
+    },
+    {
+      "Name": "SupplementalPostIdentity",
+      "RepositoryRelativePath": "qualification/judge-fresh-demo/catalog-allocation-followup/final17-own/after-supplemental-artifacts.json",
+      "SHA256": "BA987A35896A2D448ACF17B5D3467F9560910F50F788E72C92FB835A7635D000"
+    },
+    {
+      "Name": "OwnerEvidenceReview73",
+      "RepositoryRelativePath": "qualification/judge-fresh-demo/catalog-allocation-followup/final17-own/owner-evidence-review.json",
+      "SHA256": "12AEDC3F75653AF662B51EE7832E2B97B6376210C8247E3B61B9E7AE8B6C0A88"
+    },
+    {
+      "Name": "InitialUnboundProvenance",
+      "RepositoryRelativePath": "qualification/judge-fresh-demo/catalog-allocation-followup/final17-own/initial-orchestration-failure.json",
+      "SHA256": "DD3CE9E60FF46FD743DD67451C5C907A06480B308866AA8875F332436D68466E"
+    },
+    {
+      "Name": "ArtifactRedaction",
+      "RepositoryRelativePath": "qualification/judge-fresh-demo/catalog-allocation-followup/final17-own/artifact-redaction-check.json",
+      "SHA256": "101D03A06FF658945727F8A43FAADFD9CE5E978EAF8AE142662281762EA76BE8"
+    },
+    {
+      "Name": "FrozenSource",
+      "RepositoryRelativePath": "qualification/desktop/catalog-allocation-20261128-01/final17/source-manifest.json",
+      "SHA256": "5D976C83C57A2D550D8341918EA6B53E06DD32858539E5FD64CA9FAF4C5519FE"
+    },
+    {
+      "Name": "FrozenApplication",
+      "RepositoryRelativePath": "qualification/desktop/catalog-allocation-20261128-01/final17/output-manifest.json",
+      "SHA256": "CA0940EC517B645F311DC1C605C6DA39139D45C1F0F7C289026D0C1463CF5966"
+    },
+    {
+      "Name": "FrozenSDK",
+      "RepositoryRelativePath": "qualification/desktop/catalog-allocation-20261128-01/final17/mcp-tools-manifest.json",
+      "SHA256": "719E96A3B2D8A1946121FC7AD6155CA6D6D87BD97A33826A038E363D6F91BD60"
+    },
+    {
+      "Name": "FrozenFeature191",
+      "RepositoryRelativePath": "qualification/desktop/catalog-allocation-20261128-01/final17/feature-tools-manifest.json",
+      "SHA256": "593EA720F7C3C8D2E82CECCDB9F9ED0C2C9F0AD228BDE6696372627FF2FB7992"
+    },
+    {
+      "Name": "FrozenZIP",
+      "RepositoryRelativePath": "qualification/desktop/catalog-allocation-20261128-01/final17/reviewed-source.zip",
+      "SHA256": "4A69F35E781CE3D96128717EFD2AA41520EEE77E77D030D34A8AC5A18E90A438"
+    },
+    {
+      "Name": "FrozenDesktop",
+      "RepositoryRelativePath": "work/desktop-publish/fresh-demo-delivery-20261128-17/DungeonMarketplace.Desktop.dll",
+      "SHA256": "F8183F68681BA633231B03465ACBFCC6FA27B8B9355D20BED87F1776F5591292"
+    },
+    {
+      "Name": "OwnerREPORT",
+      "RepositoryRelativePath": "qualification/desktop/catalog-allocation-20261128-01/final17/REPORT.md",
+      "SHA256": "D762E4B67F30C8361E6BB845705E801DDCEFE65350E3C9A623F1EE8F20187604"
+    },
+    {
+      "Name": "OwnerSeal244",
+      "RepositoryRelativePath": "qualification/desktop/catalog-allocation-20261128-01/final17/packet-seal.json",
+      "SHA256": "62B028939978CB29AB3703CBDA49FA6A21C15918E74F237EAD2F5EEC2FE98BDA"
+    },
+    {
+      "Name": "AdditiveReader50Manifest",
+      "RepositoryRelativePath": "qualification/desktop/catalog-allocation-20261128-01/reader-binding17/reader-manifest.json",
+      "SHA256": "F65D1FD51E72EC54F5350FA84E9A8123FF87232AC021A11C2198990FE09B4F82"
+    },
+    {
+      "Name": "AdditiveReaderProvenance",
+      "RepositoryRelativePath": "qualification/desktop/catalog-allocation-20261128-01/reader-binding17/provenance.json",
+      "SHA256": "F79A85EA15B8CD16315199D1896F0F3C793BD6E87DE3311BC1B39D47A1F7325F"
+    }
+  ],
+  "Results": {
+    "PreparedCases": 21,
+    "PreparedCalls": 69,
+    "OwnTranscripts": 13,
+    "OwnMcpCalls": 89,
+    "PassedOwnExpectations": 88,
+    "PreservedHarnessExpectationFailures": 1,
+    "OwnClosureChecks": 153,
+    "ReviewedOwnerSupplementChecks": 73,
+    "OwnBusinessAdmissions": 0,
+    "LocalEvents": 74,
+    "ExactSQLReceipts": 74,
+    "NativeOriginalImages": 10
+  }
+}

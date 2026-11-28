@@ -1,0 +1,201 @@
+{
+  "Schema": "DungeonMarketplace.NormalReadinessSeal/1",
+  "Utc": "2026-11-28T13:32:01.452111+00:00",
+  "Files": [
+    {
+      "Path": "admission.json",
+      "Bytes": 636,
+      "Sha256": "83F45B5A5F1B0B91007B8357C2C6F2BA11AE21D15C49799513217B93966C03F0"
+    },
+    {
+      "Path": "application-cleanup.6812.json",
+      "Bytes": 214,
+      "Sha256": "3E43278AF35BB6A8F9574C8DFED347258F82CB991D1E8E7FD7335202677A5AD2"
+    },
+    {
+      "Path": "application-cleanup.json",
+      "Bytes": 214,
+      "Sha256": "3E43278AF35BB6A8F9574C8DFED347258F82CB991D1E8E7FD7335202677A5AD2"
+    },
+    {
+      "Path": "application-smoke.6812.json",
+      "Bytes": 5086,
+      "Sha256": "C74578067B4F23913EA314A261562CA126D8E2B52F7A2A2FA0719D3C13BD2A67"
+    },
+    {
+      "Path": "application-smoke.json",
+      "Bytes": 5086,
+      "Sha256": "C74578067B4F23913EA314A261562CA126D8E2B52F7A2A2FA0719D3C13BD2A67"
+    },
+    {
+      "Path": "final-runtime-release.json",
+      "Bytes": 4301,
+      "Sha256": "2AE192D4CA3FC31ECC41601C18F9403237AC41BEBC490D60F04955DCBD6F5EFD"
+    },
+    {
+      "Path": "frozen-bindings-check.json",
+      "Bytes": 271,
+      "Sha256": "656251CCCD022BAD4CD388716BAE7FB31FC0ABC20AF05EEEBBACC993B19749AB"
+    },
+    {
+      "Path": "idle-media-lifecycle.6812.json",
+      "Bytes": 59483,
+      "Sha256": "BD643C3CDC54CE097DB87AE904AE4BA744B351749C89CF78D41D6E79885A8712"
+    },
+    {
+      "Path": "idle-media-lifecycle.json",
+      "Bytes": 59483,
+      "Sha256": "BD643C3CDC54CE097DB87AE904AE4BA744B351749C89CF78D41D6E79885A8712"
+    },
+    {
+      "Path": "initial-final-hash-guard-failure.json",
+      "Bytes": 673,
+      "Sha256": "52DB5FA81ABE210D639A6A4129F9789635C572BEB69F8FB9308A66195A1C240F"
+    },
+    {
+      "Path": "journal-lifecycle-analysis.json",
+      "Bytes": 8526,
+      "Sha256": "DADB52FCCFC5B47A59772517BA0D10332696C0078D6074072A1E6BC19A1C4DE5"
+    },
+    {
+      "Path": "launch-record.json",
+      "Bytes": 77,
+      "Sha256": "557F4EC8B4C0F521D27C9E4ACD2E7C57D5E856131218254F147D3254EC456AB1"
+    },
+    {
+      "Path": "launcher-ownership.json",
+      "Bytes": 978,
+      "Sha256": "6850B5A5123BCF0086FAC6B0B3320BA20E3E87739B4920882683DE5F9BCC3441"
+    },
+    {
+      "Path": "launcher-stderr.log",
+      "Bytes": 0,
+      "Sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+    },
+    {
+      "Path": "launcher-stdout.log",
+      "Bytes": 23,
+      "Sha256": "C6E1D1D9D69465CDBC7B8ADC98BD67FC692B4DFB62FCE87DD451F26DABC69F9E"
+    },
+    {
+      "Path": "native/normal17-idle-original.jpg",
+      "Bytes": 114273,
+      "Sha256": "2CD93B1F0902A5AA1ECE62ED2E423451F1F0BC3EB1ED3D97088D4FCB57DC242D"
+    },
+    {
+      "Path": "native/normal17-idle-original.jpg.json",
+      "Bytes": 609,
+      "Sha256": "4E6D61E654FA449F698F8FAAA836DCBBC8CA4B61CDABB09A84CE609BBC1377B1"
+    },
+    {
+      "Path": "normal-close-request.json",
+      "Bytes": 468,
+      "Sha256": "260468ED5A184BB3EE25F5BEF1A2098E2688BCE5512E350DDBFFD890E9BF6B4A"
+    },
+    {
+      "Path": "observer-after-smoke-execution.json",
+      "Bytes": 278,
+      "Sha256": "FC2988A9CDA4678FE4DFC0608A3270FA256A89BECC92FECF9A03503BC6C46AAC"
+    },
+    {
+      "Path": "observer-after-smoke-stderr.log",
+      "Bytes": 0,
+      "Sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+    },
+    {
+      "Path": "observer-after-smoke-stdout.log",
+      "Bytes": 39,
+      "Sha256": "AA6BB88C7D852D0AD2D0759C4F7F243A96F87A9B872C2A687167D284B7E99836"
+    },
+    {
+      "Path": "operations-cleanup.json",
+      "Bytes": 324,
+      "Sha256": "023475F517B5D7F3FD5BE7262E586FAF40402660CE95C79BF43968CAE948DFD8"
+    },
+    {
+      "Path": "orchestration-note.json",
+      "Bytes": 688,
+      "Sha256": "61A01ABDC84D8B26D96405D41FE031FDC92D3B8719F338D770AED7B7EA89F973"
+    },
+    {
+      "Path": "REPORT.md",
+      "Bytes": 8926,
+      "Sha256": "53EB2D5B3BABC050ED7E72F235E04300220163E346F3A0603433AE48DEC1C16B"
+    },
+    {
+      "Path": "safe-readiness-summary.json",
+      "Bytes": 1814,
+      "Sha256": "C79693395CDB758FFB9BB32A88E156261EFE9021BE728248E75C029777BDD0E0"
+    },
+    {
+      "Path": "serial-lifecycle.6812.json",
+      "Bytes": 1568,
+      "Sha256": "D3FEFD21DDD21328CDD8C99761F226467F50C8041928D1780B53D999CA4D921E"
+    },
+    {
+      "Path": "serial-lifecycle.json",
+      "Bytes": 1568,
+      "Sha256": "D3FEFD21DDD21328CDD8C99761F226467F50C8041928D1780B53D999CA4D921E"
+    },
+    {
+      "Path": "smoke-comparison.json",
+      "Bytes": 28963,
+      "Sha256": "7B5CC7A40C2C4D34B09BE01C7BEDC22C87D33C64B295464F4E9661E186DCF082"
+    },
+    {
+      "Path": "startup-runtime-binding.json",
+      "Bytes": 2732,
+      "Sha256": "8360CD1FDD705F556E22CD56FC227B1F91033D4482EF2633EB371D7C827CB2AD"
+    },
+    {
+      "Path": "ui-completions.6812.json",
+      "Bytes": 2,
+      "Sha256": "4F53CDA18C2BAA0C0354BB5F9A3ECBE5ED12AB4D8E11BA873C2F11161202B945"
+    },
+    {
+      "Path": "ui-completions.json",
+      "Bytes": 2,
+      "Sha256": "4F53CDA18C2BAA0C0354BB5F9A3ECBE5ED12AB4D8E11BA873C2F11161202B945"
+    },
+    {
+      "Path": "verify-journals.py",
+      "Bytes": 7049,
+      "Sha256": "05F46CF11026C66832CBD97DC1176A985835F1007D7DE7223015633476BBDD33"
+    },
+    {
+      "Path": "verify-smoke.py",
+      "Bytes": 11467,
+      "Sha256": "350F93C27FB708EE52C3AAB8BAB065EBC11EDDD7BB1DBAE92D3D5E21CF829B51"
+    }
+  ],
+  "EarlierPhaseSeals": [
+    {
+      "Path": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\qualification\\desktop\\catalog-allocation-20261128-01\\normal-preflight17\\preflight-seal.json",
+      "Sha256": "60B0404D3C224BA83C0898BF4F3286BBD7211F03AA7E869809545805490ACA38"
+    },
+    {
+      "Path": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\qualification\\desktop\\catalog-allocation-20261128-01\\normal-activation17\\activation-phase1-seal.json",
+      "Sha256": "DF821D6990FB713B9F8A13F883ABB8FEAD9B4B87D16F3BB5AF93C696414BF144"
+    }
+  ],
+  "PrivateExportsReferencesOnly": [
+    {
+      "Path": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\qualification\\desktop\\catalog-allocation-20261128-01\\normal-observer17\\private-exports\\before-activation01.json",
+      "Sha256": "A2D2EAE43595F8593A2F123B7FE66FFC3034E6BFBBB9C7396DAE7A772BF75121"
+    },
+    {
+      "Path": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\qualification\\desktop\\catalog-allocation-20261128-01\\normal-observer17\\private-exports\\feature-activation01.json",
+      "Sha256": "6BC9235B23A98129ABFC1D8E9A9CD7EEF7189A6969FE20E2FEF9C133BE40B4A3"
+    },
+    {
+      "Path": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\qualification\\desktop\\catalog-allocation-20261128-01\\normal-observer17\\private-exports\\after-activation01.json",
+      "Sha256": "BD89FF9B293EA59F548B4BEA39228F93286B7C6F047848F36F2375701AFFD228"
+    },
+    {
+      "Path": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\qualification\\desktop\\catalog-allocation-20261128-01\\normal-observer17\\private-exports\\after-normal-smoke01.json",
+      "Sha256": "8465E1FE5B3794E826D67E94B19D5BC6B299174FB8CCC3FAA289290F72FE775D"
+    }
+  ],
+  "Scope": "Later normal readiness following validated independent delivery17 verdict; original241/app76/SDK66/191/50/observer47 and all old seals unchanged. Only REPORT/native frame/safe summary should be copied to public outputs; private exports stay private.",
+  "State": "PASS; all normal provider/app/Host/emulator/observer runtime explicitly released; sharedSQLrunning; no further owner runtime"
+}

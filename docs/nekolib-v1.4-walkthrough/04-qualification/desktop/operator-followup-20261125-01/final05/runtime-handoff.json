@@ -1,0 +1,292 @@
+{
+  "Utc": "2026-11-25T20:13:03.0692985+00:00",
+  "ProductToolsTestsContractsFrozen": true,
+  "SourceCount": 151,
+  "OutputCount": 76,
+  "SourceMismatches": [],
+  "OutputMismatches": [],
+  "OwnedRuntime": [],
+  "Runs": [
+    {
+      "Run": "validation05",
+      "Application": {
+        "Utc": "2026-11-25T17:00:27.6414112-03:00",
+        "ConsumerPid": 41812,
+        "CleanupCompletedBeforeWatchdogShutdown": true,
+        "PendingWorkers": 0,
+        "OpenProviderSessions": 0
+      },
+      "Launcher": {
+        "Utc": "2026-11-25T17:00:30.6208766-03:00",
+        "InitialPid": 41812,
+        "InitialExitCode": 0,
+        "ObservedTargetPids": [
+          41812
+        ],
+        "ObservedHostPids": [
+          39756
+        ],
+        "EmulatorPid": 30444,
+        "FamilyClosed": true,
+        "EmulatorStoppedAfterFamilyClosed": true,
+        "RemainingExactFamily": [],
+        "RawClrStreamsPersisted": false,
+        "SafeStreams": [
+          {
+            "Pid": 30444,
+            "Stream": "stdout",
+            "Complete": true,
+            "RawContentSuppressed": true,
+            "CharacterCount": 0
+          },
+          {
+            "Pid": 30444,
+            "Stream": "stderr",
+            "Complete": true,
+            "RawContentSuppressed": true,
+            "CharacterCount": 0
+          },
+          {
+            "Pid": 41812,
+            "Stream": "stdout",
+            "Complete": true,
+            "RawContentSuppressed": true,
+            "CharacterCount": 0
+          },
+          {
+            "Pid": 41812,
+            "Stream": "stderr",
+            "Complete": true,
+            "RawContentSuppressed": true,
+            "CharacterCount": 0
+          }
+        ]
+      }
+    },
+    {
+      "Run": "idle300-final05",
+      "Application": {
+        "Utc": "2026-11-25T17:03:10.5768702-03:00",
+        "ConsumerPid": 39092,
+        "CleanupCompletedBeforeWatchdogShutdown": true,
+        "PendingWorkers": 0,
+        "OpenProviderSessions": 0
+      },
+      "Launcher": {
+        "Utc": "2026-11-25T17:03:13.2978634-03:00",
+        "InitialPid": 39092,
+        "InitialExitCode": 0,
+        "ObservedTargetPids": [
+          39092
+        ],
+        "ObservedHostPids": [
+          36112
+        ],
+        "EmulatorPid": 35008,
+        "FamilyClosed": true,
+        "EmulatorStoppedAfterFamilyClosed": true,
+        "RemainingExactFamily": [],
+        "RawClrStreamsPersisted": false,
+        "SafeStreams": [
+          {
+            "Pid": 35008,
+            "Stream": "stdout",
+            "Complete": true,
+            "RawContentSuppressed": true,
+            "CharacterCount": 0
+          },
+          {
+            "Pid": 35008,
+            "Stream": "stderr",
+            "Complete": true,
+            "RawContentSuppressed": true,
+            "CharacterCount": 0
+          },
+          {
+            "Pid": 39092,
+            "Stream": "stdout",
+            "Complete": true,
+            "RawContentSuppressed": true,
+            "CharacterCount": 0
+          },
+          {
+            "Pid": 39092,
+            "Stream": "stderr",
+            "Complete": true,
+            "RawContentSuppressed": true,
+            "CharacterCount": 0
+          }
+        ]
+      }
+    },
+    {
+      "Run": "idle300-final05-02",
+      "Application": {
+        "Utc": "2026-11-25T17:10:19.5121318-03:00",
+        "ConsumerPid": 37612,
+        "CleanupCompletedBeforeWatchdogShutdown": true,
+        "PendingWorkers": 0,
+        "OpenProviderSessions": 0
+      },
+      "Launcher": {
+        "Utc": "2026-11-25T17:10:22.0806925-03:00",
+        "InitialPid": 37612,
+        "InitialExitCode": 0,
+        "ObservedTargetPids": [
+          37612
+        ],
+        "ObservedHostPids": [
+          38612
+        ],
+        "EmulatorPid": 42696,
+        "FamilyClosed": true,
+        "EmulatorStoppedAfterFamilyClosed": true,
+        "RemainingExactFamily": [],
+        "RawClrStreamsPersisted": false,
+        "SafeStreams": [
+          {
+            "Pid": 42696,
+            "Stream": "stdout",
+            "Complete": true,
+            "RawContentSuppressed": true,
+            "CharacterCount": 0
+          },
+          {
+            "Pid": 42696,
+            "Stream": "stderr",
+            "Complete": true,
+            "RawContentSuppressed": true,
+            "CharacterCount": 0
+          },
+          {
+            "Pid": 37612,
+            "Stream": "stdout",
+            "Complete": true,
+            "RawContentSuppressed": true,
+            "CharacterCount": 0
+          },
+          {
+            "Pid": 37612,
+            "Stream": "stderr",
+            "Complete": true,
+            "RawContentSuppressed": true,
+            "CharacterCount": 0
+          }
+        ]
+      }
+    },
+    {
+      "Run": "final-captures05",
+      "Application": {
+        "Utc": "2026-11-25T17:12:09.5046041-03:00",
+        "ConsumerPid": 42108,
+        "CleanupCompletedBeforeWatchdogShutdown": true,
+        "PendingWorkers": 0,
+        "OpenProviderSessions": 0
+      },
+      "Launcher": {
+        "Utc": "2026-11-25T17:12:12.0441643-03:00",
+        "InitialPid": 42108,
+        "InitialExitCode": 0,
+        "ObservedTargetPids": [
+          42108
+        ],
+        "ObservedHostPids": [
+          39960
+        ],
+        "EmulatorPid": 27004,
+        "FamilyClosed": true,
+        "EmulatorStoppedAfterFamilyClosed": true,
+        "RemainingExactFamily": [],
+        "RawClrStreamsPersisted": false,
+        "SafeStreams": [
+          {
+            "Pid": 27004,
+            "Stream": "stdout",
+            "Complete": true,
+            "RawContentSuppressed": true,
+            "CharacterCount": 0
+          },
+          {
+            "Pid": 27004,
+            "Stream": "stderr",
+            "Complete": true,
+            "RawContentSuppressed": true,
+            "CharacterCount": 0
+          },
+          {
+            "Pid": 42108,
+            "Stream": "stdout",
+            "Complete": true,
+            "RawContentSuppressed": true,
+            "CharacterCount": 0
+          },
+          {
+            "Pid": 42108,
+            "Stream": "stderr",
+            "Complete": true,
+            "RawContentSuppressed": true,
+            "CharacterCount": 0
+          }
+        ]
+      }
+    },
+    {
+      "Run": "reopen-final05",
+      "Application": {
+        "Utc": "2026-11-25T17:12:24.9273847-03:00",
+        "ConsumerPid": 32456,
+        "CleanupCompletedBeforeWatchdogShutdown": true,
+        "PendingWorkers": 0,
+        "OpenProviderSessions": 0
+      },
+      "Launcher": {
+        "Utc": "2026-11-25T17:12:27.7056296-03:00",
+        "InitialPid": 32456,
+        "InitialExitCode": 0,
+        "ObservedTargetPids": [
+          32456
+        ],
+        "ObservedHostPids": [
+          31696
+        ],
+        "EmulatorPid": 38424,
+        "FamilyClosed": true,
+        "EmulatorStoppedAfterFamilyClosed": true,
+        "RemainingExactFamily": [],
+        "RawClrStreamsPersisted": false,
+        "SafeStreams": [
+          {
+            "Pid": 38424,
+            "Stream": "stdout",
+            "Complete": true,
+            "RawContentSuppressed": true,
+            "CharacterCount": 0
+          },
+          {
+            "Pid": 38424,
+            "Stream": "stderr",
+            "Complete": true,
+            "RawContentSuppressed": true,
+            "CharacterCount": 0
+          },
+          {
+            "Pid": 32456,
+            "Stream": "stdout",
+            "Complete": true,
+            "RawContentSuppressed": true,
+            "CharacterCount": 0
+          },
+          {
+            "Pid": 32456,
+            "Stream": "stderr",
+            "Complete": true,
+            "RawContentSuppressed": true,
+            "CharacterCount": 0
+          }
+        ]
+      }
+    }
+  ],
+  "Handoff": "Sole runtime released to root/independent targeted judge. Implementer continues evidence-only; no more UI/runtime/product writes."
+}

@@ -1,0 +1,844 @@
+{
+  "Utc": "2026-11-28T12:37:26.6015462Z",
+  "Passed": true,
+  "Checks": [
+    {
+      "Name": "Unchanged Local AccountRow",
+      "Passed": true,
+      "Detail": 4
+    },
+    {
+      "Name": "Unchanged Local LedgerRow",
+      "Passed": true,
+      "Detail": 5
+    },
+    {
+      "Name": "Unchanged Local HoldRow",
+      "Passed": true,
+      "Detail": 4
+    },
+    {
+      "Name": "Unchanged Local PurchaseRow",
+      "Passed": true,
+      "Detail": 2
+    },
+    {
+      "Name": "Unchanged Local UnitRow",
+      "Passed": true,
+      "Detail": 4
+    },
+    {
+      "Name": "Unchanged Local AttemptRow",
+      "Passed": true,
+      "Detail": 4
+    },
+    {
+      "Name": "Unchanged Local MovementRow",
+      "Passed": true,
+      "Detail": 7
+    },
+    {
+      "Name": "Unchanged Local ResolutionRow",
+      "Passed": true,
+      "Detail": 1
+    },
+    {
+      "Name": "Unchanged Local OperationRow",
+      "Passed": true,
+      "Detail": 31
+    },
+    {
+      "Name": "Unchanged Local ProductRow",
+      "Passed": true,
+      "Detail": 3
+    },
+    {
+      "Name": "Unchanged Local ExemplarRow",
+      "Passed": true,
+      "Detail": 1
+    },
+    {
+      "Name": "Unchanged Local SchemaRow",
+      "Passed": true,
+      "Detail": 1
+    },
+    {
+      "Name": "Unchanged Local PriceRow",
+      "Passed": true,
+      "Detail": 2
+    },
+    {
+      "Name": "Unchanged Local EvidenceRow",
+      "Passed": true,
+      "Detail": 1
+    },
+    {
+      "Name": "Unchanged Local SlotOfferRow",
+      "Passed": true,
+      "Detail": 4
+    },
+    {
+      "Name": "Unchanged Local CurrentFreshFeatureRow",
+      "Passed": true,
+      "Detail": 1
+    },
+    {
+      "Name": "Unchanged Remote DmpLedgerRow",
+      "Passed": true,
+      "Detail": 5
+    },
+    {
+      "Name": "Unchanged Remote DmpMovementRow",
+      "Passed": true,
+      "Detail": 7
+    },
+    {
+      "Name": "Unchanged Remote DmpPurchaseRow",
+      "Passed": true,
+      "Detail": 2
+    },
+    {
+      "Name": "Unchanged Remote DmpUnitRow",
+      "Passed": true,
+      "Detail": 4
+    },
+    {
+      "Name": "Unchanged Remote DmpHoldRow",
+      "Passed": true,
+      "Detail": 4
+    },
+    {
+      "Name": "Unchanged Remote DmpAccountProjectionRow",
+      "Passed": true,
+      "Detail": 4
+    },
+    {
+      "Name": "Unchanged Remote DmpProductRow",
+      "Passed": true,
+      "Detail": 3
+    },
+    {
+      "Name": "Unchanged Remote DmpCatalogMaster",
+      "Passed": true,
+      "Detail": 3
+    },
+    {
+      "Name": "Unchanged Remote DmpExemplarRow",
+      "Passed": true,
+      "Detail": 1
+    },
+    {
+      "Name": "Unchanged Remote DmpSchema",
+      "Passed": true,
+      "Detail": 1
+    },
+    {
+      "Name": "Unchanged Remote DmpSlotOfferRow",
+      "Passed": true,
+      "Detail": 4
+    },
+    {
+      "Name": "Unchanged Remote DmpCurrentFreshFeature",
+      "Passed": true,
+      "Detail": 1
+    },
+    {
+      "Name": "Feature column/index metadata unchanged",
+      "Passed": true,
+      "Detail": null
+    },
+    {
+      "Name": "Physical business state S1",
+      "Passed": true,
+      "Detail": null
+    },
+    {
+      "Name": "S1 two ordinary recovery revisions",
+      "Passed": true,
+      "Detail": null
+    },
+    {
+      "Name": "Physical business state S2",
+      "Passed": true,
+      "Detail": null
+    },
+    {
+      "Name": "Other slot revision/deadline S2",
+      "Passed": true,
+      "Detail": null
+    },
+    {
+      "Name": "Physical business state S3",
+      "Passed": true,
+      "Detail": null
+    },
+    {
+      "Name": "Other slot revision/deadline S3",
+      "Passed": true,
+      "Detail": null
+    },
+    {
+      "Name": "Physical business state S4",
+      "Passed": true,
+      "Detail": null
+    },
+    {
+      "Name": "Other slot revision/deadline S4",
+      "Passed": true,
+      "Detail": null
+    },
+    {
+      "Name": "Physical business state S5",
+      "Passed": true,
+      "Detail": null
+    },
+    {
+      "Name": "Other slot revision/deadline S5",
+      "Passed": true,
+      "Detail": null
+    },
+    {
+      "Name": "Physical business state S6",
+      "Passed": true,
+      "Detail": null
+    },
+    {
+      "Name": "Other slot revision/deadline S6",
+      "Passed": true,
+      "Detail": null
+    },
+    {
+      "Name": "Physical business state S7",
+      "Passed": true,
+      "Detail": null
+    },
+    {
+      "Name": "Other slot revision/deadline S7",
+      "Passed": true,
+      "Detail": null
+    },
+    {
+      "Name": "Physical business state S8",
+      "Passed": true,
+      "Detail": null
+    },
+    {
+      "Name": "Other slot revision/deadline S8",
+      "Passed": true,
+      "Detail": null
+    },
+    {
+      "Name": "Physical business state S9",
+      "Passed": true,
+      "Detail": null
+    },
+    {
+      "Name": "Other slot revision/deadline S9",
+      "Passed": true,
+      "Detail": null
+    },
+    {
+      "Name": "Physical business state S10",
+      "Passed": true,
+      "Detail": null
+    },
+    {
+      "Name": "Other slot revision/deadline S10",
+      "Passed": true,
+      "Detail": null
+    },
+    {
+      "Name": "Physical business state S11",
+      "Passed": true,
+      "Detail": null
+    },
+    {
+      "Name": "Other slot revision/deadline S11",
+      "Passed": true,
+      "Detail": null
+    },
+    {
+      "Name": "Physical business state S12",
+      "Passed": true,
+      "Detail": null
+    },
+    {
+      "Name": "Other slot revision/deadline S12",
+      "Passed": true,
+      "Detail": null
+    },
+    {
+      "Name": "Physical business state S13",
+      "Passed": true,
+      "Detail": null
+    },
+    {
+      "Name": "Other slot revision/deadline S13",
+      "Passed": true,
+      "Detail": null
+    },
+    {
+      "Name": "Physical business state S14",
+      "Passed": true,
+      "Detail": null
+    },
+    {
+      "Name": "Other slot revision/deadline S14",
+      "Passed": true,
+      "Detail": null
+    },
+    {
+      "Name": "Physical business state S15",
+      "Passed": true,
+      "Detail": null
+    },
+    {
+      "Name": "Other slot revision/deadline S15",
+      "Passed": true,
+      "Detail": null
+    },
+    {
+      "Name": "Physical business state S16",
+      "Passed": true,
+      "Detail": null
+    },
+    {
+      "Name": "Other slot revision/deadline S16",
+      "Passed": true,
+      "Detail": null
+    },
+    {
+      "Name": "Physical business state A1",
+      "Passed": true,
+      "Detail": null
+    },
+    {
+      "Name": "Other slot revision/deadline A1",
+      "Passed": true,
+      "Detail": null
+    },
+    {
+      "Name": "Physical business state A2",
+      "Passed": true,
+      "Detail": null
+    },
+    {
+      "Name": "Other slot revision/deadline A2",
+      "Passed": true,
+      "Detail": null
+    },
+    {
+      "Name": "Physical business state A3",
+      "Passed": true,
+      "Detail": null
+    },
+    {
+      "Name": "Other slot revision/deadline A3",
+      "Passed": true,
+      "Detail": null
+    },
+    {
+      "Name": "Physical business state A4",
+      "Passed": true,
+      "Detail": null
+    },
+    {
+      "Name": "Other slot revision/deadline A4",
+      "Passed": true,
+      "Detail": null
+    },
+    {
+      "Name": "Physical business state A5",
+      "Passed": true,
+      "Detail": null
+    },
+    {
+      "Name": "Other slot revision/deadline A5",
+      "Passed": true,
+      "Detail": null
+    },
+    {
+      "Name": "Physical business state B1",
+      "Passed": true,
+      "Detail": null
+    },
+    {
+      "Name": "Other slot revision/deadline B1",
+      "Passed": true,
+      "Detail": null
+    },
+    {
+      "Name": "Physical business state B2",
+      "Passed": true,
+      "Detail": null
+    },
+    {
+      "Name": "Other slot revision/deadline B2",
+      "Passed": true,
+      "Detail": null
+    },
+    {
+      "Name": "Physical business state B3",
+      "Passed": true,
+      "Detail": null
+    },
+    {
+      "Name": "Other slot revision/deadline B3",
+      "Passed": true,
+      "Detail": null
+    },
+    {
+      "Name": "Physical business state B4",
+      "Passed": true,
+      "Detail": null
+    },
+    {
+      "Name": "Other slot revision/deadline B4",
+      "Passed": true,
+      "Detail": null
+    },
+    {
+      "Name": "Physical business state B5",
+      "Passed": true,
+      "Detail": null
+    },
+    {
+      "Name": "Other slot revision/deadline B5",
+      "Passed": true,
+      "Detail": null
+    },
+    {
+      "Name": "Physical business state C1",
+      "Passed": true,
+      "Detail": null
+    },
+    {
+      "Name": "Other slot revision/deadline C1",
+      "Passed": true,
+      "Detail": null
+    },
+    {
+      "Name": "Physical business state C2",
+      "Passed": true,
+      "Detail": null
+    },
+    {
+      "Name": "Other slot revision/deadline C2",
+      "Passed": true,
+      "Detail": null
+    },
+    {
+      "Name": "Physical business state C3",
+      "Passed": true,
+      "Detail": null
+    },
+    {
+      "Name": "Other slot revision/deadline C3",
+      "Passed": true,
+      "Detail": null
+    },
+    {
+      "Name": "Physical business state C4",
+      "Passed": true,
+      "Detail": null
+    },
+    {
+      "Name": "Other slot revision/deadline C4",
+      "Passed": true,
+      "Detail": null
+    },
+    {
+      "Name": "Physical business state C5",
+      "Passed": true,
+      "Detail": null
+    },
+    {
+      "Name": "Other slot revision/deadline C5",
+      "Passed": true,
+      "Detail": null
+    },
+    {
+      "Name": "Physical business state D1",
+      "Passed": true,
+      "Detail": null
+    },
+    {
+      "Name": "Other slot revision/deadline D1",
+      "Passed": true,
+      "Detail": null
+    },
+    {
+      "Name": "Physical business state D2",
+      "Passed": true,
+      "Detail": null
+    },
+    {
+      "Name": "Other slot revision/deadline D2",
+      "Passed": true,
+      "Detail": null
+    },
+    {
+      "Name": "Physical business state D3",
+      "Passed": true,
+      "Detail": null
+    },
+    {
+      "Name": "Other slot revision/deadline D3",
+      "Passed": true,
+      "Detail": null
+    },
+    {
+      "Name": "Physical business state D4",
+      "Passed": true,
+      "Detail": null
+    },
+    {
+      "Name": "Other slot revision/deadline D4",
+      "Passed": true,
+      "Detail": null
+    },
+    {
+      "Name": "Physical business state D5",
+      "Passed": true,
+      "Detail": null
+    },
+    {
+      "Name": "Other slot revision/deadline D5",
+      "Passed": true,
+      "Detail": null
+    },
+    {
+      "Name": "Physical business state E1",
+      "Passed": true,
+      "Detail": null
+    },
+    {
+      "Name": "Other slot revision/deadline E1",
+      "Passed": true,
+      "Detail": null
+    },
+    {
+      "Name": "Physical business state E2",
+      "Passed": true,
+      "Detail": null
+    },
+    {
+      "Name": "Other slot revision/deadline E2",
+      "Passed": true,
+      "Detail": null
+    },
+    {
+      "Name": "Physical business state E3",
+      "Passed": true,
+      "Detail": null
+    },
+    {
+      "Name": "Other slot revision/deadline E3",
+      "Passed": true,
+      "Detail": null
+    },
+    {
+      "Name": "Physical business state E4",
+      "Passed": true,
+      "Detail": null
+    },
+    {
+      "Name": "Other slot revision/deadline E4",
+      "Passed": true,
+      "Detail": null
+    },
+    {
+      "Name": "Physical business state E5",
+      "Passed": true,
+      "Detail": null
+    },
+    {
+      "Name": "Other slot revision/deadline E5",
+      "Passed": true,
+      "Detail": null
+    },
+    {
+      "Name": "Remote physical business S2",
+      "Passed": true,
+      "Detail": null
+    },
+    {
+      "Name": "Remote physical business A1",
+      "Passed": true,
+      "Detail": null
+    },
+    {
+      "Name": "Remote physical business S3",
+      "Passed": true,
+      "Detail": null
+    },
+    {
+      "Name": "Remote physical business S1",
+      "Passed": true,
+      "Detail": null
+    },
+    {
+      "Name": "Exactly two normal deadline events",
+      "Passed": true,
+      "Detail": [
+        {
+          "EventId": "424bf4e7-8395-4ad4-b38f-fcdba0482c64",
+          "TransactionId": "249d6aa1-52f0-4d80-8cde-4307c5771aec",
+          "StreamId": "slot:faa799c0-62be-4512-a91c-896c00e843fd",
+          "StreamVersion": 16,
+          "EventType": "ConservativeReuseDeadline",
+          "OperationId": "d3fb8390-2fca-443f-9fb7-9ee5c4b97161",
+          "PayloadHash": "3596bb1d7fc421edab89503382166d9858facff651ef27a72080dbfa071c59cc",
+          "State": 2,
+          "Attempts": 1
+        },
+        {
+          "EventId": "d3867378-475f-4005-88f0-ec0ff2eab49c",
+          "TransactionId": "b1a502e8-7eb1-4b6e-b2a4-49858c681c16",
+          "StreamId": "slot:faa799c0-62be-4512-a91c-896c00e843fd",
+          "StreamVersion": 17,
+          "EventType": "ConservativeReuseDeadline",
+          "OperationId": "f7026336-fd5c-495e-8adf-b28120f8c398",
+          "PayloadHash": "5dacaab9b6a14b5a9472b016331bb83e5c7bd18543e5ffb322b8c932004ec243",
+          "State": 2,
+          "Attempts": 1
+        }
+      ]
+    },
+    {
+      "Name": "Exactly two system Recover audits",
+      "Passed": true,
+      "Detail": [
+        {
+          "AuditId": "93236841-121b-4eed-b86a-9ba109c84563",
+          "Kind": "Recover",
+          "ActorId": "",
+          "ActorRole": -1,
+          "OperationId": "d3fb8390-2fca-443f-9fb7-9ee5c4b97161",
+          "Reason": "System transaction",
+          "SubjectId": "faa799c0-62be-4512-a91c-896c00e843fd",
+          "OccurredUtc": "2026-11-28T12:25:05.8442600+00:00"
+        },
+        {
+          "AuditId": "9b838420-7426-443a-bab3-6814c079065b",
+          "Kind": "Recover",
+          "ActorId": "",
+          "ActorRole": -1,
+          "OperationId": "f7026336-fd5c-495e-8adf-b28120f8c398",
+          "Reason": "System transaction",
+          "SubjectId": "faa799c0-62be-4512-a91c-896c00e843fd",
+          "OccurredUtc": "2026-11-28T12:32:15.0972943+00:00"
+        }
+      ]
+    },
+    {
+      "Name": "Existing outbox records unchanged",
+      "Passed": true,
+      "Detail": null
+    },
+    {
+      "Name": "Existing audit records unchanged",
+      "Passed": true,
+      "Detail": null
+    },
+    {
+      "Name": "74 unique delivered events match74 exact SQL receipts",
+      "Passed": true,
+      "Detail": []
+    },
+    {
+      "Name": "4accounts3products4offers2purchases5ledger800and7movements preserved",
+      "Passed": true,
+      "Detail": null
+    },
+    {
+      "Name": "A1price80stock1 S2price50stock0 preserved",
+      "Passed": true,
+      "Detail": null
+    },
+    {
+      "Name": "Actual A1quote80 shown without confirm",
+      "Passed": true,
+      "Detail": {
+        "Message": "Ball bearings (bag of 1,000): confirmar retirada por 80 créditos?",
+        "PositiveLabel": "Confirmar",
+        "CancelLabel": "Cancelar",
+        "IsLoaded": true,
+        "IsVisible": true
+      }
+    },
+    {
+      "Name": "Actual quote cancelled",
+      "Passed": true,
+      "Detail": null
+    },
+    {
+      "Name": "Protected file preserved fresh-demo.dpapi",
+      "Passed": true,
+      "Detail": null
+    },
+    {
+      "Name": "Protected file preserved identity.dpapi",
+      "Passed": true,
+      "Detail": null
+    },
+    {
+      "Name": "Protected file preserved synthetic-account.dpapi",
+      "Passed": true,
+      "Detail": null
+    },
+    {
+      "Name": "Exclusive file marketplace.accdb",
+      "Passed": true,
+      "Detail": null
+    },
+    {
+      "Name": "Exclusive file marketplace.accdb.writer.lock",
+      "Passed": true,
+      "Detail": null
+    },
+    {
+      "Name": "No ACE sidecar",
+      "Passed": true,
+      "Detail": null
+    },
+    {
+      "Name": "Cleanup drains session1",
+      "Passed": true,
+      "Detail": {
+        "Utc": "2026-11-28T12:31:12.03649+00:00",
+        "ConsumerPid": 26660,
+        "CleanupCompletedBeforeWatchdogShutdown": true,
+        "PendingWorkers": 0,
+        "OpenProviderSessions": 0,
+        "ScrollChromeRegistrations": 0
+      }
+    },
+    {
+      "Name": "Normal launcher exit session1",
+      "Passed": true,
+      "Detail": null
+    },
+    {
+      "Name": "Lease deleted session1",
+      "Passed": true,
+      "Detail": null
+    },
+    {
+      "Name": "No attempt-bound traffic session1",
+      "Passed": true,
+      "Detail": null
+    },
+    {
+      "Name": "No LIGHT withdrawal/status TX session1",
+      "Passed": true,
+      "Detail": null
+    },
+    {
+      "Name": "Cleanup drains session2",
+      "Passed": true,
+      "Detail": {
+        "Utc": "2026-11-28T12:33:12.4552349+00:00",
+        "ConsumerPid": 23752,
+        "CleanupCompletedBeforeWatchdogShutdown": true,
+        "PendingWorkers": 0,
+        "OpenProviderSessions": 0,
+        "ScrollChromeRegistrations": 0
+      }
+    },
+    {
+      "Name": "Normal launcher exit session2",
+      "Passed": true,
+      "Detail": null
+    },
+    {
+      "Name": "Lease deleted session2",
+      "Passed": true,
+      "Detail": null
+    },
+    {
+      "Name": "No attempt-bound traffic session2",
+      "Passed": true,
+      "Detail": null
+    },
+    {
+      "Name": "No LIGHT withdrawal/status TX session2",
+      "Passed": true,
+      "Detail": null
+    },
+    {
+      "Name": "Owned emulator stopped after family closure",
+      "Passed": true,
+      "Detail": null
+    },
+    {
+      "Name": "SQLonline scoped sessions0 shared server running",
+      "Passed": true,
+      "Detail": null
+    },
+    {
+      "Name": "Frozen identities before",
+      "Passed": true,
+      "Detail": null
+    },
+    {
+      "Name": "Frozen identities after",
+      "Passed": true,
+      "Detail": null
+    },
+    {
+      "Name": "Additive50file app-bound reader verified",
+      "Passed": true,
+      "Detail": null
+    },
+    {
+      "Name": "before-app-bound-reader-bindings.json",
+      "Passed": true,
+      "Detail": null
+    },
+    {
+      "Name": "after-app-bound-reader-bindings.json",
+      "Passed": true,
+      "Detail": null
+    },
+    {
+      "Name": "Actual loaded DungeonMarketplace.Desktop.dll",
+      "Passed": true,
+      "Detail": null
+    },
+    {
+      "Name": "Actual loaded DungeonMarketplace.Core.dll",
+      "Passed": true,
+      "Detail": null
+    },
+    {
+      "Name": "Actual loaded DungeonMarketplace.Persistence.dll",
+      "Passed": true,
+      "Detail": null
+    },
+    {
+      "Name": "Actual loaded DungeonMarketplace.Integrations.dll",
+      "Passed": true,
+      "Detail": null
+    },
+    {
+      "Name": "No admitted command in own actual calls",
+      "Passed": true,
+      "Detail": null
+    },
+    {
+      "Name": "No remaining product runtime",
+      "Passed": true,
+      "Detail": []
+    }
+  ],
+  "OwnBusinessAdmissions": 0,
+  "McpCalls": 89,
+  "PreservedFailedDraftExpectation": 1,
+  "EventsBefore": 72,
+  "EventsAfter": 74,
+  "ExactReceipts": 74,
+  "LedgerSum": 800,
+  "Runtime": [],
+  "Scope": "Own exact final17 app and bound reader, two normal sessions; zero new business/config/stock/import/financial effects. Two declared ConservativeReuseDeadline events and Recover audits on S1 are the only selected-state delta. No retained/prepared normal/f5/e313 database was opened."
+}

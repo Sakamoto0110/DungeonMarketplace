@@ -1,0 +1,31 @@
+{
+  "Passed": true,
+  "FinalApplication": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\work\\desktop-publish\\fresh-demo-delivery-20261128-16",
+  "FinalTools": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\work\\desktop-publish\\fresh-demo-tools-20261128-16-final",
+  "ManagedAssemblies": [
+    {
+      "Path": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\work\\desktop-publish\\fresh-demo-delivery-20261128-16\\DungeonMarketplace.Desktop.dll",
+      "Sha256": "0599E770E3FFBD98AAD8C21DEA28915A975A5BF408B558CEA869DD7589826EDC",
+      "LoadedModuleVersionId": "79e00213-6a23-4b29-95ba-f17768a99d63"
+    },
+    {
+      "Path": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\work\\desktop-publish\\fresh-demo-delivery-20261128-16\\DungeonMarketplace.Core.dll",
+      "Sha256": "D14F1F5149C48EAF60B39F44BB9C9E2B3A6FE6E4BA5927CFD5A0D194E7616F8E",
+      "LoadedModuleVersionId": "a694048c-294e-4ad4-aeb1-2da711e11ac3"
+    },
+    {
+      "Path": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\work\\desktop-publish\\fresh-demo-delivery-20261128-16\\DungeonMarketplace.Persistence.dll",
+      "Sha256": "CD9013655304D9A9DC2E0FAE0ECA337EB759B4CCF62D2CF0A93535693E27F22D",
+      "LoadedModuleVersionId": "2801da0e-893a-4df7-8147-0f8505554960"
+    },
+    {
+      "Path": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\work\\desktop-publish\\fresh-demo-delivery-20261128-16\\DungeonMarketplace.Integrations.dll",
+      "Sha256": "6FCE02057C404454409E894E36100B06EE3EB0DDFE1A684B9BD2CD4EA61B9DB4",
+      "LoadedModuleVersionId": "c5476d3e-9aef-4d5e-aa0e-ca779f755e6a"
+    }
+  ],
+  "F5Candidate09TranscriptSha256": "1B9E396DAAB4458582F79D0C0A562E0A7503BAEEBAB8176FAB6A5973852EC67A",
+  "Final16E313TranscriptSha256": "9D1AE7C507A9ECC1F31673EA3AE1790F4797028190912D3D71D626D04325928A",
+  "ByteCopyManifestSha256": "0651DE87EE5884FAA60617E1A79C5EF77656B3A6179F20A44984784D05ED26EF",
+  "Scope": "Final16 is exact byte copy of actual final09 consumer and tools; final16+final tools were then executed readonly on retained e313. F5 final09 persistence/context/profile/modal checks use identical loaded hashes/MVIDs. The two declared writes ran earlier on candidate06, never replayed; subsequent UI-only changes and preserved provider binaries are explicitly distinguished."
+}

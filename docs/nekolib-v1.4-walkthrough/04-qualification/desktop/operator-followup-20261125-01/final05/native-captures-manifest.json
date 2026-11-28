@@ -1,0 +1,296 @@
+[
+  {
+    "Image": "account.jpg",
+    "Sha256": "B208A654A01A93B22393F410DA1C287EFAB3942F7D36D64DE39FFF7DA19FC221",
+    "MetadataHash": "981B78E25A5322C3B283534DF2C9E399B308B928150B572B9B37B7559C96F4B6",
+    "CompanionMatches": true,
+    "Native": {
+      "Stage": "operator-account",
+      "Utc": "2026-11-25T17:10:39.3754995-03:00",
+      "Pid": 42108,
+      "Hwnd": 3412910,
+      "Left": 2552,
+      "Top": -356,
+      "Right": 3648,
+      "Bottom": 1532,
+      "ClientWidth": 1080,
+      "ClientHeight": 1849,
+      "Dpi": 96,
+      "Visible": true,
+      "IsZoomed": true,
+      "Monitor": {
+        "Left": 2560,
+        "Top": -348,
+        "Right": 3640,
+        "Bottom": 1572
+      },
+      "WorkArea": {
+        "Left": 2560,
+        "Top": -348,
+        "Right": 3640,
+        "Bottom": 1524
+      },
+      "RestoreLeft": 2700,
+      "RestoreTop": -200
+    },
+    "Window": {
+      "app": "process:C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\work\\desktop-publish\\fresh-demo-delivery-20261125-05\\DungeonMarketplace.Desktop.exe",
+      "id": 3412910,
+      "title": "NEKO MARKETPLACE — Demonstração"
+    },
+    "Screenshot": {
+      "height": 1872,
+      "id": "screenshot-0",
+      "originX": 2560,
+      "originY": -348,
+      "width": 1080,
+      "zIndex": 0
+    },
+    "ObservedUtc": "2026-11-25T20:11:00.631Z"
+  },
+  {
+    "Image": "system-diagnostic-buttons.jpg",
+    "Sha256": "752D4F59959436B9B916AA9CE33714D0287E90F2F8F5C80FF4C20668FF2D22AB",
+    "MetadataHash": "200A41E77EA8E2A03907CE8D43C4D5122937C379EF57172B37F5242CD26EA8FD",
+    "CompanionMatches": true,
+    "Native": {
+      "Stage": "operator-system",
+      "Utc": "2026-11-25T17:11:06.1687389-03:00",
+      "Pid": 42108,
+      "Hwnd": 3412910,
+      "Left": 2552,
+      "Top": -356,
+      "Right": 3648,
+      "Bottom": 1532,
+      "ClientWidth": 1080,
+      "ClientHeight": 1849,
+      "Dpi": 96,
+      "Visible": true,
+      "IsZoomed": true,
+      "Monitor": {
+        "Left": 2560,
+        "Top": -348,
+        "Right": 3640,
+        "Bottom": 1572
+      },
+      "WorkArea": {
+        "Left": 2560,
+        "Top": -348,
+        "Right": 3640,
+        "Bottom": 1524
+      },
+      "RestoreLeft": 2700,
+      "RestoreTop": -200
+    },
+    "Window": {
+      "app": "process:C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\work\\desktop-publish\\fresh-demo-delivery-20261125-05\\DungeonMarketplace.Desktop.exe",
+      "id": 3412910,
+      "title": "NEKO MARKETPLACE — Demonstração"
+    },
+    "Screenshot": {
+      "height": 1872,
+      "id": "screenshot-0",
+      "originX": 2560,
+      "originY": -348,
+      "width": 1080,
+      "zIndex": 0
+    },
+    "ObservedUtc": "2026-11-25T20:11:13.084Z"
+  },
+  {
+    "Image": "stock-spring-operator-preview.jpg",
+    "Sha256": "B9C9E6703549488173C44A665384563A3336CEA68D8664E5E0E5A8BD54963578",
+    "MetadataHash": "567143D4990CB210DA958C146CF7868242C00B934473604E038C3076ADE3ECA2",
+    "CompanionMatches": true,
+    "Native": {
+      "Stage": "stock-spring-clean",
+      "Utc": "2026-11-25T17:11:19.0264879-03:00",
+      "Pid": 42108,
+      "Hwnd": 3412910,
+      "Left": 2552,
+      "Top": -356,
+      "Right": 3648,
+      "Bottom": 1532,
+      "ClientWidth": 1080,
+      "ClientHeight": 1849,
+      "Dpi": 96,
+      "Visible": true,
+      "IsZoomed": true,
+      "Monitor": {
+        "Left": 2560,
+        "Top": -348,
+        "Right": 3640,
+        "Bottom": 1572
+      },
+      "WorkArea": {
+        "Left": 2560,
+        "Top": -348,
+        "Right": 3640,
+        "Bottom": 1524
+      },
+      "RestoreLeft": 2700,
+      "RestoreTop": -200
+    },
+    "Window": {
+      "app": "process:C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\work\\desktop-publish\\fresh-demo-delivery-20261125-05\\DungeonMarketplace.Desktop.exe",
+      "id": 3412910,
+      "title": "NEKO MARKETPLACE — Demonstração"
+    },
+    "Screenshot": {
+      "height": 1872,
+      "id": "screenshot-0",
+      "originX": 2560,
+      "originY": -348,
+      "width": 1080,
+      "zIndex": 0
+    },
+    "ObservedUtc": "2026-11-25T20:11:24.979Z"
+  },
+  {
+    "Image": "stock-unmapped-allocation.jpg",
+    "Sha256": "DD92C924E14E129EC3BC55D9EBC92F931449E7ECBEC2DC656CB0C0138DA07A30",
+    "MetadataHash": "F3D70685D5B2241D559BA691BEB3C7C59843F993255678E8EC317E6D35810EC9",
+    "CompanionMatches": true,
+    "Native": {
+      "Stage": "stock-unmapped-eligible",
+      "Utc": "2026-11-25T17:11:29.5446613-03:00",
+      "Pid": 42108,
+      "Hwnd": 3412910,
+      "Left": 2552,
+      "Top": -356,
+      "Right": 3648,
+      "Bottom": 1532,
+      "ClientWidth": 1080,
+      "ClientHeight": 1849,
+      "Dpi": 96,
+      "Visible": true,
+      "IsZoomed": true,
+      "Monitor": {
+        "Left": 2560,
+        "Top": -348,
+        "Right": 3640,
+        "Bottom": 1572
+      },
+      "WorkArea": {
+        "Left": 2560,
+        "Top": -348,
+        "Right": 3640,
+        "Bottom": 1524
+      },
+      "RestoreLeft": 2700,
+      "RestoreTop": -200
+    },
+    "Window": {
+      "app": "process:C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\work\\desktop-publish\\fresh-demo-delivery-20261125-05\\DungeonMarketplace.Desktop.exe",
+      "id": 3412910,
+      "title": "NEKO MARKETPLACE — Demonstração"
+    },
+    "Screenshot": {
+      "height": 1872,
+      "id": "screenshot-0",
+      "originX": 2560,
+      "originY": -348,
+      "width": 1080,
+      "zIndex": 0
+    },
+    "ObservedUtc": "2026-11-25T20:11:39.642Z"
+  },
+  {
+    "Image": "stock-locker-actual-identity.jpg",
+    "Sha256": "4352FA34B4AB7E35087712508950A2F1E6A46CC82EB61478B10D3345287794E6",
+    "MetadataHash": "05EDE027EA9E5636882D69EE35C0AA05BD3680C362DD1AA0770894AB7811AE4F",
+    "CompanionMatches": true,
+    "Native": {
+      "Stage": "stock-locker-identity",
+      "Utc": "2026-11-25T17:11:44.7321065-03:00",
+      "Pid": 42108,
+      "Hwnd": 3412910,
+      "Left": 2552,
+      "Top": -356,
+      "Right": 3648,
+      "Bottom": 1532,
+      "ClientWidth": 1080,
+      "ClientHeight": 1849,
+      "Dpi": 96,
+      "Visible": true,
+      "IsZoomed": true,
+      "Monitor": {
+        "Left": 2560,
+        "Top": -348,
+        "Right": 3640,
+        "Bottom": 1572
+      },
+      "WorkArea": {
+        "Left": 2560,
+        "Top": -348,
+        "Right": 3640,
+        "Bottom": 1524
+      },
+      "RestoreLeft": 2700,
+      "RestoreTop": -200
+    },
+    "Window": {
+      "app": "process:C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\work\\desktop-publish\\fresh-demo-delivery-20261125-05\\DungeonMarketplace.Desktop.exe",
+      "id": 3412910,
+      "title": "NEKO MARKETPLACE — Demonstração"
+    },
+    "Screenshot": {
+      "height": 1872,
+      "id": "screenshot-0",
+      "originX": 2560,
+      "originY": -348,
+      "width": 1080,
+      "zIndex": 0
+    },
+    "ObservedUtc": "2026-11-25T20:11:53.072Z"
+  },
+  {
+    "Image": "stock-locker-numeric-fields-scrolled.jpg",
+    "Sha256": "2633F954F2583E55CB80991239B7A4AB8B0B0D92195BF9962B9BDF162868E91A",
+    "MetadataHash": "AA6954BE4DF2246474938A82E365D19CC9E3261AECD03173BA6A8C0517E63D88",
+    "CompanionMatches": true,
+    "Native": {
+      "Stage": "stock-locker-scrolled",
+      "Utc": "2026-11-25T17:11:58.2057281-03:00",
+      "Pid": 42108,
+      "Hwnd": 3412910,
+      "Left": 2552,
+      "Top": -356,
+      "Right": 3648,
+      "Bottom": 1532,
+      "ClientWidth": 1080,
+      "ClientHeight": 1849,
+      "Dpi": 96,
+      "Visible": true,
+      "IsZoomed": true,
+      "Monitor": {
+        "Left": 2560,
+        "Top": -348,
+        "Right": 3640,
+        "Bottom": 1572
+      },
+      "WorkArea": {
+        "Left": 2560,
+        "Top": -348,
+        "Right": 3640,
+        "Bottom": 1524
+      },
+      "RestoreLeft": 2700,
+      "RestoreTop": -200
+    },
+    "Window": {
+      "app": "process:C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\work\\desktop-publish\\fresh-demo-delivery-20261125-05\\DungeonMarketplace.Desktop.exe",
+      "id": 3412910,
+      "title": "NEKO MARKETPLACE — Demonstração"
+    },
+    "Screenshot": {
+      "height": 1872,
+      "id": "screenshot-0",
+      "originX": 2560,
+      "originY": -348,
+      "width": 1080,
+      "zIndex": 0
+    },
+    "ObservedUtc": "2026-11-25T20:12:03.62Z"
+  }
+]

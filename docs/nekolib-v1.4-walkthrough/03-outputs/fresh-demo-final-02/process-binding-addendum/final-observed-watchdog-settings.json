@@ -1,0 +1,16 @@
+{
+  "ConsumerPid": 6592,
+  "Target": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\work\\desktop-publish\\fresh-demo-delivery-20261125-02\\DungeonMarketplace.Desktop.exe",
+  "ActiveHandshake": true,
+  "HostingMode": "Sidecar",
+  "UiResponsiveness": {
+    "enabled": true,
+    "state": "warming_up",
+    "pid": 6592,
+    "windowHandle": null,
+    "consecutiveFailureMs": 0,
+    "timeoutMs": 15000,
+    "startupGraceMs": 30000,
+    "lastErrorCode": 0
+  }
+}

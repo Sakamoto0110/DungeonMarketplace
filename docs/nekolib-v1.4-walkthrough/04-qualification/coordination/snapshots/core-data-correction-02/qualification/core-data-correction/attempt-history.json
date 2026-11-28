@@ -1,0 +1,29 @@
+{
+  "GeneratedUtc": "2026-11-25T00:22:19.901146+00:00",
+  "RunId": "core-sync-fix-attempt-02",
+  "Attempts": [
+    {
+      "RunId": "core-sync-fix-attempt-01",
+      "Path": "qualification/core-data/core-sync-fix-attempt-01/results.json",
+      "Passed": false,
+      "CaseCount": 27,
+      "PassedCases": 26,
+      "Failures": [
+        {
+          "Id": "SYNC-BACKLOG",
+          "Assertion": "Cursor wrap revisits earlier repaired parent and then its ordered child",
+          "SafeError": "AssertionFailure"
+        }
+      ]
+    },
+    {
+      "RunId": "core-sync-fix-attempt-02",
+      "Path": "qualification/core-data/core-sync-fix-attempt-02/results.json",
+      "Passed": true,
+      "CaseCount": 27,
+      "PassedCases": 27,
+      "Failures": []
+    }
+  ],
+  "ProductBinariesUnchangedAfterAttempt01": true
+}

@@ -1,0 +1,23 @@
+{
+  "Utc": "2026-11-25T01:38:07.3933717Z",
+  "RunId": "integrations-final-20261125-01",
+  "Passed": true,
+  "Scope": "Read-only owned-process, all CoreData runtime login sessions, ACE lock files, shared-server running metadata and exact-secret text scan",
+  "OwnedProcesses": [],
+  "AccessLockFiles": [],
+  "Sql": {
+    "WaveRuntimeSessions": 0,
+    "CanonicalDatabaseState": "ONLINE"
+  },
+  "SharedSqlContainerRunning": [
+    "nekolib-sqlserver|Up 6 hours|127.0.0.1:1433->1433/tcp"
+  ],
+  "SecretScan": {
+    "FilesScanned": 255,
+    "ScopedApplicationCredentialsChecked": 27,
+    "InfrastructureCredentialChecked": true,
+    "MatchedPaths": [],
+    "SecretsPrinted": false,
+    "Scope": "Exact authorized infrastructure/generated app values; not a general independent audit"
+  }
+}

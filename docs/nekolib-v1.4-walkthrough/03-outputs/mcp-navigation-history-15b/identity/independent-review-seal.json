@@ -1,0 +1,12 @@
+{
+  "Schema": "DungeonMarketplace.IndependentReviewSeal/1",
+  "Utc": "2026-11-28T07:12:54.0178106Z",
+  "Disposition": "ACCEPTED_SCOPED_MCP_NAVIGATION_MAINTENANCE_HISTORY_15B",
+  "ReportSha256": "2BAD4302FC099B332E214FF13E390B7D5CA55AD65C1DFBEE92C461C509401777",
+  "IdentitySha256": "C402B0A8A8191D2764C8A914695ABCFDE9A3D62ABD79DDB627D743DAF89B855A",
+  "EvidenceManifestSha256": "BB5A37A91465EB37DEA4B476A63AD2AA618D3959C5BEE00E731C4B7ABB34EF6F",
+  "EvidenceFiles": 107,
+  "EvidenceMismatches": [],
+  "Verified": true,
+  "Scope": "Exact15b scoped independent acceptance. Original15 rejected packet/capture/seals preserved. Manifest excludes only itself and this seal; stale-arrangement and helper failures retained. Runtime/provider ownership released with this sealed handoff."
+}

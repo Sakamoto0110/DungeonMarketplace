@@ -1,0 +1,82 @@
+{
+  "contractVersion": "dmp-contracts/1.0.0",
+  "frozenForCoordinatorAcceptanceUtc": "2026-11-24T21:35:47.3383664+00:00",
+  "outputRoot": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace",
+  "sourceHandoff": "C:\\Users\\Nekovih\\.codex\\visualizations\\2026\\11\\24\\01a20f2b-4f8e-73c0-99e8-c6c6c42916ba\\DungeonMarketplace-architecture-and-handoff.md",
+  "sourceHandoffSha256AtClosure": "2c49c4e4211333b0a71840499e7424e52bccc2411fd2e6a5a5db6fd9cdfcaf37",
+  "checks": {
+    "jsonParsed": true,
+    "traceCount": 3,
+    "traceIdsUnique": true,
+    "missingLocalMarkdownLinks": [],
+    "moduleRows": 15,
+    "acceptanceRows": 7,
+    "faultRows": 17,
+    "allowedDocsRead": "Allowed and exact marker matched",
+    "implementationTestsRun": false,
+    "independentReviewCompleted": false
+  },
+  "limits": [
+    "No runtime/provider/hardware evidence",
+    "Internal persistence API freeze required before cross-owner adapter implementation",
+    "Read isolation not established; complete independent audit UNKNOWN"
+  ],
+  "closure": "no ongoing writer/process owned by T00; no implementation started",
+  "files": [
+    {
+      "path": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\contracts\\decisions-and-roles.md",
+      "bytes": 5714,
+      "sha256": "78cc927f8d2c4cea946337c97b2623cf538af4334414337fc89470744dedf32f"
+    },
+    {
+      "path": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\contracts\\domain-and-events.md",
+      "bytes": 9348,
+      "sha256": "46cc41054415b25b3f892c053b70cf48e2ebe2ff70e6ef76a27beff8ba94d1d9"
+    },
+    {
+      "path": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\contracts\\fixtures\\three-traces.json",
+      "bytes": 5656,
+      "sha256": "7eb72a6d69c856fced81cff734a2024fb98df6a052dd2ac5cb65e78aca575e43"
+    },
+    {
+      "path": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\contracts\\public-api.md",
+      "bytes": 11487,
+      "sha256": "bdf98aeb413545228a9bb4bfc2e3e10b76addbabf54f4cd5741f03ca8b9a8c30"
+    },
+    {
+      "path": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\contracts\\README.md",
+      "bytes": 4065,
+      "sha256": "4307dfe842e5c48ae5ffe3e8f728614565c47f72e8536e4bc8cd1dd14e32f68d"
+    },
+    {
+      "path": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\qualification\\contracts\\canaries\\allowed-doc.md",
+      "bytes": 63,
+      "sha256": "92707e4865e0aa8675bef51d418867614cb670a63679440c732ab759d944647d"
+    },
+    {
+      "path": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\qualification\\contracts\\canaries\\docs-read.json",
+      "bytes": 660,
+      "sha256": "ddebeeadd26a52838940b0125c0a5081f6abe09a0f4abbf780ec584633c5027d"
+    },
+    {
+      "path": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\qualification\\contracts\\evidence-template.json",
+      "bytes": 915,
+      "sha256": "124352acdcc6410bf072185e51d45aad93bc7eb5b1092110d690fe10160bb8be"
+    },
+    {
+      "path": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\qualification\\contracts\\final-report.md",
+      "bytes": 5061,
+      "sha256": "ae9cef3cd4121c304e55281387559a39e35332be91f4fedc5b3116661618acc7"
+    },
+    {
+      "path": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\qualification\\contracts\\matrix.md",
+      "bytes": 7954,
+      "sha256": "7961d1a6a95813e8a38e6b59d330b03b74573b1114662febc07229194863c230"
+    },
+    {
+      "path": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\qualification\\contracts\\read-controls.md",
+      "bytes": 1758,
+      "sha256": "46845cc7558b8b38c0d0df092bbc9c69c535973ec6240dc67fda79875ecf70f6"
+    }
+  ]
+}

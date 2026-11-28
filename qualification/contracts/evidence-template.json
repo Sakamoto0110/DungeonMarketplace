@@ -1,0 +1,21 @@
+{
+  "runId": "",
+  "testIds": [],
+  "requirementIds": [],
+  "contractVersion": "dmp-contracts/1.0.0",
+  "buildRevision": null,
+  "classification": "Unimplemented",
+  "startedUtc": null,
+  "endedUtc": null,
+  "environment": { "os": null, "tfm": "net9.0-windows", "rid": "win-x64", "processBitness": 64, "clr": null, "packages": {}, "providers": {}, "boards": {} },
+  "fixture": { "namespace": "", "startingCounts": {}, "actorRole": null, "safeActorId": null },
+  "correlation": { "operationId": null, "purchaseId": null, "unitId": null, "attemptId": null, "transactionId": null, "eventIds": [] },
+  "injectionPoint": null,
+  "expected": {},
+  "observed": {},
+  "processes": { "consumerPid": null, "hostPid": null, "replacementPid": null, "peerPid": null, "nativeWindowRect": null, "dpi": null, "ownedCleanupConfirmed": false },
+  "sanitizedEvidence": [],
+  "limitations": [],
+  "rerunOf": null,
+  "reviewer": null
+}

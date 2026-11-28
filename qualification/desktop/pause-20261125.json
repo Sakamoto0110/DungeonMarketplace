@@ -1,0 +1,39 @@
+{
+  "Utc": "2026-11-25T11:20:50.9935798+00:00",
+  "PausedByOwner": true,
+  "OwnedProcesses": [],
+  "AccessProviderLockFiles": [],
+  "WriterFileLeaseReleased": true,
+  "TerminalMutexReleased": true,
+  "TerminalId": "DMP-FRESH-71aba2f594d34a9f",
+  "SqlDatabase": "DungeonMarketplace_FreshDemo_71aba2f594d34a9f",
+  "DataDirectory": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\work\\fresh-demo\\installation-20261125-01",
+  "Publication": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\work\\desktop-publish\\fresh-demo-candidate-02",
+  "ArtifactHashes": [
+    {
+      "Path": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\work\\desktop-publish\\fresh-demo-candidate-02\\DungeonMarketplace.Desktop.exe",
+      "Bytes": 156672,
+      "Sha256": "05D0ED9FC26EDE382F502D49C0268AB1056FD920916C8241E5F14F882189D322"
+    },
+    {
+      "Path": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\work\\desktop-publish\\fresh-demo-candidate-02\\DungeonMarketplace.Desktop.dll",
+      "Bytes": 252928,
+      "Sha256": "4FCDB8ACBB5E8556D12419AB81C113F4EBB67BF19E550BC3EBDA3C0570FE6031"
+    },
+    {
+      "Path": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\work\\desktop-publish\\fresh-demo-candidate-02\\DungeonMarketplace.Core.dll",
+      "Bytes": 112640,
+      "Sha256": "B3A4678A12B71B93507E635CBA19932F601CA7B44B123A25AFC96B14336E9589"
+    },
+    {
+      "Path": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\work\\desktop-publish\\fresh-demo-candidate-02\\DungeonMarketplace.Persistence.dll",
+      "Bytes": 384000,
+      "Sha256": "CC97A7B07D29DB0C6DE26E5E27F67576B9429D1A28970EA7F9BD2C8638AC6CFD"
+    },
+    {
+      "Path": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\work\\desktop-publish\\fresh-demo-candidate-02\\DungeonMarketplace.Integrations.dll",
+      "Bytes": 85504,
+      "Sha256": "AB0225D05B59F3EF6B8F53392A0707031CAB42C7B0698EBF8CE839BF948E1556"
+    }
+  ]
+}

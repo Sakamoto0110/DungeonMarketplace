@@ -1,0 +1,130 @@
+[
+  {
+    "File": "01-profile-navigation-transcript.json",
+    "Complete": true,
+    "Passed": true,
+    "Calls": 45,
+    "PassedCalls": 45,
+    "FailedCalls": 0
+  },
+  {
+    "File": "02-history-display-transcript.json",
+    "Complete": true,
+    "Passed": true,
+    "Calls": 28,
+    "PassedCalls": 28,
+    "FailedCalls": 0
+  },
+  {
+    "File": "03-readonly-evaluations-transcript.json",
+    "Complete": true,
+    "Passed": true,
+    "Calls": 10,
+    "PassedCalls": 10,
+    "FailedCalls": 0
+  },
+  {
+    "File": "04-protocol-expiry-transcript.json",
+    "Complete": true,
+    "Passed": true,
+    "Calls": 11,
+    "PassedCalls": 11,
+    "FailedCalls": 0
+  },
+  {
+    "File": "05b-normal-close-transcript.json",
+    "Complete": true,
+    "Passed": true,
+    "Calls": 1,
+    "PassedCalls": 1,
+    "FailedCalls": 0
+  },
+  {
+    "File": "06-normal-sync-transcript.json",
+    "Complete": true,
+    "Passed": true,
+    "Calls": 3,
+    "PassedCalls": 3,
+    "FailedCalls": 0
+  },
+  {
+    "File": "07-locker-binding-transcript.json",
+    "Complete": true,
+    "Passed": false,
+    "Calls": 5,
+    "PassedCalls": 0,
+    "FailedCalls": 5
+  },
+  {
+    "File": "08-fresh-locker-binding-transcript.json",
+    "Complete": true,
+    "Passed": true,
+    "Calls": 6,
+    "PassedCalls": 6,
+    "FailedCalls": 0
+  },
+  {
+    "File": "09-compact-multi-binding-transcript.json",
+    "Complete": true,
+    "Passed": true,
+    "Calls": 6,
+    "PassedCalls": 6,
+    "FailedCalls": 0
+  },
+  {
+    "File": "10-compact-supervision-transcript.json",
+    "Complete": true,
+    "Passed": true,
+    "Calls": 2,
+    "PassedCalls": 2,
+    "FailedCalls": 0
+  },
+  {
+    "File": "11-compact-spring-maintenance-transcript.json",
+    "Complete": true,
+    "Passed": true,
+    "Calls": 3,
+    "PassedCalls": 3,
+    "FailedCalls": 0
+  },
+  {
+    "File": "12-compact-locker-maintenance-transcript.json",
+    "Complete": true,
+    "Passed": true,
+    "Calls": 4,
+    "PassedCalls": 4,
+    "FailedCalls": 0
+  },
+  {
+    "File": "13-compact-emulator-transcript.json",
+    "Complete": true,
+    "Passed": true,
+    "Calls": 3,
+    "PassedCalls": 3,
+    "FailedCalls": 0
+  },
+  {
+    "File": "14-compact-accounts-transcript.json",
+    "Complete": true,
+    "Passed": true,
+    "Calls": 2,
+    "PassedCalls": 2,
+    "FailedCalls": 0
+  },
+  {
+    "File": "15-compact-client-disabled-transcript.json",
+    "Complete": true,
+    "Passed": true,
+    "Calls": 3,
+    "PassedCalls": 3,
+    "FailedCalls": 0
+  },
+  {
+    "File": "16-compact-sync-close-transcript.json",
+    "Complete": true,
+    "Passed": true,
+    "Calls": 5,
+    "PassedCalls": 5,
+    "FailedCalls": 0
+  }
+]

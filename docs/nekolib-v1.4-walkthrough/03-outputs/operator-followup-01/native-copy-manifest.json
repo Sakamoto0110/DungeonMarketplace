@@ -1,0 +1,46 @@
+{
+  "scope": "Exact final05 native originals; same publication, no image editing; independent targeted verdict pending",
+  "files": [
+    {
+      "file": "account.jpg",
+      "source": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\qualification\\desktop\\operator-followup-20261125-01\\final-captures05\\account.jpg",
+      "sha256": "B208A654A01A93B22393F410DA1C287EFAB3942F7D36D64DE39FFF7DA19FC221",
+      "caption": "Account with explicit signout; retained synthetic customer has990credits and one settled10-credit purchase."
+    },
+    {
+      "file": "system-diagnostic-buttons.jpg",
+      "source": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\qualification\\desktop\\operator-followup-20261125-01\\final-captures05\\system-diagnostic-buttons.jpg",
+      "sha256": "752D4F59959436B9B916AA9CE33714D0287E90F2F8F5C80FF4C20668FF2D22AB",
+      "caption": "Superuser System panel:16Spring and25Locker BUTTONS; lamps are in the verified emulator."
+    },
+    {
+      "file": "stock-spring-operator-preview.jpg",
+      "source": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\qualification\\desktop\\operator-followup-20261125-01\\final-captures05\\stock-spring-operator-preview.jpg",
+      "sha256": "B9C9E6703549488173C44A665384563A3336CEA68D8664E5E0E5A8BD54963578",
+      "caption": "Operator replenishment: current product/capacity as facts, quantity and live preview; observation optional. The7\u21929draft is not submitted."
+    },
+    {
+      "file": "stock-unmapped-allocation.jpg",
+      "source": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\qualification\\desktop\\operator-followup-20261125-01\\final-captures05\\stock-unmapped-allocation.jpg",
+      "sha256": "DD92C924E14E129EC3BC55D9EBC92F931449E7ECBEC2DC656CB0C0138DA07A30",
+      "caption": "Administrator selects unmodeledS15. Only an explicit allocation creates that selected zero-stock position; this draft is not submitted."
+    },
+    {
+      "file": "stock-locker-actual-identity.jpg",
+      "source": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\qualification\\desktop\\operator-followup-20261125-01\\final-captures05\\stock-locker-actual-identity.jpg",
+      "sha256": "4352FA34B4AB7E35087712508950A2F1E6A46CC82EB61478B10D3345287794E6",
+      "caption": "Selected A2 shows the actual retained Vink exemplar and occupied state."
+    },
+    {
+      "file": "stock-locker-numeric-fields-scrolled.jpg",
+      "source": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\qualification\\desktop\\operator-followup-20261125-01\\final-captures05\\stock-locker-numeric-fields-scrolled.jpg",
+      "sha256": "2633F954F2583E55CB80991239B7A4AB8B0B0D92195BF9962B9BDF162868E91A",
+      "caption": "Selected empty assigned A3 shows optional HP/six numeric attributes. Native image after explicitly programmatic scroll placement; unsent draft."
+    },
+    {
+      "file": "actual300-input-only-sensitive-cleanup.json",
+      "source": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\qualification\\desktop\\operator-followup-20261125-01\\idle300-final05-02\\actual300-input-only-sensitive-cleanup.json",
+      "sha256": "B85B124A46A3CFB071A44ED7A3DEDCD73F1FBBCC44127F38B9085989F474C5E5"
+    }
+  ]
+}

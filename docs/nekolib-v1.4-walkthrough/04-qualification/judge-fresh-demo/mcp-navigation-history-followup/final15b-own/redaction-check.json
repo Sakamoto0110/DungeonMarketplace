@@ -1,0 +1,8 @@
+{
+  "Utc": "2026-11-28T07:10:45.5812786Z",
+  "Passed": true,
+  "FilesScanned": 95,
+  "ProtectedValuesChecked": 4,
+  "LeakFiles": [],
+  "Scope": "Own packet text scan for actual protected synthetic password/configuration/connection material decrypted only in memory. No secret values printed, written or copied. Fixed public demonstration staff password is intentionally excluded."
+}

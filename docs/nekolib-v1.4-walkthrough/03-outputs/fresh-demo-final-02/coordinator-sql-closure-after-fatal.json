@@ -1,0 +1,16 @@
+{
+  "Sql": {
+    "ObservedUtc": "2026-11-25T17:06:44.5789072",
+    "SharedServerReachable": true,
+    "Endpoint": "127.0.0.1:1433",
+    "JudgeDatabase": "DungeonMarketplace_FreshDemo_903d40056cd74f18",
+    "DatabaseState": "ONLINE",
+    "ScopedOtherUserSessions": 0
+  },
+  "SqlcmdExitCode": 0,
+  "ObserverConnectionClosedByProcessExit": true,
+  "SharedContainerRunning": true,
+  "OwnedRuntimeCount": 0,
+  "Runtime": [],
+  "Scope": "Independent coordinator SELECT-only closure after the final DispatcherFatal replay; observer excluded itself and exited. No server stop, session kill, reset or configuration change."
+}

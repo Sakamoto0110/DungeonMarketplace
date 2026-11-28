@@ -1,0 +1,116 @@
+{
+  "RunId": "judge14-account-create-20261128-01",
+  "GeneratedUtc": "2026-11-28T04:09:41.0921955+00:00",
+  "SqlDatabase": "DungeonMarketplace_CoreData_de82ee09893d",
+  "LoginName": "dmp_core_de82ee09893d",
+  "RunComplete": true,
+  "ExpectedCases": 1,
+  "Passed": true,
+  "Cases": [
+    {
+      "Id": "B03-ACCOUNT-CREATE",
+      "Name": "Authorized new-account creation and explicit initial-credit atomicity",
+      "Passed": true,
+      "ElapsedMs": 5076,
+      "Dependencies": {
+        "Access": "Real ACE 16 x64",
+        "Sql": "Real dedicated SQL Server",
+        "Board": "Substitute when exercised; no serial",
+        "Catalog": "Substitute source / real SQL master when exercised",
+        "Clock": "Accelerated substitute for cycle/lease time where used; real deadlines"
+      },
+      "Evidence": {
+        "Denied": [
+          {
+            "Actor": "Anonymous",
+            "Create": "Unauthenticated",
+            "Browse": "Unauthenticated"
+          },
+          {
+            "Actor": "Common",
+            "Create": "Forbidden",
+            "Browse": "Forbidden"
+          },
+          {
+            "Actor": "Operator",
+            "Create": "Forbidden",
+            "Browse": "Forbidden"
+          }
+        ],
+        "Created": [
+          {
+            "UserId": "0099012f-857d-4c66-bd4d-cb60698dd10f",
+            "Username": "admin-created-common",
+            "Role": "Common",
+            "InitialCredits": 0
+          },
+          {
+            "UserId": "ec648adc-2015-4f90-991e-477cef64e729",
+            "Username": "admin-created-operator",
+            "Role": "Operator",
+            "InitialCredits": 1000
+          },
+          {
+            "UserId": "2188735e-68b0-4f3d-871c-a02ee9400e27",
+            "Username": "admin-created-administrator",
+            "Role": "Administrator",
+            "InitialCredits": 37
+          },
+          {
+            "UserId": "e2abad95-178d-4862-bca8-cf0a67913bde",
+            "Username": "super-created-common",
+            "Role": "Common",
+            "InitialCredits": 0
+          },
+          {
+            "UserId": "eaf17db8-8b98-4060-b567-6fdff47f44af",
+            "Username": "super-created-operator",
+            "Role": "Operator",
+            "InitialCredits": 0
+          },
+          {
+            "UserId": "7e940326-3492-462d-b5a0-f548e0d67d80",
+            "Username": "super-created-administrator",
+            "Role": "Administrator",
+            "InitialCredits": 0
+          },
+          {
+            "UserId": "a0c0aeb7-e640-4aa1-8868-07f4aeabb52d",
+            "Username": "super-created-superuser",
+            "Role": "Superuser",
+            "InitialCredits": 0
+          },
+          {
+            "UserId": "a90df027-7ee0-4cb6-9834-c79f4b66b6c9",
+            "Username": "initial-int64-max",
+            "Role": "Superuser",
+            "InitialCredits": 9223372036854775807
+          },
+          {
+            "UserId": "63c89cd5-a116-4a84-ac79-e2e804757e13",
+            "Username": "default-initial",
+            "Role": "Operator",
+            "InitialCredits": 1000
+          },
+          {
+            "UserId": "191e084a-ce9d-49d7-a978-2370aec43eae",
+            "Username": "atomic-rollback",
+            "Role": "Administrator",
+            "InitialCredits": 42
+          }
+        ],
+        "AccountCount": 14,
+        "InitialEffects": 5,
+        "PublicWelcomeEffects": 1,
+        "SqlLedgerRows": 6,
+        "ReplayAddsNoEffects": true,
+        "RollbackAtomic": true,
+        "PersistedCeiling": true,
+        "CredentialsNotReplicated": true,
+        "AllRoles": true,
+        "BrowseRows": 14,
+        "HardwareCommands": 0
+      }
+    }
+  ]
+}

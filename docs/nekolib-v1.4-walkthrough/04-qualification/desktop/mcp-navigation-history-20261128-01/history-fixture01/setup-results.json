@@ -1,0 +1,38 @@
+{
+  "Passed": true,
+  "Scope": "One-time marked fixture setup and focused read-service assertions. Actual ACE16/SQL; substituted catalog, board and accelerated clock. No serial/emulator/physical actuation; normal WPF reopen uses actual stored data with no substitute board.",
+  "TerminalId": "DMP-FRESH-f5b8eebb3d8a4fe7",
+  "DatabaseName": "DungeonMarketplace_FreshDemo_f5b8eebb3d8a4fe7",
+  "Fixture": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\work\\fresh-demo\\functional-history-20261128-01",
+  "Accounts": 6,
+  "LedgerEntries": 7,
+  "HistoryRows": 11,
+  "SqlReceipts": 76,
+  "Wallet": {
+    "UserId": "bf50df31-d847-4a80-96fb-41299d55d1de",
+    "PostedCredits": 929,
+    "HeldCredits": 10,
+    "AvailableCredits": 919
+  },
+  "Purchases": [
+    "3e7ca9e8-6755-4f74-b609-ca233e2a73db",
+    "6bddf200-5c0c-45e8-a97d-eb8d1d468a5b",
+    "c50b2f9c-f18d-4f19-b24a-c8976cf10bb8",
+    "104014cd-4cef-43fb-a55a-f69c569a98a3"
+  ],
+  "OriginalSpringPrice": 10,
+  "CurrentSpringPrice": 29,
+  "Welcome": 1000,
+  "InitialCredit": 37,
+  "Adjustment": 25,
+  "Refund": 4,
+  "SpringCharges": 20,
+  "LockerCharge": 80,
+  "UnknownHold": 10,
+  "AppendResetPassed": true,
+  "CompletePagingPassed": true,
+  "RoleBoundariesPassed": true,
+  "SummaryDoubleCountingPrevented": true,
+  "BoardSubstituteHandoffs": 5,
+  "ProtectedCredentialRoute": "synthetic-account.dpapi; never output/decrypt except in memory"
+}

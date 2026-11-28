@@ -1,0 +1,1 @@
+Native original lower-view screenshot after declared programmatic scroll; all sixfields/action visible.

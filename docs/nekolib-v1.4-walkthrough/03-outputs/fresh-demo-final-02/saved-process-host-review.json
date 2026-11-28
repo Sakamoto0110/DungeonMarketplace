@@ -1,0 +1,839 @@
+[
+  {
+    "Case": "functional05-dispatcher-hang-attempt02",
+    "RawHostFiles": 56,
+    "SuccessfulStatus": 55,
+    "First": {
+      "Utc": "2026-11-25T11:23:26.7445256-03:00",
+      "Child": 24368,
+      "RestartCount": 0,
+      "Reason": "startup",
+      "UptimeMs": 76,
+      "ChildUptimeMs": 62,
+      "UiState": "warming_up",
+      "ConsecutiveFailureMs": 0,
+      "TimeoutMs": 15000,
+      "StartupGraceMs": 30000
+    },
+    "FirstResponsive": {
+      "Utc": "2026-11-25T11:23:58.311697-03:00",
+      "Child": 24368,
+      "RestartCount": 0,
+      "Reason": "startup",
+      "UptimeMs": 31659,
+      "ChildUptimeMs": 31646,
+      "UiState": "responsive",
+      "ConsecutiveFailureMs": 0,
+      "TimeoutMs": 15000,
+      "StartupGraceMs": 30000
+    },
+    "FirstUnresponsive": {
+      "Utc": "2026-11-25T11:24:03.0870904-03:00",
+      "Child": 24368,
+      "RestartCount": 0,
+      "Reason": "startup",
+      "UptimeMs": 36434,
+      "ChildUptimeMs": 36421,
+      "UiState": "unresponsive",
+      "ConsecutiveFailureMs": 364,
+      "TimeoutMs": 15000,
+      "StartupGraceMs": 30000
+    },
+    "LastBelowThreshold": {
+      "Utc": "2026-11-25T11:24:17.1046483-03:00",
+      "Child": 24368,
+      "RestartCount": 0,
+      "Reason": "startup",
+      "UptimeMs": 50452,
+      "ChildUptimeMs": 50439,
+      "UiState": "unresponsive",
+      "ConsecutiveFailureMs": 14382,
+      "TimeoutMs": 15000,
+      "StartupGraceMs": 30000
+    },
+    "FirstUiHang": {
+      "Utc": "2026-11-25T11:24:19.3653924-03:00",
+      "Child": null,
+      "RestartCount": 0,
+      "Reason": "ui_hang",
+      "UptimeMs": 52712,
+      "ChildUptimeMs": 52699,
+      "UiState": "unresponsive",
+      "ConsecutiveFailureMs": 16642,
+      "TimeoutMs": 15000,
+      "StartupGraceMs": 30000
+    },
+    "FirstReplacement": {
+      "Utc": "2026-11-25T11:24:21.0533405-03:00",
+      "Child": 27672,
+      "RestartCount": 1,
+      "Reason": "ui_hang",
+      "UptimeMs": 54401,
+      "ChildUptimeMs": 591,
+      "UiState": "warming_up",
+      "ConsecutiveFailureMs": 0,
+      "TimeoutMs": 15000,
+      "StartupGraceMs": 30000
+    },
+    "MaximumRestarts": 1.0,
+    "MaximumFailureMs": 17148.0,
+    "LastSuccessful": {
+      "Utc": "2026-11-25T11:24:30.8606978-03:00",
+      "Child": 27672,
+      "RestartCount": 1,
+      "Reason": "ui_hang",
+      "UptimeMs": 64208,
+      "ChildUptimeMs": 10399,
+      "UiState": "warming_up",
+      "ConsecutiveFailureMs": 0,
+      "TimeoutMs": 15000,
+      "StartupGraceMs": 30000
+    },
+    "Closure": {
+      "InitialPid": 24368,
+      "ObservedTargetPids": [
+        24368,
+        27672
+      ],
+      "ObservedHostPids": [
+        35044
+      ],
+      "EmulatorPid": 33460,
+      "FamilyClosed": true,
+      "EmulatorStoppedAfterFamilyClosed": true,
+      "RemainingExactFamily": []
+    },
+    "InputHashes": [
+      {
+        "File": "host-status-0001.json",
+        "Sha256": "5B8FE2762421B4E73153AD352BA74556C62D58552C552F0F3151563031DED919"
+      },
+      {
+        "File": "host-status-0002.json",
+        "Sha256": "C51EB65FC3C5FCFC4F22624F73BEC6B91721D4B048AE708A57E6AC5B8F9B0940"
+      },
+      {
+        "File": "host-status-0003.json",
+        "Sha256": "2AE9F4F5C2B4C92532ABFBEBD5088FBF6B798F05D1B008114E8B01F5449DB88B"
+      },
+      {
+        "File": "host-status-0004.json",
+        "Sha256": "9E9F853DD4AE50DA35C08041F8EA43032716EAA766F709BB0972752A1262A235"
+      },
+      {
+        "File": "host-status-0005.json",
+        "Sha256": "A012A9347CAF804A9099A217B2D7BA139932C71CA6CED9ECB941AC3DD5E816B8"
+      },
+      {
+        "File": "host-status-0006.json",
+        "Sha256": "BC71D1A273838298DF59B385E27E2FB2E2613B5C88546D13F9063D7266810A94"
+      },
+      {
+        "File": "host-status-0007.json",
+        "Sha256": "F6644137D2C3E9F63AB3E077A93C1C789E27E01FD40C2D6C16222A8F39783D59"
+      },
+      {
+        "File": "host-status-0008.json",
+        "Sha256": "83DD50F7A83269222024887E9BAB0BC405F00A2F03F8DED883CF15E5A92C4565"
+      },
+      {
+        "File": "host-status-0009.json",
+        "Sha256": "244BBF19B2A0E5CB6DD1207360042FAB1A103546D97E37EDFBFF06649383C639"
+      },
+      {
+        "File": "host-status-0010.json",
+        "Sha256": "631B515D50C25DC78927E185B28358CC3ED90CE7741CDA1B46C5D6A4B5EB9B6A"
+      },
+      {
+        "File": "host-status-0011.json",
+        "Sha256": "862E38F0E7CFB3AD8C38ED36FF547BA874F0638D91DBE00F269AF07D41C9909F"
+      },
+      {
+        "File": "host-status-0012.json",
+        "Sha256": "1CB31033BED914D4279FF92F8262FF00296DC139B629EE40DE83A4C05D14D93F"
+      },
+      {
+        "File": "host-status-0013.json",
+        "Sha256": "95FEC9AEF0F79146BEA48F549BC903C78D28A68AA78C1DD6FDBC283FAF9CDA83"
+      },
+      {
+        "File": "host-status-0014.json",
+        "Sha256": "DDD08983B19F9F71D3AB7663D95C2C983646FF4421CD27B694D4ED5B4E1A7E66"
+      },
+      {
+        "File": "host-status-0015.json",
+        "Sha256": "8F1BEDB3E2F7573A6A37267FA683C01EBCFD30A49AB194470309B6942DBBF7E9"
+      },
+      {
+        "File": "host-status-0016.json",
+        "Sha256": "A4B74D4128A661ED7EEE313E6795CE929B0839451C0404B4832BB74BEF9B291A"
+      },
+      {
+        "File": "host-status-0017.json",
+        "Sha256": "A54B922CBB95E0BFF0A5FC92627FE7515C06FB61B130B1CEA4EAB25BE216066C"
+      },
+      {
+        "File": "host-status-0018.json",
+        "Sha256": "7920919FF7B7A36D0A344E79487389708A52EF43295300BB24E99FC184D9C806"
+      },
+      {
+        "File": "host-status-0019.json",
+        "Sha256": "CCA8354136C6C95CE658692BCB11AD8FFF6B94F4B0B8D09A71408038E7ED12A3"
+      },
+      {
+        "File": "host-status-0020.json",
+        "Sha256": "7CDEB7E73B0FD967E8E3AB8064B29C8F184B5C505D28FC233C20E74CCD6F4388"
+      },
+      {
+        "File": "host-status-0021.json",
+        "Sha256": "E0BE061EF77930CBC344531B330DE6D51A26A6DF1F0A487B6125F9F408D96368"
+      },
+      {
+        "File": "host-status-0022.json",
+        "Sha256": "ED8CA513C2FD4338E1CE5C286B939480A34E2A26719F90484D32C3E1E32B8ECC"
+      },
+      {
+        "File": "host-status-0023.json",
+        "Sha256": "AC216198303D8C3838232F09B85BAD53C7D22669A2F5F250B0DC22E9D01BD85A"
+      },
+      {
+        "File": "host-status-0024.json",
+        "Sha256": "5CF62EBB8498C80FEC1E26298F7FABC655AC71F18787A4B5E64310008D075737"
+      },
+      {
+        "File": "host-status-0025.json",
+        "Sha256": "3077BAF833AD4D08234AF47323A45DAA61B0C7910B0014D6817FCCC1833572B7"
+      },
+      {
+        "File": "host-status-0026.json",
+        "Sha256": "F5F7FF4E4750B88335982B4BDA2C9911778B3808D328900D698315B162742C8B"
+      },
+      {
+        "File": "host-status-0027.json",
+        "Sha256": "8619681BB354446DDF5997D8989459A6ACA80678B1825C80EA64FE283A899509"
+      },
+      {
+        "File": "host-status-0028.json",
+        "Sha256": "3307FB76268E1C8FDE9BE791B78BDFA83AAA467EB9E6E8CC0EA49D2D346E8141"
+      },
+      {
+        "File": "host-status-0029.json",
+        "Sha256": "04321ADECD1235C34FF92F22082BD421437947A97A138FE6F3D7ABDED8DC4308"
+      },
+      {
+        "File": "host-status-0030.json",
+        "Sha256": "83BD0B0C40BA5CEA6EBA90AAEEF012363E553EDA053FE336A85CA7B43F67C4FE"
+      },
+      {
+        "File": "host-status-0031.json",
+        "Sha256": "8201F95F39388ECF4245529D7FD66187098A48FAA0782A527BD2E0BDC9830A7C"
+      },
+      {
+        "File": "host-status-0032.json",
+        "Sha256": "D9A4E849CDA9E2EEEDB1B58105C8E4F730E88CDF467594B493AA96208978E607"
+      },
+      {
+        "File": "host-status-0033.json",
+        "Sha256": "D3233A506B5FA593230DF7DFDDE325FEC2ADB01C8DCB9D0E93B99E5AC0BAEEE0"
+      },
+      {
+        "File": "host-status-0034.json",
+        "Sha256": "E6F93FE609877CFAECED4C2E977C094FDA53ED623B2431A7D96022B1A86B77F9"
+      },
+      {
+        "File": "host-status-0035.json",
+        "Sha256": "E9BA47DA4B141DDBC6EE2F3F99E2862B661105A82462F6B1DF308FF0B06458E5"
+      },
+      {
+        "File": "host-status-0036.json",
+        "Sha256": "7DB706F8EF81D03BBFADDF8A46484DDC77D6C41494104700F42698EF87F0618F"
+      },
+      {
+        "File": "host-status-0037.json",
+        "Sha256": "FE7BAF83A5ED814F8C2D6B026E65982FB3CEC285BD57379DA2CBF5532E265E0C"
+      },
+      {
+        "File": "host-status-0038.json",
+        "Sha256": "15DE6EBBA3BEC7EE4C428AB21DA5667463146281A3FB688F933D2CD9EF3FE33B"
+      },
+      {
+        "File": "host-status-0039.json",
+        "Sha256": "F27D1F513F4EB55309D2CCB590FAEDBAC1E40ACDC42EE2DA4998A37FA8E6F5C6"
+      },
+      {
+        "File": "host-status-0040.json",
+        "Sha256": "793331B68520539A14E99C7D00F683873051BA58606B4F52A1DE8A4A57EBE7D2"
+      },
+      {
+        "File": "host-status-0041.json",
+        "Sha256": "10ABB560B790A80C19076E12479B81DC1FB19FE7FB9EB0242B806FF4EE791E64"
+      },
+      {
+        "File": "host-status-0042.json",
+        "Sha256": "243974838F530A7CA51EB3439727231EA66B5F24D0F71A6124E3C50AD6B23D50"
+      },
+      {
+        "File": "host-status-0043.json",
+        "Sha256": "BAEAAF7E1028F438D3AB8F93C310BCED8CA66EDD5D65DC8A294CAE29E2B1E647"
+      },
+      {
+        "File": "host-status-0044.json",
+        "Sha256": "656681C5C37B44D83EA4EA5C8652D3CD1C590F97D1144EE13F7EC5939BC6D755"
+      },
+      {
+        "File": "host-status-0045.json",
+        "Sha256": "549E33EBE14838639E1F4EE92AB38CFE3057B6314B7EB9CDB21D67B0597CC869"
+      },
+      {
+        "File": "host-status-0046.json",
+        "Sha256": "F1B7D7758379201093678E07577A835A8C8EA1651C52B7C47B048BBD822967D9"
+      },
+      {
+        "File": "host-status-0047.json",
+        "Sha256": "C52EE7932D6733739511FB09316581CD38567EE71FBC4F4F5E0619DC0DFCB46D"
+      },
+      {
+        "File": "host-status-0048.json",
+        "Sha256": "B3A475A060F8BDA50BB240C0FD40EFA9063B6FCD27E6D53F74D2D119435618F0"
+      },
+      {
+        "File": "host-status-0049.json",
+        "Sha256": "43C90FDFFD4AFC88C58586948D6C0542151B59596FACAF02683325A051414D3E"
+      },
+      {
+        "File": "host-status-0050.json",
+        "Sha256": "ECCC7E4C57E7ECC82978A7BB017521633EDAA1A49830C48D0CA80F84184EFBDC"
+      },
+      {
+        "File": "host-status-0051.json",
+        "Sha256": "A321A0FC93C4C606D6507EB3AE0E839610EAC4A160C1718FDEF4A9F1B8A59FF9"
+      },
+      {
+        "File": "host-status-0052.json",
+        "Sha256": "21886798491FD9B7EA26BAC58E7C977B24E1BF0C607E788427D652FCC194048A"
+      },
+      {
+        "File": "host-status-0053.json",
+        "Sha256": "5D5FA8DFD86BC7173832116BFFB1188C29B84FE1809490F9AE13512EA33C8F6A"
+      },
+      {
+        "File": "host-status-0054.json",
+        "Sha256": "2E7E12287855821F739CA3480CDA29EF6F6CECC6D489FD94A93D1EDF8DAD5FF6"
+      },
+      {
+        "File": "host-status-0055.json",
+        "Sha256": "FDFF0475DAEADBF1A5ED785A1E66F518DE9E6D26E0B89C214FF3FA0FD427E728"
+      },
+      {
+        "File": "host-status-0056.json",
+        "Sha256": "ABB0A339D0F695303053E48F05017A7E0BC8F7D3416FA8F8CD87DA67F1FA00CB"
+      }
+    ]
+  },
+  {
+    "Case": "functional05-brief-stall-attempt01",
+    "RawHostFiles": 44,
+    "SuccessfulStatus": 44,
+    "First": {
+      "Utc": "2026-11-25T11:27:24.4561221-03:00",
+      "Child": 34168,
+      "RestartCount": 0,
+      "Reason": "startup",
+      "UptimeMs": 692,
+      "ChildUptimeMs": 677,
+      "UiState": "warming_up",
+      "ConsecutiveFailureMs": 0,
+      "TimeoutMs": 15000,
+      "StartupGraceMs": 30000
+    },
+    "FirstResponsive": {
+      "Utc": "2026-11-25T11:27:54.2403693-03:00",
+      "Child": 34168,
+      "RestartCount": 0,
+      "Reason": "startup",
+      "UptimeMs": 30477,
+      "ChildUptimeMs": 30462,
+      "UiState": "responsive",
+      "ConsecutiveFailureMs": 0,
+      "TimeoutMs": 15000,
+      "StartupGraceMs": 30000
+    },
+    "FirstUnresponsive": {
+      "Utc": "2026-11-25T11:28:01.0397773-03:00",
+      "Child": 34168,
+      "RestartCount": 0,
+      "Reason": "startup",
+      "UptimeMs": 37276,
+      "ChildUptimeMs": 37261,
+      "UiState": "unresponsive",
+      "ConsecutiveFailureMs": 878,
+      "TimeoutMs": 15000,
+      "StartupGraceMs": 30000
+    },
+    "LastBelowThreshold": {
+      "Utc": "2026-11-25T11:28:02.4382054-03:00",
+      "Child": 34168,
+      "RestartCount": 0,
+      "Reason": "startup",
+      "UptimeMs": 38654,
+      "ChildUptimeMs": 38639,
+      "UiState": "unresponsive",
+      "ConsecutiveFailureMs": 2256,
+      "TimeoutMs": 15000,
+      "StartupGraceMs": 30000
+    },
+    "FirstUiHang": null,
+    "FirstReplacement": null,
+    "MaximumRestarts": 0.0,
+    "MaximumFailureMs": 2256.0,
+    "LastSuccessful": {
+      "Utc": "2026-11-25T11:28:22.6854029-03:00",
+      "Child": 34168,
+      "RestartCount": 0,
+      "Reason": "startup",
+      "UptimeMs": 58922,
+      "ChildUptimeMs": 58907,
+      "UiState": "responsive",
+      "ConsecutiveFailureMs": 0,
+      "TimeoutMs": 15000,
+      "StartupGraceMs": 30000
+    },
+    "Closure": {
+      "InitialPid": 34168,
+      "ObservedTargetPids": [
+        34168
+      ],
+      "ObservedHostPids": [
+        33784
+      ],
+      "EmulatorPid": 27112,
+      "FamilyClosed": true,
+      "EmulatorStoppedAfterFamilyClosed": true,
+      "RemainingExactFamily": []
+    },
+    "InputHashes": [
+      {
+        "File": "host-status-0001.json",
+        "Sha256": "6AD8929D01969135B791E36139E9511DAEF996C57D6AE03DE0F60D69F5A73470"
+      },
+      {
+        "File": "host-status-0002.json",
+        "Sha256": "95C589AF8C6C5416D45827D1500A94A6ED8FD711DBA2067E345E4FA58AE412C2"
+      },
+      {
+        "File": "host-status-0003.json",
+        "Sha256": "13F660032C2E453AA7BE795EC1AED8EEF66D3762E0295F1ECA4C19EBC478D116"
+      },
+      {
+        "File": "host-status-0004.json",
+        "Sha256": "FB03489DE07FF3768300943DF44B73570C8531AD5B0B30D53CEA062C1340C9E7"
+      },
+      {
+        "File": "host-status-0005.json",
+        "Sha256": "E047EC7DF7D1F46A450DD4F24709CE349F97BF0D36581DCD27841F0491D5169F"
+      },
+      {
+        "File": "host-status-0006.json",
+        "Sha256": "3FD4496A86900FE9E9FF949C10C0DD8AA0793EC9C439A6201AD1034A9E5712C6"
+      },
+      {
+        "File": "host-status-0007.json",
+        "Sha256": "37F9FE7274A93B38C5AD4EEA64E1CAC808C9D2B21E66C2AE5E88B882F3D352A0"
+      },
+      {
+        "File": "host-status-0008.json",
+        "Sha256": "E683C495B572E9D8C35BDBB9BC9CBE28207187CBC8A3B283B32A533AF28F4C33"
+      },
+      {
+        "File": "host-status-0009.json",
+        "Sha256": "E5FD36D4BAE57C773319CBA0BE1600D65EC97A12584B9435BEB5784AD1AE2559"
+      },
+      {
+        "File": "host-status-0010.json",
+        "Sha256": "CFFE01FF8B37A8DA62B12E93ABA1763D47D9DB46F783007055411B5C92218DBA"
+      },
+      {
+        "File": "host-status-0011.json",
+        "Sha256": "73849A6378C229C9BE49E9267F22A143F87A610CF58841CCEDCBF906B1AAF2D8"
+      },
+      {
+        "File": "host-status-0012.json",
+        "Sha256": "DDE759F0F4FBF43330EC697453548211F91DCE8F82118C7FB1994FF1754F7532"
+      },
+      {
+        "File": "host-status-0013.json",
+        "Sha256": "D3018A57BF93526B3BB65BC3B7A40A8F0E25B66CE90EA99920D42918E4C25536"
+      },
+      {
+        "File": "host-status-0014.json",
+        "Sha256": "B10B0F77806DB5CC8F5E3FDFCAE3799BA3378DC7E2DE3390A2B5CA225220EF06"
+      },
+      {
+        "File": "host-status-0015.json",
+        "Sha256": "3C708D7D1DB67A38D0638F70CF9FE59C011C49098352CB636E1FF0E702BE504E"
+      },
+      {
+        "File": "host-status-0016.json",
+        "Sha256": "CBBC5ADA984B29FCB7C0C5442E2CB4A71738F7FA3B9B536D748FF3209B5CDD28"
+      },
+      {
+        "File": "host-status-0017.json",
+        "Sha256": "9D3595AE609FADEC39F109B0B1474A8B9A1061E54199A5FDC0D23C6806135FE3"
+      },
+      {
+        "File": "host-status-0018.json",
+        "Sha256": "10611730FE325AF651C53E0D5F511D503F27073378C3014393A100A1DD4DA592"
+      },
+      {
+        "File": "host-status-0019.json",
+        "Sha256": "37516E21543D0D5B237262B8D2375430DCA930A630EC5F1FFF7A3541AA10C1C0"
+      },
+      {
+        "File": "host-status-0020.json",
+        "Sha256": "E86866777532FF7DC8D24CD1E655A6FC07D25F5D640CCFE771C650366CDC8802"
+      },
+      {
+        "File": "host-status-0021.json",
+        "Sha256": "3E1161B4DCC856416E7DAB2910391DFD18CA582B2E657356BFD4AEFC9B7175EC"
+      },
+      {
+        "File": "host-status-0022.json",
+        "Sha256": "330586DA2B6DAC89DBEA6B51ED8BE93656581905DF79DE0DD59FB5DAD785DA87"
+      },
+      {
+        "File": "host-status-0023.json",
+        "Sha256": "DE4233FA6C8AB5D783F9BFB13B72D90E46AB8CBC98289DB7142803773895FEDE"
+      },
+      {
+        "File": "host-status-0024.json",
+        "Sha256": "DD12AA2F1C70A019DCD5FF2489D0961ABBF964D8D95EEB4DCF2D2EC5331E8E25"
+      },
+      {
+        "File": "host-status-0025.json",
+        "Sha256": "12A49274566D809C0DF3B69690459A125DEAB2EB24983B039575DC7CD1548BAE"
+      },
+      {
+        "File": "host-status-0026.json",
+        "Sha256": "262BEEFE8E175AE30EB8DDA005E698A433101AECC1C05ED7E2D59ED388486FAC"
+      },
+      {
+        "File": "host-status-0027.json",
+        "Sha256": "ABF72BC2806DEB71CCE0804EA53797C4AFDF829ABB1B3D06A0311A8451BEC81D"
+      },
+      {
+        "File": "host-status-0028.json",
+        "Sha256": "EE224BA01505A3958BA956BF87772DEDA9A4ACAAA8D01D802EAE2E08290E8DE4"
+      },
+      {
+        "File": "host-status-0029.json",
+        "Sha256": "C512E1697B04BD240C84198D7EFEFD7F5A910467DBC35485F41ED6299883DD12"
+      },
+      {
+        "File": "host-status-0030.json",
+        "Sha256": "E0EA18B3A60340E6630FEDE77C6AD68134B5D830DDE153A1BDF089AE40F18FC6"
+      },
+      {
+        "File": "host-status-0031.json",
+        "Sha256": "3A9E43AC732A80FA4B8E3983E0910F77C6CD960FB0B0D0285C15123ADAC25787"
+      },
+      {
+        "File": "host-status-0032.json",
+        "Sha256": "0EE614F2CDD850AECBCAF9CFC27731BF48A5CDF305D0BE3E373235FD52C37C58"
+      },
+      {
+        "File": "host-status-0033.json",
+        "Sha256": "941B3E77DE47303A717F8E26832FAA19AE3DEB7F028352853816434E8418B216"
+      },
+      {
+        "File": "host-status-0034.json",
+        "Sha256": "E0F557CDFCCCCE72A5D4C01D3F0A2F14082139EC191C713A6FD00D74995C13E6"
+      },
+      {
+        "File": "host-status-0035.json",
+        "Sha256": "600E9735FF5F3D780B1DBC2318A1F24DBCE18EB8D4610D066101A6C8EE0B3CCE"
+      },
+      {
+        "File": "host-status-0036.json",
+        "Sha256": "2900E550AB68102E6E1B3BBF1E436C575B8245A5172887AFDF07607FE8F26AC6"
+      },
+      {
+        "File": "host-status-0037.json",
+        "Sha256": "D3F3FFE4A673C6B6195AB65412B79EC000E6F87502300C9C32D327DE0A6BE88A"
+      },
+      {
+        "File": "host-status-0038.json",
+        "Sha256": "8D0BE0676726CB3EC8FBEBF7EB34DC8696BC118800BEA7FD8DA06E6F43E516A1"
+      },
+      {
+        "File": "host-status-0039.json",
+        "Sha256": "3E20FF2AF29F5648C5DA5849D3C11578FC54E1A79D682946025A0615ECF2A94C"
+      },
+      {
+        "File": "host-status-0040.json",
+        "Sha256": "763A53B1DCC505E6206F5913AC53E55358467C7CA74A45ECF8C770E9AFD18FF5"
+      },
+      {
+        "File": "host-status-0041.json",
+        "Sha256": "91D52479ABD9471F132FAC967D170EC58D049D77C175C94DA4E5155304940685"
+      },
+      {
+        "File": "host-status-0042.json",
+        "Sha256": "8EEF8E36ABDF7970A5E0108191AACAB6C239936A9DDAE7D7395D10833310A1F2"
+      },
+      {
+        "File": "host-status-0043.json",
+        "Sha256": "43F0B5156EFA2C1F97180F0C027ECD943A231A8CF86F690546C964693CDB68F7"
+      },
+      {
+        "File": "host-status-0044.json",
+        "Sha256": "579DA1F69665C25E2D19131897CDF6752FE19C7DC1985CBD64FE006B7DAC6283"
+      }
+    ]
+  },
+  {
+    "Case": "functional06-modal-negative-attempt01",
+    "RawHostFiles": 46,
+    "SuccessfulStatus": 45,
+    "First": {
+      "Utc": "2026-11-25T11:30:15.9630741-03:00",
+      "Child": 23372,
+      "RestartCount": 0,
+      "Reason": "startup",
+      "UptimeMs": 102,
+      "ChildUptimeMs": 87,
+      "UiState": "warming_up",
+      "ConsecutiveFailureMs": 0,
+      "TimeoutMs": 15000,
+      "StartupGraceMs": 30000
+    },
+    "FirstResponsive": {
+      "Utc": "2026-11-25T11:30:46.9926578-03:00",
+      "Child": 23372,
+      "RestartCount": 0,
+      "Reason": "startup",
+      "UptimeMs": 31162,
+      "ChildUptimeMs": 31147,
+      "UiState": "responsive",
+      "ConsecutiveFailureMs": 0,
+      "TimeoutMs": 15000,
+      "StartupGraceMs": 30000
+    },
+    "FirstUnresponsive": null,
+    "LastBelowThreshold": null,
+    "FirstUiHang": null,
+    "FirstReplacement": null,
+    "MaximumRestarts": 0.0,
+    "MaximumFailureMs": 0.0,
+    "LastSuccessful": {
+      "Utc": "2026-11-25T11:31:13.4848197-03:00",
+      "Child": 23372,
+      "RestartCount": 0,
+      "Reason": "startup",
+      "UptimeMs": 57654,
+      "ChildUptimeMs": 57639,
+      "UiState": "responsive",
+      "ConsecutiveFailureMs": 0,
+      "TimeoutMs": 15000,
+      "StartupGraceMs": 30000
+    },
+    "Closure": {
+      "InitialPid": 23372,
+      "ObservedTargetPids": [
+        23372
+      ],
+      "ObservedHostPids": [
+        4296
+      ],
+      "EmulatorPid": 8412,
+      "FamilyClosed": true,
+      "EmulatorStoppedAfterFamilyClosed": true,
+      "RemainingExactFamily": []
+    },
+    "InputHashes": [
+      {
+        "File": "host-status-0001.json",
+        "Sha256": "C57184C387769F20D49E6D63130DA3C4D56ABB738D1693FF4675976AF4358731"
+      },
+      {
+        "File": "host-status-0002.json",
+        "Sha256": "A5900F9F907AE7C4F0CCC772F04D91C0A67239AEFAF6B638FE574D6871AD9151"
+      },
+      {
+        "File": "host-status-0003.json",
+        "Sha256": "285F1CAE55252F9DFFDFAEC8496A2D4A1EE52447311BA53C888580040DCF38E1"
+      },
+      {
+        "File": "host-status-0004.json",
+        "Sha256": "84DB8514668C06201858E583657CB793CACF973D9EC2BF8F1CFF034FA78F55E2"
+      },
+      {
+        "File": "host-status-0005.json",
+        "Sha256": "1BFE34998F403F8BEC167AAB73A48FF261D3BFA081EBEAC46FB9A844939D12CF"
+      },
+      {
+        "File": "host-status-0006.json",
+        "Sha256": "7E367DC0C171491213D06ACF432D04709FFC774A07118434968BFB5A2EBC7BD5"
+      },
+      {
+        "File": "host-status-0007.json",
+        "Sha256": "1E566B278075071B6C6EDBDF3A55008BD425242CD625EAACE371FE3C527F11F9"
+      },
+      {
+        "File": "host-status-0008.json",
+        "Sha256": "1213F0B915A8E4415222DEA67EEB923D4A1964E39E9379AB31F84CCC567DCC89"
+      },
+      {
+        "File": "host-status-0009.json",
+        "Sha256": "92D0368CA7E721CCC10DB523CBCD8EF8B22E6231586285D57D8131EEA6316D23"
+      },
+      {
+        "File": "host-status-0010.json",
+        "Sha256": "64BC340391B2EFE2B0564B47B8F1D4DB8821E49E894D1257B3EC73AE9A6C8A14"
+      },
+      {
+        "File": "host-status-0011.json",
+        "Sha256": "A6B6D5CF038C5E1FA12228DF121F5B256E7FF7E17F169B117B706A1578BC4BBB"
+      },
+      {
+        "File": "host-status-0012.json",
+        "Sha256": "774377E553E11D40A0E2ACB9C1710F63EA43224DF4F8E7CC376CE044110DF572"
+      },
+      {
+        "File": "host-status-0013.json",
+        "Sha256": "E8BC6B4790D2FD85BF7841D610C5CA4D0E8BDAE59991CA2ABA16479174C5F849"
+      },
+      {
+        "File": "host-status-0014.json",
+        "Sha256": "80EC0C5EABED2A6B8F30B73A44441ED2015727351B52C55498D6B258A7F34DEB"
+      },
+      {
+        "File": "host-status-0015.json",
+        "Sha256": "0BC4654ECB6F011B6AD575D4151C26D638261A82F90D5C33EB5C36EB75B614FC"
+      },
+      {
+        "File": "host-status-0016.json",
+        "Sha256": "DBFECD77687674E9B8AC2F790E62A60F270C1F37C166C69F5A6452D56D24EEAC"
+      },
+      {
+        "File": "host-status-0017.json",
+        "Sha256": "99D1F09593AD200EBD6A83348BDCE3C477848BBE86FE685CF9AD49BEB61B1724"
+      },
+      {
+        "File": "host-status-0018.json",
+        "Sha256": "6F51D94F129191888CAD6E8D16B8D6075E9A2A6E36C9ACBFB63917619CB755AB"
+      },
+      {
+        "File": "host-status-0019.json",
+        "Sha256": "C24049670B6C9B4A3AD51C051CEDA8BF31C863D471BE61D2B59B2A64506CAC6C"
+      },
+      {
+        "File": "host-status-0020.json",
+        "Sha256": "057ADAA64D64624A764825852B981DAF3357055E6CF4D97366ACD8EE2D1226D2"
+      },
+      {
+        "File": "host-status-0021.json",
+        "Sha256": "5B7F4FBA5F407CF63F4FE797432B1F9221FF54AE3698F9E251DBD00B3FD8B747"
+      },
+      {
+        "File": "host-status-0022.json",
+        "Sha256": "D3E31419FFDC348A39FFE713FA995CDF994E302F382304B41931B24C8BA442D4"
+      },
+      {
+        "File": "host-status-0023.json",
+        "Sha256": "E645CA2F239789072652E64276FC71DE8BE82A587E8FD63261B0440D6FD08C74"
+      },
+      {
+        "File": "host-status-0024.json",
+        "Sha256": "26BB1D8AC67EC65EF8464D8F07F6FA4AF957421B6667C4332CA9764DD8990943"
+      },
+      {
+        "File": "host-status-0025.json",
+        "Sha256": "DAF4D3BF309F44FB7AB75D4F007B94332C0191A7D9C2039C5E698E83566574C2"
+      },
+      {
+        "File": "host-status-0026.json",
+        "Sha256": "CC776074B1F851F924C5FEB9E7C6E08A85639C25D08B1CBB3DECA021B02304E4"
+      },
+      {
+        "File": "host-status-0027.json",
+        "Sha256": "F3ADF9630FE00C1B976AF793A7634005C81A60AD0F698639430AE0CEF614D5BC"
+      },
+      {
+        "File": "host-status-0028.json",
+        "Sha256": "A9D9C459E9E878D57F1C6B698A019DF8A05FE39FB3BC43CA0D6FDD3B2DBBF718"
+      },
+      {
+        "File": "host-status-0029.json",
+        "Sha256": "43034847026E48869F411CD18829CD70080225522DBD6A6EBE26AD7187687947"
+      },
+      {
+        "File": "host-status-0030.json",
+        "Sha256": "2A2E7B061D9B9A34963F84A70C34196AECA8B2024256B374D21130574991724C"
+      },
+      {
+        "File": "host-status-0031.json",
+        "Sha256": "4420E53A9CC6FA47D33D15BDD48719BCCFC6A37B033DE9F7FCF42214EAAE81DE"
+      },
+      {
+        "File": "host-status-0032.json",
+        "Sha256": "E16DF42280C9B6225E3A91D926BD2E605475AD290C671CA00F94982E3EBECEEF"
+      },
+      {
+        "File": "host-status-0033.json",
+        "Sha256": "70F5DDF51A721888A025E516278CD50F8F282EF0054BCE63D48F42416970B11D"
+      },
+      {
+        "File": "host-status-0034.json",
+        "Sha256": "CAF5B7A87AFE9379B03BE7BEB5B82E313B63DDB255ECE18A8EF67BC3EDC9F187"
+      },
+      {
+        "File": "host-status-0035.json",
+        "Sha256": "0F702AFBE638A851AFB1091DA600BD7E0CF74FE559B582214943F5490FA2E422"
+      },
+      {
+        "File": "host-status-0036.json",
+        "Sha256": "398D151D65E2D554614C29DE00AF3C4BB0375E6CB6371ED5C15B23D199F786D8"
+      },
+      {
+        "File": "host-status-0037.json",
+        "Sha256": "2A38F8E77450D069994D43EED10D143426588E1FC282EDE2B554F7455F349BB9"
+      },
+      {
+        "File": "host-status-0038.json",
+        "Sha256": "F9B10ADD2A5BBBC79424E86442EE0938315CF526B3CA32E9815E0A5552C327D1"
+      },
+      {
+        "File": "host-status-0039.json",
+        "Sha256": "51951C5DF4251DF3C1BD5E1FB278F5B3CDE0F948B03150AB41F964586E3A30CC"
+      },
+      {
+        "File": "host-status-0040.json",
+        "Sha256": "709B477BB8BF1CFBB2C99ED87D41F62C99C43ED7E6A884DB563DFF8643785485"
+      },
+      {
+        "File": "host-status-0041.json",
+        "Sha256": "9A42D9D2B5D2FDC146E0964ED9FFC5E8323A6E32E3ADC12A9909728C578754DE"
+      },
+      {
+        "File": "host-status-0042.json",
+        "Sha256": "DEF48569484CD76B957D0FE103C2A4FE61523B136DFEF03D76AADD89A89D0833"
+      },
+      {
+        "File": "host-status-0043.json",
+        "Sha256": "D2065B463BB471B97DD94F37114386149D17A7B87A83DB9E80A37618616A28EC"
+      },
+      {
+        "File": "host-status-0044.json",
+        "Sha256": "89679D82E3F18D1E65D16D93D61006981DE554664D7CC36E993CE2C22EDEABE1"
+      },
+      {
+        "File": "host-status-0045.json",
+        "Sha256": "5A7C271668613F4E841D4F475FADC6B863E0E20E187519161789F9EBA7AF88BB"
+      },
+      {
+        "File": "host-status-0046.json",
+        "Sha256": "DF34767AEE8911D84E5EA70F34C79FCF2B0E3DFF383996B594393A9F5DF06080"
+      }
+    ]
+  }
+]

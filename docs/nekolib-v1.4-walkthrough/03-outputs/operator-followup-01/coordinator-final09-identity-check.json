@@ -1,0 +1,20 @@
+{
+  "utc": "2026-11-25T20:41:07.070844+00:00",
+  "artifact": "fresh-demo-delivery-20261125-09",
+  "checks": [
+    {
+      "manifest": "source-manifest.json",
+      "files": 152,
+      "mismatches": []
+    },
+    {
+      "manifest": "output-manifest.json",
+      "files": 76,
+      "mismatches": []
+    }
+  ],
+  "unchangedBindingRows": 8,
+  "bindingMismatches": [],
+  "passed": true,
+  "scope": "Static coordinator identity/binding; judge owns sole runtime"
+}

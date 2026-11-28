@@ -1,0 +1,2412 @@
+{
+  "Passed": true,
+  "Scenario": "functional-operator-popup-accounts",
+  "Pid": 15368,
+  "ElapsedMs": 6610,
+  "Steps": [
+    {
+      "Id": "popup-normal-real-composition",
+      "Passed": true,
+      "Utc": "2026-11-28T03:51:29.1786706+00:00",
+      "Evidence": {
+        "DevelopmentToolsEnabled": false,
+        "Scope": "Normal marked fixture, real ACE/SQL. Own input is programmatic WPF commands/events, never native Computer Use."
+      }
+    },
+    {
+      "Id": "popup-attribute-registry-no-menu-page",
+      "Passed": true,
+      "Utc": "2026-11-28T03:51:29.1870028+00:00",
+      "Evidence": {
+        "Descriptors": [
+          {
+            "Page": "StaffSupervisionPage",
+            "Reuse": "Transient",
+            "Load": "ShowImmediately",
+            "IdleTimeoutSeconds": null,
+            "Guard": "RequireRoleGuard"
+          },
+          {
+            "Page": "StaffAccountDialog",
+            "Reuse": "Transient",
+            "Load": "ShowImmediately",
+            "IdleTimeoutSeconds": null,
+            "Guard": "RequireRoleGuard"
+          },
+          {
+            "Page": "WalletPage",
+            "Reuse": "Transient",
+            "Load": "ShowImmediately",
+            "IdleTimeoutSeconds": null,
+            "Guard": "RequireAuthenticatedGuard"
+          },
+          {
+            "Page": "ConfirmDialog",
+            "Reuse": "Transient",
+            "Load": "ShowImmediately",
+            "IdleTimeoutSeconds": null,
+            "Guard": null
+          },
+          {
+            "Page": "SpringPage",
+            "Reuse": "WeakSingleton",
+            "Load": "LoadBeforeShow",
+            "IdleTimeoutSeconds": null,
+            "Guard": null
+          },
+          {
+            "Page": "LockerPage",
+            "Reuse": "WeakSingleton",
+            "Load": "LoadInBackground",
+            "IdleTimeoutSeconds": null,
+            "Guard": null
+          },
+          {
+            "Page": "OperationToast",
+            "Reuse": "Transient",
+            "Load": "ShowImmediately",
+            "IdleTimeoutSeconds": null,
+            "Guard": null
+          },
+          {
+            "Page": "DefaultLoadingMask",
+            "Reuse": "Transient",
+            "Load": "ShowImmediately",
+            "IdleTimeoutSeconds": null,
+            "Guard": null
+          },
+          {
+            "Page": "LoginDialog",
+            "Reuse": "Transient",
+            "Load": "ShowImmediately",
+            "IdleTimeoutSeconds": null,
+            "Guard": null
+          },
+          {
+            "Page": "StaffStockPage",
+            "Reuse": "Transient",
+            "Load": "ShowImmediately",
+            "IdleTimeoutSeconds": null,
+            "Guard": "RequireRoleGuard"
+          },
+          {
+            "Page": "IdlePage",
+            "Reuse": "StrongSingleton",
+            "Load": "ShowImmediately",
+            "IdleTimeoutSeconds": 300,
+            "Guard": null
+          },
+          {
+            "Page": "StaffQualificationPage",
+            "Reuse": "Transient",
+            "Load": "ShowImmediately",
+            "IdleTimeoutSeconds": null,
+            "Guard": "RequireRoleGuard"
+          },
+          {
+            "Page": "StaffCatalogPage",
+            "Reuse": "Transient",
+            "Load": "ShowImmediately",
+            "IdleTimeoutSeconds": null,
+            "Guard": "RequireRoleGuard"
+          },
+          {
+            "Page": "StaffSyncPage",
+            "Reuse": "Transient",
+            "Load": "ShowImmediately",
+            "IdleTimeoutSeconds": null,
+            "Guard": "RequireRoleGuard"
+          },
+          {
+            "Page": "StaffAccountsPage",
+            "Reuse": "Transient",
+            "Load": "ShowImmediately",
+            "IdleTimeoutSeconds": null,
+            "Guard": "RequireRoleGuard"
+          },
+          {
+            "Page": "StaffUncertainPage",
+            "Reuse": "Transient",
+            "Load": "ShowImmediately",
+            "IdleTimeoutSeconds": null,
+            "Guard": "RequireRoleGuard"
+          },
+          {
+            "Page": "StaffHelpPopover",
+            "Reuse": "Transient",
+            "Load": "ShowImmediately",
+            "IdleTimeoutSeconds": null,
+            "Guard": null
+          },
+          {
+            "Page": "HomePage",
+            "Reuse": "StrongSingleton",
+            "Load": "ShowImmediately",
+            "IdleTimeoutSeconds": null,
+            "Guard": null
+          },
+          {
+            "Page": "ReasonPrompt",
+            "Reuse": "Transient",
+            "Load": "ShowImmediately",
+            "IdleTimeoutSeconds": null,
+            "Guard": null
+          },
+          {
+            "Page": "StaffEmulatorPage",
+            "Reuse": "Transient",
+            "Load": "ShowImmediately",
+            "IdleTimeoutSeconds": null,
+            "Guard": "RequireRoleGuard"
+          },
+          {
+            "Page": "RegistrationDialog",
+            "Reuse": "Transient",
+            "Load": "ShowImmediately",
+            "IdleTimeoutSeconds": null,
+            "Guard": null
+          }
+        ]
+      }
+    },
+    {
+      "Id": "popup-anonymous-visible-disabled",
+      "Passed": true,
+      "Utc": "2026-11-28T03:51:29.2679631+00:00",
+      "Evidence": {
+        "IsVisible": true,
+        "IsEnabled": false,
+        "Menu": {
+          "Open": false,
+          "ReturnPage": "HomePage",
+          "Items": [],
+          "Left": null,
+          "Top": null,
+          "Width": 0,
+          "Height": 0,
+          "Anchor": {
+            "X": 972,
+            "Y": 1801
+          },
+          "AnchorWidth": 86,
+          "CurrentPage": "HomePage",
+          "InObservedShell": true
+        }
+      }
+    },
+    {
+      "Id": "popup-customer-visible-disabled",
+      "Passed": true,
+      "Utc": "2026-11-28T03:51:29.3705322+00:00",
+      "Evidence": {
+        "IsVisible": true,
+        "IsEnabled": false,
+        "Menu": {
+          "Open": false,
+          "ReturnPage": "HomePage",
+          "Items": [],
+          "Left": null,
+          "Top": null,
+          "Width": 0,
+          "Height": 0,
+          "Anchor": {
+            "X": 972,
+            "Y": 1801
+          },
+          "AnchorWidth": 86,
+          "CurrentPage": "HomePage",
+          "InObservedShell": true
+        }
+      }
+    },
+    {
+      "Id": "login-neko-op-4",
+      "Passed": true,
+      "Utc": "2026-11-28T03:51:29.467749+00:00",
+      "Evidence": {
+        "LastAuthenticationResult": 0,
+        "User": {
+          "UserId": "13687f5a-383a-4248-b9e3-39972d39b33f",
+          "Username": "neko-op",
+          "Role": 1
+        }
+      }
+    },
+    {
+      "Id": "popup-menu-Operator",
+      "Passed": true,
+      "Utc": "2026-11-28T03:51:29.5120556+00:00",
+      "Evidence": {
+        "Role": "Operator",
+        "Menu": {
+          "Open": true,
+          "ReturnPage": "HomePage",
+          "Items": [
+            "Estoque",
+            "Sincroniza\u00E7\u00E3o",
+            "Retiradas incertas",
+            "Supervis\u00E3o",
+            "Ajuda sobre retiradas"
+          ],
+          "Left": 766,
+          "Top": 1521,
+          "Width": 292,
+          "Height": 273,
+          "Anchor": {
+            "X": 972,
+            "Y": 1801
+          },
+          "AnchorWidth": 86,
+          "CurrentPage": "HomePage",
+          "InObservedShell": true
+        },
+        "Buttons": [
+          {
+            "Title": "Estoque",
+            "Width": 276,
+            "Height": 44
+          },
+          {
+            "Title": "Sincroniza\u00E7\u00E3o",
+            "Width": 276,
+            "Height": 44
+          },
+          {
+            "Title": "Retiradas incertas",
+            "Width": 276,
+            "Height": 44
+          },
+          {
+            "Title": "Supervis\u00E3o",
+            "Width": 276,
+            "Height": 44
+          },
+          {
+            "Title": "Ajuda sobre retiradas",
+            "Width": 276,
+            "Height": 44
+          }
+        ]
+      }
+    },
+    {
+      "Id": "popup-area-Operator-StaffStockPage",
+      "Passed": true,
+      "Utc": "2026-11-28T03:51:29.6562568+00:00",
+      "Evidence": {
+        "Current": "StaffStockPage",
+        "MenuOpen": false
+      }
+    },
+    {
+      "Id": "popup-back-public-and-reopen-Operator-StaffStockPage",
+      "Passed": true,
+      "Utc": "2026-11-28T03:51:29.6883316+00:00",
+      "Evidence": {
+        "PreviousAreaDisposed": true,
+        "Menu": {
+          "Open": true,
+          "ReturnPage": "HomePage",
+          "Items": [
+            "Estoque",
+            "Sincroniza\u00E7\u00E3o",
+            "Retiradas incertas",
+            "Supervis\u00E3o",
+            "Ajuda sobre retiradas"
+          ],
+          "Left": 766,
+          "Top": 1521,
+          "Width": 292,
+          "Height": 273,
+          "Anchor": {
+            "X": 972,
+            "Y": 1801
+          },
+          "AnchorWidth": 86,
+          "CurrentPage": "HomePage",
+          "InObservedShell": true
+        },
+        "Return": "Explicit forward return to captured public origin, not framework GoBack"
+      }
+    },
+    {
+      "Id": "popup-area-Operator-StaffSyncPage",
+      "Passed": true,
+      "Utc": "2026-11-28T03:51:29.7062377+00:00",
+      "Evidence": {
+        "Current": "StaffSyncPage",
+        "MenuOpen": false
+      }
+    },
+    {
+      "Id": "popup-back-public-and-reopen-Operator-StaffSyncPage",
+      "Passed": true,
+      "Utc": "2026-11-28T03:51:29.7211088+00:00",
+      "Evidence": {
+        "PreviousAreaDisposed": true,
+        "Menu": {
+          "Open": true,
+          "ReturnPage": "HomePage",
+          "Items": [
+            "Estoque",
+            "Sincroniza\u00E7\u00E3o",
+            "Retiradas incertas",
+            "Supervis\u00E3o",
+            "Ajuda sobre retiradas"
+          ],
+          "Left": 766,
+          "Top": 1521,
+          "Width": 292,
+          "Height": 273,
+          "Anchor": {
+            "X": 972,
+            "Y": 1801
+          },
+          "AnchorWidth": 86,
+          "CurrentPage": "HomePage",
+          "InObservedShell": true
+        },
+        "Return": "Explicit forward return to captured public origin, not framework GoBack"
+      }
+    },
+    {
+      "Id": "popup-area-Operator-StaffUncertainPage",
+      "Passed": true,
+      "Utc": "2026-11-28T03:51:29.7503811+00:00",
+      "Evidence": {
+        "Current": "StaffUncertainPage",
+        "MenuOpen": false
+      }
+    },
+    {
+      "Id": "popup-back-public-and-reopen-Operator-StaffUncertainPage",
+      "Passed": true,
+      "Utc": "2026-11-28T03:51:29.7659503+00:00",
+      "Evidence": {
+        "PreviousAreaDisposed": true,
+        "Menu": {
+          "Open": true,
+          "ReturnPage": "HomePage",
+          "Items": [
+            "Estoque",
+            "Sincroniza\u00E7\u00E3o",
+            "Retiradas incertas",
+            "Supervis\u00E3o",
+            "Ajuda sobre retiradas"
+          ],
+          "Left": 766,
+          "Top": 1521,
+          "Width": 292,
+          "Height": 273,
+          "Anchor": {
+            "X": 972,
+            "Y": 1801
+          },
+          "AnchorWidth": 86,
+          "CurrentPage": "HomePage",
+          "InObservedShell": true
+        },
+        "Return": "Explicit forward return to captured public origin, not framework GoBack"
+      }
+    },
+    {
+      "Id": "popup-area-Operator-StaffSupervisionPage",
+      "Passed": true,
+      "Utc": "2026-11-28T03:51:29.776964+00:00",
+      "Evidence": {
+        "Current": "StaffSupervisionPage",
+        "MenuOpen": false
+      }
+    },
+    {
+      "Id": "popup-back-public-and-reopen-Operator-StaffSupervisionPage",
+      "Passed": true,
+      "Utc": "2026-11-28T03:51:29.7899525+00:00",
+      "Evidence": {
+        "PreviousAreaDisposed": true,
+        "Menu": {
+          "Open": true,
+          "ReturnPage": "HomePage",
+          "Items": [
+            "Estoque",
+            "Sincroniza\u00E7\u00E3o",
+            "Retiradas incertas",
+            "Supervis\u00E3o",
+            "Ajuda sobre retiradas"
+          ],
+          "Left": 766,
+          "Top": 1521,
+          "Width": 292,
+          "Height": 273,
+          "Anchor": {
+            "X": 972,
+            "Y": 1801
+          },
+          "AnchorWidth": 86,
+          "CurrentPage": "HomePage",
+          "InObservedShell": true
+        },
+        "Return": "Explicit forward return to captured public origin, not framework GoBack"
+      }
+    },
+    {
+      "Id": "login-neko-adm-14",
+      "Passed": true,
+      "Utc": "2026-11-28T03:51:29.8781619+00:00",
+      "Evidence": {
+        "LastAuthenticationResult": 0,
+        "User": {
+          "UserId": "5a9c10e9-6e29-4f8f-8f00-e02f82bbadbc",
+          "Username": "neko-adm",
+          "Role": 2
+        }
+      }
+    },
+    {
+      "Id": "popup-menu-Administrator",
+      "Passed": true,
+      "Utc": "2026-11-28T03:51:29.8993112+00:00",
+      "Evidence": {
+        "Role": "Administrator",
+        "Menu": {
+          "Open": true,
+          "ReturnPage": "HomePage",
+          "Items": [
+            "Estoque",
+            "Cat\u00E1logo",
+            "Sincroniza\u00E7\u00E3o",
+            "Retiradas incertas",
+            "Supervis\u00E3o",
+            "Contas e cr\u00E9ditos",
+            "Ajuda sobre retiradas"
+          ],
+          "Left": 766,
+          "Top": 1433,
+          "Width": 292,
+          "Height": 361,
+          "Anchor": {
+            "X": 972,
+            "Y": 1801
+          },
+          "AnchorWidth": 86,
+          "CurrentPage": "HomePage",
+          "InObservedShell": true
+        },
+        "Buttons": [
+          {
+            "Title": "Estoque",
+            "Width": 276,
+            "Height": 44
+          },
+          {
+            "Title": "Cat\u00E1logo",
+            "Width": 276,
+            "Height": 44
+          },
+          {
+            "Title": "Sincroniza\u00E7\u00E3o",
+            "Width": 276,
+            "Height": 44
+          },
+          {
+            "Title": "Retiradas incertas",
+            "Width": 276,
+            "Height": 44
+          },
+          {
+            "Title": "Supervis\u00E3o",
+            "Width": 276,
+            "Height": 44
+          },
+          {
+            "Title": "Contas e cr\u00E9ditos",
+            "Width": 276,
+            "Height": 44
+          },
+          {
+            "Title": "Ajuda sobre retiradas",
+            "Width": 276,
+            "Height": 44
+          }
+        ]
+      }
+    },
+    {
+      "Id": "popup-area-Administrator-StaffStockPage",
+      "Passed": true,
+      "Utc": "2026-11-28T03:51:29.998046+00:00",
+      "Evidence": {
+        "Current": "StaffStockPage",
+        "MenuOpen": false
+      }
+    },
+    {
+      "Id": "popup-back-public-and-reopen-Administrator-StaffStockPage",
+      "Passed": true,
+      "Utc": "2026-11-28T03:51:30.027458+00:00",
+      "Evidence": {
+        "PreviousAreaDisposed": true,
+        "Menu": {
+          "Open": true,
+          "ReturnPage": "HomePage",
+          "Items": [
+            "Estoque",
+            "Cat\u00E1logo",
+            "Sincroniza\u00E7\u00E3o",
+            "Retiradas incertas",
+            "Supervis\u00E3o",
+            "Contas e cr\u00E9ditos",
+            "Ajuda sobre retiradas"
+          ],
+          "Left": 766,
+          "Top": 1433,
+          "Width": 292,
+          "Height": 361,
+          "Anchor": {
+            "X": 972,
+            "Y": 1801
+          },
+          "AnchorWidth": 86,
+          "CurrentPage": "HomePage",
+          "InObservedShell": true
+        },
+        "Return": "Explicit forward return to captured public origin, not framework GoBack"
+      }
+    },
+    {
+      "Id": "popup-area-Administrator-StaffCatalogPage",
+      "Passed": true,
+      "Utc": "2026-11-28T03:51:30.0655757+00:00",
+      "Evidence": {
+        "Current": "StaffCatalogPage",
+        "MenuOpen": false
+      }
+    },
+    {
+      "Id": "popup-back-public-and-reopen-Administrator-StaffCatalogPage",
+      "Passed": true,
+      "Utc": "2026-11-28T03:51:30.085113+00:00",
+      "Evidence": {
+        "PreviousAreaDisposed": true,
+        "Menu": {
+          "Open": true,
+          "ReturnPage": "HomePage",
+          "Items": [
+            "Estoque",
+            "Cat\u00E1logo",
+            "Sincroniza\u00E7\u00E3o",
+            "Retiradas incertas",
+            "Supervis\u00E3o",
+            "Contas e cr\u00E9ditos",
+            "Ajuda sobre retiradas"
+          ],
+          "Left": 766,
+          "Top": 1433,
+          "Width": 292,
+          "Height": 361,
+          "Anchor": {
+            "X": 972,
+            "Y": 1801
+          },
+          "AnchorWidth": 86,
+          "CurrentPage": "HomePage",
+          "InObservedShell": true
+        },
+        "Return": "Explicit forward return to captured public origin, not framework GoBack"
+      }
+    },
+    {
+      "Id": "popup-area-Administrator-StaffSyncPage",
+      "Passed": true,
+      "Utc": "2026-11-28T03:51:30.1055356+00:00",
+      "Evidence": {
+        "Current": "StaffSyncPage",
+        "MenuOpen": false
+      }
+    },
+    {
+      "Id": "popup-back-public-and-reopen-Administrator-StaffSyncPage",
+      "Passed": true,
+      "Utc": "2026-11-28T03:51:30.1234913+00:00",
+      "Evidence": {
+        "PreviousAreaDisposed": true,
+        "Menu": {
+          "Open": true,
+          "ReturnPage": "HomePage",
+          "Items": [
+            "Estoque",
+            "Cat\u00E1logo",
+            "Sincroniza\u00E7\u00E3o",
+            "Retiradas incertas",
+            "Supervis\u00E3o",
+            "Contas e cr\u00E9ditos",
+            "Ajuda sobre retiradas"
+          ],
+          "Left": 766,
+          "Top": 1433,
+          "Width": 292,
+          "Height": 361,
+          "Anchor": {
+            "X": 972,
+            "Y": 1801
+          },
+          "AnchorWidth": 86,
+          "CurrentPage": "HomePage",
+          "InObservedShell": true
+        },
+        "Return": "Explicit forward return to captured public origin, not framework GoBack"
+      }
+    },
+    {
+      "Id": "popup-area-Administrator-StaffUncertainPage",
+      "Passed": true,
+      "Utc": "2026-11-28T03:51:30.1459999+00:00",
+      "Evidence": {
+        "Current": "StaffUncertainPage",
+        "MenuOpen": false
+      }
+    },
+    {
+      "Id": "popup-back-public-and-reopen-Administrator-StaffUncertainPage",
+      "Passed": true,
+      "Utc": "2026-11-28T03:51:30.165406+00:00",
+      "Evidence": {
+        "PreviousAreaDisposed": true,
+        "Menu": {
+          "Open": true,
+          "ReturnPage": "HomePage",
+          "Items": [
+            "Estoque",
+            "Cat\u00E1logo",
+            "Sincroniza\u00E7\u00E3o",
+            "Retiradas incertas",
+            "Supervis\u00E3o",
+            "Contas e cr\u00E9ditos",
+            "Ajuda sobre retiradas"
+          ],
+          "Left": 766,
+          "Top": 1433,
+          "Width": 292,
+          "Height": 361,
+          "Anchor": {
+            "X": 972,
+            "Y": 1801
+          },
+          "AnchorWidth": 86,
+          "CurrentPage": "HomePage",
+          "InObservedShell": true
+        },
+        "Return": "Explicit forward return to captured public origin, not framework GoBack"
+      }
+    },
+    {
+      "Id": "popup-area-Administrator-StaffSupervisionPage",
+      "Passed": true,
+      "Utc": "2026-11-28T03:51:30.1803176+00:00",
+      "Evidence": {
+        "Current": "StaffSupervisionPage",
+        "MenuOpen": false
+      }
+    },
+    {
+      "Id": "popup-back-public-and-reopen-Administrator-StaffSupervisionPage",
+      "Passed": true,
+      "Utc": "2026-11-28T03:51:30.2012725+00:00",
+      "Evidence": {
+        "PreviousAreaDisposed": true,
+        "Menu": {
+          "Open": true,
+          "ReturnPage": "HomePage",
+          "Items": [
+            "Estoque",
+            "Cat\u00E1logo",
+            "Sincroniza\u00E7\u00E3o",
+            "Retiradas incertas",
+            "Supervis\u00E3o",
+            "Contas e cr\u00E9ditos",
+            "Ajuda sobre retiradas"
+          ],
+          "Left": 766,
+          "Top": 1433,
+          "Width": 292,
+          "Height": 361,
+          "Anchor": {
+            "X": 972,
+            "Y": 1801
+          },
+          "AnchorWidth": 86,
+          "CurrentPage": "HomePage",
+          "InObservedShell": true
+        },
+        "Return": "Explicit forward return to captured public origin, not framework GoBack"
+      }
+    },
+    {
+      "Id": "popup-area-Administrator-StaffAccountsPage",
+      "Passed": true,
+      "Utc": "2026-11-28T03:51:30.4101761+00:00",
+      "Evidence": {
+        "Current": "StaffAccountsPage",
+        "MenuOpen": false
+      }
+    },
+    {
+      "Id": "popup-back-public-and-reopen-Administrator-StaffAccountsPage",
+      "Passed": true,
+      "Utc": "2026-11-28T03:51:30.4497357+00:00",
+      "Evidence": {
+        "PreviousAreaDisposed": true,
+        "Menu": {
+          "Open": true,
+          "ReturnPage": "HomePage",
+          "Items": [
+            "Estoque",
+            "Cat\u00E1logo",
+            "Sincroniza\u00E7\u00E3o",
+            "Retiradas incertas",
+            "Supervis\u00E3o",
+            "Contas e cr\u00E9ditos",
+            "Ajuda sobre retiradas"
+          ],
+          "Left": 766,
+          "Top": 1433,
+          "Width": 292,
+          "Height": 361,
+          "Anchor": {
+            "X": 972,
+            "Y": 1801
+          },
+          "AnchorWidth": 86,
+          "CurrentPage": "HomePage",
+          "InObservedShell": true
+        },
+        "Return": "Explicit forward return to captured public origin, not framework GoBack"
+      }
+    },
+    {
+      "Id": "login-neko-su-28",
+      "Passed": true,
+      "Utc": "2026-11-28T03:51:30.5466183+00:00",
+      "Evidence": {
+        "LastAuthenticationResult": 0,
+        "User": {
+          "UserId": "34dc0513-1abb-4bbb-b58f-721a8da36079",
+          "Username": "neko-su",
+          "Role": 3
+        }
+      }
+    },
+    {
+      "Id": "popup-menu-Superuser",
+      "Passed": true,
+      "Utc": "2026-11-28T03:51:30.5682565+00:00",
+      "Evidence": {
+        "Role": "Superuser",
+        "Menu": {
+          "Open": true,
+          "ReturnPage": "HomePage",
+          "Items": [
+            "Estoque",
+            "Cat\u00E1logo",
+            "Sincroniza\u00E7\u00E3o",
+            "Retiradas incertas",
+            "Supervis\u00E3o",
+            "Contas e cr\u00E9ditos",
+            "Ajuda sobre retiradas"
+          ],
+          "Left": 766,
+          "Top": 1433,
+          "Width": 292,
+          "Height": 361,
+          "Anchor": {
+            "X": 972,
+            "Y": 1801
+          },
+          "AnchorWidth": 86,
+          "CurrentPage": "HomePage",
+          "InObservedShell": true
+        },
+        "Buttons": [
+          {
+            "Title": "Estoque",
+            "Width": 276,
+            "Height": 44
+          },
+          {
+            "Title": "Cat\u00E1logo",
+            "Width": 276,
+            "Height": 44
+          },
+          {
+            "Title": "Sincroniza\u00E7\u00E3o",
+            "Width": 276,
+            "Height": 44
+          },
+          {
+            "Title": "Retiradas incertas",
+            "Width": 276,
+            "Height": 44
+          },
+          {
+            "Title": "Supervis\u00E3o",
+            "Width": 276,
+            "Height": 44
+          },
+          {
+            "Title": "Contas e cr\u00E9ditos",
+            "Width": 276,
+            "Height": 44
+          },
+          {
+            "Title": "Ajuda sobre retiradas",
+            "Width": 276,
+            "Height": 44
+          }
+        ]
+      }
+    },
+    {
+      "Id": "popup-area-Superuser-StaffStockPage",
+      "Passed": true,
+      "Utc": "2026-11-28T03:51:30.6612666+00:00",
+      "Evidence": {
+        "Current": "StaffStockPage",
+        "MenuOpen": false
+      }
+    },
+    {
+      "Id": "popup-back-public-and-reopen-Superuser-StaffStockPage",
+      "Passed": true,
+      "Utc": "2026-11-28T03:51:30.6795169+00:00",
+      "Evidence": {
+        "PreviousAreaDisposed": true,
+        "Menu": {
+          "Open": true,
+          "ReturnPage": "HomePage",
+          "Items": [
+            "Estoque",
+            "Cat\u00E1logo",
+            "Sincroniza\u00E7\u00E3o",
+            "Retiradas incertas",
+            "Supervis\u00E3o",
+            "Contas e cr\u00E9ditos",
+            "Ajuda sobre retiradas"
+          ],
+          "Left": 766,
+          "Top": 1433,
+          "Width": 292,
+          "Height": 361,
+          "Anchor": {
+            "X": 972,
+            "Y": 1801
+          },
+          "AnchorWidth": 86,
+          "CurrentPage": "HomePage",
+          "InObservedShell": true
+        },
+        "Return": "Explicit forward return to captured public origin, not framework GoBack"
+      }
+    },
+    {
+      "Id": "popup-area-Superuser-StaffCatalogPage",
+      "Passed": true,
+      "Utc": "2026-11-28T03:51:30.7138153+00:00",
+      "Evidence": {
+        "Current": "StaffCatalogPage",
+        "MenuOpen": false
+      }
+    },
+    {
+      "Id": "popup-back-public-and-reopen-Superuser-StaffCatalogPage",
+      "Passed": true,
+      "Utc": "2026-11-28T03:51:30.7332443+00:00",
+      "Evidence": {
+        "PreviousAreaDisposed": true,
+        "Menu": {
+          "Open": true,
+          "ReturnPage": "HomePage",
+          "Items": [
+            "Estoque",
+            "Cat\u00E1logo",
+            "Sincroniza\u00E7\u00E3o",
+            "Retiradas incertas",
+            "Supervis\u00E3o",
+            "Contas e cr\u00E9ditos",
+            "Ajuda sobre retiradas"
+          ],
+          "Left": 766,
+          "Top": 1433,
+          "Width": 292,
+          "Height": 361,
+          "Anchor": {
+            "X": 972,
+            "Y": 1801
+          },
+          "AnchorWidth": 86,
+          "CurrentPage": "HomePage",
+          "InObservedShell": true
+        },
+        "Return": "Explicit forward return to captured public origin, not framework GoBack"
+      }
+    },
+    {
+      "Id": "popup-area-Superuser-StaffSyncPage",
+      "Passed": true,
+      "Utc": "2026-11-28T03:51:30.7641215+00:00",
+      "Evidence": {
+        "Current": "StaffSyncPage",
+        "MenuOpen": false
+      }
+    },
+    {
+      "Id": "popup-back-public-and-reopen-Superuser-StaffSyncPage",
+      "Passed": true,
+      "Utc": "2026-11-28T03:51:30.7881882+00:00",
+      "Evidence": {
+        "PreviousAreaDisposed": true,
+        "Menu": {
+          "Open": true,
+          "ReturnPage": "HomePage",
+          "Items": [
+            "Estoque",
+            "Cat\u00E1logo",
+            "Sincroniza\u00E7\u00E3o",
+            "Retiradas incertas",
+            "Supervis\u00E3o",
+            "Contas e cr\u00E9ditos",
+            "Ajuda sobre retiradas"
+          ],
+          "Left": 766,
+          "Top": 1433,
+          "Width": 292,
+          "Height": 361,
+          "Anchor": {
+            "X": 972,
+            "Y": 1801
+          },
+          "AnchorWidth": 86,
+          "CurrentPage": "HomePage",
+          "InObservedShell": true
+        },
+        "Return": "Explicit forward return to captured public origin, not framework GoBack"
+      }
+    },
+    {
+      "Id": "popup-area-Superuser-StaffUncertainPage",
+      "Passed": true,
+      "Utc": "2026-11-28T03:51:30.8120366+00:00",
+      "Evidence": {
+        "Current": "StaffUncertainPage",
+        "MenuOpen": false
+      }
+    },
+    {
+      "Id": "popup-back-public-and-reopen-Superuser-StaffUncertainPage",
+      "Passed": true,
+      "Utc": "2026-11-28T03:51:30.829215+00:00",
+      "Evidence": {
+        "PreviousAreaDisposed": true,
+        "Menu": {
+          "Open": true,
+          "ReturnPage": "HomePage",
+          "Items": [
+            "Estoque",
+            "Cat\u00E1logo",
+            "Sincroniza\u00E7\u00E3o",
+            "Retiradas incertas",
+            "Supervis\u00E3o",
+            "Contas e cr\u00E9ditos",
+            "Ajuda sobre retiradas"
+          ],
+          "Left": 766,
+          "Top": 1433,
+          "Width": 292,
+          "Height": 361,
+          "Anchor": {
+            "X": 972,
+            "Y": 1801
+          },
+          "AnchorWidth": 86,
+          "CurrentPage": "HomePage",
+          "InObservedShell": true
+        },
+        "Return": "Explicit forward return to captured public origin, not framework GoBack"
+      }
+    },
+    {
+      "Id": "popup-area-Superuser-StaffSupervisionPage",
+      "Passed": true,
+      "Utc": "2026-11-28T03:51:30.8435079+00:00",
+      "Evidence": {
+        "Current": "StaffSupervisionPage",
+        "MenuOpen": false
+      }
+    },
+    {
+      "Id": "popup-back-public-and-reopen-Superuser-StaffSupervisionPage",
+      "Passed": true,
+      "Utc": "2026-11-28T03:51:30.8588698+00:00",
+      "Evidence": {
+        "PreviousAreaDisposed": true,
+        "Menu": {
+          "Open": true,
+          "ReturnPage": "HomePage",
+          "Items": [
+            "Estoque",
+            "Cat\u00E1logo",
+            "Sincroniza\u00E7\u00E3o",
+            "Retiradas incertas",
+            "Supervis\u00E3o",
+            "Contas e cr\u00E9ditos",
+            "Ajuda sobre retiradas"
+          ],
+          "Left": 766,
+          "Top": 1433,
+          "Width": 292,
+          "Height": 361,
+          "Anchor": {
+            "X": 972,
+            "Y": 1801
+          },
+          "AnchorWidth": 86,
+          "CurrentPage": "HomePage",
+          "InObservedShell": true
+        },
+        "Return": "Explicit forward return to captured public origin, not framework GoBack"
+      }
+    },
+    {
+      "Id": "popup-area-Superuser-StaffAccountsPage",
+      "Passed": true,
+      "Utc": "2026-11-28T03:51:30.9807022+00:00",
+      "Evidence": {
+        "Current": "StaffAccountsPage",
+        "MenuOpen": false
+      }
+    },
+    {
+      "Id": "popup-back-public-and-reopen-Superuser-StaffAccountsPage",
+      "Passed": true,
+      "Utc": "2026-11-28T03:51:31.007755+00:00",
+      "Evidence": {
+        "PreviousAreaDisposed": true,
+        "Menu": {
+          "Open": true,
+          "ReturnPage": "HomePage",
+          "Items": [
+            "Estoque",
+            "Cat\u00E1logo",
+            "Sincroniza\u00E7\u00E3o",
+            "Retiradas incertas",
+            "Supervis\u00E3o",
+            "Contas e cr\u00E9ditos",
+            "Ajuda sobre retiradas"
+          ],
+          "Left": 766,
+          "Top": 1433,
+          "Width": 292,
+          "Height": 361,
+          "Anchor": {
+            "X": 972,
+            "Y": 1801
+          },
+          "AnchorWidth": 86,
+          "CurrentPage": "HomePage",
+          "InObservedShell": true
+        },
+        "Return": "Explicit forward return to captured public origin, not framework GoBack"
+      }
+    },
+    {
+      "Id": "login-neko-adm-42",
+      "Passed": true,
+      "Utc": "2026-11-28T03:51:31.1054189+00:00",
+      "Evidence": {
+        "LastAuthenticationResult": 0,
+        "User": {
+          "UserId": "5a9c10e9-6e29-4f8f-8f00-e02f82bbadbc",
+          "Username": "neko-adm",
+          "Role": 2
+        }
+      }
+    },
+    {
+      "Id": "popup-retired-opening-cannot-navigate",
+      "Passed": true,
+      "Utc": "2026-11-28T03:51:31.2488729+00:00",
+      "Evidence": {
+        "Menu": {
+          "Open": true,
+          "ReturnPage": "HomePage",
+          "Items": [
+            "Estoque",
+            "Cat\u00E1logo",
+            "Sincroniza\u00E7\u00E3o",
+            "Retiradas incertas",
+            "Supervis\u00E3o",
+            "Contas e cr\u00E9ditos",
+            "Ajuda sobre retiradas"
+          ],
+          "Left": 766,
+          "Top": 1433,
+          "Width": 292,
+          "Height": 361,
+          "Anchor": {
+            "X": 972,
+            "Y": 1801
+          },
+          "AnchorWidth": 86,
+          "CurrentPage": "HomePage",
+          "InObservedShell": true
+        }
+      }
+    },
+    {
+      "Id": "accounts-initial-browse-all-profiles",
+      "Passed": true,
+      "Utc": "2026-11-28T03:51:31.3778547+00:00",
+      "Evidence": {
+        "Total": 209,
+        "Loaded": 50,
+        "Complete": false,
+        "Accounts": [],
+        "Selected": "9e528dad-81e1-4e8b-b3bc-4559af3901ef",
+        "Summary": "209 contas cadastradas"
+      }
+    },
+    {
+      "Id": "accounts-continuous-real-list-beyond200",
+      "Passed": true,
+      "Utc": "2026-11-28T03:51:31.6533757+00:00",
+      "Evidence": {
+        "Accounts": {
+          "Total": 209,
+          "Loaded": 209,
+          "Complete": true,
+          "Accounts": [],
+          "Selected": "9e528dad-81e1-4e8b-b3bc-4559af3901ef",
+          "Summary": "209 contas cadastradas"
+        },
+        "Scroll": {
+          "IsLoaded": true,
+          "IsVisible": true,
+          "Policy": {
+            "Watching": true,
+            "ActiveViewers": 6,
+            "VerticalBound": true,
+            "HorizontalBound": true,
+            "VerticalSource": "Local",
+            "HorizontalSource": "Local",
+            "VerticalLocalType": "ScrollBarVisibility",
+            "HorizontalLocalType": "ScrollBarVisibility"
+          },
+          "Vertical": "Hidden",
+          "Horizontal": "Hidden",
+          "ComputedVertical": "Collapsed",
+          "ComputedHorizontal": "Collapsed",
+          "VerticalOffset": 8888,
+          "ScrollableHeight": 8888,
+          "ScrollableWidth": 0
+        },
+        "GridLoaded": true,
+        "CurrentOwnedPage": true,
+        "ActiveViewers": 6,
+        "Bars": [
+          {
+            "Orientation": "Vertical",
+            "Visibility": "Collapsed",
+            "IsVisible": false
+          },
+          {
+            "Orientation": "Horizontal",
+            "Visibility": "Collapsed",
+            "IsVisible": false
+          }
+        ],
+        "Scope": "Actual209 service rows in one continuous collection after Loaded/Render/ContextIdle; bounded internal batches and programmatic real WPF scroll, no visible pager."
+      }
+    },
+    {
+      "Id": "accounts-late-search-cannot-replace-new-query",
+      "Passed": true,
+      "Utc": "2026-11-28T03:51:31.7059344+00:00",
+      "Evidence": {
+        "Accounts": {
+          "Total": 10,
+          "Loaded": 10,
+          "Complete": true,
+          "Accounts": [],
+          "Selected": "3af3a400-a560-4958-95c5-c784801787cd",
+          "Summary": "10 contas encontradas"
+        },
+        "Scope": "Two real DB reads; explicitly marked UI-publication timing gate only. No service/authorization substitution."
+      }
+    },
+    {
+      "Id": "account-area-hidden-scrollbars",
+      "Passed": true,
+      "Utc": "2026-11-28T03:51:31.8712801+00:00",
+      "Evidence": {
+        "Viewers": [
+          {
+            "IsLoaded": false,
+            "IsVisible": false,
+            "Policy": {
+              "Watching": false,
+              "ActiveViewers": 6,
+              "VerticalBound": false,
+              "HorizontalBound": false,
+              "VerticalSource": "Local",
+              "HorizontalSource": "Local",
+              "VerticalLocalType": "ScrollBarVisibility",
+              "HorizontalLocalType": "ScrollBarVisibility"
+            },
+            "Vertical": "Hidden",
+            "Horizontal": "Disabled",
+            "ComputedVertical": "Collapsed",
+            "ComputedHorizontal": "Collapsed",
+            "VerticalOffset": 0,
+            "ScrollableHeight": 0,
+            "ScrollableWidth": 0
+          },
+          {
+            "IsLoaded": false,
+            "IsVisible": false,
+            "Policy": {
+              "Watching": false,
+              "ActiveViewers": 6,
+              "VerticalBound": false,
+              "HorizontalBound": false,
+              "VerticalSource": "Local",
+              "HorizontalSource": "Local",
+              "VerticalLocalType": "ScrollBarVisibility",
+              "HorizontalLocalType": "ScrollBarVisibility"
+            },
+            "Vertical": "Hidden",
+            "Horizontal": "Hidden",
+            "ComputedVertical": "Collapsed",
+            "ComputedHorizontal": "Collapsed",
+            "VerticalOffset": 0,
+            "ScrollableHeight": 0,
+            "ScrollableWidth": 0
+          },
+          {
+            "IsLoaded": false,
+            "IsVisible": false,
+            "Policy": {
+              "Watching": false,
+              "ActiveViewers": 6,
+              "VerticalBound": true,
+              "HorizontalBound": true,
+              "VerticalSource": "Local",
+              "HorizontalSource": "Local",
+              "VerticalLocalType": "ScrollBarVisibility",
+              "HorizontalLocalType": "ScrollBarVisibility"
+            },
+            "Vertical": "Hidden",
+            "Horizontal": "Hidden",
+            "ComputedVertical": "Collapsed",
+            "ComputedHorizontal": "Collapsed",
+            "VerticalOffset": 0,
+            "ScrollableHeight": 1892,
+            "ScrollableWidth": 0
+          },
+          {
+            "IsLoaded": false,
+            "IsVisible": false,
+            "Policy": {
+              "Watching": false,
+              "ActiveViewers": 6,
+              "VerticalBound": false,
+              "HorizontalBound": false,
+              "VerticalSource": "Local",
+              "HorizontalSource": "Local",
+              "VerticalLocalType": "ScrollBarVisibility",
+              "HorizontalLocalType": "ScrollBarVisibility"
+            },
+            "Vertical": "Hidden",
+            "Horizontal": "Hidden",
+            "ComputedVertical": "Collapsed",
+            "ComputedHorizontal": "Collapsed",
+            "VerticalOffset": 0,
+            "ScrollableHeight": 0,
+            "ScrollableWidth": 0
+          },
+          {
+            "IsLoaded": false,
+            "IsVisible": false,
+            "Policy": {
+              "Watching": false,
+              "ActiveViewers": 6,
+              "VerticalBound": false,
+              "HorizontalBound": false,
+              "VerticalSource": "Local",
+              "HorizontalSource": "Local",
+              "VerticalLocalType": "ScrollBarVisibility",
+              "HorizontalLocalType": "ScrollBarVisibility"
+            },
+            "Vertical": "Hidden",
+            "Horizontal": "Hidden",
+            "ComputedVertical": "Collapsed",
+            "ComputedHorizontal": "Collapsed",
+            "VerticalOffset": 0,
+            "ScrollableHeight": 0,
+            "ScrollableWidth": 0
+          },
+          {
+            "IsLoaded": false,
+            "IsVisible": false,
+            "Policy": {
+              "Watching": false,
+              "ActiveViewers": 6,
+              "VerticalBound": true,
+              "HorizontalBound": true,
+              "VerticalSource": "Local",
+              "HorizontalSource": "Local",
+              "VerticalLocalType": "ScrollBarVisibility",
+              "HorizontalLocalType": "ScrollBarVisibility"
+            },
+            "Vertical": "Hidden",
+            "Horizontal": "Hidden",
+            "ComputedVertical": "Collapsed",
+            "ComputedHorizontal": "Collapsed",
+            "VerticalOffset": 0,
+            "ScrollableHeight": 0,
+            "ScrollableWidth": 0
+          }
+        ],
+        "ActiveViewers": 6,
+        "VisibleBars": 0,
+        "Scope": "Allowed axes hidden after Loaded/Render/ContextIdle; previously disabled axes remain disabled. Scrolling range/offset checked separately."
+      }
+    },
+    {
+      "Id": "popup-public-origin-restores-after-weak-recreation",
+      "Passed": true,
+      "Utc": "2026-11-28T03:51:32.5911264+00:00",
+      "Evidence": {
+        "Before": {
+          "Slot": {
+            "SlotId": "f1c0acf3-93b9-4700-8bb5-8eb3ab875f91",
+            "Kind": 0,
+            "BoardId": "PCB-A",
+            "Address": 11,
+            "Label": "S12",
+            "ProductId": "d434434b-fb0e-41d2-b268-10a6c4631b83",
+            "ExemplarId": null,
+            "Capacity": 5,
+            "OnHand": 3,
+            "Held": 0,
+            "Enabled": true,
+            "Busy": false,
+            "HasUnknown": false,
+            "Revision": 3
+          },
+          "Product": {
+            "ProductId": "d434434b-fb0e-41d2-b268-10a6c4631b83",
+            "Name": "Rope, silk (50 feet)",
+            "PriceCredits": 23
+          },
+          "Quantity": 2,
+          "QuantityDraft": "2",
+          "CanBuy": false,
+          "TotalCredits": 46,
+          "VisibleChannels": [
+            {
+              "SlotId": "028d281b-6026-49cc-ab50-dc861ad155d6",
+              "Label": "S1",
+              "Address": 0,
+              "OnHand": 3,
+              "Held": 0,
+              "Enabled": true,
+              "Busy": false,
+              "HasUnknown": false
+            },
+            {
+              "SlotId": "4639c1d3-24f1-414f-b911-aa05828cd2a6",
+              "Label": "S2",
+              "Address": 1,
+              "OnHand": 3,
+              "Held": 0,
+              "Enabled": true,
+              "Busy": false,
+              "HasUnknown": false
+            },
+            {
+              "SlotId": "f401e1e1-8bc0-4034-8146-0ae909ed4e9f",
+              "Label": "S3",
+              "Address": 2,
+              "OnHand": 3,
+              "Held": 0,
+              "Enabled": true,
+              "Busy": false,
+              "HasUnknown": false
+            },
+            {
+              "SlotId": "591d35e9-6ae4-4294-a6db-ea0fb9f8a051",
+              "Label": "S4",
+              "Address": 3,
+              "OnHand": 3,
+              "Held": 0,
+              "Enabled": true,
+              "Busy": false,
+              "HasUnknown": false
+            },
+            {
+              "SlotId": "3c4201fb-fbdb-40a0-ae2d-3a7f42ba9069",
+              "Label": "S5",
+              "Address": 4,
+              "OnHand": 3,
+              "Held": 0,
+              "Enabled": true,
+              "Busy": false,
+              "HasUnknown": false
+            },
+            {
+              "SlotId": "1bfcd3d6-bb68-40ca-8d93-6f14dbbc56db",
+              "Label": "S6",
+              "Address": 5,
+              "OnHand": 3,
+              "Held": 0,
+              "Enabled": true,
+              "Busy": false,
+              "HasUnknown": false
+            },
+            {
+              "SlotId": "b5888419-564b-44c1-aef5-9544c7807143",
+              "Label": "S7",
+              "Address": 6,
+              "OnHand": 3,
+              "Held": 0,
+              "Enabled": true,
+              "Busy": false,
+              "HasUnknown": false
+            },
+            {
+              "SlotId": "767a078f-8f27-4da2-be3a-aaa839b9881b",
+              "Label": "S8",
+              "Address": 7,
+              "OnHand": 3,
+              "Held": 0,
+              "Enabled": true,
+              "Busy": false,
+              "HasUnknown": false
+            },
+            {
+              "SlotId": "67376b03-5bf6-4a11-b93e-64ea643c47e3",
+              "Label": "S9",
+              "Address": 8,
+              "OnHand": 3,
+              "Held": 0,
+              "Enabled": true,
+              "Busy": false,
+              "HasUnknown": false
+            },
+            {
+              "SlotId": "115104bd-a41a-46b5-b70e-2a3e1c0f0bd9",
+              "Label": "S10",
+              "Address": 9,
+              "OnHand": 3,
+              "Held": 0,
+              "Enabled": true,
+              "Busy": false,
+              "HasUnknown": false
+            },
+            {
+              "SlotId": "10ee898d-e56f-4b1d-82d5-2676c34085f8",
+              "Label": "S11",
+              "Address": 10,
+              "OnHand": 3,
+              "Held": 0,
+              "Enabled": true,
+              "Busy": false,
+              "HasUnknown": false
+            },
+            {
+              "SlotId": "f1c0acf3-93b9-4700-8bb5-8eb3ab875f91",
+              "Label": "S12",
+              "Address": 11,
+              "OnHand": 3,
+              "Held": 0,
+              "Enabled": true,
+              "Busy": false,
+              "HasUnknown": false
+            },
+            {
+              "SlotId": "a7ac6d73-3816-400f-adef-d34c3da93498",
+              "Label": "S13",
+              "Address": 12,
+              "OnHand": 3,
+              "Held": 0,
+              "Enabled": true,
+              "Busy": false,
+              "HasUnknown": false
+            },
+            {
+              "SlotId": "1cc98581-0633-408f-8b34-49f2d158bb1d",
+              "Label": "S14",
+              "Address": 13,
+              "OnHand": 3,
+              "Held": 0,
+              "Enabled": true,
+              "Busy": false,
+              "HasUnknown": false
+            },
+            {
+              "SlotId": "57995bf3-85da-4870-83ba-a30a12f489dd",
+              "Label": "S15",
+              "Address": 14,
+              "OnHand": 3,
+              "Held": 0,
+              "Enabled": true,
+              "Busy": false,
+              "HasUnknown": false
+            },
+            {
+              "SlotId": "cb22c1a2-2029-4cad-a6d1-d94f0e9f3caf",
+              "Label": "S16",
+              "Address": 15,
+              "OnHand": 3,
+              "Held": 0,
+              "Enabled": true,
+              "Busy": false,
+              "HasUnknown": false
+            }
+          ],
+          "ConfiguredChannels": 16,
+          "PhysicalChannelLimit": 16,
+          "StateCaptureCount": 0,
+          "StateRestoreCount": 0,
+          "LastNavigationWasBack": false,
+          "List": {
+            "Left": 28,
+            "Top": 112,
+            "Width": 1024,
+            "Height": 1206,
+            "FullyInPage": true
+          },
+          "Summary": {
+            "Left": 28,
+            "Top": 1330,
+            "Width": 1024,
+            "Height": 187,
+            "FullyInPage": true
+          },
+          "Buy": {
+            "Left": 848,
+            "Top": 1446,
+            "Width": 204,
+            "Height": 56,
+            "FullyInPage": true
+          },
+          "QuantityControl": {
+            "Left": 938,
+            "Top": 1397,
+            "Width": 66,
+            "Height": 41,
+            "FullyInPage": true
+          },
+          "ScrollOffset": 130,
+          "ScrollableHeight": 1834,
+          "Wheel": {
+            "Animating": false,
+            "Target": 0,
+            "HasAnimatedProperties": false,
+            "Offset": 130,
+            "AnimationsEnabled": true
+          },
+          "Input": [
+            {
+              "Utc": "2026-11-28T03:51:32.0921864\u002B00:00",
+              "Kind": "ScrollOffsetObserved",
+              "Delta": 0,
+              "Offset": 0,
+              "SlotId": "028d281b-6026-49cc-ab50-dc861ad155d6",
+              "Quantity": 1
+            },
+            {
+              "Utc": "2026-11-28T03:51:32.1424026\u002B00:00",
+              "Kind": "ScrollOffsetObserved",
+              "Delta": 0,
+              "Offset": 130,
+              "SlotId": "f1c0acf3-93b9-4700-8bb5-8eb3ab875f91",
+              "Quantity": 2
+            }
+          ],
+          "Layout": "One column; only stocked assigned channels in addresses0..15; list alone scrolls; selection controls are pinned"
+        },
+        "After": {
+          "Slot": {
+            "SlotId": "f1c0acf3-93b9-4700-8bb5-8eb3ab875f91",
+            "Kind": 0,
+            "BoardId": "PCB-A",
+            "Address": 11,
+            "Label": "S12",
+            "ProductId": "d434434b-fb0e-41d2-b268-10a6c4631b83",
+            "ExemplarId": null,
+            "Capacity": 5,
+            "OnHand": 3,
+            "Held": 0,
+            "Enabled": true,
+            "Busy": false,
+            "HasUnknown": false,
+            "Revision": 3
+          },
+          "Product": {
+            "ProductId": "d434434b-fb0e-41d2-b268-10a6c4631b83",
+            "Name": "Rope, silk (50 feet)",
+            "PriceCredits": 23
+          },
+          "Quantity": 2,
+          "QuantityDraft": "2",
+          "CanBuy": false,
+          "TotalCredits": 46,
+          "VisibleChannels": [
+            {
+              "SlotId": "028d281b-6026-49cc-ab50-dc861ad155d6",
+              "Label": "S1",
+              "Address": 0,
+              "OnHand": 3,
+              "Held": 0,
+              "Enabled": true,
+              "Busy": false,
+              "HasUnknown": false
+            },
+            {
+              "SlotId": "4639c1d3-24f1-414f-b911-aa05828cd2a6",
+              "Label": "S2",
+              "Address": 1,
+              "OnHand": 3,
+              "Held": 0,
+              "Enabled": true,
+              "Busy": false,
+              "HasUnknown": false
+            },
+            {
+              "SlotId": "f401e1e1-8bc0-4034-8146-0ae909ed4e9f",
+              "Label": "S3",
+              "Address": 2,
+              "OnHand": 3,
+              "Held": 0,
+              "Enabled": true,
+              "Busy": false,
+              "HasUnknown": false
+            },
+            {
+              "SlotId": "591d35e9-6ae4-4294-a6db-ea0fb9f8a051",
+              "Label": "S4",
+              "Address": 3,
+              "OnHand": 3,
+              "Held": 0,
+              "Enabled": true,
+              "Busy": false,
+              "HasUnknown": false
+            },
+            {
+              "SlotId": "3c4201fb-fbdb-40a0-ae2d-3a7f42ba9069",
+              "Label": "S5",
+              "Address": 4,
+              "OnHand": 3,
+              "Held": 0,
+              "Enabled": true,
+              "Busy": false,
+              "HasUnknown": false
+            },
+            {
+              "SlotId": "1bfcd3d6-bb68-40ca-8d93-6f14dbbc56db",
+              "Label": "S6",
+              "Address": 5,
+              "OnHand": 3,
+              "Held": 0,
+              "Enabled": true,
+              "Busy": false,
+              "HasUnknown": false
+            },
+            {
+              "SlotId": "b5888419-564b-44c1-aef5-9544c7807143",
+              "Label": "S7",
+              "Address": 6,
+              "OnHand": 3,
+              "Held": 0,
+              "Enabled": true,
+              "Busy": false,
+              "HasUnknown": false
+            },
+            {
+              "SlotId": "767a078f-8f27-4da2-be3a-aaa839b9881b",
+              "Label": "S8",
+              "Address": 7,
+              "OnHand": 3,
+              "Held": 0,
+              "Enabled": true,
+              "Busy": false,
+              "HasUnknown": false
+            },
+            {
+              "SlotId": "67376b03-5bf6-4a11-b93e-64ea643c47e3",
+              "Label": "S9",
+              "Address": 8,
+              "OnHand": 3,
+              "Held": 0,
+              "Enabled": true,
+              "Busy": false,
+              "HasUnknown": false
+            },
+            {
+              "SlotId": "115104bd-a41a-46b5-b70e-2a3e1c0f0bd9",
+              "Label": "S10",
+              "Address": 9,
+              "OnHand": 3,
+              "Held": 0,
+              "Enabled": true,
+              "Busy": false,
+              "HasUnknown": false
+            },
+            {
+              "SlotId": "10ee898d-e56f-4b1d-82d5-2676c34085f8",
+              "Label": "S11",
+              "Address": 10,
+              "OnHand": 3,
+              "Held": 0,
+              "Enabled": true,
+              "Busy": false,
+              "HasUnknown": false
+            },
+            {
+              "SlotId": "f1c0acf3-93b9-4700-8bb5-8eb3ab875f91",
+              "Label": "S12",
+              "Address": 11,
+              "OnHand": 3,
+              "Held": 0,
+              "Enabled": true,
+              "Busy": false,
+              "HasUnknown": false
+            },
+            {
+              "SlotId": "a7ac6d73-3816-400f-adef-d34c3da93498",
+              "Label": "S13",
+              "Address": 12,
+              "OnHand": 3,
+              "Held": 0,
+              "Enabled": true,
+              "Busy": false,
+              "HasUnknown": false
+            },
+            {
+              "SlotId": "1cc98581-0633-408f-8b34-49f2d158bb1d",
+              "Label": "S14",
+              "Address": 13,
+              "OnHand": 3,
+              "Held": 0,
+              "Enabled": true,
+              "Busy": false,
+              "HasUnknown": false
+            },
+            {
+              "SlotId": "57995bf3-85da-4870-83ba-a30a12f489dd",
+              "Label": "S15",
+              "Address": 14,
+              "OnHand": 3,
+              "Held": 0,
+              "Enabled": true,
+              "Busy": false,
+              "HasUnknown": false
+            },
+            {
+              "SlotId": "cb22c1a2-2029-4cad-a6d1-d94f0e9f3caf",
+              "Label": "S16",
+              "Address": 15,
+              "OnHand": 3,
+              "Held": 0,
+              "Enabled": true,
+              "Busy": false,
+              "HasUnknown": false
+            }
+          ],
+          "ConfiguredChannels": 16,
+          "PhysicalChannelLimit": 16,
+          "StateCaptureCount": 0,
+          "StateRestoreCount": 1,
+          "LastNavigationWasBack": false,
+          "List": {
+            "Left": 28,
+            "Top": 112,
+            "Width": 1024,
+            "Height": 1206,
+            "FullyInPage": true
+          },
+          "Summary": {
+            "Left": 28,
+            "Top": 1330,
+            "Width": 1024,
+            "Height": 187,
+            "FullyInPage": true
+          },
+          "Buy": {
+            "Left": 848,
+            "Top": 1446,
+            "Width": 204,
+            "Height": 56,
+            "FullyInPage": true
+          },
+          "QuantityControl": {
+            "Left": 938,
+            "Top": 1397,
+            "Width": 66,
+            "Height": 41,
+            "FullyInPage": true
+          },
+          "ScrollOffset": 130,
+          "ScrollableHeight": 1834,
+          "Wheel": {
+            "Animating": false,
+            "Target": 0,
+            "HasAnimatedProperties": false,
+            "Offset": 130,
+            "AnimationsEnabled": true
+          },
+          "Input": [
+            {
+              "Utc": "2026-11-28T03:51:32.5019785\u002B00:00",
+              "Kind": "ScrollOffsetObserved",
+              "Delta": 0,
+              "Offset": 130,
+              "SlotId": "f1c0acf3-93b9-4700-8bb5-8eb3ab875f91",
+              "Quantity": 2
+            }
+          ],
+          "Layout": "One column; only stocked assigned channels in addresses0..15; list alone scrolls; selection controls are pinned"
+        },
+        "Recreated": true,
+        "Scope": "Inactive weak origin deliberately disposed. Generation-bound scalar state restored explicitly before forward enter; not a framework Back claim."
+      }
+    },
+    {
+      "Id": "spring-hidden-list-scroll-keeps-pinned-summary",
+      "Passed": true,
+      "Utc": "2026-11-28T03:51:32.6832277+00:00",
+      "Evidence": {
+        "State": {
+          "Slot": {
+            "SlotId": "f1c0acf3-93b9-4700-8bb5-8eb3ab875f91",
+            "Kind": 0,
+            "BoardId": "PCB-A",
+            "Address": 11,
+            "Label": "S12",
+            "ProductId": "d434434b-fb0e-41d2-b268-10a6c4631b83",
+            "ExemplarId": null,
+            "Capacity": 5,
+            "OnHand": 3,
+            "Held": 0,
+            "Enabled": true,
+            "Busy": false,
+            "HasUnknown": false,
+            "Revision": 3
+          },
+          "Product": {
+            "ProductId": "d434434b-fb0e-41d2-b268-10a6c4631b83",
+            "Name": "Rope, silk (50 feet)",
+            "PriceCredits": 23
+          },
+          "Quantity": 2,
+          "QuantityDraft": "2",
+          "CanBuy": false,
+          "TotalCredits": 46,
+          "VisibleChannels": [
+            {
+              "SlotId": "028d281b-6026-49cc-ab50-dc861ad155d6",
+              "Label": "S1",
+              "Address": 0,
+              "OnHand": 3,
+              "Held": 0,
+              "Enabled": true,
+              "Busy": false,
+              "HasUnknown": false
+            },
+            {
+              "SlotId": "4639c1d3-24f1-414f-b911-aa05828cd2a6",
+              "Label": "S2",
+              "Address": 1,
+              "OnHand": 3,
+              "Held": 0,
+              "Enabled": true,
+              "Busy": false,
+              "HasUnknown": false
+            },
+            {
+              "SlotId": "f401e1e1-8bc0-4034-8146-0ae909ed4e9f",
+              "Label": "S3",
+              "Address": 2,
+              "OnHand": 3,
+              "Held": 0,
+              "Enabled": true,
+              "Busy": false,
+              "HasUnknown": false
+            },
+            {
+              "SlotId": "591d35e9-6ae4-4294-a6db-ea0fb9f8a051",
+              "Label": "S4",
+              "Address": 3,
+              "OnHand": 3,
+              "Held": 0,
+              "Enabled": true,
+              "Busy": false,
+              "HasUnknown": false
+            },
+            {
+              "SlotId": "3c4201fb-fbdb-40a0-ae2d-3a7f42ba9069",
+              "Label": "S5",
+              "Address": 4,
+              "OnHand": 3,
+              "Held": 0,
+              "Enabled": true,
+              "Busy": false,
+              "HasUnknown": false
+            },
+            {
+              "SlotId": "1bfcd3d6-bb68-40ca-8d93-6f14dbbc56db",
+              "Label": "S6",
+              "Address": 5,
+              "OnHand": 3,
+              "Held": 0,
+              "Enabled": true,
+              "Busy": false,
+              "HasUnknown": false
+            },
+            {
+              "SlotId": "b5888419-564b-44c1-aef5-9544c7807143",
+              "Label": "S7",
+              "Address": 6,
+              "OnHand": 3,
+              "Held": 0,
+              "Enabled": true,
+              "Busy": false,
+              "HasUnknown": false
+            },
+            {
+              "SlotId": "767a078f-8f27-4da2-be3a-aaa839b9881b",
+              "Label": "S8",
+              "Address": 7,
+              "OnHand": 3,
+              "Held": 0,
+              "Enabled": true,
+              "Busy": false,
+              "HasUnknown": false
+            },
+            {
+              "SlotId": "67376b03-5bf6-4a11-b93e-64ea643c47e3",
+              "Label": "S9",
+              "Address": 8,
+              "OnHand": 3,
+              "Held": 0,
+              "Enabled": true,
+              "Busy": false,
+              "HasUnknown": false
+            },
+            {
+              "SlotId": "115104bd-a41a-46b5-b70e-2a3e1c0f0bd9",
+              "Label": "S10",
+              "Address": 9,
+              "OnHand": 3,
+              "Held": 0,
+              "Enabled": true,
+              "Busy": false,
+              "HasUnknown": false
+            },
+            {
+              "SlotId": "10ee898d-e56f-4b1d-82d5-2676c34085f8",
+              "Label": "S11",
+              "Address": 10,
+              "OnHand": 3,
+              "Held": 0,
+              "Enabled": true,
+              "Busy": false,
+              "HasUnknown": false
+            },
+            {
+              "SlotId": "f1c0acf3-93b9-4700-8bb5-8eb3ab875f91",
+              "Label": "S12",
+              "Address": 11,
+              "OnHand": 3,
+              "Held": 0,
+              "Enabled": true,
+              "Busy": false,
+              "HasUnknown": false
+            },
+            {
+              "SlotId": "a7ac6d73-3816-400f-adef-d34c3da93498",
+              "Label": "S13",
+              "Address": 12,
+              "OnHand": 3,
+              "Held": 0,
+              "Enabled": true,
+              "Busy": false,
+              "HasUnknown": false
+            },
+            {
+              "SlotId": "1cc98581-0633-408f-8b34-49f2d158bb1d",
+              "Label": "S14",
+              "Address": 13,
+              "OnHand": 3,
+              "Held": 0,
+              "Enabled": true,
+              "Busy": false,
+              "HasUnknown": false
+            },
+            {
+              "SlotId": "57995bf3-85da-4870-83ba-a30a12f489dd",
+              "Label": "S15",
+              "Address": 14,
+              "OnHand": 3,
+              "Held": 0,
+              "Enabled": true,
+              "Busy": false,
+              "HasUnknown": false
+            },
+            {
+              "SlotId": "cb22c1a2-2029-4cad-a6d1-d94f0e9f3caf",
+              "Label": "S16",
+              "Address": 15,
+              "OnHand": 3,
+              "Held": 0,
+              "Enabled": true,
+              "Busy": false,
+              "HasUnknown": false
+            }
+          ],
+          "ConfiguredChannels": 16,
+          "PhysicalChannelLimit": 16,
+          "StateCaptureCount": 0,
+          "StateRestoreCount": 1,
+          "LastNavigationWasBack": false,
+          "List": {
+            "Left": 28,
+            "Top": 112,
+            "Width": 1024,
+            "Height": 1206,
+            "FullyInPage": true
+          },
+          "Summary": {
+            "Left": 28,
+            "Top": 1330,
+            "Width": 1024,
+            "Height": 187,
+            "FullyInPage": true
+          },
+          "Buy": {
+            "Left": 848,
+            "Top": 1446,
+            "Width": 204,
+            "Height": 56,
+            "FullyInPage": true
+          },
+          "QuantityControl": {
+            "Left": 938,
+            "Top": 1397,
+            "Width": 66,
+            "Height": 41,
+            "FullyInPage": true
+          },
+          "ScrollOffset": 350,
+          "ScrollableHeight": 1834,
+          "Wheel": {
+            "Animating": false,
+            "Target": 0,
+            "HasAnimatedProperties": false,
+            "Offset": 350,
+            "AnimationsEnabled": true
+          },
+          "Input": [
+            {
+              "Utc": "2026-11-28T03:51:32.5019785\u002B00:00",
+              "Kind": "ScrollOffsetObserved",
+              "Delta": 0,
+              "Offset": 130,
+              "SlotId": "f1c0acf3-93b9-4700-8bb5-8eb3ab875f91",
+              "Quantity": 2
+            },
+            {
+              "Utc": "2026-11-28T03:51:32.5997457\u002B00:00",
+              "Kind": "ScrollOffsetObserved",
+              "Delta": 0,
+              "Offset": 350,
+              "SlotId": "f1c0acf3-93b9-4700-8bb5-8eb3ab875f91",
+              "Quantity": 2
+            }
+          ],
+          "Layout": "One column; only stocked assigned channels in addresses0..15; list alone scrolls; selection controls are pinned"
+        },
+        "Scope": "Real16 stocked Spring channels. Only channel list offset changed; summary/selection/quantity stayed pinned."
+      }
+    },
+    {
+      "Id": "spring-existing-disabled-horizontal-preserved",
+      "Passed": true,
+      "Utc": "2026-11-28T03:51:32.6872279+00:00",
+      "Evidence": {
+        "Viewers": [
+          {
+            "IsLoaded": false,
+            "IsVisible": false,
+            "Policy": {
+              "Watching": false,
+              "ActiveViewers": 6,
+              "VerticalBound": false,
+              "HorizontalBound": false,
+              "VerticalSource": "Local",
+              "HorizontalSource": "Local",
+              "VerticalLocalType": "ScrollBarVisibility",
+              "HorizontalLocalType": "ScrollBarVisibility"
+            },
+            "Vertical": "Hidden",
+            "Horizontal": "Disabled",
+            "ComputedVertical": "Collapsed",
+            "ComputedHorizontal": "Collapsed",
+            "VerticalOffset": 350,
+            "ScrollableHeight": 1834,
+            "ScrollableWidth": 0
+          },
+          {
+            "IsLoaded": false,
+            "IsVisible": false,
+            "Policy": {
+              "Watching": false,
+              "ActiveViewers": 6,
+              "VerticalBound": false,
+              "HorizontalBound": false,
+              "VerticalSource": "Local",
+              "HorizontalSource": "Local",
+              "VerticalLocalType": "ScrollBarVisibility",
+              "HorizontalLocalType": "ScrollBarVisibility"
+            },
+            "Vertical": "Hidden",
+            "Horizontal": "Hidden",
+            "ComputedVertical": "Collapsed",
+            "ComputedHorizontal": "Collapsed",
+            "VerticalOffset": 0,
+            "ScrollableHeight": 0,
+            "ScrollableWidth": 0
+          }
+        ],
+        "ActiveViewers": 2,
+        "VisibleBars": 0,
+        "Scope": "Allowed axes hidden after Loaded/Render/ContextIdle; previously disabled axes remain disabled. Scrolling range/offset checked separately."
+      }
+    },
+    {
+      "Id": "popup-signout-closes-and-clears-shell-context",
+      "Passed": true,
+      "Utc": "2026-11-28T03:51:32.7500953+00:00",
+      "Evidence": {
+        "Menu": {
+          "Open": false,
+          "ReturnPage": "HomePage",
+          "Items": [],
+          "Left": 766,
+          "Top": 1433,
+          "Width": 292,
+          "Height": 361,
+          "Anchor": {
+            "X": 972,
+            "Y": 1801
+          },
+          "AnchorWidth": 86,
+          "CurrentPage": "IdlePage",
+          "InObservedShell": true
+        },
+        "Anonymous": true
+      }
+    },
+    {
+      "Id": "login-neko-adm-52",
+      "Passed": true,
+      "Utc": "2026-11-28T03:51:32.8499339+00:00",
+      "Evidence": {
+        "LastAuthenticationResult": 0,
+        "User": {
+          "UserId": "5a9c10e9-6e29-4f8f-8f00-e02f82bbadbc",
+          "Username": "neko-adm",
+          "Role": 2
+        }
+      }
+    },
+    {
+      "Id": "account-dialog-default-and-touch-roles-popup-created-default",
+      "Passed": true,
+      "Utc": "2026-11-28T03:51:33.0917228+00:00",
+      "Evidence": {
+        "InitialCredits": "1000",
+        "SelectedRole": "Common",
+        "Notice": "",
+        "Choices": [],
+        "ActorSessionId": "b6749092-858c-4679-85cb-4268aad4cdde",
+        "CardWidth": 620,
+        "CardHeight": 872
+      }
+    },
+    {
+      "Id": "account-dialog-missing-initial-credit-feedback",
+      "Passed": true,
+      "Utc": "2026-11-28T03:51:33.1000165+00:00",
+      "Evidence": {
+        "InitialCredits": "",
+        "SelectedRole": "Operator",
+        "Notice": "\u2022 Informe os cr\u00E9ditos iniciais como n\u00FAmero inteiro a partir de 0.",
+        "Choices": [],
+        "ActorSessionId": "b6749092-858c-4679-85cb-4268aad4cdde",
+        "CardWidth": 620,
+        "CardHeight": 872
+      }
+    },
+    {
+      "Id": "account-normal-ui-create-popup-created-default",
+      "Passed": true,
+      "Utc": "2026-11-28T03:51:33.7024053+00:00",
+      "Evidence": {
+        "Actor": {
+          "UserId": "5a9c10e9-6e29-4f8f-8f00-e02f82bbadbc",
+          "Username": "neko-adm",
+          "Role": 2
+        },
+        "Created": {
+          "UserId": "0e018476-cf94-492f-8967-c05816ebbe54",
+          "Username": "popup-created-default",
+          "Role": 1,
+          "Wallet": {
+            "UserId": "0e018476-cf94-492f-8967-c05816ebbe54",
+            "PostedCredits": 1000,
+            "HeldCredits": 0,
+            "AvailableCredits": 1000
+          }
+        },
+        "Current": "StaffAccountsPage",
+        "Input": "Programmatic actual registration dialog; normal authorized transaction, no role flip or actor sign-in replacement"
+      }
+    },
+    {
+      "Id": "login-neko-adm-56",
+      "Passed": true,
+      "Utc": "2026-11-28T03:51:33.8266363+00:00",
+      "Evidence": {
+        "LastAuthenticationResult": 0,
+        "User": {
+          "UserId": "5a9c10e9-6e29-4f8f-8f00-e02f82bbadbc",
+          "Username": "neko-adm",
+          "Role": 2
+        }
+      }
+    },
+    {
+      "Id": "account-dialog-default-and-touch-roles-popup-created-zero",
+      "Passed": true,
+      "Utc": "2026-11-28T03:51:34.0039013+00:00",
+      "Evidence": {
+        "InitialCredits": "1000",
+        "SelectedRole": "Common",
+        "Notice": "",
+        "Choices": [],
+        "ActorSessionId": "a03f642a-ef3c-4cd1-ae73-bae939a4895e",
+        "CardWidth": 620,
+        "CardHeight": 872
+      }
+    },
+    {
+      "Id": "account-normal-ui-create-popup-created-zero",
+      "Passed": true,
+      "Utc": "2026-11-28T03:51:34.5206523+00:00",
+      "Evidence": {
+        "Actor": {
+          "UserId": "5a9c10e9-6e29-4f8f-8f00-e02f82bbadbc",
+          "Username": "neko-adm",
+          "Role": 2
+        },
+        "Created": {
+          "UserId": "14c61409-b8f5-4c6c-a076-f13af33283fd",
+          "Username": "popup-created-zero",
+          "Role": 0,
+          "Wallet": {
+            "UserId": "14c61409-b8f5-4c6c-a076-f13af33283fd",
+            "PostedCredits": 0,
+            "HeldCredits": 0,
+            "AvailableCredits": 0
+          }
+        },
+        "Current": "StaffAccountsPage",
+        "Input": "Programmatic actual registration dialog; normal authorized transaction, no role flip or actor sign-in replacement"
+      }
+    },
+    {
+      "Id": "login-neko-su-59",
+      "Passed": true,
+      "Utc": "2026-11-28T03:51:34.6326333+00:00",
+      "Evidence": {
+        "LastAuthenticationResult": 0,
+        "User": {
+          "UserId": "34dc0513-1abb-4bbb-b58f-721a8da36079",
+          "Username": "neko-su",
+          "Role": 3
+        }
+      }
+    },
+    {
+      "Id": "account-dialog-default-and-touch-roles-popup-created-super",
+      "Passed": true,
+      "Utc": "2026-11-28T03:51:34.8193247+00:00",
+      "Evidence": {
+        "InitialCredits": "1000",
+        "SelectedRole": "Common",
+        "Notice": "",
+        "Choices": [],
+        "ActorSessionId": "32c04aba-2839-4255-9561-f9829761936e",
+        "CardWidth": 620,
+        "CardHeight": 872
+      }
+    },
+    {
+      "Id": "account-normal-ui-create-popup-created-super",
+      "Passed": true,
+      "Utc": "2026-11-28T03:51:35.3446883+00:00",
+      "Evidence": {
+        "Actor": {
+          "UserId": "34dc0513-1abb-4bbb-b58f-721a8da36079",
+          "Username": "neko-su",
+          "Role": 3
+        },
+        "Created": {
+          "UserId": "69223c96-6952-46f3-b459-9ec78477b763",
+          "Username": "popup-created-super",
+          "Role": 3,
+          "Wallet": {
+            "UserId": "69223c96-6952-46f3-b459-9ec78477b763",
+            "PostedCredits": 37,
+            "HeldCredits": 0,
+            "AvailableCredits": 37
+          }
+        },
+        "Current": "StaffAccountsPage",
+        "Input": "Programmatic actual registration dialog; normal authorized transaction, no role flip or actor sign-in replacement"
+      }
+    },
+    {
+      "Id": "popup-ui-no-hardware",
+      "Passed": true,
+      "Utc": "2026-11-28T03:51:35.3538249+00:00",
+      "Evidence": {
+        "Traffic": 0
+      }
+    },
+    {
+      "Id": "real-sql-convergence",
+      "Passed": true,
+      "Utc": "2026-11-28T03:51:35.7766617+00:00",
+      "Evidence": {
+        "PendingCount": 0,
+        "ConflictCount": 0,
+        "OldestPendingUtc": null,
+        "LastSuccessUtc": "2026-11-28T03:51:35.7435943+00:00",
+        "Running": false
+      }
+    }
+  ],
+  "Mode": "In-process normal WPF actions with explicit synthetic confirmation; not native UI input"
+}

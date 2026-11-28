@@ -1,0 +1,100 @@
+{
+  "Artifact": "original-frozen16",
+  "Disposition": "NOT_ACCEPTED_PENDING_PROMPT_COPY_ALIGNMENT",
+  "FunctionalChecks": "PASS_BOUNDED",
+  "Mcp": {
+    "Transcripts": 24,
+    "Tools": 22,
+    "Calls": 161,
+    "ExpectedAssertionsPassed": 158,
+    "PreservedFailedPreconditions": 3,
+    "PassedTranscripts": 21
+  },
+  "RelationalAndClosure": {
+    "Passed": true,
+    "Checks": 103
+  },
+  "Native": {
+    "OriginalFrames": 12,
+    "TargetStates": 9,
+    "AdditionalPopupFrames": 2,
+    "ObservedIdleFrame": 1,
+    "MainWidth": 1080,
+    "MainHeight": 1872,
+    "OriginX": 2560,
+    "OriginY": -348,
+    "ComputerUseFunctionalInput": false
+  },
+  "Groups": [
+    {
+      "Id": "F01-F02",
+      "Status": "PASS",
+      "Scope": "Own exact source/archive/application/tools identities and actual SDK protocol; loaded modules."
+    },
+    {
+      "Id": "M01-M03",
+      "Status": "PASS",
+      "Scope": "Own real account modal open/cancel/default1000/Admin3 and Superuser4 roles/scrim/chrome; no registration."
+    },
+    {
+      "Id": "S01-S06",
+      "Status": "PASS",
+      "Scope": "Latest allocated-only rows, real zero-stock allocation, circular44 stepper, per-row draft/limits/cancel; own live Unknown+held refusal; stale Busy precondition preserved."
+    },
+    {
+      "Id": "N01-N04",
+      "Status": "PASS_WITH_COPY_PENDING",
+      "Scope": "Own note128/129 exact preservation, prompt bounds, optionality, use/cancel; one stale explanatory sentence needs alignment."
+    },
+    {
+      "Id": "W01-W04",
+      "Status": "PASS_BOUNDED",
+      "Scope": "Own exactly4 authorized stock commands/2 movements, genuine same-page stale-view substitution, redacted replay, exact relational effects."
+    },
+    {
+      "Id": "W05",
+      "Status": "REVIEWED_NOT_EXECUTED",
+      "Scope": "Acknowledged successful commit versus failed refresh and uncertain guard inspected in source; no safe existing fault hook, no new framework."
+    },
+    {
+      "Id": "U01",
+      "Status": "PASS",
+      "Scope": "Own native Administrator and exact five action controls708x64/center/23px text; responsive behavior source-reviewed."
+    },
+    {
+      "Id": "U02-U03",
+      "Status": "PASS_BOUNDED",
+      "Scope": "Own WPF profile flags/modal ceilings, actual Catalog->Stock selection/drafts/S16 and actual SDK Back; extra unmodified per-profile action paths source-reviewed."
+    },
+    {
+      "Id": "P01",
+      "Status": "PASS_BOUNDED",
+      "Scope": "Own same-correlation redacted replay/current authorized snapshot; persisted authorization/lifetime source-reviewed; historical broader security campaign not rerun."
+    },
+    {
+      "Id": "V01-V02",
+      "Status": "PASS_SCOPED",
+      "Scope": "Own original native frames only; all functional inputs/scroll/close via MCP; physical touch/transient states unqualified."
+    },
+    {
+      "Id": "C01-C02",
+      "Status": "PASS",
+      "Scope": "Own exact business preservation,112 matched receipts, e313 selected sets identical342,6 protected files,4 normal closures,SQL scope closure."
+    },
+    {
+      "Id": "COPY",
+      "Status": "PENDING",
+      "Scope": "Align stale Salvar-prepares-note sentence, freeze additive16b, focused native/artifact readonly revalidation; no repeated stock writes."
+    },
+    {
+      "Id": "PHYSICAL_AND_EXTRA_FAULTS",
+      "Status": "PENDING_UNQUALIFIED",
+      "Scope": "Physical touch, transient visuals, standalone Busy/disabled or held-only fixture states and uninjected stock refresh fault."
+    },
+    {
+      "Id": "EXCLUDED",
+      "Status": "DEFERRED",
+      "Scope": "Catalog/help redesign, real PCB actuation, old-installation migration and unrelated package runtime."
+    }
+  ]
+}

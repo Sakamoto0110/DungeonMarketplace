@@ -1,0 +1,16 @@
+{
+  "Id": "fault-gate-denied-neko-op-IncidentOutputUnavailable",
+  "Passed": true,
+  "Utc": "2026-11-25T16:26:12.9219363+00:00",
+  "Evidence": {
+    "Code": 4,
+    "Wallet": {
+      "UserId": "661cb739-51e9-46f2-80a2-33daabfe9160",
+      "PostedCredits": 0,
+      "HeldCredits": 0,
+      "AvailableCredits": 0
+    },
+    "DevelopmentToolsEnabled": true,
+    "Scope": "Admission only; no trigger or unauthorized durable consumption"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "Name": "same-path",
+  "Pid": 34336,
+  "DataDirectory": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\work\\fresh-demo\\functional-judge-20261125-01",
+  "StartedUtc": "2026-11-25T16:42:57.8740814+00:00",
+  "ObservedUtc": "2026-11-25T16:42:58.1622134+00:00",
+  "Exited": true,
+  "ExitCode": 2,
+  "RawStreamsPersisted": false,
+  "StdoutCharacters": 0,
+  "StderrCharacters": 229
+}

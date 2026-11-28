@@ -1,0 +1,2184 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>NekoLib.Data</name>
+    </assembly>
+    <members>
+        <member name="T:NekoLib.Data.Connection.DbConnectionFactoryOwnership">
+            <summary>Controls whether a query context disposes its connection factory.</summary>
+        </member>
+        <member name="F:NekoLib.Data.Connection.DbConnectionFactoryOwnership.ContextOwned">
+            <summary>The context owns and disposes the factory.</summary>
+        </member>
+        <member name="F:NekoLib.Data.Connection.DbConnectionFactoryOwnership.External">
+            <summary>The caller retains ownership of the factory.</summary>
+        </member>
+        <member name="T:NekoLib.Data.Connection.IDbConnectionFactory">
+            <summary>
+            Creates connections for the database gateway. Implementations must be
+            stateless: each <see cref="M:NekoLib.Data.Connection.IDbConnectionFactory.Create"/> call returns a
+            new closed connection.
+            </summary>
+        </member>
+        <member name="M:NekoLib.Data.Connection.IDbConnectionFactory.Create">
+            <summary>
+            Creates a new closed <see cref="T:System.Data.Common.DbConnection"/> instance.
+            </summary>
+            <returns>A task that yields a new, closed connection.</returns>
+        </member>
+        <member name="T:NekoLib.Data.Connection.DbConnectionAbstractFactory`1">
+            <summary>
+            Generic <see cref="T:NekoLib.Data.Connection.IDbConnectionFactory"/> implementation that uses
+            <see cref="T:System.Activator"/> with a connection-string constructor.
+            <para/>
+            This factory is deliberately stateless. It does not retain, close, or
+            dispose created connections; the caller owns each returned connection.
+            </summary>
+        </member>
+        <member name="M:NekoLib.Data.Connection.DbConnectionAbstractFactory`1.#ctor(System.String)">
+            <summary>
+            Creates a stateless factory for a connection type with a public
+            connection-string constructor.
+            </summary>
+            <param name="connectionString">The connection string passed to each new connection.</param>
+        </member>
+        <member name="M:NekoLib.Data.Connection.DbConnectionAbstractFactory`1.Create">
+            <inheritdoc />
+        </member>
+        <member name="M:NekoLib.Data.Connection.DbConnectionAbstractFactory`1.Dispose">
+            <summary>
+            Releases factory-owned resources. This stateless implementation owns none.
+            </summary>
+        </member>
+        <member name="T:NekoLib.Data.DbSynchronousFallbackMode">
+            <summary>Controls fallback to blocking ADO.NET provider methods.</summary>
+        </member>
+        <member name="F:NekoLib.Data.DbSynchronousFallbackMode.Disabled">
+            <summary>Requires native asynchronous provider support.</summary>
+        </member>
+        <member name="F:NekoLib.Data.DbSynchronousFallbackMode.Enabled">
+            <summary>
+            Allows a blocking call after the provider rejects its async method.
+            Cancellation is checked immediately before the blocking call but
+            cannot interrupt that call once it has started.
+            </summary>
+        </member>
+        <member name="T:NekoLib.Data.DynamicMode">
+            <summary>
+            Available dynamic-result modes.
+            </summary>
+        </member>
+        <member name="F:NekoLib.Data.DynamicMode.IL">
+            <summary>
+            Uses the optional Reflection.Emit compatibility path. Emitted types
+            are process-wide and not unloadable; Expando remains the production default.
+            </summary>
+        </member>
+        <member name="F:NekoLib.Data.DynamicMode.Expando">
+            <summary>Uses the AOT-safe ExpandoObject/dictionary path.</summary>
+        </member>
+        <member name="F:NekoLib.Data.DynamicMode.Disabled">
+            <summary>Disables dynamic results and requires DTO or raw APIs.</summary>
+        </member>
+        <member name="T:NekoLib.Data.DatabaseGatewayOptions">
+            <summary>
+            Configures production-safe gateway behavior.
+            </summary>
+        </member>
+        <member name="P:NekoLib.Data.DatabaseGatewayOptions.DynamicMode">
+            <summary>
+            Gets or sets the dynamic-result mode. Expando is recommended in production.
+            </summary>
+        </member>
+        <member name="P:NekoLib.Data.DatabaseGatewayOptions.MaxDynamicSchemas">
+            <summary>
+            Gets or sets the process-wide IL schema limit requested by this
+            context. The first IL use locks the process limit; later contexts
+            cannot reconfigure it because emitted types are not unloadable.
+            </summary>
+        </member>
+        <member name="P:NekoLib.Data.DatabaseGatewayOptions.FailOnDynamicSchemaLimit">
+            <summary>
+            Gets or sets whether an unsupported or exhausted IL path throws
+            instead of using the permitted Expando fallback.
+            </summary>
+        </member>
+        <member name="P:NekoLib.Data.DatabaseGatewayOptions.AllowExpandoFallback">
+            <summary>
+            Gets or sets whether IL may fall back to Expando, including on AOT runtimes.
+            </summary>
+        </member>
+        <member name="P:NekoLib.Data.DatabaseGatewayOptions.ClearEventsOnContextDispose">
+            <summary>
+            Gets or sets whether disposing the query context clears event subscribers.
+            </summary>
+        </member>
+        <member name="P:NekoLib.Data.DatabaseGatewayOptions.EmitRawSqlInEvents">
+            <summary>
+            Gets or sets whether query events receive the original SQL. The
+            secure default redacts SQL to avoid exposing literals in logs.
+            </summary>
+        </member>
+        <member name="P:NekoLib.Data.DatabaseGatewayOptions.IncludeCommandResultInSuccessEvents">
+            <summary>
+            Gets or sets whether success events may include the complete result object.
+            </summary>
+        </member>
+        <member name="P:NekoLib.Data.DatabaseGatewayOptions.MaxObserverFailures">
+            <summary>
+            Maximum number of recent query-observer failures retained by each
+            <see cref="T:NekoLib.Data.Query.QueryExecutionContext"/>.
+            </summary>
+        </member>
+        <member name="P:NekoLib.Data.DatabaseGatewayOptions.MappingFailureMode">
+            <summary>
+            Controls DTO property failures. Strict mapping is the production default.
+            </summary>
+        </member>
+        <member name="P:NekoLib.Data.DatabaseGatewayOptions.DefaultCommandTimeoutSeconds">
+            <summary>
+            Gets or sets the command timeout used when a command has no
+            per-query override. A null value preserves the provider default.
+            </summary>
+        </member>
+        <member name="P:NekoLib.Data.DatabaseGatewayOptions.ParameterBindingMode">
+            <summary>
+            Gets or sets the parameter-marker policy. Automatic selects
+            positional binding only for OleDb commands.
+            </summary>
+        </member>
+        <member name="P:NekoLib.Data.DatabaseGatewayOptions.TypePromotionPolicy">
+            <summary>
+            Controls whether consumer values may be promoted before dispatch.
+            </summary>
+        </member>
+        <member name="P:NekoLib.Data.DatabaseGatewayOptions.TypeDecayPolicy">
+            <summary>
+            Controls provider-representation fallback. Potentially lossy decay
+            additionally requires an explicit logical-parameter rule.
+            </summary>
+        </member>
+        <member name="P:NekoLib.Data.DatabaseGatewayOptions.TypeLossPolicy">
+            <summary>
+            Controls potentially lossy adaptation. The opt-in still requires an
+            explicit rule on each affected logical parameter and always reports.
+            </summary>
+        </member>
+        <member name="P:NekoLib.Data.DatabaseGatewayOptions.SchemaDiscoveryMode">
+            <summary>Controls automatic schema discovery for structured parameters.</summary>
+        </member>
+        <member name="P:NekoLib.Data.DatabaseGatewayOptions.AutomaticPromotionRules">
+            <summary>
+            Gets the registered loss-classified rules available to
+            <see cref="F:NekoLib.Data.TypePromotionPolicy.SchemaValidated"/>.
+            </summary>
+        </member>
+        <member name="P:NekoLib.Data.DatabaseGatewayOptions.AutomaticDecayRules">
+            <summary>
+            Gets the registered lossless representation fallbacks available to
+            known provider profiles.
+            </summary>
+        </member>
+        <member name="P:NekoLib.Data.DatabaseGatewayOptions.AutomaticMaterializationRules">
+            <summary>
+            Gets the lossless temporal conversions available automatically while
+            materializing provider rows into DTO properties.
+            </summary>
+        </member>
+        <member name="P:NekoLib.Data.DatabaseGatewayOptions.ReadTypeAdaptationRules">
+            <summary>
+            Gets explicit, DTO-property-scoped read adaptations. Potentially
+            lossy rules additionally require <see cref="F:NekoLib.Data.TypeLossPolicy.AllowExplicitAndReport"/>.
+            </summary>
+        </member>
+        <member name="P:NekoLib.Data.DatabaseGatewayOptions.SynchronousFallbackMode">
+            <summary>
+            Gets or sets the explicit opt-in for providers that do not support
+            native asynchronous open, execute, or read operations.
+            </summary>
+        </member>
+        <member name="M:NekoLib.Data.DatabaseGatewayOptions.Validate">
+            <summary>
+            Normalizes bounded numeric options and validates enum values and
+            adaptation-rule collections before the options are used by a context.
+            </summary>
+            <exception cref="T:System.ArgumentException">
+            A rule collection contains an invalid, duplicate, or incompatible rule.
+            </exception>
+            <exception cref="T:System.ArgumentOutOfRangeException">
+            An enum value or command timeout is outside its supported range.
+            </exception>
+        </member>
+        <member name="T:NekoLib.Data.DbParameterBindingMode">
+            <summary>Controls how SQL parameter markers are bound.</summary>
+        </member>
+        <member name="F:NekoLib.Data.DbParameterBindingMode.Automatic">
+            <summary>Uses positional binding for OleDb and named binding otherwise.</summary>
+        </member>
+        <member name="F:NekoLib.Data.DbParameterBindingMode.Named">
+            <summary>Binds each supplied parameter once by name.</summary>
+        </member>
+        <member name="F:NekoLib.Data.DbParameterBindingMode.Positional">
+            <summary>
+            Rewrites generated placeholders and binds once per SQL occurrence.
+            Missing and unused supplied values are rejected before dispatch.
+            </summary>
+        </member>
+        <member name="T:NekoLib.Data.DbParameterSpec">
+            <summary>
+            Describes provider-neutral metadata for one database parameter.
+            </summary>
+            <remarks>
+            Pass an instance as a value in the existing parameter dictionary. A
+            plain value remains supported and is treated as a specification that
+            only sets <see cref="P:NekoLib.Data.DbParameterSpec.Value"/>.
+            </remarks>
+        </member>
+        <member name="M:NekoLib.Data.DbParameterSpec.#ctor(System.Object)">
+            <summary>Creates metadata for a parameter with the supplied value.</summary>
+            <param name="value">The provider value, or <see langword="null"/>.</param>
+        </member>
+        <member name="P:NekoLib.Data.DbParameterSpec.Value">
+            <summary>Gets or sets the value supplied to the provider parameter.</summary>
+        </member>
+        <member name="P:NekoLib.Data.DbParameterSpec.DbType">
+            <summary>Gets or sets the provider-neutral database type override.</summary>
+        </member>
+        <member name="P:NekoLib.Data.DbParameterSpec.Size">
+            <summary>Gets or sets the size override; <c>-1</c> requests an unbounded size where supported.</summary>
+        </member>
+        <member name="P:NekoLib.Data.DbParameterSpec.Precision">
+            <summary>Gets or sets the numeric precision override.</summary>
+        </member>
+        <member name="P:NekoLib.Data.DbParameterSpec.Scale">
+            <summary>Gets or sets the numeric scale override.</summary>
+        </member>
+        <member name="P:NekoLib.Data.DbParameterSpec.Direction">
+            <summary>Gets or sets the parameter direction.</summary>
+        </member>
+        <member name="T:NekoLib.Data.DbCommandPolicy">
+            <summary>
+            Contains overrides applied to one translated command.
+            </summary>
+        </member>
+        <member name="P:NekoLib.Data.DbCommandPolicy.TimeoutSeconds">
+            <summary>
+            Gets or sets the command timeout in seconds. A null value preserves
+            the context or provider default.
+            </summary>
+        </member>
+        <member name="T:NekoLib.Data.DbSession">
+            <summary>
+            Owns one open database connection and an optional transaction across
+            multiple gateway operations.
+            </summary>
+            <remarks>
+            A session becomes affiliated with the first query context that uses it.
+            Nested transaction calls track logical depth over one provider transaction;
+            any rollback ends that complete transaction.
+            </remarks>
+        </member>
+        <member name="P:NekoLib.Data.DbSession.Connection">
+            <summary>Gets the open connection owned by this session.</summary>
+        </member>
+        <member name="P:NekoLib.Data.DbSession.Transaction">
+            <summary>Gets the active provider transaction, if any.</summary>
+        </member>
+        <member name="M:NekoLib.Data.DbSession.#ctor(System.Data.Common.DbConnection)">
+            <summary>
+            Wraps an externally opened connection. The session is atomically
+            affiliated with the first query context that uses it.
+            </summary>
+        </member>
+        <member name="M:NekoLib.Data.DbSession.BeginTransaction">
+            <summary>
+            Starts a provider transaction at depth zero, or enters a nested
+            logical transaction when one is already active.
+            </summary>
+        </member>
+        <member name="M:NekoLib.Data.DbSession.BeginTransaction(System.Data.IsolationLevel)">
+            <summary>
+            Starts a transaction at the specified isolation level.
+            This is useful for consistent reads spanning multiple operations,
+            such as <see cref="F:System.Data.IsolationLevel.Snapshot"/> or
+            <see cref="F:System.Data.IsolationLevel.RepeatableRead"/>. The isolation level is
+            applied only when the provider transaction opens at depth zero;
+            nested calls only increment the logical depth.
+            </summary>
+        </member>
+        <member name="M:NekoLib.Data.DbSession.Commit">
+            <summary>
+            Leaves one logical transaction level and commits the provider
+            transaction when the outermost level completes.
+            </summary>
+            <exception cref="T:System.InvalidOperationException">No transaction is active.</exception>
+        </member>
+        <member name="M:NekoLib.Data.DbSession.Rollback">
+            <summary>
+            Rolls back and disposes the complete active provider transaction.
+            Calling this method without an active transaction has no effect.
+            </summary>
+        </member>
+        <member name="M:NekoLib.Data.DbSession.Dispose">
+            <summary>
+            Rolls back any active transaction on a best-effort basis and disposes
+            the owned connection.
+            </summary>
+        </member>
+        <member name="T:NekoLib.Data.Dynamic.DynamicIlMetrics">
+            <summary>
+            Describes process-wide Reflection.Emit schema activity for dynamic rows.
+            </summary>
+        </member>
+        <member name="P:NekoLib.Data.Dynamic.DynamicIlMetrics.SchemaLimit">
+            <summary>Gets the process-wide maximum number of emitted schemas.</summary>
+        </member>
+        <member name="P:NekoLib.Data.Dynamic.DynamicIlMetrics.EmittedSchemaCount">
+            <summary>Gets the number of schemas emitted in the current process.</summary>
+        </member>
+        <member name="P:NekoLib.Data.Dynamic.DynamicIlMetrics.CacheHits">
+            <summary>Gets the number of requests served by an existing emitted type.</summary>
+        </member>
+        <member name="P:NekoLib.Data.Dynamic.DynamicIlMetrics.CacheMisses">
+            <summary>Gets the number of requests that required a new schema lookup.</summary>
+        </member>
+        <member name="P:NekoLib.Data.Dynamic.DynamicIlMetrics.LimitRejections">
+            <summary>Gets the number of emissions rejected by the schema limit.</summary>
+        </member>
+        <member name="T:NekoLib.Data.Dynamic.DynamicRow">
+            <summary>
+            Provides a dynamic row through:
+            <list type="bullet">
+            <item>an indexer such as <c>row["Name"]</c>;</item>
+            <item>a dynamic member such as <c>row.Name</c>.</item>
+            </list>
+            Supports two storage backends:
+            <list type="bullet">
+            <item>an emitted instance with properties;</item>
+            <item>an ExpandoObject/dictionary.</item>
+            </list>
+            </summary>
+        </member>
+        <member name="M:NekoLib.Data.Dynamic.DynamicRow.#ctor(System.Object)">
+            <summary>Wraps an object whose public instance properties form the row.</summary>
+            <param name="instance">The emitted or consumer-supplied row object.</param>
+        </member>
+        <member name="M:NekoLib.Data.Dynamic.DynamicRow.#ctor(System.Collections.Generic.IDictionary{System.String,System.Object})">
+            <summary>Wraps a mutable dictionary as a dynamic row.</summary>
+            <param name="dict">The dictionary that backs member and index access.</param>
+        </member>
+        <member name="P:NekoLib.Data.Dynamic.DynamicRow.Item(System.String)">
+            <summary>Gets or sets a column value by name.</summary>
+            <param name="name">
+            The public property name, matched case-insensitively for object-backed
+            rows; dictionary-backed rows use the supplied dictionary's comparer.
+            </param>
+            <returns>The value, or <see langword="null"/> when the name is absent.</returns>
+        </member>
+        <member name="M:NekoLib.Data.Dynamic.DynamicRow.TryGetMember(System.Dynamic.GetMemberBinder,System.Object@)">
+            <inheritdoc/>
+        </member>
+        <member name="M:NekoLib.Data.Dynamic.DynamicRow.TrySetMember(System.Dynamic.SetMemberBinder,System.Object)">
+            <inheritdoc/>
+        </member>
+        <member name="M:NekoLib.Data.Dynamic.DynamicRow.TryGetIndex(System.Dynamic.GetIndexBinder,System.Object[],System.Object@)">
+            <inheritdoc/>
+        </member>
+        <member name="M:NekoLib.Data.Dynamic.DynamicRow.TrySetIndex(System.Dynamic.SetIndexBinder,System.Object[],System.Object)">
+            <inheritdoc/>
+        </member>
+        <member name="T:NekoLib.Data.Gateway.DatabaseGateway">
+            <summary>
+            Provider-neutral database gateway for raw SQL and
+            <see cref="T:NekoLib.Data.Query.QueryBuilder"/> statements.
+            
+            The public result APIs have three layers:
+            <list type="bullet">
+              <item><b>Raw</b>: <see cref="T:NekoLib.Data.RecordItem"/> through GetRaw/ReadRaw.</item>
+              <item><b>DTO</b>: strongly typed GetDto/ReadDto mapping.</item>
+              <item><b>Dynamic</b>: <see cref="T:NekoLib.Data.Dynamic.DynamicRow"/> storage.</item>
+            </list>
+            </summary>
+        </member>
+        <member name="M:NekoLib.Data.Gateway.DatabaseGateway.#ctor(NekoLib.Data.Query.QueryExecutionContext)">
+            <summary>
+            Creates a gateway for the supplied execution context.
+            </summary>
+        </member>
+        <member name="M:NekoLib.Data.Gateway.DatabaseGateway.OpenSessionAsync(System.Threading.CancellationToken)">
+            <inheritdoc/>
+        </member>
+        <member name="M:NekoLib.Data.Gateway.DatabaseGateway.GetDynamicIlMetrics">
+            <summary>
+            Returns a process-wide snapshot of emitted dynamic IL schemas.
+            </summary>
+        </member>
+        <member name="M:NekoLib.Data.Gateway.DatabaseGateway.GetDynamic(NekoLib.Data.Query.QueryBuilder,System.Threading.CancellationToken)">
+            <inheritdoc/>
+        </member>
+        <member name="M:NekoLib.Data.Gateway.DatabaseGateway.GetDynamic(NekoLib.Data.Query.QueryBuilder,NekoLib.Data.DbSession,System.Threading.CancellationToken)">
+            <inheritdoc/>
+        </member>
+        <member name="M:NekoLib.Data.Gateway.DatabaseGateway.ReadDynamic(NekoLib.Data.Query.QueryBuilder,System.Action{NekoLib.Data.Dynamic.DynamicRow},System.Threading.CancellationToken)">
+            <inheritdoc/>
+        </member>
+        <member name="M:NekoLib.Data.Gateway.DatabaseGateway.ReadDynamic(NekoLib.Data.Query.QueryBuilder,System.Action{NekoLib.Data.Dynamic.DynamicRow},NekoLib.Data.DbSession,System.Threading.CancellationToken)">
+            <inheritdoc/>
+        </member>
+        <member name="T:NekoLib.Data.Gateway.DatabaseGateway.SchemaInfo">
+            <summary>
+            Holds column, type, and ordinal information for dynamic mapping.
+            </summary>
+        </member>
+        <member name="M:NekoLib.Data.Gateway.DatabaseGateway.GetDto``1(System.String,System.Collections.Generic.Dictionary{System.String,System.Object},System.Threading.CancellationToken)">
+            <inheritdoc/>
+        </member>
+        <member name="M:NekoLib.Data.Gateway.DatabaseGateway.GetDto``1(System.String,System.Collections.Generic.Dictionary{System.String,System.Object},NekoLib.Data.DbSession,System.Threading.CancellationToken)">
+            <inheritdoc/>
+        </member>
+        <member name="M:NekoLib.Data.Gateway.DatabaseGateway.Insert(System.String,System.Collections.Generic.Dictionary{System.String,System.Object},System.Threading.CancellationToken)">
+            <inheritdoc/>
+        </member>
+        <member name="M:NekoLib.Data.Gateway.DatabaseGateway.Insert(System.String,System.Collections.Generic.Dictionary{System.String,System.Object},NekoLib.Data.DbSession,System.Threading.CancellationToken)">
+            <inheritdoc/>
+        </member>
+        <member name="M:NekoLib.Data.Gateway.DatabaseGateway.Update(System.String,System.Collections.Generic.Dictionary{System.String,System.Object},System.Threading.CancellationToken)">
+            <inheritdoc/>
+        </member>
+        <member name="M:NekoLib.Data.Gateway.DatabaseGateway.Update(System.String,System.Collections.Generic.Dictionary{System.String,System.Object},NekoLib.Data.DbSession,System.Threading.CancellationToken)">
+            <inheritdoc/>
+        </member>
+        <member name="M:NekoLib.Data.Gateway.DatabaseGateway.Delete(System.String,System.Collections.Generic.Dictionary{System.String,System.Object},System.Threading.CancellationToken)">
+            <inheritdoc/>
+        </member>
+        <member name="M:NekoLib.Data.Gateway.DatabaseGateway.Delete(System.String,System.Collections.Generic.Dictionary{System.String,System.Object},NekoLib.Data.DbSession,System.Threading.CancellationToken)">
+            <inheritdoc/>
+        </member>
+        <member name="M:NekoLib.Data.Gateway.DatabaseGateway.ContainsData(System.String,System.Threading.CancellationToken)">
+            <inheritdoc/>
+        </member>
+        <member name="M:NekoLib.Data.Gateway.DatabaseGateway.ContainsData(System.String,System.Collections.Generic.Dictionary{System.String,System.Object},System.Threading.CancellationToken)">
+            <inheritdoc/>
+        </member>
+        <member name="M:NekoLib.Data.Gateway.DatabaseGateway.ContainsData(System.String,NekoLib.Data.DbSession,System.Threading.CancellationToken)">
+            <inheritdoc/>
+        </member>
+        <member name="M:NekoLib.Data.Gateway.DatabaseGateway.ContainsData(System.String,System.Collections.Generic.Dictionary{System.String,System.Object},NekoLib.Data.DbSession,System.Threading.CancellationToken)">
+            <inheritdoc/>
+        </member>
+        <member name="M:NekoLib.Data.Gateway.DatabaseGateway.GetRaw(System.String,System.Threading.CancellationToken)">
+            <inheritdoc/>
+        </member>
+        <member name="M:NekoLib.Data.Gateway.DatabaseGateway.GetRaw(System.String,System.Collections.Generic.Dictionary{System.String,System.Object},System.Threading.CancellationToken)">
+            <inheritdoc/>
+        </member>
+        <member name="M:NekoLib.Data.Gateway.DatabaseGateway.GetRaw(System.String,System.Collections.Generic.Dictionary{System.String,System.Object},NekoLib.Data.DbSession,System.Threading.CancellationToken)">
+            <inheritdoc/>
+        </member>
+        <member name="M:NekoLib.Data.Gateway.DatabaseGateway.ReadRaw(System.String,System.Action{System.Collections.Generic.Dictionary{System.String,NekoLib.Data.RecordItem}},System.Threading.CancellationToken)">
+            <inheritdoc/>
+        </member>
+        <member name="M:NekoLib.Data.Gateway.DatabaseGateway.ReadRaw(System.String,System.Collections.Generic.Dictionary{System.String,System.Object},System.Action{System.Collections.Generic.Dictionary{System.String,NekoLib.Data.RecordItem}},System.Threading.CancellationToken)">
+            <inheritdoc/>
+        </member>
+        <member name="M:NekoLib.Data.Gateway.DatabaseGateway.ReadRaw(System.String,System.Collections.Generic.Dictionary{System.String,System.Object},System.Action{System.Collections.Generic.Dictionary{System.String,NekoLib.Data.RecordItem}},NekoLib.Data.DbSession,System.Threading.CancellationToken)">
+            <inheritdoc/>
+        </member>
+        <member name="M:NekoLib.Data.Gateway.DatabaseGateway.GetRaw(NekoLib.Data.Query.QueryBuilder,System.Threading.CancellationToken)">
+            <inheritdoc/>
+        </member>
+        <member name="M:NekoLib.Data.Gateway.DatabaseGateway.GetRaw(NekoLib.Data.Query.QueryBuilder,NekoLib.Data.DbSession,System.Threading.CancellationToken)">
+            <inheritdoc/>
+        </member>
+        <member name="M:NekoLib.Data.Gateway.DatabaseGateway.ReadRaw(NekoLib.Data.Query.QueryBuilder,System.Action{System.Collections.Generic.Dictionary{System.String,NekoLib.Data.RecordItem}},System.Threading.CancellationToken)">
+            <inheritdoc/>
+        </member>
+        <member name="M:NekoLib.Data.Gateway.DatabaseGateway.ReadRaw(NekoLib.Data.Query.QueryBuilder,System.Action{System.Collections.Generic.Dictionary{System.String,NekoLib.Data.RecordItem}},NekoLib.Data.DbSession,System.Threading.CancellationToken)">
+            <inheritdoc/>
+        </member>
+        <member name="M:NekoLib.Data.Gateway.DatabaseGateway.Insert(NekoLib.Data.Query.QueryBuilder,System.Threading.CancellationToken)">
+            <inheritdoc/>
+        </member>
+        <member name="M:NekoLib.Data.Gateway.DatabaseGateway.Insert(NekoLib.Data.Query.QueryBuilder,NekoLib.Data.DbSession,System.Threading.CancellationToken)">
+            <inheritdoc/>
+        </member>
+        <member name="M:NekoLib.Data.Gateway.DatabaseGateway.Update(NekoLib.Data.Query.QueryBuilder,System.Threading.CancellationToken)">
+            <inheritdoc/>
+        </member>
+        <member name="M:NekoLib.Data.Gateway.DatabaseGateway.Update(NekoLib.Data.Query.QueryBuilder,NekoLib.Data.DbSession,System.Threading.CancellationToken)">
+            <inheritdoc/>
+        </member>
+        <member name="M:NekoLib.Data.Gateway.DatabaseGateway.Delete(NekoLib.Data.Query.QueryBuilder,System.Threading.CancellationToken)">
+            <inheritdoc/>
+        </member>
+        <member name="M:NekoLib.Data.Gateway.DatabaseGateway.Delete(NekoLib.Data.Query.QueryBuilder,NekoLib.Data.DbSession,System.Threading.CancellationToken)">
+            <inheritdoc/>
+        </member>
+        <member name="M:NekoLib.Data.Gateway.DatabaseGateway.GetDto``1(NekoLib.Data.Query.QueryBuilder,System.Threading.CancellationToken)">
+            <inheritdoc/>
+        </member>
+        <member name="M:NekoLib.Data.Gateway.DatabaseGateway.GetDto``1(NekoLib.Data.Query.QueryBuilder,NekoLib.Data.DbSession,System.Threading.CancellationToken)">
+            <inheritdoc/>
+        </member>
+        <member name="M:NekoLib.Data.Gateway.DatabaseGateway.ReadDto``1(NekoLib.Data.Query.QueryBuilder,System.Action{``0},System.Threading.CancellationToken)">
+            <inheritdoc/>
+        </member>
+        <member name="M:NekoLib.Data.Gateway.DatabaseGateway.ReadDto``1(NekoLib.Data.Query.QueryBuilder,System.Action{``0},NekoLib.Data.DbSession,System.Threading.CancellationToken)">
+            <inheritdoc/>
+        </member>
+        <member name="E:NekoLib.Data.Gateway.DatabaseGateway.OnTypeAdaptation">
+            <summary>
+            Reports completed logical promotions, representation decays, and
+            DTO materializations.
+            Subscribers cannot authorize adaptation and their failures are isolated.
+            </summary>
+        </member>
+        <member name="M:NekoLib.Data.Gateway.DatabaseGateway.PreloadSchemaAsync(System.String,System.Collections.Generic.IEnumerable{System.String},System.Threading.CancellationToken)">
+            <summary>Loads selected column metadata into this gateway's cache.</summary>
+        </member>
+        <member name="M:NekoLib.Data.Gateway.DatabaseGateway.RefreshSchemaAsync(System.String,System.Collections.Generic.IEnumerable{System.String},System.Threading.CancellationToken)">
+            <summary>Invalidates and reloads selected cached column metadata.</summary>
+        </member>
+        <member name="M:NekoLib.Data.Gateway.DatabaseGateway.ClearSchemaCache">
+            <summary>Clears provider and column metadata cached by this gateway.</summary>
+        </member>
+        <member name="T:NekoLib.Data.Gateway.DbDataReaderExtensions">
+            <summary>
+            Utility extensions for <see cref="T:System.Data.IDataRecord"/> and
+            <see cref="T:System.Data.Common.DbDataReader"/>.
+            </summary>
+        </member>
+        <member name="M:NekoLib.Data.Gateway.DbDataReaderExtensions.HasColumn(System.Data.IDataRecord,System.String)">
+            <summary>
+            Returns whether the reader contains the specified column, ignoring case.
+            </summary>
+        </member>
+        <member name="T:NekoLib.Data.Gateway.IDatabaseGateway">
+            <summary>
+            Combines the query, command, and transaction capability views exposed by
+            a database gateway on the .NET Framework target.
+            </summary>
+        </member>
+        <member name="T:NekoLib.Data.Gateway.IDmlGateway">
+            <summary>
+            Provides non-query command capabilities. This is a consumer-facing view
+            of a gateway, not a provider plug-in contract.
+            </summary>
+        </member>
+        <member name="M:NekoLib.Data.Gateway.IDmlGateway.Insert(System.String,System.Collections.Generic.Dictionary{System.String,System.Object},System.Threading.CancellationToken)">
+            <summary>Executes trusted INSERT SQL on an owned connection.</summary>
+            <param name="sql">Provider-specific SQL; identifiers and SQL fragments are trusted input.</param>
+            <param name="parameters">Optional values or <see cref="T:NekoLib.Data.DbParameterSpec"/> entries keyed by logical name.</param>
+            <param name="ct">Cancellation observed by asynchronous provider operations.</param>
+            <returns>The provider-reported affected-row count.</returns>
+        </member>
+        <member name="M:NekoLib.Data.Gateway.IDmlGateway.Insert(System.String,System.Collections.Generic.Dictionary{System.String,System.Object},NekoLib.Data.DbSession,System.Threading.CancellationToken)">
+            <summary>Executes trusted INSERT SQL in an existing session.</summary>
+            <param name="sql">Provider-specific SQL; identifiers and SQL fragments are trusted input.</param>
+            <param name="parameters">Optional values or parameter specifications keyed by logical name.</param>
+            <param name="session">An open session affiliated with this gateway context.</param>
+            <param name="ct">Cancellation observed by asynchronous provider operations.</param>
+            <returns>The provider-reported affected-row count.</returns>
+        </member>
+        <member name="M:NekoLib.Data.Gateway.IDmlGateway.Update(System.String,System.Collections.Generic.Dictionary{System.String,System.Object},System.Threading.CancellationToken)">
+            <summary>Executes trusted UPDATE SQL on an owned connection.</summary>
+            <param name="sql">Provider-specific SQL; identifiers and SQL fragments are trusted input.</param>
+            <param name="parameters">Optional values or parameter specifications keyed by logical name.</param>
+            <param name="ct">Cancellation observed by asynchronous provider operations.</param>
+            <returns>The provider-reported affected-row count.</returns>
+        </member>
+        <member name="M:NekoLib.Data.Gateway.IDmlGateway.Update(System.String,System.Collections.Generic.Dictionary{System.String,System.Object},NekoLib.Data.DbSession,System.Threading.CancellationToken)">
+            <summary>Executes trusted UPDATE SQL in an existing session.</summary>
+            <param name="sql">Provider-specific SQL; identifiers and SQL fragments are trusted input.</param>
+            <param name="parameters">Optional values or parameter specifications keyed by logical name.</param>
+            <param name="session">An open session affiliated with this gateway context.</param>
+            <param name="ct">Cancellation observed by asynchronous provider operations.</param>
+            <returns>The provider-reported affected-row count.</returns>
+        </member>
+        <member name="M:NekoLib.Data.Gateway.IDmlGateway.Delete(System.String,System.Collections.Generic.Dictionary{System.String,System.Object},System.Threading.CancellationToken)">
+            <summary>Executes trusted DELETE SQL on an owned connection.</summary>
+            <param name="sql">Provider-specific SQL; identifiers and SQL fragments are trusted input.</param>
+            <param name="parameters">Optional values or parameter specifications keyed by logical name.</param>
+            <param name="ct">Cancellation observed by asynchronous provider operations.</param>
+            <returns>The provider-reported affected-row count.</returns>
+        </member>
+        <member name="M:NekoLib.Data.Gateway.IDmlGateway.Delete(System.String,System.Collections.Generic.Dictionary{System.String,System.Object},NekoLib.Data.DbSession,System.Threading.CancellationToken)">
+            <summary>Executes trusted DELETE SQL in an existing session.</summary>
+            <param name="sql">Provider-specific SQL; identifiers and SQL fragments are trusted input.</param>
+            <param name="parameters">Optional values or parameter specifications keyed by logical name.</param>
+            <param name="session">An open session affiliated with this gateway context.</param>
+            <param name="ct">Cancellation observed by asynchronous provider operations.</param>
+            <returns>The provider-reported affected-row count.</returns>
+        </member>
+        <member name="M:NekoLib.Data.Gateway.IDmlGateway.Insert(NekoLib.Data.Query.QueryBuilder,System.Threading.CancellationToken)">
+            <summary>Builds, translates, and executes an INSERT on an owned connection.</summary>
+            <param name="builder">The configured INSERT builder.</param>
+            <param name="ct">Cancellation observed by asynchronous provider operations.</param>
+            <returns>The provider-reported affected-row count.</returns>
+        </member>
+        <member name="M:NekoLib.Data.Gateway.IDmlGateway.Insert(NekoLib.Data.Query.QueryBuilder,NekoLib.Data.DbSession,System.Threading.CancellationToken)">
+            <summary>Builds, translates, and executes an INSERT in an existing session.</summary>
+            <param name="builder">The configured INSERT builder.</param>
+            <param name="session">An open session affiliated with this gateway context.</param>
+            <param name="ct">Cancellation observed by asynchronous provider operations.</param>
+            <returns>The provider-reported affected-row count.</returns>
+        </member>
+        <member name="M:NekoLib.Data.Gateway.IDmlGateway.Update(NekoLib.Data.Query.QueryBuilder,System.Threading.CancellationToken)">
+            <summary>Builds, translates, and executes an UPDATE on an owned connection.</summary>
+            <param name="builder">The configured UPDATE builder.</param>
+            <param name="ct">Cancellation observed by asynchronous provider operations.</param>
+            <returns>The provider-reported affected-row count.</returns>
+        </member>
+        <member name="M:NekoLib.Data.Gateway.IDmlGateway.Update(NekoLib.Data.Query.QueryBuilder,NekoLib.Data.DbSession,System.Threading.CancellationToken)">
+            <summary>Builds, translates, and executes an UPDATE in an existing session.</summary>
+            <param name="builder">The configured UPDATE builder.</param>
+            <param name="session">An open session affiliated with this gateway context.</param>
+            <param name="ct">Cancellation observed by asynchronous provider operations.</param>
+            <returns>The provider-reported affected-row count.</returns>
+        </member>
+        <member name="M:NekoLib.Data.Gateway.IDmlGateway.Delete(NekoLib.Data.Query.QueryBuilder,System.Threading.CancellationToken)">
+            <summary>Builds, translates, and executes a DELETE on an owned connection.</summary>
+            <param name="builder">The configured DELETE builder.</param>
+            <param name="ct">Cancellation observed by asynchronous provider operations.</param>
+            <returns>The provider-reported affected-row count.</returns>
+        </member>
+        <member name="M:NekoLib.Data.Gateway.IDmlGateway.Delete(NekoLib.Data.Query.QueryBuilder,NekoLib.Data.DbSession,System.Threading.CancellationToken)">
+            <summary>Builds, translates, and executes a DELETE in an existing session.</summary>
+            <param name="builder">The configured DELETE builder.</param>
+            <param name="session">An open session affiliated with this gateway context.</param>
+            <param name="ct">Cancellation observed by asynchronous provider operations.</param>
+            <returns>The provider-reported affected-row count.</returns>
+        </member>
+        <member name="T:NekoLib.Data.Gateway.IDqlGateway">
+            <summary>Combines raw, DTO, and dynamic buffered query capability views.</summary>
+        </member>
+        <member name="T:NekoLib.Data.Gateway.IRawQueryGateway">
+            <summary>
+            Provides buffered and callback query operations using the intentionally
+            textual <see cref="T:NekoLib.Data.RecordItem"/> compatibility shape.
+            </summary>
+        </member>
+        <member name="M:NekoLib.Data.Gateway.IRawQueryGateway.ContainsData(System.String,System.Threading.CancellationToken)">
+            <summary>Tests whether trusted SQL returns at least one row.</summary>
+            <param name="sql">Provider-specific SQL; identifiers and SQL fragments are trusted input.</param>
+            <param name="ct">Cancellation observed by asynchronous provider operations.</param>
+            <returns><see langword="true"/> when the reader exposes at least one row.</returns>
+        </member>
+        <member name="M:NekoLib.Data.Gateway.IRawQueryGateway.ContainsData(System.String,System.Collections.Generic.Dictionary{System.String,System.Object},System.Threading.CancellationToken)">
+            <summary>Tests whether parameterized trusted SQL returns at least one row.</summary>
+            <param name="sql">Provider-specific SQL; identifiers and SQL fragments are trusted input.</param>
+            <param name="parameters">Values or <see cref="T:NekoLib.Data.DbParameterSpec"/> entries keyed by logical name.</param>
+            <param name="ct">Cancellation observed by asynchronous provider operations.</param>
+            <returns><see langword="true"/> when the reader exposes at least one row.</returns>
+        </member>
+        <member name="M:NekoLib.Data.Gateway.IRawQueryGateway.ContainsData(System.String,NekoLib.Data.DbSession,System.Threading.CancellationToken)">
+            <summary>Tests whether trusted SQL returns a row in an existing session.</summary>
+            <param name="sql">Provider-specific SQL; identifiers and SQL fragments are trusted input.</param>
+            <param name="session">An open session affiliated with this gateway context.</param>
+            <param name="ct">Cancellation observed by asynchronous provider operations.</param>
+            <returns><see langword="true"/> when the reader exposes at least one row.</returns>
+        </member>
+        <member name="M:NekoLib.Data.Gateway.IRawQueryGateway.ContainsData(System.String,System.Collections.Generic.Dictionary{System.String,System.Object},NekoLib.Data.DbSession,System.Threading.CancellationToken)">
+            <summary>Tests whether parameterized trusted SQL returns a row in an existing session.</summary>
+            <param name="sql">Provider-specific SQL; identifiers and SQL fragments are trusted input.</param>
+            <param name="parameters">Values or parameter specifications keyed by logical name.</param>
+            <param name="session">An open session affiliated with this gateway context.</param>
+            <param name="ct">Cancellation observed by asynchronous provider operations.</param>
+            <returns><see langword="true"/> when the reader exposes at least one row.</returns>
+        </member>
+        <member name="M:NekoLib.Data.Gateway.IRawQueryGateway.GetRaw(System.String,System.Collections.Generic.Dictionary{System.String,System.Object},System.Threading.CancellationToken)">
+            <summary>Buffers textual rows produced by trusted SQL.</summary>
+            <param name="sql">Provider-specific SQL; identifiers and SQL fragments are trusted input.</param>
+            <param name="parameters">Optional values or parameter specifications keyed by logical name.</param>
+            <param name="ct">Cancellation observed by asynchronous provider operations.</param>
+            <returns>The complete textual result set.</returns>
+        </member>
+        <member name="M:NekoLib.Data.Gateway.IRawQueryGateway.GetRaw(System.String,System.Collections.Generic.Dictionary{System.String,System.Object},NekoLib.Data.DbSession,System.Threading.CancellationToken)">
+            <summary>Buffers textual rows produced by trusted SQL in an existing session.</summary>
+            <param name="sql">Provider-specific SQL; identifiers and SQL fragments are trusted input.</param>
+            <param name="parameters">Optional values or parameter specifications keyed by logical name.</param>
+            <param name="session">An open session affiliated with this gateway context.</param>
+            <param name="ct">Cancellation observed by asynchronous provider operations.</param>
+            <returns>The complete textual result set.</returns>
+        </member>
+        <member name="M:NekoLib.Data.Gateway.IRawQueryGateway.GetRaw(NekoLib.Data.Query.QueryBuilder,System.Threading.CancellationToken)">
+            <summary>Builds, translates, and buffers textual rows on an owned connection.</summary>
+            <param name="builder">The configured SELECT builder.</param>
+            <param name="ct">Cancellation observed by asynchronous provider operations.</param>
+            <returns>The complete textual result set.</returns>
+        </member>
+        <member name="M:NekoLib.Data.Gateway.IRawQueryGateway.GetRaw(NekoLib.Data.Query.QueryBuilder,NekoLib.Data.DbSession,System.Threading.CancellationToken)">
+            <summary>Builds, translates, and buffers textual rows in an existing session.</summary>
+            <param name="builder">The configured SELECT builder.</param>
+            <param name="session">An open session affiliated with this gateway context.</param>
+            <param name="ct">Cancellation observed by asynchronous provider operations.</param>
+            <returns>The complete textual result set.</returns>
+        </member>
+        <member name="M:NekoLib.Data.Gateway.IRawQueryGateway.ReadRaw(System.String,System.Action{System.Collections.Generic.Dictionary{System.String,NekoLib.Data.RecordItem}},System.Threading.CancellationToken)">
+            <summary>Invokes a callback synchronously for each textual row.</summary>
+            <param name="sql">Provider-specific SQL; identifiers and SQL fragments are trusted input.</param>
+            <param name="callback">The inline row callback; its exception terminates the operation.</param>
+            <param name="ct">Cancellation observed between rows and by asynchronous provider operations.</param>
+            <returns>A task that completes after the reader and owned connection are disposed.</returns>
+        </member>
+        <member name="M:NekoLib.Data.Gateway.IRawQueryGateway.ReadRaw(System.String,System.Collections.Generic.Dictionary{System.String,System.Object},System.Action{System.Collections.Generic.Dictionary{System.String,NekoLib.Data.RecordItem}},NekoLib.Data.DbSession,System.Threading.CancellationToken)">
+            <summary>Invokes a callback synchronously for each textual row in an existing session.</summary>
+            <param name="sql">Provider-specific SQL; identifiers and SQL fragments are trusted input.</param>
+            <param name="parameters">Optional values or parameter specifications keyed by logical name.</param>
+            <param name="callback">The inline row callback; its exception terminates the operation.</param>
+            <param name="session">An open session affiliated with this gateway context.</param>
+            <param name="ct">Cancellation observed between rows and by asynchronous provider operations.</param>
+            <returns>A task that completes after the reader and command are disposed.</returns>
+        </member>
+        <member name="M:NekoLib.Data.Gateway.IRawQueryGateway.ReadRaw(NekoLib.Data.Query.QueryBuilder,System.Action{System.Collections.Generic.Dictionary{System.String,NekoLib.Data.RecordItem}},System.Threading.CancellationToken)">
+            <summary>Builds, translates, and invokes a callback for each textual row.</summary>
+            <param name="builder">The configured SELECT builder.</param>
+            <param name="callback">The inline row callback; its exception terminates the operation.</param>
+            <param name="ct">Cancellation observed between rows and by asynchronous provider operations.</param>
+            <returns>A task that completes after the reader and owned connection are disposed.</returns>
+        </member>
+        <member name="M:NekoLib.Data.Gateway.IRawQueryGateway.ReadRaw(NekoLib.Data.Query.QueryBuilder,System.Action{System.Collections.Generic.Dictionary{System.String,NekoLib.Data.RecordItem}},NekoLib.Data.DbSession,System.Threading.CancellationToken)">
+            <summary>Builds, translates, and invokes a callback for each textual row in a session.</summary>
+            <param name="builder">The configured SELECT builder.</param>
+            <param name="callback">The inline row callback; its exception terminates the operation.</param>
+            <param name="session">An open session affiliated with this gateway context.</param>
+            <param name="ct">Cancellation observed between rows and by asynchronous provider operations.</param>
+            <returns>A task that completes after the reader and command are disposed.</returns>
+        </member>
+        <member name="T:NekoLib.Data.Gateway.IDtoQueryGateway">
+            <summary>Provides buffered and callback queries that preserve provider values while mapping DTOs.</summary>
+        </member>
+        <member name="M:NekoLib.Data.Gateway.IDtoQueryGateway.GetDto``1(System.String,System.Collections.Generic.Dictionary{System.String,System.Object},System.Threading.CancellationToken)">
+            <summary>Buffers DTOs produced by trusted SQL.</summary>
+            <typeparam name="T">A DTO with a public parameterless constructor and writable public properties.</typeparam>
+            <param name="sql">Provider-specific SQL; identifiers and SQL fragments are trusted input.</param>
+            <param name="parameters">Optional values or parameter specifications keyed by logical name.</param>
+            <param name="ct">Cancellation observed by asynchronous provider operations.</param>
+            <returns>The complete mapped result set.</returns>
+        </member>
+        <member name="M:NekoLib.Data.Gateway.IDtoQueryGateway.GetDto``1(System.String,System.Collections.Generic.Dictionary{System.String,System.Object},NekoLib.Data.DbSession,System.Threading.CancellationToken)">
+            <summary>Buffers DTOs produced by trusted SQL in an existing session.</summary>
+            <typeparam name="T">A DTO with a public parameterless constructor and writable public properties.</typeparam>
+            <param name="sql">Provider-specific SQL; identifiers and SQL fragments are trusted input.</param>
+            <param name="parameters">Optional values or parameter specifications keyed by logical name.</param>
+            <param name="session">An open session affiliated with this gateway context.</param>
+            <param name="ct">Cancellation observed by asynchronous provider operations.</param>
+            <returns>The complete mapped result set.</returns>
+        </member>
+        <member name="M:NekoLib.Data.Gateway.IDtoQueryGateway.GetDto``1(NekoLib.Data.Query.QueryBuilder,System.Threading.CancellationToken)">
+            <summary>Builds, translates, and buffers DTOs on an owned connection.</summary>
+            <typeparam name="T">A DTO with a public parameterless constructor and writable public properties.</typeparam>
+            <param name="builder">The configured SELECT builder.</param>
+            <param name="ct">Cancellation observed by asynchronous provider operations.</param>
+            <returns>The complete mapped result set.</returns>
+        </member>
+        <member name="M:NekoLib.Data.Gateway.IDtoQueryGateway.GetDto``1(NekoLib.Data.Query.QueryBuilder,NekoLib.Data.DbSession,System.Threading.CancellationToken)">
+            <summary>Builds, translates, and buffers DTOs in an existing session.</summary>
+            <typeparam name="T">A DTO with a public parameterless constructor and writable public properties.</typeparam>
+            <param name="builder">The configured SELECT builder.</param>
+            <param name="session">An open session affiliated with this gateway context.</param>
+            <param name="ct">Cancellation observed by asynchronous provider operations.</param>
+            <returns>The complete mapped result set.</returns>
+        </member>
+        <member name="M:NekoLib.Data.Gateway.IDtoQueryGateway.ReadDto``1(NekoLib.Data.Query.QueryBuilder,System.Action{``0},System.Threading.CancellationToken)">
+            <summary>Builds, translates, and invokes a callback synchronously for each DTO.</summary>
+            <typeparam name="T">A DTO with a public parameterless constructor and writable public properties.</typeparam>
+            <param name="builder">The configured SELECT builder.</param>
+            <param name="callback">The inline DTO callback; its exception terminates the operation.</param>
+            <param name="ct">Cancellation observed between rows and by asynchronous provider operations.</param>
+            <returns>A task that completes after the reader and owned connection are disposed.</returns>
+        </member>
+        <member name="M:NekoLib.Data.Gateway.IDtoQueryGateway.ReadDto``1(NekoLib.Data.Query.QueryBuilder,System.Action{``0},NekoLib.Data.DbSession,System.Threading.CancellationToken)">
+            <summary>Builds, translates, and invokes a DTO callback in an existing session.</summary>
+            <typeparam name="T">A DTO with a public parameterless constructor and writable public properties.</typeparam>
+            <param name="builder">The configured SELECT builder.</param>
+            <param name="callback">The inline DTO callback; its exception terminates the operation.</param>
+            <param name="session">An open session affiliated with this gateway context.</param>
+            <param name="ct">Cancellation observed between rows and by asynchronous provider operations.</param>
+            <returns>A task that completes after the reader and command are disposed.</returns>
+        </member>
+        <member name="T:NekoLib.Data.Gateway.IDynamicQueryGateway">
+            <summary>Provides buffered and callback queries using <see cref="T:NekoLib.Data.Dynamic.DynamicRow"/>.</summary>
+        </member>
+        <member name="M:NekoLib.Data.Gateway.IDynamicQueryGateway.GetDynamic(NekoLib.Data.Query.QueryBuilder,System.Threading.CancellationToken)">
+            <summary>Builds, translates, and buffers dynamic rows on an owned connection.</summary>
+            <param name="builder">The configured SELECT builder.</param>
+            <param name="ct">Cancellation observed by asynchronous provider operations.</param>
+            <returns>The complete dynamic result set.</returns>
+        </member>
+        <member name="M:NekoLib.Data.Gateway.IDynamicQueryGateway.GetDynamic(NekoLib.Data.Query.QueryBuilder,NekoLib.Data.DbSession,System.Threading.CancellationToken)">
+            <summary>Builds, translates, and buffers dynamic rows in an existing session.</summary>
+            <param name="builder">The configured SELECT builder.</param>
+            <param name="session">An open session affiliated with this gateway context.</param>
+            <param name="ct">Cancellation observed by asynchronous provider operations.</param>
+            <returns>The complete dynamic result set.</returns>
+        </member>
+        <member name="M:NekoLib.Data.Gateway.IDynamicQueryGateway.ReadDynamic(NekoLib.Data.Query.QueryBuilder,System.Action{NekoLib.Data.Dynamic.DynamicRow},System.Threading.CancellationToken)">
+            <summary>Builds, translates, and invokes a callback for each dynamic row.</summary>
+            <param name="builder">The configured SELECT builder.</param>
+            <param name="callback">The inline row callback; its exception terminates the operation.</param>
+            <param name="ct">Cancellation observed between rows and by asynchronous provider operations.</param>
+            <returns>A task that completes after the reader and owned connection are disposed.</returns>
+        </member>
+        <member name="M:NekoLib.Data.Gateway.IDynamicQueryGateway.ReadDynamic(NekoLib.Data.Query.QueryBuilder,System.Action{NekoLib.Data.Dynamic.DynamicRow},NekoLib.Data.DbSession,System.Threading.CancellationToken)">
+            <summary>Builds, translates, and invokes a dynamic-row callback in a session.</summary>
+            <param name="builder">The configured SELECT builder.</param>
+            <param name="callback">The inline row callback; its exception terminates the operation.</param>
+            <param name="session">An open session affiliated with this gateway context.</param>
+            <param name="ct">Cancellation observed between rows and by asynchronous provider operations.</param>
+            <returns>A task that completes after the reader and command are disposed.</returns>
+        </member>
+        <member name="T:NekoLib.Data.Gateway.ITclGateway">
+            <summary>Provides the explicit session boundary used for multi-operation transactions.</summary>
+        </member>
+        <member name="M:NekoLib.Data.Gateway.ITclGateway.OpenSessionAsync(System.Threading.CancellationToken)">
+            <summary>Creates and opens a session connection owned by the returned session.</summary>
+            <param name="ct">Cancellation observed while opening the connection.</param>
+            <returns>The open session affiliated with this gateway context.</returns>
+        </member>
+        <member name="M:NekoLib.Data.Gateway.PlatformGuards.IsAot">
+            <summary>
+            Returns whether the runtime does not support dynamic code generation.
+            </summary>
+        </member>
+        <member name="M:NekoLib.Data.Gateway.PlatformGuards.SupportsDynamicIL">
+            <summary>
+            Returns whether the runtime supports Reflection.Emit dynamic code.
+            </summary>
+        </member>
+        <member name="T:NekoLib.Data.Mapping.DataMapper">
+            <summary>
+            Maps the intentionally textual <see cref="T:NekoLib.Data.RecordItem"/> row model to DTOs.
+            </summary>
+            <remarks>
+            Strict mapping is the default. Use the overload that accepts
+            <see cref="F:NekoLib.Data.Mapping.DataMappingFailureMode.Lenient"/> only for explicit legacy
+            compatibility. This API cannot recover null or binary fidelity already
+            lost by <see cref="T:NekoLib.Data.RecordItem"/>.
+            </remarks>
+        </member>
+        <member name="M:NekoLib.Data.Mapping.DataMapper.Map``1(System.Collections.Generic.Dictionary{System.String,NekoLib.Data.RecordItem})">
+            <summary>Maps a textual raw row to a new DTO using strict failure handling.</summary>
+            <typeparam name="T">A DTO with a public parameterless constructor.</typeparam>
+            <param name="row">The case-insensitive column map.</param>
+            <returns>The populated DTO.</returns>
+        </member>
+        <member name="M:NekoLib.Data.Mapping.DataMapper.Map``1(System.Collections.Generic.Dictionary{System.String,NekoLib.Data.RecordItem},NekoLib.Data.Mapping.DataMappingFailureMode)">
+            <summary>Maps a textual raw row to a new DTO.</summary>
+            <typeparam name="T">A DTO with a public parameterless constructor.</typeparam>
+            <param name="row">The case-insensitive column map.</param>
+            <param name="failureMode">How conversion or assignment failures are handled.</param>
+            <returns>The populated DTO.</returns>
+        </member>
+        <member name="M:NekoLib.Data.Mapping.DataMapper.Map(System.Collections.Generic.Dictionary{System.String,NekoLib.Data.RecordItem},System.Type)">
+            <summary>Maps a textual raw row to a runtime-selected DTO type using strict failure handling.</summary>
+            <param name="row">The case-insensitive column map.</param>
+            <param name="targetType">A type with a public parameterless constructor and writable properties.</param>
+            <returns>The populated DTO instance.</returns>
+        </member>
+        <member name="M:NekoLib.Data.Mapping.DataMapper.Map(System.Collections.Generic.Dictionary{System.String,NekoLib.Data.RecordItem},System.Type,NekoLib.Data.Mapping.DataMappingFailureMode)">
+            <summary>Maps a textual raw row to a runtime-selected DTO type.</summary>
+            <param name="row">The case-insensitive column map.</param>
+            <param name="targetType">A type with a public parameterless constructor and writable properties.</param>
+            <param name="failureMode">How conversion or assignment failures are handled.</param>
+            <returns>The populated DTO instance.</returns>
+        </member>
+        <member name="T:NekoLib.Data.Mapping.DataMappingFailureMode">
+            <summary>
+            Selects how DTO mapping handles a column-to-property conversion failure.
+            </summary>
+        </member>
+        <member name="F:NekoLib.Data.Mapping.DataMappingFailureMode.Strict">
+            <summary>Throw a <see cref="T:NekoLib.Data.Mapping.DataMappingException"/> immediately.</summary>
+        </member>
+        <member name="F:NekoLib.Data.Mapping.DataMappingFailureMode.Lenient">
+            <summary>Leave the affected property unchanged and continue mapping.</summary>
+        </member>
+        <member name="T:NekoLib.Data.Mapping.DataMappingException">
+            <summary>
+            Reports a failed column-to-property binding without including the source value.
+            </summary>
+        </member>
+        <member name="M:NekoLib.Data.Mapping.DataMappingException.#ctor(System.String,System.String,System.Type,System.Type,System.Exception)">
+            <summary>Creates a value-free description of a failed DTO property binding.</summary>
+            <param name="columnName">The source column name.</param>
+            <param name="propertyName">The destination property name.</param>
+            <param name="sourceType">The source value type.</param>
+            <param name="targetType">The destination property type.</param>
+            <param name="innerException">The conversion or assignment failure.</param>
+        </member>
+        <member name="P:NekoLib.Data.Mapping.DataMappingException.ColumnName">
+            <summary>Gets the source column name.</summary>
+        </member>
+        <member name="P:NekoLib.Data.Mapping.DataMappingException.PropertyName">
+            <summary>Gets the destination property name.</summary>
+        </member>
+        <member name="P:NekoLib.Data.Mapping.DataMappingException.SourceType">
+            <summary>Gets the source value type.</summary>
+        </member>
+        <member name="P:NekoLib.Data.Mapping.DataMappingException.TargetType">
+            <summary>Gets the destination property type.</summary>
+        </member>
+        <member name="P:NekoLib.Data.Mapping.DataMappingException.AdaptationFailure">
+            <summary>Gets the structured adaptation failure when conversion used that subsystem.</summary>
+        </member>
+        <member name="T:NekoLib.Data.Mapping.DataValueConverter">
+            <summary>
+            Shared invariant conversion matrix for DTO property bindings.
+            </summary>
+            <remarks>
+            The matrix accepts null only for nullable targets, preserves assignable
+            values, supports enum names and integral values, Guid, DateTime,
+            DateTimeOffset, TimeSpan, byte arrays, and invariant IConvertible
+            conversions. Every other conversion is unsupported.
+            </remarks>
+        </member>
+        <member name="T:NekoLib.Data.Mapping.ReaderDtoMapper">
+            <summary>
+            Builds and caches one DTO binding plan per target type and reader schema.
+            </summary>
+        </member>
+        <member name="T:NekoLib.Data.Query.DatabaseQuery">
+            <summary>
+            Represents provider-specific SQL translated and ready for execution by
+            <see cref="T:NekoLib.Data.Gateway.DatabaseGateway"/>.
+            </summary>
+        </member>
+        <member name="P:NekoLib.Data.Query.DatabaseQuery.Sql">
+            <summary>Gets the provider-specific SQL ready for execution.</summary>
+        </member>
+        <member name="P:NekoLib.Data.Query.DatabaseQuery.Parameters">
+            <summary>
+            Gets mutable parameters that may be adjusted after translation.
+            </summary>
+        </member>
+        <member name="P:NekoLib.Data.Query.DatabaseQuery.LogicalParameters">
+            <summary>
+            Gets a current logical-parameter snapshot. Mutations to the
+            compatibility <see cref="P:NekoLib.Data.Query.DatabaseQuery.Parameters"/> dictionary are reflected in
+            this projection while structured metadata is retained by name.
+            </summary>
+        </member>
+        <member name="P:NekoLib.Data.Query.DatabaseQuery.CommandPolicy">
+            <summary>Gets the policy overrides for this translated command.</summary>
+        </member>
+        <member name="M:NekoLib.Data.Query.DatabaseQuery.#ctor(System.String,System.Collections.Generic.Dictionary{System.String,System.Object},NekoLib.Data.DbCommandPolicy)">
+            <summary>
+            Creates provider-specific SQL from compatibility parameter values.
+            Values supplied here have no table or column provenance and no explicit
+            type-adaptation rules.
+            </summary>
+            <param name="sql">Provider-specific SQL.</param>
+            <param name="parameters">Parameter values keyed by logical name.</param>
+            <param name="commandPolicy">Optional command policy overrides.</param>
+        </member>
+        <member name="M:NekoLib.Data.Query.DatabaseQuery.FromLogicalParameters(System.String,System.Collections.Generic.IEnumerable{NekoLib.Data.Query.LogicalParameter},NekoLib.Data.DbCommandPolicy)">
+            <summary>
+            Creates translated SQL while preserving logical parameter metadata.
+            Custom translators should use this factory when they rewrite SQL but
+            retain the model's logical identities.
+            </summary>
+            <param name="sql">Provider-specific SQL.</param>
+            <param name="logicalParameters">
+            Logical parameter identities, values, provenance, and adaptation rules.
+            </param>
+            <param name="commandPolicy">Optional command policy overrides.</param>
+            <returns>A translated query that retains the supplied metadata.</returns>
+        </member>
+        <member name="T:NekoLib.Data.Query.LogicalParameterOptions">
+            <summary>Configures neutral metadata for one logical query parameter.</summary>
+        </member>
+        <member name="M:NekoLib.Data.Query.LogicalParameterOptions.As(System.Type)">
+            <summary>Declares the semantic type expected after promotion.</summary>
+            <param name="semanticType">The exact semantic type.</param>
+            <returns>This options instance.</returns>
+        </member>
+        <member name="M:NekoLib.Data.Query.LogicalParameterOptions.As``1">
+            <summary>Declares <typeparamref name="T"/> as the semantic type.</summary>
+            <typeparam name="T">The exact semantic type.</typeparam>
+            <returns>This options instance.</returns>
+        </member>
+        <member name="M:NekoLib.Data.Query.LogicalParameterOptions.AllowPromotion(NekoLib.Data.TypePromotionRule)">
+            <summary>Attaches the only promotion rule authorized for this parameter.</summary>
+            <param name="rule">A rule whose target matches the semantic type.</param>
+            <returns>This options instance.</returns>
+        </member>
+        <member name="M:NekoLib.Data.Query.LogicalParameterOptions.AllowDecay(NekoLib.Data.TypeDecayRule)">
+            <summary>Sets the primary provider-representation fallback for this parameter.</summary>
+            <param name="rule">A rule whose source matches the semantic type.</param>
+            <returns>This options instance.</returns>
+        </member>
+        <member name="M:NekoLib.Data.Query.LogicalParameterOptions.AllowDecayFallback(NekoLib.Data.TypeDecayRule)">
+            <summary>
+            Appends an ordered representation fallback after the primary decay
+            rule. Every rule converts from the same semantic source value.
+            </summary>
+        </member>
+        <member name="T:NekoLib.Data.Query.LogicalParameter">
+            <summary>
+            Immutable provider-neutral identity, provenance, and adaptation intent
+            for one logical query parameter.
+            </summary>
+        </member>
+        <member name="P:NekoLib.Data.Query.LogicalParameter.Name">
+            <summary>Gets the logical parameter name.</summary>
+        </member>
+        <member name="P:NekoLib.Data.Query.LogicalParameter.Value">
+            <summary>Gets the original consumer value.</summary>
+        </member>
+        <member name="P:NekoLib.Data.Query.LogicalParameter.Table">
+            <summary>Gets the optional structured table provenance.</summary>
+        </member>
+        <member name="P:NekoLib.Data.Query.LogicalParameter.Column">
+            <summary>Gets the optional structured column provenance.</summary>
+        </member>
+        <member name="P:NekoLib.Data.Query.LogicalParameter.SemanticType">
+            <summary>Gets the declared or inferred semantic type.</summary>
+        </member>
+        <member name="P:NekoLib.Data.Query.LogicalParameter.PromotionRule">
+            <summary>Gets the explicitly authorized promotion rule, if any.</summary>
+        </member>
+        <member name="P:NekoLib.Data.Query.LogicalParameter.DecayRules">
+            <summary>Gets the ordered provider-representation fallback candidates.</summary>
+        </member>
+        <member name="P:NekoLib.Data.Query.LogicalParameter.DecayRule">
+            <summary>Gets the primary fallback for single-rule compatibility.</summary>
+        </member>
+        <member name="T:NekoLib.Data.Query.QueryBuilder">
+            <summary>
+            Builds provider-neutral SELECT, INSERT, UPDATE, and DELETE statements and
+            produces a <see cref="T:NekoLib.Data.Query.QueryModel"/> for an <see cref="T:NekoLib.Data.Query.IDbQueryTranslator"/>.
+            </summary>
+            <remarks>
+            Only values supplied through supported condition placeholders or value
+            collections are parameterized. Table names, column names, projections,
+            joins, grouping, ordering, and raw condition text are trusted SQL
+            fragments. Applications must not pass untrusted input to those fragments.
+            </remarks>
+        </member>
+        <member name="F:NekoLib.Data.Query.QueryBuilder._subQueryConditions">
+            <summary>
+            Positions in <see cref="F:NekoLib.Data.Query.QueryBuilder._conditions"/> that carry a subquery. Kept so the
+            WHERE clause can put them first - see <see cref="M:NekoLib.Data.Query.QueryBuilder.OrderedConditions"/>.
+            </summary>
+        </member>
+        <member name="P:NekoLib.Data.Query.QueryBuilder.Parameters">
+            <summary>
+            Gets the values parameterized by the current statement.
+            </summary>
+        </member>
+        <member name="M:NekoLib.Data.Query.QueryBuilder.CommandTimeout(System.Int32)">
+            <summary>
+            Overrides the context command timeout for the current statement.
+            </summary>
+        </member>
+        <member name="M:NekoLib.Data.Query.QueryBuilder.Top(System.Int32)">
+            <summary>
+            Sets the provider-neutral row limit for the current SELECT statement.
+            </summary>
+        </member>
+        <member name="M:NekoLib.Data.Query.QueryBuilder.Select(System.String[])">
+            <summary>
+            Starts a SELECT statement with trusted projection fragments.
+            </summary>
+        </member>
+        <member name="M:NekoLib.Data.Query.QueryBuilder.SelectDistinct(System.String[])">
+            <summary>
+            Starts a DISTINCT SELECT statement with trusted projection fragments.
+            </summary>
+        </member>
+        <member name="M:NekoLib.Data.Query.QueryBuilder.Distinct">
+            <summary>
+            Applies DISTINCT to the active SELECT projection.
+            </summary>
+        </member>
+        <member name="M:NekoLib.Data.Query.QueryBuilder.Count">
+            <summary>
+            Starts a COUNT(*) SELECT statement.
+            </summary>
+        </member>
+        <member name="M:NekoLib.Data.Query.QueryBuilder.Count(System.String)">
+            <summary>
+            Starts a COUNT SELECT statement for a trusted column fragment.
+            </summary>
+        </member>
+        <member name="M:NekoLib.Data.Query.QueryBuilder.DistinctCount(System.String)">
+            <summary>
+            Starts a COUNT(DISTINCT ...) SELECT statement for a trusted column fragment.
+            </summary>
+        </member>
+        <member name="M:NekoLib.Data.Query.QueryBuilder.From(System.String)">
+            <summary>
+            Sets the trusted table or table-expression fragment for a SELECT statement.
+            </summary>
+        </member>
+        <member name="M:NekoLib.Data.Query.QueryBuilder.JoinOn(System.String,System.String,System.String,NekoLib.Data.Query.QueryJoinType)">
+            <summary>
+            Adds a structured equality join using trusted table and column fragments.
+            </summary>
+        </member>
+        <member name="M:NekoLib.Data.Query.QueryBuilder.JoinOn(System.String,System.String,NekoLib.Data.Query.QueryOperator,System.String,NekoLib.Data.Query.QueryJoinType)">
+            <summary>
+            Adds a structured join using trusted table and column fragments.
+            </summary>
+        </member>
+        <member name="M:NekoLib.Data.Query.QueryBuilder.JoinTrusted(System.String,System.String,NekoLib.Data.Query.QueryJoinType)">
+            <summary>
+            Adds a join from an explicitly trusted ON-expression.
+            </summary>
+            <remarks>
+            The table and ON-expression are emitted as SQL fragments. Do not pass
+            untrusted input to this method.
+            </remarks>
+        </member>
+        <member name="M:NekoLib.Data.Query.QueryBuilder.Join(System.String,System.String,System.String)">
+            <summary>
+            Adds a join assembled from trusted table, ON-expression, and join-type fragments.
+            </summary>
+        </member>
+        <member name="M:NekoLib.Data.Query.QueryBuilder.Where(System.String,System.Object[])">
+            <summary>
+            Adds a trusted condition template and parameterizes only canonical
+            <c>@p1</c>, <c>@p2</c>, ... placeholders outside literals and comments.
+            </summary>
+        </member>
+        <member name="M:NekoLib.Data.Query.QueryBuilder.Where(System.String,NekoLib.Data.Query.QueryOperator,System.Object)">
+            <summary>
+            Adds a structured predicate for a trusted column fragment and a
+            parameterized value.
+            </summary>
+            <remarks>
+            Equality and inequality comparisons against <see langword="null"/>
+            emit <c>IS NULL</c> and <c>IS NOT NULL</c>, respectively. Other null
+            comparisons are rejected.
+            </remarks>
+        </member>
+        <member name="M:NekoLib.Data.Query.QueryBuilder.Where(System.String,NekoLib.Data.Query.QueryOperator,System.Object,System.Action{NekoLib.Data.Query.LogicalParameterOptions})">
+            <summary>
+            Adds a structured predicate and neutral adaptation intent for its
+            logical parameter.
+            </summary>
+        </member>
+        <member name="M:NekoLib.Data.Query.QueryBuilder.WhereTrusted(System.String,System.Object[])">
+            <summary>
+            Adds an explicitly trusted condition template and parameterizes only
+            canonical <c>@p1</c>, <c>@p2</c>, ... placeholders outside literals
+            and comments.
+            </summary>
+            <remarks>
+            The condition is emitted as a SQL fragment. Do not pass untrusted input
+            to the condition template.
+            </remarks>
+        </member>
+        <member name="M:NekoLib.Data.Query.QueryBuilder.WhereIn(System.String,System.Collections.Generic.IEnumerable{System.Object})">
+            <summary>
+            Adds an IN predicate for a trusted column fragment and parameterized values.
+            </summary>
+        </member>
+        <member name="M:NekoLib.Data.Query.QueryBuilder.WhereNotIn(System.String,System.Collections.Generic.IEnumerable{System.Object})">
+            <summary>
+            Adds a NOT IN predicate for a trusted column fragment and parameterized values.
+            </summary>
+        </member>
+        <member name="M:NekoLib.Data.Query.QueryBuilder.WhereBetween(System.String,System.Object,System.Object)">
+            <summary>
+            Adds a BETWEEN predicate for a trusted column fragment and parameterized values.
+            </summary>
+        </member>
+        <member name="M:NekoLib.Data.Query.QueryBuilder.WhereLike(System.String,System.String)">
+            <summary>
+            Adds a LIKE predicate for a trusted column fragment and a parameterized pattern.
+            </summary>
+        </member>
+        <member name="M:NekoLib.Data.Query.QueryBuilder.WhereExists(NekoLib.Data.Query.QueryBuilder)">
+            <summary>Adds an <c>EXISTS</c> predicate from a built SELECT subquery.</summary>
+            <param name="SubQuery">The provider-neutral SELECT subquery.</param>
+            <returns>This builder.</returns>
+        </member>
+        <member name="M:NekoLib.Data.Query.QueryBuilder.WhereNotExists(NekoLib.Data.Query.QueryBuilder)">
+            <summary>Adds a <c>NOT EXISTS</c> predicate from a built SELECT subquery.</summary>
+            <param name="SubQuery">The provider-neutral SELECT subquery.</param>
+            <returns>This builder.</returns>
+        </member>
+        <member name="M:NekoLib.Data.Query.QueryBuilder.OrderedConditions">
+            <summary>
+            The WHERE conditions with any subquery predicate placed first.
+            <para/>
+            Ordering here is not cosmetic; on a positional provider it decides whether
+            the query is answered correctly. Placeholders are rewritten to <c>?</c> and
+            bound in the order they appear in the text, but the ACE/Jet engine consumes
+            them with the subquery's first regardless of where it sits in the clause. A
+            predicate written before an <c>EXISTS</c> therefore receives the subquery's
+            value and vice versa.
+            <para/>
+            Measured against a real database: with an integer predicate before an
+            <c>EXISTS</c> carrying a string, Access answered <i>Data type mismatch in
+            criteria expression</i>. With two compatible predicates it silently returned
+            zero rows where the correct answer was six — the same builder returning the
+            right answer on SQLite. Emitting the subquery first makes the text order and
+            the consumption order agree, and both engines then return the same rows.
+            <para/>
+            Predicates combine with AND, so reordering them cannot change the result;
+            queries without a subquery keep their original order and their original SQL.
+            <para/>
+            Verified for a single subquery. Where two or more carry parameters, the
+            relative order among them is authoring order and has not been measured.
+            </summary>
+        </member>
+        <member name="M:NekoLib.Data.Query.QueryBuilder.GroupBy(System.String[])">
+            <summary>
+            Adds trusted GROUP BY fragments to the active SELECT statement.
+            </summary>
+        </member>
+        <member name="M:NekoLib.Data.Query.QueryBuilder.OrderBy(System.String[])">
+            <summary>
+            Adds trusted ORDER BY fragments to the active SELECT statement.
+            </summary>
+        </member>
+        <member name="M:NekoLib.Data.Query.QueryBuilder.InsertInto(System.String)">
+            <summary>
+            Starts an INSERT statement for a trusted table fragment.
+            </summary>
+        </member>
+        <member name="M:NekoLib.Data.Query.QueryBuilder.Value(System.String,System.Object)">
+            <summary>
+            Adds a trusted column and parameterized value to the active INSERT statement.
+            </summary>
+        </member>
+        <member name="M:NekoLib.Data.Query.QueryBuilder.Value(System.String,System.Object,System.Action{NekoLib.Data.Query.LogicalParameterOptions})">
+            <summary>
+            Adds an INSERT value and neutral adaptation intent for its logical
+            parameter.
+            </summary>
+        </member>
+        <member name="M:NekoLib.Data.Query.QueryBuilder.InsertInto(System.String,System.Collections.Generic.Dictionary{System.String,System.Object})">
+            <summary>
+            Starts an INSERT statement with trusted table and column names and
+            parameterized values.
+            </summary>
+        </member>
+        <member name="M:NekoLib.Data.Query.QueryBuilder.Update(System.String)">
+            <summary>
+            Starts an UPDATE statement for a trusted table fragment.
+            </summary>
+        </member>
+        <member name="M:NekoLib.Data.Query.QueryBuilder.Set(System.String,System.Object)">
+            <summary>
+            Adds a trusted column and parameterized value to the active UPDATE statement.
+            </summary>
+        </member>
+        <member name="M:NekoLib.Data.Query.QueryBuilder.Set(System.String,System.Object,System.Action{NekoLib.Data.Query.LogicalParameterOptions})">
+            <summary>
+            Adds an UPDATE assignment and neutral adaptation intent for its
+            logical parameter.
+            </summary>
+        </member>
+        <member name="M:NekoLib.Data.Query.QueryBuilder.Update(System.String,System.Collections.Generic.Dictionary{System.String,System.Object})">
+            <summary>
+            Starts an UPDATE statement with trusted table and column names and
+            parameterized values.
+            </summary>
+        </member>
+        <member name="M:NekoLib.Data.Query.QueryBuilder.DeleteFrom(System.String)">
+            <summary>
+            Starts a DELETE statement for a trusted table name.
+            </summary>
+            <remarks>
+            DELETE is fail-closed: <see cref="M:NekoLib.Data.Query.QueryBuilder.Build"/> requires at least one
+            predicate unless <see cref="M:NekoLib.Data.Query.QueryBuilder.AllowAllRowsDelete"/> is called explicitly.
+            </remarks>
+        </member>
+        <member name="M:NekoLib.Data.Query.QueryBuilder.AllowAllRowsUpdate">
+            <summary>
+            Explicitly allows the current UPDATE statement to affect every row.
+            </summary>
+            <remarks>
+            This opt-in applies only to the current UPDATE state and is cleared
+            when <see cref="M:NekoLib.Data.Query.QueryBuilder.Update(System.String)"/> is called again.
+            </remarks>
+        </member>
+        <member name="M:NekoLib.Data.Query.QueryBuilder.AllowAllRowsDelete">
+            <summary>
+            Explicitly allows the current DELETE statement to affect every row.
+            </summary>
+            <remarks>
+            The default is <see langword="false"/>. This opt-in applies only to
+            the current DELETE state and is cleared whenever another statement
+            is started, including another <see cref="M:NekoLib.Data.Query.QueryBuilder.DeleteFrom(System.String)"/> call.
+            </remarks>
+        </member>
+        <member name="M:NekoLib.Data.Query.QueryBuilder.Build">
+            <summary>Builds an immutable provider-neutral model of the active statement.</summary>
+            <returns>The SQL, logical parameters, row limit, and command policy.</returns>
+        </member>
+        <member name="T:NekoLib.Data.Query.QueryExecutionContext">
+            <summary>
+            Owns connection and translation policy plus ordered query-lifecycle
+            notifications for one gateway context.
+            </summary>
+            <remarks>
+            Notifications run synchronously in subscription order, so subscriber
+            latency remains part of the database call. Subscriber exceptions are
+            isolated from database outcomes and retained only in the bounded
+            observer-failure snapshot.
+            </remarks>
+        </member>
+        <member name="E:NekoLib.Data.Query.QueryExecutionContext.OnSqlGenerated">
+            <summary>Occurs after provider SQL is generated and before a connection is opened.</summary>
+        </member>
+        <member name="E:NekoLib.Data.Query.QueryExecutionContext.OnSqlDispatch">
+            <summary>Occurs immediately before provider execution.</summary>
+        </member>
+        <member name="E:NekoLib.Data.Query.QueryExecutionContext.OnSuccess">
+            <summary>
+            Occurs after successful execution. Streaming operations defer this
+            notification until owned resources have been cleaned up.
+            </summary>
+        </member>
+        <member name="E:NekoLib.Data.Query.QueryExecutionContext.OnError">
+            <summary>Occurs when execution or cleanup fails.</summary>
+        </member>
+        <member name="E:NekoLib.Data.Query.QueryExecutionContext.OnStreamTerminal">
+            <summary>
+            Reports exactly one terminal outcome for each stream enumeration
+            that begins execution, after its owned resources are released.
+            </summary>
+        </member>
+        <member name="P:NekoLib.Data.Query.QueryExecutionContext.ConnectionFactory">
+            <summary>Gets the factory used to create closed connections for owned operations.</summary>
+        </member>
+        <member name="P:NekoLib.Data.Query.QueryExecutionContext.Translator">
+            <summary>Gets the synchronous provider-specific SQL translator.</summary>
+        </member>
+        <member name="P:NekoLib.Data.Query.QueryExecutionContext.Options">
+            <summary>Gets the validated behavior and adaptation options.</summary>
+        </member>
+        <member name="P:NekoLib.Data.Query.QueryExecutionContext.ConnectionFactoryOwnership">
+            <summary>Gets whether this context disposes the supplied factory.</summary>
+        </member>
+        <member name="M:NekoLib.Data.Query.QueryExecutionContext.#ctor(NekoLib.Data.Connection.IDbConnectionFactory,NekoLib.Data.Query.IDbQueryTranslator,NekoLib.Data.DatabaseGatewayOptions,NekoLib.Data.Connection.DbConnectionFactoryOwnership)">
+            <summary>Creates an execution context from explicit connection and translation policies.</summary>
+            <param name="connectionFactory">A factory that returns a new closed connection per call.</param>
+            <param name="queryTranslator">The synchronous SQL-shaping translator.</param>
+            <param name="options">Optional context behavior; defaults are used when null.</param>
+            <param name="connectionFactoryOwnership">Whether the context disposes the supplied factory.</param>
+        </member>
+        <member name="M:NekoLib.Data.Query.QueryExecutionContext.GetObserverFailures">
+            <summary>
+            Returns a bounded snapshot of recent query-observer failures. The
+            snapshot never contains SQL text or command results.
+            </summary>
+        </member>
+        <member name="M:NekoLib.Data.Query.QueryExecutionContext.Dispose">
+            <summary>
+            Disposes a context-owned factory, optionally clears subscribers, and
+            releases retained observer-failure evidence.
+            </summary>
+        </member>
+        <member name="T:NekoLib.Data.Query.DbQueryObserverFailure">
+            <summary>
+            Describes a query observer that failed while receiving a synchronous
+            notification. SQL and command results are intentionally excluded.
+            </summary>
+        </member>
+        <member name="M:NekoLib.Data.Query.DbQueryObserverFailure.#ctor(System.Int64,NekoLib.Data.Query.DbQueryEventType,System.Exception)">
+            <summary>Creates a value-free record of an isolated observer failure.</summary>
+            <param name="sequence">The context-local monotonic sequence number.</param>
+            <param name="eventType">The notification being delivered.</param>
+            <param name="exception">The subscriber exception.</param>
+        </member>
+        <member name="P:NekoLib.Data.Query.DbQueryObserverFailure.Sequence">
+            <summary>Gets the context-local monotonic sequence number.</summary>
+        </member>
+        <member name="P:NekoLib.Data.Query.DbQueryObserverFailure.EventType">
+            <summary>Gets the notification type that failed.</summary>
+        </member>
+        <member name="P:NekoLib.Data.Query.DbQueryObserverFailure.Exception">
+            <summary>Gets the subscriber exception.</summary>
+        </member>
+        <member name="T:NekoLib.Data.Query.DbQueryEventType">
+            <summary>Identifies synchronous query lifecycle notifications.</summary>
+        </member>
+        <member name="F:NekoLib.Data.Query.DbQueryEventType.SqlGenerated">
+            <summary>Provider SQL was generated.</summary>
+        </member>
+        <member name="F:NekoLib.Data.Query.DbQueryEventType.SqlDispatched">
+            <summary>The command was about to be dispatched.</summary>
+        </member>
+        <member name="F:NekoLib.Data.Query.DbQueryEventType.Success">
+            <summary>The command completed successfully.</summary>
+        </member>
+        <member name="F:NekoLib.Data.Query.DbQueryEventType.Error">
+            <summary>The command or cleanup failed.</summary>
+        </member>
+        <member name="F:NekoLib.Data.Query.DbQueryEventType.StreamTerminal">
+            <summary>A streamed enumeration reached its terminal outcome.</summary>
+        </member>
+        <member name="T:NekoLib.Data.Query.DbQueryStreamOutcome">
+            <summary>Identifies the terminal outcome of one started stream enumeration.</summary>
+        </member>
+        <member name="F:NekoLib.Data.Query.DbQueryStreamOutcome.Completed">
+            <summary>The provider was exhausted and cleanup succeeded.</summary>
+        </member>
+        <member name="F:NekoLib.Data.Query.DbQueryStreamOutcome.Failed">
+            <summary>Setup, reading, mapping, or cleanup failed.</summary>
+        </member>
+        <member name="F:NekoLib.Data.Query.DbQueryStreamOutcome.Cancelled">
+            <summary>The stream observed cancellation.</summary>
+        </member>
+        <member name="F:NekoLib.Data.Query.DbQueryStreamOutcome.DisposedBeforeCompletion">
+            <summary>The consumer disposed an active stream before exhaustion.</summary>
+        </member>
+        <member name="T:NekoLib.Data.Query.DbQueryEventArgs">
+            <summary>Describes one synchronous query lifecycle notification.</summary>
+        </member>
+        <member name="P:NekoLib.Data.Query.DbQueryEventArgs.RawSqlQuery">
+            <summary>Gets provider SQL or the redaction marker configured by the context.</summary>
+        </member>
+        <member name="P:NekoLib.Data.Query.DbQueryEventArgs.EventType">
+            <summary>Gets the lifecycle notification type.</summary>
+        </member>
+        <member name="M:NekoLib.Data.Query.DbQueryEventArgs.#ctor(System.String,NekoLib.Data.Query.DbQueryEventType)">
+            <summary>Creates query event data.</summary>
+            <param name="sql">Provider SQL or the configured redaction marker.</param>
+            <param name="type">The lifecycle notification type.</param>
+        </member>
+        <member name="T:NekoLib.Data.Query.DbQuerySuccessEventArgs">
+            <summary>Describes successful query execution.</summary>
+        </member>
+        <member name="P:NekoLib.Data.Query.DbQuerySuccessEventArgs.Result">
+            <summary>Gets the optional command result when explicitly enabled.</summary>
+        </member>
+        <member name="M:NekoLib.Data.Query.DbQuerySuccessEventArgs.#ctor(System.String)">
+            <summary>Creates a success notification without a command result.</summary>
+            <param name="sql">Provider SQL or the configured redaction marker.</param>
+        </member>
+        <member name="M:NekoLib.Data.Query.DbQuerySuccessEventArgs.#ctor(System.String,System.Object)">
+            <summary>Creates a success notification with an optional command result.</summary>
+            <param name="sql">Provider SQL or the configured redaction marker.</param>
+            <param name="result">The result permitted by context options.</param>
+        </member>
+        <member name="T:NekoLib.Data.Query.DbQueryFailureEventArgs">
+            <summary>Describes failed query execution or cleanup.</summary>
+        </member>
+        <member name="P:NekoLib.Data.Query.DbQueryFailureEventArgs.Ex">
+            <summary>Gets the authoritative execution or cleanup exception.</summary>
+        </member>
+        <member name="M:NekoLib.Data.Query.DbQueryFailureEventArgs.#ctor(System.String,System.Exception)">
+            <summary>Creates a failure notification.</summary>
+            <param name="sql">Provider SQL or the configured redaction marker.</param>
+            <param name="ex">The authoritative failure.</param>
+        </member>
+        <member name="T:NekoLib.Data.Query.DbQueryStreamTerminalEventArgs">
+            <summary>Describes the terminal state reported after stream cleanup.</summary>
+        </member>
+        <member name="M:NekoLib.Data.Query.DbQueryStreamTerminalEventArgs.#ctor(System.String,NekoLib.Data.Query.DbQueryStreamOutcome,System.Exception)">
+            <summary>Creates a stream terminal notification.</summary>
+            <param name="sql">Provider SQL or the configured redaction marker.</param>
+            <param name="outcome">The terminal outcome.</param>
+            <param name="exception">The failure or cancellation exception, if applicable.</param>
+        </member>
+        <member name="P:NekoLib.Data.Query.DbQueryStreamTerminalEventArgs.Outcome">
+            <summary>Gets the terminal outcome.</summary>
+        </member>
+        <member name="P:NekoLib.Data.Query.DbQueryStreamTerminalEventArgs.Exception">
+            <summary>Gets the failure or cancellation exception, if applicable.</summary>
+        </member>
+        <member name="T:NekoLib.Data.Query.QueryJoinType">
+            <summary>
+            Defines the provider-neutral join type used by a structured join.
+            </summary>
+        </member>
+        <member name="F:NekoLib.Data.Query.QueryJoinType.Inner">
+            <summary>Inner join.</summary>
+        </member>
+        <member name="F:NekoLib.Data.Query.QueryJoinType.Left">
+            <summary>Left outer join.</summary>
+        </member>
+        <member name="F:NekoLib.Data.Query.QueryJoinType.Right">
+            <summary>Right outer join.</summary>
+        </member>
+        <member name="F:NekoLib.Data.Query.QueryJoinType.Full">
+            <summary>Full outer join.</summary>
+        </member>
+        <member name="T:NekoLib.Data.Query.QueryModel">
+            <summary>
+            Provider-neutral SQL model produced by <see cref="T:NekoLib.Data.Query.QueryBuilder"/>.
+            Contains base SQL, parameters, and translation metadata.
+            </summary>
+        </member>
+        <member name="P:NekoLib.Data.Query.QueryModel.Sql">
+            <summary>
+            Gets the provider-neutral SQL generated by <see cref="T:NekoLib.Data.Query.QueryBuilder"/>.
+            </summary>
+        </member>
+        <member name="P:NekoLib.Data.Query.QueryModel.Parameters">
+            <summary>
+            Gets a read-only view of command parameters.
+            </summary>
+        </member>
+        <member name="P:NekoLib.Data.Query.QueryModel.LogicalParameters">
+            <summary>
+            Gets immutable logical parameter identities and structured
+            provenance. Physical provider parameters are created later.
+            </summary>
+        </member>
+        <member name="P:NekoLib.Data.Query.QueryModel.Top">
+            <summary>
+            Gets the requested row limit, interpreted by the provider translator.
+            </summary>
+        </member>
+        <member name="P:NekoLib.Data.Query.QueryModel.CommandPolicy">
+            <summary>Gets the provider-neutral command policy.</summary>
+        </member>
+        <member name="M:NekoLib.Data.Query.QueryModel.#ctor(System.String,System.Collections.Generic.Dictionary{System.String,System.Object},System.Nullable{System.Int32},NekoLib.Data.DbCommandPolicy)">
+            <summary>
+            Creates a provider-neutral model from SQL and compatibility parameter
+            values. Parameters created through this constructor have no table or
+            column provenance and no explicit type-adaptation rules.
+            </summary>
+            <param name="Sql">Provider-neutral SQL.</param>
+            <param name="Parameters">Parameter values keyed by logical name.</param>
+            <param name="Top">Optional provider-neutral row limit.</param>
+            <param name="CommandPolicy">Optional command policy overrides.</param>
+        </member>
+        <member name="T:NekoLib.Data.Query.IDbQueryTranslator">
+            <summary>
+            Translates a <see cref="T:NekoLib.Data.Query.QueryModel"/> into provider-specific
+            <see cref="T:NekoLib.Data.Query.DatabaseQuery"/> instances.
+            </summary>
+        </member>
+        <member name="M:NekoLib.Data.Query.IDbQueryTranslator.Translate(NekoLib.Data.Query.QueryModel)">
+            <summary>
+            Translates a provider-neutral model into a provider-specific query.
+            </summary>
+            <param name="Model">The model produced by <see cref="T:NekoLib.Data.Query.QueryBuilder"/>.</param>
+            <returns>
+            Provider-specific SQL with the model's logical parameters and command
+            policy preserved.
+            </returns>
+        </member>
+        <member name="T:NekoLib.Data.Query.QueryOperator">
+            <summary>
+            Defines the provider-neutral comparison used by a structured predicate.
+            </summary>
+        </member>
+        <member name="F:NekoLib.Data.Query.QueryOperator.Equal">
+            <summary>Equality comparison.</summary>
+        </member>
+        <member name="F:NekoLib.Data.Query.QueryOperator.NotEqual">
+            <summary>Inequality comparison.</summary>
+        </member>
+        <member name="F:NekoLib.Data.Query.QueryOperator.GreaterThan">
+            <summary>Strict greater-than comparison.</summary>
+        </member>
+        <member name="F:NekoLib.Data.Query.QueryOperator.GreaterThanOrEqual">
+            <summary>Greater-than-or-equal comparison.</summary>
+        </member>
+        <member name="F:NekoLib.Data.Query.QueryOperator.LessThan">
+            <summary>Strict less-than comparison.</summary>
+        </member>
+        <member name="F:NekoLib.Data.Query.QueryOperator.LessThanOrEqual">
+            <summary>Less-than-or-equal comparison.</summary>
+        </member>
+        <member name="T:NekoLib.Data.Query.SqlParameterTokenizer">
+            <summary>
+            Locates generated <c>@pN</c> placeholders outside SQL literals,
+            quoted identifiers, and comments.
+            </summary>
+        </member>
+        <member name="T:NekoLib.Data.Query.SqlServerQueryTranslator">
+            <summary>
+            Translates <see cref="T:NekoLib.Data.Query.QueryModel"/> for SQL Server and applies row
+            limits with <c>SELECT DISTINCT TOP (n)</c> or <c>SELECT TOP (n)</c>.
+            </summary>
+        </member>
+        <member name="M:NekoLib.Data.Query.SqlServerQueryTranslator.Translate(NekoLib.Data.Query.QueryModel)">
+            <inheritdoc />
+        </member>
+        <member name="T:NekoLib.Data.Query.AccessQueryTranslator">
+            <summary>
+            Translates <see cref="T:NekoLib.Data.Query.QueryModel"/> for Access/OleDb and applies row
+            limits with <c>SELECT DISTINCT TOP n</c> or <c>SELECT TOP n</c>.
+            </summary>
+        </member>
+        <member name="M:NekoLib.Data.Query.AccessQueryTranslator.Translate(NekoLib.Data.Query.QueryModel)">
+            <inheritdoc />
+        </member>
+        <member name="M:NekoLib.Data.Query.AccessQueryTranslator.RewriteDistinctCount(System.String)">
+            <summary>
+            Rewrites <c>COUNT(DISTINCT expr)</c> as a count over a distinct subselect.
+            <para/>
+            <c>COUNT(DISTINCT …)</c> is ordinary SQL and <see cref="T:NekoLib.Data.Query.QueryBuilder"/>
+            emits it for every dialect, but Jet and ACE have never supported it: Access
+            answers <i>Syntax error (missing operator) in query expression</i> and the
+            query cannot run at all. Counting the rows of a distinct subselect is the
+            equivalent Access does accept; the derived table is aliased because Jet
+            requires one.
+            <para/>
+            Anything that is not exactly this shape is returned untouched.
+            </summary>
+        </member>
+        <member name="T:NekoLib.Data.Query.SqliteQueryTranslator">
+            <summary>
+            Translates <see cref="T:NekoLib.Data.Query.QueryModel"/> for SQLite and applies row limits
+            with <c>LIMIT n</c>.
+            </summary>
+        </member>
+        <member name="M:NekoLib.Data.Query.SqliteQueryTranslator.Translate(NekoLib.Data.Query.QueryModel)">
+            <inheritdoc />
+        </member>
+        <member name="T:NekoLib.Data.RecordItem">
+            <summary>
+            Represents one database record item (column).
+            Stores its type, name, and invariant textual value.
+            This format is intended for simple display and transport and does not
+            preserve every original detail, including nulls, binary data, or
+            provider-specific precision.
+            </summary>
+        </member>
+        <member name="F:NekoLib.Data.RecordItem.Type">
+            <summary>Gets or sets the source value type name.</summary>
+        </member>
+        <member name="F:NekoLib.Data.RecordItem.Name">
+            <summary>Gets or sets the source column name.</summary>
+        </member>
+        <member name="F:NekoLib.Data.RecordItem.Value">
+            <summary>Gets or sets the invariant textual representation.</summary>
+        </member>
+        <member name="M:NekoLib.Data.RecordItem.#ctor">
+            <summary>Creates an empty record item.</summary>
+        </member>
+        <member name="M:NekoLib.Data.RecordItem.#ctor(System.Int32)">
+            <summary>Creates a record item from an integer value.</summary>
+            <param name="V">The value to format with the invariant culture.</param>
+        </member>
+        <member name="M:NekoLib.Data.RecordItem.#ctor(System.String)">
+            <summary>Creates a record item from a string value.</summary>
+            <param name="V">The textual value.</param>
+        </member>
+        <member name="M:NekoLib.Data.RecordItem.#ctor(System.Double)">
+            <summary>Creates a record item from a double value.</summary>
+            <param name="V">The value to format with the invariant culture.</param>
+        </member>
+        <member name="M:NekoLib.Data.RecordItem.As``1(``0)">
+            <summary>Converts the textual value to a supported target type.</summary>
+            <typeparam name="T">The requested target type.</typeparam>
+            <param name="DefaultValue">The value returned when conversion fails or the source is blank.</param>
+            <returns>The converted value, or <paramref name="DefaultValue"/>.</returns>
+        </member>
+        <member name="M:NekoLib.Data.RecordItem.ToString">
+            <summary>Returns the textual value.</summary>
+            <returns>The stored value, or an empty string.</returns>
+        </member>
+        <member name="M:NekoLib.Data.RecordItem.ToString(System.String,System.IFormatProvider)">
+            <summary>Formats the type, name, and value using the legacy token grammar.</summary>
+            <param name="Format">
+            A sequence containing <c>t</c>, <c>n</c>, <c>v</c> or their labeled
+            uppercase variants; <c>tnv</c> and <c>nv</c> have compact predefined forms.
+            </param>
+            <param name="FormatProvider">Accepted for compatibility; formatting is invariant.</param>
+            <returns>The formatted record description.</returns>
+        </member>
+        <member name="M:NekoLib.Data.RecordItem.op_Explicit(NekoLib.Data.RecordItem)~System.Int32">
+            <summary>Converts a record item to an integer, returning zero on failure.</summary>
+            <param name="Item">The record item.</param>
+        </member>
+        <member name="M:NekoLib.Data.RecordItem.op_Explicit(NekoLib.Data.RecordItem)~System.Double">
+            <summary>Converts a record item to a double, returning zero on failure.</summary>
+            <param name="Item">The record item.</param>
+        </member>
+        <member name="M:NekoLib.Data.RecordItem.op_Implicit(NekoLib.Data.RecordItem)~System.String">
+            <summary>Returns the record item's textual value.</summary>
+            <param name="Item">The record item.</param>
+        </member>
+        <member name="T:NekoLib.Data.TypePromotionPolicy">
+            <summary>Controls input promotion before database dispatch.</summary>
+        </member>
+        <member name="F:NekoLib.Data.TypePromotionPolicy.Disabled">
+            <summary>Never convert a consumer value before provider binding.</summary>
+        </member>
+        <member name="F:NekoLib.Data.TypePromotionPolicy.ExplicitOnly">
+            <summary>Apply only a rule attached to the logical parameter.</summary>
+        </member>
+        <member name="F:NekoLib.Data.TypePromotionPolicy.SchemaValidated">
+            <summary>Also apply registered lossless rules after schema validation.</summary>
+        </member>
+        <member name="T:NekoLib.Data.TypeDecayPolicy">
+            <summary>Controls fallback from a preferred provider representation.</summary>
+        </member>
+        <member name="F:NekoLib.Data.TypeDecayPolicy.Strict">
+            <summary>Reject a value when the provider cannot represent its preferred type.</summary>
+        </member>
+        <member name="F:NekoLib.Data.TypeDecayPolicy.AllowFallback">
+            <summary>Allow registered provider-representation fallback rules.</summary>
+        </member>
+        <member name="T:NekoLib.Data.TypeLossPolicy">
+            <summary>Controls whether an explicit rule may lose semantic information.</summary>
+        </member>
+        <member name="F:NekoLib.Data.TypeLossPolicy.RejectPotentialLoss">
+            <summary>Reject every rule classified as potentially lossy.</summary>
+        </member>
+        <member name="F:NekoLib.Data.TypeLossPolicy.AllowExplicitAndReport">
+            <summary>Allow and report a potentially lossy rule when it is explicitly scoped.</summary>
+        </member>
+        <member name="T:NekoLib.Data.SchemaDiscoveryMode">
+            <summary>Controls automatic database-schema discovery.</summary>
+        </member>
+        <member name="F:NekoLib.Data.SchemaDiscoveryMode.Disabled">
+            <summary>Do not discover schema automatically.</summary>
+        </member>
+        <member name="F:NekoLib.Data.SchemaDiscoveryMode.Lazy">
+            <summary>Discover and cache schema when a structured parameter first needs it.</summary>
+        </member>
+        <member name="F:NekoLib.Data.SchemaDiscoveryMode.Preload">
+            <summary>Require schema to be loaded explicitly before schema-dependent execution.</summary>
+        </member>
+        <member name="T:NekoLib.Data.TypeAdaptationLoss">
+            <summary>Classifies whether an adaptation can discard semantic information.</summary>
+        </member>
+        <member name="F:NekoLib.Data.TypeAdaptationLoss.Lossless">
+            <summary>The rule preserves the represented semantic information.</summary>
+        </member>
+        <member name="F:NekoLib.Data.TypeAdaptationLoss.PotentiallyLossy">
+            <summary>The rule can discard semantic information and requires explicit authorization.</summary>
+        </member>
+        <member name="T:NekoLib.Data.TypeAdaptationDirection">
+            <summary>Identifies whether an adaptation occurs during binding or materialization.</summary>
+        </member>
+        <member name="F:NekoLib.Data.TypeAdaptationDirection.Read">
+            <summary>Converts a provider value while materializing a DTO.</summary>
+        </member>
+        <member name="F:NekoLib.Data.TypeAdaptationDirection.Write">
+            <summary>Converts a consumer value before provider dispatch.</summary>
+        </member>
+        <member name="T:NekoLib.Data.TypeAdaptationKind">
+            <summary>Identifies the adaptation stage that produced an outcome.</summary>
+        </member>
+        <member name="F:NekoLib.Data.TypeAdaptationKind.Promotion">
+            <summary>Converts a logical input toward a schema-declared semantic type.</summary>
+        </member>
+        <member name="F:NekoLib.Data.TypeAdaptationKind.Decay">
+            <summary>Converts a semantic value to a provider-supported representation.</summary>
+        </member>
+        <member name="F:NekoLib.Data.TypeAdaptationKind.Materialization">
+            <summary>Converts a provider value to a DTO property type.</summary>
+        </member>
+        <member name="T:NekoLib.Data.TypeAdaptationReasonCode">
+            <summary>Stable, value-free reason codes for adaptation outcomes.</summary>
+        </member>
+        <member name="F:NekoLib.Data.TypeAdaptationReasonCode.ExplicitRule">
+            <summary>An explicitly scoped rule was selected.</summary>
+        </member>
+        <member name="F:NekoLib.Data.TypeAdaptationReasonCode.SchemaValidatedRule">
+            <summary>A registered rule was selected after schema validation.</summary>
+        </member>
+        <member name="F:NekoLib.Data.TypeAdaptationReasonCode.ProviderFallback">
+            <summary>A registered provider fallback was selected.</summary>
+        </member>
+        <member name="F:NekoLib.Data.TypeAdaptationReasonCode.PromotionDisabled">
+            <summary>Promotion was disabled by policy.</summary>
+        </member>
+        <member name="F:NekoLib.Data.TypeAdaptationReasonCode.PromotionRuleMissing">
+            <summary>No eligible promotion rule was available.</summary>
+        </member>
+        <member name="F:NekoLib.Data.TypeAdaptationReasonCode.SourceTypeMismatch">
+            <summary>The runtime value did not match the rule source type.</summary>
+        </member>
+        <member name="F:NekoLib.Data.TypeAdaptationReasonCode.ConversionRejected">
+            <summary>The converter rejected the supplied value.</summary>
+        </member>
+        <member name="F:NekoLib.Data.TypeAdaptationReasonCode.Overflow">
+            <summary>The conversion exceeded the target numeric or temporal range.</summary>
+        </member>
+        <member name="F:NekoLib.Data.TypeAdaptationReasonCode.SchemaUnavailable">
+            <summary>Schema metadata could not be obtained.</summary>
+        </member>
+        <member name="F:NekoLib.Data.TypeAdaptationReasonCode.SchemaNotPreloaded">
+            <summary>Preload mode was active but the required schema was not cached.</summary>
+        </member>
+        <member name="F:NekoLib.Data.TypeAdaptationReasonCode.SchemaRequiredBeforeTransaction">
+            <summary>Schema discovery was requested after a transaction had begun.</summary>
+        </member>
+        <member name="F:NekoLib.Data.TypeAdaptationReasonCode.ProviderRepresentationUnsupported">
+            <summary>The provider profile does not support the preferred representation.</summary>
+        </member>
+        <member name="F:NekoLib.Data.TypeAdaptationReasonCode.LossyAdaptationNotAuthorized">
+            <summary>A potentially lossy rule lacked the required explicit authorization.</summary>
+        </member>
+        <member name="F:NekoLib.Data.TypeAdaptationReasonCode.StrictDecayRejected">
+            <summary>Strict decay policy prohibited a representation fallback.</summary>
+        </member>
+        <member name="F:NekoLib.Data.TypeAdaptationReasonCode.UnknownProvider">
+            <summary>The provider could not be matched to a known capability profile.</summary>
+        </member>
+        <member name="F:NekoLib.Data.TypeAdaptationReasonCode.BuiltInRule">
+            <summary>A built-in automatic rule was selected.</summary>
+        </member>
+        <member name="F:NekoLib.Data.TypeAdaptationReasonCode.MaterializationRuleMissing">
+            <summary>No eligible rule could materialize the provider value.</summary>
+        </member>
+        <member name="T:NekoLib.Data.TypeValueConverter">
+            <summary>Converts one semantic value without receiving SQL or credentials.</summary>
+            <param name="value">The non-null value to convert.</param>
+            <returns>The converted value, or null when the declared rule permits it.</returns>
+        </member>
+        <member name="T:NekoLib.Data.TypePromotionRule">
+            <summary>Describes one exact, locally executable input-promotion rule.</summary>
+        </member>
+        <member name="M:NekoLib.Data.TypePromotionRule.#ctor(System.String,System.Type,System.Type,NekoLib.Data.TypeValueConverter,NekoLib.Data.TypeAdaptationLoss,System.String,System.String)">
+            <summary>Creates an exact input-promotion rule.</summary>
+            <param name="strategyId">A stable, value-free identifier of at most 128 characters.</param>
+            <param name="sourceType">The exact runtime source type.</param>
+            <param name="targetType">The exact semantic target type.</param>
+            <param name="converter">A deterministic converter that receives only a non-null value.</param>
+            <param name="loss">Whether the conversion can discard semantic information.</param>
+            <param name="format">Optional sanitized format metadata for reporting.</param>
+            <param name="cultureName">Optional sanitized culture metadata for reporting.</param>
+        </member>
+        <member name="P:NekoLib.Data.TypePromotionRule.StrategyId">
+            <summary>Gets the stable, value-free strategy identifier.</summary>
+        </member>
+        <member name="P:NekoLib.Data.TypePromotionRule.SourceType">
+            <summary>Gets the exact runtime source type.</summary>
+        </member>
+        <member name="P:NekoLib.Data.TypePromotionRule.TargetType">
+            <summary>Gets the exact semantic target type.</summary>
+        </member>
+        <member name="P:NekoLib.Data.TypePromotionRule.Loss">
+            <summary>Gets the declared loss classification.</summary>
+        </member>
+        <member name="P:NekoLib.Data.TypePromotionRule.Format">
+            <summary>Gets the optional sanitized format metadata.</summary>
+        </member>
+        <member name="P:NekoLib.Data.TypePromotionRule.CultureName">
+            <summary>Gets the optional sanitized culture name.</summary>
+        </member>
+        <member name="T:NekoLib.Data.TypeDecayRule">
+            <summary>Describes one provider-representation fallback.</summary>
+        </member>
+        <member name="M:NekoLib.Data.TypeDecayRule.#ctor(System.String,System.Type,System.Type,NekoLib.Data.TypeValueConverter,NekoLib.Data.TypeAdaptationLoss,System.String,System.String)">
+            <summary>Creates an exact provider-representation fallback rule.</summary>
+            <param name="strategyId">A stable, value-free identifier of at most 128 characters.</param>
+            <param name="sourceType">The exact semantic source type.</param>
+            <param name="targetType">The exact provider-representation target type.</param>
+            <param name="converter">A deterministic converter that receives only a non-null value.</param>
+            <param name="loss">Whether the conversion can discard semantic information.</param>
+            <param name="format">Optional sanitized format metadata for reporting.</param>
+            <param name="cultureName">Optional sanitized culture metadata for reporting.</param>
+        </member>
+        <member name="P:NekoLib.Data.TypeDecayRule.StrategyId">
+            <summary>Gets the stable, value-free strategy identifier.</summary>
+        </member>
+        <member name="P:NekoLib.Data.TypeDecayRule.SourceType">
+            <summary>Gets the exact semantic source type.</summary>
+        </member>
+        <member name="P:NekoLib.Data.TypeDecayRule.TargetType">
+            <summary>Gets the exact provider-representation target type.</summary>
+        </member>
+        <member name="P:NekoLib.Data.TypeDecayRule.Loss">
+            <summary>Gets the declared loss classification.</summary>
+        </member>
+        <member name="P:NekoLib.Data.TypeDecayRule.Format">
+            <summary>Gets the optional sanitized format metadata.</summary>
+        </member>
+        <member name="P:NekoLib.Data.TypeDecayRule.CultureName">
+            <summary>Gets the optional sanitized culture name.</summary>
+        </member>
+        <member name="T:NekoLib.Data.TypeMaterializationRule">
+            <summary>Describes one exact provider-value to DTO-value conversion.</summary>
+        </member>
+        <member name="M:NekoLib.Data.TypeMaterializationRule.#ctor(System.String,System.Type,System.Type,NekoLib.Data.TypeValueConverter,NekoLib.Data.TypeAdaptationLoss,System.String,System.String)">
+            <summary>Creates an exact provider-value to DTO-value conversion rule.</summary>
+            <param name="strategyId">A stable, value-free identifier of at most 128 characters.</param>
+            <param name="sourceType">The exact provider value type.</param>
+            <param name="targetType">The exact DTO property type.</param>
+            <param name="converter">A deterministic converter that receives only a non-null value.</param>
+            <param name="loss">Whether the conversion can discard semantic information.</param>
+            <param name="format">Optional sanitized format metadata for reporting.</param>
+            <param name="cultureName">Optional sanitized culture metadata for reporting.</param>
+        </member>
+        <member name="P:NekoLib.Data.TypeMaterializationRule.StrategyId">
+            <summary>Gets the stable, value-free strategy identifier.</summary>
+        </member>
+        <member name="P:NekoLib.Data.TypeMaterializationRule.SourceType">
+            <summary>Gets the exact provider value type.</summary>
+        </member>
+        <member name="P:NekoLib.Data.TypeMaterializationRule.TargetType">
+            <summary>Gets the exact DTO property type.</summary>
+        </member>
+        <member name="P:NekoLib.Data.TypeMaterializationRule.Loss">
+            <summary>Gets the declared loss classification.</summary>
+        </member>
+        <member name="P:NekoLib.Data.TypeMaterializationRule.Format">
+            <summary>Gets the optional sanitized format metadata.</summary>
+        </member>
+        <member name="P:NekoLib.Data.TypeMaterializationRule.CultureName">
+            <summary>Gets the optional sanitized culture name.</summary>
+        </member>
+        <member name="T:NekoLib.Data.ReadTypeAdaptationRule">
+            <summary>Binds an explicit read adaptation to one DTO property.</summary>
+        </member>
+        <member name="M:NekoLib.Data.ReadTypeAdaptationRule.#ctor(System.Type,System.String,NekoLib.Data.TypeMaterializationRule,System.String)">
+            <summary>Creates an explicit DTO-property-scoped read adaptation.</summary>
+            <param name="dtoType">The DTO type that owns the property.</param>
+            <param name="propertyName">The public writable non-indexed property name.</param>
+            <param name="adaptation">The exact provider-value conversion.</param>
+            <param name="columnName">An optional column-name constraint; null applies to any bound column.</param>
+        </member>
+        <member name="P:NekoLib.Data.ReadTypeAdaptationRule.DtoType">
+            <summary>Gets the DTO type that owns the destination property.</summary>
+        </member>
+        <member name="P:NekoLib.Data.ReadTypeAdaptationRule.PropertyName">
+            <summary>Gets the destination property name.</summary>
+        </member>
+        <member name="P:NekoLib.Data.ReadTypeAdaptationRule.ColumnName">
+            <summary>Gets the optional exact column-name constraint.</summary>
+        </member>
+        <member name="P:NekoLib.Data.ReadTypeAdaptationRule.Adaptation">
+            <summary>Gets the materialization rule applied to the binding.</summary>
+        </member>
+        <member name="M:NekoLib.Data.ReadTypeAdaptationRule.For``1(System.String,NekoLib.Data.TypeMaterializationRule,System.String)">
+            <summary>Creates an explicit read adaptation for a property on <typeparamref name="TDto"/>.</summary>
+            <typeparam name="TDto">The DTO type that owns the property.</typeparam>
+            <param name="propertyName">The public writable non-indexed property name.</param>
+            <param name="adaptation">The exact provider-value conversion.</param>
+            <param name="columnName">An optional column-name constraint.</param>
+            <returns>The property-scoped rule.</returns>
+        </member>
+        <member name="T:NekoLib.Data.TypePromotions">
+            <summary>Provider-neutral built-in promotion rules.</summary>
+        </member>
+        <member name="P:NekoLib.Data.TypePromotions.StringToInt16">
+            <summary>Gets the invariant string-to-<see cref="T:System.Int16"/> promotion.</summary>
+        </member>
+        <member name="P:NekoLib.Data.TypePromotions.StringToInt32">
+            <summary>Gets the invariant string-to-<see cref="T:System.Int32"/> promotion.</summary>
+        </member>
+        <member name="P:NekoLib.Data.TypePromotions.StringToInt64">
+            <summary>Gets the invariant string-to-<see cref="T:System.Int64"/> promotion.</summary>
+        </member>
+        <member name="P:NekoLib.Data.TypePromotions.StringToDecimal">
+            <summary>Gets the invariant string-to-<see cref="T:System.Decimal"/> promotion.</summary>
+        </member>
+        <member name="P:NekoLib.Data.TypePromotions.StringToDouble">
+            <summary>Gets the invariant string-to-<see cref="T:System.Double"/> promotion.</summary>
+        </member>
+        <member name="P:NekoLib.Data.TypePromotions.StringToBoolean">
+            <summary>Gets the string-to-<see cref="T:System.Boolean"/> promotion.</summary>
+        </member>
+        <member name="P:NekoLib.Data.TypePromotions.StringToGuid">
+            <summary>Gets the string-to-<see cref="T:System.Guid"/> promotion.</summary>
+        </member>
+        <member name="P:NekoLib.Data.TypePromotions.StringToDateTimeIso8601">
+            <summary>Gets the invariant round-trip string-to-<see cref="T:System.DateTime"/> promotion.</summary>
+        </member>
+        <member name="P:NekoLib.Data.TypePromotions.StringToDateTimeOffsetIso8601">
+            <summary>Gets the invariant round-trip string-to-<see cref="T:System.DateTimeOffset"/> promotion.</summary>
+        </member>
+        <member name="M:NekoLib.Data.TypePromotions.CreateStringToDateTime(System.String,System.Globalization.CultureInfo)">
+            <summary>Creates an exact-format string-to-<see cref="T:System.DateTime"/> promotion.</summary>
+            <param name="format">The required exact format.</param>
+            <param name="culture">The culture used by parsing.</param>
+            <returns>A lossless rule carrying the format and culture as sanitized metadata.</returns>
+        </member>
+        <member name="M:NekoLib.Data.TypePromotions.CreateStringToDateTimeOffset(System.String,System.Globalization.CultureInfo)">
+            <summary>Creates an exact-format string-to-<see cref="T:System.DateTimeOffset"/> promotion.</summary>
+            <param name="format">The required exact format.</param>
+            <param name="culture">The culture used by parsing.</param>
+            <returns>A lossless rule carrying the format and culture as sanitized metadata.</returns>
+        </member>
+        <member name="T:NekoLib.Data.TypeDecays">
+            <summary>Provider-neutral built-in representation fallbacks.</summary>
+        </member>
+        <member name="P:NekoLib.Data.TypeDecays.DateTimeToRoundTripString">
+            <summary>Gets the lossless round-trip <see cref="T:System.DateTime"/>-to-string fallback.</summary>
+        </member>
+        <member name="P:NekoLib.Data.TypeDecays.DateTimeOffsetToRoundTripString">
+            <summary>Gets the lossless round-trip <see cref="T:System.DateTimeOffset"/>-to-string fallback.</summary>
+        </member>
+        <member name="P:NekoLib.Data.TypeDecays.DateTimeOffsetToUtcDateTime">
+            <summary>
+            Gets the potentially lossy fallback that normalizes a
+            <see cref="T:System.DateTimeOffset"/> to a UTC <see cref="T:System.DateTime"/>.
+            </summary>
+        </member>
+        <member name="P:NekoLib.Data.TypeDecays.GuidToString">
+            <summary>Gets the lossless <see cref="T:System.Guid"/>-to-D-format-string fallback.</summary>
+        </member>
+        <member name="M:NekoLib.Data.TypeDecays.CreateDateTimeToString(System.String,System.Globalization.CultureInfo,NekoLib.Data.TypeAdaptationLoss)">
+            <summary>
+            Creates a formatter-backed DateTime-to-string fallback. Custom
+            formats are potentially lossy unless the caller explicitly proves
+            and declares otherwise.
+            </summary>
+        </member>
+        <member name="M:NekoLib.Data.TypeDecays.CreateDateTimeOffsetToString(System.String,System.Globalization.CultureInfo,NekoLib.Data.TypeAdaptationLoss)">
+            <summary>
+            Creates a formatter-backed DateTimeOffset-to-string fallback.
+            Custom formats are potentially lossy unless the caller explicitly
+            proves and declares otherwise.
+            </summary>
+        </member>
+        <member name="T:NekoLib.Data.TypeMaterializations">
+            <summary>Provider-neutral temporal rules for DTO materialization.</summary>
+        </member>
+        <member name="P:NekoLib.Data.TypeMaterializations.StringToDateTimeRoundTrip">
+            <summary>Gets the lossless round-trip string-to-<see cref="T:System.DateTime"/> rule.</summary>
+        </member>
+        <member name="P:NekoLib.Data.TypeMaterializations.StringToDateTimeOffsetRoundTrip">
+            <summary>Gets the lossless round-trip string-to-<see cref="T:System.DateTimeOffset"/> rule.</summary>
+        </member>
+        <member name="P:NekoLib.Data.TypeMaterializations.DateTimeToRoundTripString">
+            <summary>Gets the lossless round-trip <see cref="T:System.DateTime"/>-to-string rule.</summary>
+        </member>
+        <member name="P:NekoLib.Data.TypeMaterializations.DateTimeOffsetToRoundTripString">
+            <summary>Gets the lossless round-trip <see cref="T:System.DateTimeOffset"/>-to-string rule.</summary>
+        </member>
+        <member name="P:NekoLib.Data.TypeMaterializations.DateTimeUtcToDateTimeOffset">
+            <summary>
+            Gets the lossless UTC <see cref="T:System.DateTime"/>-to-<see cref="T:System.DateTimeOffset"/>
+            rule. Non-UTC values are rejected.
+            </summary>
+        </member>
+        <member name="P:NekoLib.Data.TypeMaterializations.DateTimeToDateTimeOffsetUsingKind">
+            <summary>
+            Uses <see cref="P:System.DateTime.Kind"/>; an Unspecified value is interpreted
+            with the machine-local offset and is therefore potentially lossy.
+            </summary>
+        </member>
+        <member name="P:NekoLib.Data.TypeMaterializations.DateTimeOffsetToUtcDateTime">
+            <summary>
+            Gets the potentially lossy rule that normalizes a
+            <see cref="T:System.DateTimeOffset"/> to a UTC <see cref="T:System.DateTime"/>.
+            </summary>
+        </member>
+        <member name="M:NekoLib.Data.TypeMaterializations.CreateStringToDateTime(System.String,System.Globalization.CultureInfo,NekoLib.Data.TypeAdaptationLoss)">
+            <summary>Creates an exact-format string-to-<see cref="T:System.DateTime"/> materialization.</summary>
+            <param name="format">The required exact format.</param>
+            <param name="culture">The culture used by parsing.</param>
+            <param name="loss">The caller-declared loss classification.</param>
+            <returns>The materialization rule.</returns>
+        </member>
+        <member name="M:NekoLib.Data.TypeMaterializations.CreateStringToDateTimeOffset(System.String,System.Globalization.CultureInfo,NekoLib.Data.TypeAdaptationLoss)">
+            <summary>Creates an exact-format string-to-<see cref="T:System.DateTimeOffset"/> materialization.</summary>
+            <param name="format">The required exact format.</param>
+            <param name="culture">The culture used by parsing.</param>
+            <param name="loss">The caller-declared loss classification.</param>
+            <returns>The materialization rule.</returns>
+        </member>
+        <member name="M:NekoLib.Data.TypeMaterializations.CreateDateTimeToString(System.String,System.Globalization.CultureInfo,NekoLib.Data.TypeAdaptationLoss)">
+            <summary>Creates a formatter-backed <see cref="T:System.DateTime"/>-to-string materialization.</summary>
+            <param name="format">The output format.</param>
+            <param name="culture">The culture used by formatting.</param>
+            <param name="loss">The caller-declared loss classification.</param>
+            <returns>The materialization rule.</returns>
+        </member>
+        <member name="M:NekoLib.Data.TypeMaterializations.CreateDateTimeOffsetToString(System.String,System.Globalization.CultureInfo,NekoLib.Data.TypeAdaptationLoss)">
+            <summary>Creates a formatter-backed <see cref="T:System.DateTimeOffset"/>-to-string materialization.</summary>
+            <param name="format">The output format.</param>
+            <param name="culture">The culture used by formatting.</param>
+            <param name="loss">The caller-declared loss classification.</param>
+            <returns>The materialization rule.</returns>
+        </member>
+        <member name="T:NekoLib.Data.TypeAdaptationAttempt">
+            <summary>One value-free attempt in a bounded adaptation report.</summary>
+        </member>
+        <member name="P:NekoLib.Data.TypeAdaptationAttempt.StrategyId">
+            <summary>Gets the value-free identifier of the attempted strategy.</summary>
+        </member>
+        <member name="P:NekoLib.Data.TypeAdaptationAttempt.TargetType">
+            <summary>Gets the target type attempted by the strategy.</summary>
+        </member>
+        <member name="P:NekoLib.Data.TypeAdaptationAttempt.Loss">
+            <summary>Gets the strategy's loss classification.</summary>
+        </member>
+        <member name="P:NekoLib.Data.TypeAdaptationAttempt.ReasonCode">
+            <summary>Gets the structured outcome reason.</summary>
+        </member>
+        <member name="P:NekoLib.Data.TypeAdaptationAttempt.Format">
+            <summary>Gets the optional sanitized format metadata.</summary>
+        </member>
+        <member name="P:NekoLib.Data.TypeAdaptationAttempt.CultureName">
+            <summary>Gets the optional sanitized culture name.</summary>
+        </member>
+        <member name="T:NekoLib.Data.TypeAdaptationEventArgs">
+            <summary>Sanitized evidence emitted after one logical adaptation.</summary>
+        </member>
+        <member name="P:NekoLib.Data.TypeAdaptationEventArgs.Direction">
+            <summary>Gets whether the adaptation occurred during read or write.</summary>
+        </member>
+        <member name="P:NekoLib.Data.TypeAdaptationEventArgs.Kind">
+            <summary>Gets the adaptation stage.</summary>
+        </member>
+        <member name="P:NekoLib.Data.TypeAdaptationEventArgs.SourceType">
+            <summary>Gets the runtime source type.</summary>
+        </member>
+        <member name="P:NekoLib.Data.TypeAdaptationEventArgs.TargetType">
+            <summary>Gets the selected target type.</summary>
+        </member>
+        <member name="P:NekoLib.Data.TypeAdaptationEventArgs.ProviderIdentity">
+            <summary>Gets the sanitized provider identity.</summary>
+        </member>
+        <member name="P:NekoLib.Data.TypeAdaptationEventArgs.BindingRepresentation">
+            <summary>Gets the provider binding representation selected for dispatch.</summary>
+        </member>
+        <member name="P:NekoLib.Data.TypeAdaptationEventArgs.Table">
+            <summary>Gets the optional structured table identity.</summary>
+        </member>
+        <member name="P:NekoLib.Data.TypeAdaptationEventArgs.Column">
+            <summary>Gets the optional structured column identity.</summary>
+        </member>
+        <member name="P:NekoLib.Data.TypeAdaptationEventArgs.ParameterName">
+            <summary>Gets the optional logical parameter name.</summary>
+        </member>
+        <member name="P:NekoLib.Data.TypeAdaptationEventArgs.PropertyName">
+            <summary>Gets the optional DTO property name.</summary>
+        </member>
+        <member name="P:NekoLib.Data.TypeAdaptationEventArgs.StrategyId">
+            <summary>Gets the value-free identifier of the selected strategy.</summary>
+        </member>
+        <member name="P:NekoLib.Data.TypeAdaptationEventArgs.Loss">
+            <summary>Gets the selected strategy's loss classification.</summary>
+        </member>
+        <member name="P:NekoLib.Data.TypeAdaptationEventArgs.ReasonCode">
+            <summary>Gets the structured selection reason.</summary>
+        </member>
+        <member name="P:NekoLib.Data.TypeAdaptationEventArgs.Format">
+            <summary>Gets the optional sanitized format metadata.</summary>
+        </member>
+        <member name="P:NekoLib.Data.TypeAdaptationEventArgs.CultureName">
+            <summary>Gets the optional sanitized culture name.</summary>
+        </member>
+        <member name="P:NekoLib.Data.TypeAdaptationEventArgs.Attempts">
+            <summary>Gets the bounded, value-free sequence of attempted strategies.</summary>
+        </member>
+        <member name="P:NekoLib.Data.TypeAdaptationEventArgs.CorrelationId">
+            <summary>Gets the identifier correlating this report with one logical adaptation.</summary>
+        </member>
+        <member name="T:NekoLib.Data.TypeAdaptationException">
+            <summary>A sanitized local adaptation failure.</summary>
+        </member>
+        <member name="P:NekoLib.Data.TypeAdaptationException.SourceType">
+            <summary>Gets the runtime source type.</summary>
+        </member>
+        <member name="P:NekoLib.Data.TypeAdaptationException.TargetType">
+            <summary>Gets the intended target type when one was resolved.</summary>
+        </member>
+        <member name="P:NekoLib.Data.TypeAdaptationException.ProviderIdentity">
+            <summary>Gets the sanitized provider identity.</summary>
+        </member>
+        <member name="P:NekoLib.Data.TypeAdaptationException.StrategyId">
+            <summary>Gets the selected strategy identifier, if any.</summary>
+        </member>
+        <member name="P:NekoLib.Data.TypeAdaptationException.Loss">
+            <summary>Gets the selected strategy's loss classification, if any.</summary>
+        </member>
+        <member name="P:NekoLib.Data.TypeAdaptationException.ReasonCode">
+            <summary>Gets the structured failure reason.</summary>
+        </member>
+        <member name="P:NekoLib.Data.TypeAdaptationException.Attempts">
+            <summary>Gets the bounded, value-free sequence of attempted strategies.</summary>
+        </member>
+    </members>
+</doc>

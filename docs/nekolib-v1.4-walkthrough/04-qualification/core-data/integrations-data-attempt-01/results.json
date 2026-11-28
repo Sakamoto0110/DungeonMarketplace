@@ -1,0 +1,156 @@
+{
+  "RunId": "integrations-data-attempt-01",
+  "GeneratedUtc": "2026-11-25T00:47:29.2954328+00:00",
+  "SqlDatabase": "DungeonMarketplace_CoreData_607f4377d33a",
+  "LoginName": "dmp_core_607f4377d33a",
+  "RunComplete": true,
+  "ExpectedCases": 4,
+  "Passed": true,
+  "Cases": [
+    {
+      "Id": "I-V2-UPGRADE",
+      "Name": "Populated real ACE v1 upgrade, failure retention, SQL additive transaction",
+      "Passed": true,
+      "ElapsedMs": 3453,
+      "Dependencies": {
+        "Access": "Real ACE 16 x64",
+        "Sql": "Real dedicated SQL Server",
+        "Board": "Substitute when exercised; no serial",
+        "Catalog": "Substitute source / real SQL master when exercised",
+        "Clock": "Accelerated substitute for cycle/lease time"
+      },
+      "Evidence": {
+        "Local": [
+          {
+            "Cut": "BeforeReplace",
+            "FailureRetained": true,
+            "LedgerEntries": 2,
+            "ActiveHolds": 1,
+            "OriginalEvents": 29,
+            "BackupRetained": true
+          },
+          {
+            "Cut": "Replaced",
+            "FailureRetained": true,
+            "LedgerEntries": 2,
+            "ActiveHolds": 1,
+            "OriginalEvents": 29,
+            "BackupRetained": true
+          },
+          {
+            "Cut": "Success",
+            "FailureRetained": false,
+            "LedgerEntries": 2,
+            "ActiveHolds": 1,
+            "OriginalEvents": 29,
+            "BackupRetained": true
+          }
+        ],
+        "HistoricalSourceSha256": "45b59ec4e7e69228d74de35c491e34debba5d5b6325c09ebe87afdfdf5879548",
+        "HistoricalSourceUnchanged": true,
+        "SqlRollback": true,
+        "SqlUpgrade": true,
+        "Fixture": "Copy of accepted real v1 Unknown fixture; delivery metadata explicitly staged pending before baseline; no source mutation"
+      }
+    },
+    {
+      "Id": "I-CATALOG-ROWS",
+      "Name": "Real SQL/local locale variants, source attributes and local authority",
+      "Passed": true,
+      "ElapsedMs": 1852,
+      "Dependencies": {
+        "Access": "Real ACE 16 x64",
+        "Sql": "Real dedicated SQL Server",
+        "Board": "Substitute when exercised; no serial",
+        "Catalog": "Substitute source / real SQL master when exercised",
+        "Clock": "Accelerated substitute for cycle/lease time"
+      },
+      "Evidence": {
+        "ProductId": "219d7792-2baf-4b9f-b2ce-22c66b548c67",
+        "LocaleVariants": 2,
+        "ImportedHitPoints": 7,
+        "ApprovalPreserved": true,
+        "PricePreserved": 10,
+        "StockPreserved": 3,
+        "WalletPreserved": true,
+        "Source": "Substitute fields; real ACE\u002BSQL, no HTTP or media claim"
+      }
+    },
+    {
+      "Id": "B02-WELCOME",
+      "Name": "Durable signup and one welcome effect on v2",
+      "Passed": true,
+      "ElapsedMs": 2526,
+      "Dependencies": {
+        "Access": "Real ACE 16 x64",
+        "Sql": "Real dedicated SQL Server",
+        "Board": "Substitute when exercised; no serial",
+        "Catalog": "Substitute source / real SQL master when exercised",
+        "Clock": "Accelerated substitute for cycle/lease time"
+      },
+      "Evidence": {
+        "FirstUser": "8014940f-48af-4b43-89b0-4abc95bfeeee",
+        "SecondUser": "65f707af-394d-4ed2-8b10-a15b0033e6ea",
+        "PostedPerUser": 1000,
+        "WelcomeEffects": 2,
+        "SqlReceipts": 7,
+        "DistinctSaltAndVerifier": true,
+        "NoSecretInEvents": true,
+        "Counts": {
+          "Terminal": "DMP-c374842f34fbd3fad773ab42",
+          "Ledger": 2,
+          "Holds": 0,
+          "OnHand": 0,
+          "OutboxPending": 0,
+          "OutboxConflicts": 0,
+          "ActuationCommands": 0,
+          "ReadOnlyProbes": 0
+        }
+      }
+    },
+    {
+      "Id": "X17-PARTIAL",
+      "Name": "Original-price Unknown and D10 on v2",
+      "Passed": true,
+      "ElapsedMs": 3434,
+      "Dependencies": {
+        "Access": "Real ACE 16 x64",
+        "Sql": "Real dedicated SQL Server",
+        "Board": "Substitute when exercised; no serial",
+        "Catalog": "Substitute source / real SQL master when exercised",
+        "Clock": "Accelerated substitute for cycle/lease time"
+      },
+      "Evidence": {
+        "Purchase": "d2a80d06-21fa-4392-83b2-b68f26dd9c6c",
+        "UnknownAttempt": "4314a4dc-7d4b-4c04-885b-6a8beaf49ec0",
+        "Before": {
+          "UserId": "41bac78c-84c5-494d-9bbc-b57ab0d78e84",
+          "PostedCredits": 990,
+          "HeldCredits": 10,
+          "AvailableCredits": 980
+        },
+        "After": {
+          "UserId": "41bac78c-84c5-494d-9bbc-b57ab0d78e84",
+          "PostedCredits": 980,
+          "HeldCredits": 0,
+          "AvailableCredits": 980
+        },
+        "OnHand": 1,
+        "Resolution": "fb43f9e8-3582-43c4-87fa-aeec956c1dce",
+        "ActuationCommands": 2,
+        "ReadOnlyProbes": 0,
+        "SqlLedgerRows": 3,
+        "Counts": {
+          "Terminal": "DMP-ae09d6a0bd22d57837c963ff",
+          "Ledger": 3,
+          "Holds": 0,
+          "OnHand": 1,
+          "OutboxPending": 0,
+          "OutboxConflicts": 0,
+          "ActuationCommands": 2,
+          "ReadOnlyProbes": 0
+        }
+      }
+    }
+  ]
+}

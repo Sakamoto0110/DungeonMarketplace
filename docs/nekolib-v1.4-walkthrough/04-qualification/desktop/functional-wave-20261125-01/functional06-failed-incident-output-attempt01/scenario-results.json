@@ -1,0 +1,44 @@
+{
+  "Passed": false,
+  "Scenario": "functional-report-failure",
+  "Pid": 5992,
+  "ElapsedMs": 354,
+  "SafeError": "CheckFailure",
+  "Assertion": "failed-incident-output-observed-safely",
+  "Steps": [
+    {
+      "Id": "login-neko-su-0",
+      "Passed": true,
+      "Utc": "2026-11-25T14:49:52.4880013+00:00",
+      "Evidence": {
+        "LastAuthenticationResult": 0,
+        "User": {
+          "UserId": "08534f75-1d37-417b-a446-2b1cf52eceed",
+          "Username": "neko-su",
+          "Role": 3
+        }
+      }
+    },
+    {
+      "Id": "failed-incident-output-observed-safely",
+      "Passed": false,
+      "Utc": "2026-11-25T14:49:52.6966223+00:00",
+      "Evidence": {
+        "Pid": 5992,
+        "OperationId": "f97782ae-e575-4afa-bcb6-c21e1579d15d",
+        "ElapsedMs": 150,
+        "BundlesFailed": 0,
+        "BundlesWritten": 1,
+        "Events": [
+          {
+            "Kind": "Written",
+            "Utc": "2026-11-25T14:49:52.6963612+00:00",
+            "Pid": 5992,
+            "DumpWritten": false
+          }
+        ],
+        "Scope": "Existing single configured CrashHandler; explicit nonterminating HandleCrash report with root occupied by a file. Actual fatal-worker incident is separately qualified."
+      }
+    }
+  ]
+}

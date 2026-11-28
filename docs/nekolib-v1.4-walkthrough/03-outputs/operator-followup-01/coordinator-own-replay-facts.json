@@ -1,0 +1,55 @@
+{
+  "utc": "2026-11-25T21:06:08.496975+00:00",
+  "exportedLocalTables": 12,
+  "events": 271,
+  "receipts": 271,
+  "distinctReceiptIds": 271,
+  "receiptFieldMismatches": [],
+  "slotRows": 29,
+  "selectedSlots": {
+    "S1": 9,
+    "S4": 0,
+    "A1": 1,
+    "A2": 1
+  },
+  "ledger": 0,
+  "purchases": 0,
+  "units": 0,
+  "holds": 0,
+  "attempts": 0,
+  "movements": 5,
+  "wire": [
+    {
+      "scope": "native09",
+      "diagnosticTx": 4,
+      "diagnosticRx": 4,
+      "forbiddenTx": []
+    },
+    {
+      "scope": "cancel09",
+      "diagnosticTx": 1,
+      "diagnosticRx": 1,
+      "forbiddenTx": []
+    },
+    {
+      "scope": "refused09",
+      "diagnosticTx": 0,
+      "diagnosticRx": 0,
+      "forbiddenTx": []
+    },
+    {
+      "scope": "reopen09",
+      "diagnosticTx": 0,
+      "diagnosticRx": 0,
+      "forbiddenTx": []
+    },
+    {
+      "scope": "batch05",
+      "diagnosticTx": 41,
+      "diagnosticRx": 41,
+      "forbiddenTx": []
+    }
+  ],
+  "totalReportedDiagnosticTx": 46,
+  "passed": true
+}

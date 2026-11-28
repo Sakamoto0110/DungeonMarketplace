@@ -1,0 +1,55 @@
+{
+  "Utc": "2026-11-25T00:30:56.2927963+00:00",
+  "Passed": true,
+  "Runtime": ".NET 9.0.22",
+  "Architecture": "X64",
+  "CoreSha256": "8143BF25F545E0A859D1AE9D41AD38BF43A58591BF229ED2D05E5068E4A63830",
+  "PersistenceSha256": "8D09D94B14B9B30B3D947703C6FFB226A9B8C58022F814BB753BD6B77574ED5E",
+  "Scope": "Real ACE; exact corrected sender; substitute receipt sink; synthetic outbox; no SQL/hardware/GUI",
+  "Cases": [
+    {
+      "Id": "J-FIX-129-ATOMIC",
+      "Passed": true,
+      "GroupEvents": 129,
+      "DiscoveryBudget": 128,
+      "PendingAfterFirstTick": 129,
+      "CancellationPreservedPending": true,
+      "WholeGroupRemoteCalls": 1,
+      "TailDeferredUntilNextRound": true,
+      "TailTicksAfterGroup": 1,
+      "OriginalIdentityUnchanged": true,
+      "Calls": [
+        {
+          "Transaction": "7f51d452-db16-4e4c-a863-23ced841664f",
+          "EventCount": 129,
+          "WholeGroupLeased": true,
+          "OutsideLocalTransaction": true
+        },
+        {
+          "Transaction": "0dd5ca25-d62a-4438-8a0d-58d1808c9726",
+          "EventCount": 1,
+          "WholeGroupLeased": true,
+          "OutsideLocalTransaction": true
+        }
+      ]
+    },
+    {
+      "Id": "J-FIX-129-LEASE",
+      "Passed": true,
+      "GroupEvents": 129,
+      "RemoteCalls": 0,
+      "ActiveLeasePreserved": true,
+      "WholeGroupUnchanged": true,
+      "FaultBoundary": "Direct qualification metadata lease update between inspection ticks"
+    },
+    {
+      "Id": "J-FIX-129-FRONTIER",
+      "Passed": true,
+      "GroupEvents": 129,
+      "RemoteCalls": 0,
+      "NoPartialClaim": true,
+      "RecheckedPreviouslyInspectedStream": true,
+      "FaultBoundary": "Synthetic direct State2-to-State3 predecessor mutation after discovery; normal product never unsends terminal ACK history"
+    }
+  ]
+}

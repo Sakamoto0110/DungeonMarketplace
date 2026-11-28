@@ -1,0 +1,78 @@
+{
+  "Utc": "2026-11-28T06:43:22.7977809+00:00",
+  "Runtime": [],
+  "Publication": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\work\\desktop-publish\\fresh-demo-delivery-20261128-15b",
+  "McpTools": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\work\\desktop-publish\\fresh-demo-tools-20261128-15",
+  "Fixtures": [
+    {
+      "Path": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\work\\fresh-demo\\functional-history-20261128-01",
+      "ExclusiveReadable": [
+        "marketplace.accdb",
+        "marketplace.accdb.writer.lock"
+      ],
+      "AccessSidecarAbsent": true,
+      "ProtectedFiles": [
+        {
+          "Path": "fresh-demo.dpapi",
+          "Bytes": 790,
+          "Sha256": "5D1AC15D444427818EB8ACFD9FFEC1A24A9C325E997D646DBC930948328D168B",
+          "MatchesOriginal15": true
+        },
+        {
+          "Path": "identity.dpapi",
+          "Bytes": 422,
+          "Sha256": "44C4DB896791C25493C6C72667B1D5DA14CF43EDE50C664098043A45C83A5C82",
+          "MatchesOriginal15": true
+        },
+        {
+          "Path": "synthetic-account.dpapi",
+          "Bytes": 278,
+          "Sha256": "7E21F960A5AF8B1BA50FACDDAEA126A8619B1E5FD6569D5660774445CE02D5BA",
+          "MatchesOriginal15": true
+        }
+      ],
+      "Setup": "Retained fixture only; no setup, initialization, grants or financial replay."
+    },
+    {
+      "Path": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\work\\fresh-demo\\functional-popup-accounts-20261128-01",
+      "ExclusiveReadable": [
+        "marketplace.accdb",
+        "marketplace.accdb.writer.lock"
+      ],
+      "AccessSidecarAbsent": true,
+      "ProtectedFiles": [
+        {
+          "Path": "fresh-demo.dpapi",
+          "Bytes": 790,
+          "Sha256": "6A0E9969B20DA5AF0005CC924FA59EB573D220AB4052DF378C989897FFE3A5B3",
+          "MatchesOriginal15": true
+        },
+        {
+          "Path": "identity.dpapi",
+          "Bytes": 422,
+          "Sha256": "7ED695C4BD68450B6FDEB28ED4AFDADDE0CA21EC8BACFF0654F3F54016E4B357",
+          "MatchesOriginal15": true
+        },
+        {
+          "Path": "synthetic-account.dpapi",
+          "Bytes": 278,
+          "Sha256": "3B7E415E4198568FB394CD6FCD0D6C6F8DEB015B5ED1C12799F7B3A6031132B0",
+          "MatchesOriginal15": true
+        }
+      ],
+      "Setup": "Retained fixture only; no setup, initialization, grants or financial replay."
+    }
+  ],
+  "TemporaryLeasesRemaining": 0,
+  "ClosedFixtureBaseline": {
+    "HistoryAccounts": 6,
+    "HistoryLedger": 7,
+    "HistoryLedgerSum": 966,
+    "HistoryEvents": 88,
+    "HistoryExactSqlReceipts": 88,
+    "AccountsFixture": "Not opened in15b;213accounts/4ledger3037/342receipts supplied by root."
+  },
+  "Ownership": "Owner releases all product/source/build/provider/app/client/server/emulator runtime now. Root controls transfer. Owner report/evidence/seal only.",
+  "JudgeVisualBoundary": "Use frozen MCP tools for functional state setup; Computer Use only visual capture, physical anchor2700,-200 maximized.",
+  "BridgeMode": "Off by default in normal demo. Explicit qualification flag/marked retained fixture/new nested lease required."
+}

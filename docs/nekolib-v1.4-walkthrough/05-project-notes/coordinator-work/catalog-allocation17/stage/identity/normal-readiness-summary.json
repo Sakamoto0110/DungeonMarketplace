@@ -1,0 +1,54 @@
+{
+  "Schema": "DungeonMarketplace.NormalReadinessSummary/1",
+  "State": "PASS; post-independent-verdict normal retained installation gate",
+  "ActualExecutable": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\work\\desktop-publish\\fresh-demo-delivery-20261128-17\\DungeonMarketplace.Desktop.exe",
+  "ApplicationStarts": 1,
+  "ApplicationReopens": 0,
+  "Initialize": false,
+  "Mcp": false,
+  "DevelopmentTools": false,
+  "BusinessFinancialStockCommands": 0,
+  "PreparedOffers": {
+    "S1": 10,
+    "S2": 100,
+    "A1": 25
+  },
+  "EventReceipts": {
+    "Before": [
+      119,
+      119
+    ],
+    "AfterPrepare": [
+      123,
+      119
+    ],
+    "AfterScheduledSync": [
+      125,
+      125
+    ]
+  },
+  "NewFeatureEvents": 4,
+  "NormalRecoveryEvents": 2,
+  "Pending": 0,
+  "LocalConflicts": 0,
+  "Accounts": 4,
+  "LedgerRows": 6,
+  "Purchases": 2,
+  "Units": 4,
+  "StockMovements": 9,
+  "Exemplars": 1,
+  "OriginalSelectedBusinessRowsUnchanged": true,
+  "ProtectedConfigIdentityMetadataUnchanged": true,
+  "JournalStateChanges": "Exact owned-anchor/DirtyUtc transition; PCB-A temporaryAttempt cleared by Readiness(null); no other field change/regression",
+  "OriginalPairedBackupFilesUnchanged": 6,
+  "NewProtectedFeatureBackupFilesMatchBefore": 3,
+  "Assertions": {
+    "Prepare": 102,
+    "Smoke": 204,
+    "Journal": 27
+  },
+  "NativeGallery": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\qualification\\desktop\\catalog-allocation-20261128-01\\normal-smoke17\\native\\normal17-idle-original.jpg",
+  "PrivateNormalExports": "Kept private; not included in public report or copied here",
+  "RuntimeReleased": true,
+  "Report": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\qualification\\desktop\\catalog-allocation-20261128-01\\normal-smoke17\\REPORT.md"
+}

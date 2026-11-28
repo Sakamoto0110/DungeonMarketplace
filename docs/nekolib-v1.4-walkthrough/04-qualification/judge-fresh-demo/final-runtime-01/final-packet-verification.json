@@ -1,0 +1,593 @@
+{
+  "Utc": "2026-11-25T16:57:36.1640527+00:00",
+  "Checks": [
+    {
+      "Manifest": "publication-manifest.json",
+      "ManifestSha256": "CF8E71FFF1B05A6ADCDCD10DB7BB0AB3CD5E963FC515FF47CF1D5B19EBD1A4B9",
+      "Root": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\work\\desktop-publish\\fresh-demo-delivery-20261125-02",
+      "Entries": 76,
+      "Mismatches": 0,
+      "Failures": []
+    },
+    {
+      "Manifest": "source-manifest.json",
+      "ManifestSha256": "467D8A6D0D591E1D3371C1CC923A06DD4F47D7ED94EC48F6B2B0621A636D762F",
+      "Root": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace",
+      "Entries": 143,
+      "Mismatches": 0,
+      "Failures": []
+    },
+    {
+      "Manifest": "source-manifest.json",
+      "ManifestSha256": "467D8A6D0D591E1D3371C1CC923A06DD4F47D7ED94EC48F6B2B0621A636D762F",
+      "Root": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\qualification\\desktop\\fresh-demo-final-20261125-02\\reviewed-source",
+      "Entries": 143,
+      "Mismatches": 0,
+      "Failures": []
+    },
+    {
+      "Manifest": "evidence-manifest.json",
+      "ManifestSha256": "4E72356D2B15F788DE07F55DB2D5F0DF536F3952CD510676C819E7CAD26DFB8E",
+      "Root": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace",
+      "Entries": 1731,
+      "Mismatches": 0,
+      "Failures": []
+    }
+  ],
+  "BackendBinaryBindings": [
+    {
+      "Name": "DungeonMarketplace.Core.dll",
+      "Actual": "1E71510F936992015CC0C712730B8D2B78F3EE31A220C69E7F08F9D503F03A31",
+      "RecordedFinalMatch": true,
+      "StatusNativeMatch": true,
+      "Delivery01Match": true
+    },
+    {
+      "Name": "DungeonMarketplace.Persistence.dll",
+      "Actual": "79CA809144500DCE8AE2A54BE358B0CFF73F45FE9A5CBE2898881C7A9323E420",
+      "RecordedFinalMatch": true,
+      "StatusNativeMatch": true,
+      "Delivery01Match": true
+    },
+    {
+      "Name": "DungeonMarketplace.Integrations.dll",
+      "Actual": "81D8A3B02F60DF133E383D1D4BD30E7164FE7A480ACD74F95F250DC9952AD0F6",
+      "RecordedFinalMatch": true,
+      "StatusNativeMatch": true,
+      "Delivery01Match": true
+    },
+    {
+      "Name": "DungeonMarketplace.Desktop.dll",
+      "Actual": "03C311B2B63EF182D98CF759E00CE2C89B23AEE81D2D49686327C97CBCC01E75",
+      "RecordedFinalMatch": true,
+      "StatusNativeMatch": false,
+      "Delivery01Match": false
+    }
+  ],
+  "FocusedBackendBindings": [
+    {
+      "Name": "DungeonMarketplace.Core.dll",
+      "Match": true
+    },
+    {
+      "Name": "DungeonMarketplace.Persistence.dll",
+      "Match": true
+    },
+    {
+      "Name": "DungeonMarketplace.Integrations.dll",
+      "Match": true
+    }
+  ],
+  "R9": {
+    "Path": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\qualification\\core-data\\final-current-five-20261125-01\\results.json",
+    "Sha256": "E91AD1E93A968F8E544F57727164FABC2EFDDF48FBBC9824504451AADBEC45EC",
+    "RunComplete": true,
+    "Expected": 9,
+    "Passed": true,
+    "Cases": [
+      {
+        "Id": "X17-PARTIAL",
+        "Name": "Real-store partial Spring and original-hold D10",
+        "Passed": true,
+        "Dependencies": {
+          "Access": "Real ACE 16 x64",
+          "Sql": "Real dedicated SQL Server",
+          "Board": "Substitute when exercised; no serial",
+          "Catalog": "Substitute source / real SQL master when exercised",
+          "Clock": "Accelerated substitute for cycle/lease time where used; real deadlines"
+        }
+      },
+      {
+        "Id": "B05-CONCURRENT",
+        "Name": "Wallet/slot races, quote revalidation, replay and overflow rejection",
+        "Passed": true,
+        "Dependencies": {
+          "Access": "Real ACE 16 x64",
+          "Sql": "Real dedicated SQL Server",
+          "Board": "Substitute when exercised; no serial",
+          "Catalog": "Substitute source / real SQL master when exercised",
+          "Clock": "Accelerated substitute for cycle/lease time where used; real deadlines"
+        }
+      },
+      {
+        "Id": "D10-ROLES",
+        "Name": "All resolver roles/outcomes, evidence/reason/enum and Locker negatives",
+        "Passed": true,
+        "Dependencies": {
+          "Access": "Real ACE 16 x64",
+          "Sql": "Real dedicated SQL Server",
+          "Board": "Substitute when exercised; no serial",
+          "Catalog": "Substitute source / real SQL master when exercised",
+          "Clock": "Accelerated substitute for cycle/lease time where used; real deadlines"
+        }
+      },
+      {
+        "Id": "O03-LIFETIME",
+        "Name": "UI detachment, startup recovery guard, bounded shutdown and late result",
+        "Passed": true,
+        "Dependencies": {
+          "Access": "Real ACE 16 x64",
+          "Sql": "Real dedicated SQL Server",
+          "Board": "Substitute when exercised; no serial",
+          "Catalog": "Substitute source / real SQL master when exercised",
+          "Clock": "Accelerated substitute for cycle/lease time where used; real deadlines"
+        }
+      },
+      {
+        "Id": "S01-INDICATOR",
+        "Name": "Separate status authority, expiry, queueing and observer-independent automatic path",
+        "Passed": true,
+        "Dependencies": {
+          "Access": "Real ACE 16 x64",
+          "Sql": "Real dedicated SQL Server",
+          "Board": "Substitute when exercised; no serial",
+          "Catalog": "Substitute source / real SQL master when exercised",
+          "Clock": "Accelerated substitute for cycle/lease time where used; real deadlines"
+        }
+      },
+      {
+        "Id": "I-SERIAL-PEERS",
+        "Name": "Real paired COM with explicit substitute peers and persisted quarantine",
+        "Passed": true,
+        "Dependencies": {
+          "Access": "Not exercised; fixture infrastructure only",
+          "Sql": "Provisioned only; not an adapter assertion",
+          "Board": "Real paired COM / explicit substitute peer",
+          "Catalog": "Substitute source / real SQL master when exercised",
+          "Clock": "Actual monotonic ACK pacing and wall clock"
+        }
+      },
+      {
+        "Id": "I-SERIAL-PARTIAL",
+        "Name": "Real COM peer partial Spring through durable holds/recovery/D10",
+        "Passed": true,
+        "Dependencies": {
+          "Access": "Real ACE 16 x64",
+          "Sql": "Real dedicated SQL Server",
+          "Board": "Real paired COM / explicit substitute peer",
+          "Catalog": "Substitute source / real SQL master when exercised",
+          "Clock": "Actual monotonic ACK pacing and wall clock"
+        }
+      },
+      {
+        "Id": "I-SERIAL-ACK-GAP",
+        "Name": "Real COM ACK followed by local commit failure preserves marker/evidence",
+        "Passed": true,
+        "Dependencies": {
+          "Access": "Real ACE 16 x64",
+          "Sql": "Real dedicated SQL Server",
+          "Board": "Real paired COM / explicit substitute peer",
+          "Catalog": "Substitute source / real SQL master when exercised",
+          "Clock": "Actual monotonic ACK pacing and wall clock"
+        }
+      },
+      {
+        "Id": "I-SERIAL-STATE",
+        "Name": "Read-only PCB-B state validates correlation and cannot rearm quarantine",
+        "Passed": true,
+        "Dependencies": {
+          "Access": "Real ACE 16 x64",
+          "Sql": "Real dedicated SQL Server",
+          "Board": "Real paired COM / explicit substitute peer",
+          "Catalog": "Substitute source / real SQL master when exercised",
+          "Clock": "Actual monotonic ACK pacing and wall clock"
+        }
+      }
+    ]
+  },
+  "R32": {
+    "Path": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\qualification\\core-data\\fresh-demo-functional-20261125-01\\results.json",
+    "Sha256": "46E734FE39C5C438052AF4784F2EF874EA73A73CEAE4400831B3F9E40103FBF0",
+    "RunComplete": true,
+    "Expected": 32,
+    "Passed": true,
+    "Cases": [
+      {
+        "Id": "B02-WELCOME",
+        "Name": "Durable signup and one welcome effect",
+        "Passed": true,
+        "Dependencies": {
+          "Access": "Real ACE 16 x64",
+          "Sql": "Real dedicated SQL Server",
+          "Board": "Substitute when exercised; no serial",
+          "Catalog": "Substitute source / real SQL master when exercised",
+          "Clock": "Accelerated substitute for cycle/lease time where used; real deadlines"
+        }
+      },
+      {
+        "Id": "X17-PARTIAL",
+        "Name": "Real-store partial Spring and original-hold D10",
+        "Passed": true,
+        "Dependencies": {
+          "Access": "Real ACE 16 x64",
+          "Sql": "Real dedicated SQL Server",
+          "Board": "Substitute when exercised; no serial",
+          "Catalog": "Substitute source / real SQL master when exercised",
+          "Clock": "Accelerated substitute for cycle/lease time where used; real deadlines"
+        }
+      },
+      {
+        "Id": "I02-STAFF",
+        "Name": "Staff provisioning preservation and persisted role authorization",
+        "Passed": true,
+        "Dependencies": {
+          "Access": "Real ACE 16 x64",
+          "Sql": "Real dedicated SQL Server",
+          "Board": "Substitute when exercised; no serial",
+          "Catalog": "Substitute source / real SQL master when exercised",
+          "Clock": "Accelerated substitute for cycle/lease time where used; real deadlines"
+        }
+      },
+      {
+        "Id": "T03-CLAIMS",
+        "Name": "Real provider uniqueness and second-process writer lease",
+        "Passed": true,
+        "Dependencies": {
+          "Access": "Real ACE 16 x64",
+          "Sql": "Real dedicated SQL Server",
+          "Board": "Substitute when exercised; no serial",
+          "Catalog": "Substitute source / real SQL master when exercised",
+          "Clock": "Accelerated substitute for cycle/lease time where used; real deadlines"
+        }
+      },
+      {
+        "Id": "B04-INVENTORY",
+        "Name": "Import/approval zero stock, roles, capacity, placement and frozen service reads",
+        "Passed": true,
+        "Dependencies": {
+          "Access": "Real ACE 16 x64",
+          "Sql": "Real dedicated SQL Server",
+          "Board": "Substitute when exercised; no serial",
+          "Catalog": "Substitute source / real SQL master when exercised",
+          "Clock": "Accelerated substitute for cycle/lease time where used; real deadlines"
+        }
+      },
+      {
+        "Id": "B05-CONCURRENT",
+        "Name": "Wallet/slot races, quote revalidation, replay and overflow rejection",
+        "Passed": true,
+        "Dependencies": {
+          "Access": "Real ACE 16 x64",
+          "Sql": "Real dedicated SQL Server",
+          "Board": "Substitute when exercised; no serial",
+          "Catalog": "Substitute source / real SQL master when exercised",
+          "Clock": "Accelerated substitute for cycle/lease time where used; real deadlines"
+        }
+      },
+      {
+        "Id": "W01-NUMERIC",
+        "Name": "Exact Int64 price, quote overflow and pre-dispatch rejection",
+        "Passed": true,
+        "Dependencies": {
+          "Access": "Real ACE 16 x64",
+          "Sql": "Real dedicated SQL Server",
+          "Board": "Substitute when exercised; no serial",
+          "Catalog": "Substitute source / real SQL master when exercised",
+          "Clock": "Accelerated substitute for cycle/lease time where used; real deadlines"
+        }
+      },
+      {
+        "Id": "W05-REFUND",
+        "Name": "Own history and bounded admin-only linked refunds",
+        "Passed": true,
+        "Dependencies": {
+          "Access": "Real ACE 16 x64",
+          "Sql": "Real dedicated SQL Server",
+          "Board": "Substitute when exercised; no serial",
+          "Catalog": "Substitute source / real SQL master when exercised",
+          "Clock": "Accelerated substitute for cycle/lease time where used; real deadlines"
+        }
+      },
+      {
+        "Id": "D10-ROLES",
+        "Name": "All resolver roles/outcomes, evidence/reason/enum and Locker negatives",
+        "Passed": true,
+        "Dependencies": {
+          "Access": "Real ACE 16 x64",
+          "Sql": "Real dedicated SQL Server",
+          "Board": "Substitute when exercised; no serial",
+          "Catalog": "Substitute source / real SQL master when exercised",
+          "Clock": "Accelerated substitute for cycle/lease time where used; real deadlines"
+        }
+      },
+      {
+        "Id": "X08-LOCAL-FAILURES",
+        "Name": "Real local rollback at admission/dispatch/settlement and recovery",
+        "Passed": true,
+        "Dependencies": {
+          "Access": "Real ACE 16 x64",
+          "Sql": "Real dedicated SQL Server",
+          "Board": "Substitute when exercised; no serial",
+          "Catalog": "Substitute source / real SQL master when exercised",
+          "Clock": "Accelerated substitute for cycle/lease time where used; real deadlines"
+        }
+      },
+      {
+        "Id": "O03-LIFETIME",
+        "Name": "UI detachment, startup recovery guard, bounded shutdown and late result",
+        "Passed": true,
+        "Dependencies": {
+          "Access": "Real ACE 16 x64",
+          "Sql": "Real dedicated SQL Server",
+          "Board": "Substitute when exercised; no serial",
+          "Catalog": "Substitute source / real SQL master when exercised",
+          "Clock": "Accelerated substitute for cycle/lease time where used; real deadlines"
+        }
+      },
+      {
+        "Id": "SY01",
+        "Name": "Both real stores available and exact row/hash/version convergence",
+        "Passed": true,
+        "Dependencies": {
+          "Access": "Real ACE 16 x64",
+          "Sql": "Real dedicated SQL Server",
+          "Board": "Substitute when exercised; no serial",
+          "Catalog": "Substitute source / real SQL master when exercised",
+          "Clock": "Accelerated substitute for cycle/lease time where used; real deadlines"
+        }
+      },
+      {
+        "Id": "SY02",
+        "Name": "SQL client unavailable at boot; local cached sale and convergence",
+        "Passed": true,
+        "Dependencies": {
+          "Access": "Real ACE 16 x64",
+          "Sql": "Real dedicated SQL Server",
+          "Board": "Substitute when exercised; no serial",
+          "Catalog": "Substitute source / real SQL master when exercised",
+          "Clock": "Accelerated substitute for cycle/lease time where used; real deadlines"
+        }
+      },
+      {
+        "Id": "SY03",
+        "Name": "Remote failure midway through a complete multi-event transaction",
+        "Passed": true,
+        "Dependencies": {
+          "Access": "Real ACE 16 x64",
+          "Sql": "Real dedicated SQL Server",
+          "Board": "Substitute when exercised; no serial",
+          "Catalog": "Substitute source / real SQL master when exercised",
+          "Clock": "Accelerated substitute for cycle/lease time where used; real deadlines"
+        }
+      },
+      {
+        "Id": "SY04",
+        "Name": "Real financial SQL commit then lost acknowledgement",
+        "Passed": true,
+        "Dependencies": {
+          "Access": "Real ACE 16 x64",
+          "Sql": "Real dedicated SQL Server",
+          "Board": "Substitute when exercised; no serial",
+          "Catalog": "Substitute source / real SQL master when exercised",
+          "Clock": "Accelerated substitute for cycle/lease time where used; real deadlines"
+        }
+      },
+      {
+        "Id": "SY05",
+        "Name": "Durable lease survives sender loss and expires on reconstruction",
+        "Passed": true,
+        "Dependencies": {
+          "Access": "Real ACE 16 x64",
+          "Sql": "Real dedicated SQL Server",
+          "Board": "Substitute when exercised; no serial",
+          "Catalog": "Substitute source / real SQL master when exercised",
+          "Clock": "Accelerated substitute for cycle/lease time where used; real deadlines"
+        }
+      },
+      {
+        "Id": "SY06",
+        "Name": "Restart with pending physical work; sync never reissues commands",
+        "Passed": true,
+        "Dependencies": {
+          "Access": "Real ACE 16 x64",
+          "Sql": "Real dedicated SQL Server",
+          "Board": "Substitute when exercised; no serial",
+          "Catalog": "Substitute source / real SQL master when exercised",
+          "Clock": "Accelerated substitute for cycle/lease time where used; real deadlines"
+        }
+      },
+      {
+        "Id": "SY07",
+        "Name": "Matching duplicate and altered payload identity",
+        "Passed": true,
+        "Dependencies": {
+          "Access": "Real ACE 16 x64",
+          "Sql": "Real dedicated SQL Server",
+          "Board": "Substitute when exercised; no serial",
+          "Catalog": "Substitute source / real SQL master when exercised",
+          "Clock": "Accelerated substitute for cycle/lease time where used; real deadlines"
+        }
+      },
+      {
+        "Id": "SY08",
+        "Name": "Version conflict, dependent stream quarantine and audited original retry",
+        "Passed": true,
+        "Dependencies": {
+          "Access": "Real ACE 16 x64",
+          "Sql": "Real dedicated SQL Server",
+          "Board": "Substitute when exercised; no serial",
+          "Catalog": "Substitute source / real SQL master when exercised",
+          "Clock": "Accelerated substitute for cycle/lease time where used; real deadlines"
+        }
+      },
+      {
+        "Id": "SY09",
+        "Name": "Local acknowledgement failure after real SQL commit, no local bypass",
+        "Passed": true,
+        "Dependencies": {
+          "Access": "Real ACE 16 x64",
+          "Sql": "Real dedicated SQL Server",
+          "Board": "Substitute when exercised; no serial",
+          "Catalog": "Substitute source / real SQL master when exercised",
+          "Clock": "Accelerated substitute for cycle/lease time where used; real deadlines"
+        }
+      },
+      {
+        "Id": "SY10",
+        "Name": "New events past watermark, bounded ticks and nonoverlapping sender",
+        "Passed": true,
+        "Dependencies": {
+          "Access": "Real ACE 16 x64",
+          "Sql": "Real dedicated SQL Server",
+          "Board": "Substitute when exercised; no serial",
+          "Catalog": "Substitute source / real SQL master when exercised",
+          "Clock": "Accelerated substitute for cycle/lease time where used; real deadlines"
+        }
+      },
+      {
+        "Id": "SYNC-SCHEMA",
+        "Name": "Unsupported/malformed envelopes and defensive caller mutation",
+        "Passed": true,
+        "Dependencies": {
+          "Access": "Real ACE 16 x64",
+          "Sql": "Real dedicated SQL Server",
+          "Board": "Substitute when exercised; no serial",
+          "Catalog": "Substitute source / real SQL master when exercised",
+          "Clock": "Accelerated substitute for cycle/lease time where used; real deadlines"
+        }
+      },
+      {
+        "Id": "SYNC-BACKLOG",
+        "Name": "Fair ACE scan beyond 4096 blocked streams, bounded gate and round wrap",
+        "Passed": true,
+        "Dependencies": {
+          "Access": "Real ACE 16 x64",
+          "Sql": "Real SQL for seed only; backlog remote receipt sink is a substitute",
+          "Board": "Substitute when exercised; no serial",
+          "Catalog": "Substitute source / real SQL master when exercised",
+          "Clock": "Accelerated substitute for cycle/lease time where used; real deadlines"
+        }
+      },
+      {
+        "Id": "CAT-CACHE",
+        "Name": "Separately versioned SQL catalog cache preserves local authority",
+        "Passed": true,
+        "Dependencies": {
+          "Access": "Real ACE 16 x64",
+          "Sql": "Real dedicated SQL Server",
+          "Board": "Substitute when exercised; no serial",
+          "Catalog": "Substitute source / real SQL master when exercised",
+          "Clock": "Accelerated substitute for cycle/lease time where used; real deadlines"
+        }
+      },
+      {
+        "Id": "SQL-PERMISSIONS",
+        "Name": "Dedicated runtime permissions and immutable projection defenses",
+        "Passed": true,
+        "Dependencies": {
+          "Access": "Real ACE 16 x64",
+          "Sql": "Real dedicated SQL Server",
+          "Board": "Substitute when exercised; no serial",
+          "Catalog": "Substitute source / real SQL master when exercised",
+          "Clock": "Accelerated substitute for cycle/lease time where used; real deadlines"
+        }
+      },
+      {
+        "Id": "I-CATALOG-ROWS",
+        "Name": "Real SQL/local locale variants, source attributes and local authority",
+        "Passed": true,
+        "Dependencies": {
+          "Access": "Real ACE 16 x64",
+          "Sql": "Real dedicated SQL Server",
+          "Board": "Substitute when exercised; no serial",
+          "Catalog": "Substitute source / real SQL master when exercised",
+          "Clock": "Accelerated substitute for cycle/lease time where used; real deadlines"
+        }
+      },
+      {
+        "Id": "I-HTTP-FIXTURES",
+        "Name": "NekoLib.Http faults, verified media repair and real-store cache preservation",
+        "Passed": true,
+        "Dependencies": {
+          "Access": "Real ACE 16 x64",
+          "Sql": "Real dedicated SQL Server",
+          "Board": "Substitute when exercised; no serial",
+          "Catalog": "NekoLib.Http injected handlers and synthetic image / real SQL master",
+          "Clock": "Substitute UTC provider cooldown; real HTTP/media deadlines"
+        }
+      },
+      {
+        "Id": "I-HTTP-LIVE",
+        "Name": "Actual D&D category/member, spell and goblin through real SQL/ACE",
+        "Passed": true,
+        "Dependencies": {
+          "Access": "Real ACE 16 x64",
+          "Sql": "Real dedicated SQL Server",
+          "Board": "Substitute when exercised; no serial",
+          "Catalog": "Actual anonymous D&D HTTP and verified media where available / real SQL master",
+          "Clock": "Accelerated substitute for cycle/lease time where used; real deadlines"
+        }
+      },
+      {
+        "Id": "I-SERIAL-PEERS",
+        "Name": "Real paired COM with explicit substitute peers and persisted quarantine",
+        "Passed": true,
+        "Dependencies": {
+          "Access": "Not exercised; fixture infrastructure only",
+          "Sql": "Provisioned only; not an adapter assertion",
+          "Board": "Real paired COM / explicit substitute peer",
+          "Catalog": "Substitute source / real SQL master when exercised",
+          "Clock": "Actual monotonic ACK pacing and wall clock"
+        }
+      },
+      {
+        "Id": "I-SERIAL-PARTIAL",
+        "Name": "Real COM peer partial Spring through durable holds/recovery/D10",
+        "Passed": true,
+        "Dependencies": {
+          "Access": "Real ACE 16 x64",
+          "Sql": "Real dedicated SQL Server",
+          "Board": "Real paired COM / explicit substitute peer",
+          "Catalog": "Substitute source / real SQL master when exercised",
+          "Clock": "Actual monotonic ACK pacing and wall clock"
+        }
+      },
+      {
+        "Id": "I-SERIAL-ACK-GAP",
+        "Name": "Real COM ACK followed by local commit failure preserves marker/evidence",
+        "Passed": true,
+        "Dependencies": {
+          "Access": "Real ACE 16 x64",
+          "Sql": "Real dedicated SQL Server",
+          "Board": "Real paired COM / explicit substitute peer",
+          "Catalog": "Substitute source / real SQL master when exercised",
+          "Clock": "Actual monotonic ACK pacing and wall clock"
+        }
+      },
+      {
+        "Id": "I-CORE-DEADLINE",
+        "Name": "Core timeout cancels adapter before deferred transport handoff",
+        "Passed": true,
+        "Dependencies": {
+          "Access": "Real ACE 16 x64",
+          "Sql": "Real dedicated SQL Server",
+          "Board": "Substitute when exercised; no serial",
+          "Catalog": "Substitute source / real SQL master when exercised",
+          "Clock": "Accelerated substitute for cycle/lease time where used; real deadlines"
+        }
+      }
+    ],
+    "ExcludedMaintenancePresent": 0
+  },
+  "Scope": "Independent hashes and metadata review only; recorded case PASS values are not own executions. Changed-input applicability assessed separately; no previous-installation maintenance executed."
+}

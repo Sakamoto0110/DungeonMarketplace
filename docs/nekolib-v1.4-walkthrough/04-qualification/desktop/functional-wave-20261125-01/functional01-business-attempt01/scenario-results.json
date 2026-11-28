@@ -1,0 +1,236 @@
+{
+  "Passed": false,
+  "Scenario": "functional-business",
+  "Pid": 5756,
+  "ElapsedMs": 915,
+  "SafeError": "CheckFailure",
+  "Assertion": "spring-three-real-units",
+  "Steps": [
+    {
+      "Id": "typed-startup-readiness",
+      "Passed": true,
+      "Utc": "2026-11-25T13:32:49.2042204+00:00",
+      "Evidence": {
+        "BoardReadiness": [
+          {
+            "BoardId": "PCB-A",
+            "Online": true,
+            "Ready": true,
+            "Protocol": "ASCII/1.1",
+            "AddressCount": 16,
+            "SafeError": null
+          },
+          {
+            "BoardId": "PCB-B",
+            "Online": true,
+            "Ready": true,
+            "Protocol": "PCB-B/1",
+            "AddressCount": 25,
+            "SafeError": null
+          }
+        ],
+        "Counters": [
+          {
+            "BoardId": "PCB-A",
+            "ActuationCommands": 0,
+            "ReadOnlyProbes": 1,
+            "ActuationTxBytes": 0,
+            "ProbeTxBytes": 7,
+            "ResynchronizationTxBytes": 0,
+            "RxBytes": 56,
+            "Quarantined": false
+          },
+          {
+            "BoardId": "PCB-B",
+            "ActuationCommands": 0,
+            "ReadOnlyProbes": 1,
+            "ActuationTxBytes": 0,
+            "ProbeTxBytes": 7,
+            "ResynchronizationTxBytes": 0,
+            "RxBytes": 15,
+            "Quarantined": false
+          }
+        ],
+        "SerialObservations": [
+          {
+            "Traffic": {
+              "Utc": "2026-11-25T13:32:48.5723852+00:00",
+              "MonotonicTimestamp": 676044736014,
+              "BoardId": "PCB-A",
+              "Port": "COM6",
+              "Direction": "TX",
+              "Purpose": "Probe",
+              "AttemptId": null,
+              "Hex": "5359532049443B"
+            },
+            "OnDispatcher": false,
+            "ThreadId": 4
+          },
+          {
+            "Traffic": {
+              "Utc": "2026-11-25T13:32:48.6076861+00:00",
+              "MonotonicTimestamp": 676045089000,
+              "BoardId": "PCB-A",
+              "Port": "COM6",
+              "Direction": "RX",
+              "Purpose": "Probe",
+              "AttemptId": null,
+              "Hex": "4F4B205043422D412041534349492F312E31204C49474854533D3136204C43443D3230783478352050414E454C3D333630783132303B0D0A"
+            },
+            "OnDispatcher": false,
+            "ThreadId": 4
+          },
+          {
+            "Traffic": {
+              "Utc": "2026-11-25T13:32:48.6222239+00:00",
+              "MonotonicTimestamp": 676045234379,
+              "BoardId": "PCB-B",
+              "Port": "COM3",
+              "Direction": "TX",
+              "Purpose": "Probe",
+              "AttemptId": null,
+              "Hex": "A55A020012908F"
+            },
+            "OnDispatcher": false,
+            "ThreadId": 13
+          },
+          {
+            "Traffic": {
+              "Utc": "2026-11-25T13:32:48.6518124+00:00",
+              "MonotonicTimestamp": 676045530263,
+              "BoardId": "PCB-B",
+              "Port": "COM3",
+              "Direction": "RX",
+              "Purpose": "Probe",
+              "AttemptId": null,
+              "Hex": "A55A0A00920105055043422D420AEF"
+            },
+            "OnDispatcher": false,
+            "ThreadId": 13
+          }
+        ],
+        "Scope": "Actual COM identity probes before business admission; app transport record includes dispatcher/thread evidence"
+      }
+    },
+    {
+      "Id": "registration-welcome",
+      "Passed": true,
+      "Utc": "2026-11-25T13:32:49.3553361+00:00",
+      "Evidence": {
+        "registered": true,
+        "LastAuthenticationResult": 0,
+        "Wallet": {
+          "UserId": "ffa0fae5-6d4c-4edc-a2ac-97ff18e46dcf",
+          "PostedCredits": 1000,
+          "HeldCredits": 0,
+          "AvailableCredits": 1000
+        },
+        "User": {
+          "UserId": "ffa0fae5-6d4c-4edc-a2ac-97ff18e46dcf",
+          "PersonalName": "Ana",
+          "Username": "functional-adventurer",
+          "Role": 0
+        }
+      }
+    },
+    {
+      "Id": "repeated-personal-name-password",
+      "Passed": true,
+      "Utc": "2026-11-25T13:32:49.4998198+00:00",
+      "Evidence": {
+        "repeatedName": true,
+        "LastAuthenticationResult": 0,
+        "Wallet": {
+          "UserId": "6945119e-e4bf-4aff-ac81-9090bcf07d23",
+          "PostedCredits": 1000,
+          "HeldCredits": 0,
+          "AvailableCredits": 1000
+        }
+      }
+    },
+    {
+      "Id": "unique-username",
+      "Passed": true,
+      "Utc": "2026-11-25T13:32:49.5740499+00:00",
+      "Evidence": {
+        "duplicateName": false,
+        "Result": 5
+      }
+    },
+    {
+      "Id": "unique-email",
+      "Passed": true,
+      "Utc": "2026-11-25T13:32:49.6525896+00:00",
+      "Evidence": {
+        "duplicateEmail": false,
+        "Result": 6
+      }
+    },
+    {
+      "Id": "login-functional-adventurer-5",
+      "Passed": true,
+      "Utc": "2026-11-25T13:32:49.7483722+00:00",
+      "Evidence": {
+        "LastAuthenticationResult": 0,
+        "User": {
+          "UserId": "ffa0fae5-6d4c-4edc-a2ac-97ff18e46dcf",
+          "Username": "functional-adventurer",
+          "Role": 0
+        }
+      }
+    },
+    {
+      "Id": "own-history-isolation",
+      "Passed": true,
+      "Utc": "2026-11-25T13:32:49.7714538+00:00",
+      "Evidence": {
+        "History": [],
+        "Wallet": {
+          "UserId": "ffa0fae5-6d4c-4edc-a2ac-97ff18e46dcf",
+          "PostedCredits": 1000,
+          "HeldCredits": 0,
+          "AvailableCredits": 1000
+        },
+        "FirstUser": "ffa0fae5-6d4c-4edc-a2ac-97ff18e46dcf"
+      }
+    },
+    {
+      "Id": "spring-three-real-units",
+      "Passed": false,
+      "Utc": "2026-11-25T13:32:50.1073513+00:00",
+      "Evidence": {
+        "Purchase": null,
+        "IntervalsAfterAckMs": [],
+        "Counters": [
+          {
+            "BoardId": "PCB-A",
+            "ActuationCommands": 0,
+            "ReadOnlyProbes": 1,
+            "ActuationTxBytes": 0,
+            "ProbeTxBytes": 7,
+            "ResynchronizationTxBytes": 0,
+            "RxBytes": 56,
+            "Quarantined": false
+          },
+          {
+            "BoardId": "PCB-B",
+            "ActuationCommands": 0,
+            "ReadOnlyProbes": 1,
+            "ActuationTxBytes": 0,
+            "ProbeTxBytes": 7,
+            "ResynchronizationTxBytes": 0,
+            "RxBytes": 15,
+            "Quarantined": false
+          }
+        ],
+        "Wallet": {
+          "UserId": "ffa0fae5-6d4c-4edc-a2ac-97ff18e46dcf",
+          "PostedCredits": 1000,
+          "HeldCredits": 0,
+          "AvailableCredits": 1000
+        },
+        "ProductionAction": "SpringPage.PurchaseCoreAsync"
+      }
+    }
+  ]
+}

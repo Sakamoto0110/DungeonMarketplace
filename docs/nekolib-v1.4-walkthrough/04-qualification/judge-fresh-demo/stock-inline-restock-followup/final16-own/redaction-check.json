@@ -1,0 +1,8 @@
+{
+  "Utc": "2026-11-28T09:45:28.0717962Z",
+  "Passed": true,
+  "FilesScanned": 161,
+  "ProtectedValuesChecked": 9,
+  "LeakFiles": [],
+  "Scope": "Own packet and four passive runtime evidence roots scanned for actual protected synthetic password/configuration/connection material and existing SQL environment password, decrypted only in memory. No values printed/written/copied. Fixed public demonstration staff password intentionally excluded."
+}

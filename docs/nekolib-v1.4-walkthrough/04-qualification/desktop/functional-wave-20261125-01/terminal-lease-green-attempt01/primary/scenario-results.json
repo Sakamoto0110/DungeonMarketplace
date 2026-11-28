@@ -1,0 +1,8 @@
+{
+  "Passed": true,
+  "Scenario": "functional-lease-wait",
+  "Pid": 32876,
+  "ElapsedMs": 1509,
+  "Steps": [],
+  "Mode": "In-process normal WPF actions with explicit synthetic confirmation; not native UI input"
+}

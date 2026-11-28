@@ -1,0 +1,15 @@
+{
+  "Id": "own-history-isolation",
+  "Passed": true,
+  "Utc": "2026-11-25T13:32:49.7714538+00:00",
+  "Evidence": {
+    "History": [],
+    "Wallet": {
+      "UserId": "ffa0fae5-6d4c-4edc-a2ac-97ff18e46dcf",
+      "PostedCredits": 1000,
+      "HeldCredits": 0,
+      "AvailableCredits": 1000
+    },
+    "FirstUser": "ffa0fae5-6d4c-4edc-a2ac-97ff18e46dcf"
+  }
+}

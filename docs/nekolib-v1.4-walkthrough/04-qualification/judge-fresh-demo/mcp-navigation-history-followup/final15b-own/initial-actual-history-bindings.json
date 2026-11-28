@@ -1,0 +1,107 @@
+{
+  "Limit": 50,
+  "Loaded": 11,
+  "HasMoreLoaded": false,
+  "BoundToActualList": true,
+  "Rows": [
+    {
+      "Id": "ae9c778e-af15-4003-b6a8-0f0fdfa47eec",
+      "Kind": "Adjustment",
+      "Title": "Ajuste • +25 créditos",
+      "Context": "28/11/2026 02:23:58 • Aventureiro do histórico (@history-customer)",
+      "Amounts": "Autor: @neko-adm",
+      "Detail": "Motivo: Correção sintética de histórico",
+      "Reference": "Referência: ae9c778e-af15-4003-b6a8-0f0fdfa47eec"
+    },
+    {
+      "Id": "b9fc02d5-93fe-48e2-994e-0b2ea2e2135f",
+      "Kind": "Refund",
+      "Title": "Estorno • +4 créditos",
+      "Context": "28/11/2026 02:23:58 • Aventureiro do histórico (@history-customer)",
+      "Amounts": "Poção • qualificação de histórico · S1 · unidade 1 · preço original 10 créditos\nAutor: @neko-adm",
+      "Detail": "Motivo: Estorno parcial de qualificação",
+      "Reference": "Referência: b9fc02d5-93fe-48e2-994e-0b2ea2e2135f • compra original: 1db9155f-c3e7-4aed-b8a1-61f3e9dde38d"
+    },
+    {
+      "Id": "3c1478cc-d0f7-4025-b42d-76b625662783",
+      "Kind": "Charge",
+      "Title": "Compra • -80 créditos",
+      "Context": "28/11/2026 02:23:50 • Aventureiro do histórico (@history-customer)",
+      "Amounts": "Grik • histórico · A1 · unidade 1 · preço original 80 créditos\nAutor: @history-customer",
+      "Detail": "Motivo: Established simulated fulfillment",
+      "Reference": "Referência: 3c1478cc-d0f7-4025-b42d-76b625662783"
+    },
+    {
+      "Id": "104014cd-4cef-43fb-a55a-f69c569a98a3",
+      "Kind": "Withdrawal",
+      "Title": "Resumo da retirada • Grik • histórico",
+      "Context": "28/11/2026 02:23:50 • Aventureiro do histórico (@history-customer)",
+      "Amounts": "Locker · A1 • 1 unidade(s) • Retirada confirmada\nDebitado: 80 • Reservado: 0 • Total autorizado: 80 créditos",
+      "Detail": "Unidade 1: Entregue • preço original 80 • débito 80 • reserva 0 créditos",
+      "Reference": "Referência: 104014cd-4cef-43fb-a55a-f69c569a98a3"
+    },
+    {
+      "Id": "6bddf200-5c0c-45e8-a97d-eb8d1d468a5b",
+      "Kind": "Withdrawal",
+      "Title": "Resumo da retirada • Poção • qualificação de histórico",
+      "Context": "28/11/2026 02:23:50 • Aventureiro do histórico (@history-customer)",
+      "Amounts": "Spring · S2 • 1 unidade(s) • Sem retirada confirmada\nDebitado: 0 • Reservado: 0 • Total autorizado: 10 créditos",
+      "Detail": "Unidade 1: Sem efeito, sem débito • preço original 10 • débito 0 • reserva 0 créditos",
+      "Reference": "Referência: 6bddf200-5c0c-45e8-a97d-eb8d1d468a5b"
+    },
+    {
+      "Id": "c50b2f9c-f18d-4f19-b24a-c8976cf10bb8",
+      "Kind": "Withdrawal",
+      "Title": "Resumo da retirada • Poção • qualificação de histórico",
+      "Context": "28/11/2026 02:23:50 • Aventureiro do histórico (@history-customer)",
+      "Amounts": "Spring · S3 • 2 unidade(s) • Precisa de atendimento\nDebitado: 0 • Reservado: 10 • Total autorizado: 20 créditos",
+      "Detail": "Unidade 1: Resultado incerto, reserva mantida • preço original 10 • débito 0 • reserva 10 créditos\nUnidade 2: Não acionada, reserva liberada • preço original 10 • débito 0 • reserva 0 créditos",
+      "Reference": "Referência: c50b2f9c-f18d-4f19-b24a-c8976cf10bb8"
+    },
+    {
+      "Id": "f56f7327-d1d7-40ea-a335-a02a9d58368c",
+      "Kind": "Charge",
+      "Title": "Compra • -10 créditos",
+      "Context": "28/11/2026 02:23:45 • Aventureiro do histórico (@history-customer)",
+      "Amounts": "Poção • qualificação de histórico · S1 · unidade 2 · preço original 10 créditos\nAutor: @history-customer",
+      "Detail": "Motivo: Established simulated fulfillment",
+      "Reference": "Referência: f56f7327-d1d7-40ea-a335-a02a9d58368c"
+    },
+    {
+      "Id": "1db9155f-c3e7-4aed-b8a1-61f3e9dde38d",
+      "Kind": "Charge",
+      "Title": "Compra • -10 créditos",
+      "Context": "28/11/2026 02:23:40 • Aventureiro do histórico (@history-customer)",
+      "Amounts": "Poção • qualificação de histórico · S1 · unidade 1 · preço original 10 créditos\nAutor: @history-customer",
+      "Detail": "Motivo: Established simulated fulfillment",
+      "Reference": "Referência: 1db9155f-c3e7-4aed-b8a1-61f3e9dde38d"
+    },
+    {
+      "Id": "a9958873-1055-4679-9ca8-56324d0ab863",
+      "Kind": "InitialCredit",
+      "Title": "Crédito inicial • +37 créditos",
+      "Context": "28/11/2026 02:23:40 • Aventureiro do histórico (@history-initial)",
+      "Amounts": "Autor: @neko-adm",
+      "Detail": "Motivo: Initial credits at authorized account registration",
+      "Reference": "Referência: a9958873-1055-4679-9ca8-56324d0ab863"
+    },
+    {
+      "Id": "aa1383eb-d6d1-4877-ae4a-0fc5dfa1b79c",
+      "Kind": "Welcome",
+      "Title": "Boas-vindas • +1000 créditos",
+      "Context": "28/11/2026 02:23:40 • Aventureiro do histórico (@history-customer)",
+      "Amounts": "Autor: @history-customer",
+      "Detail": "Motivo: Public registration welcome grant",
+      "Reference": "Referência: aa1383eb-d6d1-4877-ae4a-0fc5dfa1b79c"
+    },
+    {
+      "Id": "3e7ca9e8-6755-4f74-b609-ca233e2a73db",
+      "Kind": "Withdrawal",
+      "Title": "Resumo da retirada • Poção • qualificação de histórico",
+      "Context": "28/11/2026 02:23:40 • Aventureiro do histórico (@history-customer)",
+      "Amounts": "Spring · S1 • 2 unidade(s) • Retirada confirmada\nDebitado: 20 • Reservado: 0 • Total autorizado: 20 créditos",
+      "Detail": "Unidade 1: Entregue • preço original 10 • débito 10 • reserva 0 créditos\nUnidade 2: Entregue • preço original 10 • débito 10 • reserva 0 créditos",
+      "Reference": "Referência: 3e7ca9e8-6755-4f74-b609-ca233e2a73db"
+    }
+  ]
+}

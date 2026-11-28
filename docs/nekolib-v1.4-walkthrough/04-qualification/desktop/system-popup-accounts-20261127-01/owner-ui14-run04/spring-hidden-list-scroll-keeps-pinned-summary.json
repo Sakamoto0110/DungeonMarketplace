@@ -1,0 +1,258 @@
+{
+  "Id": "spring-hidden-list-scroll-keeps-pinned-summary",
+  "Passed": true,
+  "Utc": "2026-11-28T03:51:32.6832277+00:00",
+  "Evidence": {
+    "State": {
+      "Slot": {
+        "SlotId": "f1c0acf3-93b9-4700-8bb5-8eb3ab875f91",
+        "Kind": 0,
+        "BoardId": "PCB-A",
+        "Address": 11,
+        "Label": "S12",
+        "ProductId": "d434434b-fb0e-41d2-b268-10a6c4631b83",
+        "ExemplarId": null,
+        "Capacity": 5,
+        "OnHand": 3,
+        "Held": 0,
+        "Enabled": true,
+        "Busy": false,
+        "HasUnknown": false,
+        "Revision": 3
+      },
+      "Product": {
+        "ProductId": "d434434b-fb0e-41d2-b268-10a6c4631b83",
+        "Name": "Rope, silk (50 feet)",
+        "PriceCredits": 23
+      },
+      "Quantity": 2,
+      "QuantityDraft": "2",
+      "CanBuy": false,
+      "TotalCredits": 46,
+      "VisibleChannels": [
+        {
+          "SlotId": "028d281b-6026-49cc-ab50-dc861ad155d6",
+          "Label": "S1",
+          "Address": 0,
+          "OnHand": 3,
+          "Held": 0,
+          "Enabled": true,
+          "Busy": false,
+          "HasUnknown": false
+        },
+        {
+          "SlotId": "4639c1d3-24f1-414f-b911-aa05828cd2a6",
+          "Label": "S2",
+          "Address": 1,
+          "OnHand": 3,
+          "Held": 0,
+          "Enabled": true,
+          "Busy": false,
+          "HasUnknown": false
+        },
+        {
+          "SlotId": "f401e1e1-8bc0-4034-8146-0ae909ed4e9f",
+          "Label": "S3",
+          "Address": 2,
+          "OnHand": 3,
+          "Held": 0,
+          "Enabled": true,
+          "Busy": false,
+          "HasUnknown": false
+        },
+        {
+          "SlotId": "591d35e9-6ae4-4294-a6db-ea0fb9f8a051",
+          "Label": "S4",
+          "Address": 3,
+          "OnHand": 3,
+          "Held": 0,
+          "Enabled": true,
+          "Busy": false,
+          "HasUnknown": false
+        },
+        {
+          "SlotId": "3c4201fb-fbdb-40a0-ae2d-3a7f42ba9069",
+          "Label": "S5",
+          "Address": 4,
+          "OnHand": 3,
+          "Held": 0,
+          "Enabled": true,
+          "Busy": false,
+          "HasUnknown": false
+        },
+        {
+          "SlotId": "1bfcd3d6-bb68-40ca-8d93-6f14dbbc56db",
+          "Label": "S6",
+          "Address": 5,
+          "OnHand": 3,
+          "Held": 0,
+          "Enabled": true,
+          "Busy": false,
+          "HasUnknown": false
+        },
+        {
+          "SlotId": "b5888419-564b-44c1-aef5-9544c7807143",
+          "Label": "S7",
+          "Address": 6,
+          "OnHand": 3,
+          "Held": 0,
+          "Enabled": true,
+          "Busy": false,
+          "HasUnknown": false
+        },
+        {
+          "SlotId": "767a078f-8f27-4da2-be3a-aaa839b9881b",
+          "Label": "S8",
+          "Address": 7,
+          "OnHand": 3,
+          "Held": 0,
+          "Enabled": true,
+          "Busy": false,
+          "HasUnknown": false
+        },
+        {
+          "SlotId": "67376b03-5bf6-4a11-b93e-64ea643c47e3",
+          "Label": "S9",
+          "Address": 8,
+          "OnHand": 3,
+          "Held": 0,
+          "Enabled": true,
+          "Busy": false,
+          "HasUnknown": false
+        },
+        {
+          "SlotId": "115104bd-a41a-46b5-b70e-2a3e1c0f0bd9",
+          "Label": "S10",
+          "Address": 9,
+          "OnHand": 3,
+          "Held": 0,
+          "Enabled": true,
+          "Busy": false,
+          "HasUnknown": false
+        },
+        {
+          "SlotId": "10ee898d-e56f-4b1d-82d5-2676c34085f8",
+          "Label": "S11",
+          "Address": 10,
+          "OnHand": 3,
+          "Held": 0,
+          "Enabled": true,
+          "Busy": false,
+          "HasUnknown": false
+        },
+        {
+          "SlotId": "f1c0acf3-93b9-4700-8bb5-8eb3ab875f91",
+          "Label": "S12",
+          "Address": 11,
+          "OnHand": 3,
+          "Held": 0,
+          "Enabled": true,
+          "Busy": false,
+          "HasUnknown": false
+        },
+        {
+          "SlotId": "a7ac6d73-3816-400f-adef-d34c3da93498",
+          "Label": "S13",
+          "Address": 12,
+          "OnHand": 3,
+          "Held": 0,
+          "Enabled": true,
+          "Busy": false,
+          "HasUnknown": false
+        },
+        {
+          "SlotId": "1cc98581-0633-408f-8b34-49f2d158bb1d",
+          "Label": "S14",
+          "Address": 13,
+          "OnHand": 3,
+          "Held": 0,
+          "Enabled": true,
+          "Busy": false,
+          "HasUnknown": false
+        },
+        {
+          "SlotId": "57995bf3-85da-4870-83ba-a30a12f489dd",
+          "Label": "S15",
+          "Address": 14,
+          "OnHand": 3,
+          "Held": 0,
+          "Enabled": true,
+          "Busy": false,
+          "HasUnknown": false
+        },
+        {
+          "SlotId": "cb22c1a2-2029-4cad-a6d1-d94f0e9f3caf",
+          "Label": "S16",
+          "Address": 15,
+          "OnHand": 3,
+          "Held": 0,
+          "Enabled": true,
+          "Busy": false,
+          "HasUnknown": false
+        }
+      ],
+      "ConfiguredChannels": 16,
+      "PhysicalChannelLimit": 16,
+      "StateCaptureCount": 0,
+      "StateRestoreCount": 1,
+      "LastNavigationWasBack": false,
+      "List": {
+        "Left": 28,
+        "Top": 112,
+        "Width": 1024,
+        "Height": 1206,
+        "FullyInPage": true
+      },
+      "Summary": {
+        "Left": 28,
+        "Top": 1330,
+        "Width": 1024,
+        "Height": 187,
+        "FullyInPage": true
+      },
+      "Buy": {
+        "Left": 848,
+        "Top": 1446,
+        "Width": 204,
+        "Height": 56,
+        "FullyInPage": true
+      },
+      "QuantityControl": {
+        "Left": 938,
+        "Top": 1397,
+        "Width": 66,
+        "Height": 41,
+        "FullyInPage": true
+      },
+      "ScrollOffset": 350,
+      "ScrollableHeight": 1834,
+      "Wheel": {
+        "Animating": false,
+        "Target": 0,
+        "HasAnimatedProperties": false,
+        "Offset": 350,
+        "AnimationsEnabled": true
+      },
+      "Input": [
+        {
+          "Utc": "2026-11-28T03:51:32.5019785\u002B00:00",
+          "Kind": "ScrollOffsetObserved",
+          "Delta": 0,
+          "Offset": 130,
+          "SlotId": "f1c0acf3-93b9-4700-8bb5-8eb3ab875f91",
+          "Quantity": 2
+        },
+        {
+          "Utc": "2026-11-28T03:51:32.5997457\u002B00:00",
+          "Kind": "ScrollOffsetObserved",
+          "Delta": 0,
+          "Offset": 350,
+          "SlotId": "f1c0acf3-93b9-4700-8bb5-8eb3ab875f91",
+          "Quantity": 2
+        }
+      ],
+      "Layout": "One column; only stocked assigned channels in addresses0..15; list alone scrolls; selection controls are pinned"
+    },
+    "Scope": "Real16 stocked Spring channels. Only channel list offset changed; summary/selection/quantity stayed pinned."
+  }
+}

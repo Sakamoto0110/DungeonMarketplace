@@ -1,0 +1,42 @@
+{
+  "Utc": "2026-11-25T22:30:36.4831911+00:00",
+  "Checks": {
+    "Evidence95Exact": true,
+    "IdentityFilesExact": true,
+    "SealMatchesJudgeMessage": true,
+    "EightUniqueRows": true,
+    "EightQualifiedPass": true,
+    "NoMaterialFailure": true,
+    "VerdictCorrect": true,
+    "DllExact": true,
+    "ClosureExact": true,
+    "RuntimeClosed": true
+  },
+  "EvidenceFailures": [],
+  "Identity": [
+    {
+      "File": "independent-review.md",
+      "Actual": "7642C783575952534504191C357A232DD856B0EFC114B8953991B026B4AFE251",
+      "Expected": "7642C783575952534504191C357A232DD856B0EFC114B8953991B026B4AFE251"
+    },
+    {
+      "File": "disposition8.json",
+      "Actual": "F633E7A0308E276F495CA7B2ADF7AAF463AE7072B2907364BE6AFA29DA0BEFAE",
+      "Expected": "F633E7A0308E276F495CA7B2ADF7AAF463AE7072B2907364BE6AFA29DA0BEFAE"
+    },
+    {
+      "File": "final-verification.json",
+      "Actual": "4514BAFB6A8252A195437E99F28D9764169DED8BAD85DDD4DA70985FA15182D3",
+      "Expected": "4514BAFB6A8252A195437E99F28D9764169DED8BAD85DDD4DA70985FA15182D3"
+    },
+    {
+      "File": "evidence-manifest.json",
+      "Actual": "53C484F616F8E2B20780F028DF79986E3B6EB2CC3349286D092F2D096B6F6266",
+      "Expected": "53C484F616F8E2B20780F028DF79986E3B6EB2CC3349286D092F2D096B6F6266"
+    }
+  ],
+  "ReportIdentitySha256": "7EFC35D71F96E65308F40EA77AD6ED17ECF79CD5C654D87391CCD3E1D4F1D6F6",
+  "Runtime": [],
+  "Verdict": "ACCEPTED_SCOPED_CATALOG_FOLLOWUP_FINAL11",
+  "Passed": true
+}

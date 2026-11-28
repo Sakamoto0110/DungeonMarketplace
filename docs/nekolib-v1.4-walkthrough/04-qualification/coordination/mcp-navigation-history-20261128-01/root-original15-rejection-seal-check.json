@@ -1,0 +1,26 @@
+{
+  "Utc": "2026-11-28T06:36:04.9705564+00:00",
+  "Scope": "Root validation of rejected original15 independent report/evidence seal, not acceptance",
+  "Passed": true,
+  "Disposition": "NOT_ACCEPTED_DISPLAY_UNIT_INDEX",
+  "EvidenceFiles": 47,
+  "Failures": [],
+  "TopBindings": [
+    {
+      "Path": "report-identity.json",
+      "Passed": true
+    },
+    {
+      "Path": "independent-partial-review.md",
+      "Passed": true
+    },
+    {
+      "Path": "partial-review-seal.json",
+      "Passed": true
+    },
+    {
+      "Path": "evidence-manifest.json",
+      "Passed": true
+    }
+  ]
+}

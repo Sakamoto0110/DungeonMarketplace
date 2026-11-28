@@ -1,0 +1,77 @@
+[
+  {
+    "Utc": "2026-11-26T00:27:22.017Z",
+    "Name": "initial-idle",
+    "Action": "Read-only initial state; no input",
+    "Window": {
+      "app": "process:C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\work\\desktop-publish\\fresh-demo-delivery-20261125-12\\DungeonMarketplace.Desktop.exe",
+      "id": 29560682,
+      "title": "NEKO MARKETPLACE — Demonstração"
+    },
+    "Accessibility": {
+      "document_text": "Sua próxima aventura espera por você\nPoções, equipamentos e companheiros para o seu próximo capítulo.\nToque para explorar o Marketplace.\nToque para começar",
+      "focused_element": "0 window NEKO MARKETPLACE — Demonstração Secondary Actions: Raise",
+      "tree": "Window: \"NEKO MARKETPLACE — Demonstração\", App: DungeonMarketplace.Desktop.exe.\n\t0 window NEKO MARKETPLACE — Demonstração Secondary Actions: Raise\n\t\t1 title bar (settable, string) Value: NEKO MARKETPLACE — Demonstração\n\t\t\t2 menu bar System ID: MenuBar\n\t\t\t\t3 menu item System\n\t\t\t4 button Minimize\n\t\t\t5 button Restore\n\t\t\t6 button Close\n\t\t7 text N\n\t\t8 text NEKO\n\t\t9 text MARKETPLACE\n\t\t10 button ♙ Entrar ID: AccountButton\n\t\t\t11 text ♙ Entrar\n\t\t12 text POSTO DA GUILDA · TERMINAL 01\n\t\t13 text DEMONSTRAÇÃO\n\t\t14 custom ID: IdlePage\n\t\t\t15 custom\n\t\t\t16 button Começar • abrir o Marketplace Description: Toque no vídeo ou pressione Enter para abrir o Marketplace.\n\t\t17 button ⌂ Início\n\t\t\t18 text ⌂ Início\n\t\t19 button ♙ Minha conta\n\t\t\t20 text ♙ Minha conta\n\t\t21 text AMBIENTE DE DEMONSTRAÇÃO\n\t\t22 button ↓\n\t\t\t23 text ↓\n\t\t24 button (disabled) ⌁ Sistema ID: StaffButton\n\t\t\t25 text (disabled) ⌁ Sistema\n\nDocument text: ```\nSua próxima aventura espera por você\nPoções, equipamentos e companheiros para o seu próximo capítulo.\nToque para explorar o Marketplace.\nToque para começar\n```"
+    },
+    "Screenshots": [
+      {
+        "height": 1872,
+        "id": "screenshot-0",
+        "originX": 2560,
+        "originY": -348,
+        "width": 1080,
+        "zIndex": 0
+      }
+    ]
+  },
+  {
+    "Utc": "2026-11-26T00:27:23.033Z",
+    "Name": "native-wake-home",
+    "Action": "Native indexed click on Começar",
+    "Window": {
+      "app": "process:C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\work\\desktop-publish\\fresh-demo-delivery-20261125-12\\DungeonMarketplace.Desktop.exe",
+      "id": 29560682,
+      "title": "NEKO MARKETPLACE — Demonstração"
+    },
+    "Accessibility": {
+      "document_text": "BEM-VINDO AO POSTO DA GUILDA\nToda jornada\ncomeça com uma\nescolha.\nSuprimentos para seguir. Exemplares para descobrir.\n♧\nSPRING\nAbasteça a mochila.\nPoções, munição e provisões nos canais disponíveis.\n▦\nLOCKER\nEscolha seu exemplar.\nCriaturas e equipamentos com identidade própria.\nUma loja. Duas formas de encontrar\no que acompanha você.",
+      "focused_element": "17 button ⌂ Início",
+      "tree": "Window: \"NEKO MARKETPLACE — Demonstração\", App: DungeonMarketplace.Desktop.exe.\n\t0 window NEKO MARKETPLACE — Demonstração Secondary Actions: Raise\n\t\t1 title bar (settable, string) Value: NEKO MARKETPLACE — Demonstração\n\t\t\t2 menu bar System ID: MenuBar\n\t\t\t\t26 menu item System\n\t\t\t4 button Minimize\n\t\t\t5 button Maximize\n\t\t\t6 button Close\n\t\t7 text N\n\t\t8 text NEKO\n\t\t9 text MARKETPLACE\n\t\t10 button ♙ Entrar ID: AccountButton\n\t\t\t11 text ♙ Entrar\n\t\t12 text POSTO DA GUILDA · TERMINAL 01\n\t\t13 text DEMONSTRAÇÃO\n\t\t27 custom ID: HomePage\n\t\t\t28 pane\n\t\t\t\t29 text BEM-VINDO AO POSTO DA GUILDA\n\t\t\t\t30 text Toda jornada começa com uma escolha.\n\t\t\t\t31 text Suprimentos para seguir. Exemplares para descobrir.\n\t\t\t\t32 button\n\t\t\t\t\t33 text ♧\n\t\t\t\t\t34 text SPRING\n\t\t\t\t\t35 text Abasteça a mochila.\n\t\t\t\t\t36 text Poções, munição e provisões nos canais disponíveis.\n\t\t\t\t37 button\n\t\t\t\t\t38 text ▦\n\t\t\t\t\t39 text LOCKER\n\t\t\t\t\t40 text Escolha seu exemplar.\n\t\t\t\t\t41 text Criaturas e equipamentos com identidade própria.\n\t\t\t\t42 text Uma loja. Duas formas de encontrar o que acompanha você.\n\t\t\t\t43 scroll bar (settable, float) Value: 0 ID: VerticalScrollBar\n\t\t\t\t\t44 button (disabled) ID: PART_LineUpButton\n\t\t\t\t\t45 button (disabled) ID: PageUp\n\t\t\t\t\t46 button (disabled) ID: PageDown\n\t\t\t\t\t47 thumb (disabled)\n\t\t\t\t\t48 button (disabled) ID: PART_LineDownButton\n\t\t17 button ⌂ Início\n\t\t\t18 text ⌂ Início\n\t\t19 button ♙ Minha conta\n\t\t\t20 text ♙ Minha conta\n\t\t21 text AMBIENTE DE DEMONSTRAÇÃO\n\t\t22 button ↓\n\t\t\t23 text ↓\n\t\t24 button (disabled) ⌁ Sistema ID: StaffButton\n\t\t\t25 text (disabled) ⌁ Sistema\n\nDocument text: ```\nBEM-VINDO AO POSTO DA GUILDA\nToda jornada\ncomeça com uma\nescolha.\nSuprimentos para seguir. Exemplares para descobrir.\n♧\nSPRING\nAbasteça a mochila.\nPoções, munição e provisões nos canais disponíveis.\n▦\nLOCKER\nEscolha seu exemplar.\nCriaturas e equipamentos com identidade própria.\nUma loja. Duas formas de encontrar\no que acompanha você.\n```"
+    },
+    "Screenshots": [
+      {
+        "height": 893,
+        "id": "screenshot-0",
+        "originX": 2707,
+        "originY": -200,
+        "width": 933,
+        "zIndex": 0
+      }
+    ]
+  },
+  {
+    "Utc": "2026-11-26T00:28:01.893Z",
+    "Name": "home-after-helper-input-guard",
+    "Action": "Two indexed Maximize attempts were refused by helper: user input detected; no successful maximize inferred",
+    "Window": {
+      "app": "process:C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\work\\desktop-publish\\fresh-demo-delivery-20261125-12\\DungeonMarketplace.Desktop.exe",
+      "id": 29560682,
+      "title": "NEKO MARKETPLACE — Demonstração"
+    },
+    "Accessibility": {
+      "document_text": "BEM-VINDO AO POSTO DA GUILDA\nToda jornada\ncomeça com uma\nescolha.\nSuprimentos para seguir. Exemplares para descobrir.\n♧\nSPRING\nAbasteça a mochila.\nPoções, munição e provisões nos canais disponíveis.\n▦\nLOCKER\nEscolha seu exemplar.\nCriaturas e equipamentos com identidade própria.\nUma loja. Duas formas de encontrar\no que acompanha você.",
+      "focused_element": "17 button ⌂ Início",
+      "tree": "Window: \"NEKO MARKETPLACE — Demonstração\", App: DungeonMarketplace.Desktop.exe.\n\t0 window NEKO MARKETPLACE — Demonstração Secondary Actions: Raise\n\t\t1 title bar (settable, string) Value: NEKO MARKETPLACE — Demonstração\n\t\t\t2 menu bar System ID: MenuBar\n\t\t\t\t26 menu item System\n\t\t\t4 button Minimize\n\t\t\t5 button Maximize\n\t\t\t6 button Close\n\t\t7 text N\n\t\t8 text NEKO\n\t\t9 text MARKETPLACE\n\t\t10 button ♙ Entrar ID: AccountButton\n\t\t\t11 text ♙ Entrar\n\t\t12 text POSTO DA GUILDA · TERMINAL 01\n\t\t13 text DEMONSTRAÇÃO\n\t\t27 custom ID: HomePage\n\t\t\t28 pane\n\t\t\t\t29 text BEM-VINDO AO POSTO DA GUILDA\n\t\t\t\t30 text Toda jornada começa com uma escolha.\n\t\t\t\t31 text Suprimentos para seguir. Exemplares para descobrir.\n\t\t\t\t32 button\n\t\t\t\t\t33 text ♧\n\t\t\t\t\t34 text SPRING\n\t\t\t\t\t35 text Abasteça a mochila.\n\t\t\t\t\t36 text Poções, munição e provisões nos canais disponíveis.\n\t\t\t\t37 button\n\t\t\t\t\t38 text ▦\n\t\t\t\t\t39 text LOCKER\n\t\t\t\t\t40 text Escolha seu exemplar.\n\t\t\t\t\t41 text Criaturas e equipamentos com identidade própria.\n\t\t\t\t42 text Uma loja. Duas formas de encontrar o que acompanha você.\n\t\t\t\t43 scroll bar (settable, float) Value: 0 ID: VerticalScrollBar\n\t\t\t\t\t44 button (disabled) ID: PART_LineUpButton\n\t\t\t\t\t45 button (disabled) ID: PageUp\n\t\t\t\t\t46 button (disabled) ID: PageDown\n\t\t\t\t\t47 thumb (disabled)\n\t\t\t\t\t48 button (disabled) ID: PART_LineDownButton\n\t\t17 button ⌂ Início\n\t\t\t18 text ⌂ Início\n\t\t19 button ♙ Minha conta\n\t\t\t20 text ♙ Minha conta\n\t\t21 text AMBIENTE DE DEMONSTRAÇÃO\n\t\t22 button ↓\n\t\t\t23 text ↓\n\t\t24 button (disabled) ⌁ Sistema ID: StaffButton\n\t\t\t25 text (disabled) ⌁ Sistema\n\nDocument text: ```\nBEM-VINDO AO POSTO DA GUILDA\nToda jornada\ncomeça com uma\nescolha.\nSuprimentos para seguir. Exemplares para descobrir.\n♧\nSPRING\nAbasteça a mochila.\nPoções, munição e provisões nos canais disponíveis.\n▦\nLOCKER\nEscolha seu exemplar.\nCriaturas e equipamentos com identidade própria.\nUma loja. Duas formas de encontrar\no que acompanha você.\n```"
+    },
+    "Screenshots": [
+      {
+        "height": 893,
+        "id": "screenshot-0",
+        "originX": 2707,
+        "originY": -200,
+        "width": 933,
+        "zIndex": 0
+      }
+    ]
+  }
+]

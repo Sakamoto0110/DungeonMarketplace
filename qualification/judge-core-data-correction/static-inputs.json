@@ -1,0 +1,28 @@
+{
+  "Utc": "2026-11-25T00:21:28.27697+00:00",
+  "Status": "STATIC_ONLY_EXECUTION_NOT_RELEASED",
+  "Files": [
+    {
+      "Path": "src\\DungeonMarketplace.Persistence\\SyncService.cs",
+      "Sha256": "7D9754E0BA43C4EBFB41911CB1A7FFBE49C4FEE7B695C9C7D0E2EDB8F244636A",
+      "Bytes": 16134
+    },
+    {
+      "Path": "contracts\\v1.2.1\\delta.md",
+      "Sha256": "7F16A17AB6B6A9C75ED05F546A54FBDAA9ABC2E80A8FA7A3ECD39BADDC562F24",
+      "Bytes": 4380
+    },
+    {
+      "Path": "tests\\DungeonMarketplace.Core.Data.Tests\\Scenarios.Backlog.cs",
+      "Sha256": "28FCA946F0D439217E834A54F58644791811149B31481DF559AAC4F47A1AA7EF",
+      "Bytes": 12459
+    },
+    {
+      "Path": "tests\\DungeonMarketplace.Core.Data.Tests\\Program.cs",
+      "Sha256": "729A2051F1838794C427EDE9C6954443C6AC326462E41BAEBA0BC402947D45CA",
+      "Bytes": 4161
+    }
+  ],
+  "RuntimeTestsRun": false,
+  "NewStaticBlockingFindings": 0
+}

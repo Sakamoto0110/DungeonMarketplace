@@ -1,0 +1,48 @@
+{
+  "Utc": "2026-11-28T02:21:52.8409355+00:00",
+  "Status": "SEALED_FOR_INDEPENDENT_REVIEW",
+  "EvidenceEntries": 280,
+  "ManifestBase": "Final13 packet directory",
+  "ExcludedFromEvidenceManifest": [
+    "evidence-manifest.json",
+    "packet-seal.json",
+    "reviewed-source.zip"
+  ],
+  "BoundFiles": [
+    {
+      "Path": "REPORT.md",
+      "Bytes": 11237,
+      "Sha256": "9521C12CE5EF48FEC19A102190C7F076C8826142E510BCB92CB0EED6E9D390C0"
+    },
+    {
+      "Path": "source-manifest.json",
+      "Bytes": 36470,
+      "Sha256": "DA40629A47EB13326E4E22190C3D7094FE1AABCF43A8231D646CF6D4605825D2"
+    },
+    {
+      "Path": "output-manifest.json",
+      "Bytes": 12708,
+      "Sha256": "02F43321945513F1F8E36884FDD6A963BDA4C3B51E90643E81DD5F411E74A4FC"
+    },
+    {
+      "Path": "reviewed-source.zip",
+      "Bytes": 157384235,
+      "Sha256": "09B99BB63F3E0671B7AFB4C5617D0B1F4CFB479C56E952C66CFF49371511D227"
+    },
+    {
+      "Path": "evidence-manifest.json",
+      "Bytes": 54849,
+      "Sha256": "5534205E15648DDDC225D0B344E6EF1391A68138A414E6F802AEB22788A10A6F"
+    },
+    {
+      "Path": "freeze.json",
+      "Bytes": 963,
+      "Sha256": "627810EEA5770E5BADF22A45618781A800875E8E6FBC759BEE88B224B9C8BD7C"
+    },
+    {
+      "Path": "runtime-handoff.json",
+      "Bytes": 1811,
+      "Sha256": "304781BC640095A1E30EB8FD0BA73C1DC73498F277475C133E6BF475C106A583"
+    }
+  ]
+}

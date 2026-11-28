@@ -1,0 +1,371 @@
+{
+  "Passed": true,
+  "Scenario": "functional-navigation-errors",
+  "Pid": 39096,
+  "ElapsedMs": 1478,
+  "Steps": [
+    {
+      "Id": "login-adverse-adventurer-0",
+      "Passed": true,
+      "Utc": "2026-11-25T14:41:11.4509085+00:00",
+      "Evidence": {
+        "LastAuthenticationResult": 0,
+        "User": {
+          "UserId": "f361cb83-56d9-4309-8576-963a0c1d9287",
+          "Username": "adverse-adventurer",
+          "Role": 0
+        }
+      }
+    },
+    {
+      "Id": "recoverable-refresh-visible-retains-data",
+      "Passed": true,
+      "Utc": "2026-11-25T14:41:11.8610117+00:00",
+      "Evidence": {
+        "Pid": 39096,
+        "Status": "N\u00E3o foi poss\u00EDvel atualizar. Os \u00FAltimos itens continuam vis\u00EDveis. Toque Atualizar para tentar novamente.",
+        "State": {
+          "Slot": {
+            "SlotId": "01701f81-2ebc-470f-916f-10feb5cf2606",
+            "Kind": 0,
+            "BoardId": "PCB-A",
+            "Address": 0,
+            "Label": "S1",
+            "ProductId": "44dcd709-049d-4b16-9277-1db48a97ca52",
+            "ExemplarId": null,
+            "Capacity": 10,
+            "OnHand": 2,
+            "Held": 0,
+            "Enabled": true,
+            "Busy": false,
+            "HasUnknown": false,
+            "Revision": 30
+          },
+          "Product": {
+            "ProductId": "44dcd709-049d-4b16-9277-1db48a97ca52",
+            "Name": "Oil of Etherealness",
+            "PriceCredits": 99
+          },
+          "Quantity": 1,
+          "QuantityDraft": "1",
+          "CanBuy": true,
+          "TotalCredits": 99,
+          "VisibleChannels": [
+            {
+              "SlotId": "01701f81-2ebc-470f-916f-10feb5cf2606",
+              "Label": "S1",
+              "Address": 0,
+              "OnHand": 2,
+              "Held": 0,
+              "Enabled": true,
+              "Busy": false,
+              "HasUnknown": false
+            }
+          ],
+          "ConfiguredChannels": 16,
+          "PhysicalChannelLimit": 16,
+          "StateCaptureCount": 0,
+          "StateRestoreCount": 0,
+          "LastNavigationWasBack": false,
+          "List": {
+            "Left": 28,
+            "Top": 112,
+            "Width": 1024,
+            "Height": 1221,
+            "FullyInPage": true
+          },
+          "Summary": {
+            "Left": 28,
+            "Top": 1345,
+            "Width": 1024,
+            "Height": 172,
+            "FullyInPage": true
+          },
+          "Buy": {
+            "Left": 848,
+            "Top": 1461,
+            "Width": 204,
+            "Height": 56,
+            "FullyInPage": true
+          },
+          "QuantityControl": {
+            "Left": 938,
+            "Top": 1412,
+            "Width": 66,
+            "Height": 41,
+            "FullyInPage": true
+          },
+          "ScrollOffset": 0,
+          "ScrollableHeight": 0,
+          "Wheel": {
+            "Animating": false,
+            "Target": 0,
+            "HasAnimatedProperties": false,
+            "Offset": 0,
+            "AnimationsEnabled": true
+          },
+          "Input": [
+            {
+              "Utc": "2026-11-25T14:41:11.6655562+00:00",
+              "Kind": "ScrollOffsetObserved",
+              "Delta": 0,
+              "Offset": 0,
+              "SlotId": "01701f81-2ebc-470f-916f-10feb5cf2606",
+              "Quantity": 1
+            }
+          ],
+          "Layout": "One column; only stocked assigned channels in addresses0..15; list alone scrolls; selection controls are pinned"
+        }
+      }
+    },
+    {
+      "Id": "next-refresh-succeeds-same-process",
+      "Passed": true,
+      "Utc": "2026-11-25T14:41:12.0106287+00:00",
+      "Evidence": {
+        "Pid": 39096,
+        "State": {
+          "Slot": {
+            "SlotId": "01701f81-2ebc-470f-916f-10feb5cf2606",
+            "Kind": 0,
+            "BoardId": "PCB-A",
+            "Address": 0,
+            "Label": "S1",
+            "ProductId": "44dcd709-049d-4b16-9277-1db48a97ca52",
+            "ExemplarId": null,
+            "Capacity": 10,
+            "OnHand": 2,
+            "Held": 0,
+            "Enabled": true,
+            "Busy": false,
+            "HasUnknown": false,
+            "Revision": 30
+          },
+          "Product": {
+            "ProductId": "44dcd709-049d-4b16-9277-1db48a97ca52",
+            "Name": "Oil of Etherealness",
+            "PriceCredits": 99
+          },
+          "Quantity": 1,
+          "QuantityDraft": "1",
+          "CanBuy": true,
+          "TotalCredits": 99,
+          "VisibleChannels": [
+            {
+              "SlotId": "01701f81-2ebc-470f-916f-10feb5cf2606",
+              "Label": "S1",
+              "Address": 0,
+              "OnHand": 2,
+              "Held": 0,
+              "Enabled": true,
+              "Busy": false,
+              "HasUnknown": false
+            }
+          ],
+          "ConfiguredChannels": 16,
+          "PhysicalChannelLimit": 16,
+          "StateCaptureCount": 0,
+          "StateRestoreCount": 0,
+          "LastNavigationWasBack": false,
+          "List": {
+            "Left": 28,
+            "Top": 112,
+            "Width": 1024,
+            "Height": 1221,
+            "FullyInPage": true
+          },
+          "Summary": {
+            "Left": 28,
+            "Top": 1345,
+            "Width": 1024,
+            "Height": 172,
+            "FullyInPage": true
+          },
+          "Buy": {
+            "Left": 848,
+            "Top": 1461,
+            "Width": 204,
+            "Height": 56,
+            "FullyInPage": true
+          },
+          "QuantityControl": {
+            "Left": 938,
+            "Top": 1412,
+            "Width": 66,
+            "Height": 41,
+            "FullyInPage": true
+          },
+          "ScrollOffset": 0,
+          "ScrollableHeight": 0,
+          "Wheel": {
+            "Animating": false,
+            "Target": 0,
+            "HasAnimatedProperties": false,
+            "Offset": 0,
+            "AnimationsEnabled": true
+          },
+          "Input": [
+            {
+              "Utc": "2026-11-25T14:41:11.6655562+00:00",
+              "Kind": "ScrollOffsetObserved",
+              "Delta": 0,
+              "Offset": 0,
+              "SlotId": "01701f81-2ebc-470f-916f-10feb5cf2606",
+              "Quantity": 1
+            }
+          ],
+          "Layout": "One column; only stocked assigned channels in addresses0..15; list alone scrolls; selection controls are pinned"
+        },
+        "Counters": [
+          {
+            "BoardId": "PCB-A",
+            "ActuationCommands": 0,
+            "ReadOnlyProbes": 1,
+            "ActuationTxBytes": 0,
+            "ProbeTxBytes": 7,
+            "ResynchronizationTxBytes": 0,
+            "RxBytes": 56,
+            "Quarantined": false
+          },
+          {
+            "BoardId": "PCB-B",
+            "ActuationCommands": 0,
+            "ReadOnlyProbes": 1,
+            "ActuationTxBytes": 0,
+            "ProbeTxBytes": 7,
+            "ResynchronizationTxBytes": 0,
+            "RxBytes": 15,
+            "Quarantined": false
+          }
+        ]
+      }
+    },
+    {
+      "Id": "actual-guard-denial-visible-preserves-page",
+      "Passed": true,
+      "Utc": "2026-11-25T14:41:12.0164297+00:00",
+      "Evidence": {
+        "Current": "SpringPage",
+        "Status": "Acesso restrito. Entre com uma conta autorizada para continuar.",
+        "CanGoBack": true
+      }
+    },
+    {
+      "Id": "next-navigation-after-denial-succeeds",
+      "Passed": true,
+      "Utc": "2026-11-25T14:41:12.0402549+00:00",
+      "Evidence": {
+        "Current": "HomePage"
+      }
+    },
+    {
+      "Id": "late-refresh-success-cannot-publish-after-leave",
+      "Passed": true,
+      "Utc": "2026-11-25T14:41:12.275768+00:00",
+      "Evidence": {
+        "Current": "HomePage",
+        "StatusUnchanged": true,
+        "Counters": [
+          {
+            "BoardId": "PCB-A",
+            "ActuationCommands": 0,
+            "ReadOnlyProbes": 1,
+            "ActuationTxBytes": 0,
+            "ProbeTxBytes": 7,
+            "ResynchronizationTxBytes": 0,
+            "RxBytes": 56,
+            "Quarantined": false
+          },
+          {
+            "BoardId": "PCB-B",
+            "ActuationCommands": 0,
+            "ReadOnlyProbes": 1,
+            "ActuationTxBytes": 0,
+            "ProbeTxBytes": 7,
+            "ResynchronizationTxBytes": 0,
+            "RxBytes": 15,
+            "Quarantined": false
+          }
+        ]
+      }
+    },
+    {
+      "Id": "late-refresh-error-cannot-publish-after-leave",
+      "Passed": true,
+      "Utc": "2026-11-25T14:41:12.483181+00:00",
+      "Evidence": {
+        "Current": "HomePage",
+        "StatusUnchanged": true,
+        "Counters": [
+          {
+            "BoardId": "PCB-A",
+            "ActuationCommands": 0,
+            "ReadOnlyProbes": 1,
+            "ActuationTxBytes": 0,
+            "ProbeTxBytes": 7,
+            "ResynchronizationTxBytes": 0,
+            "RxBytes": 56,
+            "Quarantined": false
+          },
+          {
+            "BoardId": "PCB-B",
+            "ActuationCommands": 0,
+            "ReadOnlyProbes": 1,
+            "ActuationTxBytes": 0,
+            "ProbeTxBytes": 7,
+            "ResynchronizationTxBytes": 0,
+            "RxBytes": 15,
+            "Quarantined": false
+          }
+        ]
+      }
+    },
+    {
+      "Id": "login-neko-op-7",
+      "Passed": true,
+      "Utc": "2026-11-25T14:41:12.7959081+00:00",
+      "Evidence": {
+        "LastAuthenticationResult": 0,
+        "User": {
+          "UserId": "661cb739-51e9-46f2-80a2-33daabfe9160",
+          "Username": "neko-op",
+          "Role": 1
+        }
+      }
+    },
+    {
+      "Id": "previous-session-refresh-error-suppressed",
+      "Passed": true,
+      "Utc": "2026-11-25T14:41:12.8146622+00:00",
+      "Evidence": {
+        "Generation": 8,
+        "Current": "HomePage",
+        "OldPageDisposed": true,
+        "Status": "Bem-vindo, Demo staff.",
+        "Counters": [
+          {
+            "BoardId": "PCB-A",
+            "ActuationCommands": 0,
+            "ReadOnlyProbes": 1,
+            "ActuationTxBytes": 0,
+            "ProbeTxBytes": 7,
+            "ResynchronizationTxBytes": 0,
+            "RxBytes": 56,
+            "Quarantined": false
+          },
+          {
+            "BoardId": "PCB-B",
+            "ActuationCommands": 0,
+            "ReadOnlyProbes": 1,
+            "ActuationTxBytes": 0,
+            "ProbeTxBytes": 7,
+            "ResynchronizationTxBytes": 0,
+            "RxBytes": 15,
+            "Quarantined": false
+          }
+        ]
+      }
+    }
+  ],
+  "Mode": "In-process normal WPF actions with explicit synthetic confirmation; not native UI input"
+}

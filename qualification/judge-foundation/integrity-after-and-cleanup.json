@@ -1,0 +1,41 @@
+{
+  "Utc": "2026-11-24T22:05:54.8811586+00:00",
+  "Groups": [
+    {
+      "Group": "CodeAndBuildFiles",
+      "Count": 27,
+      "AllMatch": true,
+      "Mismatches": [
+        null
+      ]
+    },
+    {
+      "Group": "QualifiedPublishedFiles",
+      "Count": 69,
+      "AllMatch": true,
+      "Mismatches": [
+        null
+      ]
+    },
+    {
+      "Group": "FinalProbeFiles",
+      "Count": 45,
+      "AllMatch": true,
+      "Mismatches": [
+        null
+      ]
+    },
+    {
+      "Group": "QualificationArtifacts",
+      "Count": 44,
+      "AllMatch": true,
+      "Mismatches": [
+        null
+      ]
+    }
+  ],
+  "NoProductOrHostProcesses": true,
+  "ProcessInventory": [],
+  "AllHashesUnchanged": true,
+  "ReusedDirectoryRejected": true
+}

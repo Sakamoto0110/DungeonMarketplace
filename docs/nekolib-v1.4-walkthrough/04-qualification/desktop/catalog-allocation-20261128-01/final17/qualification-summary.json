@@ -1,0 +1,40 @@
+{
+  "Schema": "DungeonMarketplace.QualificationSummary/1",
+  "State": "Owner pass; independent final-artifact acceptance pending",
+  "CoreServiceSupplements": [
+    {
+      "File": "current-d10-once01.json",
+      "Passed": true,
+      "Checks": 36
+    },
+    {
+      "File": "current-stale-quote-once01.json",
+      "Passed": true,
+      "Checks": 21
+    },
+    {
+      "File": "current-same-purchase-replay01.json",
+      "Passed": true,
+      "Checks": 16
+    }
+  ],
+  "FinalSdkCompletedResumeCalls": 32,
+  "ActualSdkTools": 25,
+  "ArtifactPreservationChecks": 44,
+  "ReadonlyEvaluationChecks": 10,
+  "FinalEvents": 72,
+  "FinalExactSqlReceipts": 72,
+  "FinalPurchases": 2,
+  "LedgerRows": 5,
+  "LedgerSum": 800,
+  "StockMovements": 7,
+  "FinalNativeByOwner": false,
+  "NormalPreparedActivationPerformed": false,
+  "KnownLimits": [
+    "Physical touch unqualified",
+    "No native new Spring LED On/Off claim",
+    "No real hardware",
+    "Partial API failure source-reviewed only",
+    "Independent final acceptance pending"
+  ]
+}

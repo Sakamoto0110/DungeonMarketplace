@@ -1,0 +1,148 @@
+{
+  "RunId": "accounts14-core01",
+  "GeneratedUtc": "2026-11-28T03:10:55.9800448+00:00",
+  "SqlDatabase": "DungeonMarketplace_CoreData_98e6f89c6fac",
+  "LoginName": "dmp_core_98e6f89c6fac",
+  "RunComplete": true,
+  "ExpectedCases": 2,
+  "Passed": true,
+  "Cases": [
+    {
+      "Id": "B02-WELCOME",
+      "Name": "Durable signup and one welcome effect",
+      "Passed": true,
+      "ElapsedMs": 2459,
+      "Dependencies": {
+        "Access": "Real ACE 16 x64",
+        "Sql": "Real dedicated SQL Server",
+        "Board": "Substitute when exercised; no serial",
+        "Catalog": "Substitute source / real SQL master when exercised",
+        "Clock": "Accelerated substitute for cycle/lease time where used; real deadlines"
+      },
+      "Evidence": {
+        "FirstUser": "f4edeee6-dba6-40e5-97f4-7c929ef51603",
+        "SecondUser": "67575623-a4a0-4492-9cd7-b3f26582da19",
+        "PostedPerUser": 1000,
+        "WelcomeEffects": 2,
+        "SqlReceipts": 7,
+        "DistinctSaltAndVerifier": true,
+        "NoSecretInEvents": true,
+        "Counts": {
+          "Terminal": "DMP-ca935ea55f62793a6db5d957",
+          "Ledger": 2,
+          "Holds": 0,
+          "OnHand": 0,
+          "OutboxPending": 0,
+          "OutboxConflicts": 0,
+          "ActuationCommands": 0,
+          "ReadOnlyProbes": 0
+        }
+      }
+    },
+    {
+      "Id": "B03-ACCOUNT-CREATE",
+      "Name": "Authorized new-account creation and explicit initial-credit atomicity",
+      "Passed": true,
+      "ElapsedMs": 4504,
+      "Dependencies": {
+        "Access": "Real ACE 16 x64",
+        "Sql": "Real dedicated SQL Server",
+        "Board": "Substitute when exercised; no serial",
+        "Catalog": "Substitute source / real SQL master when exercised",
+        "Clock": "Accelerated substitute for cycle/lease time where used; real deadlines"
+      },
+      "Evidence": {
+        "Denied": [
+          {
+            "Actor": "Anonymous",
+            "Create": "Unauthenticated",
+            "Browse": "Unauthenticated"
+          },
+          {
+            "Actor": "Common",
+            "Create": "Forbidden",
+            "Browse": "Forbidden"
+          },
+          {
+            "Actor": "Operator",
+            "Create": "Forbidden",
+            "Browse": "Forbidden"
+          }
+        ],
+        "Created": [
+          {
+            "UserId": "bfc17ba2-cf94-415b-818c-a7fa902e8f30",
+            "Username": "admin-created-common",
+            "Role": "Common",
+            "InitialCredits": 0
+          },
+          {
+            "UserId": "1000d225-b552-4aa0-8ed2-1219c3347b7a",
+            "Username": "admin-created-operator",
+            "Role": "Operator",
+            "InitialCredits": 1000
+          },
+          {
+            "UserId": "9d6c57a9-e6d4-4fee-95ac-b80c3026a9e3",
+            "Username": "admin-created-administrator",
+            "Role": "Administrator",
+            "InitialCredits": 37
+          },
+          {
+            "UserId": "8ef948c9-ece8-428d-a4bd-1112822865a0",
+            "Username": "super-created-common",
+            "Role": "Common",
+            "InitialCredits": 0
+          },
+          {
+            "UserId": "5909b17f-c533-4337-b061-0e5f138f2b0b",
+            "Username": "super-created-operator",
+            "Role": "Operator",
+            "InitialCredits": 0
+          },
+          {
+            "UserId": "f80952b3-e0d0-442b-9519-333c3b693f58",
+            "Username": "super-created-administrator",
+            "Role": "Administrator",
+            "InitialCredits": 0
+          },
+          {
+            "UserId": "46994be2-5124-46c6-9a5d-e15c5a329da5",
+            "Username": "super-created-superuser",
+            "Role": "Superuser",
+            "InitialCredits": 0
+          },
+          {
+            "UserId": "9dbf3a29-1d7a-4233-bfd1-b1562926d0b4",
+            "Username": "initial-int64-max",
+            "Role": "Superuser",
+            "InitialCredits": 9223372036854775807
+          },
+          {
+            "UserId": "dd7f099d-2d55-40b3-8d20-0daa5c10d18f",
+            "Username": "default-initial",
+            "Role": "Operator",
+            "InitialCredits": 1000
+          },
+          {
+            "UserId": "80926dd4-277b-4bbb-8827-72add77c2cc1",
+            "Username": "atomic-rollback",
+            "Role": "Administrator",
+            "InitialCredits": 42
+          }
+        ],
+        "AccountCount": 14,
+        "InitialEffects": 5,
+        "PublicWelcomeEffects": 1,
+        "SqlLedgerRows": 6,
+        "ReplayAddsNoEffects": true,
+        "RollbackAtomic": true,
+        "PersistedCeiling": true,
+        "CredentialsNotReplicated": true,
+        "AllRoles": true,
+        "BrowseRows": 14,
+        "HardwareCommands": 0
+      }
+    }
+  ]
+}

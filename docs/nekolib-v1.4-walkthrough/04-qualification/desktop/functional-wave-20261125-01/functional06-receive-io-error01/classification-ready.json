@@ -1,0 +1,50 @@
+{
+  "Utc": "2026-11-25T16:21:15.9679698+00:00",
+  "Pid": 39500,
+  "BoardReadiness": [
+    {
+      "BoardId": "PCB-A",
+      "Online": true,
+      "Ready": true,
+      "Protocol": "ASCII/1.1",
+      "AddressCount": 16,
+      "SafeError": null
+    },
+    {
+      "BoardId": "PCB-B",
+      "Online": true,
+      "Ready": true,
+      "Protocol": "PCB-B/1",
+      "AddressCount": 25,
+      "SafeError": null
+    }
+  ],
+  "Counters": [
+    {
+      "BoardId": "PCB-A",
+      "ActuationCommands": 1,
+      "ReadOnlyProbes": 1,
+      "ActuationTxBytes": 30,
+      "ProbeTxBytes": 7,
+      "ResynchronizationTxBytes": 0,
+      "RxBytes": 61,
+      "Quarantined": true,
+      "StatusCommands": 0,
+      "StatusTxBytes": 0,
+      "TotalLedCommands": 1
+    },
+    {
+      "BoardId": "PCB-B",
+      "ActuationCommands": 0,
+      "ReadOnlyProbes": 1,
+      "ActuationTxBytes": 0,
+      "ProbeTxBytes": 7,
+      "ResynchronizationTxBytes": 0,
+      "RxBytes": 15,
+      "Quarantined": false,
+      "StatusCommands": 0,
+      "StatusTxBytes": 0,
+      "TotalLedCommands": 0
+    }
+  ]
+}

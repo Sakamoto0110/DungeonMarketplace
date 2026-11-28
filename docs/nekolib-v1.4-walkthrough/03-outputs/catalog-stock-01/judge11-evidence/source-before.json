@@ -1,0 +1,618 @@
+[
+  {
+    "Path": ".gitignore",
+    "Match": true
+  },
+  {
+    "Path": "contracts\\CURRENT.md",
+    "Match": true
+  },
+  {
+    "Path": "contracts\\decisions-and-roles.md",
+    "Match": true
+  },
+  {
+    "Path": "contracts\\domain-and-events.md",
+    "Match": true
+  },
+  {
+    "Path": "contracts\\fixtures\\three-traces.json",
+    "Match": true
+  },
+  {
+    "Path": "contracts\\fresh-demo-20261125.md",
+    "Match": true
+  },
+  {
+    "Path": "contracts\\public-api.md",
+    "Match": true
+  },
+  {
+    "Path": "contracts\\README.md",
+    "Match": true
+  },
+  {
+    "Path": "contracts\\v1.1.0\\delta.md",
+    "Match": true
+  },
+  {
+    "Path": "contracts\\v1.1.0\\persistence-seam.md",
+    "Match": true
+  },
+  {
+    "Path": "contracts\\v1.1.0\\public-api.md",
+    "Match": true
+  },
+  {
+    "Path": "contracts\\v1.2.0\\amendments.md",
+    "Match": true
+  },
+  {
+    "Path": "contracts\\v1.2.0\\commit-records.cs.txt",
+    "Match": true
+  },
+  {
+    "Path": "contracts\\v1.2.0\\delta.md",
+    "Match": true
+  },
+  {
+    "Path": "contracts\\v1.2.0\\physical-schema.md",
+    "Match": true
+  },
+  {
+    "Path": "contracts\\v1.2.0\\public-api.md",
+    "Match": true
+  },
+  {
+    "Path": "contracts\\v1.2.0\\transaction-map.md",
+    "Match": true
+  },
+  {
+    "Path": "contracts\\v1.2.1\\delta.md",
+    "Match": true
+  },
+  {
+    "Path": "contracts\\v1.3.0\\amendments.md",
+    "Match": true
+  },
+  {
+    "Path": "contracts\\v1.3.0\\delta.md",
+    "Match": true
+  },
+  {
+    "Path": "contracts\\v1.3.0\\wire-boundary.md",
+    "Match": true
+  },
+  {
+    "Path": "Directory.Build.props",
+    "Match": true
+  },
+  {
+    "Path": "DungeonMarketplace.sln",
+    "Match": true
+  },
+  {
+    "Path": "global.json",
+    "Match": true
+  },
+  {
+    "Path": "NuGet.Config",
+    "Match": true
+  },
+  {
+    "Path": "README.md",
+    "Match": true
+  },
+  {
+    "Path": "src\\DungeonMarketplace.Core\\CatalogContracts.cs",
+    "Match": true
+  },
+  {
+    "Path": "src\\DungeonMarketplace.Core\\CommitContracts.cs",
+    "Match": true
+  },
+  {
+    "Path": "src\\DungeonMarketplace.Core\\Contracts.cs",
+    "Match": true
+  },
+  {
+    "Path": "src\\DungeonMarketplace.Core\\DungeonMarketplace.Core.csproj",
+    "Match": true
+  },
+  {
+    "Path": "src\\DungeonMarketplace.Core\\EmulatorDiagnostics.cs",
+    "Match": true
+  },
+  {
+    "Path": "src\\DungeonMarketplace.Core\\IndicatorSignals.cs",
+    "Match": true
+  },
+  {
+    "Path": "src\\DungeonMarketplace.Core\\packages.lock.json",
+    "Match": true
+  },
+  {
+    "Path": "src\\DungeonMarketplace.Desktop\\app.manifest",
+    "Match": true
+  },
+  {
+    "Path": "src\\DungeonMarketplace.Desktop\\App.xaml",
+    "Match": true
+  },
+  {
+    "Path": "src\\DungeonMarketplace.Desktop\\App.xaml.cs",
+    "Match": true
+  },
+  {
+    "Path": "src\\DungeonMarketplace.Desktop\\Assets\\Media\\neko-idle-amber-4k60.mp4",
+    "Match": true
+  },
+  {
+    "Path": "src\\DungeonMarketplace.Desktop\\AuthenticationDialogs.cs",
+    "Match": true
+  },
+  {
+    "Path": "src\\DungeonMarketplace.Desktop\\DemoRuntime.cs",
+    "Match": true
+  },
+  {
+    "Path": "src\\DungeonMarketplace.Desktop\\DesktopCampaign.cs",
+    "Match": true
+  },
+  {
+    "Path": "src\\DungeonMarketplace.Desktop\\DevelopmentFaults.cs",
+    "Match": true
+  },
+  {
+    "Path": "src\\DungeonMarketplace.Desktop\\DevelopmentPendingBoard.cs",
+    "Match": true
+  },
+  {
+    "Path": "src\\DungeonMarketplace.Desktop\\DungeonMarketplace.Desktop.csproj",
+    "Match": true
+  },
+  {
+    "Path": "src\\DungeonMarketplace.Desktop\\EmulatorDiagnosticPanel.cs",
+    "Match": true
+  },
+  {
+    "Path": "src\\DungeonMarketplace.Desktop\\FunctionalCampaign.Adverse.cs",
+    "Match": true
+  },
+  {
+    "Path": "src\\DungeonMarketplace.Desktop\\FunctionalCampaign.Authentication.cs",
+    "Match": true
+  },
+  {
+    "Path": "src\\DungeonMarketplace.Desktop\\FunctionalCampaign.CatalogPreparation.cs",
+    "Match": true
+  },
+  {
+    "Path": "src\\DungeonMarketplace.Desktop\\FunctionalCampaign.cs",
+    "Match": true
+  },
+  {
+    "Path": "src\\DungeonMarketplace.Desktop\\FunctionalCampaign.FaultGates.cs",
+    "Match": true
+  },
+  {
+    "Path": "src\\DungeonMarketplace.Desktop\\FunctionalCampaign.Idle.cs",
+    "Match": true
+  },
+  {
+    "Path": "src\\DungeonMarketplace.Desktop\\FunctionalCampaign.IdleStaff.cs",
+    "Match": true
+  },
+  {
+    "Path": "src\\DungeonMarketplace.Desktop\\FunctionalCampaign.LatePurchase.cs",
+    "Match": true
+  },
+  {
+    "Path": "src\\DungeonMarketplace.Desktop\\FunctionalCampaign.NavigationErrors.cs",
+    "Match": true
+  },
+  {
+    "Path": "src\\DungeonMarketplace.Desktop\\FunctionalCampaign.Operations.cs",
+    "Match": true
+  },
+  {
+    "Path": "src\\DungeonMarketplace.Desktop\\FunctionalCampaign.OperatorFollowup.cs",
+    "Match": true
+  },
+  {
+    "Path": "src\\DungeonMarketplace.Desktop\\FunctionalCampaign.OperatorValidation.cs",
+    "Match": true
+  },
+  {
+    "Path": "src\\DungeonMarketplace.Desktop\\FunctionalCampaign.PcbVisual.cs",
+    "Match": true
+  },
+  {
+    "Path": "src\\DungeonMarketplace.Desktop\\FunctionalCampaign.PendingCrash.cs",
+    "Match": true
+  },
+  {
+    "Path": "src\\DungeonMarketplace.Desktop\\FunctionalCampaign.Process.cs",
+    "Match": true
+  },
+  {
+    "Path": "src\\DungeonMarketplace.Desktop\\FunctionalCampaign.ReceiveClassification.cs",
+    "Match": true
+  },
+  {
+    "Path": "src\\DungeonMarketplace.Desktop\\FunctionalCampaign.Staff.cs",
+    "Match": true
+  },
+  {
+    "Path": "src\\DungeonMarketplace.Desktop\\FunctionalCampaign.StatusNative.cs",
+    "Match": true
+  },
+  {
+    "Path": "src\\DungeonMarketplace.Desktop\\FunctionalCampaign.StockFreshness.cs",
+    "Match": true
+  },
+  {
+    "Path": "src\\DungeonMarketplace.Desktop\\FunctionalCampaign.Surfaces.cs",
+    "Match": true
+  },
+  {
+    "Path": "src\\DungeonMarketplace.Desktop\\FunctionalCampaign.Ui.cs",
+    "Match": true
+  },
+  {
+    "Path": "src\\DungeonMarketplace.Desktop\\HomePage.cs",
+    "Match": true
+  },
+  {
+    "Path": "src\\DungeonMarketplace.Desktop\\IdlePage.cs",
+    "Match": true
+  },
+  {
+    "Path": "src\\DungeonMarketplace.Desktop\\IdleWakeReview.cs",
+    "Match": true
+  },
+  {
+    "Path": "src\\DungeonMarketplace.Desktop\\InteractionDesign.cs",
+    "Match": true
+  },
+  {
+    "Path": "src\\DungeonMarketplace.Desktop\\LockerPage.cs",
+    "Match": true
+  },
+  {
+    "Path": "src\\DungeonMarketplace.Desktop\\MainWindow.xaml",
+    "Match": true
+  },
+  {
+    "Path": "src\\DungeonMarketplace.Desktop\\MainWindow.xaml.cs",
+    "Match": true
+  },
+  {
+    "Path": "src\\DungeonMarketplace.Desktop\\MarketplacePages.cs",
+    "Match": true
+  },
+  {
+    "Path": "src\\DungeonMarketplace.Desktop\\MarketplaceViewModel.cs",
+    "Match": true
+  },
+  {
+    "Path": "src\\DungeonMarketplace.Desktop\\OperationsRuntime.cs",
+    "Match": true
+  },
+  {
+    "Path": "src\\DungeonMarketplace.Desktop\\packages.lock.json",
+    "Match": true
+  },
+  {
+    "Path": "src\\DungeonMarketplace.Desktop\\QualificationSurfaces.cs",
+    "Match": true
+  },
+  {
+    "Path": "src\\DungeonMarketplace.Desktop\\ReadOnlyFinalViews.cs",
+    "Match": true
+  },
+  {
+    "Path": "src\\DungeonMarketplace.Desktop\\SpringPage.cs",
+    "Match": true
+  },
+  {
+    "Path": "src\\DungeonMarketplace.Desktop\\StaffCatalogPanel.cs",
+    "Match": true
+  },
+  {
+    "Path": "src\\DungeonMarketplace.Desktop\\StaffPage.cs",
+    "Match": true
+  },
+  {
+    "Path": "src\\DungeonMarketplace.Desktop\\StaffStockPanel.cs",
+    "Match": true
+  },
+  {
+    "Path": "src\\DungeonMarketplace.Desktop\\SupervisorStatusReader.cs",
+    "Match": true
+  },
+  {
+    "Path": "src\\DungeonMarketplace.Desktop\\TerminalDesign.cs",
+    "Match": true
+  },
+  {
+    "Path": "src\\DungeonMarketplace.Desktop\\VisualMediaCampaign.cs",
+    "Match": true
+  },
+  {
+    "Path": "src\\DungeonMarketplace.Integrations\\CatalogMediaCache.cs",
+    "Match": true
+  },
+  {
+    "Path": "src\\DungeonMarketplace.Integrations\\DndCatalogSource.cs",
+    "Match": true
+  },
+  {
+    "Path": "src\\DungeonMarketplace.Integrations\\DungeonMarketplace.Integrations.csproj",
+    "Match": true
+  },
+  {
+    "Path": "src\\DungeonMarketplace.Integrations\\packages.lock.json",
+    "Match": true
+  },
+  {
+    "Path": "src\\DungeonMarketplace.Integrations\\PcbCodecs.cs",
+    "Match": true
+  },
+  {
+    "Path": "src\\DungeonMarketplace.Integrations\\SerialControllerAdapter.cs",
+    "Match": true
+  },
+  {
+    "Path": "src\\DungeonMarketplace.Integrations\\SerialPairProbe.cs",
+    "Match": true
+  },
+  {
+    "Path": "src\\DungeonMarketplace.Persistence\\AccessStore.cs",
+    "Match": true
+  },
+  {
+    "Path": "src\\DungeonMarketplace.Persistence\\CatalogPersistence.cs",
+    "Match": true
+  },
+  {
+    "Path": "src\\DungeonMarketplace.Persistence\\DungeonMarketplace.Persistence.csproj",
+    "Match": true
+  },
+  {
+    "Path": "src\\DungeonMarketplace.Persistence\\FreshDemoProvisioner.cs",
+    "Match": true
+  },
+  {
+    "Path": "src\\DungeonMarketplace.Persistence\\IdentityKeys.cs",
+    "Match": true
+  },
+  {
+    "Path": "src\\DungeonMarketplace.Persistence\\Marketplace.EmulatorDiagnostics.cs",
+    "Match": true
+  },
+  {
+    "Path": "src\\DungeonMarketplace.Persistence\\Marketplace.Fulfillment.cs",
+    "Match": true
+  },
+  {
+    "Path": "src\\DungeonMarketplace.Persistence\\Marketplace.Identity.cs",
+    "Match": true
+  },
+  {
+    "Path": "src\\DungeonMarketplace.Persistence\\Marketplace.IndicatorSignals.cs",
+    "Match": true
+  },
+  {
+    "Path": "src\\DungeonMarketplace.Persistence\\Marketplace.Inventory.cs",
+    "Match": true
+  },
+  {
+    "Path": "src\\DungeonMarketplace.Persistence\\Marketplace.Operations.cs",
+    "Match": true
+  },
+  {
+    "Path": "src\\DungeonMarketplace.Persistence\\Marketplace.PhysicalPositions.cs",
+    "Match": true
+  },
+  {
+    "Path": "src\\DungeonMarketplace.Persistence\\Marketplace.SyncControl.cs",
+    "Match": true
+  },
+  {
+    "Path": "src\\DungeonMarketplace.Persistence\\Marketplace.Validation.cs",
+    "Match": true
+  },
+  {
+    "Path": "src\\DungeonMarketplace.Persistence\\Marketplace.Wallet.cs",
+    "Match": true
+  },
+  {
+    "Path": "src\\DungeonMarketplace.Persistence\\packages.lock.json",
+    "Match": true
+  },
+  {
+    "Path": "src\\DungeonMarketplace.Persistence\\Schema\\AccessUpgradeV2.sql",
+    "Match": true
+  },
+  {
+    "Path": "src\\DungeonMarketplace.Persistence\\Schema\\AccessV1.sql",
+    "Match": true
+  },
+  {
+    "Path": "src\\DungeonMarketplace.Persistence\\Schema\\AccessV2.sql",
+    "Match": true
+  },
+  {
+    "Path": "src\\DungeonMarketplace.Persistence\\Schema\\CatalogSchemaRows.cs",
+    "Match": true
+  },
+  {
+    "Path": "src\\DungeonMarketplace.Persistence\\Schema\\RowModels.cs",
+    "Match": true
+  },
+  {
+    "Path": "src\\DungeonMarketplace.Persistence\\Schema\\SqlUpgradeV2.sql",
+    "Match": true
+  },
+  {
+    "Path": "src\\DungeonMarketplace.Persistence\\Schema\\SqlV1.sql",
+    "Match": true
+  },
+  {
+    "Path": "src\\DungeonMarketplace.Persistence\\Schema\\SqlV2.sql",
+    "Match": true
+  },
+  {
+    "Path": "src\\DungeonMarketplace.Persistence\\SqlCatalogVariants.cs",
+    "Match": true
+  },
+  {
+    "Path": "src\\DungeonMarketplace.Persistence\\SqlEventSink.cs",
+    "Match": true
+  },
+  {
+    "Path": "src\\DungeonMarketplace.Persistence\\SqlSchemaMaintenance.cs",
+    "Match": true
+  },
+  {
+    "Path": "src\\DungeonMarketplace.Persistence\\SyncService.cs",
+    "Match": true
+  },
+  {
+    "Path": "src\\DungeonMarketplace.Persistence\\TerminalWriterLease.cs",
+    "Match": true
+  },
+  {
+    "Path": "tests\\DungeonMarketplace.Core.Data.Tests\\CodecQualification.cs",
+    "Match": true
+  },
+  {
+    "Path": "tests\\DungeonMarketplace.Core.Data.Tests\\DungeonMarketplace.Core.Data.Tests.csproj",
+    "Match": true
+  },
+  {
+    "Path": "tests\\DungeonMarketplace.Core.Data.Tests\\Infrastructure.cs",
+    "Match": true
+  },
+  {
+    "Path": "tests\\DungeonMarketplace.Core.Data.Tests\\packages.lock.json",
+    "Match": true
+  },
+  {
+    "Path": "tests\\DungeonMarketplace.Core.Data.Tests\\Program.cs",
+    "Match": true
+  },
+  {
+    "Path": "tests\\DungeonMarketplace.Core.Data.Tests\\Scenarios.Backlog.cs",
+    "Match": true
+  },
+  {
+    "Path": "tests\\DungeonMarketplace.Core.Data.Tests\\Scenarios.CatalogUpgrade.cs",
+    "Match": true
+  },
+  {
+    "Path": "tests\\DungeonMarketplace.Core.Data.Tests\\Scenarios.cs",
+    "Match": true
+  },
+  {
+    "Path": "tests\\DungeonMarketplace.Core.Data.Tests\\Scenarios.Emulator.cs",
+    "Match": true
+  },
+  {
+    "Path": "tests\\DungeonMarketplace.Core.Data.Tests\\Scenarios.EmulatorDiagnostics.cs",
+    "Match": true
+  },
+  {
+    "Path": "tests\\DungeonMarketplace.Core.Data.Tests\\Scenarios.Flow.cs",
+    "Match": true
+  },
+  {
+    "Path": "tests\\DungeonMarketplace.Core.Data.Tests\\Scenarios.Http.cs",
+    "Match": true
+  },
+  {
+    "Path": "tests\\DungeonMarketplace.Core.Data.Tests\\Scenarios.Identity.cs",
+    "Match": true
+  },
+  {
+    "Path": "tests\\DungeonMarketplace.Core.Data.Tests\\Scenarios.Indicator.cs",
+    "Match": true
+  },
+  {
+    "Path": "tests\\DungeonMarketplace.Core.Data.Tests\\Scenarios.Serial.cs",
+    "Match": true
+  },
+  {
+    "Path": "tests\\DungeonMarketplace.Core.Data.Tests\\Scenarios.SerialState.cs",
+    "Match": true
+  },
+  {
+    "Path": "tests\\DungeonMarketplace.Core.Data.Tests\\Scenarios.Sync.cs",
+    "Match": true
+  },
+  {
+    "Path": "tests\\DungeonMarketplace.Core.Data.Tests\\SerialSubstitutePeer.cs",
+    "Match": true
+  },
+  {
+    "Path": "tools\\DungeonMarketplace.FoundationProbe\\DungeonMarketplace.FoundationProbe.csproj",
+    "Match": true
+  },
+  {
+    "Path": "tools\\DungeonMarketplace.FoundationProbe\\packages.lock.json",
+    "Match": true
+  },
+  {
+    "Path": "tools\\DungeonMarketplace.FoundationProbe\\Program.cs",
+    "Match": true
+  },
+  {
+    "Path": "tools\\DungeonMarketplace.FoundationProbe\\ProviderChecks.cs",
+    "Match": true
+  },
+  {
+    "Path": "tools\\DungeonMarketplace.FoundationProbe\\SqlProvisioner.cs",
+    "Match": true
+  },
+  {
+    "Path": "tools\\DungeonMarketplace.FoundationProbe\\WpfSmokeRunner.cs",
+    "Match": true
+  },
+  {
+    "Path": "tools\\DungeonMarketplace.FunctionalProbe\\DungeonMarketplace.FunctionalProbe.csproj",
+    "Match": true
+  },
+  {
+    "Path": "tools\\DungeonMarketplace.FunctionalProbe\\packages.lock.json",
+    "Match": true
+  },
+  {
+    "Path": "tools\\DungeonMarketplace.FunctionalProbe\\Program.cs",
+    "Match": true
+  },
+  {
+    "Path": "tools\\inspect-core-data-closure.ps1",
+    "Match": true
+  },
+  {
+    "Path": "tools\\observe-core-data-runtime.ps1",
+    "Match": true
+  },
+  {
+    "Path": "tools\\publish-integrations.ps1",
+    "Match": true
+  },
+  {
+    "Path": "tools\\qualify-core-data.ps1",
+    "Match": true
+  },
+  {
+    "Path": "tools\\qualify-foundation.ps1",
+    "Match": true
+  },
+  {
+    "Path": "tools\\start-fresh-demo.ps1",
+    "Match": true
+  }
+]

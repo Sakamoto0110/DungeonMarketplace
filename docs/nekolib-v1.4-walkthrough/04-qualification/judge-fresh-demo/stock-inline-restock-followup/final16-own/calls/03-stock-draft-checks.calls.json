@@ -1,0 +1,228 @@
+[
+  {
+    "Id": "S01-cancel-account-no-create",
+    "Tool": "market_invoke",
+    "Arguments": {
+      "command": "accounts.create-cancel",
+      "correlation": "ade7a4b3-5b8e-454e-814b-ff29454f7e35"
+    },
+    "ExpectOk": true,
+    "ExpectedCode": "CommandCompleted",
+    "Expected": {
+      "data.AccountDialog": null,
+      "data.Modal.ChromeBlocked": false
+    },
+    "ExpectProtocolError": false
+  },
+  {
+    "Id": "S02-footer-menu",
+    "Tool": "market_system_menu",
+    "Arguments": {
+      "correlation": "35a4e189-4de3-4b5d-8ed6-8bb721b6e162"
+    },
+    "ExpectOk": true,
+    "ExpectedCode": "Menu",
+    "Expected": {},
+    "ExpectProtocolError": false
+  },
+  {
+    "Id": "S03-stock-route",
+    "Tool": "market_navigate",
+    "Arguments": {
+      "route": "Estoque",
+      "correlation": "f7e4c94d-dafd-42c9-8b98-227097713b6c"
+    },
+    "ExpectOk": true,
+    "ExpectedCode": "NavigationCompleted",
+    "Expected": {
+      "data.Page": "StaffStockPage"
+    },
+    "ExpectProtocolError": false
+  },
+  {
+    "Id": "S04-spring-mode",
+    "Tool": "market_select",
+    "Arguments": {
+      "target": "stock",
+      "kind": "Spring",
+      "address": 0,
+      "correlation": "2a19eca8-3408-491e-88f1-dc259e8632b6"
+    },
+    "ExpectOk": true,
+    "ExpectedCode": "Selected",
+    "Expected": {
+      "data.Stock.SpringRowCount": 3,
+      "data.Stock.Quantity": "0",
+      "data.Stock.ServiceSubmissions": 0
+    },
+    "ExpectProtocolError": false
+  },
+  {
+    "Id": "S05-minus-zero-refused",
+    "Tool": "market_stock_step",
+    "Arguments": {
+      "address": 0,
+      "delta": -1,
+      "correlation": "76cab5ae-0684-42e2-80e1-8629c39d2017"
+    },
+    "ExpectOk": false,
+    "ExpectedCode": "StepUnavailable",
+    "Expected": {},
+    "ExpectProtocolError": false
+  },
+  {
+    "Id": "S06-busy-S2-plus-refused",
+    "Tool": "market_stock_step",
+    "Arguments": {
+      "address": 1,
+      "delta": 1,
+      "correlation": "21c399f6-4db8-49f9-83d5-08034d9155b3"
+    },
+    "ExpectOk": false,
+    "ExpectedCode": "StepUnavailable",
+    "Expected": {},
+    "ExpectProtocolError": false
+  },
+  {
+    "Id": "S07-unknown-S3-plus-refused",
+    "Tool": "market_stock_step",
+    "Arguments": {
+      "address": 2,
+      "delta": 1,
+      "correlation": "7ec123ed-f53f-4131-8451-06b794c086e1"
+    },
+    "ExpectOk": false,
+    "ExpectedCode": "StepUnavailable",
+    "Expected": {},
+    "ExpectProtocolError": false
+  },
+  {
+    "Id": "S08-unallocated-S16-absent",
+    "Tool": "market_stock_step",
+    "Arguments": {
+      "address": 15,
+      "delta": 1,
+      "correlation": "664b945d-593f-40e2-8fcd-f7a5b387575e"
+    },
+    "ExpectOk": false,
+    "ExpectedCode": "StepUnavailable",
+    "Expected": {},
+    "ExpectProtocolError": false
+  },
+  {
+    "Id": "S09-plus-one",
+    "Tool": "market_stock_step",
+    "Arguments": {
+      "address": 0,
+      "delta": 1,
+      "correlation": "ee693970-75a7-48f2-82c9-3479f4fe0b6e"
+    },
+    "ExpectOk": true,
+    "ExpectedCode": "DraftStepped",
+    "Expected": {},
+    "ExpectProtocolError": false
+  },
+  {
+    "Id": "S10-plus-two",
+    "Tool": "market_stock_step",
+    "Arguments": {
+      "address": 0,
+      "delta": 1,
+      "correlation": "7f2a51ac-914f-4df1-8feb-c73c5dba1069"
+    },
+    "ExpectOk": true,
+    "ExpectedCode": "DraftStepped",
+    "Expected": {},
+    "ExpectProtocolError": false
+  },
+  {
+    "Id": "S11-plus-to-capacity-three",
+    "Tool": "market_stock_step",
+    "Arguments": {
+      "address": 0,
+      "delta": 1,
+      "correlation": "de7d4577-6485-4847-8a44-57a8b05207d7"
+    },
+    "ExpectOk": true,
+    "ExpectedCode": "DraftStepped",
+    "Expected": {},
+    "ExpectProtocolError": false
+  },
+  {
+    "Id": "S12-over-capacity-refused",
+    "Tool": "market_stock_step",
+    "Arguments": {
+      "address": 0,
+      "delta": 1,
+      "correlation": "62a9bdf8-6942-48da-8ad6-479e8740c39e"
+    },
+    "ExpectOk": false,
+    "ExpectedCode": "StepUnavailable",
+    "Expected": {},
+    "ExpectProtocolError": false
+  },
+  {
+    "Id": "S13-minus-draft-only",
+    "Tool": "market_stock_step",
+    "Arguments": {
+      "address": 0,
+      "delta": -1,
+      "correlation": "7b53aaec-36fe-45dd-8818-dd3a5bfc0edc"
+    },
+    "ExpectOk": true,
+    "ExpectedCode": "DraftStepped",
+    "Expected": {
+      "data.Stock.Slot.OnHand": 2,
+      "data.Stock.ServiceSubmissions": 0
+    },
+    "ExpectProtocolError": false
+  },
+  {
+    "Id": "S14-minus-draft-to-one",
+    "Tool": "market_stock_step",
+    "Arguments": {
+      "address": 0,
+      "delta": -1,
+      "correlation": "2c45fffe-e839-45ad-8e3f-dddbb377e2e5"
+    },
+    "ExpectOk": true,
+    "ExpectedCode": "DraftStepped",
+    "Expected": {},
+    "ExpectProtocolError": false
+  },
+  {
+    "Id": "S15-context-save-native-checkpoint",
+    "Tool": "market_snapshot",
+    "Arguments": {},
+    "ExpectOk": true,
+    "ExpectedCode": "Snapshot",
+    "Expected": {},
+    "ExpectProtocolError": false
+  },
+  {
+    "Id": "S16-old-shortcut-absent",
+    "Tool": "market_invoke",
+    "Arguments": {
+      "command": "stock.open-catalog",
+      "correlation": "6bea9884-1598-4d02-8926-a8a9fe1550ab"
+    },
+    "ExpectOk": false,
+    "ExpectedCode": "CommandUnavailable",
+    "Expected": {},
+    "ExpectProtocolError": false
+  },
+  {
+    "Id": "S17-quantity-field-absent",
+    "Tool": "market_set_field",
+    "Arguments": {
+      "target": "stock",
+      "field": "quantity",
+      "value": "2",
+      "correlation": "e0d5a2f4-7ab2-4192-892d-8579ce47d724"
+    },
+    "ExpectOk": false,
+    "ExpectedCode": "FieldUnavailable",
+    "Expected": {},
+    "ExpectProtocolError": false
+  }
+]

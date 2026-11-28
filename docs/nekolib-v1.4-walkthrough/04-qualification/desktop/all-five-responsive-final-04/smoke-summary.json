@@ -1,0 +1,106 @@
+[
+  {
+    "Scene": "home-max",
+    "Passed": true,
+    "Handshake": true,
+    "Placement": true,
+    "Ping": true,
+    "Status": true
+  },
+  {
+    "Scene": "home-min",
+    "Passed": false,
+    "Handshake": true,
+    "Placement": false,
+    "Ping": true,
+    "Status": true
+  },
+  {
+    "Scene": "home-min-recheck",
+    "Passed": false,
+    "Handshake": true,
+    "Placement": false,
+    "Ping": true,
+    "Status": true
+  },
+  {
+    "Scene": "locker-max",
+    "Passed": true,
+    "Handshake": true,
+    "Placement": true,
+    "Ping": true,
+    "Status": true
+  },
+  {
+    "Scene": "locker-max-clean",
+    "Passed": true,
+    "Handshake": true,
+    "Placement": true,
+    "Ping": true,
+    "Status": true
+  },
+  {
+    "Scene": "locker-max-stable",
+    "Passed": true,
+    "Handshake": true,
+    "Placement": true,
+    "Ping": true,
+    "Status": true
+  },
+  {
+    "Scene": "locker-min",
+    "Passed": false,
+    "Handshake": true,
+    "Placement": false,
+    "Ping": true,
+    "Status": true
+  },
+  {
+    "Scene": "login-max",
+    "Passed": true,
+    "Handshake": true,
+    "Placement": true,
+    "Ping": true,
+    "Status": true
+  },
+  {
+    "Scene": "login-min",
+    "Passed": false,
+    "Handshake": true,
+    "Placement": false,
+    "Ping": true,
+    "Status": true
+  },
+  {
+    "Scene": "signup-max",
+    "Passed": true,
+    "Handshake": true,
+    "Placement": true,
+    "Ping": true,
+    "Status": true
+  },
+  {
+    "Scene": "signup-min",
+    "Passed": false,
+    "Handshake": true,
+    "Placement": false,
+    "Ping": true,
+    "Status": true
+  },
+  {
+    "Scene": "spring-max",
+    "Passed": true,
+    "Handshake": true,
+    "Placement": true,
+    "Ping": true,
+    "Status": true
+  },
+  {
+    "Scene": "spring-min",
+    "Passed": false,
+    "Handshake": true,
+    "Placement": false,
+    "Ping": true,
+    "Status": true
+  }
+]

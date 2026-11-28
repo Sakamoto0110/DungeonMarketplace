@@ -1,0 +1,84 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>NekoLib.Telemetry</name>
+    </assembly>
+    <members>
+        <member name="T:NekoLib.Telemetry.TelemetryPipeline">
+            <summary>
+            In-process operation telemetry pipeline. Version 1 intentionally keeps
+            raw completed operations in bounded memory and does not persist them.
+            <para/>
+            Completion is synchronous: <c>Complete</c> retains the operation and then
+            dispatches it to every sink inline, in registration order, before it
+            returns. All sinks therefore observe one identical order, which is also
+            the retained order. A slow sink applies backpressure to every completing
+            thread.
+            </summary>
+        </member>
+        <member name="M:NekoLib.Telemetry.TelemetryPipeline.#ctor(NekoLib.Telemetry.TelemetryPipelineOptions,NekoLib.Core.Telemetry.ITelemetrySink[])">
+            <summary>
+            Creates a pipeline with a captured options snapshot and a copied set
+            of sinks. Null sink elements are ignored, and the pipeline does not
+            own or dispose accepted sinks.
+            </summary>
+            <param name="options">Options to capture, or <c>null</c> for defaults.</param>
+            <param name="sinks">Sinks invoked synchronously in registration order.</param>
+            <exception cref="T:System.ArgumentOutOfRangeException">
+            <see cref="P:NekoLib.Telemetry.TelemetryPipelineOptions.RecentOperationCapacity"/> is less than 1.
+            </exception>
+        </member>
+        <member name="M:NekoLib.Telemetry.TelemetryPipeline.CopySinks(NekoLib.Core.Telemetry.ITelemetrySink[])">
+            <summary>
+            Takes the pipeline's own copy of the sink set. A caller that passes an
+            explicitly constructed array keeps a reference to it, and swapping an
+            element afterwards must not re-target dispatch. Null elements are
+            dropped once here rather than being re-checked on every completion.
+            </summary>
+        </member>
+        <member name="M:NekoLib.Telemetry.TelemetryPipeline.StartOperation(System.String,System.String,System.String,System.String,System.Collections.Generic.IReadOnlyDictionary{System.String,System.Object})">
+            <summary>
+            Starts one caller-owned operation. A blank <paramref name="operationId"/>
+            is replaced by a generated identifier and a blank
+            <paramref name="parentOperationId"/> is normalized to <c>null</c>.
+            Initial dimensions are copied immediately; terminal dimensions
+            supplied to <c>Complete</c> override them on a key collision.
+            <para/>
+            The caller owns the single explicit terminal. An operation that is
+            never completed is simply never recorded, and the pipeline keeps no
+            reference to it.
+            </summary>
+            <param name="module">Non-blank producer module name.</param>
+            <param name="name">Non-blank operation name.</param>
+            <param name="operationId">Caller-supplied operation identifier, or <c>null</c>/blank to generate one.</param>
+            <param name="parentOperationId">Optional parent correlation identifier; blank values become <c>null</c>.</param>
+            <param name="dimensions">Optional initial dimensions, copied with ordinal key comparison.</param>
+            <returns>A caller-owned operation that is retained only after its first completion.</returns>
+            <exception cref="T:System.ArgumentException"><paramref name="module"/> or <paramref name="name"/> is blank.</exception>
+        </member>
+        <member name="M:NekoLib.Telemetry.TelemetryPipeline.GetRecentOperations(System.Int32)">
+            <summary>
+            Returns the newest completed operations in completion order, bounded by
+            <paramref name="maxOperations"/> and by the configured capacity. The
+            result is a fresh collection over models that never change again.
+            <para/>
+            Retention happens before sink dispatch and takes a separate lock, so a
+            snapshot is never blocked by a slow sink.
+            </summary>
+            <param name="maxOperations">Maximum number of newest operations to return.</param>
+            <returns>A detached collection in completion order, or an empty collection for a non-positive limit.</returns>
+        </member>
+        <member name="T:NekoLib.Telemetry.TelemetryPipelineOptions">
+            <summary>
+            Configures the bounded in-memory history owned by a <see cref="T:NekoLib.Telemetry.TelemetryPipeline"/>.
+            Values are captured when the pipeline is constructed.
+            </summary>
+        </member>
+        <member name="P:NekoLib.Telemetry.TelemetryPipelineOptions.RecentOperationCapacity">
+            <summary>
+            Gets or sets the maximum number of completed operations retained for
+            snapshots. The default is 1024 and the value must be at least 1.
+            </summary>
+        </member>
+    </members>
+</doc>

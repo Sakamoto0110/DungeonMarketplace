@@ -1,0 +1,43 @@
+{
+  "GeneratedUtc": "2026-11-25T00:22:19.901146+00:00",
+  "RunId": "core-sync-fix-attempt-02",
+  "Contract": "dmp-contracts/1.2.1",
+  "SchemaAndCoreDtosChanged": false,
+  "UnchangedComparedWithCandidate02": [
+    {
+      "Path": "src/DungeonMarketplace.Core/Contracts.cs",
+      "Bytes": 10179,
+      "Sha256": "96556A06F9B5CC9525A31AD53AAC662F05F2B10733AC9AAACCDA16BB9374D80C"
+    },
+    {
+      "Path": "src/DungeonMarketplace.Core/CommitContracts.cs",
+      "Bytes": 3048,
+      "Sha256": "7D0940BCB0EC9AE5C4BC6B57590C66AB442AB125D686B1BD043563B1B7B08AEF"
+    },
+    {
+      "Path": "src/DungeonMarketplace.Persistence/Schema/RowModels.cs",
+      "Bytes": 9817,
+      "Sha256": "2F33246CC4466C7E369B54CE8B46835DA29245AA79799B81A7598B3C339C3510"
+    },
+    {
+      "Path": "src/DungeonMarketplace.Persistence/Schema/AccessV1.sql",
+      "Bytes": 8455,
+      "Sha256": "A04FF049D8899074F019617E251C2AAA7836A616F66262B676F9535F6B87BC5F"
+    },
+    {
+      "Path": "src/DungeonMarketplace.Persistence/Schema/SqlV1.sql",
+      "Bytes": 8017,
+      "Sha256": "BC9F8A6D03F920F282BB7CA625A124F429BD54E695DF444260B1D924C6810100"
+    }
+  ],
+  "Amendment": {
+    "Path": "contracts/v1.2.1/delta.md",
+    "Bytes": 4555,
+    "Sha256": "5616CA47B5B050341FC2902A792C511E7F62DEAF7192C40F69B91D4460557571"
+  },
+  "HistoricalFreeze": {
+    "Path": "qualification/core-data/schema-freeze-final.json",
+    "Bytes": 2528,
+    "Sha256": "74A1BA238DA1F98A896D3EBF564EB8C0CA8F8C00F2ED5FAD53B9F4EB1C5CAA44"
+  }
+}

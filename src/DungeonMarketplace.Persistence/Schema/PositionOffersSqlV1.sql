@@ -1,0 +1,2 @@
+CREATE TABLE [DmpCurrentFreshFeature] ([FeatureKey] nvarchar(100) NOT NULL, [Version] int NOT NULL, [DdlHash] nvarchar(64) NOT NULL, [AppliedUtc] nvarchar(40) NOT NULL, CONSTRAINT [PK_DmpCurrentFreshFeature] PRIMARY KEY ([FeatureKey]));
+CREATE TABLE [DmpSlotOfferRow] ([TerminalId] nvarchar(64) NOT NULL, [SlotId] nvarchar(36) NOT NULL, [ProductId] nvarchar(36) NOT NULL, [UnitPrice] bigint NOT NULL, [Revision] bigint NOT NULL, CONSTRAINT [PK_DmpSlotOfferRow] PRIMARY KEY ([TerminalId],[SlotId]));

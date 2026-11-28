@@ -1,0 +1,94 @@
+Window: "NEKO MARKETPLACE — Demonstração", App: DungeonMarketplace.Desktop.exe.
+	0 window NEKO MARKETPLACE — Demonstração Secondary Actions: Raise
+		1 title bar (settable, string) Value: NEKO MARKETPLACE — Demonstração
+			2 menu bar System ID: MenuBar
+				3 menu item System
+			4 button Minimize
+			5 button Restore
+			6 button Close
+		7 text (disabled) N
+		8 text (disabled) NEKO
+		9 text (disabled) MARKETPLACE
+		10 button (disabled) ♙ Entrar ID: AccountButton
+			11 text (disabled) ♙ Entrar
+		12 text (disabled) POSTO DA GUILDA · TERMINAL 01
+		13 text (disabled) DEMONSTRAÇÃO
+		32 button (disabled) ID: SpringModeButton
+			33 text (disabled) ♧
+			34 text (disabled) Spring
+			35 text (disabled) Suprimentos
+		36 button (disabled) ID: LockerModeButton
+			37 text (disabled) ▦
+			38 text (disabled) Locker
+			39 text (disabled) Exemplares
+		40 button (disabled) ← Voltar ID: BackButton
+			41 text (disabled) ← Voltar
+		23 button (disabled) ⌂ Início
+			24 text (disabled) ⌂ Início
+		25 button (disabled) ♙ Minha conta
+			26 text (disabled) ♙ Minha conta
+		27 text (disabled) AMBIENTE DE DEMONSTRAÇÃO
+		28 button (disabled) ↓
+			29 text (disabled) ↓
+		30 button (disabled) ⌁ Sistema ID: StaffButton
+			31 text (disabled) ⌁ Sistema
+		42 custom (disabled) ID: SpringPage
+			43 text (disabled) SUPRIMENTOS DE AVENTURA
+			44 button (disabled) Atualizar
+				45 text (disabled) Atualizar
+			46 text (disabled) Prepare sua jornada.
+			47 text (disabled) Escolha um produto e a quantidade para retirada no canal indicado.
+			48 pane (disabled)
+				49 button (disabled) Canal S1 • Oil of Etherealness selecionado
+					50 text (disabled) ♧
+					51 text (disabled) CANAL S1
+					52 text (disabled) Oil of Etherealness
+					53 text (disabled) Suprimento · retirada por unidade
+					54 text (disabled) 6 disponíveis
+					55 text (disabled) 10 créditos
+				56 button (disabled) Canal S2 • vazio
+					57 text (disabled) ♧
+					58 text (disabled) CANAL S2
+					59 text (disabled) Canal sem produto
+					60 text (disabled) Aguardando preparação da equipe
+					61 text (disabled) 0 disponíveis
+					62 text (disabled) —
+				63 button (disabled) Canal S3 • vazio
+					64 text (disabled) ♧
+					65 text (disabled) CANAL S3
+					66 text (disabled) Canal sem produto
+					67 text (disabled) Aguardando preparação da equipe
+					68 text (disabled) 0 disponíveis
+					69 text (disabled) —
+			70 text (disabled) SUA SELEÇÃO
+			71 text (disabled) Oil of Etherealness
+			72 button (disabled) −
+				73 text (disabled) −
+			74 text field (edit) (disabled, settable, string) Value: 2
+			75 button (disabled) +
+				76 text (disabled) +
+			77 text (disabled) Quantidade
+			78 button (disabled) Comprar seleção →
+				79 text (disabled) Comprar seleção →
+			80 text (disabled) 20 créditos
+		81 custom ID: LoginDialog
+			82 button ×
+				83 text ×
+			84 text CONTA
+			85 text Entre na sua conta.
+			86 text Sua seleção será mantida após entrar.
+			87 pane
+				88 text Nome de usuário
+				89 text field (edit) (settable, string) Nome de usuário Value: aventureiro_demo
+				90 text Senha
+				91 text field (edit) (settable, string) Senha
+			92 button Cancelar
+				93 text Cancelar
+			94 button Entrar
+				95 text Entrar
+			96 button Criar conta
+				97 text Criar conta
+
+Document text: ```
+●●●●●●●●●●●●●●●●●
+```

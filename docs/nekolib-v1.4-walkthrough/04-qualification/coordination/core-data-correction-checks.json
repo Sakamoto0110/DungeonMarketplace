@@ -1,0 +1,43 @@
+{
+  "CheckedUtc": "2026-11-25T00:22:19.7539921Z",
+  "RunId": "core-sync-fix-attempt-02",
+  "Checks": [
+    {
+      "Manifest": "source-manifest.json",
+      "Files": 45,
+      "Passed": true,
+      "Failures": []
+    },
+    {
+      "Manifest": "published-output-manifest.json",
+      "Files": 47,
+      "Passed": true,
+      "Failures": []
+    }
+  ],
+  "Acceptance": "Accepted corrected headless Core/Data/T06; real integrations pending",
+  "ProductWriters": "Frozen by consumer owner",
+  "ArtifactFiles": 32,
+  "ArtifactFailures": [],
+  "SuppliedPacketHashChecks": [
+    {
+      "File": "artifact-manifest.json",
+      "Passed": true
+    },
+    {
+      "File": "schema-contract-freeze.json",
+      "Passed": true
+    },
+    {
+      "File": "final-report.md",
+      "Passed": true
+    }
+  ],
+  "VerdictSha256": "1D69643889682D2D0034AE529AE72B33D4CFABCC6B5DE3F4204D11F506712788",
+  "AcceptedUtc": "2026-11-25T00:34:50.970638Z",
+  "FinalJudgeArtifacts": {
+    "Count": 15,
+    "Failures": [],
+    "Passed": true
+  }
+}

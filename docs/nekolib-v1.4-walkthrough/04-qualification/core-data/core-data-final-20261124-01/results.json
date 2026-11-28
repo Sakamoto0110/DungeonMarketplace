@@ -1,0 +1,1058 @@
+{
+  "RunId": "core-data-final-20261124-01",
+  "GeneratedUtc": "2026-11-24T23:12:58.8137475+00:00",
+  "SqlDatabase": "DungeonMarketplace_CoreData_87576dd41384",
+  "LoginName": "dmp_core_87576dd41384",
+  "Passed": true,
+  "Cases": [
+    {
+      "Id": "B02-WELCOME",
+      "Name": "Durable signup and one welcome effect",
+      "Passed": true,
+      "ElapsedMs": 2138,
+      "Dependencies": {
+        "Access": "Real ACE 16 x64",
+        "Sql": "Real dedicated SQL Server",
+        "Board": "Substitute when exercised; no serial",
+        "Catalog": "Substitute source / real SQL master when exercised",
+        "Clock": "Accelerated substitute for cycle/lease time"
+      },
+      "Evidence": {
+        "FirstUser": "e95dfbae-cfad-4ea3-b9fc-6aee443cd2cc",
+        "SecondUser": "7ad124b8-d053-488c-a50e-6219c8d63a37",
+        "PostedPerUser": 1000,
+        "WelcomeEffects": 2,
+        "SqlReceipts": 7,
+        "DistinctSaltAndVerifier": true,
+        "NoSecretInEvents": true,
+        "Counts": {
+          "Terminal": "DMP-d9e5696908b39dc33dd0a382",
+          "Ledger": 2,
+          "Holds": 0,
+          "OnHand": 0,
+          "OutboxPending": 0,
+          "OutboxConflicts": 0,
+          "ActuationCommands": 0,
+          "ReadOnlyProbes": 0
+        }
+      }
+    },
+    {
+      "Id": "X17-PARTIAL",
+      "Name": "Real-store partial Spring and original-hold D10",
+      "Passed": true,
+      "ElapsedMs": 2877,
+      "Dependencies": {
+        "Access": "Real ACE 16 x64",
+        "Sql": "Real dedicated SQL Server",
+        "Board": "Substitute when exercised; no serial",
+        "Catalog": "Substitute source / real SQL master when exercised",
+        "Clock": "Accelerated substitute for cycle/lease time"
+      },
+      "Evidence": {
+        "Purchase": "4708bca4-66e0-465e-8ed2-47df60449e80",
+        "UnknownAttempt": "c2a6491d-d78b-4bed-a861-026fbd088ab2",
+        "Before": {
+          "UserId": "d259554e-d7d1-4ec6-a776-aed75cb80314",
+          "PostedCredits": 990,
+          "HeldCredits": 10,
+          "AvailableCredits": 980
+        },
+        "After": {
+          "UserId": "d259554e-d7d1-4ec6-a776-aed75cb80314",
+          "PostedCredits": 980,
+          "HeldCredits": 0,
+          "AvailableCredits": 980
+        },
+        "OnHand": 1,
+        "Resolution": "8c902bdb-ffb3-44f3-9410-5d464ac0591b",
+        "ActuationCommands": 2,
+        "ReadOnlyProbes": 0,
+        "SqlLedgerRows": 3,
+        "Counts": {
+          "Terminal": "DMP-57e6b6b632877dc07971d229",
+          "Ledger": 3,
+          "Holds": 0,
+          "OnHand": 1,
+          "OutboxPending": 0,
+          "OutboxConflicts": 0,
+          "ActuationCommands": 2,
+          "ReadOnlyProbes": 0
+        }
+      }
+    },
+    {
+      "Id": "I02-STAFF",
+      "Name": "Staff provisioning preservation and persisted role authorization",
+      "Passed": true,
+      "ElapsedMs": 881,
+      "Dependencies": {
+        "Access": "Real ACE 16 x64",
+        "Sql": "Real dedicated SQL Server",
+        "Board": "Substitute when exercised; no serial",
+        "Catalog": "Substitute source / real SQL master when exercised",
+        "Clock": "Accelerated substitute for cycle/lease time"
+      },
+      "Evidence": {
+        "SeedPreservedPassword": true,
+        "SeedPreservedRole": "Common",
+        "SnapshotReadMs": 0,
+        "Algorithm": "PBKDF2-SHA256",
+        "Version": 1,
+        "Iterations": 120000,
+        "ProfileMs": [
+          13,
+          13,
+          12
+        ],
+        "MedianProfileMs": 13,
+        "WorkFactorScope": "Demo interactive default; actual timing, no test acceleration of password hashing",
+        "WelcomeEntries": 1
+      }
+    },
+    {
+      "Id": "I04-KEYS",
+      "Name": "Protected key restore/rotation/collision/missing-key failure",
+      "Passed": true,
+      "ElapsedMs": 1255,
+      "Dependencies": {
+        "Access": "Real ACE 16 x64",
+        "Sql": "Real dedicated SQL Server",
+        "Board": "Substitute when exercised; no serial",
+        "Catalog": "Substitute source / real SQL master when exercised",
+        "Clock": "Accelerated substitute for cycle/lease time"
+      },
+      "Evidence": {
+        "RotatedVersion": 2,
+        "DatabaseAuthorityVersionAfterFailedCandidate": 2,
+        "MissingKeysFailedClosed": true,
+        "CanonicalCollisionPreserved": true,
+        "PairedBackupRestore": true,
+        "PostedCredits": 1000
+      }
+    },
+    {
+      "Id": "T03-CLAIMS",
+      "Name": "Real provider uniqueness and second-process writer lease",
+      "Passed": true,
+      "ElapsedMs": 2175,
+      "Dependencies": {
+        "Access": "Real ACE 16 x64",
+        "Sql": "Real dedicated SQL Server",
+        "Board": "Substitute when exercised; no serial",
+        "Catalog": "Substitute source / real SQL master when exercised",
+        "Clock": "Accelerated substitute for cycle/lease time"
+      },
+      "Evidence": {
+        "ProviderClaims": [
+          "username",
+          "email-index",
+          "board-address",
+          "welcome-effect",
+          "stream-version",
+          "unit-attempt",
+          "unit-hold"
+        ],
+        "SecondProcessExit": 17,
+        "SqlPhysicalAliasRejected": true,
+        "Purchase": "9d0dc488-04b7-4d4b-b6e1-8649a4bc48ca",
+        "Counts": {
+          "Terminal": "DMP-42f3284df95324ee4493e6d7",
+          "Ledger": 2,
+          "Holds": 0,
+          "OnHand": 2,
+          "OutboxPending": 0,
+          "OutboxConflicts": 0,
+          "ActuationCommands": 1,
+          "ReadOnlyProbes": 0
+        }
+      }
+    },
+    {
+      "Id": "T03-SCHEMA",
+      "Name": "Incompatible schema and corrupt durable state stop admission",
+      "Passed": true,
+      "ElapsedMs": 2912,
+      "Dependencies": {
+        "Access": "Real ACE 16 x64",
+        "Sql": "Real dedicated SQL Server",
+        "Board": "Substitute when exercised; no serial",
+        "Catalog": "Substitute source / real SQL master when exercised",
+        "Clock": "Accelerated substitute for cycle/lease time"
+      },
+      "Evidence": {
+        "Variants": [
+          {
+            "Kind": "Version",
+            "OpenRejected": true,
+            "WriterLeaseReleased": true,
+            "ActuationCommands": 0
+          },
+          {
+            "Kind": "Fingerprint",
+            "OpenRejected": true,
+            "WriterLeaseReleased": true,
+            "ActuationCommands": 0
+          },
+          {
+            "Kind": "StockMovementDivergence",
+            "StartupRejected": true,
+            "ActuationCommands": 0
+          },
+          {
+            "Kind": "RemoteVersion",
+            "ApplyRejected": true,
+            "RemoteEffects": 0
+          }
+        ]
+      }
+    },
+    {
+      "Id": "B04-INVENTORY",
+      "Name": "Import/approval zero stock, roles, capacity, placement and frozen service reads",
+      "Passed": true,
+      "ElapsedMs": 2974,
+      "Dependencies": {
+        "Access": "Real ACE 16 x64",
+        "Sql": "Real dedicated SQL Server",
+        "Board": "Substitute when exercised; no serial",
+        "Catalog": "Substitute source / real SQL master when exercised",
+        "Clock": "Accelerated substitute for cycle/lease time"
+      },
+      "Evidence": {
+        "ImportedProduct": "2ef1b11a-28d7-4870-82e8-21ca50734f22",
+        "Exemplar": "adbc277a-e1f6-4b35-9c19-207062be9151",
+        "InitialStockAfterImport": 0,
+        "PlacedLocker": "63a4c1b2-1265-403d-806c-86acfa61076b",
+        "ReplenishedOnHand": 5,
+        "Counts": {
+          "Terminal": "DMP-16438babdc99173cbf8e25a3",
+          "Ledger": 1,
+          "Holds": 0,
+          "OnHand": 6,
+          "OutboxPending": 0,
+          "OutboxConflicts": 0,
+          "ActuationCommands": 0,
+          "ReadOnlyProbes": 0
+        }
+      }
+    },
+    {
+      "Id": "B05-CONCURRENT",
+      "Name": "Wallet/slot races, quote revalidation, replay and overflow rejection",
+      "Passed": true,
+      "ElapsedMs": 4122,
+      "Dependencies": {
+        "Access": "Real ACE 16 x64",
+        "Sql": "Real dedicated SQL Server",
+        "Board": "Substitute when exercised; no serial",
+        "Catalog": "Substitute source / real SQL master when exercised",
+        "Clock": "Accelerated substitute for cycle/lease time"
+      },
+      "Evidence": {
+        "WalletRaceCodes": [
+          "Succeeded",
+          "InsufficientCredit"
+        ],
+        "SlotRaceCodes": [
+          "Succeeded",
+          "InsufficientStock"
+        ],
+        "ReplayPurchase": "3d7019fd-50fb-44e6-b0a2-daf121a7ed19",
+        "ActuationCommands": 3,
+        "BeforeInvalidRequests": {
+          "Terminal": "DMP-e25d701d694cfee2cf3a8133",
+          "Ledger": 2,
+          "Holds": 0,
+          "OnHand": 1,
+          "OutboxPending": 24,
+          "OutboxConflicts": 0,
+          "ActuationCommands": 1,
+          "ReadOnlyProbes": 0
+        },
+        "HealthyAfterInvalidRequests": true
+      }
+    },
+    {
+      "Id": "W01-NUMERIC",
+      "Name": "Exact Int64 price, quote overflow and pre-dispatch rejection",
+      "Passed": true,
+      "ElapsedMs": 1741,
+      "Dependencies": {
+        "Access": "Real ACE 16 x64",
+        "Sql": "Real dedicated SQL Server",
+        "Board": "Substitute when exercised; no serial",
+        "Catalog": "Substitute source / real SQL master when exercised",
+        "Clock": "Accelerated substitute for cycle/lease time"
+      },
+      "Evidence": {
+        "ExactMaximumPrice": 9223372036854775807,
+        "RejectedAvailableThreeRequestFour": true,
+        "QuoteRevalidation": true,
+        "NoActuation": true,
+        "FinalPrice": 11,
+        "Projection": {
+          "Receipts": 12,
+          "LedgerEntries": 1,
+          "ActiveHeldCredits": 0,
+          "PostedCredits": 1000,
+          "OnHand": 3,
+          "Attempts": 0,
+          "Resolutions": 0,
+          "Audits": 11,
+          "ExactEventBytesAndHashes": true,
+          "StreamVersions": {
+            "account:0d5ff90b-72da-4204-bd9d-8c901a5c816a": 1,
+            "account:2af26280-45fd-491d-b156-dfcd11981f64": 1,
+            "account:f292d340-6824-40df-bde3-95b7e7b13078": 1,
+            "account:f9823fe9-48a0-42e2-95dc-a669427dcb16": 1,
+            "product:7dbf83f1-11b6-4f38-b2f7-9b22eb690f85": 5,
+            "slot:74270d2b-1bc4-4f72-b72c-a7b50e5961e3": 2,
+            "wallet:f292d340-6824-40df-bde3-95b7e7b13078": 1
+          },
+          "ActuationCommands": 0,
+          "ReadOnlyProbes": 0
+        }
+      }
+    },
+    {
+      "Id": "W05-REFUND",
+      "Name": "Own history and bounded admin-only linked refunds",
+      "Passed": true,
+      "ElapsedMs": 2136,
+      "Dependencies": {
+        "Access": "Real ACE 16 x64",
+        "Sql": "Real dedicated SQL Server",
+        "Board": "Substitute when exercised; no serial",
+        "Catalog": "Substitute source / real SQL master when exercised",
+        "Clock": "Accelerated substitute for cycle/lease time"
+      },
+      "Evidence": {
+        "Purchase": "64aa5730-30d8-43f4-908d-5f66c7913c14",
+        "OriginalCharge": "1f23047f-caca-4b2d-8ab4-85d80f1133c4",
+        "Refund": "f0a76dd7-afaa-4377-9c3f-fddcfc1fb9c3",
+        "Posted": 1000,
+        "OnHand": 2,
+        "HistoricalPostedTotal": 10,
+        "Counts": {
+          "Terminal": "DMP-f642f72c022d2600a6f84f29",
+          "Ledger": 4,
+          "Holds": 0,
+          "OnHand": 2,
+          "OutboxPending": 0,
+          "OutboxConflicts": 0,
+          "ActuationCommands": 1,
+          "ReadOnlyProbes": 0
+        }
+      }
+    },
+    {
+      "Id": "D10-ROLES",
+      "Name": "All resolver roles/outcomes, evidence/reason/enum and Locker negatives",
+      "Passed": true,
+      "ElapsedMs": 17529,
+      "Dependencies": {
+        "Access": "Real ACE 16 x64",
+        "Sql": "Real dedicated SQL Server",
+        "Board": "Substitute when exercised; no serial",
+        "Catalog": "Substitute source / real SQL master when exercised",
+        "Clock": "Accelerated substitute for cycle/lease time"
+      },
+      "Evidence": {
+        "Branches": [
+          {
+            "Role": "Operator",
+            "Outcome": "Fulfilled",
+            "Kind": "Spring",
+            "PostedCredits": 990,
+            "HeldCredits": 0,
+            "ActuationCommands": 1
+          },
+          {
+            "Role": "Operator",
+            "Outcome": "NoEffect",
+            "Kind": "Spring",
+            "PostedCredits": 1000,
+            "HeldCredits": 0,
+            "ActuationCommands": 1
+          },
+          {
+            "Role": "Administrator",
+            "Outcome": "Fulfilled",
+            "Kind": "Locker",
+            "PostedCredits": 990,
+            "HeldCredits": 0,
+            "ActuationCommands": 1
+          },
+          {
+            "Role": "Administrator",
+            "Outcome": "NoEffect",
+            "Kind": "Locker",
+            "PostedCredits": 1000,
+            "HeldCredits": 0,
+            "ActuationCommands": 1
+          },
+          {
+            "Role": "Superuser",
+            "Outcome": "Fulfilled",
+            "Kind": "Spring",
+            "PostedCredits": 990,
+            "HeldCredits": 0,
+            "ActuationCommands": 1
+          },
+          {
+            "Role": "Superuser",
+            "Outcome": "NoEffect",
+            "Kind": "Spring",
+            "PostedCredits": 1000,
+            "HeldCredits": 0,
+            "ActuationCommands": 1
+          }
+        ],
+        "LockerContentNegative": true,
+        "AcceptedUncollectedLocker": true,
+        "KnownNoSendActuationCount": 0
+      }
+    },
+    {
+      "Id": "X08-LOCAL-FAILURES",
+      "Name": "Real local rollback at admission/dispatch/settlement and recovery",
+      "Passed": true,
+      "ElapsedMs": 6360,
+      "Dependencies": {
+        "Access": "Real ACE 16 x64",
+        "Sql": "Real dedicated SQL Server",
+        "Board": "Substitute when exercised; no serial",
+        "Catalog": "Substitute source / real SQL master when exercised",
+        "Clock": "Accelerated substitute for cycle/lease time"
+      },
+      "Evidence": {
+        "Variants": [
+          {
+            "Cut": "Admit",
+            "Before": {
+              "Terminal": "DMP-3009bc0c291d842806d5076d",
+              "Ledger": 1,
+              "Holds": 0,
+              "OnHand": 3,
+              "OutboxPending": 0,
+              "OutboxConflicts": 0,
+              "ActuationCommands": 0,
+              "ReadOnlyProbes": 0
+            },
+            "After": {
+              "Terminal": "DMP-3009bc0c291d842806d5076d",
+              "Ledger": 1,
+              "Holds": 0,
+              "OnHand": 3,
+              "OutboxPending": 0,
+              "OutboxConflicts": 0,
+              "ActuationCommands": 0,
+              "ReadOnlyProbes": 0
+            },
+            "Wallet": {
+              "UserId": "e5336d15-e221-43aa-92a9-3f6ad730b7a1",
+              "PostedCredits": 1000,
+              "HeldCredits": 0,
+              "AvailableCredits": 1000
+            }
+          },
+          {
+            "Cut": "MarkDispatch",
+            "Before": {
+              "Terminal": "DMP-97f51f9b229676e1e05cc45e",
+              "Ledger": 1,
+              "Holds": 0,
+              "OnHand": 3,
+              "OutboxPending": 0,
+              "OutboxConflicts": 0,
+              "ActuationCommands": 0,
+              "ReadOnlyProbes": 0
+            },
+            "After": {
+              "Terminal": "DMP-97f51f9b229676e1e05cc45e",
+              "Ledger": 1,
+              "Holds": 0,
+              "OnHand": 3,
+              "OutboxPending": 0,
+              "OutboxConflicts": 0,
+              "ActuationCommands": 0,
+              "ReadOnlyProbes": 0
+            },
+            "Wallet": {
+              "UserId": "df0c6911-411c-4cb9-8719-a6e2767c12d6",
+              "PostedCredits": 1000,
+              "HeldCredits": 0,
+              "AvailableCredits": 1000
+            }
+          },
+          {
+            "Cut": "Disposition",
+            "Before": {
+              "Terminal": "DMP-ef95e9a7508790cdf5948876",
+              "Ledger": 1,
+              "Holds": 0,
+              "OnHand": 3,
+              "OutboxPending": 0,
+              "OutboxConflicts": 0,
+              "ActuationCommands": 0,
+              "ReadOnlyProbes": 0
+            },
+            "After": {
+              "Terminal": "DMP-ef95e9a7508790cdf5948876",
+              "Ledger": 1,
+              "Holds": 1,
+              "OnHand": 3,
+              "OutboxPending": 0,
+              "OutboxConflicts": 0,
+              "ActuationCommands": 1,
+              "ReadOnlyProbes": 0
+            },
+            "Wallet": {
+              "UserId": "e1cae4b0-4215-4dda-9983-0c62532d1b3f",
+              "PostedCredits": 1000,
+              "HeldCredits": 10,
+              "AvailableCredits": 990
+            }
+          }
+        ]
+      }
+    },
+    {
+      "Id": "O03-LIFETIME",
+      "Name": "UI detachment, startup recovery guard, bounded shutdown and late result",
+      "Passed": true,
+      "ElapsedMs": 2427,
+      "Dependencies": {
+        "Access": "Real ACE 16 x64",
+        "Sql": "Real dedicated SQL Server",
+        "Board": "Substitute when exercised; no serial",
+        "Catalog": "Substitute source / real SQL master when exercised",
+        "Clock": "Accelerated substitute for cycle/lease time"
+      },
+      "Evidence": {
+        "UiCancellation": "Detached",
+        "RecoveryDeniedWhileActive": true,
+        "ShutdownMs": 68,
+        "BeforeLate": {
+          "UserId": "01e2faf5-9eea-45dc-9e6e-7318aa8a7273",
+          "PostedCredits": 980,
+          "HeldCredits": 0,
+          "AvailableCredits": 980
+        },
+        "AfterLate": {
+          "UserId": "01e2faf5-9eea-45dc-9e6e-7318aa8a7273",
+          "PostedCredits": 980,
+          "HeldCredits": 10,
+          "AvailableCredits": 970
+        },
+        "ActuationCommands": 3,
+        "ReadOnlyProbes": 0
+      }
+    },
+    {
+      "Id": "SY01",
+      "Name": "Both real stores available and exact row/hash/version convergence",
+      "Passed": true,
+      "ElapsedMs": 2722,
+      "Dependencies": {
+        "Access": "Real ACE 16 x64",
+        "Sql": "Real dedicated SQL Server",
+        "Board": "Substitute when exercised; no serial",
+        "Catalog": "Substitute source / real SQL master when exercised",
+        "Clock": "Accelerated substitute for cycle/lease time"
+      },
+      "Evidence": {
+        "Purchase": "0ec703a6-650b-4d29-8882-f162ff17068b",
+        "Projection": {
+          "Receipts": 32,
+          "LedgerEntries": 4,
+          "ActiveHeldCredits": 0,
+          "PostedCredits": 970,
+          "OnHand": 0,
+          "Attempts": 3,
+          "Resolutions": 0,
+          "Audits": 17,
+          "ExactEventBytesAndHashes": true,
+          "StreamVersions": {
+            "account:6e02d369-7c0f-429f-a133-1ad1ed482096": 1,
+            "account:71f8a25e-e71a-4180-997f-049ade73514f": 1,
+            "account:7f0a44be-514f-4f19-a9a5-3d4311838d76": 1,
+            "account:8665ebe3-9dcc-4dbd-9924-775369998f2d": 1,
+            "product:7dbf83f1-11b6-4f38-b2f7-9b22eb690f85": 3,
+            "purchase:0ec703a6-650b-4d29-8882-f162ff17068b": 7,
+            "slot:b8888b2e-cf6e-4997-8e99-719dfcabdde2": 10,
+            "wallet:8665ebe3-9dcc-4dbd-9924-775369998f2d": 8
+          },
+          "ActuationCommands": 3,
+          "ReadOnlyProbes": 0
+        },
+        "DurableLastSuccess": true
+      }
+    },
+    {
+      "Id": "SY02",
+      "Name": "SQL client unavailable at boot; local cached sale and convergence",
+      "Passed": true,
+      "ElapsedMs": 2249,
+      "Dependencies": {
+        "Access": "Real ACE 16 x64",
+        "Sql": "Real dedicated SQL Server",
+        "Board": "Substitute when exercised; no serial",
+        "Catalog": "Substitute source / real SQL master when exercised",
+        "Clock": "Accelerated substitute for cycle/lease time"
+      },
+      "Evidence": {
+        "Purchase": "2c7b4173-eacf-420c-b318-e0bac711e01a",
+        "OfflinePending": 10,
+        "RemoteReceiptsBefore": 10,
+        "Projection": {
+          "Receipts": 20,
+          "LedgerEntries": 2,
+          "ActiveHeldCredits": 0,
+          "PostedCredits": 990,
+          "OnHand": 2,
+          "Attempts": 1,
+          "Resolutions": 0,
+          "Audits": 13,
+          "ExactEventBytesAndHashes": true,
+          "StreamVersions": {
+            "account:65a21502-e86e-49e6-a3f2-d78949f42709": 1,
+            "account:723330ed-521a-4071-9471-d7c5b2cfe8d5": 1,
+            "account:cc9a4b37-d8df-47a6-b226-35409544325c": 1,
+            "account:e3b968a5-2f55-4296-9309-b2c4ac2eea4e": 1,
+            "product:7dbf83f1-11b6-4f38-b2f7-9b22eb690f85": 3,
+            "purchase:2c7b4173-eacf-420c-b318-e0bac711e01a": 3,
+            "slot:7e6e9c66-7962-4362-92f5-1aab0d806133": 6,
+            "wallet:723330ed-521a-4071-9471-d7c5b2cfe8d5": 4
+          },
+          "ActuationCommands": 1,
+          "ReadOnlyProbes": 0
+        },
+        "FaultBoundary": "Client only; shared SQL kept running"
+      }
+    },
+    {
+      "Id": "SY03",
+      "Name": "Remote failure midway through a complete multi-event transaction",
+      "Passed": true,
+      "ElapsedMs": 1092,
+      "Dependencies": {
+        "Access": "Real ACE 16 x64",
+        "Sql": "Real dedicated SQL Server",
+        "Board": "Substitute when exercised; no serial",
+        "Catalog": "Substitute source / real SQL master when exercised",
+        "Clock": "Accelerated substitute for cycle/lease time"
+      },
+      "Evidence": {
+        "PendingAfterInjectedCut": 2,
+        "Group": "8ddd22f0-5a28-486e-a7d9-bc29055fc326",
+        "Projection": {
+          "Receipts": 5,
+          "LedgerEntries": 1,
+          "ActiveHeldCredits": 0,
+          "PostedCredits": 1000,
+          "OnHand": 0,
+          "Attempts": 0,
+          "Resolutions": 0,
+          "Audits": 4,
+          "ExactEventBytesAndHashes": true,
+          "StreamVersions": {
+            "account:3e1a041e-d033-442e-8cb0-0c4a2800784c": 1,
+            "account:82e2943c-c47d-4818-88ee-c3650915e2c2": 1,
+            "account:e029d6a3-c60d-4c65-af9b-543ffdaf7f89": 1,
+            "account:ecf354cc-9e71-48e9-95f4-bec798730f16": 1,
+            "wallet:82e2943c-c47d-4818-88ee-c3650915e2c2": 1
+          },
+          "ActuationCommands": 0,
+          "ReadOnlyProbes": 0
+        }
+      }
+    },
+    {
+      "Id": "SY04",
+      "Name": "Real financial SQL commit then lost acknowledgement",
+      "Passed": true,
+      "ElapsedMs": 2254,
+      "Dependencies": {
+        "Access": "Real ACE 16 x64",
+        "Sql": "Real dedicated SQL Server",
+        "Board": "Substitute when exercised; no serial",
+        "Catalog": "Substitute source / real SQL master when exercised",
+        "Clock": "Accelerated substitute for cycle/lease time"
+      },
+      "Evidence": {
+        "Purchase": "b0c52366-c671-41e7-aa82-14c249f8fbf1",
+        "PendingAfterLostAck": 4,
+        "ChargeEffects": 1,
+        "Projection": {
+          "Receipts": 20,
+          "LedgerEntries": 2,
+          "ActiveHeldCredits": 0,
+          "PostedCredits": 990,
+          "OnHand": 2,
+          "Attempts": 1,
+          "Resolutions": 0,
+          "Audits": 13,
+          "ExactEventBytesAndHashes": true,
+          "StreamVersions": {
+            "account:5a30d5d0-5f88-4ced-bf7a-a32229040cb5": 1,
+            "account:6e5545f9-5252-47aa-80bc-56fa337d60a4": 1,
+            "account:a8033e77-bdfb-4b70-afa0-0288e46d92f7": 1,
+            "account:d0db6141-335a-49c5-b177-0f4bb43eec59": 1,
+            "product:7dbf83f1-11b6-4f38-b2f7-9b22eb690f85": 3,
+            "purchase:b0c52366-c671-41e7-aa82-14c249f8fbf1": 3,
+            "slot:699fe763-1566-400a-b572-1f3338dcf188": 6,
+            "wallet:a8033e77-bdfb-4b70-afa0-0288e46d92f7": 4
+          },
+          "ActuationCommands": 1,
+          "ReadOnlyProbes": 0
+        }
+      }
+    },
+    {
+      "Id": "SY05",
+      "Name": "Durable lease survives sender loss and expires on reconstruction",
+      "Passed": true,
+      "ElapsedMs": 1220,
+      "Dependencies": {
+        "Access": "Real ACE 16 x64",
+        "Sql": "Real dedicated SQL Server",
+        "Board": "Substitute when exercised; no serial",
+        "Catalog": "Substitute source / real SQL master when exercised",
+        "Clock": "Accelerated substitute for cycle/lease time"
+      },
+      "Evidence": {
+        "LeaseId": "b793ccd5-c77a-4e42-8c8d-d2bdf3f5bbb7",
+        "ClaimedEvents": 1,
+        "Projection": {
+          "Receipts": 5,
+          "LedgerEntries": 1,
+          "ActiveHeldCredits": 0,
+          "PostedCredits": 1000,
+          "OnHand": 0,
+          "Attempts": 0,
+          "Resolutions": 0,
+          "Audits": 4,
+          "ExactEventBytesAndHashes": true,
+          "StreamVersions": {
+            "account:3d31e4c5-e348-47eb-b303-dded62812205": 1,
+            "account:5b3e3f53-c99b-41ed-9b9f-e88c938a0157": 1,
+            "account:70592996-9d66-4e8f-8c38-ff06521a1e15": 1,
+            "account:8767c6d6-4231-4f82-83ea-80644b2ce602": 1,
+            "wallet:70592996-9d66-4e8f-8c38-ff06521a1e15": 1
+          },
+          "ActuationCommands": 0,
+          "ReadOnlyProbes": 0
+        }
+      }
+    },
+    {
+      "Id": "SY06",
+      "Name": "Restart with pending physical work; sync never reissues commands",
+      "Passed": true,
+      "ElapsedMs": 2584,
+      "Dependencies": {
+        "Access": "Real ACE 16 x64",
+        "Sql": "Real dedicated SQL Server",
+        "Board": "Substitute when exercised; no serial",
+        "Catalog": "Substitute source / real SQL master when exercised",
+        "Clock": "Accelerated substitute for cycle/lease time"
+      },
+      "Evidence": {
+        "Purchase": "7802c560-d268-45b3-8abc-92ca78ebfe5b",
+        "RecoveryExtraActuationCommands": 0,
+        "Projection": {
+          "Receipts": 29,
+          "LedgerEntries": 2,
+          "ActiveHeldCredits": 10,
+          "PostedCredits": 990,
+          "OnHand": 2,
+          "Attempts": 2,
+          "Resolutions": 0,
+          "Audits": 16,
+          "ExactEventBytesAndHashes": true,
+          "StreamVersions": {
+            "account:125d1f63-0179-4158-b8f7-04f2c9360f56": 1,
+            "account:9441e473-3c75-43d1-a237-3625adf9f462": 1,
+            "account:a0e9a5ba-eb58-4e7f-83cd-9dbd35071a4c": 1,
+            "account:df824497-7887-405a-a2f9-59044f412302": 1,
+            "product:7dbf83f1-11b6-4f38-b2f7-9b22eb690f85": 3,
+            "purchase:7802c560-d268-45b3-8abc-92ca78ebfe5b": 6,
+            "slot:85b35e7e-1c3d-4948-a033-c358b1def687": 9,
+            "wallet:9441e473-3c75-43d1-a237-3625adf9f462": 7
+          },
+          "ActuationCommands": 2,
+          "ReadOnlyProbes": 0
+        }
+      }
+    },
+    {
+      "Id": "SY07",
+      "Name": "Matching duplicate and altered payload identity",
+      "Passed": true,
+      "ElapsedMs": 1100,
+      "Dependencies": {
+        "Access": "Real ACE 16 x64",
+        "Sql": "Real dedicated SQL Server",
+        "Board": "Substitute when exercised; no serial",
+        "Catalog": "Substitute source / real SQL master when exercised",
+        "Clock": "Accelerated substitute for cycle/lease time"
+      },
+      "Evidence": {
+        "DuplicateAlreadyApplied": true,
+        "ChangedPayloadConflict": true,
+        "Projection": {
+          "Receipts": 5,
+          "LedgerEntries": 1,
+          "ActiveHeldCredits": 0,
+          "PostedCredits": 1000,
+          "OnHand": 0,
+          "Attempts": 0,
+          "Resolutions": 0,
+          "Audits": 4,
+          "ExactEventBytesAndHashes": true,
+          "StreamVersions": {
+            "account:3b01f4fe-ab4e-4b50-be24-7169bccdb826": 1,
+            "account:43b1cac7-a2f2-47c4-8077-cc8dc3b03b2f": 1,
+            "account:ca400bfa-fbbd-4a92-a5a1-0e76570c7e02": 1,
+            "account:f27f528b-b312-4203-968b-8c4e87fdadf9": 1,
+            "wallet:ca400bfa-fbbd-4a92-a5a1-0e76570c7e02": 1
+          },
+          "ActuationCommands": 0,
+          "ReadOnlyProbes": 0
+        }
+      }
+    },
+    {
+      "Id": "SY08",
+      "Name": "Version conflict, dependent stream quarantine and audited original retry",
+      "Passed": true,
+      "ElapsedMs": 1565,
+      "Dependencies": {
+        "Access": "Real ACE 16 x64",
+        "Sql": "Real dedicated SQL Server",
+        "Board": "Substitute when exercised; no serial",
+        "Catalog": "Substitute source / real SQL master when exercised",
+        "Clock": "Accelerated substitute for cycle/lease time"
+      },
+      "Evidence": {
+        "QuarantinedTransaction": "536cd847-5ebd-44e6-9183-7381c2ac96aa",
+        "IndependentUser": "7db612cc-fc58-4a1c-9667-c29ad5c439e4",
+        "ConflictEvents": 1,
+        "ApprovedRetry": true,
+        "OriginalBytesUnchanged": true,
+        "Projection": {
+          "Receipts": 10,
+          "LedgerEntries": 4,
+          "ActiveHeldCredits": 0,
+          "PostedCredits": 2030,
+          "OnHand": 0,
+          "Attempts": 0,
+          "Resolutions": 0,
+          "Audits": 8,
+          "ExactEventBytesAndHashes": true,
+          "StreamVersions": {
+            "account:1f6fe4ee-251d-4c8a-9eb1-047fe2253bdd": 1,
+            "account:4ca49ae6-a6e3-4ce0-bbbd-381ff4755d14": 1,
+            "account:7db612cc-fc58-4a1c-9667-c29ad5c439e4": 1,
+            "account:f0776d3b-4de3-4e85-98aa-83dd58cdc507": 1,
+            "account:ffbaa212-e5e3-480d-8e8b-def09c6c3c5e": 1,
+            "audit:e28764f4-5a44-4f6b-b96f-42782a500860": 1,
+            "wallet:1f6fe4ee-251d-4c8a-9eb1-047fe2253bdd": 3,
+            "wallet:7db612cc-fc58-4a1c-9667-c29ad5c439e4": 1
+          },
+          "ActuationCommands": 0,
+          "ReadOnlyProbes": 0
+        }
+      }
+    },
+    {
+      "Id": "SY09",
+      "Name": "Local acknowledgement failure after real SQL commit, no local bypass",
+      "Passed": true,
+      "ElapsedMs": 1282,
+      "Dependencies": {
+        "Access": "Real ACE 16 x64",
+        "Sql": "Real dedicated SQL Server",
+        "Board": "Substitute when exercised; no serial",
+        "Catalog": "Substitute source / real SQL master when exercised",
+        "Clock": "Accelerated substitute for cycle/lease time"
+      },
+      "Evidence": {
+        "LocalPendingAfterRemoteCommit": 1,
+        "RemotePostedBeforeRetry": 1005,
+        "Projection": {
+          "Receipts": 6,
+          "LedgerEntries": 2,
+          "ActiveHeldCredits": 0,
+          "PostedCredits": 1005,
+          "OnHand": 0,
+          "Attempts": 0,
+          "Resolutions": 0,
+          "Audits": 5,
+          "ExactEventBytesAndHashes": true,
+          "StreamVersions": {
+            "account:0b48880d-f528-4743-ae75-33550f4ad6e5": 1,
+            "account:551120e4-e9fc-4424-85c2-853519b6b874": 1,
+            "account:6f312a3d-e6ba-4315-9d34-ac9a3416ea46": 1,
+            "account:e26d8c56-5cda-4688-88ee-941a39d68ad6": 1,
+            "wallet:e26d8c56-5cda-4688-88ee-941a39d68ad6": 2
+          },
+          "ActuationCommands": 0,
+          "ReadOnlyProbes": 0
+        },
+        "RelatedPhysicalCommitCuts": "X08-LOCAL-FAILURES"
+      }
+    },
+    {
+      "Id": "SY10",
+      "Name": "New events past watermark, bounded ticks and nonoverlapping sender",
+      "Passed": true,
+      "ElapsedMs": 2290,
+      "Dependencies": {
+        "Access": "Real ACE 16 x64",
+        "Sql": "Real dedicated SQL Server",
+        "Board": "Substitute when exercised; no serial",
+        "Catalog": "Substitute source / real SQL master when exercised",
+        "Clock": "Accelerated substitute for cycle/lease time"
+      },
+      "Evidence": {
+        "DeferredEvents": 2,
+        "NoOverlappingSender": true,
+        "TickMaxGroups": 2,
+        "NormalIntervalSeconds": 120,
+        "QualificationTimerOverrideMs": 10,
+        "SchedulerCalls": 1,
+        "Projection": {
+          "Receipts": 7,
+          "LedgerEntries": 2,
+          "ActiveHeldCredits": 0,
+          "PostedCredits": 2000,
+          "OnHand": 0,
+          "Attempts": 0,
+          "Resolutions": 0,
+          "Audits": 5,
+          "ExactEventBytesAndHashes": true,
+          "StreamVersions": {
+            "account:1fbff3a2-41f4-44e4-bcb4-ca824f765156": 1,
+            "account:498fc4df-88c6-49d5-8ca9-ca3e34b1bd7e": 1,
+            "account:c321250e-f2c8-4497-a09e-1b69b4603839": 1,
+            "account:de3e261a-9c5b-46ad-81b9-3174a6a80080": 1,
+            "account:ee01e956-ee28-416b-90f4-6cf40e6a8f08": 1,
+            "wallet:c321250e-f2c8-4497-a09e-1b69b4603839": 1,
+            "wallet:de3e261a-9c5b-46ad-81b9-3174a6a80080": 1
+          },
+          "ActuationCommands": 0,
+          "ReadOnlyProbes": 0
+        },
+        "TimerUser": "c9638ac5-a2b8-410d-8d6b-4d867478ee1f"
+      }
+    },
+    {
+      "Id": "SYNC-SCHEMA",
+      "Name": "Unsupported/malformed envelopes and defensive caller mutation",
+      "Passed": true,
+      "ElapsedMs": 1274,
+      "Dependencies": {
+        "Access": "Real ACE 16 x64",
+        "Sql": "Real dedicated SQL Server",
+        "Board": "Substitute when exercised; no serial",
+        "Catalog": "Substitute source / real SQL master when exercised",
+        "Clock": "Accelerated substitute for cycle/lease time"
+      },
+      "Evidence": {
+        "UnsupportedEnvelopeRejected": true,
+        "UnsupportedPayloadRejected": true,
+        "NullCollectionsRejected": true,
+        "CallerByteAndListMutationIsolated": true,
+        "Projection": {
+          "Receipts": 5,
+          "LedgerEntries": 1,
+          "ActiveHeldCredits": 0,
+          "PostedCredits": 1000,
+          "OnHand": 0,
+          "Attempts": 0,
+          "Resolutions": 0,
+          "Audits": 4,
+          "ExactEventBytesAndHashes": true,
+          "StreamVersions": {
+            "account:0a4b66b2-e279-400b-9ed4-09aca1d937bd": 1,
+            "account:0a85311c-7f73-4e62-8cf4-2917bb9e802f": 1,
+            "account:5be7ef4b-a691-41fa-9d34-1977774ac269": 1,
+            "account:b8b5728d-f9ab-4451-9cb6-3252c64621ac": 1,
+            "wallet:0a4b66b2-e279-400b-9ed4-09aca1d937bd": 1
+          },
+          "ActuationCommands": 0,
+          "ReadOnlyProbes": 0
+        }
+      }
+    },
+    {
+      "Id": "CAT-CACHE",
+      "Name": "Separately versioned SQL catalog cache preserves local authority",
+      "Passed": true,
+      "ElapsedMs": 2383,
+      "Dependencies": {
+        "Access": "Real ACE 16 x64",
+        "Sql": "Real dedicated SQL Server",
+        "Board": "Substitute when exercised; no serial",
+        "Catalog": "Substitute source / real SQL master when exercised",
+        "Clock": "Accelerated substitute for cycle/lease time"
+      },
+      "Evidence": {
+        "Product": "7dbf83f1-11b6-4f38-b2f7-9b22eb690f85",
+        "PriceCredits": 10,
+        "SourceMasterRefresh": true,
+        "WalletUnchanged": true,
+        "StockUnchanged": true,
+        "Projection": {
+          "Receipts": 22,
+          "LedgerEntries": 2,
+          "ActiveHeldCredits": 0,
+          "PostedCredits": 990,
+          "OnHand": 2,
+          "Attempts": 1,
+          "Resolutions": 0,
+          "Audits": 14,
+          "ExactEventBytesAndHashes": true,
+          "StreamVersions": {
+            "account:3d7b893f-d7d0-4b9c-b02a-308256d19865": 1,
+            "account:4dbe3121-9f44-46f7-b4a8-8d710a52f860": 1,
+            "account:8f4e68f9-5c0c-4755-bb27-ae364a1a3baf": 1,
+            "account:fcab613d-9e35-4282-9e99-c9a07263ce9d": 1,
+            "product:2ef1b11a-28d7-4870-82e8-21ca50734f22": 1,
+            "product:7dbf83f1-11b6-4f38-b2f7-9b22eb690f85": 4,
+            "purchase:a133fcda-6a80-4396-81fe-c8b0037bfc2a": 3,
+            "slot:99ea4d5f-50ea-4dd5-8aa0-7269729ef630": 6,
+            "wallet:3d7b893f-d7d0-4b9c-b02a-308256d19865": 4
+          },
+          "ActuationCommands": 1,
+          "ReadOnlyProbes": 0
+        }
+      }
+    },
+    {
+      "Id": "SQL-PERMISSIONS",
+      "Name": "Dedicated runtime permissions and immutable projection defenses",
+      "Passed": true,
+      "ElapsedMs": 1017,
+      "Dependencies": {
+        "Access": "Real ACE 16 x64",
+        "Sql": "Real dedicated SQL Server",
+        "Board": "Substitute when exercised; no serial",
+        "Catalog": "Substitute source / real SQL master when exercised",
+        "Clock": "Accelerated substitute for cycle/lease time"
+      },
+      "Evidence": {
+        "Sysadmin": 0,
+        "Owner": 0,
+        "CanCreate": 0,
+        "CanUpdateLedger": 0,
+        "CanDeleteLedger": 0,
+        "OverwritePermissionDenied": true,
+        "ImmutableProjectionConflict": true
+      }
+    }
+  ]
+}

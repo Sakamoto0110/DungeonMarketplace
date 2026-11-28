@@ -1,0 +1,746 @@
+{
+  "Utc": "2026-11-25T20:29:17.1851646+00:00",
+  "Disposition": "STOPPED_FOR_NARROW_PRODUCT_CORRECTION",
+  "Terminal": "DMP-FRESH-e6546d51f1c54066",
+  "Database": "DungeonMarketplace_FreshDemo_e6546d51f1c54066",
+  "NormalDevelopmentToolsRequested": false,
+  "DiagnosticBatchBusinessUnchanged": true,
+  "PreviewBusinessUnchanged": true,
+  "RejectedStaleAttemptBusinessUnchanged": true,
+  "BeforeMovementCount": 2,
+  "AfterBatchMovementCount": 2,
+  "AfterRejectedMovementCount": 2,
+  "FinalMovementCount": 3,
+  "FinalS1": [
+    {
+      "SlotId": "cc2662a4-865a-4b8b-82f5-5f404c6089f4",
+      "Label": "S1",
+      "OnHand": 8,
+      "Enabled": 1,
+      "Revision": 6,
+      "BusyUntilUtc": "2026-11-25T17:25:13.9161638-03:00"
+    }
+  ],
+  "FinalSlotCount": 28,
+  "FinalLedgerCount": 0,
+  "FinalPurchaseCount": 0,
+  "FinalHoldCount": 0,
+  "WireCounts": [
+    {
+      "Name": "EmulatorDiagnostic/RX/PCB-A",
+      "Count": 16
+    },
+    {
+      "Name": "EmulatorDiagnostic/RX/PCB-B",
+      "Count": 25
+    },
+    {
+      "Name": "EmulatorDiagnostic/TX/PCB-A",
+      "Count": 16
+    },
+    {
+      "Name": "EmulatorDiagnostic/TX/PCB-B",
+      "Count": 25
+    },
+    {
+      "Name": "Probe/RX/PCB-A",
+      "Count": 1
+    },
+    {
+      "Name": "Probe/RX/PCB-B",
+      "Count": 1
+    },
+    {
+      "Name": "Probe/TX/PCB-A",
+      "Count": 1
+    },
+    {
+      "Name": "Probe/TX/PCB-B",
+      "Count": 1
+    }
+  ],
+  "ActualDiagnosticFrames": [
+    {
+      "Board": "PCB-A",
+      "Address": 0,
+      "DurationMs": 5000,
+      "SignalId": "2fda76fe-fb6c-4c60-9b24-94f2b5dd81d6",
+      "TxUtc": "2026-11-25T17:25:03.8950447-03:00",
+      "Hex": "4C494748545B305D2030783030464630304646207472756520353030303B",
+      "Ascii": "LIGHT[0] 0x00FF00FF true 5000;",
+      "ReplyCount": 1,
+      "ReplyHex": [
+        "4F4B3B0D0A"
+      ],
+      "ReplyUtc": [
+        "2026-11-25T17:25:03.9225775-03:00"
+      ]
+    },
+    {
+      "Board": "PCB-A",
+      "Address": 1,
+      "DurationMs": 5000,
+      "SignalId": "43967e41-e26f-4b87-851e-eef009e637de",
+      "TxUtc": "2026-11-25T17:25:03.9582411-03:00",
+      "Hex": "4C494748545B315D2030783030464630304646207472756520353030303B",
+      "Ascii": "LIGHT[1] 0x00FF00FF true 5000;",
+      "ReplyCount": 1,
+      "ReplyHex": [
+        "4F4B3B0D0A"
+      ],
+      "ReplyUtc": [
+        "2026-11-25T17:25:03.9861051-03:00"
+      ]
+    },
+    {
+      "Board": "PCB-A",
+      "Address": 2,
+      "DurationMs": 5000,
+      "SignalId": "9f8202d5-9317-4062-a3be-f15dedf776bb",
+      "TxUtc": "2026-11-25T17:25:04.0245185-03:00",
+      "Hex": "4C494748545B325D2030783030464630304646207472756520353030303B",
+      "Ascii": "LIGHT[2] 0x00FF00FF true 5000;",
+      "ReplyCount": 1,
+      "ReplyHex": [
+        "4F4B3B0D0A"
+      ],
+      "ReplyUtc": [
+        "2026-11-25T17:25:04.0484258-03:00"
+      ]
+    },
+    {
+      "Board": "PCB-A",
+      "Address": 3,
+      "DurationMs": 5000,
+      "SignalId": "aef95dcd-805f-4b6e-a79b-aaaa491ff54e",
+      "TxUtc": "2026-11-25T17:25:04.0842335-03:00",
+      "Hex": "4C494748545B335D2030783030464630304646207472756520353030303B",
+      "Ascii": "LIGHT[3] 0x00FF00FF true 5000;",
+      "ReplyCount": 1,
+      "ReplyHex": [
+        "4F4B3B0D0A"
+      ],
+      "ReplyUtc": [
+        "2026-11-25T17:25:04.1108968-03:00"
+      ]
+    },
+    {
+      "Board": "PCB-A",
+      "Address": 4,
+      "DurationMs": 5000,
+      "SignalId": "97054d06-d62d-4392-9811-4c839ef03e3c",
+      "TxUtc": "2026-11-25T17:25:04.155171-03:00",
+      "Hex": "4C494748545B345D2030783030464630304646207472756520353030303B",
+      "Ascii": "LIGHT[4] 0x00FF00FF true 5000;",
+      "ReplyCount": 1,
+      "ReplyHex": [
+        "4F4B3B0D0A"
+      ],
+      "ReplyUtc": [
+        "2026-11-25T17:25:04.1892247-03:00"
+      ]
+    },
+    {
+      "Board": "PCB-A",
+      "Address": 5,
+      "DurationMs": 5000,
+      "SignalId": "cf08875a-4b81-4e54-aeef-30dd98e9a8cb",
+      "TxUtc": "2026-11-25T17:25:04.227277-03:00",
+      "Hex": "4C494748545B355D2030783030464630304646207472756520353030303B",
+      "Ascii": "LIGHT[5] 0x00FF00FF true 5000;",
+      "ReplyCount": 1,
+      "ReplyHex": [
+        "4F4B3B0D0A"
+      ],
+      "ReplyUtc": [
+        "2026-11-25T17:25:04.2518508-03:00"
+      ]
+    },
+    {
+      "Board": "PCB-A",
+      "Address": 6,
+      "DurationMs": 5000,
+      "SignalId": "77900d7f-5b8b-4a8d-a8dc-fce2296addec",
+      "TxUtc": "2026-11-25T17:25:04.2878366-03:00",
+      "Hex": "4C494748545B365D2030783030464630304646207472756520353030303B",
+      "Ascii": "LIGHT[6] 0x00FF00FF true 5000;",
+      "ReplyCount": 1,
+      "ReplyHex": [
+        "4F4B3B0D0A"
+      ],
+      "ReplyUtc": [
+        "2026-11-25T17:25:04.3137863-03:00"
+      ]
+    },
+    {
+      "Board": "PCB-A",
+      "Address": 7,
+      "DurationMs": 5000,
+      "SignalId": "a8b68d6a-b8f6-4e3d-89d9-84cf61351aa5",
+      "TxUtc": "2026-11-25T17:25:04.3502936-03:00",
+      "Hex": "4C494748545B375D2030783030464630304646207472756520353030303B",
+      "Ascii": "LIGHT[7] 0x00FF00FF true 5000;",
+      "ReplyCount": 1,
+      "ReplyHex": [
+        "4F4B3B0D0A"
+      ],
+      "ReplyUtc": [
+        "2026-11-25T17:25:04.3752898-03:00"
+      ]
+    },
+    {
+      "Board": "PCB-A",
+      "Address": 8,
+      "DurationMs": 5000,
+      "SignalId": "36b21fb1-70ce-4955-be5a-0f01ad38fe03",
+      "TxUtc": "2026-11-25T17:25:04.4147301-03:00",
+      "Hex": "4C494748545B385D2030783030464630304646207472756520353030303B",
+      "Ascii": "LIGHT[8] 0x00FF00FF true 5000;",
+      "ReplyCount": 1,
+      "ReplyHex": [
+        "4F4B3B0D0A"
+      ],
+      "ReplyUtc": [
+        "2026-11-25T17:25:04.4363225-03:00"
+      ]
+    },
+    {
+      "Board": "PCB-A",
+      "Address": 9,
+      "DurationMs": 5000,
+      "SignalId": "5b616123-a7e9-4a28-8b7d-95f678161135",
+      "TxUtc": "2026-11-25T17:25:04.4777974-03:00",
+      "Hex": "4C494748545B395D2030783030464630304646207472756520353030303B",
+      "Ascii": "LIGHT[9] 0x00FF00FF true 5000;",
+      "ReplyCount": 1,
+      "ReplyHex": [
+        "4F4B3B0D0A"
+      ],
+      "ReplyUtc": [
+        "2026-11-25T17:25:04.5124909-03:00"
+      ]
+    },
+    {
+      "Board": "PCB-A",
+      "Address": 10,
+      "DurationMs": 5000,
+      "SignalId": "6cd6d9be-16ad-4658-bbd7-d7d636b64020",
+      "TxUtc": "2026-11-25T17:25:04.5484359-03:00",
+      "Hex": "4C494748545B31305D2030783030464630304646207472756520353030303B",
+      "Ascii": "LIGHT[10] 0x00FF00FF true 5000;",
+      "ReplyCount": 1,
+      "ReplyHex": [
+        "4F4B3B0D0A"
+      ],
+      "ReplyUtc": [
+        "2026-11-25T17:25:04.5744655-03:00"
+      ]
+    },
+    {
+      "Board": "PCB-A",
+      "Address": 11,
+      "DurationMs": 5000,
+      "SignalId": "6bd13359-e052-46d5-87e5-88c106bfe174",
+      "TxUtc": "2026-11-25T17:25:04.6072761-03:00",
+      "Hex": "4C494748545B31315D2030783030464630304646207472756520353030303B",
+      "Ascii": "LIGHT[11] 0x00FF00FF true 5000;",
+      "ReplyCount": 1,
+      "ReplyHex": [
+        "4F4B3B0D0A"
+      ],
+      "ReplyUtc": [
+        "2026-11-25T17:25:04.635289-03:00"
+      ]
+    },
+    {
+      "Board": "PCB-A",
+      "Address": 12,
+      "DurationMs": 5000,
+      "SignalId": "2cd16be7-3158-4ae7-a287-d4fe861d0d4e",
+      "TxUtc": "2026-11-25T17:25:04.6690975-03:00",
+      "Hex": "4C494748545B31325D2030783030464630304646207472756520353030303B",
+      "Ascii": "LIGHT[12] 0x00FF00FF true 5000;",
+      "ReplyCount": 1,
+      "ReplyHex": [
+        "4F4B3B0D0A"
+      ],
+      "ReplyUtc": [
+        "2026-11-25T17:25:04.6976179-03:00"
+      ]
+    },
+    {
+      "Board": "PCB-A",
+      "Address": 13,
+      "DurationMs": 5000,
+      "SignalId": "6dbc1aff-101d-4992-a1b5-d3863459f5c1",
+      "TxUtc": "2026-11-25T17:25:04.7321189-03:00",
+      "Hex": "4C494748545B31335D2030783030464630304646207472756520353030303B",
+      "Ascii": "LIGHT[13] 0x00FF00FF true 5000;",
+      "ReplyCount": 1,
+      "ReplyHex": [
+        "4F4B3B0D0A"
+      ],
+      "ReplyUtc": [
+        "2026-11-25T17:25:04.7604896-03:00"
+      ]
+    },
+    {
+      "Board": "PCB-A",
+      "Address": 14,
+      "DurationMs": 5000,
+      "SignalId": "4e891fb9-5a38-4258-a6ce-510df18a61f7",
+      "TxUtc": "2026-11-25T17:25:04.7968332-03:00",
+      "Hex": "4C494748545B31345D2030783030464630304646207472756520353030303B",
+      "Ascii": "LIGHT[14] 0x00FF00FF true 5000;",
+      "ReplyCount": 1,
+      "ReplyHex": [
+        "4F4B3B0D0A"
+      ],
+      "ReplyUtc": [
+        "2026-11-25T17:25:04.822494-03:00"
+      ]
+    },
+    {
+      "Board": "PCB-A",
+      "Address": 15,
+      "DurationMs": 5000,
+      "SignalId": "1b4218d2-1b38-44bb-ba7a-8e50d8b33b73",
+      "TxUtc": "2026-11-25T17:25:04.857402-03:00",
+      "Hex": "4C494748545B31355D2030783030464630304646207472756520353030303B",
+      "Ascii": "LIGHT[15] 0x00FF00FF true 5000;",
+      "ReplyCount": 1,
+      "ReplyHex": [
+        "4F4B3B0D0A"
+      ],
+      "ReplyUtc": [
+        "2026-11-25T17:25:04.8852999-03:00"
+      ]
+    },
+    {
+      "Board": "PCB-B",
+      "Address": 0,
+      "DurationMs": 7500,
+      "SignalId": "5865236f-1ec5-4216-ba2c-c5d6fb4b6436",
+      "TxUtc": "2026-11-25T17:25:04.9212437-03:00",
+      "Hex": "A55A0901010000FF00FF1D4C016C",
+      "Ascii": null,
+      "ReplyCount": 1,
+      "ReplyHex": [
+        "A55A030180012395"
+      ],
+      "ReplyUtc": [
+        "2026-11-25T17:25:04.9478536-03:00"
+      ]
+    },
+    {
+      "Board": "PCB-B",
+      "Address": 1,
+      "DurationMs": 7500,
+      "SignalId": "457aee50-9837-463b-a97a-a105c64fcf76",
+      "TxUtc": "2026-11-25T17:25:04.9810896-03:00",
+      "Hex": "A55A0902010100FF00FF1D4C9449",
+      "Ascii": null,
+      "ReplyCount": 1,
+      "ReplyHex": [
+        "A55A030280017AC5"
+      ],
+      "ReplyUtc": [
+        "2026-11-25T17:25:05.0094999-03:00"
+      ]
+    },
+    {
+      "Board": "PCB-B",
+      "Address": 2,
+      "DurationMs": 7500,
+      "SignalId": "57efa9a8-b15f-4b8e-ab3b-d12fecd0a1c9",
+      "TxUtc": "2026-11-25T17:25:05.0444455-03:00",
+      "Hex": "A55A0903010200FF00FF1D4CA7E8",
+      "Ascii": null,
+      "ReplyCount": 1,
+      "ReplyHex": [
+        "A55A030380014DF5"
+      ],
+      "ReplyUtc": [
+        "2026-11-25T17:25:05.0717785-03:00"
+      ]
+    },
+    {
+      "Board": "PCB-B",
+      "Address": 3,
+      "DurationMs": 7500,
+      "SignalId": "d37ea063-f8fd-46f2-95cf-8cabfa319230",
+      "TxUtc": "2026-11-25T17:25:05.1074473-03:00",
+      "Hex": "A55A0904010300FF00FF1D4CAE22",
+      "Ascii": null,
+      "ReplyCount": 1,
+      "ReplyHex": [
+        "A55A03048001C865"
+      ],
+      "ReplyUtc": [
+        "2026-11-25T17:25:05.1327968-03:00"
+      ]
+    },
+    {
+      "Board": "PCB-B",
+      "Address": 4,
+      "DurationMs": 7500,
+      "SignalId": "77c55a13-89ce-4df6-9ff7-0b1c9e047c7f",
+      "TxUtc": "2026-11-25T17:25:05.1673692-03:00",
+      "Hex": "A55A0905010400FF00FF1D4C5C45",
+      "Ascii": null,
+      "ReplyCount": 1,
+      "ReplyHex": [
+        "A55A03058001FF55"
+      ],
+      "ReplyUtc": [
+        "2026-11-25T17:25:05.1952758-03:00"
+      ]
+    },
+    {
+      "Board": "PCB-B",
+      "Address": 5,
+      "DurationMs": 7500,
+      "SignalId": "36c4da14-5de8-4f3d-bc4c-d725ad836ce6",
+      "TxUtc": "2026-11-25T17:25:05.2306933-03:00",
+      "Hex": "A55A0906010500FF00FF1D4CC960",
+      "Ascii": null,
+      "ReplyCount": 1,
+      "ReplyHex": [
+        "A55A03068001A605"
+      ],
+      "ReplyUtc": [
+        "2026-11-25T17:25:05.2563549-03:00"
+      ]
+    },
+    {
+      "Board": "PCB-B",
+      "Address": 6,
+      "DurationMs": 7500,
+      "SignalId": "23f98c12-a3a9-47d5-87e7-fc19140583fb",
+      "TxUtc": "2026-11-25T17:25:05.2901856-03:00",
+      "Hex": "A55A0907010600FF00FF1D4CFAC1",
+      "Ascii": null,
+      "ReplyCount": 1,
+      "ReplyHex": [
+        "A55A030780019135"
+      ],
+      "ReplyUtc": [
+        "2026-11-25T17:25:05.3187613-03:00"
+      ]
+    },
+    {
+      "Board": "PCB-B",
+      "Address": 7,
+      "DurationMs": 7500,
+      "SignalId": "c1193ff3-2724-43e6-9893-bd52d49aec5a",
+      "TxUtc": "2026-11-25T17:25:05.3543507-03:00",
+      "Hex": "A55A0908010700FF00FF1D4CDAF4",
+      "Ascii": null,
+      "ReplyCount": 1,
+      "ReplyHex": [
+        "A55A03088001BD04"
+      ],
+      "ReplyUtc": [
+        "2026-11-25T17:25:05.3805718-03:00"
+      ]
+    },
+    {
+      "Board": "PCB-B",
+      "Address": 8,
+      "DurationMs": 7500,
+      "SignalId": "e28d87e2-bc4c-4a89-aa26-cb1f1a36e90f",
+      "TxUtc": "2026-11-25T17:25:05.4155553-03:00",
+      "Hex": "A55A0909010800FF00FF1D4CBB3E",
+      "Ascii": null,
+      "ReplyCount": 1,
+      "ReplyHex": [
+        "A55A030980018A34"
+      ],
+      "ReplyUtc": [
+        "2026-11-25T17:25:05.4436621-03:00"
+      ]
+    },
+    {
+      "Board": "PCB-B",
+      "Address": 9,
+      "DurationMs": 7500,
+      "SignalId": "c0d44568-9864-41c6-9e5d-98f912f1fd59",
+      "TxUtc": "2026-11-25T17:25:05.4761391-03:00",
+      "Hex": "A55A090A010900FF00FF1D4C2E1B",
+      "Ascii": null,
+      "ReplyCount": 1,
+      "ReplyHex": [
+        "A55A030A8001D364"
+      ],
+      "ReplyUtc": [
+        "2026-11-25T17:25:05.5054238-03:00"
+      ]
+    },
+    {
+      "Board": "PCB-B",
+      "Address": 10,
+      "DurationMs": 7500,
+      "SignalId": "97566106-ef7f-4f77-8889-e2b20ac124b0",
+      "TxUtc": "2026-11-25T17:25:05.5382598-03:00",
+      "Hex": "A55A090B010A00FF00FF1D4C1DBA",
+      "Ascii": null,
+      "ReplyCount": 1,
+      "ReplyHex": [
+        "A55A030B8001E454"
+      ],
+      "ReplyUtc": [
+        "2026-11-25T17:25:05.5677239-03:00"
+      ]
+    },
+    {
+      "Board": "PCB-B",
+      "Address": 11,
+      "DurationMs": 7500,
+      "SignalId": "b8e520d0-11be-434a-9c4b-48a297fa53de",
+      "TxUtc": "2026-11-25T17:25:05.6003999-03:00",
+      "Hex": "A55A090C010B00FF00FF1D4C1470",
+      "Ascii": null,
+      "ReplyCount": 1,
+      "ReplyHex": [
+        "A55A030C800161C4"
+      ],
+      "ReplyUtc": [
+        "2026-11-25T17:25:05.6296662-03:00"
+      ]
+    },
+    {
+      "Board": "PCB-B",
+      "Address": 12,
+      "DurationMs": 7500,
+      "SignalId": "9e77db8c-eb1e-4373-934c-b17691b412ca",
+      "TxUtc": "2026-11-25T17:25:05.6684615-03:00",
+      "Hex": "A55A090D010C00FF00FF1D4CE617",
+      "Ascii": null,
+      "ReplyCount": 1,
+      "ReplyHex": [
+        "A55A030D800156F4"
+      ],
+      "ReplyUtc": [
+        "2026-11-25T17:25:05.6917424-03:00"
+      ]
+    },
+    {
+      "Board": "PCB-B",
+      "Address": 13,
+      "DurationMs": 7500,
+      "SignalId": "80d99b64-fad9-4eb6-96d5-7c66c450fd76",
+      "TxUtc": "2026-11-25T17:25:05.7275083-03:00",
+      "Hex": "A55A090E010D00FF00FF1D4C7332",
+      "Ascii": null,
+      "ReplyCount": 1,
+      "ReplyHex": [
+        "A55A030E80010FA4"
+      ],
+      "ReplyUtc": [
+        "2026-11-25T17:25:05.7542328-03:00"
+      ]
+    },
+    {
+      "Board": "PCB-B",
+      "Address": 14,
+      "DurationMs": 7500,
+      "SignalId": "c47f421e-aebe-4fdf-b8ea-f3fccb0dda07",
+      "TxUtc": "2026-11-25T17:25:05.791446-03:00",
+      "Hex": "A55A090F010E00FF00FF1D4C4093",
+      "Ascii": null,
+      "ReplyCount": 1,
+      "ReplyHex": [
+        "A55A030F80013894"
+      ],
+      "ReplyUtc": [
+        "2026-11-25T17:25:05.8009899-03:00"
+      ]
+    },
+    {
+      "Board": "PCB-B",
+      "Address": 15,
+      "DurationMs": 7500,
+      "SignalId": "e461aa52-56c3-4bb6-b880-170ac8ad8900",
+      "TxUtc": "2026-11-25T17:25:05.8342198-03:00",
+      "Hex": "A55A0910010F00FF00FF1D4C3358",
+      "Ascii": null,
+      "ReplyCount": 1,
+      "ReplyHex": [
+        "A55A0310800157C6"
+      ],
+      "ReplyUtc": [
+        "2026-11-25T17:25:05.8637583-03:00"
+      ]
+    },
+    {
+      "Board": "PCB-B",
+      "Address": 16,
+      "DurationMs": 7500,
+      "SignalId": "64718d97-406f-4251-aaba-30ee93063ba5",
+      "TxUtc": "2026-11-25T17:25:05.8951869-03:00",
+      "Hex": "A55A0911011000FF00FF1D4C65E9",
+      "Ascii": null,
+      "ReplyCount": 1,
+      "ReplyHex": [
+        "A55A0311800160F6"
+      ],
+      "ReplyUtc": [
+        "2026-11-25T17:25:05.9273037-03:00"
+      ]
+    },
+    {
+      "Board": "PCB-B",
+      "Address": 17,
+      "DurationMs": 7500,
+      "SignalId": "ff9f236e-43b3-47d5-95ef-d6970b4dcd8c",
+      "TxUtc": "2026-11-25T17:25:05.9580773-03:00",
+      "Hex": "A55A0912011100FF00FF1D4CF0CC",
+      "Ascii": null,
+      "ReplyCount": 1,
+      "ReplyHex": [
+        "A55A0312800139A6"
+      ],
+      "ReplyUtc": [
+        "2026-11-25T17:25:05.9886657-03:00"
+      ]
+    },
+    {
+      "Board": "PCB-B",
+      "Address": 18,
+      "DurationMs": 7500,
+      "SignalId": "42e09bc7-fc17-444a-8b4c-2a34c65272ab",
+      "TxUtc": "2026-11-25T17:25:06.0212462-03:00",
+      "Hex": "A55A0913011200FF00FF1D4CC36D",
+      "Ascii": null,
+      "ReplyCount": 1,
+      "ReplyHex": [
+        "A55A031380010E96"
+      ],
+      "ReplyUtc": [
+        "2026-11-25T17:25:06.0507459-03:00"
+      ]
+    },
+    {
+      "Board": "PCB-B",
+      "Address": 19,
+      "DurationMs": 7500,
+      "SignalId": "d497b2ed-1328-49b6-ad83-dbebf847800d",
+      "TxUtc": "2026-11-25T17:25:06.0852455-03:00",
+      "Hex": "A55A0914011300FF00FF1D4CCAA7",
+      "Ascii": null,
+      "ReplyCount": 1,
+      "ReplyHex": [
+        "A55A031480018B06"
+      ],
+      "ReplyUtc": [
+        "2026-11-25T17:25:06.1133717-03:00"
+      ]
+    },
+    {
+      "Board": "PCB-B",
+      "Address": 20,
+      "DurationMs": 7500,
+      "SignalId": "836dbf40-f079-461b-aacb-17a7ee24323d",
+      "TxUtc": "2026-11-25T17:25:06.1514357-03:00",
+      "Hex": "A55A0915011400FF00FF1D4C38C0",
+      "Ascii": null,
+      "ReplyCount": 1,
+      "ReplyHex": [
+        "A55A03158001BC36"
+      ],
+      "ReplyUtc": [
+        "2026-11-25T17:25:06.1752459-03:00"
+      ]
+    },
+    {
+      "Board": "PCB-B",
+      "Address": 21,
+      "DurationMs": 7500,
+      "SignalId": "752f4677-7140-4ea6-8bc7-df40da35aad8",
+      "TxUtc": "2026-11-25T17:25:06.2114763-03:00",
+      "Hex": "A55A0916011500FF00FF1D4CADE5",
+      "Ascii": null,
+      "ReplyCount": 1,
+      "ReplyHex": [
+        "A55A03168001E566"
+      ],
+      "ReplyUtc": [
+        "2026-11-25T17:25:06.2357428-03:00"
+      ]
+    },
+    {
+      "Board": "PCB-B",
+      "Address": 22,
+      "DurationMs": 7500,
+      "SignalId": "ea631974-254e-4fb1-b8e4-4457b9b038c4",
+      "TxUtc": "2026-11-25T17:25:06.2711324-03:00",
+      "Hex": "A55A0917011600FF00FF1D4C9E44",
+      "Ascii": null,
+      "ReplyCount": 1,
+      "ReplyHex": [
+        "A55A03178001D256"
+      ],
+      "ReplyUtc": [
+        "2026-11-25T17:25:06.2986104-03:00"
+      ]
+    },
+    {
+      "Board": "PCB-B",
+      "Address": 23,
+      "DurationMs": 7500,
+      "SignalId": "eea0c945-25bc-4244-8411-f48f17b29421",
+      "TxUtc": "2026-11-25T17:25:06.332961-03:00",
+      "Hex": "A55A0918011700FF00FF1D4CBE71",
+      "Ascii": null,
+      "ReplyCount": 1,
+      "ReplyHex": [
+        "A55A03188001FE67"
+      ],
+      "ReplyUtc": [
+        "2026-11-25T17:25:06.3463882-03:00"
+      ]
+    },
+    {
+      "Board": "PCB-B",
+      "Address": 24,
+      "DurationMs": 7500,
+      "SignalId": "1f117040-9dd6-4c9c-bd29-a60573d21a41",
+      "TxUtc": "2026-11-25T17:25:06.3844304-03:00",
+      "Hex": "A55A0919011800FF00FF1D4CDFBB",
+      "Ascii": null,
+      "ReplyCount": 1,
+      "ReplyHex": [
+        "A55A03198001C957"
+      ],
+      "ReplyUtc": [
+        "2026-11-25T17:25:06.4106711-03:00"
+      ]
+    }
+  ],
+  "All41UniqueAddresses": true,
+  "All41Replies": true,
+  "All41Durations": true,
+  "PublicationFiles": 76,
+  "PublicationMismatches": [],
+  "RemainingOwnedProcesses": [],
+  "ExclusiveLocks": [
+    {
+      "File": "marketplace.accdb",
+      "ExclusiveReadSucceeded": true
+    },
+    {
+      "File": "marketplace.accdb.writer.lock",
+      "ExclusiveReadSucceeded": true
+    }
+  ],
+  "AccessSidecarExists": false,
+  "NativeObserver": "FAILED_INDEPENDENT_HARNESS: observation.partial.json write sharing violation; raw partial preserved; only first-SHOW evidence, not full-session exclusivity",
+  "PendingOwnChecks": [
+    "Narrow Testes-to-Estoque refresh fix",
+    "Real-COM partial cancel and drain",
+    "Single-row S4 allocation/replay/reopen",
+    "Locker optional fields and name-only-on-replenish",
+    "Explicit Sair and sensitive cleanup",
+    "Reopen and no diagnostic replay"
+  ]
+}

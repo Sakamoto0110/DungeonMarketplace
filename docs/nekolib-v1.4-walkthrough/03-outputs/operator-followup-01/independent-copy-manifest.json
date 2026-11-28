@@ -1,0 +1,42 @@
+[
+  {
+    "file": "independent-review.md",
+    "source": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\qualification\\judge-fresh-demo\\operator-followup\\final09-own\\independent-review.md",
+    "sha256": "D2FD4E5F15F7D98D90DE26392C86B65C1CD4BE5176D5C4831ECE8529D7F33C87"
+  },
+  {
+    "file": "disposition19.json",
+    "source": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\qualification\\judge-fresh-demo\\operator-followup\\final09-own\\disposition19.json",
+    "sha256": "339EBFBAADEF9CAEAF02C029B55BF75691B9EE590EE561AF128C3F352756C219"
+  },
+  {
+    "file": "final-verification.json",
+    "source": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\qualification\\judge-fresh-demo\\operator-followup\\final09-own\\final-verification.json",
+    "sha256": "7B2F80B726F1D16EA3679926BC7F7E88D2A17D27D8CEDFB2D19E45A564D68CAD"
+  },
+  {
+    "file": "independent-evidence-manifest.json",
+    "source": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\qualification\\judge-fresh-demo\\operator-followup\\final09-own\\evidence-manifest.json",
+    "sha256": "0A2C7095F8AF059019D44ECF6FFF0F595C731446FD536CFCD25BA2393AB547F3"
+  },
+  {
+    "file": "report-identity.json",
+    "source": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\qualification\\judge-fresh-demo\\operator-followup\\final09-own\\report-identity.json",
+    "sha256": "0E92DFD3FF54B254BE3896F50A73CF263B9EA344DCCF1AD3E5C9992352BF812C"
+  },
+  {
+    "file": "own-final09-frame-reconciliation.json",
+    "source": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\qualification\\judge-fresh-demo\\operator-followup\\final09-own\\own-final09-frame-reconciliation.json",
+    "sha256": "491CAD1BDD2FD715DADF16971EC8B71F1FD9445CF7A635A3E21992461E7AD045"
+  },
+  {
+    "file": "event-receipt-reconciliation.json",
+    "source": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\qualification\\judge-fresh-demo\\operator-followup\\final09-own\\event-receipt-reconciliation.json",
+    "sha256": "E3AF5D88001708F33DD7C827FC0846F1C4A295A698F7450683AC2E32A8221B59"
+  },
+  {
+    "file": "after-sync-final-external.json",
+    "source": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\qualification\\judge-fresh-demo\\operator-followup\\final09-own\\after-sync-final-external.json",
+    "sha256": "2E9EE83F69593391BECD98990DADAC629E7FD10C103051AE5409B57DED7AD084"
+  }
+]

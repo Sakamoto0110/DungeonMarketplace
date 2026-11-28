@@ -1,0 +1,210 @@
+{
+  "Utc": "2026-11-24T22:04:22.843754+00:00",
+  "Sdk": "9.0.319",
+  "CoreAssembly": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\work\\foundation\\publish\\t01-final-20261124-02\\DungeonMarketplace.Core.dll",
+  "CoreSha256": "7B466F2622D1C710AC7E323528636A64861FC8125038795EC824478EDFA66003",
+  "CompiledMethods": [
+    {
+      "Type": "DungeonMarketplace.Core.IInventoryService",
+      "Method": "GetExemplarAsync",
+      "Present": true,
+      "Signature": "System.Threading.Tasks.Task`1[DungeonMarketplace.Core.Result`1[DungeonMarketplace.Core.ExemplarSnapshot]] GetExemplarAsync(System.Guid, System.Threading.CancellationToken)"
+    },
+    {
+      "Type": "DungeonMarketplace.Core.IWalletService",
+      "Method": "FindAccountsAsync",
+      "Present": true,
+      "Signature": "System.Threading.Tasks.Task`1[DungeonMarketplace.Core.Result`1[System.Collections.Generic.IReadOnlyList`1[DungeonMarketplace.Core.AccountSnapshot]]] FindAccountsAsync(System.Guid, System.String, Int32, System.Threading.CancellationToken)"
+    },
+    {
+      "Type": "DungeonMarketplace.Core.IWalletService",
+      "Method": "GetCreditFlowAsync",
+      "Present": true,
+      "Signature": "System.Threading.Tasks.Task`1[DungeonMarketplace.Core.Result`1[System.Collections.Generic.IReadOnlyList`1[DungeonMarketplace.Core.CreditEntrySnapshot]]] GetCreditFlowAsync(System.Guid, DungeonMarketplace.Core.CreditFlowQuery, System.Threading.CancellationToken)"
+    }
+  ],
+  "CompiledHistoryFields": [
+    {
+      "Property": "CreatedUtc",
+      "Present": true,
+      "Type": "System.DateTimeOffset"
+    },
+    {
+      "Property": "UpdatedUtc",
+      "Present": true,
+      "Type": "System.DateTimeOffset"
+    },
+    {
+      "Property": "AuthorizedTotalCredits",
+      "Present": true,
+      "Type": "System.Int64"
+    },
+    {
+      "Property": "PostedTotalCredits",
+      "Present": true,
+      "Type": "System.Int64"
+    },
+    {
+      "Property": "HeldTotalCredits",
+      "Present": true,
+      "Type": "System.Int64"
+    }
+  ],
+  "DirectNekoCount": 15,
+  "DirectNekoPackages": [
+    {
+      "Id": "NekoLib.Core",
+      "Version": "[1.4.0]"
+    },
+    {
+      "Id": "NekoLib.Logging",
+      "Version": "[1.4.0]"
+    },
+    {
+      "Id": "NekoLib.Telemetry",
+      "Version": "[1.4.0]"
+    },
+    {
+      "Id": "NekoLib.Inspection",
+      "Version": "[1.4.0]"
+    },
+    {
+      "Id": "NekoLib.Diagnostics",
+      "Version": "[1.4.0]"
+    },
+    {
+      "Id": "NekoLib.Diagnostics.Windows",
+      "Version": "[1.4.0]"
+    },
+    {
+      "Id": "NekoLib.Http",
+      "Version": "[1.4.0]"
+    },
+    {
+      "Id": "NekoLib.Navigation",
+      "Version": "[1.4.0]"
+    },
+    {
+      "Id": "NekoLib.Navigation.Wpf",
+      "Version": "[1.4.0]"
+    },
+    {
+      "Id": "NekoLib.Data",
+      "Version": "[1.4.0]"
+    },
+    {
+      "Id": "NekoLib.Mvvm",
+      "Version": "[1.4.0]"
+    },
+    {
+      "Id": "NekoLib.Devices",
+      "Version": "[1.4.0]"
+    },
+    {
+      "Id": "NekoLib.Pipes",
+      "Version": "[1.4.0]"
+    },
+    {
+      "Id": "NekoLib.Watchdog",
+      "Version": "[1.4.0]"
+    },
+    {
+      "Id": "NekoLib.Watchdog.Host",
+      "Version": "[1.4.0]"
+    }
+  ],
+  "OnlyNugetSource": "<?xml version=\"1.0\" encoding=\"utf-8\"?>\n<configuration>\n  <packageSources>\n    <clear />\n    <add key=\"nuget.org\" value=\"https://api.nuget.org/v3/index.json\" protocolVersion=\"3\" />\n  </packageSources>\n  <packageSourceMapping>\n    <packageSource key=\"nuget.org\">\n      <package pattern=\"*\" />\n    </packageSource>\n  </packageSourceMapping>\n</configuration>\n",
+  "ProjectReferences": [
+    "../DungeonMarketplace.Core/DungeonMarketplace.Core.csproj"
+  ],
+  "LockTargets": [
+    {
+      "Target": "net9.0-windows7.0",
+      "NekoPackages": [
+        {
+          "Id": "NekoLib.Core",
+          "Resolved": "1.4.0",
+          "Type": "Direct"
+        },
+        {
+          "Id": "NekoLib.Data",
+          "Resolved": "1.4.0",
+          "Type": "Direct"
+        },
+        {
+          "Id": "NekoLib.Devices",
+          "Resolved": "1.4.0",
+          "Type": "Direct"
+        },
+        {
+          "Id": "NekoLib.Diagnostics",
+          "Resolved": "1.4.0",
+          "Type": "Direct"
+        },
+        {
+          "Id": "NekoLib.Diagnostics.Windows",
+          "Resolved": "1.4.0",
+          "Type": "Direct"
+        },
+        {
+          "Id": "NekoLib.Http",
+          "Resolved": "1.4.0",
+          "Type": "Direct"
+        },
+        {
+          "Id": "NekoLib.Inspection",
+          "Resolved": "1.4.0",
+          "Type": "Direct"
+        },
+        {
+          "Id": "NekoLib.Logging",
+          "Resolved": "1.4.0",
+          "Type": "Direct"
+        },
+        {
+          "Id": "NekoLib.Mvvm",
+          "Resolved": "1.4.0",
+          "Type": "Direct"
+        },
+        {
+          "Id": "NekoLib.Navigation",
+          "Resolved": "1.4.0",
+          "Type": "Direct"
+        },
+        {
+          "Id": "NekoLib.Navigation.Wpf",
+          "Resolved": "1.4.0",
+          "Type": "Direct"
+        },
+        {
+          "Id": "NekoLib.Pipes",
+          "Resolved": "1.4.0",
+          "Type": "Direct"
+        },
+        {
+          "Id": "NekoLib.Telemetry",
+          "Resolved": "1.4.0",
+          "Type": "Direct"
+        },
+        {
+          "Id": "NekoLib.Watchdog",
+          "Resolved": "1.4.0",
+          "Type": "Direct"
+        },
+        {
+          "Id": "NekoLib.Watchdog.Host",
+          "Resolved": "1.4.0",
+          "Type": "Direct"
+        }
+      ]
+    },
+    {
+      "Target": "net9.0-windows7.0/win-x64",
+      "NekoPackages": []
+    }
+  ],
+  "ContractBehaviorClassification": "Built only; no service implementation",
+  "AllMethodsPresent": true,
+  "AllHistoryFieldsPresent": true,
+  "ExactFamily": true
+}

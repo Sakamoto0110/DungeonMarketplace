@@ -1,0 +1,100 @@
+{
+  "Passed": true,
+  "Utc": "2026-11-25T12:05:32.3541334+00:00",
+  "Pid": 30096,
+  "ElapsedMs": 63820,
+  "FingerprintBefore": "DFFAA022DAB026A9C71C65B1B9074F7FA1C0579B0067CBE7151830076F2F23AA",
+  "FingerprintAfter": "DFFAA022DAB026A9C71C65B1B9074F7FA1C0579B0067CBE7151830076F2F23AA",
+  "ReducedMotionPreference": false,
+  "Checks": [
+    {
+      "Check": "ActualMediaOpenedAndProgress",
+      "Passed": true
+    },
+    {
+      "Check": "ActualMediaEndedAndLoop",
+      "Passed": true
+    },
+    {
+      "Check": "HomeStableAndMediaClosed",
+      "Passed": true
+    },
+    {
+      "Page": "Spring",
+      "Width": 1096,
+      "Height": 1888,
+      "Current": "SpringPage",
+      "Native": {
+        "Stage": "VisualMediaSpring",
+        "Utc": "2026-11-25T12:05:31.2263782+00:00",
+        "Pid": 30096,
+        "Hwnd": 2430704,
+        "Left": 2552,
+        "Top": -356,
+        "Right": 3648,
+        "Bottom": 1532,
+        "Dpi": 96,
+        "Visible": true,
+        "IsZoomed": true,
+        "Monitor": {
+          "Left": 2560,
+          "Top": -348,
+          "Right": 3640,
+          "Bottom": 1572
+        },
+        "WorkArea": {
+          "Left": 2560,
+          "Top": -348,
+          "Right": 3640,
+          "Bottom": 1524
+        },
+        "RestoreLeft": 2700,
+        "RestoreTop": -200
+      },
+      "RootWidth": 1032
+    },
+    {
+      "Page": "Locker",
+      "Width": 1096,
+      "Height": 1888,
+      "Current": "LockerPage",
+      "Native": {
+        "Stage": "VisualMediaLocker",
+        "Utc": "2026-11-25T12:05:31.863752+00:00",
+        "Pid": 30096,
+        "Hwnd": 2430704,
+        "Left": 2552,
+        "Top": -356,
+        "Right": 3648,
+        "Bottom": 1532,
+        "Dpi": 96,
+        "Visible": true,
+        "IsZoomed": true,
+        "Monitor": {
+          "Left": 2560,
+          "Top": -348,
+          "Right": 3640,
+          "Bottom": 1572
+        },
+        "WorkArea": {
+          "Left": 2560,
+          "Top": -348,
+          "Right": 3640,
+          "Bottom": 1524
+        },
+        "RestoreLeft": 2700,
+        "RestoreTop": -200
+      },
+      "RootWidth": 1032
+    },
+    {
+      "Check": "NestedChromeLease",
+      "Passed": true,
+      "Scope": "Programmatic surface lifecycle; no credentials submitted or native input claimed"
+    },
+    {
+      "Check": "MediaReentry",
+      "Passed": true
+    }
+  ]
+}

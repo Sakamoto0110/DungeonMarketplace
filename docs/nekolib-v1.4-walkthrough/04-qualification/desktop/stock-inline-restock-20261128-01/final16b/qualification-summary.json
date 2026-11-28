@@ -1,0 +1,13 @@
+{
+  "Passed": true,
+  "ActualSdkCalls": 8,
+  "PassedCalls": 8,
+  "FailedCalls": 0,
+  "DiscoveredTools": 22,
+  "BusinessWrites": 0,
+  "SelectedSetsEqual": 26,
+  "ProtectedFilesEqual": 3,
+  "NativeTextObserved": true,
+  "IndependentAcceptance": "Pending",
+  "Scope": "Minimal instruction correction, actual retained note open/read/cancel and normal closure only. No replay of delivery16 business scenarios."
+}

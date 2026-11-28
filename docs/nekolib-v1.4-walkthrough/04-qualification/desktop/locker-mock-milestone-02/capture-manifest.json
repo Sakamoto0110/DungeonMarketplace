@@ -1,0 +1,13 @@
+{
+  "Utc": "2026-11-25T12:17:12.1464545+00:00",
+  "OriginalExport": "locker-native.png",
+  "Deliverable": "locker-native.jpg",
+  "Encoding": "JPEG as returned by documented sky Screenshot.url; extension corrected by byte-for-byte copy, no image conversion or editing",
+  "Bytes": 155659,
+  "Sha256": "711FF8385BE97D51445FCF023A9560CD1BE0A3D13E5745D78A69A011382C5169",
+  "OriginalExportSha256": "711FF8385BE97D51445FCF023A9560CD1BE0A3D13E5745D78A69A011382C5169",
+  "Metadata": "locker-native.png.json",
+  "Pixels": "1080x1872 native bounded window including titlebar",
+  "Publication": "work/desktop-publish/fresh-demo-locker-mock-candidate-02",
+  "SelectionEvidence": "locker-selection.json"
+}

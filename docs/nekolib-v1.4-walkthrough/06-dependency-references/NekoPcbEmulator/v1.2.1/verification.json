@@ -1,0 +1,121 @@
+{
+  "PreparedAtUtc": "2026-11-24T21:20:37.8279625Z",
+  "VersionSelection": {
+    "QualifiedBaselineTag": "v1.2.1",
+    "CurrentStableTag": "v1.2.1",
+    "SameRelease": true,
+    "Draft": false,
+    "Prerelease": false,
+    "ReleaseUrl": "https://github.com/Sakamoto0110/NekoPcbEmulator/releases/tag/v1.2.1",
+    "QualifiedReleaseApi": "https://api.github.com/repos/Sakamoto0110/NekoPcbEmulator/releases/tags/v1.2.1",
+    "CurrentStableReleaseApi": "https://api.github.com/repos/Sakamoto0110/NekoPcbEmulator/releases/latest",
+    "PublishedAtUtc": "2026-11-24T18:56:46Z",
+    "BaselineChanged": false
+  },
+  "ArchiveIntegrity": {
+    "Algorithm": "SHA-256",
+    "Path": "C:\\Users\\Nekovih\\.codex\\visualizations\\2026\\11\\24\\01a20f2b-4f8e-73c0-99e8-c6c6c42916ba\\dependencies\\NekoPcbEmulator\\v1.2.1\\NekoPcbEmulator-1.2.1-win-x64-self-contained.zip",
+    "SourceUrl": "https://github.com/Sakamoto0110/NekoPcbEmulator/releases/download/v1.2.1/NekoPcbEmulator-1.2.1-win-x64-self-contained.zip",
+    "Platform": "Windows x64",
+    "Flavor": "self-contained",
+    "RuntimeRequirement": "The official README states that this package includes the runtime.",
+    "Bytes": 78799446,
+    "PublishedChecksum": "0a50e2f11c5014aa49d5859f8e6ff0023796bd9191ba8dfcf4cc7e6ba39cdb39",
+    "CalculatedChecksum": "0a50e2f11c5014aa49d5859f8e6ff0023796bd9191ba8dfcf4cc7e6ba39cdb39",
+    "ReleaseMetadataDigest": "0a50e2f11c5014aa49d5859f8e6ff0023796bd9191ba8dfcf4cc7e6ba39cdb39",
+    "PublishedChecksumComparison": "MATCH",
+    "ReleaseMetadataComparison": "MATCH",
+    "ChecksumFile": "C:\\Users\\Nekovih\\.codex\\visualizations\\2026\\11\\24\\01a20f2b-4f8e-73c0-99e8-c6c6c42916ba\\dependencies\\NekoPcbEmulator\\v1.2.1\\SHA256SUMS.txt",
+    "ChecksumFileSourceUrl": "https://github.com/Sakamoto0110/NekoPcbEmulator/releases/download/v1.2.1/SHA256SUMS.txt",
+    "ChecksumFileCalculatedChecksum": "2a443db8f0c36405f74e68af4ccaff7f08e4df81723c16d87c13d8c27b650295",
+    "ChecksumFileReleaseMetadataDigest": "2a443db8f0c36405f74e68af4ccaff7f08e4df81723c16d87c13d8c27b650295",
+    "ChecksumFileComparison": "MATCH"
+  },
+  "ArchiveEntryInspection": {
+    "Scope": "Entry names only; no entry content was opened.",
+    "EntryCount": 7,
+    "ExecutableEntryNames": [
+      "NekoPcbEmulator.App.exe"
+    ],
+    "DocumentationEntryNames": [
+      "docs/protocol-a.md",
+      "docs/protocol-b.md",
+      "README.md"
+    ],
+    "AllEntryNames": [
+      "docs/protocol-a.md",
+      "docs/protocol-b.md",
+      "BUILD-COMMIT.txt",
+      "NekoPcbEmulator.App.exe",
+      "NekoPcbEmulator.TestClient.exe",
+      "README.md",
+      "VERSION.txt"
+    ],
+    "Extracted": false,
+    "Executed": false
+  },
+  "VersionedDocumentation": [
+    {
+      "Path": "C:\\Users\\Nekovih\\.codex\\visualizations\\2026\\11\\24\\01a20f2b-4f8e-73c0-99e8-c6c6c42916ba\\dependencies\\NekoPcbEmulator\\v1.2.1\\README.md",
+      "SourceUrl": "https://raw.githubusercontent.com/Sakamoto0110/NekoPcbEmulator/v1.2.1/README.md",
+      "Bytes": 19700,
+      "Sha256": "d05f23e634c540ff948fa86436b6c4f04d57cdcf6a26742e8e174492f6ee459a"
+    },
+    {
+      "Path": "C:\\Users\\Nekovih\\.codex\\visualizations\\2026\\11\\24\\01a20f2b-4f8e-73c0-99e8-c6c6c42916ba\\dependencies\\NekoPcbEmulator\\v1.2.1\\docs\\protocol-a.md",
+      "SourceUrl": "https://raw.githubusercontent.com/Sakamoto0110/NekoPcbEmulator/v1.2.1/docs/protocol-a.md",
+      "Bytes": 11632,
+      "Sha256": "80f44bdfb4711257157e488ec1f909af8bd2a36a64f4d3ee9c46bcfc9da5ac72"
+    },
+    {
+      "Path": "C:\\Users\\Nekovih\\.codex\\visualizations\\2026\\11\\24\\01a20f2b-4f8e-73c0-99e8-c6c6c42916ba\\dependencies\\NekoPcbEmulator\\v1.2.1\\docs\\protocol-b.md",
+      "SourceUrl": "https://raw.githubusercontent.com/Sakamoto0110/NekoPcbEmulator/v1.2.1/docs/protocol-b.md",
+      "Bytes": 7480,
+      "Sha256": "601fd5d9342aae64a466294c39567e2ed53d66be82782d387182c8b8df60520d"
+    }
+  ],
+  "ProtocolCoverage": [
+    {
+      "Board": "PCB-A",
+      "Protocol": "ASCII/1.1",
+      "Document": "C:\\Users\\Nekovih\\.codex\\visualizations\\2026\\11\\24\\01a20f2b-4f8e-73c0-99e8-c6c6c42916ba\\dependencies\\NekoPcbEmulator\\v1.2.1\\docs\\protocol-a.md",
+      "Features": [
+        "16 independent RGBA indicators in a 4x4 grid with optional auto-off",
+        "20x4 character LCD with five memory slots",
+        "360x120 RGBA pixel panel",
+        "SYS PING, ID, STAT and RESET"
+      ],
+      "Framing": "Latin-1; semicolon-terminated statements; responses end in semicolon plus CRLF; response order provides correlation.",
+      "DurationRangeMs": "0..65535; zero means indefinite; expiry retains the indicator color."
+    },
+    {
+      "Board": "PCB-B",
+      "Protocol": "1",
+      "Document": "C:\\Users\\Nekovih\\.codex\\visualizations\\2026\\11\\24\\01a20f2b-4f8e-73c0-99e8-c6c6c42916ba\\dependencies\\NekoPcbEmulator\\v1.2.1\\docs\\protocol-b.md",
+      "Features": [
+        "25 RGBA LEDs in a 5x5 grid",
+        "Individual, all, mask and batch updates",
+        "PING, GET_STATE and GET_INFO"
+      ],
+      "Framing": "A5 5A sync, length, sequence, opcode, payload, CRC-16/CCITT-FALSE; multi-byte fields are big-endian; responses echo the sequence.",
+      "DurationRangeMs": "0..65535; zero means indefinite; expiry clears the LED color."
+    }
+  ],
+  "DocumentedTransport": {
+    "Tcp": "Loopback only: 127.0.0.1:5001 for PCB-A and 127.0.0.1:5002 for PCB-B by default.",
+    "NamedPipes": "pcb-a and pcb-b; up to eight simultaneous clients per board.",
+    "Serial": "115200 baud, 8 data bits, no parity, 1 stop bit, no flow control. Emulator defaults: PCB-A COM5 and PCB-B COM4. Example existing pairs: COM5/COM6 and COM4/COM3.",
+    "ReferenceClient": "The official README states that the included reference client supports TCP and named pipes only.",
+    "Readiness": "No explicit ready signal. A future consumer must connect to every requested board with a bounded timeout, stop waiting if the process exits, and confirm SYS ID on PCB-A and GET_INFO on PCB-B."
+  },
+  "ValidationLimits": [
+    "This preflight verified public release metadata, download sizes, archive SHA-256, the checksum file digest, versioned documentation, and ZIP entry names only.",
+    "The published checksum and GitHub digest are integrity references from the same release channel; no independent signature or authenticity qualification was performed.",
+    "No source repository was cloned; no source archive, symbols, implementation file, internal test body, PDB or assembly content was read.",
+    "The ZIP remains unextracted. No emulator, reference client, application, test, agent, window or serial session was started.",
+    "No application project, solution, database, driver, COM configuration or security setting was modified.",
+    "Runtime startup, board readiness, serial/TCP/named-pipe behavior, pulse timing, physical devices and DungeonMarketplace integration remain untested in this preflight.",
+    "The official release reports vendor CI and virtual-serial qualification. These claims were not reproduced by this preflight.",
+    "Upstream documentation is preserved verbatim in its original language. This verification manifest is written in English."
+  ]
+}

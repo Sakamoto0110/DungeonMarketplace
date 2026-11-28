@@ -1,0 +1,332 @@
+[
+  {
+    "Path": "client/DungeonMarketplace.McpClient.deps.json",
+    "Bytes": 14061,
+    "Sha256": "CFB47F7AE15276DDD308C14EA3BE39F451C5DFD14C36B5244DDE1C1366C29185"
+  },
+  {
+    "Path": "client/DungeonMarketplace.McpClient.dll",
+    "Bytes": 39936,
+    "Sha256": "DBA91F0C3703E72CA305965D182063C51379B078498DA61D0EA197669B0A6BE2"
+  },
+  {
+    "Path": "client/DungeonMarketplace.McpClient.exe",
+    "Bytes": 156672,
+    "Sha256": "FBB49368E5D0E5F872305125383A2C2F69D569A1FC7A66F1B55309596D33E277"
+  },
+  {
+    "Path": "client/DungeonMarketplace.McpClient.runtimeconfig.json",
+    "Bytes": 397,
+    "Sha256": "E3A9D5D0A25CA066E8B70401B5869B5CFC92D16F5FE89B83077CDFD4B7427711"
+  },
+  {
+    "Path": "client/Microsoft.Extensions.AI.Abstractions.dll",
+    "Bytes": 679264,
+    "Sha256": "6C0C922BA16BAEE0EBAED7D63F6AE3847592FC562CFDBC5A969BA11ADD158C9D"
+  },
+  {
+    "Path": "client/Microsoft.Extensions.Caching.Abstractions.dll",
+    "Bytes": 36648,
+    "Sha256": "2FEE44E2D729A462D82D88D129B1B16DC23CD9D3BB59B0524EC300446C1AF9F3"
+  },
+  {
+    "Path": "client/Microsoft.Extensions.Configuration.Abstractions.dll",
+    "Bytes": 28456,
+    "Sha256": "3FEF3CBF1A9709B65DDA6629C0FC540B30202C595382695A03342B553EB88B77"
+  },
+  {
+    "Path": "client/Microsoft.Extensions.DependencyInjection.Abstractions.dll",
+    "Bytes": 65832,
+    "Sha256": "180CB8545F7AB4ECF682BA900BF88937321A7AD611778BC18D417C89A2736927"
+  },
+  {
+    "Path": "client/Microsoft.Extensions.Diagnostics.Abstractions.dll",
+    "Bytes": 31056,
+    "Sha256": "30965E22375D39BDFD3260C81F8FDB094BDDDA7250215E35A37B300DEC02882C"
+  },
+  {
+    "Path": "client/Microsoft.Extensions.FileProviders.Abstractions.dll",
+    "Bytes": 23376,
+    "Sha256": "6F768DB2C43933262823350EB27FD091B2A2895ACFA6D691122790BA0C939D0A"
+  },
+  {
+    "Path": "client/Microsoft.Extensions.Hosting.Abstractions.dll",
+    "Bytes": 54056,
+    "Sha256": "E5DCB39FB65D813EA55BF91407224C9BDD08B497CD2CDE2798EEF339A28C8FFD"
+  },
+  {
+    "Path": "client/Microsoft.Extensions.Logging.Abstractions.dll",
+    "Bytes": 66856,
+    "Sha256": "456E98F5F7D7FF8E6E6495733320A6D0734030C77140E6AA7802417AEF62989C"
+  },
+  {
+    "Path": "client/Microsoft.Extensions.Options.dll",
+    "Bytes": 65320,
+    "Sha256": "23EF0A9C26C2AB9342562D3D7336CD718E38B4B7C6B7540B430836F2B5DE2FD5"
+  },
+  {
+    "Path": "client/Microsoft.Extensions.Primitives.dll",
+    "Bytes": 44840,
+    "Sha256": "3A7694B640446A17F4F6C830AA249D17626A602DBEFFE145DBC1AFAD22B1E09B"
+  },
+  {
+    "Path": "client/ModelContextProtocol.Core.dll",
+    "Bytes": 1308672,
+    "Sha256": "33980BE02EC39442CBCA5E96F99F2F83B53A88627046FC7A3A27823442AF2CD0"
+  },
+  {
+    "Path": "client/ModelContextProtocol.dll",
+    "Bytes": 90624,
+    "Sha256": "1E7DF9FA082354ACDF88057FD1846D3955FDF572C0C3C00C6EE9447CF36DEB9F"
+  },
+  {
+    "Path": "client/System.Diagnostics.DiagnosticSource.dll",
+    "Bytes": 202536,
+    "Sha256": "65F4042FF22F7615FBC1B3A51C11B87AC635DAAB68AA79F5FD749CCAFB2EA436"
+  },
+  {
+    "Path": "client/System.IO.Pipelines.dll",
+    "Bytes": 78120,
+    "Sha256": "08640CB0BB55C170F1CC118F9AA2E9EBA6DC864829A5CE9DD20F4789F3D386AB"
+  },
+  {
+    "Path": "client/System.Net.ServerSentEvents.dll",
+    "Bytes": 41296,
+    "Sha256": "A5E2B7EB7CAC70839FB2094D939ECC71CDE4300BA248927B1978EFD1740356D2"
+  },
+  {
+    "Path": "client/System.Security.Cryptography.ProtectedData.dll",
+    "Bytes": 38696,
+    "Sha256": "267DB355F0A592376B4DBB931CDED52806504E279567B21AAED86C89C496E747"
+  },
+  {
+    "Path": "client/System.Text.Encodings.Web.dll",
+    "Bytes": 65872,
+    "Sha256": "E5909543D7DE924934E79479AC9B90A7D96DEB1F8A4AD039F669F8ACB4149378"
+  },
+  {
+    "Path": "client/System.Text.Json.dll",
+    "Bytes": 649040,
+    "Sha256": "171ACDD6FD8ED6D5EF890C3EE631DA4E5FA1320447B88EB49DC4D5883490056B"
+  },
+  {
+    "Path": "server/DungeonMarketplace.McpServer.deps.json",
+    "Bytes": 34330,
+    "Sha256": "F3640BD9A43166EFAA8AD54059D7E29BD94BEE6D449BF3D0FE1EC8EAF2047D68"
+  },
+  {
+    "Path": "server/DungeonMarketplace.McpServer.dll",
+    "Bytes": 53248,
+    "Sha256": "BC82455CA60391EC407B21D2F4460B3CC17202CE23A89C5649DFC8361DFF44E9"
+  },
+  {
+    "Path": "server/DungeonMarketplace.McpServer.exe",
+    "Bytes": 156672,
+    "Sha256": "0EB50C6A6155B8F1F931959A9004B4759CBD2A858173619FBC6CA74EAF6B14DA"
+  },
+  {
+    "Path": "server/DungeonMarketplace.McpServer.runtimeconfig.json",
+    "Bytes": 397,
+    "Sha256": "E3A9D5D0A25CA066E8B70401B5869B5CFC92D16F5FE89B83077CDFD4B7427711"
+  },
+  {
+    "Path": "server/Microsoft.Extensions.AI.Abstractions.dll",
+    "Bytes": 679264,
+    "Sha256": "6C0C922BA16BAEE0EBAED7D63F6AE3847592FC562CFDBC5A969BA11ADD158C9D"
+  },
+  {
+    "Path": "server/Microsoft.Extensions.Caching.Abstractions.dll",
+    "Bytes": 36648,
+    "Sha256": "2FEE44E2D729A462D82D88D129B1B16DC23CD9D3BB59B0524EC300446C1AF9F3"
+  },
+  {
+    "Path": "server/Microsoft.Extensions.Configuration.Abstractions.dll",
+    "Bytes": 28456,
+    "Sha256": "3FEF3CBF1A9709B65DDA6629C0FC540B30202C595382695A03342B553EB88B77"
+  },
+  {
+    "Path": "server/Microsoft.Extensions.Configuration.Binder.dll",
+    "Bytes": 43824,
+    "Sha256": "35AF7E4EFBD8FB56C62099EFBAC1C4F3E1947D50300F142BE5D8B3C4547D8DE1"
+  },
+  {
+    "Path": "server/Microsoft.Extensions.Configuration.CommandLine.dll",
+    "Bytes": 25864,
+    "Sha256": "9BD24C9D7A1D693FF2B13404B9957A26FBDDAF5E5AA2A022C18DBBC4BE46BAB6"
+  },
+  {
+    "Path": "server/Microsoft.Extensions.Configuration.dll",
+    "Bytes": 45328,
+    "Sha256": "3D8D105D9C280DE5F800E12A38C4231B84497F182DA2D0F65BA9DE636A62EC15"
+  },
+  {
+    "Path": "server/Microsoft.Extensions.Configuration.EnvironmentVariables.dll",
+    "Bytes": 22328,
+    "Sha256": "9C18C64E7810A2660206F28FFBD8CF2AB79EEC303ADC361D34ABEDF30F6B49C9"
+  },
+  {
+    "Path": "server/Microsoft.Extensions.Configuration.FileExtensions.dll",
+    "Bytes": 28944,
+    "Sha256": "4C37BF8F4B7B1C2639E97D4FB638EE0E3C06655BC19730FD4A8633AD51377546"
+  },
+  {
+    "Path": "server/Microsoft.Extensions.Configuration.Json.dll",
+    "Bytes": 28424,
+    "Sha256": "BFA55E3D5C4933E5FB9B3E887A3DF51ED5104A03A91A6FE949D4F9D3C7CF97BE"
+  },
+  {
+    "Path": "server/Microsoft.Extensions.Configuration.UserSecrets.dll",
+    "Bytes": 26896,
+    "Sha256": "5792B9623D5573F5D571A8F19BE124D3F1AD888B6BCEB90CE19251C8673149B8"
+  },
+  {
+    "Path": "server/Microsoft.Extensions.DependencyInjection.Abstractions.dll",
+    "Bytes": 65832,
+    "Sha256": "180CB8545F7AB4ECF682BA900BF88937321A7AD611778BC18D417C89A2736927"
+  },
+  {
+    "Path": "server/Microsoft.Extensions.DependencyInjection.dll",
+    "Bytes": 96016,
+    "Sha256": "C1F400C74FD141169FF45CE5A4F864AD40A5E12737AFB7C70E5AC47612DFFF55"
+  },
+  {
+    "Path": "server/Microsoft.Extensions.Diagnostics.Abstractions.dll",
+    "Bytes": 31056,
+    "Sha256": "30965E22375D39BDFD3260C81F8FDB094BDDDA7250215E35A37B300DEC02882C"
+  },
+  {
+    "Path": "server/Microsoft.Extensions.Diagnostics.dll",
+    "Bytes": 36616,
+    "Sha256": "2EEB3A190279CD9C447E58126B4C6F1CC704B1A44E8466573ABC504F14A3A17E"
+  },
+  {
+    "Path": "server/Microsoft.Extensions.FileProviders.Abstractions.dll",
+    "Bytes": 23376,
+    "Sha256": "6F768DB2C43933262823350EB27FD091B2A2895ACFA6D691122790BA0C939D0A"
+  },
+  {
+    "Path": "server/Microsoft.Extensions.FileProviders.Physical.dll",
+    "Bytes": 45840,
+    "Sha256": "AC47879C0D93A6B6B92D5776658C0EC6E5500660798CB17BDCC87B8D587F3892"
+  },
+  {
+    "Path": "server/Microsoft.Extensions.FileSystemGlobbing.dll",
+    "Bytes": 48400,
+    "Sha256": "FD80022A9C14B7D4567631E1DFEA7125ABA07EC4EC5CD01263D48E9D2B97CCDB"
+  },
+  {
+    "Path": "server/Microsoft.Extensions.Hosting.Abstractions.dll",
+    "Bytes": 54056,
+    "Sha256": "E5DCB39FB65D813EA55BF91407224C9BDD08B497CD2CDE2798EEF339A28C8FFD"
+  },
+  {
+    "Path": "server/Microsoft.Extensions.Hosting.dll",
+    "Bytes": 72496,
+    "Sha256": "DE12249AB95DA071DD3A7189374AC2CBB7C416562B477B9F00C577D9802D4057"
+  },
+  {
+    "Path": "server/Microsoft.Extensions.Logging.Abstractions.dll",
+    "Bytes": 66856,
+    "Sha256": "456E98F5F7D7FF8E6E6495733320A6D0734030C77140E6AA7802417AEF62989C"
+  },
+  {
+    "Path": "server/Microsoft.Extensions.Logging.Configuration.dll",
+    "Bytes": 28936,
+    "Sha256": "400BB8854F187E8EA05410834DAADA5FA542E4CB1E41662253C0FF9201488FF7"
+  },
+  {
+    "Path": "server/Microsoft.Extensions.Logging.Console.dll",
+    "Bytes": 76560,
+    "Sha256": "1DBC7DA5CD8056E9BA0206F128739430AFB7F8E8D6CCA9F45F5943918EE6786E"
+  },
+  {
+    "Path": "server/Microsoft.Extensions.Logging.Debug.dll",
+    "Bytes": 20240,
+    "Sha256": "12CB30945BA2964879F222C29562F28246C7C5E98369E7D09D21BD63E6933815"
+  },
+  {
+    "Path": "server/Microsoft.Extensions.Logging.dll",
+    "Bytes": 51976,
+    "Sha256": "270578C11602287C587EF1F8B7CB7B5C6AD000703FC905FDE1E2EC8109EB9904"
+  },
+  {
+    "Path": "server/Microsoft.Extensions.Logging.EventLog.dll",
+    "Bytes": 25352,
+    "Sha256": "9ABABAAF1FCC79450F56B1A14B86BAA08EDDB4E63DCEFE62D7A3F64D96CD0F76"
+  },
+  {
+    "Path": "server/Microsoft.Extensions.Logging.EventSource.dll",
+    "Bytes": 35088,
+    "Sha256": "C42AC1F2E92DF377445C36BC63E73A18F4B62D2EBC794EE2975D5303EE4685B1"
+  },
+  {
+    "Path": "server/Microsoft.Extensions.Options.ConfigurationExtensions.dll",
+    "Bytes": 22288,
+    "Sha256": "96150C471CB888E80900DF20B43031B164017CBE9ACE294749914E777BFED249"
+  },
+  {
+    "Path": "server/Microsoft.Extensions.Options.dll",
+    "Bytes": 65320,
+    "Sha256": "23EF0A9C26C2AB9342562D3D7336CD718E38B4B7C6B7540B430836F2B5DE2FD5"
+  },
+  {
+    "Path": "server/Microsoft.Extensions.Primitives.dll",
+    "Bytes": 44840,
+    "Sha256": "3A7694B640446A17F4F6C830AA249D17626A602DBEFFE145DBC1AFAD22B1E09B"
+  },
+  {
+    "Path": "server/ModelContextProtocol.Core.dll",
+    "Bytes": 1308672,
+    "Sha256": "33980BE02EC39442CBCA5E96F99F2F83B53A88627046FC7A3A27823442AF2CD0"
+  },
+  {
+    "Path": "server/ModelContextProtocol.dll",
+    "Bytes": 90624,
+    "Sha256": "1E7DF9FA082354ACDF88057FD1846D3955FDF572C0C3C00C6EE9447CF36DEB9F"
+  },
+  {
+    "Path": "server/NekoLib.Pipes.dll",
+    "Bytes": 69632,
+    "Sha256": "78B0CF2754352F6EFAAA8E8B433A0C348B9D69B5C5FF8820D1039D3943E51AFD"
+  },
+  {
+    "Path": "server/System.Diagnostics.DiagnosticSource.dll",
+    "Bytes": 202536,
+    "Sha256": "65F4042FF22F7615FBC1B3A51C11B87AC635DAAB68AA79F5FD749CCAFB2EA436"
+  },
+  {
+    "Path": "server/System.Diagnostics.EventLog.dll",
+    "Bytes": 176904,
+    "Sha256": "BBFB5AD1A9B864E29F09BE6813EB32B06C63E98ED9702E0B5B903C12612651BC"
+  },
+  {
+    "Path": "server/System.Diagnostics.EventLog.Messages.dll",
+    "Bytes": 801040,
+    "Sha256": "B7B798826D1BBCA2C8B05114874DEADFC5B420778C8CC1CED1EA53F76B2B16E1"
+  },
+  {
+    "Path": "server/System.IO.Pipelines.dll",
+    "Bytes": 78120,
+    "Sha256": "08640CB0BB55C170F1CC118F9AA2E9EBA6DC864829A5CE9DD20F4789F3D386AB"
+  },
+  {
+    "Path": "server/System.Net.ServerSentEvents.dll",
+    "Bytes": 41296,
+    "Sha256": "A5E2B7EB7CAC70839FB2094D939ECC71CDE4300BA248927B1978EFD1740356D2"
+  },
+  {
+    "Path": "server/System.Security.Cryptography.ProtectedData.dll",
+    "Bytes": 38696,
+    "Sha256": "267DB355F0A592376B4DBB931CDED52806504E279567B21AAED86C89C496E747"
+  },
+  {
+    "Path": "server/System.Text.Encodings.Web.dll",
+    "Bytes": 65872,
+    "Sha256": "E5909543D7DE924934E79479AC9B90A7D96DEB1F8A4AD039F669F8ACB4149378"
+  },
+  {
+    "Path": "server/System.Text.Json.dll",
+    "Bytes": 649040,
+    "Sha256": "171ACDD6FD8ED6D5EF890C3EE631DA4E5FA1320447B88EB49DC4D5883490056B"
+  }
+]

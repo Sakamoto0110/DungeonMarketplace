@@ -1,0 +1,178 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>NekoLib.Mvvm</name>
+    </assembly>
+    <members>
+        <member name="T:NekoLib.Mvvm.RelayCommand">
+            <summary>
+            Non-generic <see cref="T:System.Windows.Input.ICommand"/> that dispatches to a delegate. The
+            command parameter is passed through as <see cref="T:System.Object"/> and may be
+            <c>null</c>, because that is what a binding with no command parameter
+            supplies; for typed parameters prefer <see cref="T:NekoLib.Mvvm.RelayCommand`1"/>.
+            </summary>
+        </member>
+        <member name="M:NekoLib.Mvvm.RelayCommand.#ctor(System.Action{System.Object},System.Predicate{System.Object})">
+            <summary>
+            Creates a command that passes the binding parameter to the supplied
+            delegates unchanged.
+            </summary>
+            <param name="execute">Delegate invoked by <see cref="M:NekoLib.Mvvm.RelayCommand.Execute(System.Object)"/>.</param>
+            <param name="canExecute">
+            Optional predicate used by <see cref="M:NekoLib.Mvvm.RelayCommand.CanExecute(System.Object)"/>; when
+            omitted, the command is always executable.
+            </param>
+            <exception cref="T:System.ArgumentNullException"><paramref name="execute"/> is <c>null</c>.</exception>
+        </member>
+        <member name="M:NekoLib.Mvvm.RelayCommand.#ctor(System.Action,System.Func{System.Boolean})">
+            <summary>
+            Creates a parameterless command. Any binding parameter supplied to
+            <see cref="M:NekoLib.Mvvm.RelayCommand.Execute(System.Object)"/> or <see cref="M:NekoLib.Mvvm.RelayCommand.CanExecute(System.Object)"/> is ignored.
+            </summary>
+            <param name="execute">Parameterless delegate invoked by <see cref="M:NekoLib.Mvvm.RelayCommand.Execute(System.Object)"/>.</param>
+            <param name="canExecute">
+            Optional parameterless predicate; when omitted, the command is always executable.
+            </param>
+            <exception cref="T:System.ArgumentNullException"><paramref name="execute"/> is <c>null</c>.</exception>
+        </member>
+        <member name="M:NekoLib.Mvvm.RelayCommand.CanExecute(System.Object)">
+            <summary>
+            Evaluates the configured predicate for the supplied binding parameter.
+            </summary>
+            <param name="parameter">The binding-provided parameter, which may be <c>null</c>.</param>
+            <returns><c>true</c> when no predicate was supplied or the predicate accepts the parameter.</returns>
+        </member>
+        <member name="M:NekoLib.Mvvm.RelayCommand.Execute(System.Object)">
+            <summary>
+            Invokes the delegate. It does not consult <see cref="M:NekoLib.Mvvm.RelayCommand.CanExecute(System.Object)"/>,
+            matching <see cref="T:System.Windows.Input.ICommand"/>: WPF gates the call through the bound
+            control, and WinForms does not gate it at all.
+            </summary>
+            <param name="parameter">The binding-provided parameter, which may be <c>null</c>.</param>
+        </member>
+        <member name="E:NekoLib.Mvvm.RelayCommand.CanExecuteChanged">
+            <summary>
+            Occurs when a consumer should reevaluate <see cref="M:NekoLib.Mvvm.RelayCommand.CanExecute(System.Object)"/>.
+            The command raises the event only through <see cref="M:NekoLib.Mvvm.RelayCommand.RaiseCanExecuteChanged"/>.
+            </summary>
+        </member>
+        <member name="M:NekoLib.Mvvm.RelayCommand.RaiseCanExecuteChanged">
+            <summary>
+            Notifies subscribers that <see cref="M:NekoLib.Mvvm.RelayCommand.CanExecute(System.Object)"/> may have
+            changed. Call this from the view-model when a dependency of the
+            predicate updates. It raises synchronously on the calling thread, and
+            subscriber exceptions propagate to that caller.
+            </summary>
+        </member>
+        <member name="T:NekoLib.Mvvm.RelayCommand`1">
+            <summary>
+            Generic <see cref="T:System.Windows.Input.ICommand"/> with a typed parameter. Lets the view-model
+            declare <c>RelayCommand&lt;MyModel&gt;</c> instead of casting <c>object</c>
+            at every call site. The parameter is coerced from the framework's
+            <c>object</c> as follows:
+            <list type="bullet">
+            <item><description>If the supplied parameter is already a <typeparamref name="T"/>, it is used directly.</description></item>
+            <item><description>If the parameter is <c>null</c> and <typeparamref name="T"/> is a reference type or nullable value type, <c>default(T)</c> is passed.</description></item>
+            <item><description>Otherwise <see cref="M:NekoLib.Mvvm.RelayCommand`1.CanExecute(System.Object)"/> returns <c>false</c> and <see cref="M:NekoLib.Mvvm.RelayCommand`1.Execute(System.Object)"/> is a no-op, so a stale binding can never throw <see cref="T:System.InvalidCastException"/> through the command.</description></item>
+            </list>
+            Coercion requires an exact runtime type match: there is no numeric
+            widening, no enum conversion from an integer, and no string parsing.
+            </summary>
+            <typeparam name="T">The exact command-parameter type accepted from the binding.</typeparam>
+        </member>
+        <member name="M:NekoLib.Mvvm.RelayCommand`1.#ctor(System.Action{`0},System.Predicate{`0})">
+            <summary>
+            Creates a typed command whose delegates receive only parameters that
+            satisfy this type's exact coercion rules.
+            </summary>
+            <param name="execute">Delegate invoked for an accepted parameter.</param>
+            <param name="canExecute">
+            Optional predicate for accepted parameters; when omitted, every
+            successfully coerced parameter is executable.
+            </param>
+            <exception cref="T:System.ArgumentNullException"><paramref name="execute"/> is <c>null</c>.</exception>
+        </member>
+        <member name="M:NekoLib.Mvvm.RelayCommand`1.CanExecute(System.Object)">
+            <summary>
+            Coerces <paramref name="parameter"/> to <typeparamref name="T"/> and
+            evaluates the configured predicate when coercion succeeds.
+            </summary>
+            <param name="parameter">The binding-provided parameter, which may be <c>null</c>.</param>
+            <returns>
+            <c>false</c> when coercion fails; otherwise the predicate result, or
+            <c>true</c> when no predicate was supplied.
+            </returns>
+        </member>
+        <member name="M:NekoLib.Mvvm.RelayCommand`1.Execute(System.Object)">
+            <summary>
+            Coerces <paramref name="parameter"/> to <typeparamref name="T"/> and
+            invokes the delegate. A parameter that cannot be coerced makes this a
+            silent no-op rather than an <see cref="T:System.InvalidCastException"/>, so a
+            stale binding does nothing instead of failing.
+            <para/>
+            Like <see cref="M:NekoLib.Mvvm.RelayCommand.Execute(System.Object)"/>, this does not consult
+            <see cref="M:NekoLib.Mvvm.RelayCommand`1.CanExecute(System.Object)"/>: WPF gates the call through the bound
+            control, and WinForms does not gate it at all.
+            </summary>
+            <param name="parameter">The binding-provided parameter, which may be <c>null</c>.</param>
+        </member>
+        <member name="E:NekoLib.Mvvm.RelayCommand`1.CanExecuteChanged">
+            <summary>
+            Occurs when a consumer should reevaluate <see cref="M:NekoLib.Mvvm.RelayCommand`1.CanExecute(System.Object)"/>.
+            The command raises the event only through <see cref="M:NekoLib.Mvvm.RelayCommand`1.RaiseCanExecuteChanged"/>.
+            </summary>
+        </member>
+        <member name="M:NekoLib.Mvvm.RelayCommand`1.RaiseCanExecuteChanged">
+            <inheritdoc cref="M:NekoLib.Mvvm.RelayCommand.RaiseCanExecuteChanged" />
+        </member>
+        <member name="T:NekoLib.Mvvm.ViewModelBase">
+            <summary>
+            Minimal MVVM <see cref="T:System.ComponentModel.INotifyPropertyChanged"/> base. Optional helper —
+            provided so consumers don't reinvent the same handful of lines per app.
+            Use with WinForms, WPF, MAUI, or any UI that observes
+            <see cref="T:System.ComponentModel.INotifyPropertyChanged"/>.
+            </summary>
+        </member>
+        <member name="E:NekoLib.Mvvm.ViewModelBase.PropertyChanged">
+            <summary>
+            Occurs synchronously on the notifying thread when a property changes.
+            A <c>null</c> or empty property name denotes that all properties changed.
+            </summary>
+        </member>
+        <member name="M:NekoLib.Mvvm.ViewModelBase.OnPropertyChanged(System.String)">
+             <summary>
+             Raises <see cref="E:NekoLib.Mvvm.ViewModelBase.PropertyChanged"/> on the calling thread. A
+             <c>null</c> or empty name means "every property changed" to both
+             WinForms and WPF binding.
+            
+             Override this to intercept every notification in one place — it is the
+             single funnel <see cref="M:NekoLib.Mvvm.ViewModelBase.SetProperty``1(``0@,``0,System.String)"/> routes through, so a
+             view-model updated from a background thread can marshal here instead of
+             at each subscriber.
+             </summary>
+             <param name="propertyName">
+             Changed property name, or <c>null</c> or empty to notify all properties.
+             </param>
+        </member>
+        <member name="M:NekoLib.Mvvm.ViewModelBase.SetProperty``1(``0@,``0,System.String)">
+             <summary>
+             Sets <paramref name="field"/> to <paramref name="value"/> and raises
+             <see cref="E:NekoLib.Mvvm.ViewModelBase.PropertyChanged"/> when the value actually changed. Returns
+             <c>true</c> if a change was applied.
+            
+             Equality uses <see cref="P:System.Collections.Generic.EqualityComparer`1.Default"/>, so a reference
+             type without a value equality implementation compares by reference: an
+             object mutated in place and reassigned raises nothing.
+             </summary>
+             <typeparam name="T">The property's value type.</typeparam>
+             <param name="field">Backing field updated when the value changes.</param>
+             <param name="value">Candidate value.</param>
+             <param name="propertyName">
+             Property name reported to subscribers. Supplied by the compiler from
+             the calling member unless given explicitly; a <c>null</c> or empty
+             value is forwarded unchanged and means "every property changed".
+             </param>
+             <returns><c>true</c> when the field changed and a notification was raised; otherwise <c>false</c>.</returns>
+        </member>
+    </members>
+</doc>

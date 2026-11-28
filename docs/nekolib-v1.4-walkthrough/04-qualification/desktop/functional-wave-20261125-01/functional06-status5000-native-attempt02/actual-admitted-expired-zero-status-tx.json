@@ -1,0 +1,52 @@
+{
+  "Id": "actual-admitted-expired-zero-status-tx",
+  "Passed": true,
+  "Utc": "2026-11-25T16:19:12.7562871+00:00",
+  "Evidence": {
+    "Result": {
+      "Code": 0,
+      "Value": {
+        "SignalId": "ae0acef4-f1f8-474d-9797-781990b8b420",
+        "SlotId": "4484cd32-73f5-46d5-9b93-d88e4d3bff8d",
+        "Kind": 1,
+        "Delivery": 1,
+        "ObservedUtc": "2026-11-25T16:19:12.7392297+00:00",
+        "ExpiresUtc": "2026-11-25T16:19:12.7392297+00:00",
+        "ReasonCode": "SignalExpired",
+        "OriginalAttemptId": null,
+        "RequestedUtc": "2026-11-25T16:19:07.1927064+00:00",
+        "NotAfterUtc": "2026-11-25T16:19:12.1927064+00:00"
+      },
+      "SafeMessage": null
+    },
+    "Counters": [
+      {
+        "BoardId": "PCB-A",
+        "ActuationCommands": 3,
+        "ReadOnlyProbes": 1,
+        "ActuationTxBytes": 90,
+        "ProbeTxBytes": 7,
+        "ResynchronizationTxBytes": 0,
+        "RxBytes": 76,
+        "Quarantined": false,
+        "StatusCommands": 1,
+        "StatusTxBytes": 30,
+        "TotalLedCommands": 4
+      },
+      {
+        "BoardId": "PCB-B",
+        "ActuationCommands": 0,
+        "ReadOnlyProbes": 1,
+        "ActuationTxBytes": 0,
+        "ProbeTxBytes": 7,
+        "ResynchronizationTxBytes": 0,
+        "RxBytes": 15,
+        "Quarantined": false,
+        "StatusCommands": 0,
+        "StatusTxBytes": 0,
+        "TotalLedCommands": 0
+      }
+    ],
+    "Scope": "Actual ACE commit delayed5.5s off dispatcher, verified-emulator adapter refuses expired request under its wire gate"
+  }
+}

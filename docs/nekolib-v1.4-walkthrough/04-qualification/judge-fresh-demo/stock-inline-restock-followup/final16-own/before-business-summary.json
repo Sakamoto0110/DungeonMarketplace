@@ -1,0 +1,122 @@
+[
+  {
+    "Fixture": "history",
+    "Database": "DungeonMarketplace_FreshDemo_f5b8eebb3d8a4fe7",
+    "Accounts": 6,
+    "Ledger": 7,
+    "LedgerSum": 966.0,
+    "Movements": 9,
+    "Events": 102,
+    "Receipts": 102,
+    "Slots": [
+      {
+        "Label": "S1",
+        "SlotId": "a38957fb-f843-4e0b-9081-6f7b451a97e9",
+        "OnHand": 2,
+        "Capacity": 5,
+        "ProductId": "9a1b84af-94dc-4248-bd24-e986ca094a81",
+        "Revision": 10
+      },
+      {
+        "Label": "S2",
+        "SlotId": "0aa4dcd4-21bc-4338-a349-4a7ba4ed78cd",
+        "OnHand": 1,
+        "Capacity": 5,
+        "ProductId": "9a1b84af-94dc-4248-bd24-e986ca094a81",
+        "Revision": 18
+      },
+      {
+        "Label": "S3",
+        "SlotId": "a0712b0c-ab3f-4e55-bea8-310c4085aaea",
+        "OnHand": 2,
+        "Capacity": 5,
+        "ProductId": "9a1b84af-94dc-4248-bd24-e986ca094a81",
+        "Revision": 18
+      },
+      {
+        "Label": "S16",
+        "SlotId": "0d0ead7b-4fb2-4a0b-8242-dc4c26355bba",
+        "OnHand": 0,
+        "Capacity": 10,
+        "ProductId": "",
+        "Revision": 1
+      },
+      {
+        "Label": "A1",
+        "SlotId": "55ac1334-c964-4805-9ac0-624a2a90e4c1",
+        "OnHand": 1,
+        "Capacity": 1,
+        "ProductId": "77b1eb4b-e1af-4990-92fb-d57249add3b2",
+        "Revision": 8
+      },
+      {
+        "Label": "A2",
+        "SlotId": "688f60a1-89b0-4626-a1dd-eb270551874c",
+        "OnHand": 0,
+        "Capacity": 1,
+        "ProductId": "",
+        "Revision": 1
+      }
+    ]
+  },
+  {
+    "Fixture": "retained",
+    "Database": "DungeonMarketplace_FreshDemo_e31343fff38a4271",
+    "Accounts": 213,
+    "Ledger": 4,
+    "LedgerSum": 3037.0,
+    "Movements": 16,
+    "Events": 342,
+    "Receipts": 342,
+    "Slots": [
+      {
+        "Label": "S1",
+        "SlotId": "028d281b-6026-49cc-ab50-dc861ad155d6",
+        "OnHand": 3,
+        "Capacity": 5,
+        "ProductId": "d434434b-fb0e-41d2-b268-10a6c4631b83",
+        "Revision": 5
+      },
+      {
+        "Label": "S2",
+        "SlotId": "4639c1d3-24f1-414f-b911-aa05828cd2a6",
+        "OnHand": 3,
+        "Capacity": 5,
+        "ProductId": "d434434b-fb0e-41d2-b268-10a6c4631b83",
+        "Revision": 5
+      },
+      {
+        "Label": "S3",
+        "SlotId": "f401e1e1-8bc0-4034-8146-0ae909ed4e9f",
+        "OnHand": 3,
+        "Capacity": 5,
+        "ProductId": "d434434b-fb0e-41d2-b268-10a6c4631b83",
+        "Revision": 5
+      },
+      {
+        "Label": "S16",
+        "SlotId": "cb22c1a2-2029-4cad-a6d1-d94f0e9f3caf",
+        "OnHand": 3,
+        "Capacity": 5,
+        "ProductId": "d434434b-fb0e-41d2-b268-10a6c4631b83",
+        "Revision": 5
+      },
+      {
+        "Label": "A1",
+        "SlotId": "c6f4ebda-ab7b-460c-8c6b-b54f262e7ae4",
+        "OnHand": 0,
+        "Capacity": 1,
+        "ProductId": "",
+        "Revision": 3
+      },
+      {
+        "Label": "A2",
+        "SlotId": "499a581d-9455-4ddb-90cc-a26092f3f11f",
+        "OnHand": 0,
+        "Capacity": 1,
+        "ProductId": "",
+        "Revision": 3
+      }
+    ]
+  }
+]

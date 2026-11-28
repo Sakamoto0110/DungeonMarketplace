@@ -1,0 +1,21 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2012/06/nuspec.xsd">
+  <metadata>
+    <id>NekoLib.Mvvm</id>
+    <version>1.4.0</version>
+    <title>NekoLib MVVM</title>
+    <authors>Rafael Sakamoto</authors>
+    <license type="expression">MIT</license>
+    <licenseUrl>https://licenses.nuget.org/MIT</licenseUrl>
+    <readme>README.md</readme>
+    <projectUrl>https://github.com/Sakamoto0110/NekoLib</projectUrl>
+    <description>Minimal, opt-in MVVM helpers (ViewModelBase, RelayCommand, RelayCommand&lt;T&gt;) — sibling to NekoLib.Navigation and independent of it. Use with WinForms, WPF, or any UI that consumes System.Windows.Input.ICommand and System.ComponentModel.INotifyPropertyChanged.</description>
+    <copyright>Copyright © 2026 Rafael Sakamoto</copyright>
+    <tags>nekolib mvvm winforms wpf desktop</tags>
+    <repository type="git" url="https://github.com/Sakamoto0110/NekoLib" commit="86340ab27ade1322225a3ae2005b6a32c59ab005" />
+    <dependencies>
+      <group targetFramework=".NETFramework4.8.1" />
+      <group targetFramework="net9.0" />
+    </dependencies>
+  </metadata>
+</package>

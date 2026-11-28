@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Marketplace — reference and native build comparisons</title>
+  <style>
+    :root { color-scheme: light dark; font: 16px/1.5 system-ui, sans-serif; }
+    body { margin: 0 auto; padding: 24px; max-width: 1180px; background: Canvas; color: CanvasText; }
+    h1 { font-size: 1.65rem; margin: 0 0 8px; }
+    h2 { font-size: 1.2rem; margin: 0 0 8px; }
+    p { margin: 8px 0 16px; }
+    nav { display: flex; flex-wrap: wrap; gap: 16px; margin: 16px 0 28px; }
+    a { color: LinkText; }
+    section { border-top: 1px solid GrayText; padding-top: 20px; margin-top: 28px; }
+    .pair { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; }
+    figure { margin: 0; min-width: 0; }
+    figcaption { margin: 0 0 10px; font-weight: 600; }
+    img { display: block; width: 100%; height: 800px; object-fit: contain; object-position: top; }
+    .detail { color: GrayText; font-size: 0.9rem; }
+    @media (max-width: 700px) { body { padding: 16px; } .pair { grid-template-columns: 1fr; } img { height: auto; } }
+    @media print { nav { display: none; } section { break-before: page; } img { height: 235mm; } }
+  </style>
+</head>
+<body>
+  <h1>Marketplace — reference and native build</h1>
+  <p>Original mocks beside unretouched captures from the same Release publication. Desktop DLL: <code>8D702029255546179BEF658E156D5A4001FA1CD25D8F3CEECECB8E642F10E845</code>.</p>
+  <p class="detail">Native images are 1080 × 1872 pixels, including the title bar; client area 1080 × 1849 at 96 DPI. Images are displayed proportionally at equal comparison height. The original files retain their native pixels. The application uses responsive WPF layout without global Viewbox magnification.</p>
+  <nav aria-label="Screens"><a href="#locker">Locker</a><a href="#home">Home</a><a href="#spring">Spring</a><a href="#login">Login</a><a href="#signup">Registration</a><a href="#scope">Verification scope</a></nav>
+
+  <section id="locker">
+    <h2>Locker — A1 selected, Grik visible</h2>
+    <p class="detail">Actual persisted Grik: 25 credits, 7 HP, verified product image and grouped attributes. The one occupied slot and other actual values differ from the mock's sample data. A genuine parked-pointer B3 tooltip remains in the native capture; A1 is selected.</p>
+    <div class="pair">
+      <figure><figcaption>Reference</figcaption><a href="locker-mock.png"><img src="locker-mock.png" alt="Original Locker mock with A1 selected and Grik below the five-by-five grid"></a></figure>
+      <figure><figcaption>Native build</figcaption><a href="locker-build.jpg"><img src="locker-build.jpg" alt="Native running WPF build with A1 selected, Grik's portrait and grouped attributes"></a></figure>
+    </div>
+  </section>
+
+  <section id="home">
+    <h2>Home — anonymous</h2>
+    <div class="pair">
+      <figure><figcaption>Reference</figcaption><a href="home-mock.png"><img src="home-mock.png" alt="Original Home mock with left-aligned hero and two stacked mode cards"></a></figure>
+      <figure><figcaption>Native build</figcaption><a href="home-build.jpg"><img src="home-build.jpg" alt="Native Home build with compact header, stacked Spring and Locker cards and bottom navigation"></a></figure>
+    </div>
+  </section>
+
+  <section id="spring">
+    <h2>Spring — S1 selected, quantity 2</h2>
+    <p class="detail">The actual product is Oil of Etherealness at 10 credits per unit. S1 has 6 units; S2 and S3 are unallocated. Only the channel list scrolls; the selection, quantity, total and buy action remain outside it.</p>
+    <div class="pair">
+      <figure><figcaption>Reference</figcaption><a href="spring-mock.png"><img src="spring-mock.png" alt="Original Spring mock with vertically stacked channel cards and a selection summary"></a></figure>
+      <figure><figcaption>Native build</figcaption><a href="spring-build.jpg"><img src="spring-build.jpg" alt="Native Spring build with one-column channels, quantity two and twenty-credit pinned total"></a></figure>
+    </div>
+  </section>
+
+  <section id="login">
+    <h2>Login — same Spring selection, unsent draft</h2>
+    <p class="detail">Username and password replace the prototype's email login. No operator bypass or simulated-authentication copy is used.</p>
+    <div class="pair">
+      <figure><figcaption>Reference</figcaption><a href="login-mock.png"><img src="login-mock.png" alt="Original login modal over a dimmed Spring screen"></a></figure>
+      <figure><figcaption>Native build</figcaption><a href="login-build.jpg"><img src="login-build.jpg" alt="Native username login modal over the same dimmed Spring selection, with a masked unsent synthetic password"></a></figure>
+    </div>
+  </section>
+
+  <section id="signup">
+    <h2>Registration — same Spring selection, unsent draft</h2>
+    <p class="detail">Personal name, unique username, email and password are separate fields. The normal registration flow grants 1,000 credits; no registration was submitted during this visual capture.</p>
+    <div class="pair">
+      <figure><figcaption>Reference</figcaption><a href="signup-mock.png"><img src="signup-mock.png" alt="Original registration modal over a dimmed Spring screen"></a></figure>
+      <figure><figcaption>Native build</figcaption><a href="signup-build.jpg"><img src="signup-build.jpg" alt="Native four-field registration modal with unsent synthetic draft values over the dimmed Spring selection"></a></figure>
+    </div>
+  </section>
+
+  <section id="scope">
+    <h2>Verification scope</h2>
+    <p>The stable native wheel observation moved the channel list to 357 DIP while preserving the selected slot and product, quantity 2 and total 20 credits. Selection-summary, buy-action and window positions stayed unchanged. The animation clock retired without resetting the offset.</p>
+    <p>The machine reported no digitizer capabilities or touch contacts. Physical touch remains untested. Minimum-window observations show layout containment and scroll reachability; they do not establish native field traversal or successful authentication.</p>
+    <p>This is a visual and UI-state review. It does not claim full business, emulator, offline/synchronization, inactivity or process-fault acceptance. Prepared data were preserved; captures used read-only browsing and unsent synthetic form drafts.</p>
+    <p><a href="native-capture-manifest.json">Native capture identities and hashes</a> · <a href="reference-manifest.json">Reference identities and hashes</a> · <a href="spring-scroll-check.json">Spring wheel/state evidence</a></p>
+  </section>
+</body>
+</html>

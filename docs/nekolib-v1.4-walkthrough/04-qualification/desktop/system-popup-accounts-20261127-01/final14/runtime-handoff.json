@@ -1,0 +1,43 @@
+{
+  "Utc": "2026-11-28T04:05:34.8032306+00:00",
+  "Publication": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\work\\desktop-publish\\fresh-demo-delivery-20261127-14",
+  "Fixture": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\work\\fresh-demo\\functional-popup-accounts-20261128-01",
+  "TerminalId": "DMP-FRESH-e31343fff38a4271",
+  "DatabaseName": "DungeonMarketplace_FreshDemo_e31343fff38a4271",
+  "Runtime": [],
+  "Scope": "Project-scoped executable paths; unrelated Host processes outside DungeonMarketplace are not controlled.",
+  "ExclusiveReadableFiles": [
+    "marketplace.accdb",
+    "marketplace.accdb.writer.lock"
+  ],
+  "AccessSidecarAbsent": true,
+  "ProtectedFileIdentitiesAtHandoff": [
+    {
+      "Path": "fresh-demo.dpapi",
+      "Bytes": 790,
+      "Sha256": "6A0E9969B20DA5AF0005CC924FA59EB573D220AB4052DF378C989897FFE3A5B3"
+    },
+    {
+      "Path": "identity.dpapi",
+      "Bytes": 422,
+      "Sha256": "7ED695C4BD68450B6FDEB28ED4AFDADDE0CA21EC8BACFF0654F3F54016E4B357"
+    },
+    {
+      "Path": "synthetic-account.dpapi",
+      "Bytes": 278,
+      "Sha256": "3B7E415E4198568FB394CD6FCD0D6C6F8DEB015B5ED1C12799F7B3A6031132B0"
+    }
+  ],
+  "CustomerUsername": "popup-customer",
+  "CredentialRoute": "DesktopCampaign.Credential: fixture/synthetic-account.dpapi; decrypt only in memory, never print or persist plaintext. Existing documented staff-seed route unchanged.",
+  "Setup": "Already performed once, resumed without reset. 212 accounts, 3 ledger entries, 250 converged receipts. Never Initialize or replay setup/full popup account-creation campaign.",
+  "NormalLaunch": "tools/start-fresh-demo.ps1 defaults to final14; use explicit DataDirectory fixture, no Initialize and no DevelopmentTools.",
+  "RuntimeOwnership": "Owner releases all runtime. Root controls transfer; owner starts no app/provider/probe after freeze.",
+  "LastCleanup": {
+    "Ui": "owner-ui14-run04/application-cleanup.json",
+    "Reopen": "owner-reopen14-final/application-cleanup.json",
+    "PendingWorkers": 0,
+    "OpenProviderSessions": 0,
+    "ScrollChromeRegistrations": 0
+  }
+}

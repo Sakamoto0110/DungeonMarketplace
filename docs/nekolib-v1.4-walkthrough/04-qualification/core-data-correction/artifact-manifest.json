@@ -1,0 +1,167 @@
+{
+  "GeneratedUtc": "2026-11-25T00:23:14.892619+00:00",
+  "RunId": "core-sync-fix-attempt-02",
+  "Scope": "Correction packet, both owned attempts, versioned amendment and verification tooling. Historical/judge artifacts referenced read-only; protected files/PDBs excluded. Manifest excludes itself.",
+  "Files": [
+    {
+      "Path": "README.md",
+      "Bytes": 4578,
+      "Sha256": "54B234DD04D851BCC6339D034EEFFC6548699CEAC50A6E2540D85DF282C980C1"
+    },
+    {
+      "Path": "contracts/CURRENT.md",
+      "Bytes": 1192,
+      "Sha256": "04FFAB3DB7E9799047749D3FAE218F9543A3F45F08F86A95AB7142F3C11B1BB1"
+    },
+    {
+      "Path": "contracts/v1.2.1/delta.md",
+      "Bytes": 4555,
+      "Sha256": "5616CA47B5B050341FC2902A792C511E7F62DEAF7192C40F69B91D4460557571"
+    },
+    {
+      "Path": "qualification/core-data-correction/attempt-history.json",
+      "Bytes": 847,
+      "Sha256": "11113E45A77732AC667330F9D1D29561C28D77E814B1B98FCC2CBD4E3205A45A"
+    },
+    {
+      "Path": "qualification/core-data-correction/backlog-comparison.json",
+      "Bytes": 6081,
+      "Sha256": "EB931BD6C3E45BB7E36BC06BA00BAB2E9BE75950D68672C505F5FAEDD2378F8A"
+    },
+    {
+      "Path": "qualification/core-data-correction/build-01.log",
+      "Bytes": 987,
+      "Sha256": "4E7920B2709D98F88591493AE1A9979A28C55A6432E16ED06B509BC564542C77"
+    },
+    {
+      "Path": "qualification/core-data-correction/business-deltas.json",
+      "Bytes": 29243,
+      "Sha256": "76F8BF4F98216F271054ACF2FE7FC668F9238E7040EFF3B7205E3B65A0D61E40"
+    },
+    {
+      "Path": "qualification/core-data-correction/changed-paths.json",
+      "Bytes": 12767,
+      "Sha256": "4E289AA7CB90CF1776B73CA4154B139A27314028AF1F8A6D09E024B8C82F531B"
+    },
+    {
+      "Path": "qualification/core-data-correction/final-report.md",
+      "Bytes": 10245,
+      "Sha256": "766B414A517DFE4F01B94484C68ADACE87CB7518AF884A78763276FA8C48A5C6"
+    },
+    {
+      "Path": "qualification/core-data-correction/password-profile.json",
+      "Bytes": 422,
+      "Sha256": "BA4377554EA5779A161FAEDCD13EBCAA7DA601354F21BD721A8F42A69E233203"
+    },
+    {
+      "Path": "qualification/core-data-correction/published-output-manifest.json",
+      "Bytes": 11064,
+      "Sha256": "DAE29E183DBAE3CA011D5390098F7F5F1AF089CF73636E26A7B7EB3E2DF9E14A"
+    },
+    {
+      "Path": "qualification/core-data-correction/qualification-matrix.json",
+      "Bytes": 15618,
+      "Sha256": "366B46F4A0AED467898EF0900CC93D10260058E93418466CA2C7366BEFE66B8F"
+    },
+    {
+      "Path": "qualification/core-data-correction/schema-contract-freeze.json",
+      "Bytes": 1534,
+      "Sha256": "AF667949C0AA98559C4FD23F0D024A935F5EA466CAD7DE57464E95EFBE17FC34"
+    },
+    {
+      "Path": "qualification/core-data-correction/secret-scan-final.json",
+      "Bytes": 351,
+      "Sha256": "286C10B9BFB34C04176E4870B7AF72FF3F0DF26F13E58F8ACB2418CEC597BC26"
+    },
+    {
+      "Path": "qualification/core-data-correction/source-manifest.json",
+      "Bytes": 8914,
+      "Sha256": "E3B5D35F03DDC53FFDEE987969352E7C996A72CDB09DB823C95B68861357935D"
+    },
+    {
+      "Path": "qualification/core-data-correction/static-packet-check.json",
+      "Bytes": 228,
+      "Sha256": "4F88B37B1854F3BBBC6358B45497B81B9D2C271A7B955FE5B13F8263E22FD1FC"
+    },
+    {
+      "Path": "qualification/core-data/core-sync-fix-attempt-01/build/build.log",
+      "Bytes": 987,
+      "Sha256": "AC5753E1C9223CD05525DA0E6A3E6F0AB128FEAB11AD836CD30820F5DA5B8D30"
+    },
+    {
+      "Path": "qualification/core-data/core-sync-fix-attempt-01/build/publish.log",
+      "Bytes": 669,
+      "Sha256": "2419081BCEA1FED5E930DC72A8B897BF843C96C841A3D53108171AE2F8D012C8"
+    },
+    {
+      "Path": "qualification/core-data/core-sync-fix-attempt-01/build/restore.log",
+      "Bytes": 82,
+      "Sha256": "2AD9967F2280D0195AD457A92FE6A353A8492625846632386DF6DFC446EFE4BC"
+    },
+    {
+      "Path": "qualification/core-data/core-sync-fix-attempt-01/build/run-inputs.json",
+      "Bytes": 1172,
+      "Sha256": "3F7290B8787C75CF964BD64209D68A2543FBCB3F78FF6A875B6E39C0B0CEF8E2"
+    },
+    {
+      "Path": "qualification/core-data/core-sync-fix-attempt-01/results.json",
+      "Bytes": 37778,
+      "Sha256": "200BE24E6C5739B1AB1951491E95FF31C2A19A91142EAAF135716DCC1E375546"
+    },
+    {
+      "Path": "qualification/core-data/core-sync-fix-attempt-02/build/build.log",
+      "Bytes": 987,
+      "Sha256": "F44D136A6028664674DF501F986316BABC68FA8F7A851C2DA498EDF94B118FD9"
+    },
+    {
+      "Path": "qualification/core-data/core-sync-fix-attempt-02/build/publish.log",
+      "Bytes": 669,
+      "Sha256": "83848DE1B71D298BC90F99A68235AEA1E9343BF687E6D218829E33586787AFD4"
+    },
+    {
+      "Path": "qualification/core-data/core-sync-fix-attempt-02/build/restore.log",
+      "Bytes": 82,
+      "Sha256": "2AD9967F2280D0195AD457A92FE6A353A8492625846632386DF6DFC446EFE4BC"
+    },
+    {
+      "Path": "qualification/core-data/core-sync-fix-attempt-02/build/run-inputs.json",
+      "Bytes": 1172,
+      "Sha256": "5BB83B9B8EEB0D2C599F8F641CED93A3016149DED9D549468BA3DE250392322F"
+    },
+    {
+      "Path": "qualification/core-data/core-sync-fix-attempt-02/closure-observation-01.json",
+      "Bytes": 800,
+      "Sha256": "BFC4223032E14FFF91DFD442AF823766348F6A50E3DCF5A9EF0FE33761C7206F"
+    },
+    {
+      "Path": "qualification/core-data/core-sync-fix-attempt-02/results.json",
+      "Bytes": 41329,
+      "Sha256": "1C4F0CA8AD6F91AEF1F3B1D4652FB163898F823E4D4D737701ED4710DE26C651"
+    },
+    {
+      "Path": "qualification/core-data/core-sync-fix-attempt-02/runtime-observation-01.json",
+      "Bytes": 721,
+      "Sha256": "477C10145B5AC8EE0B86A2DAFD811F236239C006FFB48B63C59921358983FDA6"
+    },
+    {
+      "Path": "tools/inspect-core-data-closure.ps1",
+      "Bytes": 4902,
+      "Sha256": "269B9639461C1D6627075398FD7C4B947757BA79CD3F7DF56E4A5C067325B58A"
+    },
+    {
+      "Path": "tools/observe-core-data-runtime.ps1",
+      "Bytes": 3786,
+      "Sha256": "17727DFC74D326D6A12A3959914EE1F31CCA632A860C3832BBD444E24A97AA4A"
+    },
+    {
+      "Path": "tools/qualify-core-data.ps1",
+      "Bytes": 2733,
+      "Sha256": "654224AA66531BC9321006EA0AEE047BF5097271B46F2C60F0BEE712AB6E77F3"
+    },
+    {
+      "Path": "work/coredata/finalize_correction.py",
+      "Bytes": 19743,
+      "Sha256": "DF96149992F639192F87F7718ECB4EDB1243F541B969F6D904033F7DD69E8EAB"
+    }
+  ]
+}

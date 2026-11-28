@@ -1,0 +1,371 @@
+{
+  "OwnerPacketFiles": 244,
+  "OwnerPacketMismatches": [],
+  "ReportSHA256": "D762E4B67F30C8361E6BB845705E801DDCEFE65350E3C9A623F1EE8F20187604",
+  "SealSHA256": "62B028939978CB29AB3703CBDA49FA6A21C15918E74F237EAD2F5EEC2FE98BDA",
+  "Supplements": [
+    {
+      "File": "evidence/owner17/current-d10-once01.json",
+      "SHA256": "F70ED8E1C40E99F188345C8B5EF39EA98CF4CF60C7156CA537CC1C27847150E9",
+      "OwnerExecution": true,
+      "JudgeExecuted": false,
+      "Passed": true,
+      "Checks": 36,
+      "Modules": [
+        {
+          "Name": "DungeonMarketplace.Persistence.dll",
+          "ObservedSHA256": "A306E86FB85EF1CF244ADAE9480F32376D1FB7094C76895D143C82A34FC30FD5",
+          "FinalAppSHA256": "A306E86FB85EF1CF244ADAE9480F32376D1FB7094C76895D143C82A34FC30FD5"
+        },
+        {
+          "Name": "DungeonMarketplace.Core.dll",
+          "ObservedSHA256": "6C77CD9248384348C71116DC156FC1855B0B05F2D6D2B5C16AAB835146F60DE1",
+          "FinalAppSHA256": "6C77CD9248384348C71116DC156FC1855B0B05F2D6D2B5C16AAB835146F60DE1"
+        }
+      ],
+      "ModulesMatch": true,
+      "Assertions": [
+        {
+          "Id": "activated-local-ready-with-zero-remote-ready-checks",
+          "Passed": true
+        },
+        {
+          "Id": "repeated-activated-ensure-needs-no-remote-check",
+          "Passed": true
+        },
+        {
+          "Id": "paired-identity-key-available",
+          "Passed": true
+        },
+        {
+          "Id": "administrator-auth",
+          "Passed": true
+        },
+        {
+          "Id": "operator-auth",
+          "Passed": true
+        },
+        {
+          "Id": "customer-auth",
+          "Passed": true
+        },
+        {
+          "Id": "backfilled-current-offer75-with-original-held50",
+          "Passed": true
+        },
+        {
+          "Id": "api-discovery-denied-Common",
+          "Passed": true
+        },
+        {
+          "Id": "api-import-denied-Common",
+          "Passed": true
+        },
+        {
+          "Id": "api-download-denied-Common",
+          "Passed": true
+        },
+        {
+          "Id": "api-discovery-denied-Operator",
+          "Passed": true
+        },
+        {
+          "Id": "api-import-denied-Operator",
+          "Passed": true
+        },
+        {
+          "Id": "api-download-denied-Operator",
+          "Passed": true
+        },
+        {
+          "Id": "api-discovery-denied-Administrator",
+          "Passed": true
+        },
+        {
+          "Id": "api-import-denied-Administrator",
+          "Passed": true
+        },
+        {
+          "Id": "api-download-denied-Administrator",
+          "Passed": true
+        },
+        {
+          "Id": "allocation-denied-Common",
+          "Passed": true
+        },
+        {
+          "Id": "allocation-denied-Operator",
+          "Passed": true
+        },
+        {
+          "Id": "blank-configuration-rejected",
+          "Passed": true
+        },
+        {
+          "Id": "invalid-address-rejected",
+          "Passed": true
+        },
+        {
+          "Id": "invalid-kind-rejected",
+          "Passed": true
+        },
+        {
+          "Id": "stale-position-rejected",
+          "Passed": true
+        },
+        {
+          "Id": "held-unknown-price-edit-rejected",
+          "Passed": true
+        },
+        {
+          "Id": "old-stock-allocation-entry-rejected",
+          "Passed": true
+        },
+        {
+          "Id": "old-global-price-entry-rejected",
+          "Passed": true
+        },
+        {
+          "Id": "denials-performed-no-outbound-request",
+          "Passed": true
+        },
+        {
+          "Id": "denials-performed-no-commit",
+          "Passed": true
+        },
+        {
+          "Id": "original-admitted-price-and-hold-remain50",
+          "Passed": true
+        },
+        {
+          "Id": "persist-specific-synthetic-witness",
+          "Passed": true
+        },
+        {
+          "Id": "original-d10-fulfilled",
+          "Passed": true
+        },
+        {
+          "Id": "same-d10-resolution-replay",
+          "Passed": true
+        },
+        {
+          "Id": "same-resolution-not-reapplied",
+          "Passed": true
+        },
+        {
+          "Id": "original-wallet-after-resolution",
+          "Passed": true
+        },
+        {
+          "Id": "d10-exact-original-charge50-not-current75",
+          "Passed": true
+        },
+        {
+          "Id": "no-board-dispatch-during-d10-or-guards",
+          "Passed": true
+        },
+        {
+          "Id": "real-sql-converged",
+          "Passed": true
+        }
+      ]
+    },
+    {
+      "File": "evidence/owner17/current-stale-quote-once01.json",
+      "SHA256": "38FF3730A46DBA3B5CFE62EAE5C95BE85D3080F4094707310066D3E2E033D7BD",
+      "OwnerExecution": true,
+      "JudgeExecuted": false,
+      "Passed": true,
+      "Checks": 21,
+      "Modules": [
+        {
+          "Name": "DungeonMarketplace.Persistence.dll",
+          "ObservedSHA256": "A306E86FB85EF1CF244ADAE9480F32376D1FB7094C76895D143C82A34FC30FD5",
+          "FinalAppSHA256": "A306E86FB85EF1CF244ADAE9480F32376D1FB7094C76895D143C82A34FC30FD5"
+        },
+        {
+          "Name": "DungeonMarketplace.Core.dll",
+          "ObservedSHA256": "6C77CD9248384348C71116DC156FC1855B0B05F2D6D2B5C16AAB835146F60DE1",
+          "FinalAppSHA256": "6C77CD9248384348C71116DC156FC1855B0B05F2D6D2B5C16AAB835146F60DE1"
+        }
+      ],
+      "ModulesMatch": true,
+      "Assertions": [
+        {
+          "Id": "activated-local-ready-with-zero-remote-ready-checks",
+          "Passed": true
+        },
+        {
+          "Id": "repeated-activated-ensure-needs-no-remote-check",
+          "Passed": true
+        },
+        {
+          "Id": "paired-identity-key-available",
+          "Passed": true
+        },
+        {
+          "Id": "administrator-auth",
+          "Passed": true
+        },
+        {
+          "Id": "operator-auth",
+          "Passed": true
+        },
+        {
+          "Id": "customer-auth",
+          "Passed": true
+        },
+        {
+          "Id": "ui-prepared-s2-stock3-price50",
+          "Passed": true
+        },
+        {
+          "Id": "capture-original-s2-quote150",
+          "Passed": true
+        },
+        {
+          "Id": "original-three-times50-is150",
+          "Passed": true
+        },
+        {
+          "Id": "wallet-before-stale-quote",
+          "Passed": true
+        },
+        {
+          "Id": "explicit-position-price50-to55-with-stock",
+          "Passed": true
+        },
+        {
+          "Id": "price-edit-keeps-three-units-no-hold",
+          "Passed": true
+        },
+        {
+          "Id": "stale-acknowledged-price-rejected-before-admission",
+          "Passed": true
+        },
+        {
+          "Id": "fresh-position-price-quote165",
+          "Passed": true
+        },
+        {
+          "Id": "future-quote-uses-position55",
+          "Passed": true
+        },
+        {
+          "Id": "explicit-approved-position-restore55-to50",
+          "Passed": true
+        },
+        {
+          "Id": "wallet-after-no-admission",
+          "Passed": true
+        },
+        {
+          "Id": "restore-retains-stock-and-wallet",
+          "Passed": true
+        },
+        {
+          "Id": "no-new-purchase-on-stale-quote",
+          "Passed": true
+        },
+        {
+          "Id": "no-board-send-on-stale-quote",
+          "Passed": true
+        },
+        {
+          "Id": "real-sql-price-updates-converged",
+          "Passed": true
+        }
+      ]
+    },
+    {
+      "File": "evidence/owner17/current-same-purchase-replay01.json",
+      "SHA256": "E1E9AD190E88BE5B18C46310AE2C9BE2333B165C272F085A87FBCCCDC59B8A45",
+      "OwnerExecution": true,
+      "JudgeExecuted": false,
+      "Passed": true,
+      "Checks": 16,
+      "Modules": [
+        {
+          "Name": "DungeonMarketplace.Persistence.dll",
+          "ObservedSHA256": "A306E86FB85EF1CF244ADAE9480F32376D1FB7094C76895D143C82A34FC30FD5",
+          "FinalAppSHA256": "A306E86FB85EF1CF244ADAE9480F32376D1FB7094C76895D143C82A34FC30FD5"
+        },
+        {
+          "Name": "DungeonMarketplace.Core.dll",
+          "ObservedSHA256": "6C77CD9248384348C71116DC156FC1855B0B05F2D6D2B5C16AAB835146F60DE1",
+          "FinalAppSHA256": "6C77CD9248384348C71116DC156FC1855B0B05F2D6D2B5C16AAB835146F60DE1"
+        }
+      ],
+      "ModulesMatch": true,
+      "Assertions": [
+        {
+          "Id": "activated-local-ready-with-zero-remote-ready-checks",
+          "Passed": true
+        },
+        {
+          "Id": "repeated-activated-ensure-needs-no-remote-check",
+          "Passed": true
+        },
+        {
+          "Id": "paired-identity-key-available",
+          "Passed": true
+        },
+        {
+          "Id": "administrator-auth",
+          "Passed": true
+        },
+        {
+          "Id": "operator-auth",
+          "Passed": true
+        },
+        {
+          "Id": "customer-auth",
+          "Passed": true
+        },
+        {
+          "Id": "wallet-before-same-operation-replay",
+          "Passed": true
+        },
+        {
+          "Id": "original-existing-purchase-is-fulfilled150",
+          "Passed": true
+        },
+        {
+          "Id": "same-persisted-operation-and-quote-replay",
+          "Passed": true
+        },
+        {
+          "Id": "wallet-after-same-operation-replay",
+          "Passed": true
+        },
+        {
+          "Id": "replay-returns-original-purchase-only",
+          "Passed": true
+        },
+        {
+          "Id": "replay-does-not-change-wallet",
+          "Passed": true
+        },
+        {
+          "Id": "replay-does-not-add-purchase",
+          "Passed": true
+        },
+        {
+          "Id": "replay-does-not-add-outbox-event",
+          "Passed": true
+        },
+        {
+          "Id": "replay-never-dispatches-board",
+          "Passed": true
+        },
+        {
+          "Id": "recovery-only-events-converged",
+          "Passed": true
+        }
+      ]
+    }
+  ],
+  "SupplementChecks": 73.0,
+  "OwnExecutionOfSupplements": false
+}

@@ -1,0 +1,91 @@
+{
+  "Utc": "2026-11-28T10:03:03.1144880Z",
+  "Scope": "Hash-only original/protected preservation and closed runtime/file access; no decryption, SQL query, application launch or mutation.",
+  "Passed": true,
+  "FileIdentityChecks": [
+    {
+      "Scope": "Prepared original baseline16",
+      "Path": "installation.json",
+      "Passed": true
+    },
+    {
+      "Scope": "Prepared original baseline16",
+      "Path": "marketplace.accdb",
+      "Passed": true
+    },
+    {
+      "Scope": "Prepared original baseline16",
+      "Path": "pcb-a-journal.json",
+      "Passed": true
+    },
+    {
+      "Scope": "Prepared original baseline16",
+      "Path": "pcb-b-journal.json",
+      "Passed": true
+    },
+    {
+      "Scope": "Prepared original baseline16",
+      "Path": "fresh-demo.dpapi",
+      "Passed": true
+    },
+    {
+      "Scope": "Prepared original baseline16",
+      "Path": "identity.dpapi",
+      "Passed": true
+    },
+    {
+      "Scope": "functional-history-20261128-01",
+      "Path": "fresh-demo.dpapi",
+      "Passed": true
+    },
+    {
+      "Scope": "functional-history-20261128-01",
+      "Path": "identity.dpapi",
+      "Passed": true
+    },
+    {
+      "Scope": "functional-history-20261128-01",
+      "Path": "synthetic-account.dpapi",
+      "Passed": true
+    },
+    {
+      "Scope": "functional-popup-accounts-20261128-01",
+      "Path": "fresh-demo.dpapi",
+      "Passed": true
+    },
+    {
+      "Scope": "functional-popup-accounts-20261128-01",
+      "Path": "identity.dpapi",
+      "Passed": true
+    },
+    {
+      "Scope": "functional-popup-accounts-20261128-01",
+      "Path": "synthetic-account.dpapi",
+      "Passed": true
+    }
+  ],
+  "ExclusiveReadChecks": [
+    {
+      "Fixture": "functional-history-20261128-01",
+      "File": "marketplace.accdb",
+      "Passed": true
+    },
+    {
+      "Fixture": "functional-history-20261128-01",
+      "File": "marketplace.accdb.writer.lock",
+      "Passed": true
+    },
+    {
+      "Fixture": "functional-popup-accounts-20261128-01",
+      "File": "marketplace.accdb",
+      "Passed": true
+    },
+    {
+      "Fixture": "functional-popup-accounts-20261128-01",
+      "File": "marketplace.accdb.writer.lock",
+      "Passed": true
+    }
+  ],
+  "Runtime": [],
+  "SharedSqlContainer": "running"
+}

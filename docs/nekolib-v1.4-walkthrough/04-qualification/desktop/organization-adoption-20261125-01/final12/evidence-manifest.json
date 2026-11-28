@@ -1,0 +1,427 @@
+[
+  {
+    "Path": "accepted11-source-binding.json",
+    "Bytes": 35447,
+    "Sha256": "82334F52A4FE2DC3E9FBF5123DEF1D4D954FF141118057247446EE4F9D7FA0B9"
+  },
+  {
+    "Path": "evidence\\after-DungeonMarketplace.AdoptionProbe.json",
+    "Bytes": 3955,
+    "Sha256": "9BBB59E57C8BD2E5C1B9C2EFBF63FF0C3CB06400A4B7286A3E57D1875CCCA02B"
+  },
+  {
+    "Path": "evidence\\after-DungeonMarketplace.Core.Data.Tests.json",
+    "Bytes": 16337,
+    "Sha256": "6A738656EBF23F968CF2CEDD46829B71B67E172DD39CB2438454796DEDD600FF"
+  },
+  {
+    "Path": "evidence\\after-DungeonMarketplace.Core.json",
+    "Bytes": 11531,
+    "Sha256": "E2301D4632BDCB7EDE13947E79AAF9D1894C354D1EDC6D588A51B8DD5B819DEB"
+  },
+  {
+    "Path": "evidence\\after-DungeonMarketplace.Desktop.json",
+    "Bytes": 54994,
+    "Sha256": "DE05F65EDCE1AD7F628357CDA2C2EFD27164627DEFA41729AA2B93BE21EDC134"
+  },
+  {
+    "Path": "evidence\\after-DungeonMarketplace.FoundationProbe.json",
+    "Bytes": 3939,
+    "Sha256": "E2970870DEC24E75E0A5A472A36DC04666FFBD717F3ACA2641181BFF46DD53F6"
+  },
+  {
+    "Path": "evidence\\after-DungeonMarketplace.FunctionalProbe.json",
+    "Bytes": 1047,
+    "Sha256": "56175ABF4B380F5876B709D832610A9E638CC719F8EC472776D8906AC5EEC106"
+  },
+  {
+    "Path": "evidence\\after-DungeonMarketplace.Integrations.json",
+    "Bytes": 4994,
+    "Sha256": "164DAC3DF0946B61A51DEE2CA0B0517A19CD448DC71943859CEC3EAC685D4528"
+  },
+  {
+    "Path": "evidence\\after-DungeonMarketplace.Persistence.json",
+    "Bytes": 27108,
+    "Sha256": "98D7E678D698CA384F0499C83CF646AB2C2A2C84BC819F48305572A10398A7B6"
+  },
+  {
+    "Path": "evidence\\after-native-state.json",
+    "Bytes": 42693,
+    "Sha256": "A6C16D209A818948C6EA60C38590871A2EC17EDD8B4C6D29EF40850E25DFA213"
+  },
+  {
+    "Path": "evidence\\before-authored.json",
+    "Bytes": 14174,
+    "Sha256": "5D02EDC6240161119F6BC91ACD55E9EE7368DCE14B0CD62D85109CA03B96E96F"
+  },
+  {
+    "Path": "evidence\\before-DungeonMarketplace.Core.Data.Tests.json",
+    "Bytes": 14997,
+    "Sha256": "8287FC86E5961B302F1A66323F3E9974A486FAA891ED61238AF9EA90C5424C49"
+  },
+  {
+    "Path": "evidence\\before-DungeonMarketplace.Core.json",
+    "Bytes": 4629,
+    "Sha256": "B8EE238CF0402C4B713CA970D3D28884C61568B8FDE8A6F6B44C310DAA6B9D67"
+  },
+  {
+    "Path": "evidence\\before-DungeonMarketplace.Desktop.json",
+    "Bytes": 45740,
+    "Sha256": "3E83A6176A91E0B7A4FF16A62447D1C1D5C94AE6B4C16F950E995D85B1DDDCE1"
+  },
+  {
+    "Path": "evidence\\before-DungeonMarketplace.FoundationProbe.json",
+    "Bytes": 3804,
+    "Sha256": "E23E7F1E1A0AE51D8766075C15AACABB0CBD37BA896A6BCD78452A4F66B0B1AB"
+  },
+  {
+    "Path": "evidence\\before-DungeonMarketplace.FunctionalProbe.json",
+    "Bytes": 1047,
+    "Sha256": "56175ABF4B380F5876B709D832610A9E638CC719F8EC472776D8906AC5EEC106"
+  },
+  {
+    "Path": "evidence\\before-DungeonMarketplace.Integrations.json",
+    "Bytes": 4724,
+    "Sha256": "48E068BFCBC90E246625A7A92BFD9E2D6DD84CF43CE580935B02949473012E95"
+  },
+  {
+    "Path": "evidence\\before-DungeonMarketplace.Persistence.json",
+    "Bytes": 25266,
+    "Sha256": "B8FC6DFCE378300B3A8855BB444F7F5A694EA45A3E9181DF7B87E4DB60A47EA2"
+  },
+  {
+    "Path": "evidence\\before-native-state.json",
+    "Bytes": 42693,
+    "Sha256": "595416E68739F7542A9BC7C4D5EB6FD9F4EAA89A9A79C04405D5506F92ADBD0A"
+  },
+  {
+    "Path": "evidence\\build-final.log",
+    "Bytes": 1558,
+    "Sha256": "B9896E9398080C4179AF23417322D6F0B453EBC5A6F2310474D9097778F45FBD"
+  },
+  {
+    "Path": "evidence\\build01.log",
+    "Bytes": 1368,
+    "Sha256": "E69C5FFD98857B0E3FBAB12E06A6D7543BB4F3F6D88D24F43920D3A1E5FC8FFD"
+  },
+  {
+    "Path": "evidence\\build02.log",
+    "Bytes": 15280,
+    "Sha256": "E96CEBDB190B4D02D6CCFA33AF9FCEA90C1C0164111DB05D6339CC0B17ADA860"
+  },
+  {
+    "Path": "evidence\\build03.log",
+    "Bytes": 1558,
+    "Sha256": "EA26A8CAADE173FA5A0B4F6EA7D2982B94C39031C92751416AE7518EFEDFB67D"
+  },
+  {
+    "Path": "evidence\\final-query.json",
+    "Bytes": 7647,
+    "Sha256": "607C8C521E77D3A62A787B88A9B49C69CA3DB3B6E2FA933BC31BA29F60AC6A10"
+  },
+  {
+    "Path": "evidence\\final-regressions\\result.json",
+    "Bytes": 9022,
+    "Sha256": "E52373C4A63AEBE2134B58AFFDBAD6FE64EB4D03212B1EAE0FD1AB578BA0493E"
+  },
+  {
+    "Path": "evidence\\final-regressions\\telemetry\\operations\\marketplace.log",
+    "Bytes": 2175,
+    "Sha256": "51316E7F5E34749C8DDE4AFAF9E8582A81D1ED2CB5B3EA0010BAF7E0879B2729"
+  },
+  {
+    "Path": "evidence\\final-resources.json",
+    "Bytes": 4287,
+    "Sha256": "2712B647AB799B1390075FBBF36D4445DA58FA6E3DF1423AD59A57FFB1F32A8E"
+  },
+  {
+    "Path": "evidence\\identity01-closure.json",
+    "Bytes": 140,
+    "Sha256": "B14D4DFD02F73D9FDD8C7057600CE8A0338332B7F432489F998DA5BA138AE398"
+  },
+  {
+    "Path": "evidence\\identity01.json",
+    "Bytes": 19533,
+    "Sha256": "C4DB5B6F74AFA2BFCD1A5C819D297C6173893EF87F5A561E21F5829C92F637A2"
+  },
+  {
+    "Path": "evidence\\move-ledger-final.json",
+    "Bytes": 52490,
+    "Sha256": "106B34F96BD46EDAC41D155EA90F0570065495AD0FF10BFDA40106F255C0597D"
+  },
+  {
+    "Path": "evidence\\move-ledger.json",
+    "Bytes": 39905,
+    "Sha256": "CFD7F4BFBF445E222554DE1B9487B08956D8BF4D70484CA635FD36BF5A52EA7B"
+  },
+  {
+    "Path": "evidence\\native12\\adoption-locker-native-metadata.json",
+    "Bytes": 10145,
+    "Sha256": "909B28C12281F7BEC3008BB6461CA54B63185C48DAB4B1714382E661FBD06D8E"
+  },
+  {
+    "Path": "evidence\\native12\\adoption-readonly-result.json",
+    "Bytes": 1120,
+    "Sha256": "D3367B8DD795FAF6CA5A8308CDE24C0E9E7D3779EF5BD73E56C5AAB8A9FFE15E"
+  },
+  {
+    "Path": "evidence\\native12\\adoption-ready.json",
+    "Bytes": 651,
+    "Sha256": "76A1B88F555C9C54B61769620C3B8DBB796E33DE361ABB691B2A7E02427E5E78"
+  },
+  {
+    "Path": "evidence\\native12\\application-cleanup.41268.json",
+    "Bytes": 180,
+    "Sha256": "8AB386B1703077F89AABC75EB2E3680BCB3E2982A39A030398912E686B7DFA18"
+  },
+  {
+    "Path": "evidence\\native12\\application-cleanup.json",
+    "Bytes": 180,
+    "Sha256": "8AB386B1703077F89AABC75EB2E3680BCB3E2982A39A030398912E686B7DFA18"
+  },
+  {
+    "Path": "evidence\\native12\\application-smoke.41268.json",
+    "Bytes": 5098,
+    "Sha256": "28A2006618F3119F5FF960154874451B8EA1C6E3E1A1D1F909F743C672B607A1"
+  },
+  {
+    "Path": "evidence\\native12\\application-smoke.json",
+    "Bytes": 5098,
+    "Sha256": "28A2006618F3119F5FF960154874451B8EA1C6E3E1A1D1F909F743C672B607A1"
+  },
+  {
+    "Path": "evidence\\native12\\idle-media-lifecycle.41268.json",
+    "Bytes": 2139,
+    "Sha256": "E80C9432C9BCBF72E5AE9071349C46399BBB7C2E64F82E9A162E0C6A8500A2BE"
+  },
+  {
+    "Path": "evidence\\native12\\idle-media-lifecycle.json",
+    "Bytes": 2139,
+    "Sha256": "E80C9432C9BCBF72E5AE9071349C46399BBB7C2E64F82E9A162E0C6A8500A2BE"
+  },
+  {
+    "Path": "evidence\\native12\\launcher-ownership.json",
+    "Bytes": 678,
+    "Sha256": "A4467A156AEFBB74447EFBC0474E123609370C666CC56F0C46B04CEFC5BBD528"
+  },
+  {
+    "Path": "evidence\\native12\\locker-a4-native.jpg",
+    "Bytes": 147716,
+    "Sha256": "2BED11B96D3C0BC6CB613DC295B3F4EBF9F76BF429823E5849EB1EF3176C02B4"
+  },
+  {
+    "Path": "evidence\\native12\\locker-a4-native.jpg.json",
+    "Bytes": 591,
+    "Sha256": "6C4895A49658A6FF0FAF58E6504A0C748A9B239674E73118777D51F9A0F1A6A6"
+  },
+  {
+    "Path": "evidence\\native12\\operations-cleanup.json",
+    "Bytes": 324,
+    "Sha256": "023475F517B5D7F3FD5BE7262E586FAF40402660CE95C79BF43968CAE948DFD8"
+  },
+  {
+    "Path": "evidence\\native12\\serial-lifecycle.41268.json",
+    "Bytes": 2,
+    "Sha256": "4F53CDA18C2BAA0C0354BB5F9A3ECBE5ED12AB4D8E11BA873C2F11161202B945"
+  },
+  {
+    "Path": "evidence\\native12\\serial-lifecycle.json",
+    "Bytes": 2,
+    "Sha256": "4F53CDA18C2BAA0C0354BB5F9A3ECBE5ED12AB4D8E11BA873C2F11161202B945"
+  },
+  {
+    "Path": "evidence\\native12\\ui-completions.41268.json",
+    "Bytes": 2,
+    "Sha256": "4F53CDA18C2BAA0C0354BB5F9A3ECBE5ED12AB4D8E11BA873C2F11161202B945"
+  },
+  {
+    "Path": "evidence\\native12\\ui-completions.json",
+    "Bytes": 2,
+    "Sha256": "4F53CDA18C2BAA0C0354BB5F9A3ECBE5ED12AB4D8E11BA873C2F11161202B945"
+  },
+  {
+    "Path": "evidence\\observer-process.json",
+    "Bytes": 208,
+    "Sha256": "F58C0883740EF7A10F122AF8AC7130EAE0D8EE0701D0AF5E2660763EA28DC14A"
+  },
+  {
+    "Path": "evidence\\observer-tool\\NativeArtifactObserver.cs",
+    "Bytes": 17798,
+    "Sha256": "A9DB74224B22170E0A3DBA6156A0A26A9F79EEBB152FD1DAA9D9AB24949AA64A"
+  },
+  {
+    "Path": "evidence\\observer-tool\\Observe-NativeArtifact.ps1",
+    "Bytes": 4527,
+    "Sha256": "11099D41E16B4D633768E3FCDCBD43037003E7B8227FC3DE6462C7E02A3F1848"
+  },
+  {
+    "Path": "evidence\\observer-tool\\run12\\native-observation.json",
+    "Bytes": 5265,
+    "Sha256": "A7640B70BD1A552AE8AB418DF51BCC01FFBE8BD21B43C750D7E9B3D320F341A7"
+  },
+  {
+    "Path": "evidence\\observer-tool\\run12\\observation.partial.json",
+    "Bytes": 2755,
+    "Sha256": "D7B6E4F9A452615E5F3C4340813A92966DE07711EC5553BDA19FF42FC0B175D1"
+  },
+  {
+    "Path": "evidence\\observer-tool\\run12\\ready.json",
+    "Bytes": 505,
+    "Sha256": "495DF9C021B8866F6963209704F30B3034B656F30E5CC875DE5964100FAC7303"
+  },
+  {
+    "Path": "evidence\\observer-tool\\run12\\stop.request",
+    "Bytes": 57,
+    "Sha256": "92547703855345F9FABD9CBDD8FB417ECB97EC5C451F9EEE190DC6C82714B7F0"
+  },
+  {
+    "Path": "evidence\\physical-tree-verification.json",
+    "Bytes": 9101,
+    "Sha256": "D8E73D21082DB83692A4D3BEAC123EC128B83CAA49DE5B726262F2AAE3ABC2ED"
+  },
+  {
+    "Path": "evidence\\probe-build04.log",
+    "Bytes": 970,
+    "Sha256": "0E3AD8BBEC8A74E344F390635CC920B8EF4A9345B3F0D90B1FD5F6633A24EE88"
+  },
+  {
+    "Path": "evidence\\probe-build05.log",
+    "Bytes": 970,
+    "Sha256": "DA27DA2A20F7A0FB8B4D2E759B114696269B613AF43C7DC95C7EBD6E915F4AB8"
+  },
+  {
+    "Path": "evidence\\probe-build06.log",
+    "Bytes": 970,
+    "Sha256": "A740319484ED05932458A9932A9FAA56E248CD82666D53CA0983BEF178B605E2"
+  },
+  {
+    "Path": "evidence\\probe-build07.log",
+    "Bytes": 1641,
+    "Sha256": "43A157D0EAB70F2D1865D9A829F055CA05C45BDED470249FC1C4B6EF45456217"
+  },
+  {
+    "Path": "evidence\\probe-build08.log",
+    "Bytes": 970,
+    "Sha256": "56E7B439941EC5715B670C219BDD72C8B099FE39C65BC133FF05D73073621175"
+  },
+  {
+    "Path": "evidence\\probe-build09.log",
+    "Bytes": 970,
+    "Sha256": "48AFD0452F939C04F649A69943AA777D9DB3BC9A34F59C10287042C299367919"
+  },
+  {
+    "Path": "evidence\\publish01.log",
+    "Bytes": 828,
+    "Sha256": "DC5F0B86ED7751CBF252034368B71D65319CBEFF983AC2E66771FAE4776ACF29"
+  },
+  {
+    "Path": "evidence\\publish02.log",
+    "Bytes": 1044,
+    "Sha256": "8C42D8042646A87B24A5EA3DAC84AAC63AE2748714796553CF109743BBAF8A7B"
+  },
+  {
+    "Path": "evidence\\publish03.log",
+    "Bytes": 828,
+    "Sha256": "952C815915BB919C153D1721A39BB7266760CBF2F635868306F8804B25A0302E"
+  },
+  {
+    "Path": "evidence\\publish04.log",
+    "Bytes": 828,
+    "Sha256": "6551C403EED75004553B767D854B9101902FB46268C0F5B403D8F1A2E915C052"
+  },
+  {
+    "Path": "evidence\\query01.json",
+    "Bytes": 5360,
+    "Sha256": "6955B420AC8AB0F89645CB8CD123D4DEB04CB47684DED4A0FF6A0A4C0F94529D"
+  },
+  {
+    "Path": "evidence\\query02.json",
+    "Bytes": 2838,
+    "Sha256": "B69F82DB7A6505D51FC0BD049F9BE249EC32269100781B65DABE00E46FFCD02D"
+  },
+  {
+    "Path": "evidence\\query03.json",
+    "Bytes": 7658,
+    "Sha256": "742A18D6F48ABD1492DCEF3C59A35845556C7CE4B15C1ACDF4EC5FD72155FEA1"
+  },
+  {
+    "Path": "evidence\\regressions01\\result.json",
+    "Bytes": 8611,
+    "Sha256": "B99A70968AF0A51B4E832CC8002EE7A26395F33B17D21B7AA70E819672FF062C"
+  },
+  {
+    "Path": "evidence\\regressions01\\telemetry\\operations\\marketplace.log",
+    "Bytes": 2175,
+    "Sha256": "72F4BE4CEB84A217755445C4E3AB60DAF79F57BDB6BC6AA996EAAF0D8E29A714"
+  },
+  {
+    "Path": "evidence\\regressions02\\result.json",
+    "Bytes": 9037,
+    "Sha256": "4A342D30D3DC2341482970BE6F2E02C05E98128A66BE587A1967EC9D11CC89A1"
+  },
+  {
+    "Path": "evidence\\regressions02\\telemetry\\operations\\marketplace.log",
+    "Bytes": 2175,
+    "Sha256": "961C80D00F13DECDAF8F103404575E84B004CB5715E4EEDBFFF98FB30C0535BD"
+  },
+  {
+    "Path": "evidence\\resources01.json",
+    "Bytes": 4299,
+    "Sha256": "7C078368889F920DDE2D3F54D1D148FED5FCA948CAFC8C6ECC02A16FEB621CA4"
+  },
+  {
+    "Path": "final-solution-build.log",
+    "Bytes": 1558,
+    "Sha256": "8E0D75D21AA48A84A76577DFA52A6D5F4741B17C1DBD0E632CA2310C34EEDF34"
+  },
+  {
+    "Path": "freeze.json",
+    "Bytes": 945,
+    "Sha256": "97F6117FD95F5AA1EF37D5C3602E6574D72F298E3FB6D7B77CC039ABC515A86D"
+  },
+  {
+    "Path": "move-ledger.json",
+    "Bytes": 52490,
+    "Sha256": "106B34F96BD46EDAC41D155EA90F0570065495AD0FF10BFDA40106F255C0597D"
+  },
+  {
+    "Path": "native-observation-scope.json",
+    "Bytes": 804,
+    "Sha256": "70E58A7B36EFBC1BCCCF163AB7A38E36792EE2A3FD9CCB424005FBE4BF4464A8"
+  },
+  {
+    "Path": "output-delta-from11.json",
+    "Bytes": 1141,
+    "Sha256": "925A4D33E487AF3809F9659CB71501979D784F6CC3077ADDC9521D4DDEE3E9BB"
+  },
+  {
+    "Path": "output-manifest.json",
+    "Bytes": 12735,
+    "Sha256": "BA6DE8986E8426785CB63B8F90BF0A17D8193FDDA30DF472FF5E734848ADD456"
+  },
+  {
+    "Path": "reconciliation.json",
+    "Bytes": 229,
+    "Sha256": "5E22188B12FCC72D4B167D52E5327599D9110B7AADAAB67FC32F109793D10632"
+  },
+  {
+    "Path": "REPORT.md",
+    "Bytes": 12754,
+    "Sha256": "EE78D07B2D4E9DFB8B127E2A5BC3CEB5F6B4F18E0602365F7BB6EAD32E70A878"
+  },
+  {
+    "Path": "retained-state-comparison.json",
+    "Bytes": 514,
+    "Sha256": "EDA995B7B86FD9E1408308F67E5A9F903CAD2634E17C158855527589F85C8019"
+  },
+  {
+    "Path": "runtime-handoff.json",
+    "Bytes": 1400,
+    "Sha256": "F7FAFFDCC09D8E288B09AC24F8AC675AF6970C9AC10758E40781D33D04B8651C"
+  },
+  {
+    "Path": "source-manifest.json",
+    "Bytes": 33302,
+    "Sha256": "CB523DD75FFC98387502B9CA51F00BAB4F9129B3EF5A7FE02D0035CD4581BD5C"
+  }
+]

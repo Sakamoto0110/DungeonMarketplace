@@ -1,0 +1,260 @@
+{
+  "Passed": true,
+  "Complete": true,
+  "ActualSdkMcpCalls": 26,
+  "ToolsDiscovered": 18,
+  "Calls": [
+    {
+      "Id": "home",
+      "Tool": "market_navigate",
+      "Passed": true,
+      "Checks": {
+        "ExpectedProtocolOutcome": true,
+        "ExpectedOutcome": true
+      }
+    },
+    {
+      "Id": "admin",
+      "Tool": "market_login",
+      "Passed": true,
+      "Checks": {
+        "ExpectedProtocolOutcome": true,
+        "ExpectedOutcome": true
+      }
+    },
+    {
+      "Id": "supervision",
+      "Tool": "market_navigate",
+      "Passed": true,
+      "Checks": {
+        "ExpectedProtocolOutcome": true,
+        "ExpectedOutcome": true
+      }
+    },
+    {
+      "Id": "history",
+      "Tool": "market_navigate",
+      "Passed": true,
+      "Checks": {
+        "ExpectedProtocolOutcome": true,
+        "ExpectedOutcome": true,
+        "data.History.Total": true
+      }
+    },
+    {
+      "Id": "withdrawal-filter",
+      "Tool": "market_set_field",
+      "Passed": true,
+      "Checks": {
+        "ExpectedProtocolOutcome": true,
+        "ExpectedOutcome": true
+      }
+    },
+    {
+      "Id": "locker-filter",
+      "Tool": "market_set_field",
+      "Passed": true,
+      "Checks": {
+        "ExpectedProtocolOutcome": true,
+        "ExpectedOutcome": true
+      }
+    },
+    {
+      "Id": "apply-locker-withdrawal",
+      "Tool": "market_invoke",
+      "Passed": true,
+      "Checks": {
+        "ExpectedProtocolOutcome": true,
+        "ExpectedOutcome": true,
+        "data.History.Total": true
+      }
+    },
+    {
+      "Id": "actual-locker-withdrawal-unit1",
+      "Tool": "market_snapshot",
+      "Passed": true,
+      "Checks": {
+        "ExpectedProtocolOutcome": true,
+        "ExpectedOutcome": true,
+        "data.HistoryDisplayBindings.BoundToActualList": true,
+        "data.HistoryDisplayBindings.Rows.0.Detail": true
+      }
+    },
+    {
+      "Id": "charge-filter",
+      "Tool": "market_set_field",
+      "Passed": true,
+      "Checks": {
+        "ExpectedProtocolOutcome": true,
+        "ExpectedOutcome": true
+      }
+    },
+    {
+      "Id": "apply-locker-charge",
+      "Tool": "market_invoke",
+      "Passed": true,
+      "Checks": {
+        "ExpectedProtocolOutcome": true,
+        "ExpectedOutcome": true,
+        "data.History.Total": true
+      }
+    },
+    {
+      "Id": "actual-locker-credit-unit1",
+      "Tool": "market_snapshot",
+      "Passed": true,
+      "Checks": {
+        "ExpectedProtocolOutcome": true,
+        "ExpectedOutcome": true,
+        "data.HistoryDisplayBindings.Rows.0.Amounts": true
+      }
+    },
+    {
+      "Id": "refund-filter",
+      "Tool": "market_set_field",
+      "Passed": true,
+      "Checks": {
+        "ExpectedProtocolOutcome": true,
+        "ExpectedOutcome": true
+      }
+    },
+    {
+      "Id": "spring-filter",
+      "Tool": "market_set_field",
+      "Passed": true,
+      "Checks": {
+        "ExpectedProtocolOutcome": true,
+        "ExpectedOutcome": true
+      }
+    },
+    {
+      "Id": "apply-refund",
+      "Tool": "market_invoke",
+      "Passed": true,
+      "Checks": {
+        "ExpectedProtocolOutcome": true,
+        "ExpectedOutcome": true,
+        "data.History.Total": true
+      }
+    },
+    {
+      "Id": "actual-refund-first-unit1",
+      "Tool": "market_snapshot",
+      "Passed": true,
+      "Checks": {
+        "ExpectedProtocolOutcome": true,
+        "ExpectedOutcome": true,
+        "data.HistoryDisplayBindings.Rows.0.Amounts": true
+      }
+    },
+    {
+      "Id": "two-unit-filter",
+      "Tool": "market_set_field",
+      "Passed": true,
+      "Checks": {
+        "ExpectedProtocolOutcome": true,
+        "ExpectedOutcome": true
+      }
+    },
+    {
+      "Id": "apply-two-unit",
+      "Tool": "market_invoke",
+      "Passed": true,
+      "Checks": {
+        "ExpectedProtocolOutcome": true,
+        "ExpectedOutcome": true,
+        "data.History.Total": true
+      }
+    },
+    {
+      "Id": "actual-two-units1-2-no3",
+      "Tool": "market_snapshot",
+      "Passed": true,
+      "Checks": {
+        "ExpectedProtocolOutcome": true,
+        "ExpectedOutcome": true,
+        "data.HistoryDisplayBindings.Rows.0.Detail": true
+      }
+    },
+    {
+      "Id": "persisted-indices-stay1-2",
+      "Tool": "market_history",
+      "Passed": true,
+      "Checks": {
+        "ExpectedProtocolOutcome": true,
+        "ExpectedOutcome": true,
+        "data.Page.Entries.0.Withdrawal.Units.1.Index": true,
+        "data.Page.Entries.0.Withdrawal.Units.0.Index": true
+      }
+    },
+    {
+      "Id": "expire-only-current-token",
+      "Tool": "market_invoke",
+      "Passed": true,
+      "Checks": {
+        "ExpectedProtocolOutcome": true,
+        "ExpectedOutcome": true
+      }
+    },
+    {
+      "Id": "display-read-requires-fresh-service-authority",
+      "Tool": "market_snapshot",
+      "Passed": true,
+      "Checks": {
+        "ExpectedProtocolOutcome": true,
+        "ExpectedOutcome": true,
+        "data.HistoryDisplayBindings": true
+      }
+    },
+    {
+      "Id": "logout",
+      "Tool": "market_logout",
+      "Passed": true,
+      "Checks": {
+        "ExpectedProtocolOutcome": true,
+        "ExpectedOutcome": true
+      }
+    },
+    {
+      "Id": "admin-relogin",
+      "Tool": "market_login",
+      "Passed": true,
+      "Checks": {
+        "ExpectedProtocolOutcome": true,
+        "ExpectedOutcome": true
+      }
+    },
+    {
+      "Id": "sync-page",
+      "Tool": "market_navigate",
+      "Passed": true,
+      "Checks": {
+        "ExpectedProtocolOutcome": true,
+        "ExpectedOutcome": true
+      }
+    },
+    {
+      "Id": "normal-sync",
+      "Tool": "market_invoke",
+      "Passed": true,
+      "Checks": {
+        "ExpectedProtocolOutcome": true,
+        "ExpectedOutcome": true,
+        "data.Sync.PendingCount": true,
+        "data.Sync.ConflictCount": true
+      }
+    },
+    {
+      "Id": "normal-close",
+      "Tool": "market_close",
+      "Passed": true,
+      "Checks": {
+        "ExpectedProtocolOutcome": true,
+        "ExpectedOutcome": true
+      }
+    }
+  ],
+  "StrictWholeExportParity": "FAIL retained; normal startup recovery metadata/events changed",
+  "DeclaredLifecycleAndBusinessParity": true,
+  "NativeVisualAcceptance": "Pending independent judge; owner performed no Computer Use actions/captures."
+}

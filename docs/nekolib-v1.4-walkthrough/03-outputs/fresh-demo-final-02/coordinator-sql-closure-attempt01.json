@@ -1,0 +1,6 @@
+{
+  "Passed": false,
+  "Classification": "Observer CLI option validation failed before connection",
+  "Reason": "sqlcmd -h and -y 0 are mutually exclusive",
+  "ProductQueryExecuted": false
+}

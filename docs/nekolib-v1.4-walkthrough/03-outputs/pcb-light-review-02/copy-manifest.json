@@ -1,0 +1,85 @@
+{
+  "scope": "Saved current-5000 evidence; no final demo acceptance; original image bytes copied without editing",
+  "files": [
+    {
+      "file": "a-before-auto-red-reselected.jpg",
+      "source": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\qualification\\desktop\\functional-wave-20261125-01\\functional06-status5000-native-attempt02\\a-before-auto-red-reselected.jpg",
+      "sha256": "3E54C55CF98D1AED410F2FF24892DCEA6531952E6C72A57F7C95D7DBA7DE8CE7",
+      "caption": "A: off baseline"
+    },
+    {
+      "file": "a-auto-red-on.jpg",
+      "source": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\qualification\\desktop\\functional-wave-20261125-01\\functional06-status5000-native-attempt02\\a-auto-red-on.jpg",
+      "sha256": "70E60AFB99E2A6BF2AA8C3DBC43EB606D1BB87BCB5D6CEB058E27612B22A0B35",
+      "caption": "A: automatic red status, 5000 ms"
+    },
+    {
+      "file": "a-auto-red-expired.jpg",
+      "source": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\qualification\\desktop\\functional-wave-20261125-01\\functional06-status5000-native-attempt02\\a-auto-red-expired.jpg",
+      "sha256": "0230E33C71F922EE11DA8018AC828FE8227BC5AE5E3801B3230B5A226F15C71C",
+      "caption": "A: later off observation after red"
+    },
+    {
+      "file": "a-normal-green5000-on.jpg",
+      "source": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\qualification\\desktop\\functional-wave-20261125-01\\functional06-status5000-native-attempt02\\a-normal-green5000-on.jpg",
+      "sha256": "414F85D0542A2311437F0E0F432DF73A747279E66AB8C4F1781276EFC0DDF10C",
+      "caption": "A: normal Spring green, 5000 ms"
+    },
+    {
+      "file": "a-normal-green5000-off-visible.jpg",
+      "source": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\qualification\\desktop\\functional-wave-20261125-01\\functional06-status5000-native-attempt02\\a-normal-green5000-off-visible.jpg",
+      "sha256": "09BAD4714B1C711C104617BCC86D1406C1614474C7A6187DD6E1058F223A4E29",
+      "caption": "A: unoccluded later off observation"
+    },
+    {
+      "file": "b-amber5000-on.jpg",
+      "source": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\qualification\\desktop\\functional-wave-20261125-01\\functional06-status5000-native-attempt02\\b-amber5000-on.jpg",
+      "sha256": "35FDE3F3E4E0EF1BF8683AF19C14131590099D1335321FA36BF57191388C1C9F",
+      "caption": "B: eligible diagnostic amber, 5000 ms"
+    },
+    {
+      "file": "b-red5000-on.jpg",
+      "source": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\qualification\\desktop\\functional-wave-20261125-01\\functional06-status5000-native-attempt02\\b-red5000-on.jpg",
+      "sha256": "2985FA3F622B25145DBCC29ACAAA434CA2973C838C0973CC86B66440C27E0561",
+      "caption": "B: new red phase, 5000 ms"
+    },
+    {
+      "file": "b-red5000-expired.jpg",
+      "source": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\qualification\\desktop\\functional-wave-20261125-01\\functional06-status5000-native-attempt02\\b-red5000-expired.jpg",
+      "sha256": "9BFE31CFDF1058CD1D05CFBAF5ED5299ED9FE70358FECA05DC4F05E10971008F",
+      "caption": "B: later off observation"
+    },
+    {
+      "file": "no-reply-ui-amber.jpg",
+      "source": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\qualification\\desktop\\functional-wave-20261125-01\\functional06-receive-no-reply01\\no-reply-ui-amber.jpg",
+      "sha256": "CA5777F53D6280D096CFAA51A3038B8EEEC56C8577D46C7A9798F4D131FEBF0B",
+      "caption": "NoReply: amber warning, original hold retained; restored/cropped view"
+    },
+    {
+      "file": "io-error-ui-red.jpg",
+      "source": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\qualification\\desktop\\functional-wave-20261125-01\\functional06-receive-io-error01\\io-error-ui-red.jpg",
+      "sha256": "D2782DB07DC6C8408E09ABCB831277A4D5BE8ADBC2818276EF64370B12942DE6",
+      "caption": "I/O error: red error, physical outcome Unknown and hold retained"
+    },
+    {
+      "file": "independent-review.md",
+      "source": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\qualification\\judge-fresh-demo\\status5000-review\\review.md",
+      "sha256": "0FC6D886AC86AF74FE83D42AC716BF7FB1C0CF53A59B646D9A15DF6B386C0176"
+    },
+    {
+      "file": "independent-evidence-review.json",
+      "source": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\qualification\\judge-fresh-demo\\status5000-review\\evidence-review.json",
+      "sha256": "10B88278663592E272F4C4C64FF7D567DD3D98E9698D55A45E56BFEFA2199795"
+    },
+    {
+      "file": "capture-correction02.json",
+      "source": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\qualification\\desktop\\functional-wave-20261125-01\\functional06-status5000-native-attempt02\\capture-correction02.json",
+      "sha256": "D9FD641BFB0511D3419C961E7C7080F93C27489213862BDAD9818C9BB25673B9"
+    },
+    {
+      "file": "final-focused-nine-results.json",
+      "source": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\qualification\\core-data\\final-current-five-20261125-01\\results.json",
+      "sha256": "E91AD1E93A968F8E544F57727164FABC2EFDDF48FBBC9824504451AADBEC45EC"
+    }
+  ]
+}

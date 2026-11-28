@@ -1,0 +1,342 @@
+[
+  {
+    "Path": "accepted11-source-binding.json",
+    "Match": true
+  },
+  {
+    "Path": "evidence\\after-DungeonMarketplace.AdoptionProbe.json",
+    "Match": true
+  },
+  {
+    "Path": "evidence\\after-DungeonMarketplace.Core.Data.Tests.json",
+    "Match": true
+  },
+  {
+    "Path": "evidence\\after-DungeonMarketplace.Core.json",
+    "Match": true
+  },
+  {
+    "Path": "evidence\\after-DungeonMarketplace.Desktop.json",
+    "Match": true
+  },
+  {
+    "Path": "evidence\\after-DungeonMarketplace.FoundationProbe.json",
+    "Match": true
+  },
+  {
+    "Path": "evidence\\after-DungeonMarketplace.FunctionalProbe.json",
+    "Match": true
+  },
+  {
+    "Path": "evidence\\after-DungeonMarketplace.Integrations.json",
+    "Match": true
+  },
+  {
+    "Path": "evidence\\after-DungeonMarketplace.Persistence.json",
+    "Match": true
+  },
+  {
+    "Path": "evidence\\after-native-state.json",
+    "Match": true
+  },
+  {
+    "Path": "evidence\\before-authored.json",
+    "Match": true
+  },
+  {
+    "Path": "evidence\\before-DungeonMarketplace.Core.Data.Tests.json",
+    "Match": true
+  },
+  {
+    "Path": "evidence\\before-DungeonMarketplace.Core.json",
+    "Match": true
+  },
+  {
+    "Path": "evidence\\before-DungeonMarketplace.Desktop.json",
+    "Match": true
+  },
+  {
+    "Path": "evidence\\before-DungeonMarketplace.FoundationProbe.json",
+    "Match": true
+  },
+  {
+    "Path": "evidence\\before-DungeonMarketplace.FunctionalProbe.json",
+    "Match": true
+  },
+  {
+    "Path": "evidence\\before-DungeonMarketplace.Integrations.json",
+    "Match": true
+  },
+  {
+    "Path": "evidence\\before-DungeonMarketplace.Persistence.json",
+    "Match": true
+  },
+  {
+    "Path": "evidence\\before-native-state.json",
+    "Match": true
+  },
+  {
+    "Path": "evidence\\build-final.log",
+    "Match": true
+  },
+  {
+    "Path": "evidence\\build01.log",
+    "Match": true
+  },
+  {
+    "Path": "evidence\\build02.log",
+    "Match": true
+  },
+  {
+    "Path": "evidence\\build03.log",
+    "Match": true
+  },
+  {
+    "Path": "evidence\\final-query.json",
+    "Match": true
+  },
+  {
+    "Path": "evidence\\final-regressions\\result.json",
+    "Match": true
+  },
+  {
+    "Path": "evidence\\final-regressions\\telemetry\\operations\\marketplace.log",
+    "Match": true
+  },
+  {
+    "Path": "evidence\\final-resources.json",
+    "Match": true
+  },
+  {
+    "Path": "evidence\\identity01-closure.json",
+    "Match": true
+  },
+  {
+    "Path": "evidence\\identity01.json",
+    "Match": true
+  },
+  {
+    "Path": "evidence\\move-ledger-final.json",
+    "Match": true
+  },
+  {
+    "Path": "evidence\\move-ledger.json",
+    "Match": true
+  },
+  {
+    "Path": "evidence\\native12\\adoption-locker-native-metadata.json",
+    "Match": true
+  },
+  {
+    "Path": "evidence\\native12\\adoption-readonly-result.json",
+    "Match": true
+  },
+  {
+    "Path": "evidence\\native12\\adoption-ready.json",
+    "Match": true
+  },
+  {
+    "Path": "evidence\\native12\\application-cleanup.41268.json",
+    "Match": true
+  },
+  {
+    "Path": "evidence\\native12\\application-cleanup.json",
+    "Match": true
+  },
+  {
+    "Path": "evidence\\native12\\application-smoke.41268.json",
+    "Match": true
+  },
+  {
+    "Path": "evidence\\native12\\application-smoke.json",
+    "Match": true
+  },
+  {
+    "Path": "evidence\\native12\\idle-media-lifecycle.41268.json",
+    "Match": true
+  },
+  {
+    "Path": "evidence\\native12\\idle-media-lifecycle.json",
+    "Match": true
+  },
+  {
+    "Path": "evidence\\native12\\launcher-ownership.json",
+    "Match": true
+  },
+  {
+    "Path": "evidence\\native12\\locker-a4-native.jpg",
+    "Match": true
+  },
+  {
+    "Path": "evidence\\native12\\locker-a4-native.jpg.json",
+    "Match": true
+  },
+  {
+    "Path": "evidence\\native12\\operations-cleanup.json",
+    "Match": true
+  },
+  {
+    "Path": "evidence\\native12\\serial-lifecycle.41268.json",
+    "Match": true
+  },
+  {
+    "Path": "evidence\\native12\\serial-lifecycle.json",
+    "Match": true
+  },
+  {
+    "Path": "evidence\\native12\\ui-completions.41268.json",
+    "Match": true
+  },
+  {
+    "Path": "evidence\\native12\\ui-completions.json",
+    "Match": true
+  },
+  {
+    "Path": "evidence\\observer-process.json",
+    "Match": true
+  },
+  {
+    "Path": "evidence\\observer-tool\\NativeArtifactObserver.cs",
+    "Match": true
+  },
+  {
+    "Path": "evidence\\observer-tool\\Observe-NativeArtifact.ps1",
+    "Match": true
+  },
+  {
+    "Path": "evidence\\observer-tool\\run12\\native-observation.json",
+    "Match": true
+  },
+  {
+    "Path": "evidence\\observer-tool\\run12\\observation.partial.json",
+    "Match": true
+  },
+  {
+    "Path": "evidence\\observer-tool\\run12\\ready.json",
+    "Match": true
+  },
+  {
+    "Path": "evidence\\observer-tool\\run12\\stop.request",
+    "Match": true
+  },
+  {
+    "Path": "evidence\\physical-tree-verification.json",
+    "Match": true
+  },
+  {
+    "Path": "evidence\\probe-build04.log",
+    "Match": true
+  },
+  {
+    "Path": "evidence\\probe-build05.log",
+    "Match": true
+  },
+  {
+    "Path": "evidence\\probe-build06.log",
+    "Match": true
+  },
+  {
+    "Path": "evidence\\probe-build07.log",
+    "Match": true
+  },
+  {
+    "Path": "evidence\\probe-build08.log",
+    "Match": true
+  },
+  {
+    "Path": "evidence\\probe-build09.log",
+    "Match": true
+  },
+  {
+    "Path": "evidence\\publish01.log",
+    "Match": true
+  },
+  {
+    "Path": "evidence\\publish02.log",
+    "Match": true
+  },
+  {
+    "Path": "evidence\\publish03.log",
+    "Match": true
+  },
+  {
+    "Path": "evidence\\publish04.log",
+    "Match": true
+  },
+  {
+    "Path": "evidence\\query01.json",
+    "Match": true
+  },
+  {
+    "Path": "evidence\\query02.json",
+    "Match": true
+  },
+  {
+    "Path": "evidence\\query03.json",
+    "Match": true
+  },
+  {
+    "Path": "evidence\\regressions01\\result.json",
+    "Match": true
+  },
+  {
+    "Path": "evidence\\regressions01\\telemetry\\operations\\marketplace.log",
+    "Match": true
+  },
+  {
+    "Path": "evidence\\regressions02\\result.json",
+    "Match": true
+  },
+  {
+    "Path": "evidence\\regressions02\\telemetry\\operations\\marketplace.log",
+    "Match": true
+  },
+  {
+    "Path": "evidence\\resources01.json",
+    "Match": true
+  },
+  {
+    "Path": "final-solution-build.log",
+    "Match": true
+  },
+  {
+    "Path": "freeze.json",
+    "Match": true
+  },
+  {
+    "Path": "move-ledger.json",
+    "Match": true
+  },
+  {
+    "Path": "native-observation-scope.json",
+    "Match": true
+  },
+  {
+    "Path": "output-delta-from11.json",
+    "Match": true
+  },
+  {
+    "Path": "output-manifest.json",
+    "Match": true
+  },
+  {
+    "Path": "reconciliation.json",
+    "Match": true
+  },
+  {
+    "Path": "REPORT.md",
+    "Match": true
+  },
+  {
+    "Path": "retained-state-comparison.json",
+    "Match": true
+  },
+  {
+    "Path": "runtime-handoff.json",
+    "Match": true
+  },
+  {
+    "Path": "source-manifest.json",
+    "Match": true
+  }
+]

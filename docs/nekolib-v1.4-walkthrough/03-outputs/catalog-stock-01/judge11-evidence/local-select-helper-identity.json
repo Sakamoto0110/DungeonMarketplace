@@ -1,0 +1,21 @@
+{
+  "Scope": "Evidence-only read-only ACE helper; no product source or binary modified. Generated bin/obj files are excluded from the own evidence manifest.",
+  "Sources": [
+    {
+      "Path": "LocalAssignmentSelect.csproj",
+      "Sha256": "D76DA638199154CB0F938EA06955F3A230B122FB7280D045D3DB444A6C60531C"
+    },
+    {
+      "Path": "Program.cs",
+      "Sha256": "26FBAF45976205C79C53250BDD6347B14DD197DC4B06DC5102D72C4D85809FF4"
+    }
+  ],
+  "CompiledOutput": {
+    "Path": "local-select-helper/bin/Release/net9.0-windows/win-x64/LocalAssignmentSelect.dll",
+    "Sha256": "2D99F144A361C112A641DD23CBA6D5855E7DA9920D74ABC2FC68A1A74F090B46"
+  },
+  "ReleaseOleDb": {
+    "Path": "System.Data.OleDb.dll",
+    "Sha256": "2A7E12AC713CC673EBA7D5DCB55D383BC0E096595BE81AB4B7641C39E6C255BB"
+  }
+}

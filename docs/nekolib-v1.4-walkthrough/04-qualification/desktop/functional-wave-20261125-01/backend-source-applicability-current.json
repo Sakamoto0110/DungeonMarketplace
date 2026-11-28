@@ -1,0 +1,230 @@
+[
+  {
+    "Path": "src\\DungeonMarketplace.Core\\CatalogContracts.cs",
+    "ReviewedSourceSha256": "35D506B8CD9DBD4C08C3A5B2563F9273E7FD29A3C32A0FEDC4586BCDBA2ECB8D",
+    "CurrentSourceSha256": "35D506B8CD9DBD4C08C3A5B2563F9273E7FD29A3C32A0FEDC4586BCDBA2ECB8D",
+    "Equal": true
+  },
+  {
+    "Path": "src\\DungeonMarketplace.Core\\CommitContracts.cs",
+    "ReviewedSourceSha256": "7D0940BCB0EC9AE5C4BC6B57590C66AB442AB125D686B1BD043563B1B7B08AEF",
+    "CurrentSourceSha256": "7D0940BCB0EC9AE5C4BC6B57590C66AB442AB125D686B1BD043563B1B7B08AEF",
+    "Equal": true
+  },
+  {
+    "Path": "src\\DungeonMarketplace.Core\\Contracts.cs",
+    "ReviewedSourceSha256": "4D7B2D68E1C9E6CF5CEEB726D35A23E006F96D5748A58D162945CBCED5EF52A3",
+    "CurrentSourceSha256": "4D7B2D68E1C9E6CF5CEEB726D35A23E006F96D5748A58D162945CBCED5EF52A3",
+    "Equal": true
+  },
+  {
+    "Path": "src\\DungeonMarketplace.Core\\DungeonMarketplace.Core.csproj",
+    "ReviewedSourceSha256": "BCE53F73D28A00EB0C148581E67ED15EC97F5712B2A91CDDA2CBD111404A6857",
+    "CurrentSourceSha256": "BCE53F73D28A00EB0C148581E67ED15EC97F5712B2A91CDDA2CBD111404A6857",
+    "Equal": true
+  },
+  {
+    "Path": "src\\DungeonMarketplace.Core\\packages.lock.json",
+    "ReviewedSourceSha256": "9C7CDDAC1CBB27BE1AE8DD25F5B540E55F28C56879C06134D191E071B4D3ADE2",
+    "CurrentSourceSha256": "9C7CDDAC1CBB27BE1AE8DD25F5B540E55F28C56879C06134D191E071B4D3ADE2",
+    "Equal": true
+  },
+  {
+    "Path": "src\\DungeonMarketplace.Integrations\\CatalogMediaCache.cs",
+    "ReviewedSourceSha256": "E5400340D9CF870455DDAC2A175431CC53993B544CAF7EE7750265D904E42EF1",
+    "CurrentSourceSha256": "E5400340D9CF870455DDAC2A175431CC53993B544CAF7EE7750265D904E42EF1",
+    "Equal": true
+  },
+  {
+    "Path": "src\\DungeonMarketplace.Integrations\\DndCatalogSource.cs",
+    "ReviewedSourceSha256": "EF6019B794030CBF3F2838B9B16E3D599F41CA7A75A9E55F2786687F1EDD292D",
+    "CurrentSourceSha256": "EF6019B794030CBF3F2838B9B16E3D599F41CA7A75A9E55F2786687F1EDD292D",
+    "Equal": true
+  },
+  {
+    "Path": "src\\DungeonMarketplace.Integrations\\DungeonMarketplace.Integrations.csproj",
+    "ReviewedSourceSha256": "90A937B86DDC0153F46517123038BAC26752BCEDE5D925F8FDBCF85CAE2F8A78",
+    "CurrentSourceSha256": "90A937B86DDC0153F46517123038BAC26752BCEDE5D925F8FDBCF85CAE2F8A78",
+    "Equal": true
+  },
+  {
+    "Path": "src\\DungeonMarketplace.Integrations\\packages.lock.json",
+    "ReviewedSourceSha256": "FAF853A2FE1291F1E6759B0A8E9E2CC662EA7177E3C4FCAA87571DEA18B15ABD",
+    "CurrentSourceSha256": "FAF853A2FE1291F1E6759B0A8E9E2CC662EA7177E3C4FCAA87571DEA18B15ABD",
+    "Equal": true
+  },
+  {
+    "Path": "src\\DungeonMarketplace.Integrations\\PcbCodecs.cs",
+    "ReviewedSourceSha256": "D9C948010160B769A1EBC0C21A9B64CAD40322A8331AE3CCDC9B829DF4EDC961",
+    "CurrentSourceSha256": "939E2A66FA832C4EF1CF3D98D5EFFA0B17254B69F92FEB9E556E4603F36AFBFB",
+    "Equal": false
+  },
+  {
+    "Path": "src\\DungeonMarketplace.Integrations\\SerialControllerAdapter.cs",
+    "ReviewedSourceSha256": "DCFD9907BABEE62ADF97A7C53830461C3967E3A7A78AC17A1FA50FF591C392BA",
+    "CurrentSourceSha256": "9C5D5AE8ABEEBCF057235AA6384C5A6BB4633A4B5CF301484E5699471992A340",
+    "Equal": false
+  },
+  {
+    "Path": "src\\DungeonMarketplace.Integrations\\SerialPairProbe.cs",
+    "ReviewedSourceSha256": "B5C22D4E665A4E1C200BBC005A82045EC38F808A3DC6FBA8EAA1E662621EE40C",
+    "CurrentSourceSha256": "B5C22D4E665A4E1C200BBC005A82045EC38F808A3DC6FBA8EAA1E662621EE40C",
+    "Equal": true
+  },
+  {
+    "Path": "src\\DungeonMarketplace.Persistence\\AccessStore.cs",
+    "ReviewedSourceSha256": "697F3799B9A3B8051FD115B366E98223A57FDB381776791489EA0A5908D2EA0F",
+    "CurrentSourceSha256": "22C83B94BAB5D8A8E8DC899C304FB755E6471D0BDF2027E1DE0409C6728F2F35",
+    "Equal": false
+  },
+  {
+    "Path": "src\\DungeonMarketplace.Persistence\\CatalogPersistence.cs",
+    "ReviewedSourceSha256": "BCD1AC8D9CBAA8E4C59DC57B0012E9F6DEFAF0921B3B664E3715EE367265D5EB",
+    "CurrentSourceSha256": "BCD1AC8D9CBAA8E4C59DC57B0012E9F6DEFAF0921B3B664E3715EE367265D5EB",
+    "Equal": true
+  },
+  {
+    "Path": "src\\DungeonMarketplace.Persistence\\DungeonMarketplace.Persistence.csproj",
+    "ReviewedSourceSha256": "A67E1B310F7EC8728B18EC6D0CFFCF9EF02FD0BEFB0E5CB2E8E2E87BC5F8430D",
+    "CurrentSourceSha256": "A67E1B310F7EC8728B18EC6D0CFFCF9EF02FD0BEFB0E5CB2E8E2E87BC5F8430D",
+    "Equal": true
+  },
+  {
+    "Path": "src\\DungeonMarketplace.Persistence\\FreshDemoProvisioner.cs",
+    "ReviewedSourceSha256": "C80E9447CA0F89FA364A6E2D57D08F23226943AFAA48789015AB3E068A1FBE44",
+    "CurrentSourceSha256": "C80E9447CA0F89FA364A6E2D57D08F23226943AFAA48789015AB3E068A1FBE44",
+    "Equal": true
+  },
+  {
+    "Path": "src\\DungeonMarketplace.Persistence\\IdentityKeys.cs",
+    "ReviewedSourceSha256": "8C4BF5FAD472E1D3437EA13849C00DB0012026692D5C6610ACDCFD8A36E8242F",
+    "CurrentSourceSha256": "8C4BF5FAD472E1D3437EA13849C00DB0012026692D5C6610ACDCFD8A36E8242F",
+    "Equal": true
+  },
+  {
+    "Path": "src\\DungeonMarketplace.Persistence\\Marketplace.Fulfillment.cs",
+    "ReviewedSourceSha256": "49B924B57D06423EAF73A20249E698793B73C6F32B01FB35E806D78C56C4909D",
+    "CurrentSourceSha256": "49B924B57D06423EAF73A20249E698793B73C6F32B01FB35E806D78C56C4909D",
+    "Equal": true
+  },
+  {
+    "Path": "src\\DungeonMarketplace.Persistence\\Marketplace.Identity.cs",
+    "ReviewedSourceSha256": "7D2BF3FEE419EDADC8D806AF62082F844AD695D2E3E2BDE25A410BCDBA097D17",
+    "CurrentSourceSha256": "5FC38C0479D84A6F552B68D127C621043885F5BC3BFD6ED9EF2A7330D4B73F02",
+    "Equal": false
+  },
+  {
+    "Path": "src\\DungeonMarketplace.Persistence\\Marketplace.Inventory.cs",
+    "ReviewedSourceSha256": "49A7EEC0A802AF2C8C3813D8FEE58C00973136632ED6A9A50C6549CD6784FDC9",
+    "CurrentSourceSha256": "49A7EEC0A802AF2C8C3813D8FEE58C00973136632ED6A9A50C6549CD6784FDC9",
+    "Equal": true
+  },
+  {
+    "Path": "src\\DungeonMarketplace.Persistence\\Marketplace.Operations.cs",
+    "ReviewedSourceSha256": "B7033D01C01F05DFEF3B885F79E5B1408BEFD1EB26F7E8AD67E864C376FAEC44",
+    "CurrentSourceSha256": "175017CC9C497AC4B0269476E82EBC34494488793DA87A9F05939AB6C6A8ACAB",
+    "Equal": false
+  },
+  {
+    "Path": "src\\DungeonMarketplace.Persistence\\Marketplace.SyncControl.cs",
+    "ReviewedSourceSha256": "D57C3C36A3673BDB2E100F3D7AE0BF198A38FE404FEB63E9177920AD8E64908A",
+    "CurrentSourceSha256": "D57C3C36A3673BDB2E100F3D7AE0BF198A38FE404FEB63E9177920AD8E64908A",
+    "Equal": true
+  },
+  {
+    "Path": "src\\DungeonMarketplace.Persistence\\Marketplace.Validation.cs",
+    "ReviewedSourceSha256": "59D903D094BC7D297A5F15F029E7730E9821E9894C2D8330698948508E57E614",
+    "CurrentSourceSha256": "59D903D094BC7D297A5F15F029E7730E9821E9894C2D8330698948508E57E614",
+    "Equal": true
+  },
+  {
+    "Path": "src\\DungeonMarketplace.Persistence\\Marketplace.Wallet.cs",
+    "ReviewedSourceSha256": "8C0835801250AD82A0B3E29FA689112076651A61EC5A7E36090E017900CBE04B",
+    "CurrentSourceSha256": "8C0835801250AD82A0B3E29FA689112076651A61EC5A7E36090E017900CBE04B",
+    "Equal": true
+  },
+  {
+    "Path": "src\\DungeonMarketplace.Persistence\\packages.lock.json",
+    "ReviewedSourceSha256": "1CB1D087A38C4B18D8CF891E12D632E4195176FDCFC607F70F7FC3D95DE98D35",
+    "CurrentSourceSha256": "1CB1D087A38C4B18D8CF891E12D632E4195176FDCFC607F70F7FC3D95DE98D35",
+    "Equal": true
+  },
+  {
+    "Path": "src\\DungeonMarketplace.Persistence\\SqlCatalogVariants.cs",
+    "ReviewedSourceSha256": "3383A38EB38984E9934D0B356CF97A9E66E808313984A14863CEE54BD4F915A9",
+    "CurrentSourceSha256": "3383A38EB38984E9934D0B356CF97A9E66E808313984A14863CEE54BD4F915A9",
+    "Equal": true
+  },
+  {
+    "Path": "src\\DungeonMarketplace.Persistence\\SqlEventSink.cs",
+    "ReviewedSourceSha256": "D841E032ADBF32A99AD46111F6DE6C1D2A9DCB3EEAAA0DF9435826C9D3AD8F3E",
+    "CurrentSourceSha256": "D841E032ADBF32A99AD46111F6DE6C1D2A9DCB3EEAAA0DF9435826C9D3AD8F3E",
+    "Equal": true
+  },
+  {
+    "Path": "src\\DungeonMarketplace.Persistence\\SqlSchemaMaintenance.cs",
+    "ReviewedSourceSha256": "0E6A413EF27B1FE7DE2D77A609E695591BB4CE9F010BF9F3B2BC344966A41534",
+    "CurrentSourceSha256": "0E6A413EF27B1FE7DE2D77A609E695591BB4CE9F010BF9F3B2BC344966A41534",
+    "Equal": true
+  },
+  {
+    "Path": "src\\DungeonMarketplace.Persistence\\SyncService.cs",
+    "ReviewedSourceSha256": "A68BEC508F98CDCF025BE3C80E29F939EC79199CE4DBC1754AE07B33C29974DA",
+    "CurrentSourceSha256": "A68BEC508F98CDCF025BE3C80E29F939EC79199CE4DBC1754AE07B33C29974DA",
+    "Equal": true
+  },
+  {
+    "Path": "src\\DungeonMarketplace.Persistence\\TerminalWriterLease.cs",
+    "ReviewedSourceSha256": "706E39E20AF8B2929F1C399BE6A57C5809E231C27A53C463B9CD4B6AEF76020E",
+    "CurrentSourceSha256": "706E39E20AF8B2929F1C399BE6A57C5809E231C27A53C463B9CD4B6AEF76020E",
+    "Equal": true
+  },
+  {
+    "Path": "src\\DungeonMarketplace.Persistence\\Schema\\AccessUpgradeV2.sql",
+    "ReviewedSourceSha256": "D879B6131198F1C0B32E3B6A7A9EFBCB2963F1C93B6264320D42D1005699EEF8",
+    "CurrentSourceSha256": "D879B6131198F1C0B32E3B6A7A9EFBCB2963F1C93B6264320D42D1005699EEF8",
+    "Equal": true
+  },
+  {
+    "Path": "src\\DungeonMarketplace.Persistence\\Schema\\AccessV1.sql",
+    "ReviewedSourceSha256": "A04FF049D8899074F019617E251C2AAA7836A616F66262B676F9535F6B87BC5F",
+    "CurrentSourceSha256": "A04FF049D8899074F019617E251C2AAA7836A616F66262B676F9535F6B87BC5F",
+    "Equal": true
+  },
+  {
+    "Path": "src\\DungeonMarketplace.Persistence\\Schema\\AccessV2.sql",
+    "ReviewedSourceSha256": "ACF8B4F7A36A62E26CB39B4520B13EFFDC2CC87C81EC240740B263E0FB86408C",
+    "CurrentSourceSha256": "ACF8B4F7A36A62E26CB39B4520B13EFFDC2CC87C81EC240740B263E0FB86408C",
+    "Equal": true
+  },
+  {
+    "Path": "src\\DungeonMarketplace.Persistence\\Schema\\CatalogSchemaRows.cs",
+    "ReviewedSourceSha256": "8FF2DA681AAA98011CEEAB9C6ABBD5BF636ABE7B552854C70094451DFB350C8F",
+    "CurrentSourceSha256": "8FF2DA681AAA98011CEEAB9C6ABBD5BF636ABE7B552854C70094451DFB350C8F",
+    "Equal": true
+  },
+  {
+    "Path": "src\\DungeonMarketplace.Persistence\\Schema\\RowModels.cs",
+    "ReviewedSourceSha256": "2F33246CC4466C7E369B54CE8B46835DA29245AA79799B81A7598B3C339C3510",
+    "CurrentSourceSha256": "2F33246CC4466C7E369B54CE8B46835DA29245AA79799B81A7598B3C339C3510",
+    "Equal": true
+  },
+  {
+    "Path": "src\\DungeonMarketplace.Persistence\\Schema\\SqlUpgradeV2.sql",
+    "ReviewedSourceSha256": "DE41380002AEB4F91D449F8BB2DAB3EC8E367951F68C3CDB23C1242FBF074D5A",
+    "CurrentSourceSha256": "DE41380002AEB4F91D449F8BB2DAB3EC8E367951F68C3CDB23C1242FBF074D5A",
+    "Equal": true
+  },
+  {
+    "Path": "src\\DungeonMarketplace.Persistence\\Schema\\SqlV1.sql",
+    "ReviewedSourceSha256": "BC9F8A6D03F920F282BB7CA625A124F429BD54E695DF444260B1D924C6810100",
+    "CurrentSourceSha256": "BC9F8A6D03F920F282BB7CA625A124F429BD54E695DF444260B1D924C6810100",
+    "Equal": true
+  },
+  {
+    "Path": "src\\DungeonMarketplace.Persistence\\Schema\\SqlV2.sql",
+    "ReviewedSourceSha256": "03DD8A702A9C564C2A6684A9A0FC2598377C86611755F0B46F7C7B3738554DB8",
+    "CurrentSourceSha256": "03DD8A702A9C564C2A6684A9A0FC2598377C86611755F0B46F7C7B3738554DB8",
+    "Equal": true
+  }
+]

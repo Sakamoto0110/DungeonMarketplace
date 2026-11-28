@@ -1,0 +1,62 @@
+{
+  "Passed": true,
+  "Scenario": "functional-operator-popup-scroll",
+  "Pid": 34384,
+  "ElapsedMs": 714,
+  "Steps": [
+    {
+      "Id": "login-neko-adm-0",
+      "Passed": true,
+      "Utc": "2026-11-28T03:49:34.2193804+00:00",
+      "Evidence": {
+        "LastAuthenticationResult": 0,
+        "User": {
+          "UserId": "5a9c10e9-6e29-4f8f-8f00-e02f82bbadbc",
+          "Username": "neko-adm",
+          "Role": 2
+        }
+      }
+    },
+    {
+      "Id": "focused-loaded-account-scroll-policy",
+      "Passed": true,
+      "Utc": "2026-11-28T03:49:34.7860637+00:00",
+      "Evidence": {
+        "Scroll": {
+          "IsLoaded": true,
+          "IsVisible": true,
+          "Policy": {
+            "Watching": true,
+            "ActiveViewers": 6,
+            "VerticalSource": "Local",
+            "HorizontalSource": "Local",
+            "VerticalLocalType": "ScrollBarVisibility",
+            "HorizontalLocalType": "ScrollBarVisibility"
+          },
+          "Vertical": "Hidden",
+          "Horizontal": "Hidden",
+          "ComputedVertical": "Collapsed",
+          "ComputedHorizontal": "Collapsed",
+          "VerticalOffset": 8888,
+          "ScrollableHeight": 8888,
+          "ScrollableWidth": 0
+        },
+        "CurrentPage": "StaffAccountsPage",
+        "Accounts": {
+          "Total": 209
+        },
+        "Bars": [
+          {
+            "IsVisible": false,
+            "Visibility": "Collapsed"
+          },
+          {
+            "IsVisible": false,
+            "Visibility": "Collapsed"
+          }
+        ]
+      }
+    }
+  ],
+  "Mode": "In-process normal WPF actions with explicit synthetic confirmation; not native UI input"
+}

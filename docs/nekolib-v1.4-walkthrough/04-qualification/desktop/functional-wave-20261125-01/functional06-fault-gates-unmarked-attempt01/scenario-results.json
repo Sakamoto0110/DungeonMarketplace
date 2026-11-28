@@ -1,0 +1,183 @@
+{
+  "Passed": true,
+  "Scenario": "functional-fault-gates-disabled",
+  "Pid": 23432,
+  "ElapsedMs": 711,
+  "Steps": [
+    {
+      "Id": "login-adverse-adventurer-0",
+      "Passed": true,
+      "Utc": "2026-11-25T15:06:15.3969816+00:00",
+      "Evidence": {
+        "LastAuthenticationResult": 0,
+        "User": {
+          "UserId": "f361cb83-56d9-4309-8576-963a0c1d9287",
+          "Username": "adverse-adventurer",
+          "Role": 0
+        }
+      }
+    },
+    {
+      "Id": "fault-gate-denied-adverse-adventurer-IncidentOutputUnavailable",
+      "Passed": true,
+      "Utc": "2026-11-25T15:06:15.450636+00:00",
+      "Evidence": {
+        "Code": 4,
+        "Wallet": {
+          "UserId": "f361cb83-56d9-4309-8576-963a0c1d9287",
+          "PostedCredits": 821,
+          "HeldCredits": 0,
+          "AvailableCredits": 821
+        },
+        "DevelopmentToolsEnabled": false,
+        "Scope": "Admission only; no trigger or unauthorized durable consumption"
+      }
+    },
+    {
+      "Id": "fault-gate-denied-adverse-adventurer-PendingNoSendGate",
+      "Passed": true,
+      "Utc": "2026-11-25T15:06:15.4790988+00:00",
+      "Evidence": {
+        "Code": 4,
+        "Wallet": {
+          "UserId": "f361cb83-56d9-4309-8576-963a0c1d9287",
+          "PostedCredits": 821,
+          "HeldCredits": 0,
+          "AvailableCredits": 821
+        },
+        "DevelopmentToolsEnabled": false,
+        "Scope": "Admission only; no trigger or unauthorized durable consumption"
+      }
+    },
+    {
+      "Id": "login-neko-op-3",
+      "Passed": true,
+      "Utc": "2026-11-25T15:06:15.5890126+00:00",
+      "Evidence": {
+        "LastAuthenticationResult": 0,
+        "User": {
+          "UserId": "661cb739-51e9-46f2-80a2-33daabfe9160",
+          "Username": "neko-op",
+          "Role": 1
+        }
+      }
+    },
+    {
+      "Id": "fault-gate-denied-neko-op-IncidentOutputUnavailable",
+      "Passed": true,
+      "Utc": "2026-11-25T15:06:15.6140817+00:00",
+      "Evidence": {
+        "Code": 4,
+        "Wallet": {
+          "UserId": "661cb739-51e9-46f2-80a2-33daabfe9160",
+          "PostedCredits": 0,
+          "HeldCredits": 0,
+          "AvailableCredits": 0
+        },
+        "DevelopmentToolsEnabled": false,
+        "Scope": "Admission only; no trigger or unauthorized durable consumption"
+      }
+    },
+    {
+      "Id": "fault-gate-denied-neko-op-PendingNoSendGate",
+      "Passed": true,
+      "Utc": "2026-11-25T15:06:15.6548844+00:00",
+      "Evidence": {
+        "Code": 4,
+        "Wallet": {
+          "UserId": "661cb739-51e9-46f2-80a2-33daabfe9160",
+          "PostedCredits": 0,
+          "HeldCredits": 0,
+          "AvailableCredits": 0
+        },
+        "DevelopmentToolsEnabled": false,
+        "Scope": "Admission only; no trigger or unauthorized durable consumption"
+      }
+    },
+    {
+      "Id": "login-neko-adm-6",
+      "Passed": true,
+      "Utc": "2026-11-25T15:06:15.7701903+00:00",
+      "Evidence": {
+        "LastAuthenticationResult": 0,
+        "User": {
+          "UserId": "029f12ad-3087-4325-bdd6-de81a37ef791",
+          "Username": "neko-adm",
+          "Role": 2
+        }
+      }
+    },
+    {
+      "Id": "fault-gate-denied-neko-adm-IncidentOutputUnavailable",
+      "Passed": true,
+      "Utc": "2026-11-25T15:06:15.8076107+00:00",
+      "Evidence": {
+        "Code": 4,
+        "Wallet": {
+          "UserId": "029f12ad-3087-4325-bdd6-de81a37ef791",
+          "PostedCredits": 0,
+          "HeldCredits": 0,
+          "AvailableCredits": 0
+        },
+        "DevelopmentToolsEnabled": false,
+        "Scope": "Admission only; no trigger or unauthorized durable consumption"
+      }
+    },
+    {
+      "Id": "fault-gate-denied-neko-adm-PendingNoSendGate",
+      "Passed": true,
+      "Utc": "2026-11-25T15:06:15.8332056+00:00",
+      "Evidence": {
+        "Code": 4,
+        "Wallet": {
+          "UserId": "029f12ad-3087-4325-bdd6-de81a37ef791",
+          "PostedCredits": 0,
+          "HeldCredits": 0,
+          "AvailableCredits": 0
+        },
+        "DevelopmentToolsEnabled": false,
+        "Scope": "Admission only; no trigger or unauthorized durable consumption"
+      }
+    },
+    {
+      "Id": "login-neko-su-9",
+      "Passed": true,
+      "Utc": "2026-11-25T15:06:15.9538925+00:00",
+      "Evidence": {
+        "LastAuthenticationResult": 0,
+        "User": {
+          "UserId": "08534f75-1d37-417b-a446-2b1cf52eceed",
+          "Username": "neko-su",
+          "Role": 3
+        }
+      }
+    },
+    {
+      "Id": "superuser-fault-gate-IncidentOutputUnavailable",
+      "Passed": true,
+      "Utc": "2026-11-25T15:06:15.970558+00:00",
+      "Evidence": {
+        "OperationId": "85f7d8d7-4efe-4e2c-ac91-50677f907bc7",
+        "First": 4,
+        "Replay": 4,
+        "DevelopmentToolsEnabled": false,
+        "ExpectedDisabled": true,
+        "Scope": "Persisted role checked by service; immutable constructor fault scope; explicit flag and validated synthetic fixture required; no trigger"
+      }
+    },
+    {
+      "Id": "superuser-fault-gate-PendingNoSendGate",
+      "Passed": true,
+      "Utc": "2026-11-25T15:06:15.9839665+00:00",
+      "Evidence": {
+        "OperationId": "52427017-d999-4860-8349-990a63bcab1a",
+        "First": 4,
+        "Replay": 4,
+        "DevelopmentToolsEnabled": false,
+        "ExpectedDisabled": true,
+        "Scope": "Persisted role checked by service; immutable constructor fault scope; explicit flag and validated synthetic fixture required; no trigger"
+      }
+    }
+  ],
+  "Mode": "In-process normal WPF actions with explicit synthetic confirmation; not native UI input"
+}

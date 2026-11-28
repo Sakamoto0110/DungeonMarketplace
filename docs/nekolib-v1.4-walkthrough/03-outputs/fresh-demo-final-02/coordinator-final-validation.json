@@ -1,0 +1,75 @@
+{
+  "utc": "2026-11-25T17:14:54.014395+00:00",
+  "verdict": "Accepted within the independently reviewed fresh-install Windows/ACE/SQL/release-emulator scope",
+  "coverageRows": 49,
+  "coverageRowsAreNotExecutionCount": true,
+  "independentReportHash": "24BBDF7F9B28C2CF2E5796C9058C65B190EAC47F7E1EF93A660356B9EED8AF22",
+  "artifactChecks": [
+    {
+      "scope": "live inputs",
+      "files": 143,
+      "mismatches": []
+    },
+    {
+      "scope": "archived inputs",
+      "files": 143,
+      "mismatches": []
+    },
+    {
+      "scope": "publication",
+      "files": 76,
+      "mismatches": []
+    },
+    {
+      "scope": "original evidence",
+      "files": 1731,
+      "mismatches": []
+    }
+  ],
+  "rawDurableFacts": {
+    "localEvents": 89,
+    "remoteReceipts": 89,
+    "distinctReceiptIds": 89,
+    "receiptFieldMismatches": [],
+    "ledgerRows": 9,
+    "uniqueLedgerEffects": 9,
+    "charges": 6,
+    "units": 6,
+    "chargeUnitIdsEqual": true,
+    "positive1000Grants": 3,
+    "walletBalances": [
+      935,
+      990,
+      1000
+    ],
+    "movements": 8,
+    "resolutions": 1
+  },
+  "independentClosure": {
+    "Utc": "2026-11-25T17:13:20.610512+00:00",
+    "PublicationFiles": 76,
+    "PublicationMismatches": 0,
+    "SourceFiles": 143,
+    "SourceMismatches": 0,
+    "ProductRuntime": [],
+    "DatabaseExclusiveRead": true,
+    "WriterLeaseReacquired": true,
+    "AccessLockFiles": [],
+    "MainObserverStopped": true,
+    "FinalFaultObserverStopped": true,
+    "Scope": "Final post-run exact-output/source hash and owned runtime/lease check; existing paired fresh data retained."
+  },
+  "failures": [],
+  "passed": true,
+  "pending": [
+    "Physical PCB hardware",
+    "Native physical touch",
+    "Preventive containment and complete independent read auditing UNKNOWN"
+  ],
+  "deferred": [
+    "Prior-installation maintenance",
+    "Stocked-content maintenance/removal policy",
+    "Staff reset policy",
+    "Physical spell representation"
+  ]
+}

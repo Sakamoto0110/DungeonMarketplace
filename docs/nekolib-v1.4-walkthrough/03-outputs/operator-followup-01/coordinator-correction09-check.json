@@ -1,0 +1,10 @@
+{
+  "utc": "2026-11-25T20:42:32.527670+00:00",
+  "evidenceFiles": 112,
+  "evidenceMismatches": [],
+  "sourceZipFiles": 152,
+  "zipMismatches": [],
+  "copiedFiles": 10,
+  "passed": true,
+  "scope": "Coordinator hash/archive/copy check of bounded freshness correction; independent runtime verdict pending"
+}

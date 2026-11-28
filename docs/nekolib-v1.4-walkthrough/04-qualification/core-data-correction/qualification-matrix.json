@@ -1,0 +1,365 @@
+{
+  "GeneratedUtc": "2026-11-25T00:22:19.901146+00:00",
+  "RunId": "core-sync-fix-attempt-02",
+  "Status": "27/27 implementer cases passed; independent correction replay pending",
+  "Cases": [
+    {
+      "Id": "B02-WELCOME",
+      "Name": "Durable signup and one welcome effect",
+      "Passed": true,
+      "Dependencies": {
+        "Access": "Real ACE 16 x64",
+        "Sql": "Real dedicated SQL Server",
+        "Board": "Substitute when exercised; no serial",
+        "Catalog": "Substitute source / real SQL master when exercised",
+        "Clock": "Accelerated substitute for cycle/lease time"
+      },
+      "EvidencePointer": "qualification/core-data/core-sync-fix-attempt-02/results.json#/Cases/0"
+    },
+    {
+      "Id": "X17-PARTIAL",
+      "Name": "Real-store partial Spring and original-hold D10",
+      "Passed": true,
+      "Dependencies": {
+        "Access": "Real ACE 16 x64",
+        "Sql": "Real dedicated SQL Server",
+        "Board": "Substitute when exercised; no serial",
+        "Catalog": "Substitute source / real SQL master when exercised",
+        "Clock": "Accelerated substitute for cycle/lease time"
+      },
+      "EvidencePointer": "qualification/core-data/core-sync-fix-attempt-02/results.json#/Cases/1"
+    },
+    {
+      "Id": "I02-STAFF",
+      "Name": "Staff provisioning preservation and persisted role authorization",
+      "Passed": true,
+      "Dependencies": {
+        "Access": "Real ACE 16 x64",
+        "Sql": "Real dedicated SQL Server",
+        "Board": "Substitute when exercised; no serial",
+        "Catalog": "Substitute source / real SQL master when exercised",
+        "Clock": "Accelerated substitute for cycle/lease time"
+      },
+      "EvidencePointer": "qualification/core-data/core-sync-fix-attempt-02/results.json#/Cases/2"
+    },
+    {
+      "Id": "I04-KEYS",
+      "Name": "Protected key restore/rotation/collision/missing-key failure",
+      "Passed": true,
+      "Dependencies": {
+        "Access": "Real ACE 16 x64",
+        "Sql": "Real dedicated SQL Server",
+        "Board": "Substitute when exercised; no serial",
+        "Catalog": "Substitute source / real SQL master when exercised",
+        "Clock": "Accelerated substitute for cycle/lease time"
+      },
+      "EvidencePointer": "qualification/core-data/core-sync-fix-attempt-02/results.json#/Cases/3"
+    },
+    {
+      "Id": "T03-CLAIMS",
+      "Name": "Real provider uniqueness and second-process writer lease",
+      "Passed": true,
+      "Dependencies": {
+        "Access": "Real ACE 16 x64",
+        "Sql": "Real dedicated SQL Server",
+        "Board": "Substitute when exercised; no serial",
+        "Catalog": "Substitute source / real SQL master when exercised",
+        "Clock": "Accelerated substitute for cycle/lease time"
+      },
+      "EvidencePointer": "qualification/core-data/core-sync-fix-attempt-02/results.json#/Cases/4"
+    },
+    {
+      "Id": "T03-SCHEMA",
+      "Name": "Incompatible schema and corrupt durable state stop admission",
+      "Passed": true,
+      "Dependencies": {
+        "Access": "Real ACE 16 x64",
+        "Sql": "Real dedicated SQL Server",
+        "Board": "Substitute when exercised; no serial",
+        "Catalog": "Substitute source / real SQL master when exercised",
+        "Clock": "Accelerated substitute for cycle/lease time"
+      },
+      "EvidencePointer": "qualification/core-data/core-sync-fix-attempt-02/results.json#/Cases/5"
+    },
+    {
+      "Id": "B04-INVENTORY",
+      "Name": "Import/approval zero stock, roles, capacity, placement and frozen service reads",
+      "Passed": true,
+      "Dependencies": {
+        "Access": "Real ACE 16 x64",
+        "Sql": "Real dedicated SQL Server",
+        "Board": "Substitute when exercised; no serial",
+        "Catalog": "Substitute source / real SQL master when exercised",
+        "Clock": "Accelerated substitute for cycle/lease time"
+      },
+      "EvidencePointer": "qualification/core-data/core-sync-fix-attempt-02/results.json#/Cases/6"
+    },
+    {
+      "Id": "B05-CONCURRENT",
+      "Name": "Wallet/slot races, quote revalidation, replay and overflow rejection",
+      "Passed": true,
+      "Dependencies": {
+        "Access": "Real ACE 16 x64",
+        "Sql": "Real dedicated SQL Server",
+        "Board": "Substitute when exercised; no serial",
+        "Catalog": "Substitute source / real SQL master when exercised",
+        "Clock": "Accelerated substitute for cycle/lease time"
+      },
+      "EvidencePointer": "qualification/core-data/core-sync-fix-attempt-02/results.json#/Cases/7"
+    },
+    {
+      "Id": "W01-NUMERIC",
+      "Name": "Exact Int64 price, quote overflow and pre-dispatch rejection",
+      "Passed": true,
+      "Dependencies": {
+        "Access": "Real ACE 16 x64",
+        "Sql": "Real dedicated SQL Server",
+        "Board": "Substitute when exercised; no serial",
+        "Catalog": "Substitute source / real SQL master when exercised",
+        "Clock": "Accelerated substitute for cycle/lease time"
+      },
+      "EvidencePointer": "qualification/core-data/core-sync-fix-attempt-02/results.json#/Cases/8"
+    },
+    {
+      "Id": "W05-REFUND",
+      "Name": "Own history and bounded admin-only linked refunds",
+      "Passed": true,
+      "Dependencies": {
+        "Access": "Real ACE 16 x64",
+        "Sql": "Real dedicated SQL Server",
+        "Board": "Substitute when exercised; no serial",
+        "Catalog": "Substitute source / real SQL master when exercised",
+        "Clock": "Accelerated substitute for cycle/lease time"
+      },
+      "EvidencePointer": "qualification/core-data/core-sync-fix-attempt-02/results.json#/Cases/9"
+    },
+    {
+      "Id": "D10-ROLES",
+      "Name": "All resolver roles/outcomes, evidence/reason/enum and Locker negatives",
+      "Passed": true,
+      "Dependencies": {
+        "Access": "Real ACE 16 x64",
+        "Sql": "Real dedicated SQL Server",
+        "Board": "Substitute when exercised; no serial",
+        "Catalog": "Substitute source / real SQL master when exercised",
+        "Clock": "Accelerated substitute for cycle/lease time"
+      },
+      "EvidencePointer": "qualification/core-data/core-sync-fix-attempt-02/results.json#/Cases/10"
+    },
+    {
+      "Id": "X08-LOCAL-FAILURES",
+      "Name": "Real local rollback at admission/dispatch/settlement and recovery",
+      "Passed": true,
+      "Dependencies": {
+        "Access": "Real ACE 16 x64",
+        "Sql": "Real dedicated SQL Server",
+        "Board": "Substitute when exercised; no serial",
+        "Catalog": "Substitute source / real SQL master when exercised",
+        "Clock": "Accelerated substitute for cycle/lease time"
+      },
+      "EvidencePointer": "qualification/core-data/core-sync-fix-attempt-02/results.json#/Cases/11"
+    },
+    {
+      "Id": "O03-LIFETIME",
+      "Name": "UI detachment, startup recovery guard, bounded shutdown and late result",
+      "Passed": true,
+      "Dependencies": {
+        "Access": "Real ACE 16 x64",
+        "Sql": "Real dedicated SQL Server",
+        "Board": "Substitute when exercised; no serial",
+        "Catalog": "Substitute source / real SQL master when exercised",
+        "Clock": "Accelerated substitute for cycle/lease time"
+      },
+      "EvidencePointer": "qualification/core-data/core-sync-fix-attempt-02/results.json#/Cases/12"
+    },
+    {
+      "Id": "SY01",
+      "Name": "Both real stores available and exact row/hash/version convergence",
+      "Passed": true,
+      "Dependencies": {
+        "Access": "Real ACE 16 x64",
+        "Sql": "Real dedicated SQL Server",
+        "Board": "Substitute when exercised; no serial",
+        "Catalog": "Substitute source / real SQL master when exercised",
+        "Clock": "Accelerated substitute for cycle/lease time"
+      },
+      "EvidencePointer": "qualification/core-data/core-sync-fix-attempt-02/results.json#/Cases/13"
+    },
+    {
+      "Id": "SY02",
+      "Name": "SQL client unavailable at boot; local cached sale and convergence",
+      "Passed": true,
+      "Dependencies": {
+        "Access": "Real ACE 16 x64",
+        "Sql": "Real dedicated SQL Server",
+        "Board": "Substitute when exercised; no serial",
+        "Catalog": "Substitute source / real SQL master when exercised",
+        "Clock": "Accelerated substitute for cycle/lease time"
+      },
+      "EvidencePointer": "qualification/core-data/core-sync-fix-attempt-02/results.json#/Cases/14"
+    },
+    {
+      "Id": "SY03",
+      "Name": "Remote failure midway through a complete multi-event transaction",
+      "Passed": true,
+      "Dependencies": {
+        "Access": "Real ACE 16 x64",
+        "Sql": "Real dedicated SQL Server",
+        "Board": "Substitute when exercised; no serial",
+        "Catalog": "Substitute source / real SQL master when exercised",
+        "Clock": "Accelerated substitute for cycle/lease time"
+      },
+      "EvidencePointer": "qualification/core-data/core-sync-fix-attempt-02/results.json#/Cases/15"
+    },
+    {
+      "Id": "SY04",
+      "Name": "Real financial SQL commit then lost acknowledgement",
+      "Passed": true,
+      "Dependencies": {
+        "Access": "Real ACE 16 x64",
+        "Sql": "Real dedicated SQL Server",
+        "Board": "Substitute when exercised; no serial",
+        "Catalog": "Substitute source / real SQL master when exercised",
+        "Clock": "Accelerated substitute for cycle/lease time"
+      },
+      "EvidencePointer": "qualification/core-data/core-sync-fix-attempt-02/results.json#/Cases/16"
+    },
+    {
+      "Id": "SY05",
+      "Name": "Durable lease survives sender loss and expires on reconstruction",
+      "Passed": true,
+      "Dependencies": {
+        "Access": "Real ACE 16 x64",
+        "Sql": "Real dedicated SQL Server",
+        "Board": "Substitute when exercised; no serial",
+        "Catalog": "Substitute source / real SQL master when exercised",
+        "Clock": "Accelerated substitute for cycle/lease time"
+      },
+      "EvidencePointer": "qualification/core-data/core-sync-fix-attempt-02/results.json#/Cases/17"
+    },
+    {
+      "Id": "SY06",
+      "Name": "Restart with pending physical work; sync never reissues commands",
+      "Passed": true,
+      "Dependencies": {
+        "Access": "Real ACE 16 x64",
+        "Sql": "Real dedicated SQL Server",
+        "Board": "Substitute when exercised; no serial",
+        "Catalog": "Substitute source / real SQL master when exercised",
+        "Clock": "Accelerated substitute for cycle/lease time"
+      },
+      "EvidencePointer": "qualification/core-data/core-sync-fix-attempt-02/results.json#/Cases/18"
+    },
+    {
+      "Id": "SY07",
+      "Name": "Matching duplicate and altered payload identity",
+      "Passed": true,
+      "Dependencies": {
+        "Access": "Real ACE 16 x64",
+        "Sql": "Real dedicated SQL Server",
+        "Board": "Substitute when exercised; no serial",
+        "Catalog": "Substitute source / real SQL master when exercised",
+        "Clock": "Accelerated substitute for cycle/lease time"
+      },
+      "EvidencePointer": "qualification/core-data/core-sync-fix-attempt-02/results.json#/Cases/19"
+    },
+    {
+      "Id": "SY08",
+      "Name": "Version conflict, dependent stream quarantine and audited original retry",
+      "Passed": true,
+      "Dependencies": {
+        "Access": "Real ACE 16 x64",
+        "Sql": "Real dedicated SQL Server",
+        "Board": "Substitute when exercised; no serial",
+        "Catalog": "Substitute source / real SQL master when exercised",
+        "Clock": "Accelerated substitute for cycle/lease time"
+      },
+      "EvidencePointer": "qualification/core-data/core-sync-fix-attempt-02/results.json#/Cases/20"
+    },
+    {
+      "Id": "SY09",
+      "Name": "Local acknowledgement failure after real SQL commit, no local bypass",
+      "Passed": true,
+      "Dependencies": {
+        "Access": "Real ACE 16 x64",
+        "Sql": "Real dedicated SQL Server",
+        "Board": "Substitute when exercised; no serial",
+        "Catalog": "Substitute source / real SQL master when exercised",
+        "Clock": "Accelerated substitute for cycle/lease time"
+      },
+      "EvidencePointer": "qualification/core-data/core-sync-fix-attempt-02/results.json#/Cases/21"
+    },
+    {
+      "Id": "SY10",
+      "Name": "New events past watermark, bounded ticks and nonoverlapping sender",
+      "Passed": true,
+      "Dependencies": {
+        "Access": "Real ACE 16 x64",
+        "Sql": "Real dedicated SQL Server",
+        "Board": "Substitute when exercised; no serial",
+        "Catalog": "Substitute source / real SQL master when exercised",
+        "Clock": "Accelerated substitute for cycle/lease time"
+      },
+      "EvidencePointer": "qualification/core-data/core-sync-fix-attempt-02/results.json#/Cases/22"
+    },
+    {
+      "Id": "SYNC-SCHEMA",
+      "Name": "Unsupported/malformed envelopes and defensive caller mutation",
+      "Passed": true,
+      "Dependencies": {
+        "Access": "Real ACE 16 x64",
+        "Sql": "Real dedicated SQL Server",
+        "Board": "Substitute when exercised; no serial",
+        "Catalog": "Substitute source / real SQL master when exercised",
+        "Clock": "Accelerated substitute for cycle/lease time"
+      },
+      "EvidencePointer": "qualification/core-data/core-sync-fix-attempt-02/results.json#/Cases/23"
+    },
+    {
+      "Id": "SYNC-BACKLOG",
+      "Name": "Fair ACE scan beyond 4096 blocked streams, bounded gate and round wrap",
+      "Passed": true,
+      "Dependencies": {
+        "Access": "Real ACE 16 x64",
+        "Sql": "Real SQL for seed only; backlog remote receipt sink is a substitute",
+        "Board": "Substitute when exercised; no serial",
+        "Catalog": "Substitute source / real SQL master when exercised",
+        "Clock": "Accelerated substitute for cycle/lease time"
+      },
+      "EvidencePointer": "qualification/core-data/core-sync-fix-attempt-02/results.json#/Cases/24"
+    },
+    {
+      "Id": "CAT-CACHE",
+      "Name": "Separately versioned SQL catalog cache preserves local authority",
+      "Passed": true,
+      "Dependencies": {
+        "Access": "Real ACE 16 x64",
+        "Sql": "Real dedicated SQL Server",
+        "Board": "Substitute when exercised; no serial",
+        "Catalog": "Substitute source / real SQL master when exercised",
+        "Clock": "Accelerated substitute for cycle/lease time"
+      },
+      "EvidencePointer": "qualification/core-data/core-sync-fix-attempt-02/results.json#/Cases/25"
+    },
+    {
+      "Id": "SQL-PERMISSIONS",
+      "Name": "Dedicated runtime permissions and immutable projection defenses",
+      "Passed": true,
+      "Dependencies": {
+        "Access": "Real ACE 16 x64",
+        "Sql": "Real dedicated SQL Server",
+        "Board": "Substitute when exercised; no serial",
+        "Catalog": "Substitute source / real SQL master when exercised",
+        "Clock": "Accelerated substitute for cycle/lease time"
+      },
+      "EvidencePointer": "qualification/core-data/core-sync-fix-attempt-02/results.json#/Cases/26"
+    }
+  ],
+  "Limits": [
+    "No native WPF responsiveness proof",
+    "No real serial/emulator/liveAPI",
+    "Backlog receiver is a substitute; full original26 separately use real SQL",
+    "No general hard real-time/native-provider latency guarantee",
+    "Isolation NOT ESTABLISHED; audit UNKNOWN"
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "GeneratedUtc": "2026-11-24T23:34:52.950515+00:00",
+  "RunId": "core-data-final-20261124-02",
+  "Runs": [
+    {
+      "RunId": "core-data-final-20261124-01",
+      "Passed": true,
+      "CasesPassed": 26,
+      "CaseCount": 26,
+      "Path": "qualification/core-data/core-data-final-20261124-01/results.json",
+      "Canonical": false
+    },
+    {
+      "RunId": "core-data-final-20261124-02",
+      "Passed": true,
+      "CasesPassed": 26,
+      "CaseCount": 26,
+      "Path": "qualification/core-data/core-data-final-20261124-02/results.json",
+      "Canonical": true
+    },
+    {
+      "RunId": "wave-core-attempt-01",
+      "Passed": false,
+      "CasesPassed": 1,
+      "CaseCount": 2,
+      "Path": "qualification/core-data/wave-core-attempt-01/results.json",
+      "Canonical": false
+    },
+    {
+      "RunId": "wave-core-attempt-02",
+      "Passed": false,
+      "CasesPassed": 1,
+      "CaseCount": 2,
+      "Path": "qualification/core-data/wave-core-attempt-02/results.json",
+      "Canonical": false
+    },
+    {
+      "RunId": "wave-core-attempt-03",
+      "Passed": true,
+      "CasesPassed": 2,
+      "CaseCount": 2,
+      "Path": "qualification/core-data/wave-core-attempt-03/results.json",
+      "Canonical": false
+    },
+    {
+      "RunId": "wave-core-campaign-01",
+      "Passed": false,
+      "CasesPassed": 23,
+      "CaseCount": 24,
+      "Path": "qualification/core-data/wave-core-campaign-01/results.json",
+      "Canonical": false
+    },
+    {
+      "RunId": "wave-core-campaign-02",
+      "Passed": true,
+      "CasesPassed": 25,
+      "CaseCount": 25,
+      "Path": "qualification/core-data/wave-core-campaign-02/results.json",
+      "Canonical": false
+    }
+  ],
+  "Notes": [
+    "wave-core-attempt-01/-02 exposed actual ACE implicit Int64 binding; fixed with explicit integral Decimal parameters.",
+    "wave-core-campaign-01 staff setup ordering failed after deliberate role downgrade; fixture corrected, authorization unchanged.",
+    "core-data-final-20261124-01 passed but is superseded: 120000 work factor and file-path-only writer lease. Exact output retained.",
+    "The first final-01 runtime metadata observation missed CLR enumeration; observation-02 passed after refreshing process modules. Canonical final-02 observation-01 passed.",
+    "Compilation/debug build logs build-01 through build-09 remain retained; failed runs are not relabeled as passes."
+  ]
+}

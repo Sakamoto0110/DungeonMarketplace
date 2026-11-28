@@ -1,0 +1,23 @@
+{
+  "Utc": "2026-11-28T13:02:58.9038131+00:00",
+  "Passed": true,
+  "PreparationExitCode": 0,
+  "ObserverExitCode": 0,
+  "RemainingProductProcesses": [],
+  "ExclusiveFiles": [
+    {
+      "File": "marketplace.accdb",
+      "ExclusiveRead": true
+    },
+    {
+      "File": "marketplace.accdb.writer.lock",
+      "ExclusiveRead": true
+    }
+  ],
+  "AccessLockFileCount": 0,
+  "Connections": "Tool/observer processes exited normally; source uses scoped disposal and Pooling=false; no provider task retained",
+  "AppStarted": false,
+  "RecoveryOrSyncStarted": false,
+  "ActivationPhaseClosed": true,
+  "State": "WAITING explicit root SMOKE GO; no normal17 startup until then"
+}

@@ -1,0 +1,36 @@
+[
+  {
+    "Name": "blocked-4096",
+    "TotalEvents": 8193,
+    "ConflictParents": 4096,
+    "PendingChildren": 4096,
+    "EveryChildHasEarlierConflictingParent": true,
+    "AllPendingHaveNoLeaseOrBackoff": true,
+    "IndependentSequence": 8193,
+    "IndependentState": 0,
+    "PendingWindowCount": 4096,
+    "IndependentInCurrentPendingWindow": false,
+    "FirstChildSequence": 2,
+    "LastChildSequence": 8192,
+    "PendingQuery": "SELECT TOP 4096 * FROM OutboxRow WHERE State=0 OR State=1 ORDER BY EventSeq",
+    "BlockerPredicate": "same StreamId; earlier StreamVersion; different TransactionId; State\u003C\u003E2",
+    "Note": "Snapshot after reproduction; control independent is already acknowledged, while blocked independent remains pending"
+  },
+  {
+    "Name": "control-4095",
+    "TotalEvents": 8191,
+    "ConflictParents": 4095,
+    "PendingChildren": 4095,
+    "EveryChildHasEarlierConflictingParent": true,
+    "AllPendingHaveNoLeaseOrBackoff": true,
+    "IndependentSequence": 8191,
+    "IndependentState": 2,
+    "PendingWindowCount": 4095,
+    "IndependentInCurrentPendingWindow": false,
+    "FirstChildSequence": 2,
+    "LastChildSequence": 8190,
+    "PendingQuery": "SELECT TOP 4096 * FROM OutboxRow WHERE State=0 OR State=1 ORDER BY EventSeq",
+    "BlockerPredicate": "same StreamId; earlier StreamVersion; different TransactionId; State\u003C\u003E2",
+    "Note": "Snapshot after reproduction; control independent is already acknowledged, while blocked independent remains pending"
+  }
+]

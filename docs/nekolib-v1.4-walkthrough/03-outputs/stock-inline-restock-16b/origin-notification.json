@@ -1,0 +1,16 @@
+{
+  "Utc": "2026-11-28T10:09:09.837Z",
+  "HostId": "local",
+  "ThreadId": "01a20f2b-4f8e-73c0-99e8-c6c6c42916ba",
+  "AuthorizedHumanRequestPreviouslyVerified": true,
+  "PrimaryReport": {
+    "Success": true,
+    "ThreadId": "01a20f2b-4f8e-73c0-99e8-c6c6c42916ba"
+  },
+  "LauncherLinkClarification": {
+    "Success": true,
+    "ThreadId": "01a20f2b-4f8e-73c0-99e8-c6c6c42916ba"
+  },
+  "Scope": "Validated delivery16b result, retained-data launcher and native comparisons; second message preserves the literal space in the launcher file link.",
+  "ProductOrRuntimeAction": false
+}

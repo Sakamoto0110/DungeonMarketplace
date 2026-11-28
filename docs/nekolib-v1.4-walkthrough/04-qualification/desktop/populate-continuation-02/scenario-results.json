@@ -1,0 +1,18 @@
+{
+  "Scenario": "complete-populate",
+  "Passed": true,
+  "Utc": "2026-11-25T11:20:00.429141+00:00",
+  "ElapsedMs": 1705,
+  "Pid": 8776,
+  "TerminalId": "DMP-FRESH-71aba2f594d34a9f",
+  "DatabaseName": "DungeonMarketplace_FreshDemo_71aba2f594d34a9f",
+  "Cases": [
+    {
+      "Id": "WPF-SCREENS",
+      "Passed": true,
+      "PreservedPartialFixture": true,
+      "SpringStock": 6,
+      "LockerStock": 1
+    }
+  ]
+}

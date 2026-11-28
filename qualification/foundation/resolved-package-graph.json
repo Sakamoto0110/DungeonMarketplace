@@ -1,0 +1,1055 @@
+[
+  {
+    "Project": "src\\DungeonMarketplace.Desktop\\packages.lock.json",
+    "Target": "net9.0-windows7.0",
+    "Package": "Microsoft.Data.SqlClient",
+    "Type": "Direct",
+    "Requested": "[7.1.2, 7.1.2]",
+    "Resolved": "7.1.2",
+    "ContentHash": "guqzpThPuZhyrNAKLyNRB0NtuR87gw5iZbF5QniyKZXtESAP3kcPEN9bwJ0ZVYXjfXbSCIv15S0kRh9YTrz0sQ=="
+  },
+  {
+    "Project": "src\\DungeonMarketplace.Desktop\\packages.lock.json",
+    "Target": "net9.0-windows7.0",
+    "Package": "NekoLib.Core",
+    "Type": "Direct",
+    "Requested": "[1.4.0, 1.4.0]",
+    "Resolved": "1.4.0",
+    "ContentHash": "LClfSiYbTIqShTHfeby7AucLmMMPdrHSzH1lWh7tDcbiQ05K66vuYU91eCr8JKXpOoU7VLHhEEYC9+ad/jQBvw=="
+  },
+  {
+    "Project": "src\\DungeonMarketplace.Desktop\\packages.lock.json",
+    "Target": "net9.0-windows7.0",
+    "Package": "NekoLib.Data",
+    "Type": "Direct",
+    "Requested": "[1.4.0, 1.4.0]",
+    "Resolved": "1.4.0",
+    "ContentHash": "ll2w+otN94FxfvSimhspxCriJGaZ50NXV/3Zb0ocfi8WfWhqp7FkY9WO/gXgo8UWczpscmEMeF9m4DVugZr+fw=="
+  },
+  {
+    "Project": "src\\DungeonMarketplace.Desktop\\packages.lock.json",
+    "Target": "net9.0-windows7.0",
+    "Package": "NekoLib.Devices",
+    "Type": "Direct",
+    "Requested": "[1.4.0, 1.4.0]",
+    "Resolved": "1.4.0",
+    "ContentHash": "Xx6dUlEZyPhVaNzCQCZw/U2zZNvpZeJpk9muHKZOQs/CojyL8speQFQR6gXFOgRoQSAcTMeFtj95zBqpnEKnVg=="
+  },
+  {
+    "Project": "src\\DungeonMarketplace.Desktop\\packages.lock.json",
+    "Target": "net9.0-windows7.0",
+    "Package": "NekoLib.Diagnostics",
+    "Type": "Direct",
+    "Requested": "[1.4.0, 1.4.0]",
+    "Resolved": "1.4.0",
+    "ContentHash": "n/WD2TLnvSImKey7p9tMk5+OXpalP6j/Hr9slkesaSCBkiEVMwF/jmKyUMlNnKzLV42sbcCH0pOWaD0v1xTBkA=="
+  },
+  {
+    "Project": "src\\DungeonMarketplace.Desktop\\packages.lock.json",
+    "Target": "net9.0-windows7.0",
+    "Package": "NekoLib.Diagnostics.Windows",
+    "Type": "Direct",
+    "Requested": "[1.4.0, 1.4.0]",
+    "Resolved": "1.4.0",
+    "ContentHash": "AN0k+g7tROx2YkbmLGiRNBwaSjLC39DubI+lKUF6A5pLRJmBmIYeJFGK6xG/tX5O/dxF3b+rOvIUy31IReJdjw=="
+  },
+  {
+    "Project": "src\\DungeonMarketplace.Desktop\\packages.lock.json",
+    "Target": "net9.0-windows7.0",
+    "Package": "NekoLib.Http",
+    "Type": "Direct",
+    "Requested": "[1.4.0, 1.4.0]",
+    "Resolved": "1.4.0",
+    "ContentHash": "fBdwu9sp68fL54mdzi33gfUUZtp/+txZf/ECTcBf4M6oMjTf1btcdf3bPVsCkDLrTUTEBbZUr3Du8WMYW9k3Aw=="
+  },
+  {
+    "Project": "src\\DungeonMarketplace.Desktop\\packages.lock.json",
+    "Target": "net9.0-windows7.0",
+    "Package": "NekoLib.Inspection",
+    "Type": "Direct",
+    "Requested": "[1.4.0, 1.4.0]",
+    "Resolved": "1.4.0",
+    "ContentHash": "utWvVHj+mxBkz3HW41bOjjLuIKPQ9h6xDQWgq6FrRmBb3ByuRRB2MHcw2Covxygyox28r/MpfdLkriMnFggQpQ=="
+  },
+  {
+    "Project": "src\\DungeonMarketplace.Desktop\\packages.lock.json",
+    "Target": "net9.0-windows7.0",
+    "Package": "NekoLib.Logging",
+    "Type": "Direct",
+    "Requested": "[1.4.0, 1.4.0]",
+    "Resolved": "1.4.0",
+    "ContentHash": "I+bWjMG8xJq8gVWNGKRG7ql4dRxLCC32RvXoFf9QpEUpDUWwOAoR29U7R614HOay8ojH+PhSXRcJskbLq6ysvw=="
+  },
+  {
+    "Project": "src\\DungeonMarketplace.Desktop\\packages.lock.json",
+    "Target": "net9.0-windows7.0",
+    "Package": "NekoLib.Mvvm",
+    "Type": "Direct",
+    "Requested": "[1.4.0, 1.4.0]",
+    "Resolved": "1.4.0",
+    "ContentHash": "yk/kAQQwJWytCLjRMEMjTT86QxkxiLHW32wThfBzxIp3e5DbianXO0SnzYZnjWt2A2apsHWMHzDLy2MzBJeF/g=="
+  },
+  {
+    "Project": "src\\DungeonMarketplace.Desktop\\packages.lock.json",
+    "Target": "net9.0-windows7.0",
+    "Package": "NekoLib.Navigation",
+    "Type": "Direct",
+    "Requested": "[1.4.0, 1.4.0]",
+    "Resolved": "1.4.0",
+    "ContentHash": "IJuZIx4UzLL608SjJrEoZBBNrCrY0D4DGZATuwnNDIceguB1qtWJx/yTZVDvNuOgCZctbt4GAP20rzHFWTOYkA=="
+  },
+  {
+    "Project": "src\\DungeonMarketplace.Desktop\\packages.lock.json",
+    "Target": "net9.0-windows7.0",
+    "Package": "NekoLib.Navigation.Wpf",
+    "Type": "Direct",
+    "Requested": "[1.4.0, 1.4.0]",
+    "Resolved": "1.4.0",
+    "ContentHash": "wfY6a9VHf/ysvAqL8Pdh4AujSS4DJ8lyWCntIXz3X3bBvQdQUpiomKjuuHwia/Vg6WplyVsk3tNE+3XvWu89Ag=="
+  },
+  {
+    "Project": "src\\DungeonMarketplace.Desktop\\packages.lock.json",
+    "Target": "net9.0-windows7.0",
+    "Package": "NekoLib.Pipes",
+    "Type": "Direct",
+    "Requested": "[1.4.0, 1.4.0]",
+    "Resolved": "1.4.0",
+    "ContentHash": "/C6eXcSmB4vrfkQqQPAGaHvNrqC2Jng6LHrIC0XVy9m2KUCZ4bdQ9RuLeuEEiMceoLmj9nDUbMP9qxPvDmuDlg=="
+  },
+  {
+    "Project": "src\\DungeonMarketplace.Desktop\\packages.lock.json",
+    "Target": "net9.0-windows7.0",
+    "Package": "NekoLib.Telemetry",
+    "Type": "Direct",
+    "Requested": "[1.4.0, 1.4.0]",
+    "Resolved": "1.4.0",
+    "ContentHash": "cGQWn6rpsiy+TqYqnpLRuPbOzTCs3HIJlqaRGCpFzX8Gd0kONEXdeLKyWu2phOq+8Ch/x40fzzJfdhup9H7Ngw=="
+  },
+  {
+    "Project": "src\\DungeonMarketplace.Desktop\\packages.lock.json",
+    "Target": "net9.0-windows7.0",
+    "Package": "NekoLib.Watchdog",
+    "Type": "Direct",
+    "Requested": "[1.4.0, 1.4.0]",
+    "Resolved": "1.4.0",
+    "ContentHash": "prBBNCElcn+ZqHkiiSg17hKVSEQT87Dt0QZ67mHhvepjUtrC70VLDQmWWkWHdC2YwDFDNm6GlEyeedMyX7i2qA=="
+  },
+  {
+    "Project": "src\\DungeonMarketplace.Desktop\\packages.lock.json",
+    "Target": "net9.0-windows7.0",
+    "Package": "NekoLib.Watchdog.Host",
+    "Type": "Direct",
+    "Requested": "[1.4.0, 1.4.0]",
+    "Resolved": "1.4.0",
+    "ContentHash": "SnXDdszLzQ14MzEifr5mQ+w9V3WF7muipYs/xcPR5n+ZCyec3t0FhFL4znvF+lUdwW/fDrcy8NkDOExZWbpjdQ=="
+  },
+  {
+    "Project": "src\\DungeonMarketplace.Desktop\\packages.lock.json",
+    "Target": "net9.0-windows7.0",
+    "Package": "System.Data.OleDb",
+    "Type": "Direct",
+    "Requested": "[9.0.23, 9.0.23]",
+    "Resolved": "9.0.23",
+    "ContentHash": "lMyG6KgwRLv5LRGD5MF+vM1GhSHj5U5AxpWfKMb1ipOuucdWlaOkZZhkPR/r0PSc1yIPrdxrkv2xRRvD1dRCOA=="
+  },
+  {
+    "Project": "src\\DungeonMarketplace.Desktop\\packages.lock.json",
+    "Target": "net9.0-windows7.0",
+    "Package": "Microsoft.Bcl.Cryptography",
+    "Type": "Transitive",
+    "Requested": null,
+    "Resolved": "9.0.21",
+    "ContentHash": "IhLL+yg+vSw/m8IJIPP0oWZ6Nzwvun7Dm9UNnJ13cDH+0hK2C5Ut7kr0hXLPOusAz6YugPcQbsSXImTNgil2ew=="
+  },
+  {
+    "Project": "src\\DungeonMarketplace.Desktop\\packages.lock.json",
+    "Target": "net9.0-windows7.0",
+    "Package": "Microsoft.Data.SqlClient.Extensions.Abstractions",
+    "Type": "Transitive",
+    "Requested": null,
+    "Resolved": "7.1.2",
+    "ContentHash": "UaHg/zJIaJRF+Qu6ywK9s66CL3digE+X640sfjUsF8TCY5gGapNXgHgm+HJ5VWnKgQF1ksHygRRKc8aV6orlJQ=="
+  },
+  {
+    "Project": "src\\DungeonMarketplace.Desktop\\packages.lock.json",
+    "Target": "net9.0-windows7.0",
+    "Package": "Microsoft.Data.SqlClient.Internal.Logging",
+    "Type": "Transitive",
+    "Requested": null,
+    "Resolved": "7.1.2",
+    "ContentHash": "Ed+xxBVIUJPJNQGg6EnmIOsULBMl/xBXFouVGzc23/PpJx2EGuZtVu00pTOoaPXJB/J9pNnVOshpjKn63Xnvgw=="
+  },
+  {
+    "Project": "src\\DungeonMarketplace.Desktop\\packages.lock.json",
+    "Target": "net9.0-windows7.0",
+    "Package": "Microsoft.Data.SqlClient.SNI.runtime",
+    "Type": "Transitive",
+    "Requested": null,
+    "Resolved": "7.1.2",
+    "ContentHash": "t5AECn7LT/VuS56mCQ+ps9LQy9ZJ23nIGoOfBpXfC35E4/sM4D9fbE0KnCqqKHemtwuFhe/QuTnneGChs5ez4Q=="
+  },
+  {
+    "Project": "src\\DungeonMarketplace.Desktop\\packages.lock.json",
+    "Target": "net9.0-windows7.0",
+    "Package": "Microsoft.Extensions.Caching.Abstractions",
+    "Type": "Transitive",
+    "Requested": null,
+    "Resolved": "9.0.21",
+    "ContentHash": "F2kLO07nTYGeS3ygjOcu1yEWT6gHLsoUrd5XIvL9YQlZcbSLxjfVQS6iHx/cp65kaUTJFVIC6s3V32ZFk7i4YA=="
+  },
+  {
+    "Project": "src\\DungeonMarketplace.Desktop\\packages.lock.json",
+    "Target": "net9.0-windows7.0",
+    "Package": "Microsoft.Extensions.Caching.Memory",
+    "Type": "Transitive",
+    "Requested": null,
+    "Resolved": "9.0.21",
+    "ContentHash": "k5l5tMZe21AXHdqw/L92lol7HDzvDpgL5MSXtTdnch5c2fHtWqUsYqF3Y69xyMAnfQwPKWv625Rz6WlLPFZbpg=="
+  },
+  {
+    "Project": "src\\DungeonMarketplace.Desktop\\packages.lock.json",
+    "Target": "net9.0-windows7.0",
+    "Package": "Microsoft.Extensions.DependencyInjection.Abstractions",
+    "Type": "Transitive",
+    "Requested": null,
+    "Resolved": "9.0.21",
+    "ContentHash": "qHgkGpzmAqxBE1+uib0KMwHyukwyRdIC8JHHnzGCP7IKfySgEQn/KeVnXybFYrYJkOG5uzzEjchRB6dT4lmWTw=="
+  },
+  {
+    "Project": "src\\DungeonMarketplace.Desktop\\packages.lock.json",
+    "Target": "net9.0-windows7.0",
+    "Package": "Microsoft.Extensions.Logging.Abstractions",
+    "Type": "Transitive",
+    "Requested": null,
+    "Resolved": "9.0.21",
+    "ContentHash": "y1yIJYal4AgJ5P+tWnWHwB4zEODSzG2eSN/PamXxs7Qw16Z/kRK87UH9LIfKOahlnet5GSYYqHgctq4m03nWOQ=="
+  },
+  {
+    "Project": "src\\DungeonMarketplace.Desktop\\packages.lock.json",
+    "Target": "net9.0-windows7.0",
+    "Package": "Microsoft.Extensions.Options",
+    "Type": "Transitive",
+    "Requested": null,
+    "Resolved": "9.0.21",
+    "ContentHash": "oWSBxUMtAFKDRZXhItBEFpXCE1TpDi410JT/vvPJmgh1HNNgQmbtSx/Ly3HmoleNIYH9k5nPhykms6d9jMvd6w=="
+  },
+  {
+    "Project": "src\\DungeonMarketplace.Desktop\\packages.lock.json",
+    "Target": "net9.0-windows7.0",
+    "Package": "Microsoft.Extensions.Primitives",
+    "Type": "Transitive",
+    "Requested": null,
+    "Resolved": "9.0.21",
+    "ContentHash": "WBOg9sKnfnfFfjo+w5Osk73BMFabRHxpbDefxgK16KGLbrLljUCaRPsHfOHpTpM7bcIbkRJKBtWypHQOewy1tw=="
+  },
+  {
+    "Project": "src\\DungeonMarketplace.Desktop\\packages.lock.json",
+    "Target": "net9.0-windows7.0",
+    "Package": "Microsoft.IdentityModel.Abstractions",
+    "Type": "Transitive",
+    "Requested": null,
+    "Resolved": "8.16.0",
+    "ContentHash": "gSxKLWRZzBpIsEoeUPkxfywNCCvRvl7hkq146XHPk5vOQc9izSf1I+uL1vh4y2U19QPxd9Z8K/8AdWyxYz2lSg=="
+  },
+  {
+    "Project": "src\\DungeonMarketplace.Desktop\\packages.lock.json",
+    "Target": "net9.0-windows7.0",
+    "Package": "Microsoft.IdentityModel.JsonWebTokens",
+    "Type": "Transitive",
+    "Requested": null,
+    "Resolved": "8.16.0",
+    "ContentHash": "prBU72cIP4V8E9fhN+o/YdskTsLeIcnKPbhZf0X6mD7fdxoZqnS/NdEkSr+9Zp+2q7OZBOMfNBKGbTbhXODO4w=="
+  },
+  {
+    "Project": "src\\DungeonMarketplace.Desktop\\packages.lock.json",
+    "Target": "net9.0-windows7.0",
+    "Package": "Microsoft.IdentityModel.Logging",
+    "Type": "Transitive",
+    "Requested": null,
+    "Resolved": "8.16.0",
+    "ContentHash": "MTzXmETkNQPACR7/XCXM1OGM6oU9RkyibqeJRtO9Ndew2LnGjMf9Atqj2VSf4XC27X0FQycUAlzxxEgQMWn2xQ=="
+  },
+  {
+    "Project": "src\\DungeonMarketplace.Desktop\\packages.lock.json",
+    "Target": "net9.0-windows7.0",
+    "Package": "Microsoft.IdentityModel.Protocols",
+    "Type": "Transitive",
+    "Requested": null,
+    "Resolved": "8.16.0",
+    "ContentHash": "UFrU7d46UTsPQTa2HIEIpB9H1uJe1BW9FLw5uhEJ2ZuKdur8bcUA/bO5caq5dlBt5gNJeRIB3QQXYNs5fCQCZA=="
+  },
+  {
+    "Project": "src\\DungeonMarketplace.Desktop\\packages.lock.json",
+    "Target": "net9.0-windows7.0",
+    "Package": "Microsoft.IdentityModel.Protocols.OpenIdConnect",
+    "Type": "Transitive",
+    "Requested": null,
+    "Resolved": "8.16.0",
+    "ContentHash": "h4yVXyJsEBBX5lg2G5ftMsi5JzcNEGAzrNphA6DQ6eOd8P0s+cDCOyPwVTYLePZvJL5unbPvYIvzrbTXzFjXnQ=="
+  },
+  {
+    "Project": "src\\DungeonMarketplace.Desktop\\packages.lock.json",
+    "Target": "net9.0-windows7.0",
+    "Package": "Microsoft.IdentityModel.Tokens",
+    "Type": "Transitive",
+    "Requested": null,
+    "Resolved": "8.16.0",
+    "ContentHash": "rtViGJcGsN7WcfUNErwNeQgjuU5cJNl6FDQsfi9TncwO+Epzn0FTfBsg3YuFW1Q0Ch/KPxaVdjLw3/+5Z5ceFQ=="
+  },
+  {
+    "Project": "src\\DungeonMarketplace.Desktop\\packages.lock.json",
+    "Target": "net9.0-windows7.0",
+    "Package": "Microsoft.SqlServer.Server",
+    "Type": "Transitive",
+    "Requested": null,
+    "Resolved": "1.0.0",
+    "ContentHash": "N4KeF3cpcm1PUHym1RmakkzfkEv3GRMyofVv40uXsQhCQeglr2OHNcUk2WOG51AKpGO8ynGpo9M/kFXSzghwug=="
+  },
+  {
+    "Project": "src\\DungeonMarketplace.Desktop\\packages.lock.json",
+    "Target": "net9.0-windows7.0",
+    "Package": "Newtonsoft.Json",
+    "Type": "Transitive",
+    "Requested": null,
+    "Resolved": "13.0.3",
+    "ContentHash": "HrC5BXdl00IP9zeV+0Z848QWPAoCr9P3bDEZguI+gkLcBKAOxix/tLEAAHC+UvDNPv4a2d18lOReHMOagPa+zQ=="
+  },
+  {
+    "Project": "src\\DungeonMarketplace.Desktop\\packages.lock.json",
+    "Target": "net9.0-windows7.0",
+    "Package": "runtime.android-arm.runtime.native.System.IO.Ports",
+    "Type": "Transitive",
+    "Requested": null,
+    "Resolved": "9.0.0",
+    "ContentHash": "zF8HT4aoFZkWF4OxhFLxUNEfoIjyILg0aQhgIR3m+dbLE4yadMd7kdctMvPhYYaVpnilmBCIjiQsrxH4UC/JxQ=="
+  },
+  {
+    "Project": "src\\DungeonMarketplace.Desktop\\packages.lock.json",
+    "Target": "net9.0-windows7.0",
+    "Package": "runtime.android-arm64.runtime.native.System.IO.Ports",
+    "Type": "Transitive",
+    "Requested": null,
+    "Resolved": "9.0.0",
+    "ContentHash": "JVRoxUTXhyFfDak3GLbZh9oPjz+eVJwiZQWOU/TQ1Nj7us11GMc97IBsRzjGDtGJvFOWhGhEkka8SYmVcwpA2A=="
+  },
+  {
+    "Project": "src\\DungeonMarketplace.Desktop\\packages.lock.json",
+    "Target": "net9.0-windows7.0",
+    "Package": "runtime.android-x64.runtime.native.System.IO.Ports",
+    "Type": "Transitive",
+    "Requested": null,
+    "Resolved": "9.0.0",
+    "ContentHash": "QMWQv8nptbkzEDPUOmVwo3l/ve1pgApqv/eGY/eIJoNCGxUP6MYUu/GHdznRaBlSkuRyhFN8osVyqZMFKlBA7g=="
+  },
+  {
+    "Project": "src\\DungeonMarketplace.Desktop\\packages.lock.json",
+    "Target": "net9.0-windows7.0",
+    "Package": "runtime.android-x86.runtime.native.System.IO.Ports",
+    "Type": "Transitive",
+    "Requested": null,
+    "Resolved": "9.0.0",
+    "ContentHash": "NRuTmUukSfpbv1wdJJXvWE/v1+aRHw5OxEODGeyKuFGy09uZIfFsdU1SPXB1cGPHsUaZRhZfOVel30zEgRQiUw=="
+  },
+  {
+    "Project": "src\\DungeonMarketplace.Desktop\\packages.lock.json",
+    "Target": "net9.0-windows7.0",
+    "Package": "runtime.linux-arm.runtime.native.System.IO.Ports",
+    "Type": "Transitive",
+    "Requested": null,
+    "Resolved": "9.0.0",
+    "ContentHash": "l5/3/3LfkemzovK66DrxsbGXRXIgmHaqYaYdhFR09lawWbPHhq4HJ0u2FzO+/neidm8bJtJAV6+iixMDuYIBgg=="
+  },
+  {
+    "Project": "src\\DungeonMarketplace.Desktop\\packages.lock.json",
+    "Target": "net9.0-windows7.0",
+    "Package": "runtime.linux-arm64.runtime.native.System.IO.Ports",
+    "Type": "Transitive",
+    "Requested": null,
+    "Resolved": "9.0.0",
+    "ContentHash": "q69FDpp5XSq3lJUMyMpUXBXTh6ekNM1NCnM5aYYiIx4AY1cH/rgLSwR4n2wQJqC6yuL0Z/epSf3KoYLYT8++Yg=="
+  },
+  {
+    "Project": "src\\DungeonMarketplace.Desktop\\packages.lock.json",
+    "Target": "net9.0-windows7.0",
+    "Package": "runtime.linux-bionic-arm64.runtime.native.System.IO.Ports",
+    "Type": "Transitive",
+    "Requested": null,
+    "Resolved": "9.0.0",
+    "ContentHash": "kAOBq4UnR0B2UirRxLsPx4BIzt61Ydw40FFCe9NcFSncV6q+ikuhgN6eOrcaOcSu5QUiXacQRgFUX1Pux6ckYg=="
+  },
+  {
+    "Project": "src\\DungeonMarketplace.Desktop\\packages.lock.json",
+    "Target": "net9.0-windows7.0",
+    "Package": "runtime.linux-bionic-x64.runtime.native.System.IO.Ports",
+    "Type": "Transitive",
+    "Requested": null,
+    "Resolved": "9.0.0",
+    "ContentHash": "yCpRhte4+7C6ULKGA4qLaXGjQJwoygqyzgUN9u2tkfyGkwBUS66SRr6nNx522+4ATI8ZFkgIIZIkTczY77rcZw=="
+  },
+  {
+    "Project": "src\\DungeonMarketplace.Desktop\\packages.lock.json",
+    "Target": "net9.0-windows7.0",
+    "Package": "runtime.linux-musl-arm.runtime.native.System.IO.Ports",
+    "Type": "Transitive",
+    "Requested": null,
+    "Resolved": "9.0.0",
+    "ContentHash": "isaMOGqA4iIklwMt6wYTuPqj83D8DDUA2wainLqPjXaQ1Ri+5K8A+4J0BonjA/HMWtywBKnt2WGUXZ3DQN18ZA=="
+  },
+  {
+    "Project": "src\\DungeonMarketplace.Desktop\\packages.lock.json",
+    "Target": "net9.0-windows7.0",
+    "Package": "runtime.linux-musl-arm64.runtime.native.System.IO.Ports",
+    "Type": "Transitive",
+    "Requested": null,
+    "Resolved": "9.0.0",
+    "ContentHash": "yWsWQTf7r1aigde6EeoHzHhldoBw6fJ8AHR2ow4kobNuaS9Z/9rvLUFsGkAAY8GMUZadF5S1OGUsIzUd17RZBg=="
+  },
+  {
+    "Project": "src\\DungeonMarketplace.Desktop\\packages.lock.json",
+    "Target": "net9.0-windows7.0",
+    "Package": "runtime.linux-musl-x64.runtime.native.System.IO.Ports",
+    "Type": "Transitive",
+    "Requested": null,
+    "Resolved": "9.0.0",
+    "ContentHash": "NxST2ZRBRGBjHWUnQwOYoyqFWHH4UcjAeTyjviSTOdwjSqq1JuGdp4sLzPzGDLiu4R7Per3QQ1GxYoLgAlIbOA=="
+  },
+  {
+    "Project": "src\\DungeonMarketplace.Desktop\\packages.lock.json",
+    "Target": "net9.0-windows7.0",
+    "Package": "runtime.linux-x64.runtime.native.System.IO.Ports",
+    "Type": "Transitive",
+    "Requested": null,
+    "Resolved": "9.0.0",
+    "ContentHash": "4bmb9oP1DIu2ArJ2MH2sNGbO5V3VrZ0+8lotr3cQ2G5hh66+0yHiYkwvlwP7gkSOsZPhANeX3cicqHYaDsroQA=="
+  },
+  {
+    "Project": "src\\DungeonMarketplace.Desktop\\packages.lock.json",
+    "Target": "net9.0-windows7.0",
+    "Package": "runtime.maccatalyst-arm64.runtime.native.System.IO.Ports",
+    "Type": "Transitive",
+    "Requested": null,
+    "Resolved": "9.0.0",
+    "ContentHash": "k+VeOPbIx9A1/bmiw5pGBsuALGTA4UoC6SsGhcIMLyS6TMFgsjsOH1bAgim+/W1RdtR7dpPCWHNYhkrM8hXByA=="
+  },
+  {
+    "Project": "src\\DungeonMarketplace.Desktop\\packages.lock.json",
+    "Target": "net9.0-windows7.0",
+    "Package": "runtime.maccatalyst-x64.runtime.native.System.IO.Ports",
+    "Type": "Transitive",
+    "Requested": null,
+    "Resolved": "9.0.0",
+    "ContentHash": "k1WC+Y7ht+7Omq5iW1v2Yz5CpaGGlLvlNsGS8cDAG0IN3sXUrPyUkC/40/zTL8g8/c3UFjrW0igXcwKNYa+ZuA=="
+  },
+  {
+    "Project": "src\\DungeonMarketplace.Desktop\\packages.lock.json",
+    "Target": "net9.0-windows7.0",
+    "Package": "runtime.native.System.IO.Ports",
+    "Type": "Transitive",
+    "Requested": null,
+    "Resolved": "9.0.0",
+    "ContentHash": "iWyR+xohLUht80x5MREqF7zYD0KqyVpoS9uTg9raG0ddx5pvJkCPC4eS2JdkRYY6AqPjfMiiOEZ02ZWHEBgOvg=="
+  },
+  {
+    "Project": "src\\DungeonMarketplace.Desktop\\packages.lock.json",
+    "Target": "net9.0-windows7.0",
+    "Package": "runtime.osx-arm64.runtime.native.System.IO.Ports",
+    "Type": "Transitive",
+    "Requested": null,
+    "Resolved": "9.0.0",
+    "ContentHash": "ebr6uFzuICKkw9YePnCo7CdZFKYYhJZOJDJhACAKyzbT5WFvJWMyeACJIWS0uqndGMgWSc+D+UDdBu6CEpUOSg=="
+  },
+  {
+    "Project": "src\\DungeonMarketplace.Desktop\\packages.lock.json",
+    "Target": "net9.0-windows7.0",
+    "Package": "runtime.osx-x64.runtime.native.System.IO.Ports",
+    "Type": "Transitive",
+    "Requested": null,
+    "Resolved": "9.0.0",
+    "ContentHash": "66DA4FKnfIdrkyd8Kqym06s+F/U5/7TZdkV1DllGivUNUGkC8TG5W/3D4rhLoGQRjg0uurkPWqrQXWfPEghRpQ=="
+  },
+  {
+    "Project": "src\\DungeonMarketplace.Desktop\\packages.lock.json",
+    "Target": "net9.0-windows7.0",
+    "Package": "System.Configuration.ConfigurationManager",
+    "Type": "Transitive",
+    "Requested": null,
+    "Resolved": "9.0.23",
+    "ContentHash": "8qNsdf+otMmHdOIyWWCvPqvJkJJi4lgQqh4R4uOCbrzfxcFudGSn9TYjl0Ej9IQiPsHBFMF4RQhI2fotOOzu5w=="
+  },
+  {
+    "Project": "src\\DungeonMarketplace.Desktop\\packages.lock.json",
+    "Target": "net9.0-windows7.0",
+    "Package": "System.Diagnostics.EventLog",
+    "Type": "Transitive",
+    "Requested": null,
+    "Resolved": "9.0.23",
+    "ContentHash": "CsduDjF/l+TcybLoshLCe62wQxaCElmaYE4Ze8s0UYjwNsVJ+IN0hqXp0nwUk1XIgM40RG2M9enmeWQkaJ8mwg=="
+  },
+  {
+    "Project": "src\\DungeonMarketplace.Desktop\\packages.lock.json",
+    "Target": "net9.0-windows7.0",
+    "Package": "System.Diagnostics.PerformanceCounter",
+    "Type": "Transitive",
+    "Requested": null,
+    "Resolved": "9.0.23",
+    "ContentHash": "lzXLqTQrJDM9icDlx91lokLDn0cn/A1t6QVnXP27vukx/H5Vv5GJSvPSdG5TRCztr0p5Oaj7jZPrqDseryad2w=="
+  },
+  {
+    "Project": "src\\DungeonMarketplace.Desktop\\packages.lock.json",
+    "Target": "net9.0-windows7.0",
+    "Package": "System.IdentityModel.Tokens.Jwt",
+    "Type": "Transitive",
+    "Requested": null,
+    "Resolved": "8.16.0",
+    "ContentHash": "rrs2u7DRMXQG2yh0oVyF/vLwosfRv20Ld2iEpYcKwQWXHjfV+gFXNQsQ9p008kR9Ou4pxBs68Q6/9zC8Gi1wjg=="
+  },
+  {
+    "Project": "src\\DungeonMarketplace.Desktop\\packages.lock.json",
+    "Target": "net9.0-windows7.0",
+    "Package": "System.IO.Ports",
+    "Type": "Transitive",
+    "Requested": null,
+    "Resolved": "9.0.0",
+    "ContentHash": "NfEWew48r4MxHUnOQL7nw/5JBsz9dli8TJYpXjsAQu8tHH0QCq2ly4QMCc8wS9EAi1jvaFgq7ELdfwxvrKWALQ=="
+  },
+  {
+    "Project": "src\\DungeonMarketplace.Desktop\\packages.lock.json",
+    "Target": "net9.0-windows7.0",
+    "Package": "System.Security.Cryptography.Pkcs",
+    "Type": "Transitive",
+    "Requested": null,
+    "Resolved": "9.0.21",
+    "ContentHash": "KD+oHoYIxwNCajjVe58WVwq9cRpum+Pg3tRveDRtkcaw6w3oc7sNBoMRtb5P5OehI3bgv1ucMpgjf8lpj5J96A=="
+  },
+  {
+    "Project": "src\\DungeonMarketplace.Desktop\\packages.lock.json",
+    "Target": "net9.0-windows7.0",
+    "Package": "System.Security.Cryptography.ProtectedData",
+    "Type": "Transitive",
+    "Requested": null,
+    "Resolved": "9.0.23",
+    "ContentHash": "o1l+bt0BQcBTCPfWIYuv68XBM/x+6Cy1sjL6f2ifYS72kztnfOWf87l39I7VVolZGIJHJot7n6F5E4silaeVCQ=="
+  },
+  {
+    "Project": "src\\DungeonMarketplace.Desktop\\packages.lock.json",
+    "Target": "net9.0-windows7.0",
+    "Package": "System.Threading.RateLimiting",
+    "Type": "Transitive",
+    "Requested": null,
+    "Resolved": "9.0.21",
+    "ContentHash": "tvq1DkIPvMiZeuS0LX31wuqdQc34oB1xnT9teTAV7puRGbljJpu1kSUe+GK/QkNOmrtQo+h0hZms4hh5jerhbQ=="
+  },
+  {
+    "Project": "src\\DungeonMarketplace.Desktop\\packages.lock.json",
+    "Target": "net9.0-windows7.0",
+    "Package": "dungeonmarketplace.core",
+    "Type": "Project",
+    "Requested": null,
+    "Resolved": null,
+    "ContentHash": null
+  },
+  {
+    "Project": "src\\DungeonMarketplace.Desktop\\packages.lock.json",
+    "Target": "net9.0-windows7.0/win-x64",
+    "Package": "Microsoft.Data.SqlClient",
+    "Type": "Direct",
+    "Requested": "[7.1.2, 7.1.2]",
+    "Resolved": "7.1.2",
+    "ContentHash": "guqzpThPuZhyrNAKLyNRB0NtuR87gw5iZbF5QniyKZXtESAP3kcPEN9bwJ0ZVYXjfXbSCIv15S0kRh9YTrz0sQ=="
+  },
+  {
+    "Project": "src\\DungeonMarketplace.Desktop\\packages.lock.json",
+    "Target": "net9.0-windows7.0/win-x64",
+    "Package": "System.Data.OleDb",
+    "Type": "Direct",
+    "Requested": "[9.0.23, 9.0.23]",
+    "Resolved": "9.0.23",
+    "ContentHash": "lMyG6KgwRLv5LRGD5MF+vM1GhSHj5U5AxpWfKMb1ipOuucdWlaOkZZhkPR/r0PSc1yIPrdxrkv2xRRvD1dRCOA=="
+  },
+  {
+    "Project": "src\\DungeonMarketplace.Desktop\\packages.lock.json",
+    "Target": "net9.0-windows7.0/win-x64",
+    "Package": "Microsoft.Data.SqlClient.SNI.runtime",
+    "Type": "Transitive",
+    "Requested": null,
+    "Resolved": "7.1.2",
+    "ContentHash": "t5AECn7LT/VuS56mCQ+ps9LQy9ZJ23nIGoOfBpXfC35E4/sM4D9fbE0KnCqqKHemtwuFhe/QuTnneGChs5ez4Q=="
+  },
+  {
+    "Project": "src\\DungeonMarketplace.Desktop\\packages.lock.json",
+    "Target": "net9.0-windows7.0/win-x64",
+    "Package": "runtime.android-arm.runtime.native.System.IO.Ports",
+    "Type": "Transitive",
+    "Requested": null,
+    "Resolved": "9.0.0",
+    "ContentHash": "zF8HT4aoFZkWF4OxhFLxUNEfoIjyILg0aQhgIR3m+dbLE4yadMd7kdctMvPhYYaVpnilmBCIjiQsrxH4UC/JxQ=="
+  },
+  {
+    "Project": "src\\DungeonMarketplace.Desktop\\packages.lock.json",
+    "Target": "net9.0-windows7.0/win-x64",
+    "Package": "runtime.android-arm64.runtime.native.System.IO.Ports",
+    "Type": "Transitive",
+    "Requested": null,
+    "Resolved": "9.0.0",
+    "ContentHash": "JVRoxUTXhyFfDak3GLbZh9oPjz+eVJwiZQWOU/TQ1Nj7us11GMc97IBsRzjGDtGJvFOWhGhEkka8SYmVcwpA2A=="
+  },
+  {
+    "Project": "src\\DungeonMarketplace.Desktop\\packages.lock.json",
+    "Target": "net9.0-windows7.0/win-x64",
+    "Package": "runtime.android-x64.runtime.native.System.IO.Ports",
+    "Type": "Transitive",
+    "Requested": null,
+    "Resolved": "9.0.0",
+    "ContentHash": "QMWQv8nptbkzEDPUOmVwo3l/ve1pgApqv/eGY/eIJoNCGxUP6MYUu/GHdznRaBlSkuRyhFN8osVyqZMFKlBA7g=="
+  },
+  {
+    "Project": "src\\DungeonMarketplace.Desktop\\packages.lock.json",
+    "Target": "net9.0-windows7.0/win-x64",
+    "Package": "runtime.android-x86.runtime.native.System.IO.Ports",
+    "Type": "Transitive",
+    "Requested": null,
+    "Resolved": "9.0.0",
+    "ContentHash": "NRuTmUukSfpbv1wdJJXvWE/v1+aRHw5OxEODGeyKuFGy09uZIfFsdU1SPXB1cGPHsUaZRhZfOVel30zEgRQiUw=="
+  },
+  {
+    "Project": "src\\DungeonMarketplace.Desktop\\packages.lock.json",
+    "Target": "net9.0-windows7.0/win-x64",
+    "Package": "runtime.linux-arm.runtime.native.System.IO.Ports",
+    "Type": "Transitive",
+    "Requested": null,
+    "Resolved": "9.0.0",
+    "ContentHash": "l5/3/3LfkemzovK66DrxsbGXRXIgmHaqYaYdhFR09lawWbPHhq4HJ0u2FzO+/neidm8bJtJAV6+iixMDuYIBgg=="
+  },
+  {
+    "Project": "src\\DungeonMarketplace.Desktop\\packages.lock.json",
+    "Target": "net9.0-windows7.0/win-x64",
+    "Package": "runtime.linux-arm64.runtime.native.System.IO.Ports",
+    "Type": "Transitive",
+    "Requested": null,
+    "Resolved": "9.0.0",
+    "ContentHash": "q69FDpp5XSq3lJUMyMpUXBXTh6ekNM1NCnM5aYYiIx4AY1cH/rgLSwR4n2wQJqC6yuL0Z/epSf3KoYLYT8++Yg=="
+  },
+  {
+    "Project": "src\\DungeonMarketplace.Desktop\\packages.lock.json",
+    "Target": "net9.0-windows7.0/win-x64",
+    "Package": "runtime.linux-bionic-arm64.runtime.native.System.IO.Ports",
+    "Type": "Transitive",
+    "Requested": null,
+    "Resolved": "9.0.0",
+    "ContentHash": "kAOBq4UnR0B2UirRxLsPx4BIzt61Ydw40FFCe9NcFSncV6q+ikuhgN6eOrcaOcSu5QUiXacQRgFUX1Pux6ckYg=="
+  },
+  {
+    "Project": "src\\DungeonMarketplace.Desktop\\packages.lock.json",
+    "Target": "net9.0-windows7.0/win-x64",
+    "Package": "runtime.linux-bionic-x64.runtime.native.System.IO.Ports",
+    "Type": "Transitive",
+    "Requested": null,
+    "Resolved": "9.0.0",
+    "ContentHash": "yCpRhte4+7C6ULKGA4qLaXGjQJwoygqyzgUN9u2tkfyGkwBUS66SRr6nNx522+4ATI8ZFkgIIZIkTczY77rcZw=="
+  },
+  {
+    "Project": "src\\DungeonMarketplace.Desktop\\packages.lock.json",
+    "Target": "net9.0-windows7.0/win-x64",
+    "Package": "runtime.linux-musl-arm.runtime.native.System.IO.Ports",
+    "Type": "Transitive",
+    "Requested": null,
+    "Resolved": "9.0.0",
+    "ContentHash": "isaMOGqA4iIklwMt6wYTuPqj83D8DDUA2wainLqPjXaQ1Ri+5K8A+4J0BonjA/HMWtywBKnt2WGUXZ3DQN18ZA=="
+  },
+  {
+    "Project": "src\\DungeonMarketplace.Desktop\\packages.lock.json",
+    "Target": "net9.0-windows7.0/win-x64",
+    "Package": "runtime.linux-musl-arm64.runtime.native.System.IO.Ports",
+    "Type": "Transitive",
+    "Requested": null,
+    "Resolved": "9.0.0",
+    "ContentHash": "yWsWQTf7r1aigde6EeoHzHhldoBw6fJ8AHR2ow4kobNuaS9Z/9rvLUFsGkAAY8GMUZadF5S1OGUsIzUd17RZBg=="
+  },
+  {
+    "Project": "src\\DungeonMarketplace.Desktop\\packages.lock.json",
+    "Target": "net9.0-windows7.0/win-x64",
+    "Package": "runtime.linux-musl-x64.runtime.native.System.IO.Ports",
+    "Type": "Transitive",
+    "Requested": null,
+    "Resolved": "9.0.0",
+    "ContentHash": "NxST2ZRBRGBjHWUnQwOYoyqFWHH4UcjAeTyjviSTOdwjSqq1JuGdp4sLzPzGDLiu4R7Per3QQ1GxYoLgAlIbOA=="
+  },
+  {
+    "Project": "src\\DungeonMarketplace.Desktop\\packages.lock.json",
+    "Target": "net9.0-windows7.0/win-x64",
+    "Package": "runtime.linux-x64.runtime.native.System.IO.Ports",
+    "Type": "Transitive",
+    "Requested": null,
+    "Resolved": "9.0.0",
+    "ContentHash": "4bmb9oP1DIu2ArJ2MH2sNGbO5V3VrZ0+8lotr3cQ2G5hh66+0yHiYkwvlwP7gkSOsZPhANeX3cicqHYaDsroQA=="
+  },
+  {
+    "Project": "src\\DungeonMarketplace.Desktop\\packages.lock.json",
+    "Target": "net9.0-windows7.0/win-x64",
+    "Package": "runtime.maccatalyst-arm64.runtime.native.System.IO.Ports",
+    "Type": "Transitive",
+    "Requested": null,
+    "Resolved": "9.0.0",
+    "ContentHash": "k+VeOPbIx9A1/bmiw5pGBsuALGTA4UoC6SsGhcIMLyS6TMFgsjsOH1bAgim+/W1RdtR7dpPCWHNYhkrM8hXByA=="
+  },
+  {
+    "Project": "src\\DungeonMarketplace.Desktop\\packages.lock.json",
+    "Target": "net9.0-windows7.0/win-x64",
+    "Package": "runtime.maccatalyst-x64.runtime.native.System.IO.Ports",
+    "Type": "Transitive",
+    "Requested": null,
+    "Resolved": "9.0.0",
+    "ContentHash": "k1WC+Y7ht+7Omq5iW1v2Yz5CpaGGlLvlNsGS8cDAG0IN3sXUrPyUkC/40/zTL8g8/c3UFjrW0igXcwKNYa+ZuA=="
+  },
+  {
+    "Project": "src\\DungeonMarketplace.Desktop\\packages.lock.json",
+    "Target": "net9.0-windows7.0/win-x64",
+    "Package": "runtime.osx-arm64.runtime.native.System.IO.Ports",
+    "Type": "Transitive",
+    "Requested": null,
+    "Resolved": "9.0.0",
+    "ContentHash": "ebr6uFzuICKkw9YePnCo7CdZFKYYhJZOJDJhACAKyzbT5WFvJWMyeACJIWS0uqndGMgWSc+D+UDdBu6CEpUOSg=="
+  },
+  {
+    "Project": "src\\DungeonMarketplace.Desktop\\packages.lock.json",
+    "Target": "net9.0-windows7.0/win-x64",
+    "Package": "runtime.osx-x64.runtime.native.System.IO.Ports",
+    "Type": "Transitive",
+    "Requested": null,
+    "Resolved": "9.0.0",
+    "ContentHash": "66DA4FKnfIdrkyd8Kqym06s+F/U5/7TZdkV1DllGivUNUGkC8TG5W/3D4rhLoGQRjg0uurkPWqrQXWfPEghRpQ=="
+  },
+  {
+    "Project": "src\\DungeonMarketplace.Desktop\\packages.lock.json",
+    "Target": "net9.0-windows7.0/win-x64",
+    "Package": "System.Diagnostics.EventLog",
+    "Type": "Transitive",
+    "Requested": null,
+    "Resolved": "9.0.23",
+    "ContentHash": "CsduDjF/l+TcybLoshLCe62wQxaCElmaYE4Ze8s0UYjwNsVJ+IN0hqXp0nwUk1XIgM40RG2M9enmeWQkaJ8mwg=="
+  },
+  {
+    "Project": "src\\DungeonMarketplace.Desktop\\packages.lock.json",
+    "Target": "net9.0-windows7.0/win-x64",
+    "Package": "System.Diagnostics.PerformanceCounter",
+    "Type": "Transitive",
+    "Requested": null,
+    "Resolved": "9.0.23",
+    "ContentHash": "lzXLqTQrJDM9icDlx91lokLDn0cn/A1t6QVnXP27vukx/H5Vv5GJSvPSdG5TRCztr0p5Oaj7jZPrqDseryad2w=="
+  },
+  {
+    "Project": "src\\DungeonMarketplace.Desktop\\packages.lock.json",
+    "Target": "net9.0-windows7.0/win-x64",
+    "Package": "System.IO.Ports",
+    "Type": "Transitive",
+    "Requested": null,
+    "Resolved": "9.0.0",
+    "ContentHash": "NfEWew48r4MxHUnOQL7nw/5JBsz9dli8TJYpXjsAQu8tHH0QCq2ly4QMCc8wS9EAi1jvaFgq7ELdfwxvrKWALQ=="
+  },
+  {
+    "Project": "src\\DungeonMarketplace.Desktop\\packages.lock.json",
+    "Target": "net9.0-windows7.0/win-x64",
+    "Package": "System.Security.Cryptography.Pkcs",
+    "Type": "Transitive",
+    "Requested": null,
+    "Resolved": "9.0.21",
+    "ContentHash": "KD+oHoYIxwNCajjVe58WVwq9cRpum+Pg3tRveDRtkcaw6w3oc7sNBoMRtb5P5OehI3bgv1ucMpgjf8lpj5J96A=="
+  },
+  {
+    "Project": "tools\\DungeonMarketplace.FoundationProbe\\packages.lock.json",
+    "Target": "net9.0-windows7.0",
+    "Package": "Microsoft.Data.SqlClient",
+    "Type": "Direct",
+    "Requested": "[7.1.2, 7.1.2]",
+    "Resolved": "7.1.2",
+    "ContentHash": "guqzpThPuZhyrNAKLyNRB0NtuR87gw5iZbF5QniyKZXtESAP3kcPEN9bwJ0ZVYXjfXbSCIv15S0kRh9YTrz0sQ=="
+  },
+  {
+    "Project": "tools\\DungeonMarketplace.FoundationProbe\\packages.lock.json",
+    "Target": "net9.0-windows7.0",
+    "Package": "NekoLib.Data",
+    "Type": "Direct",
+    "Requested": "[1.4.0, 1.4.0]",
+    "Resolved": "1.4.0",
+    "ContentHash": "ll2w+otN94FxfvSimhspxCriJGaZ50NXV/3Zb0ocfi8WfWhqp7FkY9WO/gXgo8UWczpscmEMeF9m4DVugZr+fw=="
+  },
+  {
+    "Project": "tools\\DungeonMarketplace.FoundationProbe\\packages.lock.json",
+    "Target": "net9.0-windows7.0",
+    "Package": "System.Data.OleDb",
+    "Type": "Direct",
+    "Requested": "[9.0.23, 9.0.23]",
+    "Resolved": "9.0.23",
+    "ContentHash": "lMyG6KgwRLv5LRGD5MF+vM1GhSHj5U5AxpWfKMb1ipOuucdWlaOkZZhkPR/r0PSc1yIPrdxrkv2xRRvD1dRCOA=="
+  },
+  {
+    "Project": "tools\\DungeonMarketplace.FoundationProbe\\packages.lock.json",
+    "Target": "net9.0-windows7.0",
+    "Package": "Microsoft.Bcl.Cryptography",
+    "Type": "Transitive",
+    "Requested": null,
+    "Resolved": "9.0.21",
+    "ContentHash": "IhLL+yg+vSw/m8IJIPP0oWZ6Nzwvun7Dm9UNnJ13cDH+0hK2C5Ut7kr0hXLPOusAz6YugPcQbsSXImTNgil2ew=="
+  },
+  {
+    "Project": "tools\\DungeonMarketplace.FoundationProbe\\packages.lock.json",
+    "Target": "net9.0-windows7.0",
+    "Package": "Microsoft.Data.SqlClient.Extensions.Abstractions",
+    "Type": "Transitive",
+    "Requested": null,
+    "Resolved": "7.1.2",
+    "ContentHash": "UaHg/zJIaJRF+Qu6ywK9s66CL3digE+X640sfjUsF8TCY5gGapNXgHgm+HJ5VWnKgQF1ksHygRRKc8aV6orlJQ=="
+  },
+  {
+    "Project": "tools\\DungeonMarketplace.FoundationProbe\\packages.lock.json",
+    "Target": "net9.0-windows7.0",
+    "Package": "Microsoft.Data.SqlClient.Internal.Logging",
+    "Type": "Transitive",
+    "Requested": null,
+    "Resolved": "7.1.2",
+    "ContentHash": "Ed+xxBVIUJPJNQGg6EnmIOsULBMl/xBXFouVGzc23/PpJx2EGuZtVu00pTOoaPXJB/J9pNnVOshpjKn63Xnvgw=="
+  },
+  {
+    "Project": "tools\\DungeonMarketplace.FoundationProbe\\packages.lock.json",
+    "Target": "net9.0-windows7.0",
+    "Package": "Microsoft.Data.SqlClient.SNI.runtime",
+    "Type": "Transitive",
+    "Requested": null,
+    "Resolved": "7.1.2",
+    "ContentHash": "t5AECn7LT/VuS56mCQ+ps9LQy9ZJ23nIGoOfBpXfC35E4/sM4D9fbE0KnCqqKHemtwuFhe/QuTnneGChs5ez4Q=="
+  },
+  {
+    "Project": "tools\\DungeonMarketplace.FoundationProbe\\packages.lock.json",
+    "Target": "net9.0-windows7.0",
+    "Package": "Microsoft.Extensions.Caching.Abstractions",
+    "Type": "Transitive",
+    "Requested": null,
+    "Resolved": "9.0.21",
+    "ContentHash": "F2kLO07nTYGeS3ygjOcu1yEWT6gHLsoUrd5XIvL9YQlZcbSLxjfVQS6iHx/cp65kaUTJFVIC6s3V32ZFk7i4YA=="
+  },
+  {
+    "Project": "tools\\DungeonMarketplace.FoundationProbe\\packages.lock.json",
+    "Target": "net9.0-windows7.0",
+    "Package": "Microsoft.Extensions.Caching.Memory",
+    "Type": "Transitive",
+    "Requested": null,
+    "Resolved": "9.0.21",
+    "ContentHash": "k5l5tMZe21AXHdqw/L92lol7HDzvDpgL5MSXtTdnch5c2fHtWqUsYqF3Y69xyMAnfQwPKWv625Rz6WlLPFZbpg=="
+  },
+  {
+    "Project": "tools\\DungeonMarketplace.FoundationProbe\\packages.lock.json",
+    "Target": "net9.0-windows7.0",
+    "Package": "Microsoft.Extensions.DependencyInjection.Abstractions",
+    "Type": "Transitive",
+    "Requested": null,
+    "Resolved": "9.0.21",
+    "ContentHash": "qHgkGpzmAqxBE1+uib0KMwHyukwyRdIC8JHHnzGCP7IKfySgEQn/KeVnXybFYrYJkOG5uzzEjchRB6dT4lmWTw=="
+  },
+  {
+    "Project": "tools\\DungeonMarketplace.FoundationProbe\\packages.lock.json",
+    "Target": "net9.0-windows7.0",
+    "Package": "Microsoft.Extensions.Logging.Abstractions",
+    "Type": "Transitive",
+    "Requested": null,
+    "Resolved": "9.0.21",
+    "ContentHash": "y1yIJYal4AgJ5P+tWnWHwB4zEODSzG2eSN/PamXxs7Qw16Z/kRK87UH9LIfKOahlnet5GSYYqHgctq4m03nWOQ=="
+  },
+  {
+    "Project": "tools\\DungeonMarketplace.FoundationProbe\\packages.lock.json",
+    "Target": "net9.0-windows7.0",
+    "Package": "Microsoft.Extensions.Options",
+    "Type": "Transitive",
+    "Requested": null,
+    "Resolved": "9.0.21",
+    "ContentHash": "oWSBxUMtAFKDRZXhItBEFpXCE1TpDi410JT/vvPJmgh1HNNgQmbtSx/Ly3HmoleNIYH9k5nPhykms6d9jMvd6w=="
+  },
+  {
+    "Project": "tools\\DungeonMarketplace.FoundationProbe\\packages.lock.json",
+    "Target": "net9.0-windows7.0",
+    "Package": "Microsoft.Extensions.Primitives",
+    "Type": "Transitive",
+    "Requested": null,
+    "Resolved": "9.0.21",
+    "ContentHash": "WBOg9sKnfnfFfjo+w5Osk73BMFabRHxpbDefxgK16KGLbrLljUCaRPsHfOHpTpM7bcIbkRJKBtWypHQOewy1tw=="
+  },
+  {
+    "Project": "tools\\DungeonMarketplace.FoundationProbe\\packages.lock.json",
+    "Target": "net9.0-windows7.0",
+    "Package": "Microsoft.IdentityModel.Abstractions",
+    "Type": "Transitive",
+    "Requested": null,
+    "Resolved": "8.16.0",
+    "ContentHash": "gSxKLWRZzBpIsEoeUPkxfywNCCvRvl7hkq146XHPk5vOQc9izSf1I+uL1vh4y2U19QPxd9Z8K/8AdWyxYz2lSg=="
+  },
+  {
+    "Project": "tools\\DungeonMarketplace.FoundationProbe\\packages.lock.json",
+    "Target": "net9.0-windows7.0",
+    "Package": "Microsoft.IdentityModel.JsonWebTokens",
+    "Type": "Transitive",
+    "Requested": null,
+    "Resolved": "8.16.0",
+    "ContentHash": "prBU72cIP4V8E9fhN+o/YdskTsLeIcnKPbhZf0X6mD7fdxoZqnS/NdEkSr+9Zp+2q7OZBOMfNBKGbTbhXODO4w=="
+  },
+  {
+    "Project": "tools\\DungeonMarketplace.FoundationProbe\\packages.lock.json",
+    "Target": "net9.0-windows7.0",
+    "Package": "Microsoft.IdentityModel.Logging",
+    "Type": "Transitive",
+    "Requested": null,
+    "Resolved": "8.16.0",
+    "ContentHash": "MTzXmETkNQPACR7/XCXM1OGM6oU9RkyibqeJRtO9Ndew2LnGjMf9Atqj2VSf4XC27X0FQycUAlzxxEgQMWn2xQ=="
+  },
+  {
+    "Project": "tools\\DungeonMarketplace.FoundationProbe\\packages.lock.json",
+    "Target": "net9.0-windows7.0",
+    "Package": "Microsoft.IdentityModel.Protocols",
+    "Type": "Transitive",
+    "Requested": null,
+    "Resolved": "8.16.0",
+    "ContentHash": "UFrU7d46UTsPQTa2HIEIpB9H1uJe1BW9FLw5uhEJ2ZuKdur8bcUA/bO5caq5dlBt5gNJeRIB3QQXYNs5fCQCZA=="
+  },
+  {
+    "Project": "tools\\DungeonMarketplace.FoundationProbe\\packages.lock.json",
+    "Target": "net9.0-windows7.0",
+    "Package": "Microsoft.IdentityModel.Protocols.OpenIdConnect",
+    "Type": "Transitive",
+    "Requested": null,
+    "Resolved": "8.16.0",
+    "ContentHash": "h4yVXyJsEBBX5lg2G5ftMsi5JzcNEGAzrNphA6DQ6eOd8P0s+cDCOyPwVTYLePZvJL5unbPvYIvzrbTXzFjXnQ=="
+  },
+  {
+    "Project": "tools\\DungeonMarketplace.FoundationProbe\\packages.lock.json",
+    "Target": "net9.0-windows7.0",
+    "Package": "Microsoft.IdentityModel.Tokens",
+    "Type": "Transitive",
+    "Requested": null,
+    "Resolved": "8.16.0",
+    "ContentHash": "rtViGJcGsN7WcfUNErwNeQgjuU5cJNl6FDQsfi9TncwO+Epzn0FTfBsg3YuFW1Q0Ch/KPxaVdjLw3/+5Z5ceFQ=="
+  },
+  {
+    "Project": "tools\\DungeonMarketplace.FoundationProbe\\packages.lock.json",
+    "Target": "net9.0-windows7.0",
+    "Package": "Microsoft.SqlServer.Server",
+    "Type": "Transitive",
+    "Requested": null,
+    "Resolved": "1.0.0",
+    "ContentHash": "N4KeF3cpcm1PUHym1RmakkzfkEv3GRMyofVv40uXsQhCQeglr2OHNcUk2WOG51AKpGO8ynGpo9M/kFXSzghwug=="
+  },
+  {
+    "Project": "tools\\DungeonMarketplace.FoundationProbe\\packages.lock.json",
+    "Target": "net9.0-windows7.0",
+    "Package": "System.Configuration.ConfigurationManager",
+    "Type": "Transitive",
+    "Requested": null,
+    "Resolved": "9.0.23",
+    "ContentHash": "8qNsdf+otMmHdOIyWWCvPqvJkJJi4lgQqh4R4uOCbrzfxcFudGSn9TYjl0Ej9IQiPsHBFMF4RQhI2fotOOzu5w=="
+  },
+  {
+    "Project": "tools\\DungeonMarketplace.FoundationProbe\\packages.lock.json",
+    "Target": "net9.0-windows7.0",
+    "Package": "System.Diagnostics.EventLog",
+    "Type": "Transitive",
+    "Requested": null,
+    "Resolved": "9.0.23",
+    "ContentHash": "CsduDjF/l+TcybLoshLCe62wQxaCElmaYE4Ze8s0UYjwNsVJ+IN0hqXp0nwUk1XIgM40RG2M9enmeWQkaJ8mwg=="
+  },
+  {
+    "Project": "tools\\DungeonMarketplace.FoundationProbe\\packages.lock.json",
+    "Target": "net9.0-windows7.0",
+    "Package": "System.Diagnostics.PerformanceCounter",
+    "Type": "Transitive",
+    "Requested": null,
+    "Resolved": "9.0.23",
+    "ContentHash": "lzXLqTQrJDM9icDlx91lokLDn0cn/A1t6QVnXP27vukx/H5Vv5GJSvPSdG5TRCztr0p5Oaj7jZPrqDseryad2w=="
+  },
+  {
+    "Project": "tools\\DungeonMarketplace.FoundationProbe\\packages.lock.json",
+    "Target": "net9.0-windows7.0",
+    "Package": "System.IdentityModel.Tokens.Jwt",
+    "Type": "Transitive",
+    "Requested": null,
+    "Resolved": "8.16.0",
+    "ContentHash": "rrs2u7DRMXQG2yh0oVyF/vLwosfRv20Ld2iEpYcKwQWXHjfV+gFXNQsQ9p008kR9Ou4pxBs68Q6/9zC8Gi1wjg=="
+  },
+  {
+    "Project": "tools\\DungeonMarketplace.FoundationProbe\\packages.lock.json",
+    "Target": "net9.0-windows7.0",
+    "Package": "System.Security.Cryptography.Pkcs",
+    "Type": "Transitive",
+    "Requested": null,
+    "Resolved": "9.0.21",
+    "ContentHash": "KD+oHoYIxwNCajjVe58WVwq9cRpum+Pg3tRveDRtkcaw6w3oc7sNBoMRtb5P5OehI3bgv1ucMpgjf8lpj5J96A=="
+  },
+  {
+    "Project": "tools\\DungeonMarketplace.FoundationProbe\\packages.lock.json",
+    "Target": "net9.0-windows7.0",
+    "Package": "System.Security.Cryptography.ProtectedData",
+    "Type": "Transitive",
+    "Requested": null,
+    "Resolved": "9.0.23",
+    "ContentHash": "o1l+bt0BQcBTCPfWIYuv68XBM/x+6Cy1sjL6f2ifYS72kztnfOWf87l39I7VVolZGIJHJot7n6F5E4silaeVCQ=="
+  },
+  {
+    "Project": "tools\\DungeonMarketplace.FoundationProbe\\packages.lock.json",
+    "Target": "net9.0-windows7.0",
+    "Package": "System.Threading.RateLimiting",
+    "Type": "Transitive",
+    "Requested": null,
+    "Resolved": "9.0.21",
+    "ContentHash": "tvq1DkIPvMiZeuS0LX31wuqdQc34oB1xnT9teTAV7puRGbljJpu1kSUe+GK/QkNOmrtQo+h0hZms4hh5jerhbQ=="
+  },
+  {
+    "Project": "tools\\DungeonMarketplace.FoundationProbe\\packages.lock.json",
+    "Target": "net9.0-windows7.0/win-x64",
+    "Package": "Microsoft.Data.SqlClient",
+    "Type": "Direct",
+    "Requested": "[7.1.2, 7.1.2]",
+    "Resolved": "7.1.2",
+    "ContentHash": "guqzpThPuZhyrNAKLyNRB0NtuR87gw5iZbF5QniyKZXtESAP3kcPEN9bwJ0ZVYXjfXbSCIv15S0kRh9YTrz0sQ=="
+  },
+  {
+    "Project": "tools\\DungeonMarketplace.FoundationProbe\\packages.lock.json",
+    "Target": "net9.0-windows7.0/win-x64",
+    "Package": "System.Data.OleDb",
+    "Type": "Direct",
+    "Requested": "[9.0.23, 9.0.23]",
+    "Resolved": "9.0.23",
+    "ContentHash": "lMyG6KgwRLv5LRGD5MF+vM1GhSHj5U5AxpWfKMb1ipOuucdWlaOkZZhkPR/r0PSc1yIPrdxrkv2xRRvD1dRCOA=="
+  },
+  {
+    "Project": "tools\\DungeonMarketplace.FoundationProbe\\packages.lock.json",
+    "Target": "net9.0-windows7.0/win-x64",
+    "Package": "Microsoft.Data.SqlClient.SNI.runtime",
+    "Type": "Transitive",
+    "Requested": null,
+    "Resolved": "7.1.2",
+    "ContentHash": "t5AECn7LT/VuS56mCQ+ps9LQy9ZJ23nIGoOfBpXfC35E4/sM4D9fbE0KnCqqKHemtwuFhe/QuTnneGChs5ez4Q=="
+  },
+  {
+    "Project": "tools\\DungeonMarketplace.FoundationProbe\\packages.lock.json",
+    "Target": "net9.0-windows7.0/win-x64",
+    "Package": "System.Diagnostics.EventLog",
+    "Type": "Transitive",
+    "Requested": null,
+    "Resolved": "9.0.23",
+    "ContentHash": "CsduDjF/l+TcybLoshLCe62wQxaCElmaYE4Ze8s0UYjwNsVJ+IN0hqXp0nwUk1XIgM40RG2M9enmeWQkaJ8mwg=="
+  },
+  {
+    "Project": "tools\\DungeonMarketplace.FoundationProbe\\packages.lock.json",
+    "Target": "net9.0-windows7.0/win-x64",
+    "Package": "System.Diagnostics.PerformanceCounter",
+    "Type": "Transitive",
+    "Requested": null,
+    "Resolved": "9.0.23",
+    "ContentHash": "lzXLqTQrJDM9icDlx91lokLDn0cn/A1t6QVnXP27vukx/H5Vv5GJSvPSdG5TRCztr0p5Oaj7jZPrqDseryad2w=="
+  },
+  {
+    "Project": "tools\\DungeonMarketplace.FoundationProbe\\packages.lock.json",
+    "Target": "net9.0-windows7.0/win-x64",
+    "Package": "System.Security.Cryptography.Pkcs",
+    "Type": "Transitive",
+    "Requested": null,
+    "Resolved": "9.0.21",
+    "ContentHash": "KD+oHoYIxwNCajjVe58WVwq9cRpum+Pg3tRveDRtkcaw6w3oc7sNBoMRtb5P5OehI3bgv1ucMpgjf8lpj5J96A=="
+  }
+]

@@ -1,0 +1,132 @@
+{
+  "Utc": "2026-11-25T00:34:18.8058778+00:00",
+  "Reviewer": "/root/independent_judge",
+  "Verdict": "PASS_CORRECTION_HEADLESS_T06",
+  "CoordinatorAcceptanceStillRequired": true,
+  "RealTransportQualified": false,
+  "BlockingFindings": [],
+  "ResolvedFindings": [
+    {
+      "Id": "CORE-SYNC-001",
+      "Evidence": [
+        "qualification/core-data/judge-core-fix-20261124-01/results.json",
+        "focused-run-01.json",
+        "final-integrity-and-closure.json"
+      ],
+      "PreviousVerdict": "qualification/judge-core-data/VERDICT.md",
+      "Status": "Resolved for exact corrected candidate"
+    }
+  ],
+  "Candidate": "core-sync-fix-attempt-02",
+  "ContractVersion": "dmp-contracts/1.2.1",
+  "Replay": {
+    "Passed": true,
+    "RunComplete": true,
+    "SqlDatabase": "DungeonMarketplace_CoreData_8072d48e9c72",
+    "ExitCode": 0,
+    "RunId": "judge-core-fix-20261124-01",
+    "SqlLogin": "dmp_core_8072d48e9c72",
+    "ExpectedCases": 27,
+    "RecordedCases": 27
+  },
+  "BacklogMetrics": [
+    {
+      "BlockedStreams": 4096,
+      "Ticks": 33,
+      "MaximumTickMs": 4319.0,
+      "ConcurrentReadMs": 36,
+      "ConcurrentAdmissionMs": 390,
+      "RepairWrapTicks": 1,
+      "TailEvents": 32
+    },
+    {
+      "BlockedStreams": 4095,
+      "Ticks": 32,
+      "MaximumTickMs": 4214.0,
+      "ConcurrentReadMs": 42,
+      "ConcurrentAdmissionMs": 362,
+      "RepairWrapTicks": 2,
+      "TailEvents": 31
+    }
+  ],
+  "Focused": {
+    "Cases": [
+      {
+        "Id": "J-FIX-129-ATOMIC",
+        "Passed": true,
+        "GroupEvents": 129,
+        "DiscoveryBudget": 128,
+        "PendingAfterFirstTick": 129,
+        "CancellationPreservedPending": true,
+        "WholeGroupRemoteCalls": 1,
+        "TailDeferredUntilNextRound": true,
+        "TailTicksAfterGroup": 1,
+        "OriginalIdentityUnchanged": true,
+        "Calls": [
+          {
+            "Transaction": "7f51d452-db16-4e4c-a863-23ced841664f",
+            "EventCount": 129,
+            "WholeGroupLeased": true,
+            "OutsideLocalTransaction": true
+          },
+          {
+            "Transaction": "0dd5ca25-d62a-4438-8a0d-58d1808c9726",
+            "EventCount": 1,
+            "WholeGroupLeased": true,
+            "OutsideLocalTransaction": true
+          }
+        ]
+      },
+      {
+        "Id": "J-FIX-129-LEASE",
+        "Passed": true,
+        "GroupEvents": 129,
+        "RemoteCalls": 0,
+        "ActiveLeasePreserved": true,
+        "WholeGroupUnchanged": true,
+        "FaultBoundary": "Direct qualification metadata lease update between inspection ticks"
+      },
+      {
+        "Id": "J-FIX-129-FRONTIER",
+        "Passed": true,
+        "GroupEvents": 129,
+        "RemoteCalls": 0,
+        "NoPartialClaim": true,
+        "RecheckedPreviouslyInspectedStream": true,
+        "FaultBoundary": "Synthetic direct State2-to-State3 predecessor mutation after discovery; normal product never unsends terminal ACK history"
+      }
+    ],
+    "Runtime": ".NET 9.0.22",
+    "CoreSha256": "8143BF25F545E0A859D1AE9D41AD38BF43A58591BF229ED2D05E5068E4A63830",
+    "PersistenceSha256": "8D09D94B14B9B30B3D947703C6FFB226A9B8C58022F814BB753BD6B77574ED5E",
+    "Passed": true,
+    "Architecture": "X64"
+  },
+  "Classifications": {
+    "Backlog": "Real ACE, legitimate SQL seed; synthetic backlog to substitute receipt sink",
+    "Focused129": "Real ACE, exact corrected sender, substitute receipt sink and explicitly injected metadata faults",
+    "LiveApiMedia": "Open",
+    "Existing26": "Real ACE and SQL, with original board/source/cycle clock substitutions",
+    "NativeUi": "Open",
+    "FullApplicationRelease": "Open",
+    "NativeWatchdogFaultCampaign": "Open",
+    "RealComEmulator": "Open"
+  },
+  "SchemaChanged": false,
+  "ManifestCounts": {
+    "PacketArtifacts": 32,
+    "Published": 47,
+    "UnchangedCoreDtoAndSchema": 5,
+    "Source": 45
+  },
+  "ProductRebuilt": false,
+  "SeparateJudgeHarnessBuilt": true,
+  "SourceAndCanonicalBinariesUnchanged": true,
+  "NoOwnedProcessesSessionsOrLocks": true,
+  "NormalSchedulerIntervalSeconds": 120,
+  "BacklogTicksInvokedExplicitly": true,
+  "PreviousFailuresPreserved": true,
+  "PreventiveIsolation": "NOT ESTABLISHED",
+  "CompleteIndependentReadAudit": "UNKNOWN",
+  "NoBackgroundWriter": true
+}

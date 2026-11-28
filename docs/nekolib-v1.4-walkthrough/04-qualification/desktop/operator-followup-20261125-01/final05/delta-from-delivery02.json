@@ -1,0 +1,128 @@
+[
+  {
+    "Path": "README.md",
+    "Previous": "725BFEF1F89329A8A1DF151EBA8D0155F661DE61BA7EBF90DC90A3747604FC5F",
+    "Current": "01D1F0A3E1714ADB03D6BE249411BACE16BC2CCC36F877B791D6BAABAC938739",
+    "Change": "Changed"
+  },
+  {
+    "Path": "src\\DungeonMarketplace.Core\\Contracts.cs",
+    "Previous": "30B1D8619FC84AEB8940331CA1268539C105B0AF8705C4CBB43DF821BAC6B8C0",
+    "Current": "C7288002C4AF70C57A70D64D12333FC69B7380FB9CA35B3D404FAC0102A89BF7",
+    "Change": "Changed"
+  },
+  {
+    "Path": "src\\DungeonMarketplace.Core\\EmulatorDiagnostics.cs",
+    "Previous": null,
+    "Current": "CB8816C1586F687438CBDFD88C8DD9A4B18A0859C34A158F472EE742D06BE4CF",
+    "Change": "Added"
+  },
+  {
+    "Path": "src\\DungeonMarketplace.Desktop\\EmulatorDiagnosticPanel.cs",
+    "Previous": null,
+    "Current": "8A734D7D69201D0E14D30C51E77B95BD1CE0EB08EA6DCB65DE2F73C00064B949",
+    "Change": "Added"
+  },
+  {
+    "Path": "src\\DungeonMarketplace.Desktop\\FunctionalCampaign.cs",
+    "Previous": "7EA49E1FA60131A5CBDCD7B32898FC15F7F0A2D31DCDA435510E2AE67775ABF4",
+    "Current": "FDB7F5E2AD058B6255E160F0EAF27A69E2AA878B101E73D2F4DEBB1F8C6574FD",
+    "Change": "Changed"
+  },
+  {
+    "Path": "src\\DungeonMarketplace.Desktop\\FunctionalCampaign.OperatorFollowup.cs",
+    "Previous": null,
+    "Current": "B16E06DB73376249B543B1100B47362810017D7F9916C46569CA1E637F1300F5",
+    "Change": "Added"
+  },
+  {
+    "Path": "src\\DungeonMarketplace.Desktop\\FunctionalCampaign.OperatorValidation.cs",
+    "Previous": null,
+    "Current": "D841AA3CD79852C1742307B1CE7AE5B89F4E8DE8AE3C29A94778A2825A44F257",
+    "Change": "Added"
+  },
+  {
+    "Path": "src\\DungeonMarketplace.Desktop\\MainWindow.xaml",
+    "Previous": "0DAF34AD570913B246B88E3A790B21CC183F9E9E5D9AC038473EE0D8986B3E40",
+    "Current": "AC9B9FD37EBB874C1AE282A4701789C326E947DF4237844811B00587C06223E2",
+    "Change": "Changed"
+  },
+  {
+    "Path": "src\\DungeonMarketplace.Desktop\\MainWindow.xaml.cs",
+    "Previous": "ADE36D2D620360311D60C54B98BAF18CAEA31542568B32677EF237E59D9B2EEF",
+    "Current": "23D2FAB5D968C843A081CEBB8B933A551D8518F922676E5909BFED1BE8279CD3",
+    "Change": "Changed"
+  },
+  {
+    "Path": "src\\DungeonMarketplace.Desktop\\MarketplacePages.cs",
+    "Previous": "A19F43ACADACA6EC0D2ECBD92C061621DD78020403A1267E474B81AF235AA403",
+    "Current": "67E8FDFB3E03660282DFC6EEEC20CF9DA35633B420A1030D80C30ABC1A6B0E14",
+    "Change": "Changed"
+  },
+  {
+    "Path": "src\\DungeonMarketplace.Desktop\\StaffPage.cs",
+    "Previous": "96F37F09A3B88BF4911C81A444AAF17EE6109337767289F45C5259DCE7833C59",
+    "Current": "1A4C9A5255D25B394EA53A521EDB450AFFFE961B7076A1E04F74B879A3982757",
+    "Change": "Changed"
+  },
+  {
+    "Path": "src\\DungeonMarketplace.Desktop\\StaffStockPanel.cs",
+    "Previous": null,
+    "Current": "08F316C41B646FF65C459E390DB39E021D44B3D82146EE93E22975A08857332C",
+    "Change": "Added"
+  },
+  {
+    "Path": "src\\DungeonMarketplace.Integrations\\SerialControllerAdapter.cs",
+    "Previous": "398DA219D2D2E925AB7F77B4E990F59B0581EB8D9E5943517C5AC4D2E5DAE340",
+    "Current": "38937DB50BA5CBDC2F8C642CCA966FFB1B776C1C9C9FA1525C155BC8645BA75C",
+    "Change": "Changed"
+  },
+  {
+    "Path": "src\\DungeonMarketplace.Persistence\\Marketplace.EmulatorDiagnostics.cs",
+    "Previous": null,
+    "Current": "9075AEFEFBCA7870A24C70FD86559935F567B9F5923838099FBDA9FD802CCEFC",
+    "Change": "Added"
+  },
+  {
+    "Path": "src\\DungeonMarketplace.Persistence\\Marketplace.Fulfillment.cs",
+    "Previous": "A94BA6695615B3AEC71139CFA1515E1EB8CEBDC7A90DB7441F4C8ADA164B1300",
+    "Current": "25632C897F7031B974259852391A17DBD36270FD24384C0550FAD464E741AE52",
+    "Change": "Changed"
+  },
+  {
+    "Path": "src\\DungeonMarketplace.Persistence\\Marketplace.Identity.cs",
+    "Previous": "5491AA7662EC86525F62685DFE60375F08857F678B66D71153EDC10B7D7537ED",
+    "Current": "45C50B9906AE30FAB4920CCD877899DE4251B6770FA287BC88537C81CF4722D0",
+    "Change": "Changed"
+  },
+  {
+    "Path": "src\\DungeonMarketplace.Persistence\\Marketplace.IndicatorSignals.cs",
+    "Previous": "F9F6E64D362FC33CF9B5B08A89ADF6EDA8513283988D66F8B5BFC51E6D8E1DD3",
+    "Current": "5C4290658DB527A74EF61BF5552993C9F2545A784C7D27857332723C4796B98C",
+    "Change": "Changed"
+  },
+  {
+    "Path": "src\\DungeonMarketplace.Persistence\\Marketplace.PhysicalPositions.cs",
+    "Previous": null,
+    "Current": "D683C94E10D5C57413B931252C96E863080ECCDFA5A065DFFD19993B97E0BB50",
+    "Change": "Added"
+  },
+  {
+    "Path": "tests\\DungeonMarketplace.Core.Data.Tests\\Scenarios.EmulatorDiagnostics.cs",
+    "Previous": null,
+    "Current": "5CAE6037C5C28F1453F81EC2FD94093CC8FDA4752D30B6F326928BACAC61D1FA",
+    "Change": "Added"
+  },
+  {
+    "Path": "tests\\DungeonMarketplace.Core.Data.Tests\\Scenarios.Flow.cs",
+    "Previous": "BA526B7D87EF924DED0EDD85E8043983CEE66164840CD5F5A614DB42C18553C4",
+    "Current": "706CC1BCD1DEC451176BCBFB64DDF8D7D122705F3DD2684984F3C96779ABC128",
+    "Change": "Changed"
+  },
+  {
+    "Path": "tools\\start-fresh-demo.ps1",
+    "Previous": "77AFCBF71819F23FD38A8ED7116D50F616136F4C2BDAE5934F2D75C11C939894",
+    "Current": "5D995213F852EF2B27D8748EB4D02B617FD981DEC9838E4E69D302FCB8C39153",
+    "Change": "Changed"
+  }
+]

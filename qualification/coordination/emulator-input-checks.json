@@ -1,0 +1,8 @@
+{
+  "CheckedUtc": "2026-11-25T01:17:33.9894278Z",
+  "ArchiveMatches": true,
+  "ExecutableMatches": true,
+  "ExecutableBytes": 51958320,
+  "Scope": "Read-only hashes of authorized public release ZIP and extracted compiled executable; no source/PDB/decompilation",
+  "RuntimeQualification": "Pending independent integration replay"
+}

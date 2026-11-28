@@ -1,0 +1,21 @@
+# Independent observer readiness
+
+These files are prepared but have not been executed, parsed, compiled or connected to a product/provider. Their runtime correctness remains unverified until the coordinator releases the exact artifact and runtime slot. They do not implement product behavior.
+
+- `Test-ArtifactManifest.ps1` checks every file against the delivered Files manifest and rejects unexpected files. Supply the manifest's path base and exact artifact directory. Use distinct pre/post evidence files. It never prints file contents or changes the artifact.
+- `Observe-NativeArtifact.ps1` compiles the independent passive WinEvent observer at execution time. Start it before the product, wait for its new evidence directory's `ready.json`, and then launch the authorized exact artifact separately. The observer itself cannot launch, activate, move, click, type into or close a product window. Supply every exact Marketplace executable path used in that test, including a deliberately copied executable in a second-instance test, but exclude Host/emulator paths from the primary-window filter.
+- The native observer records SHOW/HIDE/DESTROY callbacks, process start identity, HWND/rectangle/DPI, per-process first SHOW and sampled maximum visible unowned windows. Its own thread requests per-monitor-v2 DPI awareness. Native events from unrelated executables are discarded. It observes replacements by exact path without requiring the new PID in advance.
+- The latest owner correction requires a maximized first visible presentation on the monitor selected by physical anchor (2700,-200), including replacements. The observer records IsZoomed, target/current monitor handles, monitor bounds, work area, outer native rectangle and DWM visible-frame bounds. It reports whether every observed per-process first SHOW is maximized on the target monitor. Assess actual frame/work-area evidence separately; maximized Left/Top no longer has to equal (2700,-200). One primary shell maximum remains required.
+- Normal restore bounds must retain physical (2700,-200). The observer retains raw WINDOWPLACEMENT normal bounds with an explicit coordinate-space label rather than falsely interpreting them as screen coordinates. A later authorized restore observation and/or appropriate coordinate conversion must establish the physical anchor independently. This preparation does not restore or move the app. Customer navigation and heading must read **Minha conta**.
+- Stop the observer by creating `stop.request` in its new evidence directory, or let its configured bounded duration elapse. Periodic partial evidence remains separate from final evidence. Run it as a background script/process with a hidden window, so a long observation does not block agent commentary. It does not stop the product. Normal product cleanup must complete through the delivered route.
+- `Observe-ProcessClosure.ps1` waits at most 30 seconds and records exact-path process identities or unresolved same-name processes. Include the delivered Marketplace and matching Host executables. A matching unresolved process prevents a closure pass. This script does not terminate processes or stop shared SQL.
+
+Example argument shapes, to be filled only from the released artifact:
+
+```powershell
+./qualification/judge-fresh-demo/Test-ArtifactManifest.ps1 -ManifestPath <delivered-output-manifest> -PathBaseDirectory <manifest-path-base> -ArtifactDirectory <exact-publication-directory> -EvidencePath <new-judge-prehash-json>
+./qualification/judge-fresh-demo/Observe-NativeArtifact.ps1 -ExecutablePaths <exact-marketplace-exe> -EvidenceDirectory <new-judge-observer-directory> -DurationSeconds 300
+./qualification/judge-fresh-demo/Observe-ProcessClosure.ps1 -ExecutablePaths <exact-marketplace-exe>,<exact-host-exe> -EvidencePath <new-judge-closure-json> -WaitSeconds 10
+```
+
+A sampling/event observer cannot establish business correctness or prove an absolute absence of a transient between all samples; retain its stated limits. SHOW placement, maximum observed windows, process closure, business invariants and actual UI behavior remain separate observations. Use the documented Computer Use JavaScript APIs for native UI actions, selecting returned windows and refreshing after each action. This passive observer is not an alternative input-injection framework.

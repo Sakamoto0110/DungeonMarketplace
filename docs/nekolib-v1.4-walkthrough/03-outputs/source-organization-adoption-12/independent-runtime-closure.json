@@ -1,0 +1,25 @@
+{
+  "Utc": "2026-11-26T06:47:22.7756920+00:00",
+  "AppPid": 32952,
+  "HostPid": 11388,
+  "OriginalRunnerExitCode": 0,
+  "NativeSelection": "Own actual native A2 then A1 in same original normal DevOFF app; no programmatic page/handler invocation",
+  "ObserverPid": 35836,
+  "ObserverExited": true,
+  "RemainingRuntime": [],
+  "ExclusiveReads": [
+    {
+      "File": "marketplace.accdb",
+      "ExclusiveRead": true
+    },
+    {
+      "File": "marketplace.accdb.writer.lock",
+      "ExclusiveRead": true
+    }
+  ],
+  "AccessSidecarExists": false,
+  "LocalSelectedColumnsets": 14,
+  "RemoteSelectedColumnsets": 10,
+  "PreservationMismatches": 0,
+  "Scope": "After native normal close and final SELECT helper exit; no shared SQL stop/reset. Coordinator SQL session closure follows separately."
+}

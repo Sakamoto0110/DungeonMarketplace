@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>DungeonMarketplace — System navigation 13</title>
+<style>
+body{margin:0;background:#190e04;color:#f2e2c5;font:17px/1.55 system-ui,sans-serif}main{max-width:1080px;margin:auto;padding:36px 24px}h1,h2{font-family:Georgia,serif;line-height:1.2}h1{font-size:40px}h2{margin-top:36px;color:#f0b14b}a{color:#ffc76d}code{color:#ffd590}.status,.card{border:1px solid #805c2d;border-radius:12px;background:#2d1b0c;padding:18px 22px;margin:18px 0}.actions{display:flex;gap:18px;flex-wrap:wrap}.actions a{display:block;border:1px solid #d49a3b;border-radius:7px;padding:12px 18px;text-decoration:none}table{border-collapse:collapse;width:100%;font-size:16px}th,td{text-align:left;vertical-align:top;border-bottom:1px solid #614624;padding:12px 10px}th{color:#ffc76d}figure{margin:24px 0}img{max-width:100%;height:auto;border:1px solid #805c2d}small,figcaption{color:#cfb58a}ul{padding-left:24px}
+</style>
+<main>
+<small>DUNGEONMARKETPLACE · FRESH-INSTALL DEMO · FOLLOW-UP 13</small>
+<h1>System menu and separate pages</h1>
+<div class="status" id="status">Draft — independent validation pending. This file is not an acceptance report.</div>
+<p>The footer <strong>Sistema</strong> button opens a menu of authorized destinations. Opening an area creates its own navigation page and content. <strong>Voltar</strong> returns from an area to the menu, then from the menu to <strong>Início</strong>.</p>
+<div class="actions"><a href="Start%20Demo.cmd">Start the retained demo</a><a href="independent-review.md">Independent report</a><a href="disposition.json">Acceptance evidence</a></div>
+<h2>Existing access rules</h2>
+<table><thead><tr><th>Profile</th><th>Footer Sistema</th><th>Menu destinations</th></tr></thead><tbody>
+<tr><td>Visitor / Customer</td><td>Visible, disabled</td><td>None</td></tr>
+<tr><td>Operator</td><td>Enabled</td><td>Estoque · Sincronização · Retiradas incertas · Supervisão</td></tr>
+<tr><td>Administrator / Superuser</td><td>Enabled</td><td>All four above, plus Catálogo · Contas e créditos</td></tr>
+</tbody></table>
+<p>Emulator diagnostics remain Superuser-only and are reached through the authorized staff flow. Help and footer signout remain available. Catalog/Stock shortcuts retain the selected product and physical position. Navigation alone does not allocate or replenish stock.</p>
+<h2>Page declarations</h2>
+<p>Public NekoLib attributes declare page roles, reuse and load policies. Idle retains a 300-second timeout; Home uses StrongSingleton; Spring uses WeakSingleton and LoadBeforeShow; Locker uses WeakSingleton and LoadInBackground. Staff areas and Account are Transient. Authentication and role guards remain effective in addition to service authorization.</p>
+<h2>Native evidence</h2>
+<div id="captures"><p>Original menu and area captures will be attached after independent execution.</p></div>
+<h2>Validation and preservation</h2>
+<div id="verification"><p>Exact publication, independent dispositions, provider scopes and final closure are pending.</p></div>
+<p><small>Publication12 and all earlier reports keep their original scopes. Old-installation migration remains deferred and excluded from this navigation follow-up. The launcher reopens the prepared fresh-install data without Initialize or reset.</small></p>
+</main></html>

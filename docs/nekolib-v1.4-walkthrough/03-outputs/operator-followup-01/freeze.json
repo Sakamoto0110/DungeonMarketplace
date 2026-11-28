@@ -1,0 +1,13 @@
+{
+  "Utc": "2026-11-25T20:02:13.6144698+00:00",
+  "Scope": "Product/source/tools/tests/contracts frozen; evidence-only writes continue. Implementer retains sole runtime for native300s and same-build read-only captures. Judge may inspect statically only until runtime transfer.",
+  "Publication": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\work\\desktop-publish\\fresh-demo-delivery-20261125-05",
+  "SourceFiles": 151,
+  "OutputFiles": 76,
+  "ExeSha256": "05D0ED9FC26EDE382F502D49C0268AB1056FD920916C8241E5F14F882189D322",
+  "DllSha256": "8C7772032DCF77F504C5C0B0CA4FD8DA85F13615D234C42C9E455FED6F4D65E5",
+  "SourceManifestSha256": "AF522952F5CB802089BD219D8172E4FFF4E8B6B351B6FC8B0D5F8BE93383A1AB",
+  "OutputManifestSha256": "16A6A394FC29C589F455313FA521CAC67A3E0D41FCA5B0672D1D23B58D686D0A",
+  "OwnedRuntimeBeforeCampaign": [],
+  "FocusedBackendExact": true
+}

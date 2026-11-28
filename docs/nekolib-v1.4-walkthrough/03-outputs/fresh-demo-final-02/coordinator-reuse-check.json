@@ -1,0 +1,19 @@
+{
+  "utc": "2026-11-25T16:39:21.548544+00:00",
+  "archivedInputs": 143,
+  "comparedBackendInputs": 40,
+  "changedBackendInputs": [
+    "src\\DungeonMarketplace.Core\\Contracts.cs",
+    "src\\DungeonMarketplace.Core\\IndicatorSignals.cs",
+    "src\\DungeonMarketplace.Integrations\\PcbCodecs.cs",
+    "src\\DungeonMarketplace.Integrations\\SerialControllerAdapter.cs",
+    "src\\DungeonMarketplace.Persistence\\AccessStore.cs",
+    "src\\DungeonMarketplace.Persistence\\Marketplace.Fulfillment.cs",
+    "src\\DungeonMarketplace.Persistence\\Marketplace.Identity.cs",
+    "src\\DungeonMarketplace.Persistence\\Marketplace.IndicatorSignals.cs",
+    "src\\DungeonMarketplace.Persistence\\Marketplace.Operations.cs"
+  ],
+  "failures": [],
+  "passed": true,
+  "scope": "Hash/archive and reuse-metadata validation only; not a behavioral inference from source equality"
+}

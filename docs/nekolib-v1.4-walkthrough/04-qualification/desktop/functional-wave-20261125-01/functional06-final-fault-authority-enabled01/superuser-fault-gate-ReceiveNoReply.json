@@ -1,0 +1,13 @@
+{
+  "Id": "superuser-fault-gate-ReceiveNoReply",
+  "Passed": true,
+  "Utc": "2026-11-25T16:26:13.4710922+00:00",
+  "Evidence": {
+    "OperationId": "37ad8d6c-e117-492a-b2f9-d635b5c6c186",
+    "First": 0,
+    "Replay": 17,
+    "DevelopmentToolsEnabled": true,
+    "ExpectedDisabled": false,
+    "Scope": "Persisted role checked by service; immutable constructor fault scope; explicit flag and validated synthetic fixture required; no trigger"
+  }
+}

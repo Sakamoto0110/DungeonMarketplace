@@ -1,0 +1,52 @@
+{
+  "Utc": "2026-11-25T14:35:07.7374725+00:00",
+  "ObserverPid": 34856,
+  "ElapsedMs": 87,
+  "PingOk": true,
+  "StatusOk": true,
+  "Status": {
+    "state": "running",
+    "uptimeMs": 8489,
+    "childUptimeMs": 8474,
+    "restartCount": 0,
+    "restartReason": "startup",
+    "eventsDropped": 0,
+    "eventQueueDropped": 0,
+    "historyEvictions": 0,
+    "eventPublishFailures": 0,
+    "childPid": null,
+    "attachedInitialProcessId": 2988,
+    "lastExitCode": null,
+    "uiResponsiveness": {
+      "enabled": true,
+      "state": "warming_up",
+      "pid": 2988,
+      "windowHandle": null,
+      "consecutiveFailureMs": 0,
+      "timeoutMs": 15000,
+      "startupGraceMs": 30000,
+      "lastErrorCode": 0
+    },
+    "metrics": {
+      "server": {
+        "ConnectedClients": 1,
+        "Requests": 20,
+        "Success": 19,
+        "Failures": 0,
+        "LastLatencyMs": 2,
+        "MaxLatencyMs": 25,
+        "AverageLatencyMs": 2.79,
+        "EmaLatencyMs": 1.62
+      },
+      "events": {
+        "Published": 4,
+        "Delivered": 0,
+        "Failed": 0
+      },
+      "errors": {
+        "Total": 0
+      }
+    }
+  },
+  "Scope": "Separate headless consumer probe; documented read-only Watchdog Ping/Status only"
+}

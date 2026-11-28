@@ -1,0 +1,16 @@
+{
+  "Passed": true,
+  "Files": [
+    {
+      "Path": "src/DungeonMarketplace.Persistence/Schema/AccessV2.sql",
+      "Bytes": 9691,
+      "Sha256": "ACF8B4F7A36A62E26CB39B4520B13EFFDC2CC87C81EC240740B263E0FB86408C"
+    },
+    {
+      "Path": "src/DungeonMarketplace.Persistence/Schema/SqlV2.sql",
+      "Bytes": 9339,
+      "Sha256": "03DD8A702A9C564C2A6684A9A0FC2598377C86611755F0B46F7C7B3738554DB8"
+    }
+  ],
+  "Scope": "Exact accepted16b resource hashes; no legacy upgrade execution or investigation."
+}

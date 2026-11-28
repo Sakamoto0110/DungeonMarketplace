@@ -1,0 +1,9 @@
+{
+  "Utc": "2026-11-28T12:54:58.8464620Z",
+  "Passed": true,
+  "Disposition": "ACCEPTED_SCOPED_WITH_DECLARED_LIMITS",
+  "EvidenceFiles": 92,
+  "Bindings": 25,
+  "AnnouncedHashes": 3,
+  "Failures": []
+}

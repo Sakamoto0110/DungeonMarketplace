@@ -1,0 +1,42 @@
+[
+  {
+    "file": "independent-review.md",
+    "source": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\qualification\\judge-fresh-demo\\final-runtime-01\\independent-review.md",
+    "sha256": "24BBDF7F9B28C2CF2E5796C9058C65B190EAC47F7E1EF93A660356B9EED8AF22"
+  },
+  {
+    "file": "independent-disposition-49.md",
+    "source": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\qualification\\judge-fresh-demo\\final-runtime-01\\disposition-49.md",
+    "sha256": "4088A60100D8E32D65C28F5E2598421C65EF1E476E84268A16E4151134DBE117"
+  },
+  {
+    "file": "independent-disposition-49.json",
+    "source": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\qualification\\judge-fresh-demo\\final-runtime-01\\disposition-49.json",
+    "sha256": "9E6BAAB5B663F31DB9EAF808D963EE5B7227B72B195A66EA6F44424C0825F307"
+  },
+  {
+    "file": "own-replay-reconciliation.json",
+    "source": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\qualification\\judge-fresh-demo\\final-runtime-01\\own-replay-reconciliation.json",
+    "sha256": "32EDD23132EB18303AB98DF0B77028F4B32BDAC09BB5F4C9E9620A722797007B"
+  },
+  {
+    "file": "own-closure-final.json",
+    "source": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\qualification\\judge-fresh-demo\\final-runtime-01\\own-closure-final.json",
+    "sha256": "E12B300049B0D30E4505503ADA3F02B8B049542485DA200749B5437C44934C87"
+  },
+  {
+    "file": "final-packet-verification.json",
+    "source": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\qualification\\judge-fresh-demo\\final-runtime-01\\final-packet-verification.json",
+    "sha256": "B640130E91035E4C36F6279B70E99A3596C4396254DAF6C8169198FE98B3DECC"
+  },
+  {
+    "file": "after-final-fatal-converged-external.json",
+    "source": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\qualification\\judge-fresh-demo\\final-runtime-01\\after-final-fatal-converged-external.json",
+    "sha256": "1EA38676787571452DC66D79EC19CB265F25B1AE48D34FDF8DD0EDE3CD5C60D1"
+  },
+  {
+    "file": "saved-process-host-review.json",
+    "source": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\qualification\\judge-fresh-demo\\final-runtime-01\\saved-process-host-review.json",
+    "sha256": "36BB43B13F4E6915D37E10A66EA517107FDE5B9EB6DE8C850B2552702D5F42C7"
+  }
+]

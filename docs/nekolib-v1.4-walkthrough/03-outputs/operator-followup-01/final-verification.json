@@ -1,0 +1,465 @@
+{
+  "Utc": "2026-11-25T18:00:27.3045924-03:00",
+  "Publication": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\work\\desktop-publish\\fresh-demo-delivery-20261125-09",
+  "SourceEntries": 152,
+  "SourceMismatches": 0,
+  "ArchiveEntries": 152,
+  "ArchiveMismatches": 0,
+  "OutputEntries": 76,
+  "OutputMismatches": 0,
+  "ReuseBindingEntries": 8,
+  "ReuseBindingMismatches": 0,
+  "WireByScope": [
+    {
+      "Name": "Native final09",
+      "File": "native-normal\\serial-lifecycle.json",
+      "Counts": [
+        {
+          "Name": "EmulatorDiagnostic, RX, PCB-A",
+          "Count": 3
+        },
+        {
+          "Name": "EmulatorDiagnostic, RX, PCB-B",
+          "Count": 1
+        },
+        {
+          "Name": "EmulatorDiagnostic, TX, PCB-A",
+          "Count": 3
+        },
+        {
+          "Name": "EmulatorDiagnostic, TX, PCB-B",
+          "Count": 1
+        },
+        {
+          "Name": "Probe, RX, PCB-A",
+          "Count": 1
+        },
+        {
+          "Name": "Probe, RX, PCB-B",
+          "Count": 1
+        },
+        {
+          "Name": "Probe, TX, PCB-A",
+          "Count": 1
+        },
+        {
+          "Name": "Probe, TX, PCB-B",
+          "Count": 1
+        }
+      ],
+      "DiagnosticTx": 4,
+      "ProbeTx": 2,
+      "OtherTx": 0
+    },
+    {
+      "Name": "Service attempt01 safe refusal",
+      "File": "service-attempt01\\service-wire.json",
+      "Counts": [
+        {
+          "Name": "Probe, RX, PCB-A",
+          "Count": 1
+        },
+        {
+          "Name": "Probe, RX, PCB-B",
+          "Count": 1
+        },
+        {
+          "Name": "Probe, TX, PCB-A",
+          "Count": 1
+        },
+        {
+          "Name": "Probe, TX, PCB-B",
+          "Count": 1
+        }
+      ],
+      "DiagnosticTx": 0,
+      "ProbeTx": 2,
+      "OtherTx": 0
+    },
+    {
+      "Name": "Service attempt02 partial cancellation",
+      "File": "service-attempt02\\service-wire.json",
+      "Counts": [
+        {
+          "Name": "EmulatorDiagnostic, RX, PCB-A",
+          "Count": 1
+        },
+        {
+          "Name": "EmulatorDiagnostic, TX, PCB-A",
+          "Count": 1
+        },
+        {
+          "Name": "Probe, RX, PCB-A",
+          "Count": 1
+        },
+        {
+          "Name": "Probe, RX, PCB-B",
+          "Count": 1
+        },
+        {
+          "Name": "Probe, TX, PCB-A",
+          "Count": 1
+        },
+        {
+          "Name": "Probe, TX, PCB-B",
+          "Count": 1
+        }
+      ],
+      "DiagnosticTx": 1,
+      "ProbeTx": 2,
+      "OtherTx": 0
+    },
+    {
+      "Name": "Same-data final09 native reopen",
+      "File": "native-reopen\\serial-lifecycle.json",
+      "Counts": [
+        {
+          "Name": "Probe, RX, PCB-A",
+          "Count": 1
+        },
+        {
+          "Name": "Probe, RX, PCB-B",
+          "Count": 1
+        },
+        {
+          "Name": "Probe, TX, PCB-A",
+          "Count": 1
+        },
+        {
+          "Name": "Probe, TX, PCB-B",
+          "Count": 1
+        }
+      ],
+      "DiagnosticTx": 0,
+      "ProbeTx": 2,
+      "OtherTx": 0
+    }
+  ],
+  "OwnFinal09DiagnosticTx": 5,
+  "OwnFinal09DiagnosticReplies": 5,
+  "OwnFinal09UniqueSignals": 5,
+  "DiagnosticDurationsCorrect": true,
+  "SelectedReopenTables": [
+    {
+      "Table": "AccountRow",
+      "BeforeRows": 3,
+      "AfterRows": 3,
+      "ExactSelectedRowsEqual": true
+    },
+    {
+      "Table": "LedgerRow",
+      "BeforeRows": 0,
+      "AfterRows": 0,
+      "ExactSelectedRowsEqual": true
+    },
+    {
+      "Table": "SlotRow",
+      "BeforeRows": 29,
+      "AfterRows": 29,
+      "ExactSelectedRowsEqual": true
+    },
+    {
+      "Table": "HoldRow",
+      "BeforeRows": 0,
+      "AfterRows": 0,
+      "ExactSelectedRowsEqual": true
+    },
+    {
+      "Table": "PurchaseRow",
+      "BeforeRows": 0,
+      "AfterRows": 0,
+      "ExactSelectedRowsEqual": true
+    },
+    {
+      "Table": "UnitRow",
+      "BeforeRows": 0,
+      "AfterRows": 0,
+      "ExactSelectedRowsEqual": true
+    },
+    {
+      "Table": "AttemptRow",
+      "BeforeRows": 0,
+      "AfterRows": 0,
+      "ExactSelectedRowsEqual": true
+    },
+    {
+      "Table": "OutboxRow",
+      "BeforeRows": 271,
+      "AfterRows": 271,
+      "ExactSelectedRowsEqual": true
+    },
+    {
+      "Table": "MovementRow",
+      "BeforeRows": 5,
+      "AfterRows": 5,
+      "ExactSelectedRowsEqual": true
+    },
+    {
+      "Table": "ResolutionRow",
+      "BeforeRows": 0,
+      "AfterRows": 0,
+      "ExactSelectedRowsEqual": true
+    },
+    {
+      "Table": "AuditRow",
+      "BeforeRows": 131,
+      "AfterRows": 131,
+      "ExactSelectedRowsEqual": true
+    },
+    {
+      "Table": "OperationRow",
+      "BeforeRows": 32,
+      "AfterRows": 32,
+      "ExactSelectedRowsEqual": true
+    }
+  ],
+  "ReopenAllSelectedRowsEqual": true,
+  "ServiceCancelSlotBusinessFieldsUnchanged": true,
+  "FinalSlots": 29,
+  "FinalSelectedSlots": [
+    {
+      "SlotId": "cc2662a4-865a-4b8b-82f5-5f404c6089f4",
+      "Label": "S1",
+      "OnHand": 9,
+      "Enabled": 1,
+      "Revision": 17,
+      "BusyUntilUtc": "2026-11-25T17:54:34.7581564-03:00"
+    },
+    {
+      "SlotId": "7abc1266-53c5-43bc-8f27-69257fcf422e",
+      "Label": "A1",
+      "OnHand": 1,
+      "Enabled": 1,
+      "Revision": 7,
+      "BusyUntilUtc": "2026-11-25T17:50:04.7083363-03:00"
+    },
+    {
+      "SlotId": "e993553d-1fde-4885-b034-0c6b032fa6c2",
+      "Label": "A2",
+      "OnHand": 1,
+      "Enabled": 1,
+      "Revision": 7,
+      "BusyUntilUtc": "2026-11-25T17:50:04.7083363-03:00"
+    },
+    {
+      "SlotId": "cf149dd8-9726-4ef7-9fca-dc4c20f3da21",
+      "Label": "S4",
+      "OnHand": 0,
+      "Enabled": 1,
+      "Revision": 5,
+      "BusyUntilUtc": "2026-11-25T17:54:34.7581564-03:00"
+    }
+  ],
+  "Ledger": 0,
+  "Purchases": 0,
+  "Units": 0,
+  "Holds": 0,
+  "Attempts": 0,
+  "Movements": 5,
+  "LocalEvents": 271,
+  "RemoteEvents": 271,
+  "DistinctLocalEventIds": 271,
+  "DistinctRemoteEventIds": 271,
+  "ReceiptFieldMismatches": 0,
+  "AllOutboxRowsAcknowledged": true,
+  "SyncResult": {
+    "Passed": true,
+    "NoWpf": true,
+    "NoEmulator": true,
+    "NoSerialAdapter": true,
+    "TransportEventCount": 0,
+    "Ticks": [
+      {
+        "PendingCount": 0,
+        "ConflictCount": 0,
+        "OldestPendingUtc": null,
+        "LastSuccessUtc": "2026-11-25T17:59:47.9181744-03:00",
+        "Running": false
+      }
+    ],
+    "BusinessTables": [
+      {
+        "Table": "AccountRow",
+        "Unchanged": true
+      },
+      {
+        "Table": "LedgerRow",
+        "Unchanged": true
+      },
+      {
+        "Table": "SlotRow",
+        "Unchanged": true
+      },
+      {
+        "Table": "HoldRow",
+        "Unchanged": true
+      },
+      {
+        "Table": "PurchaseRow",
+        "Unchanged": true
+      },
+      {
+        "Table": "UnitRow",
+        "Unchanged": true
+      },
+      {
+        "Table": "AttemptRow",
+        "Unchanged": true
+      },
+      {
+        "Table": "MovementRow",
+        "Unchanged": true
+      },
+      {
+        "Table": "ResolutionRow",
+        "Unchanged": true
+      },
+      {
+        "Table": "AuditRow",
+        "Unchanged": true
+      },
+      {
+        "Table": "OperationRow",
+        "Unchanged": true
+      }
+    ]
+  },
+  "KeyIdentity": [
+    {
+      "File": "fresh-demo.dpapi",
+      "Hash": "5E1AC127EBC82755373EB6E14445617EAFFEF1C285D6B49286CA8AD71EEA264B",
+      "Unchanged": true
+    },
+    {
+      "File": "identity.dpapi",
+      "Hash": "0E8C4381002FA855362A4F39B3524A2DAF472B0A40E49D945C7999471936F9D9",
+      "Unchanged": true
+    }
+  ],
+  "NativeObserver": {
+    "Pid": 33596,
+    "FirstShows": [
+      {
+        "Utc": "2026-11-25T17:41:16.448071-03:00",
+        "NativeEventTimeMs": 93312296,
+        "Event": "SHOW",
+        "IsRootWindow": true,
+        "IsUnowned": true,
+        "Visible": true,
+        "Pid": 9228,
+        "ProcessStartUtc": "2026-11-25T20:41:15.4799951Z",
+        "Executable": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\work\\desktop-publish\\fresh-demo-delivery-20261125-09\\DungeonMarketplace.Desktop.exe",
+        "Hwnd": 5050490,
+        "RectRead": true,
+        "Left": 2552,
+        "Top": -356,
+        "Right": 3648,
+        "Bottom": 1532,
+        "Dpi": 96,
+        "IsZoomed": true,
+        "MonitorHandle": 131073,
+        "IsTargetMonitor": true,
+        "MonitorInfoRead": true,
+        "MonitorBounds": {
+          "Left": 2560,
+          "Top": -348,
+          "Right": 3640,
+          "Bottom": 1572
+        },
+        "WorkArea": {
+          "Left": 2560,
+          "Top": -348,
+          "Right": 3640,
+          "Bottom": 1524
+        },
+        "ExtendedFrameRead": true,
+        "ExtendedFrameBounds": {
+          "Left": 2560,
+          "Top": -348,
+          "Right": 3640,
+          "Bottom": 1524
+        },
+        "NativeRectCoversWorkArea": true,
+        "ExtendedFrameMatchesWorkArea": true,
+        "WindowPlacementRead": true,
+        "WindowPlacementShowCommand": 3,
+        "NormalPlacementWorkspaceRaw": {
+          "Left": 2700,
+          "Top": -200,
+          "Right": 3800,
+          "Bottom": 700
+        }
+      },
+      {
+        "Utc": "2026-11-25T17:55:09.2929418-03:00",
+        "NativeEventTimeMs": 94145156,
+        "Event": "SHOW",
+        "IsRootWindow": true,
+        "IsUnowned": true,
+        "Visible": true,
+        "Pid": 35044,
+        "ProcessStartUtc": "2026-11-25T20:55:08.2684217Z",
+        "Executable": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\work\\desktop-publish\\fresh-demo-delivery-20261125-09\\DungeonMarketplace.Desktop.exe",
+        "Hwnd": 14423574,
+        "RectRead": true,
+        "Left": 2552,
+        "Top": -356,
+        "Right": 3648,
+        "Bottom": 1532,
+        "Dpi": 96,
+        "IsZoomed": true,
+        "MonitorHandle": 131073,
+        "IsTargetMonitor": true,
+        "MonitorInfoRead": true,
+        "MonitorBounds": {
+          "Left": 2560,
+          "Top": -348,
+          "Right": 3640,
+          "Bottom": 1572
+        },
+        "WorkArea": {
+          "Left": 2560,
+          "Top": -348,
+          "Right": 3640,
+          "Bottom": 1524
+        },
+        "ExtendedFrameRead": true,
+        "ExtendedFrameBounds": {
+          "Left": 2560,
+          "Top": -348,
+          "Right": 3640,
+          "Bottom": 1524
+        },
+        "NativeRectCoversWorkArea": true,
+        "ExtendedFrameMatchesWorkArea": true,
+        "WindowPlacementRead": true,
+        "WindowPlacementShowCommand": 3,
+        "NormalPlacementWorkspaceRaw": {
+          "Left": 2700,
+          "Top": -200,
+          "Right": 3800,
+          "Bottom": 700
+        }
+      }
+    ],
+    "SampleCount": 18809,
+    "AllFirstShowsMaximizedOnTarget": true,
+    "UnexpectedFirstPresentations": 0,
+    "MaximumOneSampledPrimary": true,
+    "IdentityResolutionFailures": 38590,
+    "Limit": "Window enumeration is sampled; SHOW event delivery is asynchronous. Maximized first presentation and restore placement are separate checks. This is native evidence, not business or recovery acceptance."
+  },
+  "ExclusiveLocks": [
+    {
+      "File": "marketplace.accdb",
+      "ExclusiveRead": true
+    },
+    {
+      "File": "marketplace.accdb.writer.lock",
+      "ExclusiveRead": true
+    }
+  ],
+  "AccessSidecarExists": false,
+  "RemainingOwnedProcesses": [],
+  "SharedSqlClosure": "Coordinator independent SELECT-only outputs/operator-followup-01/coordinator-sql-closure-final.json at2026-11-25T21:00:29.4621479UTC; separately attributed; earlier20:56snapshot retained"
+}

@@ -1,0 +1,33 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net9.0-windows</TargetFramework>
+    <UseWPF>true</UseWPF>
+    <Prefer32Bit>false</Prefer32Bit>
+    <NekoLibWatchdogAutoBootstrap>true</NekoLibWatchdogAutoBootstrap>
+    <NekoLibWatchdogHostingMode>Sidecar</NekoLibWatchdogHostingMode>
+    <NekoLibWatchdogHostDeploy>true</NekoLibWatchdogHostDeploy>
+    <NekoLibWatchdogHostRid>win-x64</NekoLibWatchdogHostRid>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="../DungeonMarketplace.Core/DungeonMarketplace.Core.csproj" />
+    <PackageReference Include="NekoLib.Core" Version="[1.4.0]" />
+    <PackageReference Include="NekoLib.Logging" Version="[1.4.0]" />
+    <PackageReference Include="NekoLib.Telemetry" Version="[1.4.0]" />
+    <PackageReference Include="NekoLib.Inspection" Version="[1.4.0]" />
+    <PackageReference Include="NekoLib.Diagnostics" Version="[1.4.0]" />
+    <PackageReference Include="NekoLib.Diagnostics.Windows" Version="[1.4.0]" />
+    <PackageReference Include="NekoLib.Http" Version="[1.4.0]" />
+    <PackageReference Include="NekoLib.Navigation" Version="[1.4.0]" />
+    <PackageReference Include="NekoLib.Navigation.Wpf" Version="[1.4.0]" />
+    <PackageReference Include="NekoLib.Data" Version="[1.4.0]" />
+    <PackageReference Include="NekoLib.Mvvm" Version="[1.4.0]" />
+    <PackageReference Include="NekoLib.Devices" Version="[1.4.0]" />
+    <PackageReference Include="NekoLib.Pipes" Version="[1.4.0]" />
+    <PackageReference Include="NekoLib.Watchdog" Version="[1.4.0]" />
+    <PackageReference Include="NekoLib.Watchdog.Host" Version="[1.4.0]" />
+    <PackageReference Include="System.Data.OleDb" Version="[9.0.23]" />
+    <PackageReference Include="Microsoft.Data.SqlClient" Version="[7.1.2]" />
+  </ItemGroup>
+</Project>

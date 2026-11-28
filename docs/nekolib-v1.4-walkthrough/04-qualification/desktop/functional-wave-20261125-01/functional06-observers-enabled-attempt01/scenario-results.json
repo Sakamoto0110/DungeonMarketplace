@@ -1,0 +1,3111 @@
+{
+  "Passed": true,
+  "Scenario": "functional-observers",
+  "Pid": 39736,
+  "ElapsedMs": 11045,
+  "Steps": [
+    {
+      "Id": "login-adverse-adventurer-0",
+      "Passed": true,
+      "Utc": "2026-11-25T14:37:53.7149273+00:00",
+      "Evidence": {
+        "LastAuthenticationResult": 0,
+        "User": {
+          "UserId": "f361cb83-56d9-4309-8576-963a0c1d9287",
+          "Username": "adverse-adventurer",
+          "Role": 0
+        }
+      }
+    },
+    {
+      "Id": "conservative-reuse-deadline-S1",
+      "Passed": true,
+      "Utc": "2026-11-25T14:37:55.6901001+00:00",
+      "Evidence": {
+        "Slot": {
+          "SlotId": "01701f81-2ebc-470f-916f-10feb5cf2606",
+          "Kind": 0,
+          "BoardId": "PCB-A",
+          "Address": 0,
+          "Label": "S1",
+          "ProductId": "44dcd709-049d-4b16-9277-1db48a97ca52",
+          "ExemplarId": null,
+          "Capacity": 10,
+          "OnHand": 4,
+          "Held": 0,
+          "Enabled": true,
+          "Busy": false,
+          "HasUnknown": false,
+          "Revision": 22
+        },
+        "ElapsedMs": 1954,
+        "Scope": "Actual persisted recovery deadline honored; no clock acceleration or reset"
+      }
+    },
+    {
+      "Id": "passive-snapshot-no-business-effects",
+      "Passed": true,
+      "Utc": "2026-11-25T14:37:56.0115738+00:00",
+      "Evidence": {
+        "ElapsedMs": 109,
+        "Snapshot": {
+          "CapturedUtc": "2026-11-25T14:37:55.8194857Z",
+          "Operations": [
+            {
+              "Sequence": 1,
+              "TimestampUtc": "2026-11-25T14:37:53.0986823Z",
+              "Module": "Marketplace",
+              "Operation": "Recover",
+              "Payload": {
+                "Utc": "2026-11-25T14:37:52.9662687+00:00",
+                "Kind": "Recover",
+                "OperationId": "bb5f1b25-30b4-4fec-a6f5-d5e55422f47d",
+                "Events": [
+                  {
+                    "EventId": "497faae1-ad46-4c61-b417-da79c6edadcf",
+                    "TransactionId": "ef562527-a972-48a8-8ed1-05348c0c345d",
+                    "EventType": "ConservativeReuseDeadline",
+                    "StreamId": "slot:01701f81-2ebc-470f-916f-10feb5cf2606"
+                  },
+                  {
+                    "EventId": "357ecd2c-6fc7-4956-ba83-222b7db186cb",
+                    "TransactionId": "ef562527-a972-48a8-8ed1-05348c0c345d",
+                    "EventType": "ConservativeReuseDeadline",
+                    "StreamId": "slot:53be5946-f3d9-4056-8641-aa79799b18cb"
+                  }
+                ],
+                "Units": []
+              }
+            },
+            {
+              "Sequence": 2,
+              "TimestampUtc": "2026-11-25T14:37:53.1009686Z",
+              "Module": "Marketplace",
+              "Operation": "serial",
+              "Payload": {
+                "Utc": "2026-11-25T14:37:53.0968827+00:00",
+                "BoardId": "PCB-A",
+                "Direction": "TX",
+                "Purpose": "Probe",
+                "AttemptId": null,
+                "ByteCount": 7
+              }
+            },
+            {
+              "Sequence": 3,
+              "TimestampUtc": "2026-11-25T14:37:53.1230243Z",
+              "Module": "Marketplace",
+              "Operation": "serial",
+              "Payload": {
+                "Utc": "2026-11-25T14:37:53.1223199+00:00",
+                "BoardId": "PCB-A",
+                "Direction": "RX",
+                "Purpose": "Probe",
+                "AttemptId": null,
+                "ByteCount": 56
+              }
+            },
+            {
+              "Sequence": 4,
+              "TimestampUtc": "2026-11-25T14:37:53.1377115Z",
+              "Module": "Marketplace",
+              "Operation": "serial",
+              "Payload": {
+                "Utc": "2026-11-25T14:37:53.136934+00:00",
+                "BoardId": "PCB-B",
+                "Direction": "TX",
+                "Purpose": "Probe",
+                "AttemptId": null,
+                "ByteCount": 7
+              }
+            },
+            {
+              "Sequence": 5,
+              "TimestampUtc": "2026-11-25T14:37:53.1684212Z",
+              "Module": "Marketplace",
+              "Operation": "serial",
+              "Payload": {
+                "Utc": "2026-11-25T14:37:53.1675236+00:00",
+                "BoardId": "PCB-B",
+                "Direction": "RX",
+                "Purpose": "Probe",
+                "AttemptId": null,
+                "ByteCount": 15
+              }
+            },
+            {
+              "Sequence": 6,
+              "TimestampUtc": "2026-11-25T14:37:53.4862912Z",
+              "Module": "Navigation",
+              "Operation": "IdleConfigured",
+              "Payload": {
+                "runtimeId": "9ab5eec81afd4ae08b264a6bddd6a44b",
+                "intervalMs": 120000,
+                "decision": "Configured",
+                "success": true,
+                "errorType": null,
+                "durationMs": 0,
+                "timestampUtc": "2026-11-25T14:37:53.484324Z"
+              }
+            },
+            {
+              "Sequence": 7,
+              "TimestampUtc": "2026-11-25T14:37:53.491074Z",
+              "Module": "Navigation",
+              "Operation": "NavigationStarted",
+              "Payload": {
+                "runtimeId": "9ab5eec81afd4ae08b264a6bddd6a44b",
+                "requestId": "5aaddb4a353645a096461773d8877cea",
+                "trigger": "Idle",
+                "from": null,
+                "to": "DungeonMarketplace.Desktop.IdlePage",
+                "requestedLoadMode": "ShowImmediately",
+                "back": false,
+                "timestampUtc": "2026-11-25T14:37:53.4899732Z"
+              }
+            },
+            {
+              "Sequence": 8,
+              "TimestampUtc": "2026-11-25T14:37:53.5076225Z",
+              "Module": "Navigation",
+              "Operation": "Navigating",
+              "Payload": {
+                "runtimeId": "9ab5eec81afd4ae08b264a6bddd6a44b",
+                "requestId": "5aaddb4a353645a096461773d8877cea",
+                "attemptId": "59dc168f7a3c45c392e62633f606cc72",
+                "parentAttemptId": null,
+                "redirectDepth": 0,
+                "trigger": "Idle",
+                "from": null,
+                "to": "IdlePage",
+                "effectiveLoadMode": "ShowImmediately",
+                "back": false,
+                "timestampUtc": "2026-11-25T14:37:53.5075115Z"
+              }
+            },
+            {
+              "Sequence": 9,
+              "TimestampUtc": "2026-11-25T14:37:53.5535326Z",
+              "Module": "Navigation",
+              "Operation": "Navigated",
+              "Payload": {
+                "hasValue": true,
+                "runtimeId": "9ab5eec81afd4ae08b264a6bddd6a44b",
+                "requestId": "5aaddb4a353645a096461773d8877cea",
+                "attemptId": "59dc168f7a3c45c392e62633f606cc72",
+                "parentAttemptId": null,
+                "redirectDepth": 0,
+                "trigger": "Idle",
+                "from": null,
+                "to": "IdlePage",
+                "success": true,
+                "outcome": "Succeeded",
+                "decision": "Navigated",
+                "failureKind": null,
+                "errorType": null,
+                "stage": "Processing",
+                "loadMode": "ShowImmediately",
+                "reuse": "StrongSingleton",
+                "timeout": false,
+                "back": false,
+                "durationMs": 60,
+                "timestampUtc": "2026-11-25T14:37:53.5503123Z"
+              }
+            },
+            {
+              "Sequence": 10,
+              "TimestampUtc": "2026-11-25T14:37:53.562135Z",
+              "Module": "Navigation",
+              "Operation": "ResetStarted",
+              "Payload": {
+                "runtimeId": "9ab5eec81afd4ae08b264a6bddd6a44b",
+                "decision": "ResetStarted",
+                "success": null,
+                "errorType": null,
+                "durationMs": 0,
+                "timestampUtc": "2026-11-25T14:37:53.5620545Z"
+              }
+            },
+            {
+              "Sequence": 11,
+              "TimestampUtc": "2026-11-25T14:37:53.567335Z",
+              "Module": "Navigation",
+              "Operation": "ResetCompleted",
+              "Payload": {
+                "runtimeId": "9ab5eec81afd4ae08b264a6bddd6a44b",
+                "decision": "ResetCompleted",
+                "success": true,
+                "errorType": null,
+                "durationMs": 5,
+                "timestampUtc": "2026-11-25T14:37:53.5673293Z"
+              }
+            },
+            {
+              "Sequence": 12,
+              "TimestampUtc": "2026-11-25T14:37:53.575778Z",
+              "Module": "Navigation",
+              "Operation": "NavigationStarted",
+              "Payload": {
+                "runtimeId": "9ab5eec81afd4ae08b264a6bddd6a44b",
+                "requestId": "e5a0b93f5b8141e5a92a42bbe17b2bb3",
+                "trigger": "Idle",
+                "from": null,
+                "to": "DungeonMarketplace.Desktop.IdlePage",
+                "requestedLoadMode": "ShowImmediately",
+                "back": false,
+                "timestampUtc": "2026-11-25T14:37:53.5757456Z"
+              }
+            },
+            {
+              "Sequence": 13,
+              "TimestampUtc": "2026-11-25T14:37:53.5762036Z",
+              "Module": "Navigation",
+              "Operation": "Navigating",
+              "Payload": {
+                "runtimeId": "9ab5eec81afd4ae08b264a6bddd6a44b",
+                "requestId": "e5a0b93f5b8141e5a92a42bbe17b2bb3",
+                "attemptId": "c7019fd180fb47fa90cf92d2b04be3bd",
+                "parentAttemptId": null,
+                "redirectDepth": 0,
+                "trigger": "Idle",
+                "from": null,
+                "to": "IdlePage",
+                "effectiveLoadMode": "ShowImmediately",
+                "back": false,
+                "timestampUtc": "2026-11-25T14:37:53.5762008Z"
+              }
+            },
+            {
+              "Sequence": 14,
+              "TimestampUtc": "2026-11-25T14:37:53.5909467Z",
+              "Module": "Navigation",
+              "Operation": "Navigated",
+              "Payload": {
+                "hasValue": true,
+                "runtimeId": "9ab5eec81afd4ae08b264a6bddd6a44b",
+                "requestId": "e5a0b93f5b8141e5a92a42bbe17b2bb3",
+                "attemptId": "c7019fd180fb47fa90cf92d2b04be3bd",
+                "parentAttemptId": null,
+                "redirectDepth": 0,
+                "trigger": "Idle",
+                "from": null,
+                "to": "IdlePage",
+                "success": true,
+                "outcome": "Succeeded",
+                "decision": "Navigated",
+                "failureKind": null,
+                "errorType": null,
+                "stage": "Processing",
+                "loadMode": "ShowImmediately",
+                "reuse": "StrongSingleton",
+                "timeout": false,
+                "back": false,
+                "durationMs": 15,
+                "timestampUtc": "2026-11-25T14:37:53.590902Z"
+              }
+            },
+            {
+              "Sequence": 15,
+              "TimestampUtc": "2026-11-25T14:37:53.6086133Z",
+              "Module": "Navigation",
+              "Operation": "ResetStarted",
+              "Payload": {
+                "runtimeId": "9ab5eec81afd4ae08b264a6bddd6a44b",
+                "decision": "ResetStarted",
+                "success": null,
+                "errorType": null,
+                "durationMs": 0,
+                "timestampUtc": "2026-11-25T14:37:53.6086028Z"
+              }
+            },
+            {
+              "Sequence": 16,
+              "TimestampUtc": "2026-11-25T14:37:53.609157Z",
+              "Module": "Navigation",
+              "Operation": "ResetCompleted",
+              "Payload": {
+                "runtimeId": "9ab5eec81afd4ae08b264a6bddd6a44b",
+                "decision": "ResetCompleted",
+                "success": true,
+                "errorType": null,
+                "durationMs": 0,
+                "timestampUtc": "2026-11-25T14:37:53.6091545Z"
+              }
+            },
+            {
+              "Sequence": 17,
+              "TimestampUtc": "2026-11-25T14:37:53.6108688Z",
+              "Module": "Navigation",
+              "Operation": "NavigationStarted",
+              "Payload": {
+                "runtimeId": "9ab5eec81afd4ae08b264a6bddd6a44b",
+                "requestId": "f3054678feab4b939104a8a509987e92",
+                "trigger": "Idle",
+                "from": null,
+                "to": "DungeonMarketplace.Desktop.IdlePage",
+                "requestedLoadMode": "ShowImmediately",
+                "back": false,
+                "timestampUtc": "2026-11-25T14:37:53.6108542Z"
+              }
+            },
+            {
+              "Sequence": 18,
+              "TimestampUtc": "2026-11-25T14:37:53.610978Z",
+              "Module": "Navigation",
+              "Operation": "Navigating",
+              "Payload": {
+                "runtimeId": "9ab5eec81afd4ae08b264a6bddd6a44b",
+                "requestId": "f3054678feab4b939104a8a509987e92",
+                "attemptId": "8420ea3442164f5996db15abf8308792",
+                "parentAttemptId": null,
+                "redirectDepth": 0,
+                "trigger": "Idle",
+                "from": null,
+                "to": "IdlePage",
+                "effectiveLoadMode": "ShowImmediately",
+                "back": false,
+                "timestampUtc": "2026-11-25T14:37:53.6109758Z"
+              }
+            },
+            {
+              "Sequence": 19,
+              "TimestampUtc": "2026-11-25T14:37:53.6225838Z",
+              "Module": "Navigation",
+              "Operation": "Navigated",
+              "Payload": {
+                "hasValue": true,
+                "runtimeId": "9ab5eec81afd4ae08b264a6bddd6a44b",
+                "requestId": "f3054678feab4b939104a8a509987e92",
+                "attemptId": "8420ea3442164f5996db15abf8308792",
+                "parentAttemptId": null,
+                "redirectDepth": 0,
+                "trigger": "Idle",
+                "from": null,
+                "to": "IdlePage",
+                "success": true,
+                "outcome": "Succeeded",
+                "decision": "Navigated",
+                "failureKind": null,
+                "errorType": null,
+                "stage": "Processing",
+                "loadMode": "ShowImmediately",
+                "reuse": "StrongSingleton",
+                "timeout": false,
+                "back": false,
+                "durationMs": 11,
+                "timestampUtc": "2026-11-25T14:37:53.6225636Z"
+              }
+            }
+          ],
+          "State": {
+            "Marketplace::terminal": {
+              "CommitsObserved": 1,
+              "Recent": [
+                {
+                  "Utc": "2026-11-25T14:37:52.9662687+00:00",
+                  "Kind": "Recover",
+                  "OperationId": "bb5f1b25-30b4-4fec-a6f5-d5e55422f47d",
+                  "Events": [
+                    {
+                      "EventId": "497faae1-ad46-4c61-b417-da79c6edadcf",
+                      "TransactionId": "ef562527-a972-48a8-8ed1-05348c0c345d",
+                      "EventType": "ConservativeReuseDeadline",
+                      "StreamId": "slot:01701f81-2ebc-470f-916f-10feb5cf2606"
+                    },
+                    {
+                      "EventId": "357ecd2c-6fc7-4956-ba83-222b7db186cb",
+                      "TransactionId": "ef562527-a972-48a8-8ed1-05348c0c345d",
+                      "EventType": "ConservativeReuseDeadline",
+                      "StreamId": "slot:53be5946-f3d9-4056-8641-aa79799b18cb"
+                    }
+                  ],
+                  "Units": []
+                },
+                {
+                  "Utc": "2026-11-25T14:37:53.0968827+00:00",
+                  "BoardId": "PCB-A",
+                  "Direction": "TX",
+                  "Purpose": "Probe",
+                  "AttemptId": null,
+                  "ByteCount": 7
+                },
+                {
+                  "Utc": "2026-11-25T14:37:53.1223199+00:00",
+                  "BoardId": "PCB-A",
+                  "Direction": "RX",
+                  "Purpose": "Probe",
+                  "AttemptId": null,
+                  "ByteCount": 56
+                },
+                {
+                  "Utc": "2026-11-25T14:37:53.136934+00:00",
+                  "BoardId": "PCB-B",
+                  "Direction": "TX",
+                  "Purpose": "Probe",
+                  "AttemptId": null,
+                  "ByteCount": 7
+                },
+                {
+                  "Utc": "2026-11-25T14:37:53.1675236+00:00",
+                  "BoardId": "PCB-B",
+                  "Direction": "RX",
+                  "Purpose": "Probe",
+                  "AttemptId": null,
+                  "ByteCount": 15
+                }
+              ]
+            },
+            "Navigation::runtime": {
+              "runtimeId": "9ab5eec81afd4ae08b264a6bddd6a44b",
+              "status": "Running",
+              "lastDecision": "NavigationCompleted",
+              "disposed": false,
+              "currentPage": "DungeonMarketplace.Desktop.IdlePage",
+              "attached": 1,
+              "visible": 1,
+              "updatedUtc": "2026-11-25T14:37:53.6225636Z"
+            },
+            "Navigation::inFlight": {
+              "count": 0,
+              "requests": []
+            },
+            "Navigation::activeAttempts": {
+              "count": 0,
+              "attempts": []
+            },
+            "Navigation::queue": {
+              "depth": 0,
+              "processing": 0,
+              "inFlight": 0
+            },
+            "Navigation::current": {
+              "hasCurrent": true,
+              "name": "IdlePage",
+              "type": "DungeonMarketplace.Desktop.IdlePage",
+              "changedUtc": "2026-11-25T14:37:53.6120361Z"
+            },
+            "Navigation::currentPage": {
+              "hasCurrent": true,
+              "name": "IdlePage",
+              "type": "DungeonMarketplace.Desktop.IdlePage",
+              "changedUtc": "2026-11-25T14:37:53.6120361Z"
+            },
+            "Navigation::lastNavigation": {
+              "hasValue": true,
+              "runtimeId": "9ab5eec81afd4ae08b264a6bddd6a44b",
+              "requestId": "f3054678feab4b939104a8a509987e92",
+              "attemptId": "8420ea3442164f5996db15abf8308792",
+              "parentAttemptId": null,
+              "redirectDepth": 0,
+              "trigger": "Idle",
+              "from": null,
+              "to": "IdlePage",
+              "success": true,
+              "outcome": "Succeeded",
+              "decision": "Navigated",
+              "failureKind": null,
+              "errorType": null,
+              "stage": "Processing",
+              "loadMode": "ShowImmediately",
+              "reuse": "StrongSingleton",
+              "timeout": false,
+              "back": false,
+              "durationMs": 11,
+              "timestampUtc": "2026-11-25T14:37:53.6225636Z"
+            },
+            "Navigation::pages": {
+              "current": "DungeonMarketplace.Desktop.IdlePage",
+              "attached": 1,
+              "visible": 1,
+              "lastPage": "DungeonMarketplace.Desktop.IdlePage",
+              "lastDecision": "CurrentChanged",
+              "lastUpdatedUtc": "2026-11-25T14:37:53.6120361Z",
+              "tracked": [
+                {
+                  "page": "DungeonMarketplace.Desktop.IdlePage",
+                  "decision": "CurrentChanged",
+                  "attached": true,
+                  "visible": true,
+                  "disposed": false,
+                  "updatedUtc": "2026-11-25T14:37:53.6120361Z"
+                }
+              ]
+            },
+            "Navigation::cache": {
+              "strong": 1,
+              "weak": 0,
+              "total": 1
+            },
+            "Navigation::backgroundLoads": {
+              "active": 0,
+              "operations": [],
+              "completed": 0,
+              "discarded": 0,
+              "failed": 0
+            },
+            "Navigation::overlays": {
+              "active": 0,
+              "surfaces": [],
+              "lastTerminal": null
+            },
+            "Navigation::idle": {
+              "status": "Completed",
+              "decision": "Navigated",
+              "intervalMs": 120000,
+              "configuredUtc": "2026-11-25T14:37:53.484324Z",
+              "lastInteractionUtc": null,
+              "lastElapsedUtc": null,
+              "disposedUtc": null,
+              "errorType": null,
+              "navigations": 3,
+              "updatedUtc": "2026-11-25T14:37:53.6225636Z"
+            },
+            "Navigation::stats": {
+              "started": 3,
+              "navigated": 3,
+              "failed": 0,
+              "guardDenied": 0,
+              "timeouts": 0,
+              "backNavigations": 0,
+              "lastStarted": "DungeonMarketplace.Desktop.IdlePage",
+              "lastStartedUtc": "2026-11-25T14:37:53.6108542Z",
+              "requestsStarted": 3,
+              "requestsCompleted": 3,
+              "requestsInFlight": 0,
+              "attemptsStarted": 3,
+              "attemptsCompleted": 3,
+              "activeAttempts": 0,
+              "queueDepth": 0,
+              "guardTimeouts": 0,
+              "redirects": 0,
+              "noHistory": 0,
+              "discarded": 0,
+              "idleNavigations": 3,
+              "backgroundCompleted": 0,
+              "backgroundDiscarded": 0,
+              "backgroundFailed": 0,
+              "blankShellDetections": 0
+            },
+            "Navigation::registry": {
+              "count": 10,
+              "pages": [
+                {
+                  "name": "ConfirmDialog",
+                  "type": "DungeonMarketplace.Desktop.ConfirmDialog",
+                  "role": "Normal",
+                  "reuse": "Transient",
+                  "loadMode": "ShowImmediately",
+                  "allowAnonymous": false,
+                  "keepAttached": false,
+                  "tagCount": 0,
+                  "hasGuard": false
+                },
+                {
+                  "name": "DefaultLoadingMask",
+                  "type": "NekoLib.Navigation.Wpf.Defaults.DefaultLoadingMask",
+                  "role": "Normal",
+                  "reuse": "Transient",
+                  "loadMode": "ShowImmediately",
+                  "allowAnonymous": false,
+                  "keepAttached": false,
+                  "tagCount": 0,
+                  "hasGuard": false
+                },
+                {
+                  "name": "HomePage",
+                  "type": "DungeonMarketplace.Desktop.HomePage",
+                  "role": "Normal",
+                  "reuse": "StrongSingleton",
+                  "loadMode": "ShowImmediately",
+                  "allowAnonymous": false,
+                  "keepAttached": false,
+                  "tagCount": 0,
+                  "hasGuard": false
+                },
+                {
+                  "name": "IdlePage",
+                  "type": "DungeonMarketplace.Desktop.IdlePage",
+                  "role": "Idle",
+                  "reuse": "StrongSingleton",
+                  "loadMode": "ShowImmediately",
+                  "allowAnonymous": false,
+                  "keepAttached": false,
+                  "tagCount": 0,
+                  "hasGuard": false
+                },
+                {
+                  "name": "LockerPage",
+                  "type": "DungeonMarketplace.Desktop.LockerPage",
+                  "role": "Normal",
+                  "reuse": "WeakSingleton",
+                  "loadMode": "LoadInBackground",
+                  "allowAnonymous": false,
+                  "keepAttached": false,
+                  "tagCount": 0,
+                  "hasGuard": false
+                },
+                {
+                  "name": "LoginDialog",
+                  "type": "DungeonMarketplace.Desktop.LoginDialog",
+                  "role": "Normal",
+                  "reuse": "Transient",
+                  "loadMode": "ShowImmediately",
+                  "allowAnonymous": false,
+                  "keepAttached": false,
+                  "tagCount": 0,
+                  "hasGuard": false
+                },
+                {
+                  "name": "RegistrationDialog",
+                  "type": "DungeonMarketplace.Desktop.RegistrationDialog",
+                  "role": "Normal",
+                  "reuse": "Transient",
+                  "loadMode": "ShowImmediately",
+                  "allowAnonymous": false,
+                  "keepAttached": false,
+                  "tagCount": 0,
+                  "hasGuard": false
+                },
+                {
+                  "name": "SpringPage",
+                  "type": "DungeonMarketplace.Desktop.SpringPage",
+                  "role": "Normal",
+                  "reuse": "WeakSingleton",
+                  "loadMode": "LoadBeforeShow",
+                  "allowAnonymous": false,
+                  "keepAttached": false,
+                  "tagCount": 0,
+                  "hasGuard": false
+                },
+                {
+                  "name": "StaffPage",
+                  "type": "DungeonMarketplace.Desktop.StaffPage",
+                  "role": "Normal",
+                  "reuse": "Transient",
+                  "loadMode": "ShowImmediately",
+                  "allowAnonymous": false,
+                  "keepAttached": false,
+                  "tagCount": 0,
+                  "hasGuard": true
+                },
+                {
+                  "name": "WalletPage",
+                  "type": "DungeonMarketplace.Desktop.WalletPage",
+                  "role": "Normal",
+                  "reuse": "Transient",
+                  "loadMode": "ShowImmediately",
+                  "allowAnonymous": false,
+                  "keepAttached": false,
+                  "tagCount": 0,
+                  "hasGuard": true
+                }
+              ]
+            },
+            "Navigation::history": {
+              "canGoBack": false,
+              "canGoForward": false,
+              "backCount": 0,
+              "forwardCount": 0,
+              "back": [],
+              "forward": []
+            },
+            "Navigation::session": {
+              "authenticated": true,
+              "roleCount": 1,
+              "permissionCount": 0
+            }
+          },
+          "Capacity": 512,
+          "TotalRecorded": 19,
+          "EvictedCount": 0
+        },
+        "Before": {
+          "Wallet": {
+            "UserId": "f361cb83-56d9-4309-8576-963a0c1d9287",
+            "PostedCredits": 980,
+            "HeldCredits": 0,
+            "AvailableCredits": 980
+          },
+          "Slots": [
+            {
+              "SlotId": "01701f81-2ebc-470f-916f-10feb5cf2606",
+              "Kind": 0,
+              "BoardId": "PCB-A",
+              "Address": 0,
+              "Label": "S1",
+              "ProductId": "44dcd709-049d-4b16-9277-1db48a97ca52",
+              "ExemplarId": null,
+              "Capacity": 10,
+              "OnHand": 4,
+              "Held": 0,
+              "Enabled": true,
+              "Busy": false,
+              "HasUnknown": false,
+              "Revision": 22
+            },
+            {
+              "SlotId": "53be5946-f3d9-4056-8641-aa79799b18cb",
+              "Kind": 0,
+              "BoardId": "PCB-A",
+              "Address": 1,
+              "Label": "S2",
+              "ProductId": null,
+              "ExemplarId": null,
+              "Capacity": 10,
+              "OnHand": 0,
+              "Held": 0,
+              "Enabled": false,
+              "Busy": false,
+              "HasUnknown": false,
+              "Revision": 3
+            },
+            {
+              "SlotId": "7f2cdd9c-42e1-4e5e-95ea-d244cd453d10",
+              "Kind": 0,
+              "BoardId": "PCB-A",
+              "Address": 2,
+              "Label": "S3",
+              "ProductId": null,
+              "ExemplarId": null,
+              "Capacity": 10,
+              "OnHand": 0,
+              "Held": 0,
+              "Enabled": true,
+              "Busy": false,
+              "HasUnknown": false,
+              "Revision": 1
+            },
+            {
+              "SlotId": "e97402bf-0c03-42ee-8ee3-21bb1f9236f4",
+              "Kind": 0,
+              "BoardId": "PCB-A",
+              "Address": 3,
+              "Label": "S4",
+              "ProductId": null,
+              "ExemplarId": null,
+              "Capacity": 10,
+              "OnHand": 0,
+              "Held": 0,
+              "Enabled": true,
+              "Busy": false,
+              "HasUnknown": false,
+              "Revision": 1
+            },
+            {
+              "SlotId": "af431541-eae9-4c76-8520-535b46ef6013",
+              "Kind": 0,
+              "BoardId": "PCB-A",
+              "Address": 4,
+              "Label": "S5",
+              "ProductId": null,
+              "ExemplarId": null,
+              "Capacity": 10,
+              "OnHand": 0,
+              "Held": 0,
+              "Enabled": true,
+              "Busy": false,
+              "HasUnknown": false,
+              "Revision": 1
+            },
+            {
+              "SlotId": "fe646419-ccd6-4372-bbfe-171ee6c9c2de",
+              "Kind": 0,
+              "BoardId": "PCB-A",
+              "Address": 5,
+              "Label": "S6",
+              "ProductId": null,
+              "ExemplarId": null,
+              "Capacity": 10,
+              "OnHand": 0,
+              "Held": 0,
+              "Enabled": true,
+              "Busy": false,
+              "HasUnknown": false,
+              "Revision": 1
+            },
+            {
+              "SlotId": "20c3caa4-7d08-4f6d-b771-c986641b0efe",
+              "Kind": 0,
+              "BoardId": "PCB-A",
+              "Address": 6,
+              "Label": "S7",
+              "ProductId": null,
+              "ExemplarId": null,
+              "Capacity": 10,
+              "OnHand": 0,
+              "Held": 0,
+              "Enabled": true,
+              "Busy": false,
+              "HasUnknown": false,
+              "Revision": 1
+            },
+            {
+              "SlotId": "bfa90f8c-74db-485f-a3bb-5a4535c5b5db",
+              "Kind": 0,
+              "BoardId": "PCB-A",
+              "Address": 7,
+              "Label": "S8",
+              "ProductId": null,
+              "ExemplarId": null,
+              "Capacity": 10,
+              "OnHand": 0,
+              "Held": 0,
+              "Enabled": true,
+              "Busy": false,
+              "HasUnknown": false,
+              "Revision": 1
+            },
+            {
+              "SlotId": "d5c45d1d-9b6a-4592-8951-b72750c4335e",
+              "Kind": 0,
+              "BoardId": "PCB-A",
+              "Address": 8,
+              "Label": "S9",
+              "ProductId": null,
+              "ExemplarId": null,
+              "Capacity": 10,
+              "OnHand": 0,
+              "Held": 0,
+              "Enabled": true,
+              "Busy": false,
+              "HasUnknown": false,
+              "Revision": 1
+            },
+            {
+              "SlotId": "563d4118-f5a5-4a8e-971e-23b7426e792f",
+              "Kind": 0,
+              "BoardId": "PCB-A",
+              "Address": 9,
+              "Label": "S10",
+              "ProductId": null,
+              "ExemplarId": null,
+              "Capacity": 10,
+              "OnHand": 0,
+              "Held": 0,
+              "Enabled": true,
+              "Busy": false,
+              "HasUnknown": false,
+              "Revision": 1
+            },
+            {
+              "SlotId": "e288d554-e89d-4284-af46-3f571cdbcc72",
+              "Kind": 0,
+              "BoardId": "PCB-A",
+              "Address": 10,
+              "Label": "S11",
+              "ProductId": null,
+              "ExemplarId": null,
+              "Capacity": 10,
+              "OnHand": 0,
+              "Held": 0,
+              "Enabled": true,
+              "Busy": false,
+              "HasUnknown": false,
+              "Revision": 1
+            },
+            {
+              "SlotId": "c1152a29-f6c5-4a2f-9f6a-c1fb3bacaac3",
+              "Kind": 0,
+              "BoardId": "PCB-A",
+              "Address": 11,
+              "Label": "S12",
+              "ProductId": null,
+              "ExemplarId": null,
+              "Capacity": 10,
+              "OnHand": 0,
+              "Held": 0,
+              "Enabled": true,
+              "Busy": false,
+              "HasUnknown": false,
+              "Revision": 1
+            },
+            {
+              "SlotId": "8d73f258-9f82-433f-aba7-246b8aac5948",
+              "Kind": 0,
+              "BoardId": "PCB-A",
+              "Address": 12,
+              "Label": "S13",
+              "ProductId": null,
+              "ExemplarId": null,
+              "Capacity": 10,
+              "OnHand": 0,
+              "Held": 0,
+              "Enabled": true,
+              "Busy": false,
+              "HasUnknown": false,
+              "Revision": 1
+            },
+            {
+              "SlotId": "06d3d4ed-67c5-4f32-b1fd-707e8bf8605c",
+              "Kind": 0,
+              "BoardId": "PCB-A",
+              "Address": 13,
+              "Label": "S14",
+              "ProductId": null,
+              "ExemplarId": null,
+              "Capacity": 10,
+              "OnHand": 0,
+              "Held": 0,
+              "Enabled": true,
+              "Busy": false,
+              "HasUnknown": false,
+              "Revision": 1
+            },
+            {
+              "SlotId": "545e0db2-1c6d-4933-9fff-c52a221b070b",
+              "Kind": 0,
+              "BoardId": "PCB-A",
+              "Address": 14,
+              "Label": "S15",
+              "ProductId": null,
+              "ExemplarId": null,
+              "Capacity": 10,
+              "OnHand": 0,
+              "Held": 0,
+              "Enabled": true,
+              "Busy": false,
+              "HasUnknown": false,
+              "Revision": 1
+            },
+            {
+              "SlotId": "68c57c35-a5d4-47d3-9c8c-1ca099ed23d0",
+              "Kind": 0,
+              "BoardId": "PCB-A",
+              "Address": 15,
+              "Label": "S16",
+              "ProductId": null,
+              "ExemplarId": null,
+              "Capacity": 10,
+              "OnHand": 0,
+              "Held": 0,
+              "Enabled": true,
+              "Busy": false,
+              "HasUnknown": false,
+              "Revision": 1
+            },
+            {
+              "SlotId": "fa269b43-c771-42d0-9c64-940e17f3d73e",
+              "Kind": 1,
+              "BoardId": "PCB-B",
+              "Address": 0,
+              "Label": "A1",
+              "ProductId": "6bcd9195-8e37-4b7d-b4c9-f74dabf196f9",
+              "ExemplarId": "6ec1b093-2a2b-49b4-bb78-266fe2d4b665",
+              "Capacity": 1,
+              "OnHand": 1,
+              "Held": 0,
+              "Enabled": true,
+              "Busy": false,
+              "HasUnknown": false,
+              "Revision": 3
+            },
+            {
+              "SlotId": "bb9dfa86-f7ae-491b-8656-738916364435",
+              "Kind": 1,
+              "BoardId": "PCB-B",
+              "Address": 1,
+              "Label": "A2",
+              "ProductId": null,
+              "ExemplarId": null,
+              "Capacity": 1,
+              "OnHand": 0,
+              "Held": 0,
+              "Enabled": true,
+              "Busy": false,
+              "HasUnknown": false,
+              "Revision": 1
+            },
+            {
+              "SlotId": "4484cd32-73f5-46d5-9b93-d88e4d3bff8d",
+              "Kind": 1,
+              "BoardId": "PCB-B",
+              "Address": 2,
+              "Label": "A3",
+              "ProductId": null,
+              "ExemplarId": null,
+              "Capacity": 1,
+              "OnHand": 0,
+              "Held": 0,
+              "Enabled": true,
+              "Busy": false,
+              "HasUnknown": false,
+              "Revision": 1
+            },
+            {
+              "SlotId": "98216e5f-0e69-4ffd-9e42-f4136b754314",
+              "Kind": 1,
+              "BoardId": "PCB-B",
+              "Address": 3,
+              "Label": "A4",
+              "ProductId": null,
+              "ExemplarId": null,
+              "Capacity": 1,
+              "OnHand": 0,
+              "Held": 0,
+              "Enabled": true,
+              "Busy": false,
+              "HasUnknown": false,
+              "Revision": 1
+            },
+            {
+              "SlotId": "6503c04b-3329-48c1-aeef-1953395e2cb0",
+              "Kind": 1,
+              "BoardId": "PCB-B",
+              "Address": 4,
+              "Label": "A5",
+              "ProductId": null,
+              "ExemplarId": null,
+              "Capacity": 1,
+              "OnHand": 0,
+              "Held": 0,
+              "Enabled": true,
+              "Busy": false,
+              "HasUnknown": false,
+              "Revision": 1
+            },
+            {
+              "SlotId": "776b9826-9b41-49ab-9029-9ecbadabe5b4",
+              "Kind": 1,
+              "BoardId": "PCB-B",
+              "Address": 5,
+              "Label": "B1",
+              "ProductId": null,
+              "ExemplarId": null,
+              "Capacity": 1,
+              "OnHand": 0,
+              "Held": 0,
+              "Enabled": true,
+              "Busy": false,
+              "HasUnknown": false,
+              "Revision": 1
+            },
+            {
+              "SlotId": "0299bd68-754a-42c2-9c9f-a3f916163e41",
+              "Kind": 1,
+              "BoardId": "PCB-B",
+              "Address": 6,
+              "Label": "B2",
+              "ProductId": null,
+              "ExemplarId": null,
+              "Capacity": 1,
+              "OnHand": 0,
+              "Held": 0,
+              "Enabled": true,
+              "Busy": false,
+              "HasUnknown": false,
+              "Revision": 1
+            },
+            {
+              "SlotId": "49b5c68a-db59-4bc7-b1fd-9a2538732c62",
+              "Kind": 1,
+              "BoardId": "PCB-B",
+              "Address": 7,
+              "Label": "B3",
+              "ProductId": null,
+              "ExemplarId": null,
+              "Capacity": 1,
+              "OnHand": 0,
+              "Held": 0,
+              "Enabled": true,
+              "Busy": false,
+              "HasUnknown": false,
+              "Revision": 1
+            },
+            {
+              "SlotId": "82fc717f-5de9-40d1-84a0-3660999cc5e4",
+              "Kind": 1,
+              "BoardId": "PCB-B",
+              "Address": 8,
+              "Label": "B4",
+              "ProductId": null,
+              "ExemplarId": null,
+              "Capacity": 1,
+              "OnHand": 0,
+              "Held": 0,
+              "Enabled": true,
+              "Busy": false,
+              "HasUnknown": false,
+              "Revision": 1
+            },
+            {
+              "SlotId": "aa6674df-1837-4e97-8494-97214c5443cc",
+              "Kind": 1,
+              "BoardId": "PCB-B",
+              "Address": 9,
+              "Label": "B5",
+              "ProductId": null,
+              "ExemplarId": null,
+              "Capacity": 1,
+              "OnHand": 0,
+              "Held": 0,
+              "Enabled": true,
+              "Busy": false,
+              "HasUnknown": false,
+              "Revision": 1
+            },
+            {
+              "SlotId": "eb8419f1-9600-4afd-ab51-4e796eb77f52",
+              "Kind": 1,
+              "BoardId": "PCB-B",
+              "Address": 10,
+              "Label": "C1",
+              "ProductId": null,
+              "ExemplarId": null,
+              "Capacity": 1,
+              "OnHand": 0,
+              "Held": 0,
+              "Enabled": true,
+              "Busy": false,
+              "HasUnknown": false,
+              "Revision": 1
+            },
+            {
+              "SlotId": "b3d17e53-7e6f-4bd1-bbb2-7a858d78bd24",
+              "Kind": 1,
+              "BoardId": "PCB-B",
+              "Address": 11,
+              "Label": "C2",
+              "ProductId": null,
+              "ExemplarId": null,
+              "Capacity": 1,
+              "OnHand": 0,
+              "Held": 0,
+              "Enabled": true,
+              "Busy": false,
+              "HasUnknown": false,
+              "Revision": 1
+            },
+            {
+              "SlotId": "86047869-1660-4384-afa4-b533659e80fb",
+              "Kind": 1,
+              "BoardId": "PCB-B",
+              "Address": 12,
+              "Label": "C3",
+              "ProductId": null,
+              "ExemplarId": null,
+              "Capacity": 1,
+              "OnHand": 0,
+              "Held": 0,
+              "Enabled": true,
+              "Busy": false,
+              "HasUnknown": false,
+              "Revision": 1
+            },
+            {
+              "SlotId": "9a84e46c-f155-49bc-b103-680c524fb810",
+              "Kind": 1,
+              "BoardId": "PCB-B",
+              "Address": 13,
+              "Label": "C4",
+              "ProductId": null,
+              "ExemplarId": null,
+              "Capacity": 1,
+              "OnHand": 0,
+              "Held": 0,
+              "Enabled": true,
+              "Busy": false,
+              "HasUnknown": false,
+              "Revision": 1
+            },
+            {
+              "SlotId": "5846b3ff-2c63-4fb3-877b-e590ce990fee",
+              "Kind": 1,
+              "BoardId": "PCB-B",
+              "Address": 14,
+              "Label": "C5",
+              "ProductId": null,
+              "ExemplarId": null,
+              "Capacity": 1,
+              "OnHand": 0,
+              "Held": 0,
+              "Enabled": true,
+              "Busy": false,
+              "HasUnknown": false,
+              "Revision": 1
+            },
+            {
+              "SlotId": "c1db2db1-6ee2-4f82-8b14-5b2939dcb6b9",
+              "Kind": 1,
+              "BoardId": "PCB-B",
+              "Address": 15,
+              "Label": "D1",
+              "ProductId": null,
+              "ExemplarId": null,
+              "Capacity": 1,
+              "OnHand": 0,
+              "Held": 0,
+              "Enabled": true,
+              "Busy": false,
+              "HasUnknown": false,
+              "Revision": 1
+            },
+            {
+              "SlotId": "d86b149e-c53f-4030-86f5-5e374e011961",
+              "Kind": 1,
+              "BoardId": "PCB-B",
+              "Address": 16,
+              "Label": "D2",
+              "ProductId": null,
+              "ExemplarId": null,
+              "Capacity": 1,
+              "OnHand": 0,
+              "Held": 0,
+              "Enabled": true,
+              "Busy": false,
+              "HasUnknown": false,
+              "Revision": 1
+            },
+            {
+              "SlotId": "f63af8d7-5684-46dd-bc51-a86413942dc1",
+              "Kind": 1,
+              "BoardId": "PCB-B",
+              "Address": 17,
+              "Label": "D3",
+              "ProductId": null,
+              "ExemplarId": null,
+              "Capacity": 1,
+              "OnHand": 0,
+              "Held": 0,
+              "Enabled": true,
+              "Busy": false,
+              "HasUnknown": false,
+              "Revision": 1
+            },
+            {
+              "SlotId": "5f281020-330b-4fe2-ba18-cc3a2708e53b",
+              "Kind": 1,
+              "BoardId": "PCB-B",
+              "Address": 18,
+              "Label": "D4",
+              "ProductId": null,
+              "ExemplarId": null,
+              "Capacity": 1,
+              "OnHand": 0,
+              "Held": 0,
+              "Enabled": true,
+              "Busy": false,
+              "HasUnknown": false,
+              "Revision": 1
+            },
+            {
+              "SlotId": "cb947497-4487-4991-8ca4-c7096336f138",
+              "Kind": 1,
+              "BoardId": "PCB-B",
+              "Address": 19,
+              "Label": "D5",
+              "ProductId": null,
+              "ExemplarId": null,
+              "Capacity": 1,
+              "OnHand": 0,
+              "Held": 0,
+              "Enabled": true,
+              "Busy": false,
+              "HasUnknown": false,
+              "Revision": 1
+            },
+            {
+              "SlotId": "5109f817-f92c-4a79-a35a-ce797469e946",
+              "Kind": 1,
+              "BoardId": "PCB-B",
+              "Address": 20,
+              "Label": "E1",
+              "ProductId": null,
+              "ExemplarId": null,
+              "Capacity": 1,
+              "OnHand": 0,
+              "Held": 0,
+              "Enabled": true,
+              "Busy": false,
+              "HasUnknown": false,
+              "Revision": 1
+            },
+            {
+              "SlotId": "058d081a-ac8f-4c18-b818-67dabd797ac1",
+              "Kind": 1,
+              "BoardId": "PCB-B",
+              "Address": 21,
+              "Label": "E2",
+              "ProductId": null,
+              "ExemplarId": null,
+              "Capacity": 1,
+              "OnHand": 0,
+              "Held": 0,
+              "Enabled": true,
+              "Busy": false,
+              "HasUnknown": false,
+              "Revision": 1
+            },
+            {
+              "SlotId": "4e5f6c00-2747-48b2-8edb-43a803304ca5",
+              "Kind": 1,
+              "BoardId": "PCB-B",
+              "Address": 22,
+              "Label": "E3",
+              "ProductId": null,
+              "ExemplarId": null,
+              "Capacity": 1,
+              "OnHand": 0,
+              "Held": 0,
+              "Enabled": true,
+              "Busy": false,
+              "HasUnknown": false,
+              "Revision": 1
+            },
+            {
+              "SlotId": "c29d66f3-3b60-4fd2-a445-0a7071bac9f8",
+              "Kind": 1,
+              "BoardId": "PCB-B",
+              "Address": 23,
+              "Label": "E4",
+              "ProductId": null,
+              "ExemplarId": null,
+              "Capacity": 1,
+              "OnHand": 0,
+              "Held": 0,
+              "Enabled": true,
+              "Busy": false,
+              "HasUnknown": false,
+              "Revision": 1
+            },
+            {
+              "SlotId": "c29a98b6-d293-410b-8604-6cb94e51c03a",
+              "Kind": 1,
+              "BoardId": "PCB-B",
+              "Address": 24,
+              "Label": "E5",
+              "ProductId": null,
+              "ExemplarId": null,
+              "Capacity": 1,
+              "OnHand": 0,
+              "Held": 0,
+              "Enabled": true,
+              "Busy": false,
+              "HasUnknown": false,
+              "Revision": 1
+            }
+          ],
+          "History": [
+            {
+              "PurchaseId": "32c24510-1006-4548-906f-df5a77253fef",
+              "UserId": "f361cb83-56d9-4309-8576-963a0c1d9287",
+              "SlotId": "01701f81-2ebc-470f-916f-10feb5cf2606",
+              "RequestedQuantity": 3,
+              "State": 5,
+              "Units": [
+                {
+                  "UnitId": "cd05571b-e0ea-4abc-874d-dbae1325631e",
+                  "UnitIndex": 1,
+                  "AttemptId": "b9c75434-d349-4654-83e9-c20642137191",
+                  "State": 2,
+                  "UnitPriceCredits": 10
+                },
+                {
+                  "UnitId": "46af6c75-a259-46e3-94d3-29d85b1d402c",
+                  "UnitIndex": 2,
+                  "AttemptId": "92cde3ad-7a13-4d74-8125-917dfdb82327",
+                  "State": 2,
+                  "UnitPriceCredits": 10
+                },
+                {
+                  "UnitId": "3e0e5b2e-dfd1-489a-b177-4d854eb8444f",
+                  "UnitIndex": 3,
+                  "AttemptId": null,
+                  "State": 4,
+                  "UnitPriceCredits": 10
+                }
+              ],
+              "CreatedUtc": "2026-11-25T14:32:49.1608243+00:00",
+              "UpdatedUtc": "2026-11-25T14:33:00.4228794+00:00",
+              "AuthorizedTotalCredits": 30,
+              "PostedTotalCredits": 20,
+              "HeldTotalCredits": 0
+            },
+            {
+              "PurchaseId": "6df3b9a2-e3f3-4182-841f-2cecb7322bfa",
+              "UserId": "f361cb83-56d9-4309-8576-963a0c1d9287",
+              "SlotId": "01701f81-2ebc-470f-916f-10feb5cf2606",
+              "RequestedQuantity": 1,
+              "State": 3,
+              "Units": [
+                {
+                  "UnitId": "babaaa10-a69a-40b5-ba84-e914e8c5abd7",
+                  "UnitIndex": 1,
+                  "AttemptId": "a1730a89-f347-473d-b7db-1e7b28de0df6",
+                  "State": 3,
+                  "UnitPriceCredits": 99
+                }
+              ],
+              "CreatedUtc": "2026-11-25T14:35:02.0396082+00:00",
+              "UpdatedUtc": "2026-11-25T14:35:10.6101914+00:00",
+              "AuthorizedTotalCredits": 99,
+              "PostedTotalCredits": 0,
+              "HeldTotalCredits": 0
+            },
+            {
+              "PurchaseId": "b8d9b3f2-f365-4463-809d-8cb0c46b68f3",
+              "UserId": "f361cb83-56d9-4309-8576-963a0c1d9287",
+              "SlotId": "01701f81-2ebc-470f-916f-10feb5cf2606",
+              "RequestedQuantity": 1,
+              "State": 3,
+              "Units": [
+                {
+                  "UnitId": "4afd820e-7f94-404a-8289-d99b11a7c312",
+                  "UnitIndex": 1,
+                  "AttemptId": "3bf9be5a-902d-46a6-bf87-5cc0f8165aa8",
+                  "State": 3,
+                  "UnitPriceCredits": 99
+                }
+              ],
+              "CreatedUtc": "2026-11-25T14:35:42.0526874+00:00",
+              "UpdatedUtc": "2026-11-25T14:35:55.6386542+00:00",
+              "AuthorizedTotalCredits": 99,
+              "PostedTotalCredits": 0,
+              "HeldTotalCredits": 0
+            }
+          ],
+          "Sync": {
+            "PendingCount": 2,
+            "ConflictCount": 0,
+            "OldestPendingUtc": "2026-11-25T14:37:52.9662687+00:00",
+            "LastSuccessUtc": "2026-11-25T14:37:20.9967953+00:00",
+            "Running": false
+          },
+          "Counters": [
+            {
+              "BoardId": "PCB-A",
+              "ActuationCommands": 0,
+              "ReadOnlyProbes": 1,
+              "ActuationTxBytes": 0,
+              "ProbeTxBytes": 7,
+              "ResynchronizationTxBytes": 0,
+              "RxBytes": 56,
+              "Quarantined": false
+            },
+            {
+              "BoardId": "PCB-B",
+              "ActuationCommands": 0,
+              "ReadOnlyProbes": 1,
+              "ActuationTxBytes": 0,
+              "ProbeTxBytes": 7,
+              "ResynchronizationTxBytes": 0,
+              "RxBytes": 15,
+              "Quarantined": false
+            }
+          ]
+        },
+        "After": {
+          "Wallet": {
+            "UserId": "f361cb83-56d9-4309-8576-963a0c1d9287",
+            "PostedCredits": 980,
+            "HeldCredits": 0,
+            "AvailableCredits": 980
+          },
+          "Slots": [
+            {
+              "SlotId": "01701f81-2ebc-470f-916f-10feb5cf2606",
+              "Kind": 0,
+              "BoardId": "PCB-A",
+              "Address": 0,
+              "Label": "S1",
+              "ProductId": "44dcd709-049d-4b16-9277-1db48a97ca52",
+              "ExemplarId": null,
+              "Capacity": 10,
+              "OnHand": 4,
+              "Held": 0,
+              "Enabled": true,
+              "Busy": false,
+              "HasUnknown": false,
+              "Revision": 22
+            },
+            {
+              "SlotId": "53be5946-f3d9-4056-8641-aa79799b18cb",
+              "Kind": 0,
+              "BoardId": "PCB-A",
+              "Address": 1,
+              "Label": "S2",
+              "ProductId": null,
+              "ExemplarId": null,
+              "Capacity": 10,
+              "OnHand": 0,
+              "Held": 0,
+              "Enabled": false,
+              "Busy": false,
+              "HasUnknown": false,
+              "Revision": 3
+            },
+            {
+              "SlotId": "7f2cdd9c-42e1-4e5e-95ea-d244cd453d10",
+              "Kind": 0,
+              "BoardId": "PCB-A",
+              "Address": 2,
+              "Label": "S3",
+              "ProductId": null,
+              "ExemplarId": null,
+              "Capacity": 10,
+              "OnHand": 0,
+              "Held": 0,
+              "Enabled": true,
+              "Busy": false,
+              "HasUnknown": false,
+              "Revision": 1
+            },
+            {
+              "SlotId": "e97402bf-0c03-42ee-8ee3-21bb1f9236f4",
+              "Kind": 0,
+              "BoardId": "PCB-A",
+              "Address": 3,
+              "Label": "S4",
+              "ProductId": null,
+              "ExemplarId": null,
+              "Capacity": 10,
+              "OnHand": 0,
+              "Held": 0,
+              "Enabled": true,
+              "Busy": false,
+              "HasUnknown": false,
+              "Revision": 1
+            },
+            {
+              "SlotId": "af431541-eae9-4c76-8520-535b46ef6013",
+              "Kind": 0,
+              "BoardId": "PCB-A",
+              "Address": 4,
+              "Label": "S5",
+              "ProductId": null,
+              "ExemplarId": null,
+              "Capacity": 10,
+              "OnHand": 0,
+              "Held": 0,
+              "Enabled": true,
+              "Busy": false,
+              "HasUnknown": false,
+              "Revision": 1
+            },
+            {
+              "SlotId": "fe646419-ccd6-4372-bbfe-171ee6c9c2de",
+              "Kind": 0,
+              "BoardId": "PCB-A",
+              "Address": 5,
+              "Label": "S6",
+              "ProductId": null,
+              "ExemplarId": null,
+              "Capacity": 10,
+              "OnHand": 0,
+              "Held": 0,
+              "Enabled": true,
+              "Busy": false,
+              "HasUnknown": false,
+              "Revision": 1
+            },
+            {
+              "SlotId": "20c3caa4-7d08-4f6d-b771-c986641b0efe",
+              "Kind": 0,
+              "BoardId": "PCB-A",
+              "Address": 6,
+              "Label": "S7",
+              "ProductId": null,
+              "ExemplarId": null,
+              "Capacity": 10,
+              "OnHand": 0,
+              "Held": 0,
+              "Enabled": true,
+              "Busy": false,
+              "HasUnknown": false,
+              "Revision": 1
+            },
+            {
+              "SlotId": "bfa90f8c-74db-485f-a3bb-5a4535c5b5db",
+              "Kind": 0,
+              "BoardId": "PCB-A",
+              "Address": 7,
+              "Label": "S8",
+              "ProductId": null,
+              "ExemplarId": null,
+              "Capacity": 10,
+              "OnHand": 0,
+              "Held": 0,
+              "Enabled": true,
+              "Busy": false,
+              "HasUnknown": false,
+              "Revision": 1
+            },
+            {
+              "SlotId": "d5c45d1d-9b6a-4592-8951-b72750c4335e",
+              "Kind": 0,
+              "BoardId": "PCB-A",
+              "Address": 8,
+              "Label": "S9",
+              "ProductId": null,
+              "ExemplarId": null,
+              "Capacity": 10,
+              "OnHand": 0,
+              "Held": 0,
+              "Enabled": true,
+              "Busy": false,
+              "HasUnknown": false,
+              "Revision": 1
+            },
+            {
+              "SlotId": "563d4118-f5a5-4a8e-971e-23b7426e792f",
+              "Kind": 0,
+              "BoardId": "PCB-A",
+              "Address": 9,
+              "Label": "S10",
+              "ProductId": null,
+              "ExemplarId": null,
+              "Capacity": 10,
+              "OnHand": 0,
+              "Held": 0,
+              "Enabled": true,
+              "Busy": false,
+              "HasUnknown": false,
+              "Revision": 1
+            },
+            {
+              "SlotId": "e288d554-e89d-4284-af46-3f571cdbcc72",
+              "Kind": 0,
+              "BoardId": "PCB-A",
+              "Address": 10,
+              "Label": "S11",
+              "ProductId": null,
+              "ExemplarId": null,
+              "Capacity": 10,
+              "OnHand": 0,
+              "Held": 0,
+              "Enabled": true,
+              "Busy": false,
+              "HasUnknown": false,
+              "Revision": 1
+            },
+            {
+              "SlotId": "c1152a29-f6c5-4a2f-9f6a-c1fb3bacaac3",
+              "Kind": 0,
+              "BoardId": "PCB-A",
+              "Address": 11,
+              "Label": "S12",
+              "ProductId": null,
+              "ExemplarId": null,
+              "Capacity": 10,
+              "OnHand": 0,
+              "Held": 0,
+              "Enabled": true,
+              "Busy": false,
+              "HasUnknown": false,
+              "Revision": 1
+            },
+            {
+              "SlotId": "8d73f258-9f82-433f-aba7-246b8aac5948",
+              "Kind": 0,
+              "BoardId": "PCB-A",
+              "Address": 12,
+              "Label": "S13",
+              "ProductId": null,
+              "ExemplarId": null,
+              "Capacity": 10,
+              "OnHand": 0,
+              "Held": 0,
+              "Enabled": true,
+              "Busy": false,
+              "HasUnknown": false,
+              "Revision": 1
+            },
+            {
+              "SlotId": "06d3d4ed-67c5-4f32-b1fd-707e8bf8605c",
+              "Kind": 0,
+              "BoardId": "PCB-A",
+              "Address": 13,
+              "Label": "S14",
+              "ProductId": null,
+              "ExemplarId": null,
+              "Capacity": 10,
+              "OnHand": 0,
+              "Held": 0,
+              "Enabled": true,
+              "Busy": false,
+              "HasUnknown": false,
+              "Revision": 1
+            },
+            {
+              "SlotId": "545e0db2-1c6d-4933-9fff-c52a221b070b",
+              "Kind": 0,
+              "BoardId": "PCB-A",
+              "Address": 14,
+              "Label": "S15",
+              "ProductId": null,
+              "ExemplarId": null,
+              "Capacity": 10,
+              "OnHand": 0,
+              "Held": 0,
+              "Enabled": true,
+              "Busy": false,
+              "HasUnknown": false,
+              "Revision": 1
+            },
+            {
+              "SlotId": "68c57c35-a5d4-47d3-9c8c-1ca099ed23d0",
+              "Kind": 0,
+              "BoardId": "PCB-A",
+              "Address": 15,
+              "Label": "S16",
+              "ProductId": null,
+              "ExemplarId": null,
+              "Capacity": 10,
+              "OnHand": 0,
+              "Held": 0,
+              "Enabled": true,
+              "Busy": false,
+              "HasUnknown": false,
+              "Revision": 1
+            },
+            {
+              "SlotId": "fa269b43-c771-42d0-9c64-940e17f3d73e",
+              "Kind": 1,
+              "BoardId": "PCB-B",
+              "Address": 0,
+              "Label": "A1",
+              "ProductId": "6bcd9195-8e37-4b7d-b4c9-f74dabf196f9",
+              "ExemplarId": "6ec1b093-2a2b-49b4-bb78-266fe2d4b665",
+              "Capacity": 1,
+              "OnHand": 1,
+              "Held": 0,
+              "Enabled": true,
+              "Busy": false,
+              "HasUnknown": false,
+              "Revision": 3
+            },
+            {
+              "SlotId": "bb9dfa86-f7ae-491b-8656-738916364435",
+              "Kind": 1,
+              "BoardId": "PCB-B",
+              "Address": 1,
+              "Label": "A2",
+              "ProductId": null,
+              "ExemplarId": null,
+              "Capacity": 1,
+              "OnHand": 0,
+              "Held": 0,
+              "Enabled": true,
+              "Busy": false,
+              "HasUnknown": false,
+              "Revision": 1
+            },
+            {
+              "SlotId": "4484cd32-73f5-46d5-9b93-d88e4d3bff8d",
+              "Kind": 1,
+              "BoardId": "PCB-B",
+              "Address": 2,
+              "Label": "A3",
+              "ProductId": null,
+              "ExemplarId": null,
+              "Capacity": 1,
+              "OnHand": 0,
+              "Held": 0,
+              "Enabled": true,
+              "Busy": false,
+              "HasUnknown": false,
+              "Revision": 1
+            },
+            {
+              "SlotId": "98216e5f-0e69-4ffd-9e42-f4136b754314",
+              "Kind": 1,
+              "BoardId": "PCB-B",
+              "Address": 3,
+              "Label": "A4",
+              "ProductId": null,
+              "ExemplarId": null,
+              "Capacity": 1,
+              "OnHand": 0,
+              "Held": 0,
+              "Enabled": true,
+              "Busy": false,
+              "HasUnknown": false,
+              "Revision": 1
+            },
+            {
+              "SlotId": "6503c04b-3329-48c1-aeef-1953395e2cb0",
+              "Kind": 1,
+              "BoardId": "PCB-B",
+              "Address": 4,
+              "Label": "A5",
+              "ProductId": null,
+              "ExemplarId": null,
+              "Capacity": 1,
+              "OnHand": 0,
+              "Held": 0,
+              "Enabled": true,
+              "Busy": false,
+              "HasUnknown": false,
+              "Revision": 1
+            },
+            {
+              "SlotId": "776b9826-9b41-49ab-9029-9ecbadabe5b4",
+              "Kind": 1,
+              "BoardId": "PCB-B",
+              "Address": 5,
+              "Label": "B1",
+              "ProductId": null,
+              "ExemplarId": null,
+              "Capacity": 1,
+              "OnHand": 0,
+              "Held": 0,
+              "Enabled": true,
+              "Busy": false,
+              "HasUnknown": false,
+              "Revision": 1
+            },
+            {
+              "SlotId": "0299bd68-754a-42c2-9c9f-a3f916163e41",
+              "Kind": 1,
+              "BoardId": "PCB-B",
+              "Address": 6,
+              "Label": "B2",
+              "ProductId": null,
+              "ExemplarId": null,
+              "Capacity": 1,
+              "OnHand": 0,
+              "Held": 0,
+              "Enabled": true,
+              "Busy": false,
+              "HasUnknown": false,
+              "Revision": 1
+            },
+            {
+              "SlotId": "49b5c68a-db59-4bc7-b1fd-9a2538732c62",
+              "Kind": 1,
+              "BoardId": "PCB-B",
+              "Address": 7,
+              "Label": "B3",
+              "ProductId": null,
+              "ExemplarId": null,
+              "Capacity": 1,
+              "OnHand": 0,
+              "Held": 0,
+              "Enabled": true,
+              "Busy": false,
+              "HasUnknown": false,
+              "Revision": 1
+            },
+            {
+              "SlotId": "82fc717f-5de9-40d1-84a0-3660999cc5e4",
+              "Kind": 1,
+              "BoardId": "PCB-B",
+              "Address": 8,
+              "Label": "B4",
+              "ProductId": null,
+              "ExemplarId": null,
+              "Capacity": 1,
+              "OnHand": 0,
+              "Held": 0,
+              "Enabled": true,
+              "Busy": false,
+              "HasUnknown": false,
+              "Revision": 1
+            },
+            {
+              "SlotId": "aa6674df-1837-4e97-8494-97214c5443cc",
+              "Kind": 1,
+              "BoardId": "PCB-B",
+              "Address": 9,
+              "Label": "B5",
+              "ProductId": null,
+              "ExemplarId": null,
+              "Capacity": 1,
+              "OnHand": 0,
+              "Held": 0,
+              "Enabled": true,
+              "Busy": false,
+              "HasUnknown": false,
+              "Revision": 1
+            },
+            {
+              "SlotId": "eb8419f1-9600-4afd-ab51-4e796eb77f52",
+              "Kind": 1,
+              "BoardId": "PCB-B",
+              "Address": 10,
+              "Label": "C1",
+              "ProductId": null,
+              "ExemplarId": null,
+              "Capacity": 1,
+              "OnHand": 0,
+              "Held": 0,
+              "Enabled": true,
+              "Busy": false,
+              "HasUnknown": false,
+              "Revision": 1
+            },
+            {
+              "SlotId": "b3d17e53-7e6f-4bd1-bbb2-7a858d78bd24",
+              "Kind": 1,
+              "BoardId": "PCB-B",
+              "Address": 11,
+              "Label": "C2",
+              "ProductId": null,
+              "ExemplarId": null,
+              "Capacity": 1,
+              "OnHand": 0,
+              "Held": 0,
+              "Enabled": true,
+              "Busy": false,
+              "HasUnknown": false,
+              "Revision": 1
+            },
+            {
+              "SlotId": "86047869-1660-4384-afa4-b533659e80fb",
+              "Kind": 1,
+              "BoardId": "PCB-B",
+              "Address": 12,
+              "Label": "C3",
+              "ProductId": null,
+              "ExemplarId": null,
+              "Capacity": 1,
+              "OnHand": 0,
+              "Held": 0,
+              "Enabled": true,
+              "Busy": false,
+              "HasUnknown": false,
+              "Revision": 1
+            },
+            {
+              "SlotId": "9a84e46c-f155-49bc-b103-680c524fb810",
+              "Kind": 1,
+              "BoardId": "PCB-B",
+              "Address": 13,
+              "Label": "C4",
+              "ProductId": null,
+              "ExemplarId": null,
+              "Capacity": 1,
+              "OnHand": 0,
+              "Held": 0,
+              "Enabled": true,
+              "Busy": false,
+              "HasUnknown": false,
+              "Revision": 1
+            },
+            {
+              "SlotId": "5846b3ff-2c63-4fb3-877b-e590ce990fee",
+              "Kind": 1,
+              "BoardId": "PCB-B",
+              "Address": 14,
+              "Label": "C5",
+              "ProductId": null,
+              "ExemplarId": null,
+              "Capacity": 1,
+              "OnHand": 0,
+              "Held": 0,
+              "Enabled": true,
+              "Busy": false,
+              "HasUnknown": false,
+              "Revision": 1
+            },
+            {
+              "SlotId": "c1db2db1-6ee2-4f82-8b14-5b2939dcb6b9",
+              "Kind": 1,
+              "BoardId": "PCB-B",
+              "Address": 15,
+              "Label": "D1",
+              "ProductId": null,
+              "ExemplarId": null,
+              "Capacity": 1,
+              "OnHand": 0,
+              "Held": 0,
+              "Enabled": true,
+              "Busy": false,
+              "HasUnknown": false,
+              "Revision": 1
+            },
+            {
+              "SlotId": "d86b149e-c53f-4030-86f5-5e374e011961",
+              "Kind": 1,
+              "BoardId": "PCB-B",
+              "Address": 16,
+              "Label": "D2",
+              "ProductId": null,
+              "ExemplarId": null,
+              "Capacity": 1,
+              "OnHand": 0,
+              "Held": 0,
+              "Enabled": true,
+              "Busy": false,
+              "HasUnknown": false,
+              "Revision": 1
+            },
+            {
+              "SlotId": "f63af8d7-5684-46dd-bc51-a86413942dc1",
+              "Kind": 1,
+              "BoardId": "PCB-B",
+              "Address": 17,
+              "Label": "D3",
+              "ProductId": null,
+              "ExemplarId": null,
+              "Capacity": 1,
+              "OnHand": 0,
+              "Held": 0,
+              "Enabled": true,
+              "Busy": false,
+              "HasUnknown": false,
+              "Revision": 1
+            },
+            {
+              "SlotId": "5f281020-330b-4fe2-ba18-cc3a2708e53b",
+              "Kind": 1,
+              "BoardId": "PCB-B",
+              "Address": 18,
+              "Label": "D4",
+              "ProductId": null,
+              "ExemplarId": null,
+              "Capacity": 1,
+              "OnHand": 0,
+              "Held": 0,
+              "Enabled": true,
+              "Busy": false,
+              "HasUnknown": false,
+              "Revision": 1
+            },
+            {
+              "SlotId": "cb947497-4487-4991-8ca4-c7096336f138",
+              "Kind": 1,
+              "BoardId": "PCB-B",
+              "Address": 19,
+              "Label": "D5",
+              "ProductId": null,
+              "ExemplarId": null,
+              "Capacity": 1,
+              "OnHand": 0,
+              "Held": 0,
+              "Enabled": true,
+              "Busy": false,
+              "HasUnknown": false,
+              "Revision": 1
+            },
+            {
+              "SlotId": "5109f817-f92c-4a79-a35a-ce797469e946",
+              "Kind": 1,
+              "BoardId": "PCB-B",
+              "Address": 20,
+              "Label": "E1",
+              "ProductId": null,
+              "ExemplarId": null,
+              "Capacity": 1,
+              "OnHand": 0,
+              "Held": 0,
+              "Enabled": true,
+              "Busy": false,
+              "HasUnknown": false,
+              "Revision": 1
+            },
+            {
+              "SlotId": "058d081a-ac8f-4c18-b818-67dabd797ac1",
+              "Kind": 1,
+              "BoardId": "PCB-B",
+              "Address": 21,
+              "Label": "E2",
+              "ProductId": null,
+              "ExemplarId": null,
+              "Capacity": 1,
+              "OnHand": 0,
+              "Held": 0,
+              "Enabled": true,
+              "Busy": false,
+              "HasUnknown": false,
+              "Revision": 1
+            },
+            {
+              "SlotId": "4e5f6c00-2747-48b2-8edb-43a803304ca5",
+              "Kind": 1,
+              "BoardId": "PCB-B",
+              "Address": 22,
+              "Label": "E3",
+              "ProductId": null,
+              "ExemplarId": null,
+              "Capacity": 1,
+              "OnHand": 0,
+              "Held": 0,
+              "Enabled": true,
+              "Busy": false,
+              "HasUnknown": false,
+              "Revision": 1
+            },
+            {
+              "SlotId": "c29d66f3-3b60-4fd2-a445-0a7071bac9f8",
+              "Kind": 1,
+              "BoardId": "PCB-B",
+              "Address": 23,
+              "Label": "E4",
+              "ProductId": null,
+              "ExemplarId": null,
+              "Capacity": 1,
+              "OnHand": 0,
+              "Held": 0,
+              "Enabled": true,
+              "Busy": false,
+              "HasUnknown": false,
+              "Revision": 1
+            },
+            {
+              "SlotId": "c29a98b6-d293-410b-8604-6cb94e51c03a",
+              "Kind": 1,
+              "BoardId": "PCB-B",
+              "Address": 24,
+              "Label": "E5",
+              "ProductId": null,
+              "ExemplarId": null,
+              "Capacity": 1,
+              "OnHand": 0,
+              "Held": 0,
+              "Enabled": true,
+              "Busy": false,
+              "HasUnknown": false,
+              "Revision": 1
+            }
+          ],
+          "History": [
+            {
+              "PurchaseId": "32c24510-1006-4548-906f-df5a77253fef",
+              "UserId": "f361cb83-56d9-4309-8576-963a0c1d9287",
+              "SlotId": "01701f81-2ebc-470f-916f-10feb5cf2606",
+              "RequestedQuantity": 3,
+              "State": 5,
+              "Units": [
+                {
+                  "UnitId": "cd05571b-e0ea-4abc-874d-dbae1325631e",
+                  "UnitIndex": 1,
+                  "AttemptId": "b9c75434-d349-4654-83e9-c20642137191",
+                  "State": 2,
+                  "UnitPriceCredits": 10
+                },
+                {
+                  "UnitId": "46af6c75-a259-46e3-94d3-29d85b1d402c",
+                  "UnitIndex": 2,
+                  "AttemptId": "92cde3ad-7a13-4d74-8125-917dfdb82327",
+                  "State": 2,
+                  "UnitPriceCredits": 10
+                },
+                {
+                  "UnitId": "3e0e5b2e-dfd1-489a-b177-4d854eb8444f",
+                  "UnitIndex": 3,
+                  "AttemptId": null,
+                  "State": 4,
+                  "UnitPriceCredits": 10
+                }
+              ],
+              "CreatedUtc": "2026-11-25T14:32:49.1608243+00:00",
+              "UpdatedUtc": "2026-11-25T14:33:00.4228794+00:00",
+              "AuthorizedTotalCredits": 30,
+              "PostedTotalCredits": 20,
+              "HeldTotalCredits": 0
+            },
+            {
+              "PurchaseId": "6df3b9a2-e3f3-4182-841f-2cecb7322bfa",
+              "UserId": "f361cb83-56d9-4309-8576-963a0c1d9287",
+              "SlotId": "01701f81-2ebc-470f-916f-10feb5cf2606",
+              "RequestedQuantity": 1,
+              "State": 3,
+              "Units": [
+                {
+                  "UnitId": "babaaa10-a69a-40b5-ba84-e914e8c5abd7",
+                  "UnitIndex": 1,
+                  "AttemptId": "a1730a89-f347-473d-b7db-1e7b28de0df6",
+                  "State": 3,
+                  "UnitPriceCredits": 99
+                }
+              ],
+              "CreatedUtc": "2026-11-25T14:35:02.0396082+00:00",
+              "UpdatedUtc": "2026-11-25T14:35:10.6101914+00:00",
+              "AuthorizedTotalCredits": 99,
+              "PostedTotalCredits": 0,
+              "HeldTotalCredits": 0
+            },
+            {
+              "PurchaseId": "b8d9b3f2-f365-4463-809d-8cb0c46b68f3",
+              "UserId": "f361cb83-56d9-4309-8576-963a0c1d9287",
+              "SlotId": "01701f81-2ebc-470f-916f-10feb5cf2606",
+              "RequestedQuantity": 1,
+              "State": 3,
+              "Units": [
+                {
+                  "UnitId": "4afd820e-7f94-404a-8289-d99b11a7c312",
+                  "UnitIndex": 1,
+                  "AttemptId": "3bf9be5a-902d-46a6-bf87-5cc0f8165aa8",
+                  "State": 3,
+                  "UnitPriceCredits": 99
+                }
+              ],
+              "CreatedUtc": "2026-11-25T14:35:42.0526874+00:00",
+              "UpdatedUtc": "2026-11-25T14:35:55.6386542+00:00",
+              "AuthorizedTotalCredits": 99,
+              "PostedTotalCredits": 0,
+              "HeldTotalCredits": 0
+            }
+          ],
+          "Sync": {
+            "PendingCount": 2,
+            "ConflictCount": 0,
+            "OldestPendingUtc": "2026-11-25T14:37:52.9662687+00:00",
+            "LastSuccessUtc": "2026-11-25T14:37:20.9967953+00:00",
+            "Running": false
+          },
+          "Counters": [
+            {
+              "BoardId": "PCB-A",
+              "ActuationCommands": 0,
+              "ReadOnlyProbes": 1,
+              "ActuationTxBytes": 0,
+              "ProbeTxBytes": 7,
+              "ResynchronizationTxBytes": 0,
+              "RxBytes": 56,
+              "Quarantined": false
+            },
+            {
+              "BoardId": "PCB-B",
+              "ActuationCommands": 0,
+              "ReadOnlyProbes": 1,
+              "ActuationTxBytes": 0,
+              "ProbeTxBytes": 7,
+              "ResynchronizationTxBytes": 0,
+              "RxBytes": 15,
+              "Quarantined": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "Id": "bounded-partial-inspection",
+      "Passed": true,
+      "Utc": "2026-11-25T14:37:56.250635+00:00",
+      "Evidence": {
+        "ElapsedMs": 203,
+        "Snapshot": {
+          "CapturedUtc": "2026-11-25T14:37:56.2489198Z",
+          "Operations": [
+            {
+              "Sequence": 1,
+              "TimestampUtc": "2026-11-25T14:37:53.0986823Z",
+              "Module": "Marketplace",
+              "Operation": "Recover",
+              "Payload": {
+                "Utc": "2026-11-25T14:37:52.9662687+00:00",
+                "Kind": "Recover",
+                "OperationId": "bb5f1b25-30b4-4fec-a6f5-d5e55422f47d",
+                "Events": [
+                  {
+                    "EventId": "497faae1-ad46-4c61-b417-da79c6edadcf",
+                    "TransactionId": "ef562527-a972-48a8-8ed1-05348c0c345d",
+                    "EventType": "ConservativeReuseDeadline",
+                    "StreamId": "slot:01701f81-2ebc-470f-916f-10feb5cf2606"
+                  },
+                  {
+                    "EventId": "357ecd2c-6fc7-4956-ba83-222b7db186cb",
+                    "TransactionId": "ef562527-a972-48a8-8ed1-05348c0c345d",
+                    "EventType": "ConservativeReuseDeadline",
+                    "StreamId": "slot:53be5946-f3d9-4056-8641-aa79799b18cb"
+                  }
+                ],
+                "Units": []
+              }
+            },
+            {
+              "Sequence": 2,
+              "TimestampUtc": "2026-11-25T14:37:53.1009686Z",
+              "Module": "Marketplace",
+              "Operation": "serial",
+              "Payload": {
+                "Utc": "2026-11-25T14:37:53.0968827+00:00",
+                "BoardId": "PCB-A",
+                "Direction": "TX",
+                "Purpose": "Probe",
+                "AttemptId": null,
+                "ByteCount": 7
+              }
+            },
+            {
+              "Sequence": 3,
+              "TimestampUtc": "2026-11-25T14:37:53.1230243Z",
+              "Module": "Marketplace",
+              "Operation": "serial",
+              "Payload": {
+                "Utc": "2026-11-25T14:37:53.1223199+00:00",
+                "BoardId": "PCB-A",
+                "Direction": "RX",
+                "Purpose": "Probe",
+                "AttemptId": null,
+                "ByteCount": 56
+              }
+            },
+            {
+              "Sequence": 4,
+              "TimestampUtc": "2026-11-25T14:37:53.1377115Z",
+              "Module": "Marketplace",
+              "Operation": "serial",
+              "Payload": {
+                "Utc": "2026-11-25T14:37:53.136934+00:00",
+                "BoardId": "PCB-B",
+                "Direction": "TX",
+                "Purpose": "Probe",
+                "AttemptId": null,
+                "ByteCount": 7
+              }
+            },
+            {
+              "Sequence": 5,
+              "TimestampUtc": "2026-11-25T14:37:53.1684212Z",
+              "Module": "Marketplace",
+              "Operation": "serial",
+              "Payload": {
+                "Utc": "2026-11-25T14:37:53.1675236+00:00",
+                "BoardId": "PCB-B",
+                "Direction": "RX",
+                "Purpose": "Probe",
+                "AttemptId": null,
+                "ByteCount": 15
+              }
+            },
+            {
+              "Sequence": 6,
+              "TimestampUtc": "2026-11-25T14:37:53.4862912Z",
+              "Module": "Navigation",
+              "Operation": "IdleConfigured",
+              "Payload": {
+                "runtimeId": "9ab5eec81afd4ae08b264a6bddd6a44b",
+                "intervalMs": 120000,
+                "decision": "Configured",
+                "success": true,
+                "errorType": null,
+                "durationMs": 0,
+                "timestampUtc": "2026-11-25T14:37:53.484324Z"
+              }
+            },
+            {
+              "Sequence": 7,
+              "TimestampUtc": "2026-11-25T14:37:53.491074Z",
+              "Module": "Navigation",
+              "Operation": "NavigationStarted",
+              "Payload": {
+                "runtimeId": "9ab5eec81afd4ae08b264a6bddd6a44b",
+                "requestId": "5aaddb4a353645a096461773d8877cea",
+                "trigger": "Idle",
+                "from": null,
+                "to": "DungeonMarketplace.Desktop.IdlePage",
+                "requestedLoadMode": "ShowImmediately",
+                "back": false,
+                "timestampUtc": "2026-11-25T14:37:53.4899732Z"
+              }
+            },
+            {
+              "Sequence": 8,
+              "TimestampUtc": "2026-11-25T14:37:53.5076225Z",
+              "Module": "Navigation",
+              "Operation": "Navigating",
+              "Payload": {
+                "runtimeId": "9ab5eec81afd4ae08b264a6bddd6a44b",
+                "requestId": "5aaddb4a353645a096461773d8877cea",
+                "attemptId": "59dc168f7a3c45c392e62633f606cc72",
+                "parentAttemptId": null,
+                "redirectDepth": 0,
+                "trigger": "Idle",
+                "from": null,
+                "to": "IdlePage",
+                "effectiveLoadMode": "ShowImmediately",
+                "back": false,
+                "timestampUtc": "2026-11-25T14:37:53.5075115Z"
+              }
+            },
+            {
+              "Sequence": 9,
+              "TimestampUtc": "2026-11-25T14:37:53.5535326Z",
+              "Module": "Navigation",
+              "Operation": "Navigated",
+              "Payload": {
+                "hasValue": true,
+                "runtimeId": "9ab5eec81afd4ae08b264a6bddd6a44b",
+                "requestId": "5aaddb4a353645a096461773d8877cea",
+                "attemptId": "59dc168f7a3c45c392e62633f606cc72",
+                "parentAttemptId": null,
+                "redirectDepth": 0,
+                "trigger": "Idle",
+                "from": null,
+                "to": "IdlePage",
+                "success": true,
+                "outcome": "Succeeded",
+                "decision": "Navigated",
+                "failureKind": null,
+                "errorType": null,
+                "stage": "Processing",
+                "loadMode": "ShowImmediately",
+                "reuse": "StrongSingleton",
+                "timeout": false,
+                "back": false,
+                "durationMs": 60,
+                "timestampUtc": "2026-11-25T14:37:53.5503123Z"
+              }
+            },
+            {
+              "Sequence": 10,
+              "TimestampUtc": "2026-11-25T14:37:53.562135Z",
+              "Module": "Navigation",
+              "Operation": "ResetStarted",
+              "Payload": {
+                "runtimeId": "9ab5eec81afd4ae08b264a6bddd6a44b",
+                "decision": "ResetStarted",
+                "success": null,
+                "errorType": null,
+                "durationMs": 0,
+                "timestampUtc": "2026-11-25T14:37:53.5620545Z"
+              }
+            },
+            {
+              "Sequence": 11,
+              "TimestampUtc": "2026-11-25T14:37:53.567335Z",
+              "Module": "Navigation",
+              "Operation": "ResetCompleted",
+              "Payload": {
+                "runtimeId": "9ab5eec81afd4ae08b264a6bddd6a44b",
+                "decision": "ResetCompleted",
+                "success": true,
+                "errorType": null,
+                "durationMs": 5,
+                "timestampUtc": "2026-11-25T14:37:53.5673293Z"
+              }
+            },
+            {
+              "Sequence": 12,
+              "TimestampUtc": "2026-11-25T14:37:53.575778Z",
+              "Module": "Navigation",
+              "Operation": "NavigationStarted",
+              "Payload": {
+                "runtimeId": "9ab5eec81afd4ae08b264a6bddd6a44b",
+                "requestId": "e5a0b93f5b8141e5a92a42bbe17b2bb3",
+                "trigger": "Idle",
+                "from": null,
+                "to": "DungeonMarketplace.Desktop.IdlePage",
+                "requestedLoadMode": "ShowImmediately",
+                "back": false,
+                "timestampUtc": "2026-11-25T14:37:53.5757456Z"
+              }
+            },
+            {
+              "Sequence": 13,
+              "TimestampUtc": "2026-11-25T14:37:53.5762036Z",
+              "Module": "Navigation",
+              "Operation": "Navigating",
+              "Payload": {
+                "runtimeId": "9ab5eec81afd4ae08b264a6bddd6a44b",
+                "requestId": "e5a0b93f5b8141e5a92a42bbe17b2bb3",
+                "attemptId": "c7019fd180fb47fa90cf92d2b04be3bd",
+                "parentAttemptId": null,
+                "redirectDepth": 0,
+                "trigger": "Idle",
+                "from": null,
+                "to": "IdlePage",
+                "effectiveLoadMode": "ShowImmediately",
+                "back": false,
+                "timestampUtc": "2026-11-25T14:37:53.5762008Z"
+              }
+            },
+            {
+              "Sequence": 14,
+              "TimestampUtc": "2026-11-25T14:37:53.5909467Z",
+              "Module": "Navigation",
+              "Operation": "Navigated",
+              "Payload": {
+                "hasValue": true,
+                "runtimeId": "9ab5eec81afd4ae08b264a6bddd6a44b",
+                "requestId": "e5a0b93f5b8141e5a92a42bbe17b2bb3",
+                "attemptId": "c7019fd180fb47fa90cf92d2b04be3bd",
+                "parentAttemptId": null,
+                "redirectDepth": 0,
+                "trigger": "Idle",
+                "from": null,
+                "to": "IdlePage",
+                "success": true,
+                "outcome": "Succeeded",
+                "decision": "Navigated",
+                "failureKind": null,
+                "errorType": null,
+                "stage": "Processing",
+                "loadMode": "ShowImmediately",
+                "reuse": "StrongSingleton",
+                "timeout": false,
+                "back": false,
+                "durationMs": 15,
+                "timestampUtc": "2026-11-25T14:37:53.590902Z"
+              }
+            },
+            {
+              "Sequence": 15,
+              "TimestampUtc": "2026-11-25T14:37:53.6086133Z",
+              "Module": "Navigation",
+              "Operation": "ResetStarted",
+              "Payload": {
+                "runtimeId": "9ab5eec81afd4ae08b264a6bddd6a44b",
+                "decision": "ResetStarted",
+                "success": null,
+                "errorType": null,
+                "durationMs": 0,
+                "timestampUtc": "2026-11-25T14:37:53.6086028Z"
+              }
+            },
+            {
+              "Sequence": 16,
+              "TimestampUtc": "2026-11-25T14:37:53.609157Z",
+              "Module": "Navigation",
+              "Operation": "ResetCompleted",
+              "Payload": {
+                "runtimeId": "9ab5eec81afd4ae08b264a6bddd6a44b",
+                "decision": "ResetCompleted",
+                "success": true,
+                "errorType": null,
+                "durationMs": 0,
+                "timestampUtc": "2026-11-25T14:37:53.6091545Z"
+              }
+            },
+            {
+              "Sequence": 17,
+              "TimestampUtc": "2026-11-25T14:37:53.6108688Z",
+              "Module": "Navigation",
+              "Operation": "NavigationStarted",
+              "Payload": {
+                "runtimeId": "9ab5eec81afd4ae08b264a6bddd6a44b",
+                "requestId": "f3054678feab4b939104a8a509987e92",
+                "trigger": "Idle",
+                "from": null,
+                "to": "DungeonMarketplace.Desktop.IdlePage",
+                "requestedLoadMode": "ShowImmediately",
+                "back": false,
+                "timestampUtc": "2026-11-25T14:37:53.6108542Z"
+              }
+            },
+            {
+              "Sequence": 18,
+              "TimestampUtc": "2026-11-25T14:37:53.610978Z",
+              "Module": "Navigation",
+              "Operation": "Navigating",
+              "Payload": {
+                "runtimeId": "9ab5eec81afd4ae08b264a6bddd6a44b",
+                "requestId": "f3054678feab4b939104a8a509987e92",
+                "attemptId": "8420ea3442164f5996db15abf8308792",
+                "parentAttemptId": null,
+                "redirectDepth": 0,
+                "trigger": "Idle",
+                "from": null,
+                "to": "IdlePage",
+                "effectiveLoadMode": "ShowImmediately",
+                "back": false,
+                "timestampUtc": "2026-11-25T14:37:53.6109758Z"
+              }
+            },
+            {
+              "Sequence": 19,
+              "TimestampUtc": "2026-11-25T14:37:53.6225838Z",
+              "Module": "Navigation",
+              "Operation": "Navigated",
+              "Payload": {
+                "hasValue": true,
+                "runtimeId": "9ab5eec81afd4ae08b264a6bddd6a44b",
+                "requestId": "f3054678feab4b939104a8a509987e92",
+                "attemptId": "8420ea3442164f5996db15abf8308792",
+                "parentAttemptId": null,
+                "redirectDepth": 0,
+                "trigger": "Idle",
+                "from": null,
+                "to": "IdlePage",
+                "success": true,
+                "outcome": "Succeeded",
+                "decision": "Navigated",
+                "failureKind": null,
+                "errorType": null,
+                "stage": "Processing",
+                "loadMode": "ShowImmediately",
+                "reuse": "StrongSingleton",
+                "timeout": false,
+                "back": false,
+                "durationMs": 11,
+                "timestampUtc": "2026-11-25T14:37:53.6225636Z"
+              }
+            }
+          ],
+          "State": {
+            "Marketplace::terminal": {
+              "CommitsObserved": 1,
+              "Recent": [
+                {
+                  "Utc": "2026-11-25T14:37:52.9662687+00:00",
+                  "Kind": "Recover",
+                  "OperationId": "bb5f1b25-30b4-4fec-a6f5-d5e55422f47d",
+                  "Events": [
+                    {
+                      "EventId": "497faae1-ad46-4c61-b417-da79c6edadcf",
+                      "TransactionId": "ef562527-a972-48a8-8ed1-05348c0c345d",
+                      "EventType": "ConservativeReuseDeadline",
+                      "StreamId": "slot:01701f81-2ebc-470f-916f-10feb5cf2606"
+                    },
+                    {
+                      "EventId": "357ecd2c-6fc7-4956-ba83-222b7db186cb",
+                      "TransactionId": "ef562527-a972-48a8-8ed1-05348c0c345d",
+                      "EventType": "ConservativeReuseDeadline",
+                      "StreamId": "slot:53be5946-f3d9-4056-8641-aa79799b18cb"
+                    }
+                  ],
+                  "Units": []
+                },
+                {
+                  "Utc": "2026-11-25T14:37:53.0968827+00:00",
+                  "BoardId": "PCB-A",
+                  "Direction": "TX",
+                  "Purpose": "Probe",
+                  "AttemptId": null,
+                  "ByteCount": 7
+                },
+                {
+                  "Utc": "2026-11-25T14:37:53.1223199+00:00",
+                  "BoardId": "PCB-A",
+                  "Direction": "RX",
+                  "Purpose": "Probe",
+                  "AttemptId": null,
+                  "ByteCount": 56
+                },
+                {
+                  "Utc": "2026-11-25T14:37:53.136934+00:00",
+                  "BoardId": "PCB-B",
+                  "Direction": "TX",
+                  "Purpose": "Probe",
+                  "AttemptId": null,
+                  "ByteCount": 7
+                },
+                {
+                  "Utc": "2026-11-25T14:37:53.1675236+00:00",
+                  "BoardId": "PCB-B",
+                  "Direction": "RX",
+                  "Purpose": "Probe",
+                  "AttemptId": null,
+                  "ByteCount": 15
+                }
+              ]
+            },
+            "Navigation::runtime": {
+              "runtimeId": "9ab5eec81afd4ae08b264a6bddd6a44b",
+              "status": "Running",
+              "lastDecision": "NavigationCompleted",
+              "disposed": false,
+              "currentPage": "DungeonMarketplace.Desktop.IdlePage",
+              "attached": 1,
+              "visible": 1,
+              "updatedUtc": "2026-11-25T14:37:53.6225636Z"
+            },
+            "Navigation::inFlight": {
+              "count": 0,
+              "requests": []
+            },
+            "Navigation::activeAttempts": {
+              "count": 0,
+              "attempts": []
+            },
+            "Navigation::queue": {
+              "depth": 0,
+              "processing": 0,
+              "inFlight": 0
+            },
+            "Navigation::current": {
+              "hasCurrent": true,
+              "name": "IdlePage",
+              "type": "DungeonMarketplace.Desktop.IdlePage",
+              "changedUtc": "2026-11-25T14:37:53.6120361Z"
+            },
+            "Navigation::currentPage": {
+              "hasCurrent": true,
+              "name": "IdlePage",
+              "type": "DungeonMarketplace.Desktop.IdlePage",
+              "changedUtc": "2026-11-25T14:37:53.6120361Z"
+            },
+            "Navigation::lastNavigation": {
+              "hasValue": true,
+              "runtimeId": "9ab5eec81afd4ae08b264a6bddd6a44b",
+              "requestId": "f3054678feab4b939104a8a509987e92",
+              "attemptId": "8420ea3442164f5996db15abf8308792",
+              "parentAttemptId": null,
+              "redirectDepth": 0,
+              "trigger": "Idle",
+              "from": null,
+              "to": "IdlePage",
+              "success": true,
+              "outcome": "Succeeded",
+              "decision": "Navigated",
+              "failureKind": null,
+              "errorType": null,
+              "stage": "Processing",
+              "loadMode": "ShowImmediately",
+              "reuse": "StrongSingleton",
+              "timeout": false,
+              "back": false,
+              "durationMs": 11,
+              "timestampUtc": "2026-11-25T14:37:53.6225636Z"
+            },
+            "Navigation::pages": {
+              "current": "DungeonMarketplace.Desktop.IdlePage",
+              "attached": 1,
+              "visible": 1,
+              "lastPage": "DungeonMarketplace.Desktop.IdlePage",
+              "lastDecision": "CurrentChanged",
+              "lastUpdatedUtc": "2026-11-25T14:37:53.6120361Z",
+              "tracked": [
+                {
+                  "page": "DungeonMarketplace.Desktop.IdlePage",
+                  "decision": "CurrentChanged",
+                  "attached": true,
+                  "visible": true,
+                  "disposed": false,
+                  "updatedUtc": "2026-11-25T14:37:53.6120361Z"
+                }
+              ]
+            },
+            "Navigation::cache": {
+              "strong": 1,
+              "weak": 0,
+              "total": 1
+            },
+            "Navigation::backgroundLoads": {
+              "active": 0,
+              "operations": [],
+              "completed": 0,
+              "discarded": 0,
+              "failed": 0
+            },
+            "Navigation::overlays": {
+              "active": 0,
+              "surfaces": [],
+              "lastTerminal": null
+            },
+            "Navigation::idle": {
+              "status": "Completed",
+              "decision": "Navigated",
+              "intervalMs": 120000,
+              "configuredUtc": "2026-11-25T14:37:53.484324Z",
+              "lastInteractionUtc": null,
+              "lastElapsedUtc": null,
+              "disposedUtc": null,
+              "errorType": null,
+              "navigations": 3,
+              "updatedUtc": "2026-11-25T14:37:53.6225636Z"
+            },
+            "Navigation::stats": {
+              "started": 3,
+              "navigated": 3,
+              "failed": 0,
+              "guardDenied": 0,
+              "timeouts": 0,
+              "backNavigations": 0,
+              "lastStarted": "DungeonMarketplace.Desktop.IdlePage",
+              "lastStartedUtc": "2026-11-25T14:37:53.6108542Z",
+              "requestsStarted": 3,
+              "requestsCompleted": 3,
+              "requestsInFlight": 0,
+              "attemptsStarted": 3,
+              "attemptsCompleted": 3,
+              "activeAttempts": 0,
+              "queueDepth": 0,
+              "guardTimeouts": 0,
+              "redirects": 0,
+              "noHistory": 0,
+              "discarded": 0,
+              "idleNavigations": 3,
+              "backgroundCompleted": 0,
+              "backgroundDiscarded": 0,
+              "backgroundFailed": 0,
+              "blankShellDetections": 0
+            },
+            "Navigation::registry": {
+              "count": 10,
+              "pages": [
+                {
+                  "name": "ConfirmDialog",
+                  "type": "DungeonMarketplace.Desktop.ConfirmDialog",
+                  "role": "Normal",
+                  "reuse": "Transient",
+                  "loadMode": "ShowImmediately",
+                  "allowAnonymous": false,
+                  "keepAttached": false,
+                  "tagCount": 0,
+                  "hasGuard": false
+                },
+                {
+                  "name": "DefaultLoadingMask",
+                  "type": "NekoLib.Navigation.Wpf.Defaults.DefaultLoadingMask",
+                  "role": "Normal",
+                  "reuse": "Transient",
+                  "loadMode": "ShowImmediately",
+                  "allowAnonymous": false,
+                  "keepAttached": false,
+                  "tagCount": 0,
+                  "hasGuard": false
+                },
+                {
+                  "name": "HomePage",
+                  "type": "DungeonMarketplace.Desktop.HomePage",
+                  "role": "Normal",
+                  "reuse": "StrongSingleton",
+                  "loadMode": "ShowImmediately",
+                  "allowAnonymous": false,
+                  "keepAttached": false,
+                  "tagCount": 0,
+                  "hasGuard": false
+                },
+                {
+                  "name": "IdlePage",
+                  "type": "DungeonMarketplace.Desktop.IdlePage",
+                  "role": "Idle",
+                  "reuse": "StrongSingleton",
+                  "loadMode": "ShowImmediately",
+                  "allowAnonymous": false,
+                  "keepAttached": false,
+                  "tagCount": 0,
+                  "hasGuard": false
+                },
+                {
+                  "name": "LockerPage",
+                  "type": "DungeonMarketplace.Desktop.LockerPage",
+                  "role": "Normal",
+                  "reuse": "WeakSingleton",
+                  "loadMode": "LoadInBackground",
+                  "allowAnonymous": false,
+                  "keepAttached": false,
+                  "tagCount": 0,
+                  "hasGuard": false
+                },
+                {
+                  "name": "LoginDialog",
+                  "type": "DungeonMarketplace.Desktop.LoginDialog",
+                  "role": "Normal",
+                  "reuse": "Transient",
+                  "loadMode": "ShowImmediately",
+                  "allowAnonymous": false,
+                  "keepAttached": false,
+                  "tagCount": 0,
+                  "hasGuard": false
+                },
+                {
+                  "name": "RegistrationDialog",
+                  "type": "DungeonMarketplace.Desktop.RegistrationDialog",
+                  "role": "Normal",
+                  "reuse": "Transient",
+                  "loadMode": "ShowImmediately",
+                  "allowAnonymous": false,
+                  "keepAttached": false,
+                  "tagCount": 0,
+                  "hasGuard": false
+                },
+                {
+                  "name": "SpringPage",
+                  "type": "DungeonMarketplace.Desktop.SpringPage",
+                  "role": "Normal",
+                  "reuse": "WeakSingleton",
+                  "loadMode": "LoadBeforeShow",
+                  "allowAnonymous": false,
+                  "keepAttached": false,
+                  "tagCount": 0,
+                  "hasGuard": false
+                },
+                {
+                  "name": "StaffPage",
+                  "type": "DungeonMarketplace.Desktop.StaffPage",
+                  "role": "Normal",
+                  "reuse": "Transient",
+                  "loadMode": "ShowImmediately",
+                  "allowAnonymous": false,
+                  "keepAttached": false,
+                  "tagCount": 0,
+                  "hasGuard": true
+                },
+                {
+                  "name": "WalletPage",
+                  "type": "DungeonMarketplace.Desktop.WalletPage",
+                  "role": "Normal",
+                  "reuse": "Transient",
+                  "loadMode": "ShowImmediately",
+                  "allowAnonymous": false,
+                  "keepAttached": false,
+                  "tagCount": 0,
+                  "hasGuard": true
+                }
+              ]
+            },
+            "Navigation::history": {
+              "canGoBack": false,
+              "canGoForward": false,
+              "backCount": 0,
+              "forwardCount": 0,
+              "back": [],
+              "forward": []
+            },
+            "Navigation::session": {
+              "authenticated": true,
+              "roleCount": 1,
+              "permissionCount": 0
+            },
+            "SyntheticQualification::slow": "\u003Csnapshot timed out\u003E",
+            "SyntheticQualification::failed": "\u003Csnapshot timed out\u003E"
+          },
+          "Capacity": 512,
+          "TotalRecorded": 19,
+          "EvictedCount": 0
+        },
+        "Scope": "Explicit slow700ms and throwing provider; snapshot budget200ms"
+      }
+    },
+    {
+      "Id": "observer-independent-normal-sale",
+      "Passed": true,
+      "Utc": "2026-11-25T14:38:00.0439061+00:00",
+      "Evidence": {
+        "OptionalObserversPresent": true,
+        "BeforeWallet": {
+          "UserId": "f361cb83-56d9-4309-8576-963a0c1d9287",
+          "PostedCredits": 980,
+          "HeldCredits": 0,
+          "AvailableCredits": 980
+        },
+        "AfterWallet": {
+          "UserId": "f361cb83-56d9-4309-8576-963a0c1d9287",
+          "PostedCredits": 881,
+          "HeldCredits": 0,
+          "AvailableCredits": 881
+        },
+        "Price": 99,
+        "History": [
+          {
+            "PurchaseId": "32c24510-1006-4548-906f-df5a77253fef",
+            "UserId": "f361cb83-56d9-4309-8576-963a0c1d9287",
+            "SlotId": "01701f81-2ebc-470f-916f-10feb5cf2606",
+            "RequestedQuantity": 3,
+            "State": 5,
+            "Units": [
+              {
+                "UnitId": "cd05571b-e0ea-4abc-874d-dbae1325631e",
+                "UnitIndex": 1,
+                "AttemptId": "b9c75434-d349-4654-83e9-c20642137191",
+                "State": 2,
+                "UnitPriceCredits": 10
+              },
+              {
+                "UnitId": "46af6c75-a259-46e3-94d3-29d85b1d402c",
+                "UnitIndex": 2,
+                "AttemptId": "92cde3ad-7a13-4d74-8125-917dfdb82327",
+                "State": 2,
+                "UnitPriceCredits": 10
+              },
+              {
+                "UnitId": "3e0e5b2e-dfd1-489a-b177-4d854eb8444f",
+                "UnitIndex": 3,
+                "AttemptId": null,
+                "State": 4,
+                "UnitPriceCredits": 10
+              }
+            ],
+            "CreatedUtc": "2026-11-25T14:32:49.1608243+00:00",
+            "UpdatedUtc": "2026-11-25T14:33:00.4228794+00:00",
+            "AuthorizedTotalCredits": 30,
+            "PostedTotalCredits": 20,
+            "HeldTotalCredits": 0
+          },
+          {
+            "PurchaseId": "6df3b9a2-e3f3-4182-841f-2cecb7322bfa",
+            "UserId": "f361cb83-56d9-4309-8576-963a0c1d9287",
+            "SlotId": "01701f81-2ebc-470f-916f-10feb5cf2606",
+            "RequestedQuantity": 1,
+            "State": 3,
+            "Units": [
+              {
+                "UnitId": "babaaa10-a69a-40b5-ba84-e914e8c5abd7",
+                "UnitIndex": 1,
+                "AttemptId": "a1730a89-f347-473d-b7db-1e7b28de0df6",
+                "State": 3,
+                "UnitPriceCredits": 99
+              }
+            ],
+            "CreatedUtc": "2026-11-25T14:35:02.0396082+00:00",
+            "UpdatedUtc": "2026-11-25T14:35:10.6101914+00:00",
+            "AuthorizedTotalCredits": 99,
+            "PostedTotalCredits": 0,
+            "HeldTotalCredits": 0
+          },
+          {
+            "PurchaseId": "b8d9b3f2-f365-4463-809d-8cb0c46b68f3",
+            "UserId": "f361cb83-56d9-4309-8576-963a0c1d9287",
+            "SlotId": "01701f81-2ebc-470f-916f-10feb5cf2606",
+            "RequestedQuantity": 1,
+            "State": 3,
+            "Units": [
+              {
+                "UnitId": "4afd820e-7f94-404a-8289-d99b11a7c312",
+                "UnitIndex": 1,
+                "AttemptId": "3bf9be5a-902d-46a6-bf87-5cc0f8165aa8",
+                "State": 3,
+                "UnitPriceCredits": 99
+              }
+            ],
+            "CreatedUtc": "2026-11-25T14:35:42.0526874+00:00",
+            "UpdatedUtc": "2026-11-25T14:35:55.6386542+00:00",
+            "AuthorizedTotalCredits": 99,
+            "PostedTotalCredits": 0,
+            "HeldTotalCredits": 0
+          },
+          {
+            "PurchaseId": "3473f528-0ff1-4dc8-b185-5fe07cfca77e",
+            "UserId": "f361cb83-56d9-4309-8576-963a0c1d9287",
+            "SlotId": "01701f81-2ebc-470f-916f-10feb5cf2606",
+            "RequestedQuantity": 1,
+            "State": 2,
+            "Units": [
+              {
+                "UnitId": "6c865e0d-f138-49da-8551-3d80cb04ed75",
+                "UnitIndex": 1,
+                "AttemptId": "f62c4b0c-4cc0-4548-9497-1ec1ae6532d8",
+                "State": 2,
+                "UnitPriceCredits": 99
+              }
+            ],
+            "CreatedUtc": "2026-11-25T14:37:57.2509403+00:00",
+            "UpdatedUtc": "2026-11-25T14:37:57.4121481+00:00",
+            "AuthorizedTotalCredits": 99,
+            "PostedTotalCredits": 99,
+            "HeldTotalCredits": 0
+          }
+        ],
+        "Counters": [
+          {
+            "BoardId": "PCB-A",
+            "ActuationCommands": 1,
+            "ReadOnlyProbes": 1,
+            "ActuationTxBytes": 30,
+            "ProbeTxBytes": 7,
+            "ResynchronizationTxBytes": 0,
+            "RxBytes": 61,
+            "Quarantined": false
+          },
+          {
+            "BoardId": "PCB-B",
+            "ActuationCommands": 0,
+            "ReadOnlyProbes": 1,
+            "ActuationTxBytes": 0,
+            "ProbeTxBytes": 7,
+            "ResynchronizationTxBytes": 0,
+            "RxBytes": 15,
+            "Quarantined": false
+          }
+        ]
+      }
+    },
+    {
+      "Id": "real-sql-convergence",
+      "Passed": true,
+      "Utc": "2026-11-25T14:38:00.7005968+00:00",
+      "Evidence": {
+        "PendingCount": 0,
+        "ConflictCount": 0,
+        "OldestPendingUtc": null,
+        "LastSuccessUtc": "2026-11-25T14:38:00.6781267+00:00",
+        "Running": false
+      }
+    }
+  ],
+  "Mode": "In-process normal WPF actions with explicit synthetic confirmation; not native UI input"
+}

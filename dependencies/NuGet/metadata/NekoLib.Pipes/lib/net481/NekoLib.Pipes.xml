@@ -1,0 +1,829 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>NekoLib.Pipes</name>
+    </assembly>
+    <members>
+        <member name="T:NekoLib.Pipes.IPipeMetrics">
+            <summary>
+            Receives synchronous, observational pipe metrics. Transport-owned callback
+            failures are isolated and never change protocol or delivery outcomes.
+            Implementations must be safe for concurrent calls.
+            </summary>
+        </member>
+        <member name="M:NekoLib.Pipes.IPipeMetrics.OnServerClientConnected(System.String)">
+            <summary>
+            Records that a peer connected to a server pipe. An event hub raises this
+            for each admitted subscriber, so a sink shared by a server and its hub
+            observes both RPC clients and event subscribers.
+            </summary>
+            <param name="pipeName">
+            Captured endpoint name: the RPC pipe name, or the event pipe name
+            including its <c>.events</c> suffix.
+            </param>
+        </member>
+        <member name="M:NekoLib.Pipes.IPipeMetrics.OnServerClientDisconnected(System.String)">
+            <summary>
+            Records that a peer disconnected from a server pipe. An event hub raises
+            this for each removed subscriber.
+            </summary>
+            <param name="pipeName">
+            Captured endpoint name: the RPC pipe name, or the event pipe name
+            including its <c>.events</c> suffix.
+            </param>
+        </member>
+        <member name="M:NekoLib.Pipes.IPipeMetrics.OnServerRequestReceived(System.String,System.String)">
+            <summary>Records receipt of an RPC request.</summary>
+            <param name="pipeName">Captured RPC pipe name.</param>
+            <param name="name">Operation name received from the request envelope.</param>
+        </member>
+        <member name="M:NekoLib.Pipes.IPipeMetrics.OnServerResponseSent(System.String,System.String,System.Boolean,System.TimeSpan)">
+            <summary>
+            Records a server response attempt and elapsed time from handler
+            dispatch through the response write attempt.
+            </summary>
+            <param name="pipeName">Captured RPC pipe name.</param>
+            <param name="name">Operation name copied to the response.</param>
+            <param name="ok">Whether the attempted response envelope represents success.</param>
+            <param name="elapsed">Elapsed handler and response-write time.</param>
+        </member>
+        <member name="M:NekoLib.Pipes.IPipeMetrics.OnServerEventPublished(System.String,System.String,System.Int32,System.Int32,System.Int32)">
+            <summary>
+            Records terminal delivery totals for one event publication after all
+            subscribers observed when publishing have succeeded or failed.
+            </summary>
+            <param name="pipeName">Captured event pipe name, including the <c>.events</c> suffix.</param>
+            <param name="eventName">Event name from the envelope.</param>
+            <param name="subscribers">Subscriber count captured for this publication.</param>
+            <param name="success">Number of successful subscriber writes.</param>
+            <param name="failed">Number of dropped, cancelled, disconnected, or failed deliveries.</param>
+        </member>
+        <member name="M:NekoLib.Pipes.IPipeMetrics.OnClientConnect(System.String,System.TimeSpan,System.Boolean,System.String)">
+            <summary>Records one terminal client connection attempt.</summary>
+            <param name="pipeName">Captured RPC pipe name.</param>
+            <param name="elapsed">Connection-attempt duration.</param>
+            <param name="ok">Whether the connection was established.</param>
+            <param name="errorCode">Implementation diagnostic code, or null for success.</param>
+        </member>
+        <member name="M:NekoLib.Pipes.IPipeMetrics.OnClientRequest(System.String,System.String)">
+            <summary>Records one client request after connection and before frame writing.</summary>
+            <param name="pipeName">Captured RPC pipe name.</param>
+            <param name="name">Requested operation name.</param>
+        </member>
+        <member name="M:NekoLib.Pipes.IPipeMetrics.OnClientResponse(System.String,System.String,System.Boolean,System.TimeSpan,System.String)">
+            <summary>
+            Records one structured client response outcome. Transport and parsing
+            exceptions are reported through <see cref="M:NekoLib.Pipes.IPipeMetrics.OnError(System.String,System.String,System.Exception)"/> instead.
+            </summary>
+            <param name="pipeName">Captured RPC pipe name.</param>
+            <param name="name">Requested operation name.</param>
+            <param name="ok">Whether the correlated response represents success.</param>
+            <param name="elapsed">Total elapsed connection, request-write, and response-read time.</param>
+            <param name="errorCode">Response error code, or null for success.</param>
+        </member>
+        <member name="M:NekoLib.Pipes.IPipeMetrics.OnError(System.String,System.String,System.Exception)">
+            <summary>Records a locally observed transport, framing, or handler error.</summary>
+            <param name="pipeName">Captured RPC or event pipe name.</param>
+            <param name="where">Diagnostic location label; it is not a stable wire-code vocabulary.</param>
+            <param name="ex">Original local exception. It is not serialized to the peer by this callback.</param>
+        </member>
+        <member name="M:NekoLib.Pipes.IPipeMetrics.Snapshot">
+            <summary>
+            Returns a caller-owned metrics snapshot, or null when the implementation
+            intentionally exposes no snapshot. This call is not failure-isolated by
+            the transport.
+            </summary>
+            <returns>A caller-owned snapshot, or null when snapshots are unsupported.</returns>
+        </member>
+        <member name="T:NekoLib.Pipes.NoopPipeMetrics">
+            <summary>A shared metrics implementation that records no observations.</summary>
+        </member>
+        <member name="F:NekoLib.Pipes.NoopPipeMetrics.Instance">
+            <summary>Gets the shared no-op instance.</summary>
+        </member>
+        <member name="M:NekoLib.Pipes.NoopPipeMetrics.#ctor">
+            <summary>Initializes a no-op metrics sink.</summary>
+        </member>
+        <member name="M:NekoLib.Pipes.NoopPipeMetrics.OnServerClientConnected(System.String)">
+            <inheritdoc />
+        </member>
+        <member name="M:NekoLib.Pipes.NoopPipeMetrics.OnServerClientDisconnected(System.String)">
+            <inheritdoc />
+        </member>
+        <member name="M:NekoLib.Pipes.NoopPipeMetrics.OnServerRequestReceived(System.String,System.String)">
+            <inheritdoc />
+        </member>
+        <member name="M:NekoLib.Pipes.NoopPipeMetrics.OnServerResponseSent(System.String,System.String,System.Boolean,System.TimeSpan)">
+            <inheritdoc />
+        </member>
+        <member name="M:NekoLib.Pipes.NoopPipeMetrics.OnServerEventPublished(System.String,System.String,System.Int32,System.Int32,System.Int32)">
+            <inheritdoc />
+        </member>
+        <member name="M:NekoLib.Pipes.NoopPipeMetrics.OnClientConnect(System.String,System.TimeSpan,System.Boolean,System.String)">
+            <inheritdoc />
+        </member>
+        <member name="M:NekoLib.Pipes.NoopPipeMetrics.OnClientRequest(System.String,System.String)">
+            <inheritdoc />
+        </member>
+        <member name="M:NekoLib.Pipes.NoopPipeMetrics.OnClientResponse(System.String,System.String,System.Boolean,System.TimeSpan,System.String)">
+            <inheritdoc />
+        </member>
+        <member name="M:NekoLib.Pipes.NoopPipeMetrics.OnError(System.String,System.String,System.Exception)">
+            <inheritdoc />
+        </member>
+        <member name="M:NekoLib.Pipes.NoopPipeMetrics.NekoLib#Pipes#IPipeMetrics#Snapshot">
+            <inheritdoc />
+        </member>
+        <member name="T:NekoLib.Pipes.PipeAccessPolicy">
+            <summary>
+            Selects the operating-system access boundary applied when a named-pipe
+            server is created.
+            </summary>
+        </member>
+        <member name="F:NekoLib.Pipes.PipeAccessPolicy.PlatformDefault">
+            <summary>
+            Use the platform default pipe security. This preserves the original
+            NekoLib.Pipes behavior and is not an authorization boundary.
+            </summary>
+        </member>
+        <member name="F:NekoLib.Pipes.PipeAccessPolicy.CurrentUserOnly">
+            <summary>
+            Allow connections only from the operating-system user that created
+            the server. This does not protect against another hostile process
+            already running as that user.
+            </summary>
+        </member>
+        <member name="T:NekoLib.Pipes.PipeClient">
+            <summary>
+            Sends independent request/response calls. Each call owns its pipe stream;
+            the client itself owns no persistent transport and requires no disposal.
+            </summary>
+        </member>
+        <member name="M:NekoLib.Pipes.PipeClient.#ctor(NekoLib.Pipes.PipeClientOptions)">
+            <summary>
+            Initializes a stateless RPC client and captures a validated snapshot of
+            the supplied options. The options and metrics sink remain caller-owned.
+            </summary>
+            <param name="options">Client configuration to validate and capture.</param>
+            <exception cref="T:System.ArgumentNullException"><paramref name="options"/> is null.</exception>
+            <exception cref="T:System.ArgumentException">The configured pipe name is blank.</exception>
+            <exception cref="T:System.ArgumentOutOfRangeException">
+            A timeout or maximum message size is outside its supported positive bound.
+            </exception>
+        </member>
+        <member name="M:NekoLib.Pipes.PipeClient.SendAsync(System.String,System.Object,System.Threading.CancellationToken)">
+            <summary>
+            Sends one request over a new owned pipe connection, validates the
+            correlated response, and closes the connection before completion.
+            Concurrent calls are independent.
+            </summary>
+            <param name="name">Nonblank mapped operation name.</param>
+            <param name="payload">
+            Optional caller payload serialized immediately into the target-specific
+            JSON DOM. Credentials or secrets in this object are sent to the peer.
+            </param>
+            <param name="cancellationToken">Token governing connection, request writing, and response reading.</param>
+            <returns>
+            The correlated response. A clean close before a response frame is
+            represented by an unsuccessful <see cref="F:NekoLib.Pipes.PipeErrorCodes.ConnectionClosed"/> response.
+            </returns>
+            <exception cref="T:System.ArgumentException"><paramref name="name"/> is blank.</exception>
+            <exception cref="T:System.OperationCanceledException">
+            The caller token, connection timeout, or request timeout ends the operation.
+            </exception>
+            <exception cref="T:System.InvalidOperationException">
+            The request exceeds the configured frame limit, or the response has a
+            mismatched ID or a type other than <c>res</c>.
+            </exception>
+            <remarks>
+            Serialization, connection, write, framing, parsing, and truncated-frame
+            failures propagate. The request timeout starts only after connection.
+            </remarks>
+        </member>
+        <member name="T:NekoLib.Pipes.PipeClientOptions">
+            <summary>
+            Configures a <see cref="T:NekoLib.Pipes.PipeClient"/>. The client validates and captures
+            these values at construction, so later mutations do not affect it.
+            </summary>
+        </member>
+        <member name="M:NekoLib.Pipes.PipeClientOptions.#ctor">
+            <summary>Initializes options with the documented compatibility defaults.</summary>
+        </member>
+        <member name="P:NekoLib.Pipes.PipeClientOptions.PipeName">
+            <summary>Gets or sets the nonblank local RPC pipe name. The default is <c>nekolib.pipe</c>.</summary>
+        </member>
+        <member name="P:NekoLib.Pipes.PipeClientOptions.ConnectTimeout">
+            <summary>
+            Gets or sets the connection-establishment timeout. The value must be
+            positive and no greater than <see cref="F:System.Int32.MaxValue"/> milliseconds.
+            The default is three seconds.
+            </summary>
+        </member>
+        <member name="P:NekoLib.Pipes.PipeClientOptions.RequestTimeout">
+            <summary>
+            Gets or sets the timeout for request writing plus response reading,
+            starting after connection. The value has the same positive
+            <see cref="F:System.Int32.MaxValue"/>-millisecond bound as <see cref="P:NekoLib.Pipes.PipeClientOptions.ConnectTimeout"/>.
+            The default is five seconds.
+            </summary>
+        </member>
+        <member name="P:NekoLib.Pipes.PipeClientOptions.MaxMessageBytes">
+            <summary>
+            Gets or sets the positive maximum serialized request or response frame
+            size in bytes. The default is 1 MiB.
+            </summary>
+        </member>
+        <member name="P:NekoLib.Pipes.PipeClientOptions.Metrics">
+            <summary>
+            Gets or sets the optional synchronous observational metrics sink.
+            Transport-owned callbacks are failure-isolated; the sink is not owned
+            or disposed by the client. Null selects no-op metrics.
+            </summary>
+        </member>
+        <member name="T:NekoLib.Pipes.PipeError">
+            <summary>Represents structured error evidence carried by an unsuccessful pipe response.</summary>
+        </member>
+        <member name="M:NekoLib.Pipes.PipeError.#ctor">
+            <summary>Initializes an empty error payload for object initialization and deserialization.</summary>
+        </member>
+        <member name="P:NekoLib.Pipes.PipeError.Code">
+            <summary>
+            Gets or sets the framework or application-defined machine-readable code.
+            <see cref="T:NekoLib.Pipes.PipeErrorCodes"/> is not a closed set.
+            </summary>
+        </member>
+        <member name="P:NekoLib.Pipes.PipeError.Message">
+            <summary>Gets or sets the consumer-facing error message carried on the wire.</summary>
+        </member>
+        <member name="T:NekoLib.Pipes.PipeErrorCodes">
+            <summary>
+            Framework-generated error codes returned in unsuccessful RPC responses.
+            Application handlers may return additional codes.
+            </summary>
+        </member>
+        <member name="F:NekoLib.Pipes.PipeErrorCodes.NotFound">
+            <summary>The requested operation has no mapped handler.</summary>
+        </member>
+        <member name="F:NekoLib.Pipes.PipeErrorCodes.Exception">
+            <summary>The mapped handler failed; exception details remain local to the server.</summary>
+        </member>
+        <member name="F:NekoLib.Pipes.PipeErrorCodes.ResponseTooLarge">
+            <summary>The handler response exceeded the configured RPC frame limit.</summary>
+        </member>
+        <member name="F:NekoLib.Pipes.PipeErrorCodes.ConnectionClosed">
+            <summary>The peer closed cleanly before a response frame began.</summary>
+        </member>
+        <member name="T:NekoLib.Pipes.PipeEventClient">
+            <summary>
+            Owns one background connection/reconnect loop for an event endpoint at the
+            captured base pipe name plus <c>.events</c>. Callbacks are serialized on
+            that loop, are not marshalled to a synchronization context, and are
+            isolated individually from subscriber exceptions.
+            </summary>
+        </member>
+        <member name="E:NekoLib.Pipes.PipeEventClient.OnEvent">
+            <summary>
+            Raised in wire order for each <c>evt</c> frame. The payload may contain
+            application-sensitive data received from the local peer.
+            </summary>
+        </member>
+        <member name="E:NekoLib.Pipes.PipeEventClient.OnConnected">
+            <summary>Raised after a connection is established and before events from that connection.</summary>
+        </member>
+        <member name="E:NekoLib.Pipes.PipeEventClient.OnDisconnected">
+            <summary>
+            Raised after an established connection ends. A failed connection attempt
+            raises <see cref="E:NekoLib.Pipes.PipeEventClient.OnError"/> without raising this event.
+            </summary>
+        </member>
+        <member name="E:NekoLib.Pipes.PipeEventClient.OnError">
+            <summary>
+            Raised for connection, framing, parsing, or listen failures. Subscriber
+            exceptions are isolated, are not forwarded here, and never terminate
+            the listen loop. Clean remote EOF and local shutdown are not errors.
+            </summary>
+        </member>
+        <member name="P:NekoLib.Pipes.PipeEventClient.AutoReconnect">
+            <summary>
+            When true (default), the client reconnects after an attempt or connection
+            ends until terminal shutdown begins. This is the one live configuration
+            switch and may be changed while the loop is running.
+            </summary>
+        </member>
+        <member name="P:NekoLib.Pipes.PipeEventClient.ReconnectDelay">
+            <summary>
+            Gets or sets the delay captured separately for each reconnect wait. The
+            default is 500 milliseconds.
+            </summary>
+            <exception cref="T:System.ArgumentOutOfRangeException">
+            The value is negative or exceeds <see cref="F:System.Int32.MaxValue"/> milliseconds.
+            </exception>
+        </member>
+        <member name="P:NekoLib.Pipes.PipeEventClient.ConnectTimeout">
+            <summary>
+            Gets or sets the positive timeout captured separately for each connection
+            attempt. The default is five seconds.
+            </summary>
+            <exception cref="T:System.ArgumentOutOfRangeException">
+            The value is not positive or exceeds <see cref="F:System.Int32.MaxValue"/> milliseconds.
+            </exception>
+        </member>
+        <member name="M:NekoLib.Pipes.PipeEventClient.#ctor(System.String)">
+            <summary>Initializes an event client and captures the base pipe name.</summary>
+            <param name="basePipeName">Nonblank base name; <c>.events</c> is appended.</param>
+            <exception cref="T:System.ArgumentException"><paramref name="basePipeName"/> is blank.</exception>
+        </member>
+        <member name="M:NekoLib.Pipes.PipeEventClient.Start">
+            <summary>Starts the one-shot background connection and listen loop.</summary>
+            <exception cref="T:System.InvalidOperationException">The client was already started.</exception>
+            <exception cref="T:System.ObjectDisposedException">Shutdown or disposal has begun.</exception>
+            <remarks>
+            When <see cref="P:NekoLib.Pipes.PipeEventClient.AutoReconnect"/> is false and the loop ends, the client
+            remains started and cannot be restarted. Shut it down to release resources.
+            </remarks>
+        </member>
+        <member name="M:NekoLib.Pipes.PipeEventClient.ShutdownAsync">
+            <summary>
+            Enters terminal shutdown, closes the current transport, and waits for
+            the background reconnect/listen loop to finish.
+            </summary>
+            <returns>An idempotent task representing definitive loop completion and resource cleanup.</returns>
+            <remarks>
+            A callback may initiate shutdown, but must not await this task from that
+            same callback because the task includes completion of the callback loop.
+            </remarks>
+        </member>
+        <member name="M:NekoLib.Pipes.PipeEventClient.Dispose">
+            <summary>
+            Initiates terminal shutdown and waits synchronously for at most two
+            seconds. When called from this client's callback, it initiates shutdown
+            and returns immediately to avoid waiting on the current callback.
+            </summary>
+        </member>
+        <member name="T:NekoLib.Pipes.PipeEventHub">
+            <summary>
+            Hosts a bounded best-effort local event channel at the captured base pipe
+            name plus <c>.events</c>. Each subscriber owns an independent FIFO queue
+            and writer; the hub is one-shot and terminal after shutdown.
+            </summary>
+        </member>
+        <member name="P:NekoLib.Pipes.PipeEventHub.SubscriberCount">
+            <summary>Gets the current number of established event subscribers.</summary>
+        </member>
+        <member name="M:NekoLib.Pipes.PipeEventHub.#ctor(System.String,System.Int32,NekoLib.Pipes.IPipeMetrics)">
+            <summary>
+            Initializes a standalone event hub with platform-default pipe security,
+            a queue capacity of 64, and <see cref="F:NekoLib.Pipes.PipeEventQueueOverflowPolicy.DropNewest"/>.
+            </summary>
+            <param name="basePipeName">Nonblank base name; <c>.events</c> is appended.</param>
+            <param name="maxSubscribers">Positive maximum number of concurrent subscribers.</param>
+            <param name="metrics">Optional synchronous metrics sink, which remains caller-owned; null selects no-op metrics.</param>
+            <exception cref="T:System.ArgumentException"><paramref name="basePipeName"/> is blank.</exception>
+            <exception cref="T:System.ArgumentOutOfRangeException"><paramref name="maxSubscribers"/> is not positive.</exception>
+        </member>
+        <member name="M:NekoLib.Pipes.PipeEventHub.#ctor(System.String,System.Int32,NekoLib.Pipes.PipeAccessPolicy,NekoLib.Pipes.IPipeMetrics)">
+            <summary>
+            Initializes a standalone event hub with an explicit access policy, a
+            queue capacity of 64, and <see cref="F:NekoLib.Pipes.PipeEventQueueOverflowPolicy.DropNewest"/>.
+            </summary>
+            <param name="basePipeName">Nonblank base name; <c>.events</c> is appended.</param>
+            <param name="maxSubscribers">Positive maximum number of concurrent subscribers.</param>
+            <param name="accessPolicy">Supported operating-system pipe access policy.</param>
+            <param name="metrics">Optional synchronous metrics sink, which remains caller-owned; null selects no-op metrics.</param>
+            <exception cref="T:System.ArgumentException"><paramref name="basePipeName"/> is blank.</exception>
+            <exception cref="T:System.ArgumentOutOfRangeException">
+            <paramref name="maxSubscribers"/> is not positive or <paramref name="accessPolicy"/> is unsupported.
+            </exception>
+        </member>
+        <member name="M:NekoLib.Pipes.PipeEventHub.#ctor(System.String,System.Int32,NekoLib.Pipes.PipeAccessPolicy,System.Int32,NekoLib.Pipes.PipeEventQueueOverflowPolicy,NekoLib.Pipes.IPipeMetrics)">
+            <summary>Initializes a standalone event hub with explicit capacity, access, and overflow contracts.</summary>
+            <param name="basePipeName">Nonblank base name; <c>.events</c> is appended.</param>
+            <param name="maxSubscribers">Positive maximum number of concurrent subscribers.</param>
+            <param name="accessPolicy">Supported operating-system pipe access policy.</param>
+            <param name="subscriberQueueCapacity">Positive bounded FIFO capacity for each subscriber.</param>
+            <param name="overflowPolicy">Supported action when one subscriber queue is full.</param>
+            <param name="metrics">Optional synchronous metrics sink, which remains caller-owned; null selects no-op metrics.</param>
+            <exception cref="T:System.ArgumentException"><paramref name="basePipeName"/> is blank.</exception>
+            <exception cref="T:System.ArgumentOutOfRangeException">
+            A count, access policy, or overflow policy is unsupported.
+            </exception>
+        </member>
+        <member name="M:NekoLib.Pipes.PipeEventHub.Start">
+            <summary>Starts accepting event subscribers.</summary>
+            <exception cref="T:System.InvalidOperationException">The hub was already started.</exception>
+            <exception cref="T:System.ObjectDisposedException">Shutdown or disposal has begun.</exception>
+        </member>
+        <member name="M:NekoLib.Pipes.PipeEventHub.PublishAsync(System.String,System.Object,System.Threading.CancellationToken)">
+            <summary>
+            Queues an event for bounded best-effort delivery. The returned task
+            confirms the enqueue attempt; it does not wait for subscriber I/O.
+            Events larger than the fixed 1 MiB frame limit are rejected before
+            any subscriber queue or publication metric is changed.
+            </summary>
+            <param name="eventName">
+            Event name placed on the wire. Pipes does not validate this value;
+            applications should define a stable nonblank vocabulary.
+            </param>
+            <param name="payload">
+            Optional payload serialized immediately into the target-specific JSON
+            DOM. Sensitive values are sent to every subscriber admitted for delivery.
+            </param>
+            <param name="ct">
+            Token checked while attempting current subscriber enqueues. Cancellation
+            marks remaining deliveries failed and does not fault the returned task.
+            </param>
+            <returns>An already-completed task after serialization and enqueue attempts finish.</returns>
+            <exception cref="T:System.InvalidOperationException">
+            The hub has not started or the serialized event exceeds the fixed 1 MiB frame limit.
+            </exception>
+            <exception cref="T:System.ObjectDisposedException">Shutdown or disposal has begun.</exception>
+            <remarks>
+            Serialization failures propagate. Completion does not promise pipe I/O
+            or delivery; terminal subscriber outcomes update metrics later.
+            </remarks>
+        </member>
+        <member name="M:NekoLib.Pipes.PipeEventHub.ShutdownAsync">
+            <summary>
+            Enters terminal shutdown, closes all subscriber transports, and waits
+            for the accept and writer operations admitted by this hub.
+            </summary>
+            <returns>An idempotent task representing definitive hub shutdown and resource cleanup.</returns>
+        </member>
+        <member name="M:NekoLib.Pipes.PipeEventHub.Dispose">
+            <summary>
+            Initiates terminal shutdown and waits synchronously for at most two
+            seconds. Use <see cref="M:NekoLib.Pipes.PipeEventHub.ShutdownAsync"/> when definitive completion matters.
+            </summary>
+        </member>
+        <member name="T:NekoLib.Pipes.PipeEventQueueOverflowPolicy">
+            <summary>
+            Selects what an event hub does when one subscriber's bounded queue is full.
+            </summary>
+        </member>
+        <member name="F:NekoLib.Pipes.PipeEventQueueOverflowPolicy.DropNewest">
+            <summary>Drop the newest event for that subscriber and keep it connected.</summary>
+        </member>
+        <member name="F:NekoLib.Pipes.PipeEventQueueOverflowPolicy.DisconnectSubscriber">
+            <summary>Disconnect the slow subscriber and fail its queued deliveries.</summary>
+        </member>
+        <member name="T:NekoLib.Pipes.PipeFrameTooLargeException">
+            <summary>Thrown when a message exceeds the maximum pipe frame size. Derives from
+            InvalidOperationException so existing catch sites still match.</summary>
+        </member>
+        <member name="F:NekoLib.Pipes.PipeFraming.DefaultMaxBytes">
+            <summary>Default maximum framed-message size (1 MiB). Overridable per call
+            via the <c>maxBytes</c> parameter, surfaced as <c>MaxMessageBytes</c> on the
+            server/client options.</summary>
+        </member>
+        <member name="T:NekoLib.Pipes.PipeMessage">
+            <summary>
+            Represents one JSON RPC request, response, or event envelope. The wire
+            discriminator values used by the library are <c>req</c>, <c>res</c>, and
+            <c>evt</c> respectively.
+            </summary>
+        </member>
+        <member name="M:NekoLib.Pipes.PipeMessage.#ctor">
+            <summary>Initializes an empty envelope for object initialization and deserialization.</summary>
+        </member>
+        <member name="P:NekoLib.Pipes.PipeMessage.Id">
+            <summary>Gets or sets the request correlation identifier copied to its response.</summary>
+        </member>
+        <member name="P:NekoLib.Pipes.PipeMessage.Type">
+            <summary>Gets or sets the wire discriminator: <c>req</c>, <c>res</c>, or <c>evt</c>.</summary>
+        </member>
+        <member name="P:NekoLib.Pipes.PipeMessage.Name">
+            <summary>Gets or sets the RPC operation or event name.</summary>
+        </member>
+        <member name="P:NekoLib.Pipes.PipeMessage.Ok">
+            <summary>Gets or sets whether the envelope represents a successful outcome.</summary>
+        </member>
+        <member name="P:NekoLib.Pipes.PipeMessage.Data">
+            <summary>
+            Gets or sets the optional target-specific JSON payload. On <c>net481</c>
+            the public DOM type is <see cref="T:Newtonsoft.Json.Linq.JToken"/>.
+            </summary>
+        </member>
+        <member name="P:NekoLib.Pipes.PipeMessage.Error">
+            <summary>Gets or sets structured error evidence for an unsuccessful response.</summary>
+        </member>
+        <member name="T:NekoLib.Pipes.PipeMetricsSnapshot">
+            <summary>
+            Groups caller-owned server, client, event, and error observations returned
+            by a pipe metrics implementation.
+            </summary>
+        </member>
+        <member name="P:NekoLib.Pipes.PipeMetricsSnapshot.Server">
+            <summary>Gets the supplied server metrics snapshot.</summary>
+        </member>
+        <member name="P:NekoLib.Pipes.PipeMetricsSnapshot.Client">
+            <summary>Gets the supplied client metrics snapshot.</summary>
+        </member>
+        <member name="P:NekoLib.Pipes.PipeMetricsSnapshot.Events">
+            <summary>Gets the supplied event-delivery metrics snapshot.</summary>
+        </member>
+        <member name="P:NekoLib.Pipes.PipeMetricsSnapshot.Errors">
+            <summary>Gets the supplied locally observed error metrics snapshot.</summary>
+        </member>
+        <member name="M:NekoLib.Pipes.PipeMetricsSnapshot.#ctor(NekoLib.Pipes.PipeMetricsSnapshot.ServerMetrics,NekoLib.Pipes.PipeMetricsSnapshot.ClientMetrics,NekoLib.Pipes.PipeMetricsSnapshot.EventMetrics,NekoLib.Pipes.PipeMetricsSnapshot.ErrorMetrics)">
+            <summary>
+            Initializes an aggregate snapshot from the supplied component snapshots.
+            Arguments are stored as supplied and are not copied or validated.
+            </summary>
+            <param name="server">Server metrics component.</param>
+            <param name="client">Client metrics component.</param>
+            <param name="events">Event-delivery metrics component.</param>
+            <param name="errors">Locally observed error metrics component.</param>
+        </member>
+        <member name="T:NekoLib.Pipes.PipeMetricsSnapshot.ServerMetrics">
+            <summary>Represents cumulative RPC-server observations.</summary>
+        </member>
+        <member name="P:NekoLib.Pipes.PipeMetricsSnapshot.ServerMetrics.ConnectedClients">
+            <summary>Gets the live connected-client count at capture time.</summary>
+        </member>
+        <member name="P:NekoLib.Pipes.PipeMetricsSnapshot.ServerMetrics.Requests">
+            <summary>Gets the cumulative number of received request envelopes.</summary>
+        </member>
+        <member name="P:NekoLib.Pipes.PipeMetricsSnapshot.ServerMetrics.Success">
+            <summary>Gets the cumulative number of successful response attempts.</summary>
+        </member>
+        <member name="P:NekoLib.Pipes.PipeMetricsSnapshot.ServerMetrics.Failures">
+            <summary>Gets the cumulative number of unsuccessful response attempts.</summary>
+        </member>
+        <member name="P:NekoLib.Pipes.PipeMetricsSnapshot.ServerMetrics.LastLatencyMs">
+            <summary>Gets the most recently recorded response-attempt latency in whole milliseconds.</summary>
+        </member>
+        <member name="P:NekoLib.Pipes.PipeMetricsSnapshot.ServerMetrics.MaxLatencyMs">
+            <summary>Gets the maximum recorded response-attempt latency in whole milliseconds.</summary>
+        </member>
+        <member name="P:NekoLib.Pipes.PipeMetricsSnapshot.ServerMetrics.AverageLatencyMs">
+            <summary>Gets the arithmetic mean response-attempt latency in milliseconds.</summary>
+        </member>
+        <member name="P:NekoLib.Pipes.PipeMetricsSnapshot.ServerMetrics.EmaLatencyMs">
+            <summary>Gets the exponential moving average response-attempt latency in milliseconds.</summary>
+        </member>
+        <member name="M:NekoLib.Pipes.PipeMetricsSnapshot.ServerMetrics.#ctor(System.Int64,System.Int64,System.Int64,System.Int64,System.Int64,System.Int64,System.Double,System.Double)">
+            <summary>Initializes a server metrics snapshot from supplied cumulative values.</summary>
+            <param name="connectedClients">Live connected-client count.</param>
+            <param name="requests">Cumulative received-request count.</param>
+            <param name="success">Cumulative successful response-attempt count.</param>
+            <param name="failures">Cumulative unsuccessful response-attempt count.</param>
+            <param name="lastLatencyMs">Most recent response-attempt latency in whole milliseconds.</param>
+            <param name="maxLatencyMs">Maximum response-attempt latency in whole milliseconds.</param>
+            <param name="averageLatencyMs">Arithmetic mean response-attempt latency in milliseconds.</param>
+            <param name="emaLatencyMs">Exponential moving average response-attempt latency in milliseconds.</param>
+        </member>
+        <member name="T:NekoLib.Pipes.PipeMetricsSnapshot.ClientMetrics">
+            <summary>Represents cumulative RPC-client observations.</summary>
+        </member>
+        <member name="P:NekoLib.Pipes.PipeMetricsSnapshot.ClientMetrics.ConnectAttempts">
+            <summary>Gets the cumulative number of connection attempts.</summary>
+        </member>
+        <member name="P:NekoLib.Pipes.PipeMetricsSnapshot.ClientMetrics.ConnectSuccess">
+            <summary>Gets the cumulative number of successful connection attempts.</summary>
+        </member>
+        <member name="P:NekoLib.Pipes.PipeMetricsSnapshot.ClientMetrics.ConnectFailures">
+            <summary>Gets the cumulative number of failed connection attempts.</summary>
+        </member>
+        <member name="P:NekoLib.Pipes.PipeMetricsSnapshot.ClientMetrics.Requests">
+            <summary>Gets the cumulative number of requests dispatched after connection.</summary>
+        </member>
+        <member name="P:NekoLib.Pipes.PipeMetricsSnapshot.ClientMetrics.Success">
+            <summary>Gets the cumulative number of successful correlated responses.</summary>
+        </member>
+        <member name="P:NekoLib.Pipes.PipeMetricsSnapshot.ClientMetrics.Failures">
+            <summary>Gets the cumulative number of unsuccessful correlated responses.</summary>
+        </member>
+        <member name="P:NekoLib.Pipes.PipeMetricsSnapshot.ClientMetrics.LastLatencyMs">
+            <summary>Gets the most recently recorded total request latency in whole milliseconds.</summary>
+        </member>
+        <member name="P:NekoLib.Pipes.PipeMetricsSnapshot.ClientMetrics.MaxLatencyMs">
+            <summary>Gets the maximum recorded total request latency in whole milliseconds.</summary>
+        </member>
+        <member name="P:NekoLib.Pipes.PipeMetricsSnapshot.ClientMetrics.AverageLatencyMs">
+            <summary>Gets the arithmetic mean total request latency in milliseconds.</summary>
+        </member>
+        <member name="P:NekoLib.Pipes.PipeMetricsSnapshot.ClientMetrics.EmaLatencyMs">
+            <summary>Gets the exponential moving average total request latency in milliseconds.</summary>
+        </member>
+        <member name="M:NekoLib.Pipes.PipeMetricsSnapshot.ClientMetrics.#ctor(System.Int64,System.Int64,System.Int64,System.Int64,System.Int64,System.Int64,System.Int64,System.Int64,System.Double,System.Double)">
+            <summary>Initializes a client metrics snapshot from supplied cumulative values.</summary>
+            <param name="connectAttempts">Cumulative connection-attempt count.</param>
+            <param name="connectSuccess">Cumulative successful connection-attempt count.</param>
+            <param name="connectFailures">Cumulative failed connection-attempt count.</param>
+            <param name="requests">Cumulative dispatched-request count.</param>
+            <param name="success">Cumulative successful correlated-response count.</param>
+            <param name="failures">Cumulative unsuccessful correlated-response count.</param>
+            <param name="lastLatencyMs">Most recent total request latency in whole milliseconds.</param>
+            <param name="maxLatencyMs">Maximum total request latency in whole milliseconds.</param>
+            <param name="averageLatencyMs">Arithmetic mean total request latency in milliseconds.</param>
+            <param name="emaLatencyMs">Exponential moving average total request latency in milliseconds.</param>
+        </member>
+        <member name="T:NekoLib.Pipes.PipeMetricsSnapshot.EventMetrics">
+            <summary>Represents cumulative event-publication and subscriber-delivery observations.</summary>
+        </member>
+        <member name="P:NekoLib.Pipes.PipeMetricsSnapshot.EventMetrics.Published">
+            <summary>Gets the number of publications whose subscriber deliveries reached terminal outcomes.</summary>
+        </member>
+        <member name="P:NekoLib.Pipes.PipeMetricsSnapshot.EventMetrics.Delivered">
+            <summary>Gets the cumulative number of successful subscriber deliveries.</summary>
+        </member>
+        <member name="P:NekoLib.Pipes.PipeMetricsSnapshot.EventMetrics.Failed">
+            <summary>Gets the cumulative number of failed, dropped, or cancelled subscriber deliveries.</summary>
+        </member>
+        <member name="M:NekoLib.Pipes.PipeMetricsSnapshot.EventMetrics.#ctor(System.Int64,System.Int64,System.Int64)">
+            <summary>Initializes an event metrics snapshot from supplied cumulative values.</summary>
+            <param name="published">Terminal publication count.</param>
+            <param name="delivered">Successful subscriber-delivery count.</param>
+            <param name="failed">Failed, dropped, or cancelled subscriber-delivery count.</param>
+        </member>
+        <member name="T:NekoLib.Pipes.PipeMetricsSnapshot.ErrorMetrics">
+            <summary>Represents cumulative locally observed error callbacks.</summary>
+        </member>
+        <member name="P:NekoLib.Pipes.PipeMetricsSnapshot.ErrorMetrics.Total">
+            <summary>Gets the cumulative error callback count.</summary>
+        </member>
+        <member name="M:NekoLib.Pipes.PipeMetricsSnapshot.ErrorMetrics.#ctor(System.Int64)">
+            <summary>Initializes an error metrics snapshot.</summary>
+            <param name="total">Cumulative error callback count.</param>
+        </member>
+        <member name="T:NekoLib.Pipes.PipeServer">
+            <summary>
+            Hosts instance-owned local named-pipe RPC handlers and an optional event
+            hub. The server is one-shot: shutdown or disposal is terminal.
+            </summary>
+        </member>
+        <member name="P:NekoLib.Pipes.PipeServer.Events">
+            <summary>
+            Gets the owned event hub after <see cref="M:NekoLib.Pipes.PipeServer.Start"/> when events are
+            enabled; otherwise null. The server shuts this hub down and disposes
+            its resources.
+            </summary>
+        </member>
+        <member name="P:NekoLib.Pipes.PipeServer.AccessPolicy">
+            <summary>Gets the captured operating-system access policy used by RPC and event endpoints.</summary>
+        </member>
+        <member name="M:NekoLib.Pipes.PipeServer.#ctor(NekoLib.Pipes.PipeServerOptions)">
+            <summary>
+            Initializes a server and captures a validated snapshot of all options.
+            The supplied options and metrics sink remain caller-owned.
+            </summary>
+            <param name="options">Server and optional event-hub configuration.</param>
+            <exception cref="T:System.ArgumentNullException"><paramref name="options"/> is null.</exception>
+            <exception cref="T:System.ArgumentException">The configured pipe name is blank.</exception>
+            <exception cref="T:System.ArgumentOutOfRangeException">
+            A count, timeout, frame limit, access policy, or overflow policy is unsupported.
+            All event settings are validated even when events are disabled.
+            </exception>
+        </member>
+        <member name="M:NekoLib.Pipes.PipeServer.Map(System.String,System.Func{NekoLib.Pipes.PipeMessage,System.Threading.CancellationToken,System.Threading.Tasks.Task{NekoLib.Pipes.PipeMessage}})">
+            <summary>
+            Adds or replaces the asynchronous handler for an operation name. The
+            handler receives the request envelope and a token cancelled by server
+            shutdown; client idle timeout is paused during handler execution.
+            </summary>
+            <param name="name">Nonblank operation name used for exact lookup.</param>
+            <param name="handler">
+            Handler invoked concurrently for independent clients. Its returned
+            envelope is normalized to the request ID, <c>res</c> type, and operation name.
+            </param>
+            <exception cref="T:System.ArgumentException"><paramref name="name"/> is blank.</exception>
+            <exception cref="T:System.ArgumentNullException"><paramref name="handler"/> is null.</exception>
+            <exception cref="T:System.ObjectDisposedException">Shutdown has begun.</exception>
+            <remarks>
+            Handler exceptions are converted to a sanitized
+            <see cref="F:NekoLib.Pipes.PipeErrorCodes.Exception"/> response; the original exception
+            is supplied only to local metrics. The server does not marshal handlers
+            to a synchronization context.
+            </remarks>
+        </member>
+        <member name="M:NekoLib.Pipes.PipeServer.Start">
+            <summary>Starts the RPC accept loop and, when enabled, the owned event hub.</summary>
+            <exception cref="T:System.InvalidOperationException">The server was already started.</exception>
+            <exception cref="T:System.ObjectDisposedException">Shutdown or disposal has begun.</exception>
+        </member>
+        <member name="M:NekoLib.Pipes.PipeServer.ShutdownAsync">
+            <summary>
+            Enters terminal shutdown, closes transports, and asynchronously waits
+            for all admitted server and event-hub work to finish.
+            </summary>
+            <returns>
+            An idempotent completion task for the accept loop, admitted client
+            operations, event hub, and owned resource cleanup.
+            </returns>
+            <remarks>
+            A handler may initiate shutdown, but must not await this task from
+            inside that same handler because the task includes the handler.
+            </remarks>
+        </member>
+        <member name="M:NekoLib.Pipes.PipeServer.Dispose">
+            <summary>
+            Initiates terminal shutdown and waits synchronously for at most two
+            seconds. User handlers that ignore cancellation may outlive this call;
+            use <see cref="M:NekoLib.Pipes.PipeServer.ShutdownAsync"/> for definitive completion.
+            </summary>
+        </member>
+        <member name="T:NekoLib.Pipes.PipeServerOptions">
+            <summary>
+            Configures a <see cref="T:NekoLib.Pipes.PipeServer"/> and its optional event hub. The
+            server validates and captures every value at construction.
+            </summary>
+        </member>
+        <member name="M:NekoLib.Pipes.PipeServerOptions.#ctor">
+            <summary>Initializes options with the documented compatibility defaults.</summary>
+        </member>
+        <member name="P:NekoLib.Pipes.PipeServerOptions.PipeName">
+            <summary>Gets or sets the nonblank RPC pipe base name. The default is <c>nekolib.pipe</c>.</summary>
+        </member>
+        <member name="P:NekoLib.Pipes.PipeServerOptions.MaxClients">
+            <summary>Gets or sets the positive maximum number of concurrent RPC clients. The default is 16.</summary>
+        </member>
+        <member name="P:NekoLib.Pipes.PipeServerOptions.ClientIdleTimeout">
+            <summary>
+            Gets or sets the positive idle timeout while an established client is
+            waiting to send its next request. Handler execution and response writing
+            are outside this budget. The default is five minutes.
+            </summary>
+        </member>
+        <member name="P:NekoLib.Pipes.PipeServerOptions.EnableEvents">
+            <summary>
+            Gets or sets whether <see cref="M:NekoLib.Pipes.PipeServer.Start"/> also creates and
+            starts the <c>.events</c> hub. The default is <c>true</c>.
+            </summary>
+        </member>
+        <member name="P:NekoLib.Pipes.PipeServerOptions.MaxEventSubscribers">
+            <summary>Gets or sets the positive maximum number of event subscribers. The default is 16.</summary>
+        </member>
+        <member name="P:NekoLib.Pipes.PipeServerOptions.EventSubscriberQueueCapacity">
+            <summary>Gets or sets the positive maximum queued events per subscriber. The default is 64.</summary>
+        </member>
+        <member name="P:NekoLib.Pipes.PipeServerOptions.EventQueueOverflowPolicy">
+            <summary>Gets or sets the supported behavior when one subscriber's event queue is full.</summary>
+        </member>
+        <member name="P:NekoLib.Pipes.PipeServerOptions.AccessPolicy">
+            <summary>
+            Gets or sets the operating-system access boundary for the RPC and event servers.
+            The compatibility default uses platform security and must not be
+            treated as authorization.
+            </summary>
+        </member>
+        <member name="P:NekoLib.Pipes.PipeServerOptions.MaxMessageBytes">
+            <summary>
+            Gets or sets the positive maximum serialized RPC request or response
+            frame size in bytes. Events retain their fixed 1 MiB limit. The default
+            is 1 MiB.
+            </summary>
+        </member>
+        <member name="P:NekoLib.Pipes.PipeServerOptions.Metrics">
+            <summary>
+            Gets or sets the optional synchronous observational metrics sink shared
+            by the RPC server and its event hub. The sink is not owned or disposed.
+            Null creates an instance-owned <see cref="T:NekoLib.Pipes.SimplePipeMetrics"/> collector.
+            </summary>
+        </member>
+        <member name="T:NekoLib.Pipes.SimplePipeMetrics">
+            <summary>
+            Provides a thread-safe cumulative in-memory <see cref="T:NekoLib.Pipes.IPipeMetrics"/>
+            implementation. Create a new instance to start a new measurement window.
+            </summary>
+        </member>
+        <member name="M:NekoLib.Pipes.SimplePipeMetrics.#ctor">
+            <summary>Initializes an empty cumulative metrics collector.</summary>
+        </member>
+        <member name="M:NekoLib.Pipes.SimplePipeMetrics.OnServerClientConnected(System.String)">
+            <inheritdoc />
+        </member>
+        <member name="M:NekoLib.Pipes.SimplePipeMetrics.OnServerClientDisconnected(System.String)">
+            <inheritdoc />
+        </member>
+        <member name="M:NekoLib.Pipes.SimplePipeMetrics.OnServerRequestReceived(System.String,System.String)">
+            <inheritdoc />
+        </member>
+        <member name="M:NekoLib.Pipes.SimplePipeMetrics.OnServerResponseSent(System.String,System.String,System.Boolean,System.TimeSpan)">
+            <inheritdoc />
+        </member>
+        <member name="M:NekoLib.Pipes.SimplePipeMetrics.OnServerEventPublished(System.String,System.String,System.Int32,System.Int32,System.Int32)">
+            <inheritdoc />
+        </member>
+        <member name="M:NekoLib.Pipes.SimplePipeMetrics.OnClientConnect(System.String,System.TimeSpan,System.Boolean,System.String)">
+            <inheritdoc />
+        </member>
+        <member name="M:NekoLib.Pipes.SimplePipeMetrics.OnClientRequest(System.String,System.String)">
+            <inheritdoc />
+        </member>
+        <member name="M:NekoLib.Pipes.SimplePipeMetrics.OnClientResponse(System.String,System.String,System.Boolean,System.TimeSpan,System.String)">
+            <inheritdoc />
+        </member>
+        <member name="M:NekoLib.Pipes.SimplePipeMetrics.OnError(System.String,System.String,System.Exception)">
+            <inheritdoc />
+        </member>
+        <member name="M:NekoLib.Pipes.SimplePipeMetrics.Snapshot">
+            <summary>
+            Returns a new snapshot of the cumulative counters. Concurrent updates
+            may advance individual counters while the snapshot is being assembled,
+            so the result is point-in-time observational evidence rather than a
+            transactionally consistent protocol state.
+            </summary>
+            <returns>A new caller-owned snapshot; collecting it does not reset counters.</returns>
+        </member>
+    </members>
+</doc>

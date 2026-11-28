@@ -1,0 +1,1700 @@
+[
+  {
+    "Scene": "home-max",
+    "Page": "HomePage",
+    "Pid": 10464,
+    "Native": {
+      "Stage": "VisualReviewObservation",
+      "Utc": "2026-11-25T10:05:31.4067262-03:00",
+      "Pid": 10464,
+      "Hwnd": 29822896,
+      "Left": 2552,
+      "Top": -356,
+      "Right": 3648,
+      "Bottom": 1532,
+      "ClientWidth": 1080,
+      "ClientHeight": 1849,
+      "Dpi": 96,
+      "Visible": true,
+      "IsZoomed": true,
+      "Monitor": {
+        "Left": 2560,
+        "Top": -348,
+        "Right": 3640,
+        "Bottom": 1572
+      },
+      "WorkArea": {
+        "Left": 2560,
+        "Top": -348,
+        "Right": 3640,
+        "Bottom": 1524
+      },
+      "RestoreLeft": 2700,
+      "RestoreTop": -200
+    },
+    "FirstShows": [],
+    "Selection": null,
+    "Modal": {
+      "Depth": 0,
+      "ChromeBlocked": false,
+      "HeaderEnabled": true,
+      "ModesEnabled": true,
+      "NavigationEnabled": true,
+      "FooterEnabled": true,
+      "ScrimZ": 0,
+      "Surfaces": []
+    },
+    "Authentication": [],
+    "LabelFailures": [],
+    "CleanupPresent": true,
+    "ReadOnlyState": {
+      "Utc": "2026-11-25T10:05:53.4327661-03:00",
+      "Before": "59FE4160BBB303449D3F7BC398F0E3C863ED8F9717F1154A7600A380E5191196",
+      "After": "59FE4160BBB303449D3F7BC398F0E3C863ED8F9717F1154A7600A380E5191196",
+      "Unchanged": true,
+      "Scope": "Public slot stock/holds/enabled/allocation and product identity/price; no financial command called by review"
+    }
+  },
+  {
+    "Scene": "home-min",
+    "Page": "HomePage",
+    "Pid": 3224,
+    "Native": {
+      "Stage": "VisualReviewObservation",
+      "Utc": "2026-11-25T10:08:45.9468745-03:00",
+      "Pid": 3224,
+      "Hwnd": 7737226,
+      "Left": 2700,
+      "Top": -200,
+      "Right": 3520,
+      "Bottom": 500,
+      "ClientWidth": 804,
+      "ClientHeight": 661,
+      "Dpi": 96,
+      "Visible": true,
+      "IsZoomed": false,
+      "Monitor": {
+        "Left": 2560,
+        "Top": -348,
+        "Right": 3640,
+        "Bottom": 1572
+      },
+      "WorkArea": {
+        "Left": 2560,
+        "Top": -348,
+        "Right": 3640,
+        "Bottom": 1524
+      },
+      "RestoreLeft": 2700,
+      "RestoreTop": -200
+    },
+    "FirstShows": [],
+    "Selection": null,
+    "Modal": {
+      "Depth": 0,
+      "ChromeBlocked": false,
+      "HeaderEnabled": true,
+      "ModesEnabled": true,
+      "NavigationEnabled": true,
+      "FooterEnabled": true,
+      "ScrimZ": 0,
+      "Surfaces": []
+    },
+    "Authentication": [],
+    "LabelFailures": [],
+    "CleanupPresent": true,
+    "ReadOnlyState": {
+      "Utc": "2026-11-25T10:09:07.9396442-03:00",
+      "Before": "59FE4160BBB303449D3F7BC398F0E3C863ED8F9717F1154A7600A380E5191196",
+      "After": "59FE4160BBB303449D3F7BC398F0E3C863ED8F9717F1154A7600A380E5191196",
+      "Unchanged": true,
+      "Scope": "Public slot stock/holds/enabled/allocation and product identity/price; no financial command called by review"
+    }
+  },
+  {
+    "Scene": "home-min-recheck",
+    "Page": "HomePage",
+    "Pid": 33780,
+    "Native": {
+      "Stage": "VisualReviewObservation",
+      "Utc": "2026-11-25T10:09:54.6636197-03:00",
+      "Pid": 33780,
+      "Hwnd": 22876804,
+      "Left": 2700,
+      "Top": -200,
+      "Right": 3520,
+      "Bottom": 500,
+      "ClientWidth": 804,
+      "ClientHeight": 661,
+      "Dpi": 96,
+      "Visible": true,
+      "IsZoomed": false,
+      "Monitor": {
+        "Left": 2560,
+        "Top": -348,
+        "Right": 3640,
+        "Bottom": 1572
+      },
+      "WorkArea": {
+        "Left": 2560,
+        "Top": -348,
+        "Right": 3640,
+        "Bottom": 1524
+      },
+      "RestoreLeft": 2700,
+      "RestoreTop": -200
+    },
+    "FirstShows": [],
+    "Selection": null,
+    "Modal": {
+      "Depth": 0,
+      "ChromeBlocked": false,
+      "HeaderEnabled": true,
+      "ModesEnabled": true,
+      "NavigationEnabled": true,
+      "FooterEnabled": true,
+      "ScrimZ": 0,
+      "Surfaces": []
+    },
+    "Authentication": [],
+    "LabelFailures": [],
+    "CleanupPresent": true,
+    "ReadOnlyState": {
+      "Utc": "2026-11-25T10:10:24.6401884-03:00",
+      "Before": "59FE4160BBB303449D3F7BC398F0E3C863ED8F9717F1154A7600A380E5191196",
+      "After": "59FE4160BBB303449D3F7BC398F0E3C863ED8F9717F1154A7600A380E5191196",
+      "Unchanged": true,
+      "Scope": "Public slot stock/holds/enabled/allocation and product identity/price; no financial command called by review"
+    }
+  },
+  {
+    "Scene": "locker-max",
+    "Page": "LockerPage",
+    "Pid": 22004,
+    "Native": {
+      "Stage": "VisualReviewObservation",
+      "Utc": "2026-11-25T10:06:20.2651202-03:00",
+      "Pid": 22004,
+      "Hwnd": 3739652,
+      "Left": 2552,
+      "Top": -356,
+      "Right": 3648,
+      "Bottom": 1532,
+      "ClientWidth": 1080,
+      "ClientHeight": 1849,
+      "Dpi": 96,
+      "Visible": true,
+      "IsZoomed": true,
+      "Monitor": {
+        "Left": 2560,
+        "Top": -348,
+        "Right": 3640,
+        "Bottom": 1572
+      },
+      "WorkArea": {
+        "Left": 2560,
+        "Top": -348,
+        "Right": 3640,
+        "Bottom": 1524
+      },
+      "RestoreLeft": 2700,
+      "RestoreTop": -200
+    },
+    "FirstShows": [],
+    "Selection": {
+      "Slot": {
+        "SlotId": "671aadd0-6a40-49e1-b449-ad774b5abf90",
+        "Kind": 1,
+        "BoardId": "PCB-B",
+        "Address": 0,
+        "Label": "A1",
+        "ProductId": "79f84243-481c-4061-9633-4f96391b5a1b",
+        "ExemplarId": "fd4a92aa-5d28-4f56-a08c-e4cd53a13e90",
+        "Capacity": 1,
+        "OnHand": 1,
+        "Held": 0,
+        "Enabled": true,
+        "Busy": false,
+        "HasUnknown": false,
+        "Revision": 3
+      },
+      "Product": {
+        "ProductId": "79f84243-481c-4061-9633-4f96391b5a1b",
+        "Name": "Goblin",
+        "PriceCredits": 25,
+        "Source": {
+          "Provider": "dnd5eapi",
+          "Ruleset": "2014",
+          "Collection": "monsters",
+          "Index": "goblin"
+        }
+      },
+      "Exemplar": {
+        "ExemplarId": "fd4a92aa-5d28-4f56-a08c-e4cd53a13e90",
+        "ProductId": "79f84243-481c-4061-9633-4f96391b5a1b",
+        "Name": "Grik",
+        "Category": "Goblin",
+        "HitPoints": 7,
+        "AttributesJson": "{\"charisma\":8,\"constitution\":10,\"dexterity\":14,\"intelligence\":10,\"strength\":8,\"wisdom\":8}",
+        "Trait": "Exemplar sintético de demonstração"
+      },
+      "Image": {
+        "SourceUrl": "https://www.dnd5eapi.co/api/images/monsters/goblin.png",
+        "Sha256": "c30d9df8ba2e78ea0196090caba73f91cf54bc6e10f41923823239bbe6334b31",
+        "CacheKey": "c30d9df8ba2e78ea0196090caba73f91cf54bc6e10f41923823239bbe6334b31.png",
+        "MediaType": "image/png",
+        "Width": 512,
+        "Height": 512,
+        "Status": 0
+      },
+      "ImageRendered": true,
+      "Layout": "Responsive WPF Grid/Auto/star rows and real-DIP controls; tight local grouping, no global zoom or tall-only distributed gaps",
+      "PageWidth": 1080,
+      "PageHeight": 1533,
+      "Grid": {
+        "Left": 24,
+        "Top": 87,
+        "Width": 1032,
+        "Height": 546,
+        "FullyInPage": true
+      },
+      "Sheet": {
+        "Left": 28,
+        "Top": 668,
+        "Width": 1024,
+        "Height": 265,
+        "FullyInPage": true
+      },
+      "Action": {
+        "Left": 852,
+        "Top": 949,
+        "Width": 200,
+        "Height": 57,
+        "FullyInPage": true
+      },
+      "LowerGap": 527,
+      "LocalSpacing": {
+        "PageTop": 12,
+        "HeadingBottom": 18,
+        "OccupancyTop": 6,
+        "OccupancyBottom": 14,
+        "SheetAction": 16
+      },
+      "ScrollOffset": 0,
+      "ScrollableHeight": 0
+    },
+    "Modal": {
+      "Depth": 0,
+      "ChromeBlocked": false,
+      "HeaderEnabled": true,
+      "ModesEnabled": true,
+      "NavigationEnabled": true,
+      "FooterEnabled": true,
+      "ScrimZ": 0,
+      "Surfaces": []
+    },
+    "Authentication": [],
+    "LabelFailures": [],
+    "CleanupPresent": true,
+    "ReadOnlyState": {
+      "Utc": "2026-11-25T10:06:42.0438694-03:00",
+      "Before": "59FE4160BBB303449D3F7BC398F0E3C863ED8F9717F1154A7600A380E5191196",
+      "After": "59FE4160BBB303449D3F7BC398F0E3C863ED8F9717F1154A7600A380E5191196",
+      "Unchanged": true,
+      "Scope": "Public slot stock/holds/enabled/allocation and product identity/price; no financial command called by review"
+    }
+  },
+  {
+    "Scene": "locker-max-clean",
+    "Page": "LockerPage",
+    "Pid": 38012,
+    "Native": {
+      "Stage": "VisualReviewObservation",
+      "Utc": "2026-11-25T10:10:27.0855698-03:00",
+      "Pid": 38012,
+      "Hwnd": 12521402,
+      "Left": 2552,
+      "Top": -356,
+      "Right": 3648,
+      "Bottom": 1532,
+      "ClientWidth": 1080,
+      "ClientHeight": 1849,
+      "Dpi": 96,
+      "Visible": true,
+      "IsZoomed": true,
+      "Monitor": {
+        "Left": 2560,
+        "Top": -348,
+        "Right": 3640,
+        "Bottom": 1572
+      },
+      "WorkArea": {
+        "Left": 2560,
+        "Top": -348,
+        "Right": 3640,
+        "Bottom": 1524
+      },
+      "RestoreLeft": 2700,
+      "RestoreTop": -200
+    },
+    "FirstShows": [],
+    "Selection": {
+      "Slot": {
+        "SlotId": "671aadd0-6a40-49e1-b449-ad774b5abf90",
+        "Kind": 1,
+        "BoardId": "PCB-B",
+        "Address": 0,
+        "Label": "A1",
+        "ProductId": "79f84243-481c-4061-9633-4f96391b5a1b",
+        "ExemplarId": "fd4a92aa-5d28-4f56-a08c-e4cd53a13e90",
+        "Capacity": 1,
+        "OnHand": 1,
+        "Held": 0,
+        "Enabled": true,
+        "Busy": false,
+        "HasUnknown": false,
+        "Revision": 3
+      },
+      "Product": {
+        "ProductId": "79f84243-481c-4061-9633-4f96391b5a1b",
+        "Name": "Goblin",
+        "PriceCredits": 25,
+        "Source": {
+          "Provider": "dnd5eapi",
+          "Ruleset": "2014",
+          "Collection": "monsters",
+          "Index": "goblin"
+        }
+      },
+      "Exemplar": {
+        "ExemplarId": "fd4a92aa-5d28-4f56-a08c-e4cd53a13e90",
+        "ProductId": "79f84243-481c-4061-9633-4f96391b5a1b",
+        "Name": "Grik",
+        "Category": "Goblin",
+        "HitPoints": 7,
+        "AttributesJson": "{\"charisma\":8,\"constitution\":10,\"dexterity\":14,\"intelligence\":10,\"strength\":8,\"wisdom\":8}",
+        "Trait": "Exemplar sintético de demonstração"
+      },
+      "Image": {
+        "SourceUrl": "https://www.dnd5eapi.co/api/images/monsters/goblin.png",
+        "Sha256": "c30d9df8ba2e78ea0196090caba73f91cf54bc6e10f41923823239bbe6334b31",
+        "CacheKey": "c30d9df8ba2e78ea0196090caba73f91cf54bc6e10f41923823239bbe6334b31.png",
+        "MediaType": "image/png",
+        "Width": 512,
+        "Height": 512,
+        "Status": 0
+      },
+      "ImageRendered": true,
+      "Layout": "Responsive WPF Grid/Auto/star rows and real-DIP controls; tight local grouping, no global zoom or tall-only distributed gaps",
+      "PageWidth": 1080,
+      "PageHeight": 1533,
+      "Grid": {
+        "Left": 24,
+        "Top": 87,
+        "Width": 1032,
+        "Height": 546,
+        "FullyInPage": true
+      },
+      "Sheet": {
+        "Left": 28,
+        "Top": 668,
+        "Width": 1024,
+        "Height": 265,
+        "FullyInPage": true
+      },
+      "Action": {
+        "Left": 852,
+        "Top": 949,
+        "Width": 200,
+        "Height": 57,
+        "FullyInPage": true
+      },
+      "LowerGap": 527,
+      "LocalSpacing": {
+        "PageTop": 12,
+        "HeadingBottom": 18,
+        "OccupancyTop": 6,
+        "OccupancyBottom": 14,
+        "SheetAction": 16
+      },
+      "ScrollOffset": 0,
+      "ScrollableHeight": 0
+    },
+    "Modal": {
+      "Depth": 0,
+      "ChromeBlocked": false,
+      "HeaderEnabled": true,
+      "ModesEnabled": true,
+      "NavigationEnabled": true,
+      "FooterEnabled": true,
+      "ScrimZ": 0,
+      "Surfaces": []
+    },
+    "Authentication": [],
+    "LabelFailures": [],
+    "CleanupPresent": true,
+    "ReadOnlyState": {
+      "Utc": "2026-11-25T10:11:26.9308738-03:00",
+      "Before": "59FE4160BBB303449D3F7BC398F0E3C863ED8F9717F1154A7600A380E5191196",
+      "After": "59FE4160BBB303449D3F7BC398F0E3C863ED8F9717F1154A7600A380E5191196",
+      "Unchanged": true,
+      "Scope": "Public slot stock/holds/enabled/allocation and product identity/price; no financial command called by review"
+    }
+  },
+  {
+    "Scene": "locker-max-stable",
+    "Page": "LockerPage",
+    "Pid": 11884,
+    "Native": {
+      "Stage": "VisualReviewObservation",
+      "Utc": "2026-11-25T10:09:18.1260916-03:00",
+      "Pid": 11884,
+      "Hwnd": 30412720,
+      "Left": 2552,
+      "Top": -356,
+      "Right": 3648,
+      "Bottom": 1532,
+      "ClientWidth": 1080,
+      "ClientHeight": 1849,
+      "Dpi": 96,
+      "Visible": true,
+      "IsZoomed": true,
+      "Monitor": {
+        "Left": 2560,
+        "Top": -348,
+        "Right": 3640,
+        "Bottom": 1572
+      },
+      "WorkArea": {
+        "Left": 2560,
+        "Top": -348,
+        "Right": 3640,
+        "Bottom": 1524
+      },
+      "RestoreLeft": 2700,
+      "RestoreTop": -200
+    },
+    "FirstShows": [],
+    "Selection": {
+      "Slot": {
+        "SlotId": "671aadd0-6a40-49e1-b449-ad774b5abf90",
+        "Kind": 1,
+        "BoardId": "PCB-B",
+        "Address": 0,
+        "Label": "A1",
+        "ProductId": "79f84243-481c-4061-9633-4f96391b5a1b",
+        "ExemplarId": "fd4a92aa-5d28-4f56-a08c-e4cd53a13e90",
+        "Capacity": 1,
+        "OnHand": 1,
+        "Held": 0,
+        "Enabled": true,
+        "Busy": false,
+        "HasUnknown": false,
+        "Revision": 3
+      },
+      "Product": {
+        "ProductId": "79f84243-481c-4061-9633-4f96391b5a1b",
+        "Name": "Goblin",
+        "PriceCredits": 25,
+        "Source": {
+          "Provider": "dnd5eapi",
+          "Ruleset": "2014",
+          "Collection": "monsters",
+          "Index": "goblin"
+        }
+      },
+      "Exemplar": {
+        "ExemplarId": "fd4a92aa-5d28-4f56-a08c-e4cd53a13e90",
+        "ProductId": "79f84243-481c-4061-9633-4f96391b5a1b",
+        "Name": "Grik",
+        "Category": "Goblin",
+        "HitPoints": 7,
+        "AttributesJson": "{\"charisma\":8,\"constitution\":10,\"dexterity\":14,\"intelligence\":10,\"strength\":8,\"wisdom\":8}",
+        "Trait": "Exemplar sintético de demonstração"
+      },
+      "Image": {
+        "SourceUrl": "https://www.dnd5eapi.co/api/images/monsters/goblin.png",
+        "Sha256": "c30d9df8ba2e78ea0196090caba73f91cf54bc6e10f41923823239bbe6334b31",
+        "CacheKey": "c30d9df8ba2e78ea0196090caba73f91cf54bc6e10f41923823239bbe6334b31.png",
+        "MediaType": "image/png",
+        "Width": 512,
+        "Height": 512,
+        "Status": 0
+      },
+      "ImageRendered": true,
+      "Layout": "Responsive WPF Grid/Auto/star rows and real-DIP controls; tight local grouping, no global zoom or tall-only distributed gaps",
+      "PageWidth": 1080,
+      "PageHeight": 1533,
+      "Grid": {
+        "Left": 24,
+        "Top": 87,
+        "Width": 1032,
+        "Height": 546,
+        "FullyInPage": true
+      },
+      "Sheet": {
+        "Left": 28,
+        "Top": 668,
+        "Width": 1024,
+        "Height": 265,
+        "FullyInPage": true
+      },
+      "Action": {
+        "Left": 852,
+        "Top": 949,
+        "Width": 200,
+        "Height": 57,
+        "FullyInPage": true
+      },
+      "LowerGap": 527,
+      "LocalSpacing": {
+        "PageTop": 12,
+        "HeadingBottom": 18,
+        "OccupancyTop": 6,
+        "OccupancyBottom": 14,
+        "SheetAction": 16
+      },
+      "ScrollOffset": 0,
+      "ScrollableHeight": 0
+    },
+    "Modal": {
+      "Depth": 0,
+      "ChromeBlocked": false,
+      "HeaderEnabled": true,
+      "ModesEnabled": true,
+      "NavigationEnabled": true,
+      "FooterEnabled": true,
+      "ScrimZ": 0,
+      "Surfaces": []
+    },
+    "Authentication": [],
+    "LabelFailures": [],
+    "CleanupPresent": true,
+    "ReadOnlyState": {
+      "Utc": "2026-11-25T10:09:47.9836456-03:00",
+      "Before": "59FE4160BBB303449D3F7BC398F0E3C863ED8F9717F1154A7600A380E5191196",
+      "After": "59FE4160BBB303449D3F7BC398F0E3C863ED8F9717F1154A7600A380E5191196",
+      "Unchanged": true,
+      "Scope": "Public slot stock/holds/enabled/allocation and product identity/price; no financial command called by review"
+    }
+  },
+  {
+    "Scene": "locker-min",
+    "Page": "LockerPage",
+    "Pid": 16884,
+    "Native": {
+      "Stage": "VisualReviewObservation",
+      "Utc": "2026-11-25T10:07:33.3778753-03:00",
+      "Pid": 16884,
+      "Hwnd": 7540618,
+      "Left": 2700,
+      "Top": -200,
+      "Right": 3520,
+      "Bottom": 500,
+      "ClientWidth": 804,
+      "ClientHeight": 661,
+      "Dpi": 96,
+      "Visible": true,
+      "IsZoomed": false,
+      "Monitor": {
+        "Left": 2560,
+        "Top": -348,
+        "Right": 3640,
+        "Bottom": 1572
+      },
+      "WorkArea": {
+        "Left": 2560,
+        "Top": -348,
+        "Right": 3640,
+        "Bottom": 1524
+      },
+      "RestoreLeft": 2700,
+      "RestoreTop": -200
+    },
+    "FirstShows": [],
+    "Selection": {
+      "Slot": {
+        "SlotId": "671aadd0-6a40-49e1-b449-ad774b5abf90",
+        "Kind": 1,
+        "BoardId": "PCB-B",
+        "Address": 0,
+        "Label": "A1",
+        "ProductId": "79f84243-481c-4061-9633-4f96391b5a1b",
+        "ExemplarId": "fd4a92aa-5d28-4f56-a08c-e4cd53a13e90",
+        "Capacity": 1,
+        "OnHand": 1,
+        "Held": 0,
+        "Enabled": true,
+        "Busy": false,
+        "HasUnknown": false,
+        "Revision": 3
+      },
+      "Product": {
+        "ProductId": "79f84243-481c-4061-9633-4f96391b5a1b",
+        "Name": "Goblin",
+        "PriceCredits": 25,
+        "Source": {
+          "Provider": "dnd5eapi",
+          "Ruleset": "2014",
+          "Collection": "monsters",
+          "Index": "goblin"
+        }
+      },
+      "Exemplar": {
+        "ExemplarId": "fd4a92aa-5d28-4f56-a08c-e4cd53a13e90",
+        "ProductId": "79f84243-481c-4061-9633-4f96391b5a1b",
+        "Name": "Grik",
+        "Category": "Goblin",
+        "HitPoints": 7,
+        "AttributesJson": "{\"charisma\":8,\"constitution\":10,\"dexterity\":14,\"intelligence\":10,\"strength\":8,\"wisdom\":8}",
+        "Trait": "Exemplar sintético de demonstração"
+      },
+      "Image": {
+        "SourceUrl": "https://www.dnd5eapi.co/api/images/monsters/goblin.png",
+        "Sha256": "c30d9df8ba2e78ea0196090caba73f91cf54bc6e10f41923823239bbe6334b31",
+        "CacheKey": "c30d9df8ba2e78ea0196090caba73f91cf54bc6e10f41923823239bbe6334b31.png",
+        "MediaType": "image/png",
+        "Width": 512,
+        "Height": 512,
+        "Status": 0
+      },
+      "ImageRendered": true,
+      "Layout": "Responsive WPF Grid/Auto/star rows and real-DIP controls; tight local grouping, no global zoom or tall-only distributed gaps",
+      "PageWidth": 804,
+      "PageHeight": 345,
+      "Grid": {
+        "Left": 24,
+        "Top": -248,
+        "Width": 739,
+        "Height": 220,
+        "FullyInPage": false
+      },
+      "Sheet": {
+        "Left": 28,
+        "Top": 7,
+        "Width": 731,
+        "Height": 265,
+        "FullyInPage": true
+      },
+      "Action": {
+        "Left": 559,
+        "Top": 288,
+        "Width": 200,
+        "Height": 57,
+        "FullyInPage": true
+      },
+      "LowerGap": 0,
+      "LocalSpacing": {
+        "PageTop": 12,
+        "HeadingBottom": 18,
+        "OccupancyTop": 6,
+        "OccupancyBottom": 14,
+        "SheetAction": 16
+      },
+      "ScrollOffset": 335,
+      "ScrollableHeight": 335
+    },
+    "Modal": {
+      "Depth": 0,
+      "ChromeBlocked": false,
+      "HeaderEnabled": true,
+      "ModesEnabled": true,
+      "NavigationEnabled": true,
+      "FooterEnabled": true,
+      "ScrimZ": 0,
+      "Surfaces": []
+    },
+    "Authentication": [],
+    "LabelFailures": [],
+    "CleanupPresent": true,
+    "ReadOnlyState": {
+      "Utc": "2026-11-25T10:07:55.0117668-03:00",
+      "Before": "59FE4160BBB303449D3F7BC398F0E3C863ED8F9717F1154A7600A380E5191196",
+      "After": "59FE4160BBB303449D3F7BC398F0E3C863ED8F9717F1154A7600A380E5191196",
+      "Unchanged": true,
+      "Scope": "Public slot stock/holds/enabled/allocation and product identity/price; no financial command called by review"
+    }
+  },
+  {
+    "Scene": "login-max",
+    "Page": "SpringPage",
+    "Pid": 34788,
+    "Native": {
+      "Stage": "VisualReviewObservation",
+      "Utc": "2026-11-25T10:06:44.5694933-03:00",
+      "Pid": 34788,
+      "Hwnd": 2363966,
+      "Left": 2552,
+      "Top": -356,
+      "Right": 3648,
+      "Bottom": 1532,
+      "ClientWidth": 1080,
+      "ClientHeight": 1849,
+      "Dpi": 96,
+      "Visible": true,
+      "IsZoomed": true,
+      "Monitor": {
+        "Left": 2560,
+        "Top": -348,
+        "Right": 3640,
+        "Bottom": 1572
+      },
+      "WorkArea": {
+        "Left": 2560,
+        "Top": -348,
+        "Right": 3640,
+        "Bottom": 1524
+      },
+      "RestoreLeft": 2700,
+      "RestoreTop": -200
+    },
+    "FirstShows": [],
+    "Selection": {
+      "Slot": {
+        "SlotId": "05ca7ac9-4c4d-4438-8d36-8e239a9e11d7",
+        "Kind": 0,
+        "BoardId": "PCB-A",
+        "Address": 0,
+        "Label": "S1",
+        "ProductId": "58878377-ed57-4140-b385-20c6e87494b9",
+        "ExemplarId": null,
+        "Capacity": 10,
+        "OnHand": 6,
+        "Held": 0,
+        "Enabled": true,
+        "Busy": false,
+        "HasUnknown": false,
+        "Revision": 3
+      },
+      "Product": {
+        "ProductId": "58878377-ed57-4140-b385-20c6e87494b9",
+        "Name": "Oil of Etherealness",
+        "PriceCredits": 10
+      },
+      "Quantity": 2,
+      "TotalCredits": 20,
+      "List": {
+        "Left": 28,
+        "Top": 112,
+        "Width": 1024,
+        "Height": 1221,
+        "FullyInPage": true
+      },
+      "Summary": {
+        "Left": 28,
+        "Top": 1345,
+        "Width": 1024,
+        "Height": 172,
+        "FullyInPage": true
+      },
+      "Buy": {
+        "Left": 848,
+        "Top": 1461,
+        "Width": 204,
+        "Height": 56,
+        "FullyInPage": true
+      },
+      "QuantityControl": {
+        "Left": 938,
+        "Top": 1412,
+        "Width": 66,
+        "Height": 41,
+        "FullyInPage": true
+      },
+      "ScrollOffset": 0,
+      "ScrollableHeight": 0,
+      "Wheel": {
+        "Animating": false,
+        "Target": 0,
+        "HasAnimatedProperties": false,
+        "Offset": 0,
+        "AnimationsEnabled": true
+      },
+      "Input": [
+        {
+          "Utc": "2026-11-25T10:06:44.1076619-03:00",
+          "Kind": "ScrollOffsetObserved",
+          "Delta": 0,
+          "Offset": 0,
+          "SlotId": "05ca7ac9-4c4d-4438-8d36-8e239a9e11d7",
+          "Quantity": 1
+        }
+      ],
+      "Layout": "One column; only channel list scrolls; summary, quantity, total and action are pinned outside it"
+    },
+    "Modal": {
+      "Depth": 1,
+      "ChromeBlocked": true,
+      "HeaderEnabled": false,
+      "ModesEnabled": false,
+      "NavigationEnabled": false,
+      "FooterEnabled": false,
+      "ScrimZ": 1002,
+      "Surfaces": [
+        {
+          "Type": "LoginDialog",
+          "Z": 1003,
+          "HostedDirectly": true
+        }
+      ]
+    },
+    "Authentication": [
+      {
+        "Kind": "Login",
+        "Width": 720,
+        "Height": 465,
+        "ReviewOnlyUnsentDraft": true,
+        "Fields": [
+          "Username",
+          "Password"
+        ],
+        "PasswordMasked": true,
+        "ChromeBlocked": true,
+        "UnderlyingSlotId": "05ca7ac9-4c4d-4438-8d36-8e239a9e11d7",
+        "Quantity": 2
+      }
+    ],
+    "LabelFailures": [],
+    "CleanupPresent": true,
+    "ReadOnlyState": {
+      "Utc": "2026-11-25T10:07:06.2852413-03:00",
+      "Before": "59FE4160BBB303449D3F7BC398F0E3C863ED8F9717F1154A7600A380E5191196",
+      "After": "59FE4160BBB303449D3F7BC398F0E3C863ED8F9717F1154A7600A380E5191196",
+      "Unchanged": true,
+      "Scope": "Public slot stock/holds/enabled/allocation and product identity/price; no financial command called by review"
+    }
+  },
+  {
+    "Scene": "login-min",
+    "Page": "SpringPage",
+    "Pid": 38868,
+    "Native": {
+      "Stage": "VisualReviewObservation",
+      "Utc": "2026-11-25T10:07:57.6643056-03:00",
+      "Pid": 38868,
+      "Hwnd": 3804670,
+      "Left": 2700,
+      "Top": -200,
+      "Right": 3520,
+      "Bottom": 500,
+      "ClientWidth": 804,
+      "ClientHeight": 661,
+      "Dpi": 96,
+      "Visible": true,
+      "IsZoomed": false,
+      "Monitor": {
+        "Left": 2560,
+        "Top": -348,
+        "Right": 3640,
+        "Bottom": 1572
+      },
+      "WorkArea": {
+        "Left": 2560,
+        "Top": -348,
+        "Right": 3640,
+        "Bottom": 1524
+      },
+      "RestoreLeft": 2700,
+      "RestoreTop": -200
+    },
+    "FirstShows": [],
+    "Selection": {
+      "Slot": {
+        "SlotId": "05ca7ac9-4c4d-4438-8d36-8e239a9e11d7",
+        "Kind": 0,
+        "BoardId": "PCB-A",
+        "Address": 0,
+        "Label": "S1",
+        "ProductId": "58878377-ed57-4140-b385-20c6e87494b9",
+        "ExemplarId": null,
+        "Capacity": 10,
+        "OnHand": 6,
+        "Held": 0,
+        "Enabled": true,
+        "Busy": false,
+        "HasUnknown": false,
+        "Revision": 3
+      },
+      "Product": {
+        "ProductId": "58878377-ed57-4140-b385-20c6e87494b9",
+        "Name": "Oil of Etherealness",
+        "PriceCredits": 10
+      },
+      "Quantity": 2,
+      "TotalCredits": 20,
+      "List": {
+        "Left": 28,
+        "Top": 77,
+        "Width": 748,
+        "Height": 68,
+        "FullyInPage": true
+      },
+      "Summary": {
+        "Left": 28,
+        "Top": 157,
+        "Width": 748,
+        "Height": 172,
+        "FullyInPage": true
+      },
+      "Buy": {
+        "Left": 572,
+        "Top": 273,
+        "Width": 204,
+        "Height": 56,
+        "FullyInPage": true
+      },
+      "QuantityControl": {
+        "Left": 662,
+        "Top": 224,
+        "Width": 66,
+        "Height": 41,
+        "FullyInPage": true
+      },
+      "ScrollOffset": 0,
+      "ScrollableHeight": 502,
+      "Wheel": {
+        "Animating": false,
+        "Target": 0,
+        "HasAnimatedProperties": false,
+        "Offset": 0,
+        "AnimationsEnabled": true
+      },
+      "Input": [
+        {
+          "Utc": "2026-11-25T10:07:57.0823081-03:00",
+          "Kind": "ScrollOffsetObserved",
+          "Delta": 0,
+          "Offset": 0,
+          "SlotId": "05ca7ac9-4c4d-4438-8d36-8e239a9e11d7",
+          "Quantity": 1
+        },
+        {
+          "Utc": "2026-11-25T10:07:57.1276456-03:00",
+          "Kind": "ScrollOffsetObserved",
+          "Delta": 0,
+          "Offset": 0,
+          "SlotId": "05ca7ac9-4c4d-4438-8d36-8e239a9e11d7",
+          "Quantity": 2
+        },
+        {
+          "Utc": "2026-11-25T10:07:57.180476-03:00",
+          "Kind": "ScrollOffsetObserved",
+          "Delta": 0,
+          "Offset": 0,
+          "SlotId": "05ca7ac9-4c4d-4438-8d36-8e239a9e11d7",
+          "Quantity": 2
+        },
+        {
+          "Utc": "2026-11-25T10:07:57.2034378-03:00",
+          "Kind": "ScrollOffsetObserved",
+          "Delta": 0,
+          "Offset": 0,
+          "SlotId": "05ca7ac9-4c4d-4438-8d36-8e239a9e11d7",
+          "Quantity": 2
+        }
+      ],
+      "Layout": "One column; only channel list scrolls; summary, quantity, total and action are pinned outside it"
+    },
+    "Modal": {
+      "Depth": 1,
+      "ChromeBlocked": true,
+      "HeaderEnabled": false,
+      "ModesEnabled": false,
+      "NavigationEnabled": false,
+      "FooterEnabled": false,
+      "ScrimZ": 1002,
+      "Surfaces": [
+        {
+          "Type": "LoginDialog",
+          "Z": 1003,
+          "HostedDirectly": true
+        }
+      ]
+    },
+    "Authentication": [
+      {
+        "Kind": "Login",
+        "Width": 720,
+        "Height": 310,
+        "ReviewOnlyUnsentDraft": true,
+        "Fields": [
+          "Username",
+          "Password"
+        ],
+        "PasswordMasked": true,
+        "ChromeBlocked": true,
+        "UnderlyingSlotId": "05ca7ac9-4c4d-4438-8d36-8e239a9e11d7",
+        "Quantity": 2
+      }
+    ],
+    "LabelFailures": [],
+    "CleanupPresent": true,
+    "ReadOnlyState": {
+      "Utc": "2026-11-25T10:08:19.3279957-03:00",
+      "Before": "59FE4160BBB303449D3F7BC398F0E3C863ED8F9717F1154A7600A380E5191196",
+      "After": "59FE4160BBB303449D3F7BC398F0E3C863ED8F9717F1154A7600A380E5191196",
+      "Unchanged": true,
+      "Scope": "Public slot stock/holds/enabled/allocation and product identity/price; no financial command called by review"
+    }
+  },
+  {
+    "Scene": "signup-max",
+    "Page": "SpringPage",
+    "Pid": 35300,
+    "Native": {
+      "Stage": "VisualReviewObservation",
+      "Utc": "2026-11-25T10:07:09.0351774-03:00",
+      "Pid": 35300,
+      "Hwnd": 24711186,
+      "Left": 2552,
+      "Top": -356,
+      "Right": 3648,
+      "Bottom": 1532,
+      "ClientWidth": 1080,
+      "ClientHeight": 1849,
+      "Dpi": 96,
+      "Visible": true,
+      "IsZoomed": true,
+      "Monitor": {
+        "Left": 2560,
+        "Top": -348,
+        "Right": 3640,
+        "Bottom": 1572
+      },
+      "WorkArea": {
+        "Left": 2560,
+        "Top": -348,
+        "Right": 3640,
+        "Bottom": 1524
+      },
+      "RestoreLeft": 2700,
+      "RestoreTop": -200
+    },
+    "FirstShows": [],
+    "Selection": {
+      "Slot": {
+        "SlotId": "05ca7ac9-4c4d-4438-8d36-8e239a9e11d7",
+        "Kind": 0,
+        "BoardId": "PCB-A",
+        "Address": 0,
+        "Label": "S1",
+        "ProductId": "58878377-ed57-4140-b385-20c6e87494b9",
+        "ExemplarId": null,
+        "Capacity": 10,
+        "OnHand": 6,
+        "Held": 0,
+        "Enabled": true,
+        "Busy": false,
+        "HasUnknown": false,
+        "Revision": 3
+      },
+      "Product": {
+        "ProductId": "58878377-ed57-4140-b385-20c6e87494b9",
+        "Name": "Oil of Etherealness",
+        "PriceCredits": 10
+      },
+      "Quantity": 2,
+      "TotalCredits": 20,
+      "List": {
+        "Left": 28,
+        "Top": 112,
+        "Width": 1024,
+        "Height": 1221,
+        "FullyInPage": true
+      },
+      "Summary": {
+        "Left": 28,
+        "Top": 1345,
+        "Width": 1024,
+        "Height": 172,
+        "FullyInPage": true
+      },
+      "Buy": {
+        "Left": 848,
+        "Top": 1461,
+        "Width": 204,
+        "Height": 56,
+        "FullyInPage": true
+      },
+      "QuantityControl": {
+        "Left": 938,
+        "Top": 1412,
+        "Width": 66,
+        "Height": 41,
+        "FullyInPage": true
+      },
+      "ScrollOffset": 0,
+      "ScrollableHeight": 0,
+      "Wheel": {
+        "Animating": false,
+        "Target": 0,
+        "HasAnimatedProperties": false,
+        "Offset": 0,
+        "AnimationsEnabled": true
+      },
+      "Input": [
+        {
+          "Utc": "2026-11-25T10:07:08.3661481-03:00",
+          "Kind": "ScrollOffsetObserved",
+          "Delta": 0,
+          "Offset": 0,
+          "SlotId": "05ca7ac9-4c4d-4438-8d36-8e239a9e11d7",
+          "Quantity": 1
+        }
+      ],
+      "Layout": "One column; only channel list scrolls; summary, quantity, total and action are pinned outside it"
+    },
+    "Modal": {
+      "Depth": 2,
+      "ChromeBlocked": true,
+      "HeaderEnabled": false,
+      "ModesEnabled": false,
+      "NavigationEnabled": false,
+      "FooterEnabled": false,
+      "ScrimZ": 1005,
+      "Surfaces": [
+        {
+          "Type": "LoginDialog",
+          "Z": 1003,
+          "HostedDirectly": true
+        },
+        {
+          "Type": "RegistrationDialog",
+          "Z": 1006,
+          "HostedDirectly": true
+        }
+      ]
+    },
+    "Authentication": [
+      {
+        "Kind": "Login",
+        "Width": 720,
+        "Height": 465,
+        "ReviewOnlyUnsentDraft": true,
+        "Fields": [
+          "Username",
+          "Password"
+        ],
+        "PasswordMasked": true,
+        "ChromeBlocked": true,
+        "UnderlyingSlotId": "05ca7ac9-4c4d-4438-8d36-8e239a9e11d7",
+        "Quantity": 2
+      },
+      {
+        "Kind": "Registration",
+        "Width": 720,
+        "Height": 614,
+        "ReviewOnlyUnsentDraft": true,
+        "Fields": [
+          "PersonalName",
+          "Username",
+          "Email",
+          "Password"
+        ],
+        "PasswordMasked": true,
+        "ChromeBlocked": true,
+        "UnderlyingSlotId": "05ca7ac9-4c4d-4438-8d36-8e239a9e11d7",
+        "Quantity": 2
+      }
+    ],
+    "LabelFailures": [],
+    "CleanupPresent": true,
+    "ReadOnlyState": {
+      "Utc": "2026-11-25T10:07:30.5663498-03:00",
+      "Before": "59FE4160BBB303449D3F7BC398F0E3C863ED8F9717F1154A7600A380E5191196",
+      "After": "59FE4160BBB303449D3F7BC398F0E3C863ED8F9717F1154A7600A380E5191196",
+      "Unchanged": true,
+      "Scope": "Public slot stock/holds/enabled/allocation and product identity/price; no financial command called by review"
+    }
+  },
+  {
+    "Scene": "signup-min",
+    "Page": "SpringPage",
+    "Pid": 40656,
+    "Native": {
+      "Stage": "VisualReviewObservation",
+      "Utc": "2026-11-25T10:08:22.1821335-03:00",
+      "Pid": 40656,
+      "Hwnd": 19206054,
+      "Left": 2700,
+      "Top": -200,
+      "Right": 3520,
+      "Bottom": 500,
+      "ClientWidth": 804,
+      "ClientHeight": 661,
+      "Dpi": 96,
+      "Visible": true,
+      "IsZoomed": false,
+      "Monitor": {
+        "Left": 2560,
+        "Top": -348,
+        "Right": 3640,
+        "Bottom": 1572
+      },
+      "WorkArea": {
+        "Left": 2560,
+        "Top": -348,
+        "Right": 3640,
+        "Bottom": 1524
+      },
+      "RestoreLeft": 2700,
+      "RestoreTop": -200
+    },
+    "FirstShows": [],
+    "Selection": {
+      "Slot": {
+        "SlotId": "05ca7ac9-4c4d-4438-8d36-8e239a9e11d7",
+        "Kind": 0,
+        "BoardId": "PCB-A",
+        "Address": 0,
+        "Label": "S1",
+        "ProductId": "58878377-ed57-4140-b385-20c6e87494b9",
+        "ExemplarId": null,
+        "Capacity": 10,
+        "OnHand": 6,
+        "Held": 0,
+        "Enabled": true,
+        "Busy": false,
+        "HasUnknown": false,
+        "Revision": 3
+      },
+      "Product": {
+        "ProductId": "58878377-ed57-4140-b385-20c6e87494b9",
+        "Name": "Oil of Etherealness",
+        "PriceCredits": 10
+      },
+      "Quantity": 2,
+      "TotalCredits": 20,
+      "List": {
+        "Left": 28,
+        "Top": 77,
+        "Width": 748,
+        "Height": 68,
+        "FullyInPage": true
+      },
+      "Summary": {
+        "Left": 28,
+        "Top": 157,
+        "Width": 748,
+        "Height": 172,
+        "FullyInPage": true
+      },
+      "Buy": {
+        "Left": 572,
+        "Top": 273,
+        "Width": 204,
+        "Height": 56,
+        "FullyInPage": true
+      },
+      "QuantityControl": {
+        "Left": 662,
+        "Top": 224,
+        "Width": 66,
+        "Height": 41,
+        "FullyInPage": true
+      },
+      "ScrollOffset": 0,
+      "ScrollableHeight": 502,
+      "Wheel": {
+        "Animating": false,
+        "Target": 0,
+        "HasAnimatedProperties": false,
+        "Offset": 0,
+        "AnimationsEnabled": true
+      },
+      "Input": [
+        {
+          "Utc": "2026-11-25T10:08:21.4043383-03:00",
+          "Kind": "ScrollOffsetObserved",
+          "Delta": 0,
+          "Offset": 0,
+          "SlotId": "05ca7ac9-4c4d-4438-8d36-8e239a9e11d7",
+          "Quantity": 1
+        },
+        {
+          "Utc": "2026-11-25T10:08:21.4472709-03:00",
+          "Kind": "ScrollOffsetObserved",
+          "Delta": 0,
+          "Offset": 0,
+          "SlotId": "05ca7ac9-4c4d-4438-8d36-8e239a9e11d7",
+          "Quantity": 2
+        },
+        {
+          "Utc": "2026-11-25T10:08:21.4993041-03:00",
+          "Kind": "ScrollOffsetObserved",
+          "Delta": 0,
+          "Offset": 0,
+          "SlotId": "05ca7ac9-4c4d-4438-8d36-8e239a9e11d7",
+          "Quantity": 2
+        },
+        {
+          "Utc": "2026-11-25T10:08:21.5270026-03:00",
+          "Kind": "ScrollOffsetObserved",
+          "Delta": 0,
+          "Offset": 0,
+          "SlotId": "05ca7ac9-4c4d-4438-8d36-8e239a9e11d7",
+          "Quantity": 2
+        }
+      ],
+      "Layout": "One column; only channel list scrolls; summary, quantity, total and action are pinned outside it"
+    },
+    "Modal": {
+      "Depth": 2,
+      "ChromeBlocked": true,
+      "HeaderEnabled": false,
+      "ModesEnabled": false,
+      "NavigationEnabled": false,
+      "FooterEnabled": false,
+      "ScrimZ": 1005,
+      "Surfaces": [
+        {
+          "Type": "LoginDialog",
+          "Z": 1003,
+          "HostedDirectly": true
+        },
+        {
+          "Type": "RegistrationDialog",
+          "Z": 1006,
+          "HostedDirectly": true
+        }
+      ]
+    },
+    "Authentication": [
+      {
+        "Kind": "Login",
+        "Width": 720,
+        "Height": 310,
+        "ReviewOnlyUnsentDraft": true,
+        "Fields": [
+          "Username",
+          "Password"
+        ],
+        "PasswordMasked": true,
+        "ChromeBlocked": true,
+        "UnderlyingSlotId": "05ca7ac9-4c4d-4438-8d36-8e239a9e11d7",
+        "Quantity": 2
+      },
+      {
+        "Kind": "Registration",
+        "Width": 720,
+        "Height": 277,
+        "ReviewOnlyUnsentDraft": true,
+        "Fields": [
+          "PersonalName",
+          "Username",
+          "Email",
+          "Password"
+        ],
+        "PasswordMasked": true,
+        "ChromeBlocked": true,
+        "UnderlyingSlotId": "05ca7ac9-4c4d-4438-8d36-8e239a9e11d7",
+        "Quantity": 2
+      }
+    ],
+    "LabelFailures": [],
+    "CleanupPresent": true,
+    "ReadOnlyState": {
+      "Utc": "2026-11-25T10:08:43.6532541-03:00",
+      "Before": "59FE4160BBB303449D3F7BC398F0E3C863ED8F9717F1154A7600A380E5191196",
+      "After": "59FE4160BBB303449D3F7BC398F0E3C863ED8F9717F1154A7600A380E5191196",
+      "Unchanged": true,
+      "Scope": "Public slot stock/holds/enabled/allocation and product identity/price; no financial command called by review"
+    }
+  },
+  {
+    "Scene": "spring-max",
+    "Page": "SpringPage",
+    "Pid": 37992,
+    "Native": {
+      "Stage": "VisualReviewObservation",
+      "Utc": "2026-11-25T10:05:55.8582456-03:00",
+      "Pid": 37992,
+      "Hwnd": 8261536,
+      "Left": 2552,
+      "Top": -356,
+      "Right": 3648,
+      "Bottom": 1532,
+      "ClientWidth": 1080,
+      "ClientHeight": 1849,
+      "Dpi": 96,
+      "Visible": true,
+      "IsZoomed": true,
+      "Monitor": {
+        "Left": 2560,
+        "Top": -348,
+        "Right": 3640,
+        "Bottom": 1572
+      },
+      "WorkArea": {
+        "Left": 2560,
+        "Top": -348,
+        "Right": 3640,
+        "Bottom": 1524
+      },
+      "RestoreLeft": 2700,
+      "RestoreTop": -200
+    },
+    "FirstShows": [],
+    "Selection": {
+      "Slot": {
+        "SlotId": "05ca7ac9-4c4d-4438-8d36-8e239a9e11d7",
+        "Kind": 0,
+        "BoardId": "PCB-A",
+        "Address": 0,
+        "Label": "S1",
+        "ProductId": "58878377-ed57-4140-b385-20c6e87494b9",
+        "ExemplarId": null,
+        "Capacity": 10,
+        "OnHand": 6,
+        "Held": 0,
+        "Enabled": true,
+        "Busy": false,
+        "HasUnknown": false,
+        "Revision": 3
+      },
+      "Product": {
+        "ProductId": "58878377-ed57-4140-b385-20c6e87494b9",
+        "Name": "Oil of Etherealness",
+        "PriceCredits": 10
+      },
+      "Quantity": 2,
+      "TotalCredits": 20,
+      "List": {
+        "Left": 28,
+        "Top": 112,
+        "Width": 1024,
+        "Height": 1221,
+        "FullyInPage": true
+      },
+      "Summary": {
+        "Left": 28,
+        "Top": 1345,
+        "Width": 1024,
+        "Height": 172,
+        "FullyInPage": true
+      },
+      "Buy": {
+        "Left": 848,
+        "Top": 1461,
+        "Width": 204,
+        "Height": 56,
+        "FullyInPage": true
+      },
+      "QuantityControl": {
+        "Left": 938,
+        "Top": 1412,
+        "Width": 66,
+        "Height": 41,
+        "FullyInPage": true
+      },
+      "ScrollOffset": 0,
+      "ScrollableHeight": 0,
+      "Wheel": {
+        "Animating": false,
+        "Target": 0,
+        "HasAnimatedProperties": false,
+        "Offset": 0,
+        "AnimationsEnabled": true
+      },
+      "Input": [
+        {
+          "Utc": "2026-11-25T10:05:55.5330804-03:00",
+          "Kind": "ScrollOffsetObserved",
+          "Delta": 0,
+          "Offset": 0,
+          "SlotId": "05ca7ac9-4c4d-4438-8d36-8e239a9e11d7",
+          "Quantity": 1
+        },
+        {
+          "Utc": "2026-11-25T10:05:55.5671414-03:00",
+          "Kind": "ScrollOffsetObserved",
+          "Delta": 0,
+          "Offset": 0,
+          "SlotId": "05ca7ac9-4c4d-4438-8d36-8e239a9e11d7",
+          "Quantity": 2
+        },
+        {
+          "Utc": "2026-11-25T10:05:55.6184993-03:00",
+          "Kind": "ScrollOffsetObserved",
+          "Delta": 0,
+          "Offset": 0,
+          "SlotId": "05ca7ac9-4c4d-4438-8d36-8e239a9e11d7",
+          "Quantity": 2
+        }
+      ],
+      "Layout": "One column; only channel list scrolls; summary, quantity, total and action are pinned outside it"
+    },
+    "Modal": {
+      "Depth": 0,
+      "ChromeBlocked": false,
+      "HeaderEnabled": true,
+      "ModesEnabled": true,
+      "NavigationEnabled": true,
+      "FooterEnabled": true,
+      "ScrimZ": 0,
+      "Surfaces": []
+    },
+    "Authentication": [],
+    "LabelFailures": [],
+    "CleanupPresent": true,
+    "ReadOnlyState": {
+      "Utc": "2026-11-25T10:06:17.6995713-03:00",
+      "Before": "59FE4160BBB303449D3F7BC398F0E3C863ED8F9717F1154A7600A380E5191196",
+      "After": "59FE4160BBB303449D3F7BC398F0E3C863ED8F9717F1154A7600A380E5191196",
+      "Unchanged": true,
+      "Scope": "Public slot stock/holds/enabled/allocation and product identity/price; no financial command called by review"
+    }
+  },
+  {
+    "Scene": "spring-min",
+    "Page": "SpringPage",
+    "Pid": 40260,
+    "Native": {
+      "Stage": "VisualReviewObservation",
+      "Utc": "2026-11-25T10:04:26.5726101-03:00",
+      "Pid": 40260,
+      "Hwnd": 24383506,
+      "Left": 2700,
+      "Top": -200,
+      "Right": 3520,
+      "Bottom": 500,
+      "ClientWidth": 804,
+      "ClientHeight": 661,
+      "Dpi": 96,
+      "Visible": true,
+      "IsZoomed": false,
+      "Monitor": {
+        "Left": 2560,
+        "Top": -348,
+        "Right": 3640,
+        "Bottom": 1572
+      },
+      "WorkArea": {
+        "Left": 2560,
+        "Top": -348,
+        "Right": 3640,
+        "Bottom": 1524
+      },
+      "RestoreLeft": 2700,
+      "RestoreTop": -200
+    },
+    "FirstShows": [],
+    "Selection": {
+      "Slot": {
+        "SlotId": "05ca7ac9-4c4d-4438-8d36-8e239a9e11d7",
+        "Kind": 0,
+        "BoardId": "PCB-A",
+        "Address": 0,
+        "Label": "S1",
+        "ProductId": "58878377-ed57-4140-b385-20c6e87494b9",
+        "ExemplarId": null,
+        "Capacity": 10,
+        "OnHand": 6,
+        "Held": 0,
+        "Enabled": true,
+        "Busy": false,
+        "HasUnknown": false,
+        "Revision": 3
+      },
+      "Product": {
+        "ProductId": "58878377-ed57-4140-b385-20c6e87494b9",
+        "Name": "Oil of Etherealness",
+        "PriceCredits": 10
+      },
+      "Quantity": 2,
+      "TotalCredits": 20,
+      "List": {
+        "Left": 28,
+        "Top": 77,
+        "Width": 748,
+        "Height": 68,
+        "FullyInPage": true
+      },
+      "Summary": {
+        "Left": 28,
+        "Top": 157,
+        "Width": 748,
+        "Height": 172,
+        "FullyInPage": true
+      },
+      "Buy": {
+        "Left": 572,
+        "Top": 273,
+        "Width": 204,
+        "Height": 56,
+        "FullyInPage": true
+      },
+      "QuantityControl": {
+        "Left": 662,
+        "Top": 224,
+        "Width": 66,
+        "Height": 41,
+        "FullyInPage": true
+      },
+      "ScrollOffset": 0,
+      "ScrollableHeight": 502,
+      "Wheel": {
+        "Animating": false,
+        "Target": 0,
+        "HasAnimatedProperties": false,
+        "Offset": 0,
+        "AnimationsEnabled": true
+      },
+      "Input": [
+        {
+          "Utc": "2026-11-25T10:04:26.2017213-03:00",
+          "Kind": "ScrollOffsetObserved",
+          "Delta": 0,
+          "Offset": 0,
+          "SlotId": "05ca7ac9-4c4d-4438-8d36-8e239a9e11d7",
+          "Quantity": 2
+        },
+        {
+          "Utc": "2026-11-25T10:04:26.2706718-03:00",
+          "Kind": "ScrollOffsetObserved",
+          "Delta": 0,
+          "Offset": 0,
+          "SlotId": "05ca7ac9-4c4d-4438-8d36-8e239a9e11d7",
+          "Quantity": 2
+        },
+        {
+          "Utc": "2026-11-25T10:04:26.3035636-03:00",
+          "Kind": "ScrollOffsetObserved",
+          "Delta": 0,
+          "Offset": 0,
+          "SlotId": "05ca7ac9-4c4d-4438-8d36-8e239a9e11d7",
+          "Quantity": 2
+        },
+        {
+          "Utc": "2026-11-25T10:04:26.3208391-03:00",
+          "Kind": "ScrollOffsetObserved",
+          "Delta": 0,
+          "Offset": 0,
+          "SlotId": "05ca7ac9-4c4d-4438-8d36-8e239a9e11d7",
+          "Quantity": 2
+        }
+      ],
+      "Layout": "One column; only channel list scrolls; summary, quantity, total and action are pinned outside it"
+    },
+    "Modal": {
+      "Depth": 0,
+      "ChromeBlocked": false,
+      "HeaderEnabled": true,
+      "ModesEnabled": true,
+      "NavigationEnabled": true,
+      "FooterEnabled": true,
+      "ScrimZ": 0,
+      "Surfaces": []
+    },
+    "Authentication": [],
+    "LabelFailures": [],
+    "CleanupPresent": true,
+    "ReadOnlyState": {
+      "Utc": "2026-11-25T10:05:06.4050537-03:00",
+      "Before": "59FE4160BBB303449D3F7BC398F0E3C863ED8F9717F1154A7600A380E5191196",
+      "After": "59FE4160BBB303449D3F7BC398F0E3C863ED8F9717F1154A7600A380E5191196",
+      "Unchanged": true,
+      "Scope": "Public slot stock/holds/enabled/allocation and product identity/price; no financial command called by review"
+    }
+  }
+]

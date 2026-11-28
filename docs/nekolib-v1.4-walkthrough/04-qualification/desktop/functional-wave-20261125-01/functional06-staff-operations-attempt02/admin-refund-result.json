@@ -1,0 +1,13 @@
+{
+  "Code": 0,
+  "Value": {
+    "EntryId": "4b6b2f5d-81d0-45c8-a529-df58227def41",
+    "UserId": "f361cb83-56d9-4309-8576-963a0c1d9287",
+    "Amount": 5,
+    "Kind": "Refund",
+    "EffectKey": "refund:ec4dc407-eefd-4cc6-9339-b4f1549dd6ea",
+    "OriginalChargeId": "9d43385a-faa9-4b38-95fc-5fe64eba9aaf",
+    "PostedUtc": "2026-11-25T14:56:11.525234+00:00"
+  },
+  "SafeMessage": null
+}

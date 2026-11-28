@@ -1,0 +1,36 @@
+{
+  "Utc": "2026-11-28T02:19:29.7935728+00:00",
+  "Publication": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\work\\desktop-publish\\fresh-demo-delivery-20261127-13",
+  "Fixture": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\work\\fresh-demo\\functional-system-navigation-20261127-01",
+  "TerminalId": "DMP-FRESH-16207c73ded64cfb",
+  "DatabaseName": "DungeonMarketplace_FreshDemo_16207c73ded64cfb",
+  "Runtime": [],
+  "ExclusiveReadableFiles": [
+    "marketplace.accdb",
+    "marketplace.accdb.writer.lock"
+  ],
+  "AccessSidecarAbsent": true,
+  "ProtectedFileIdentitiesAtHandoff": [
+    {
+      "Path": "fresh-demo.dpapi",
+      "Bytes": 790,
+      "Sha256": "4866F5B52A32E5BE911F1F8D154F467674C7C647E9D803FD5B5EB334280C715F"
+    },
+    {
+      "Path": "identity.dpapi",
+      "Bytes": 438,
+      "Sha256": "106604285E094CAB2EF620DFED2E0384B4425C154C8B81FA542E30A3D8130D12"
+    },
+    {
+      "Path": "synthetic-account.dpapi",
+      "Bytes": 278,
+      "Sha256": "74202E4F3129D812A497006BD6F6E6CF98A9185FBA0F84A1A51A01D2A6E2D819"
+    }
+  ],
+  "CustomerUsername": "navigation-customer",
+  "CustomerCredentialRoute": "DesktopCampaign.Credential: fixture/synthetic-account.dpapi, decrypt only in memory; never print or persist plaintext.",
+  "StaffCredentialRoute": "Existing documented synthetic staff-seed route; no credential reset or disclosure.",
+  "Setup": "Already performed once. Never Initialize or replay functional-operator-system-setup.",
+  "NormalLaunch": "tools/start-fresh-demo.ps1 with explicit Publication and DataDirectory; no Initialize, no DevelopmentTools. Judge chooses own retained fixture if preferred.",
+  "RuntimeOwnership": "Owner released all application/emulator/provider handles. Transfer is controlled by root; owner starts nothing further."
+}

@@ -1,0 +1,12 @@
+{
+  "Name": "paired-copy",
+  "Pid": 38236,
+  "DataDirectory": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\work\\fresh-demo\\functional-judge-20261125-01-copy",
+  "StartedUtc": "2026-11-25T16:42:58.2027568+00:00",
+  "ObservedUtc": "2026-11-25T16:42:58.4922171+00:00",
+  "Exited": true,
+  "ExitCode": 2,
+  "RawStreamsPersisted": false,
+  "StdoutCharacters": 0,
+  "StderrCharacters": 229
+}

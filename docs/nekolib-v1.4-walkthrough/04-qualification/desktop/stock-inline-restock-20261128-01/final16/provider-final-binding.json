@@ -1,0 +1,41 @@
+{
+  "Passed": true,
+  "Scope": "File-only reconciliation of already captured SELECT-only provider exports; no provider/runtime reopened after freeze.",
+  "Evidence": "evidence/declared-effects-and-provider-preservation.json",
+  "EvidenceSha256": "A6D94D9E63F9D435A4AF6675E4125A121A555511B9A55C00139A882BA1BD5F16",
+  "Assertions": 88,
+  "OwnerStockMovements": 2,
+  "FinalClosedOwnerF5": {
+    "Accounts": 6,
+    "Ledger": 7,
+    "LedgerSum": 966,
+    "Movements": 9,
+    "LocalEvents": 102,
+    "ExactSqlReceipts": 102
+  },
+  "FinalClosedOwnerE313": {
+    "Accounts": 213,
+    "Ledger": 4,
+    "LedgerSum": 3037,
+    "Movements": 16,
+    "LocalEvents": 342,
+    "ExactSqlReceipts": 342
+  },
+  "CorePersistenceIntegrations": [
+    {
+      "Path": "DungeonMarketplace.Core.dll",
+      "Bytes": 156160,
+      "Sha256": "D14F1F5149C48EAF60B39F44BB9C9E2B3A6FE6E4BA5927CFD5A0D194E7616F8E"
+    },
+    {
+      "Path": "DungeonMarketplace.Persistence.dll",
+      "Bytes": 456704,
+      "Sha256": "CD9013655304D9A9DC2E0FAE0ECA337EB759B4CCF62D2CF0A93535693E27F22D"
+    },
+    {
+      "Path": "DungeonMarketplace.Integrations.dll",
+      "Bytes": 102400,
+      "Sha256": "6FCE02057C404454409E894E36100B06EE3EB0DDFE1A684B9BD2CD4EA61B9DB4"
+    }
+  ]
+}

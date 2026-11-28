@@ -1,0 +1,866 @@
+[
+  {
+    "OldPath": "src/DungeonMarketplace.Core/Contracts.cs",
+    "NewPath": "src/DungeonMarketplace.Core/Common/ApplicationContracts.cs",
+    "Classification": "MechanicalSplit",
+    "OldMatchesAccepted11": true,
+    "FinalMatchesReviewedSource": true,
+    "LogicalContentUnchanged": true
+  },
+  {
+    "OldPath": "src/DungeonMarketplace.Core/Contracts.cs",
+    "NewPath": "src/DungeonMarketplace.Core/Identity/IdentityContracts.cs",
+    "Classification": "MechanicalSplit",
+    "OldMatchesAccepted11": true,
+    "FinalMatchesReviewedSource": true,
+    "LogicalContentUnchanged": true
+  },
+  {
+    "OldPath": "src/DungeonMarketplace.Core/Contracts.cs",
+    "NewPath": "src/DungeonMarketplace.Core/Wallet/WalletContracts.cs",
+    "Classification": "MechanicalSplit",
+    "OldMatchesAccepted11": true,
+    "FinalMatchesReviewedSource": true,
+    "LogicalContentUnchanged": true
+  },
+  {
+    "OldPath": "src/DungeonMarketplace.Core/Contracts.cs",
+    "NewPath": "src/DungeonMarketplace.Core/Catalog/ProductContracts.cs",
+    "Classification": "MechanicalSplit",
+    "OldMatchesAccepted11": true,
+    "FinalMatchesReviewedSource": true,
+    "LogicalContentUnchanged": true
+  },
+  {
+    "OldPath": "src/DungeonMarketplace.Core/Contracts.cs",
+    "NewPath": "src/DungeonMarketplace.Core/Inventory/InventoryContracts.cs",
+    "Classification": "MechanicalSplit",
+    "OldMatchesAccepted11": true,
+    "FinalMatchesReviewedSource": true,
+    "LogicalContentUnchanged": true
+  },
+  {
+    "OldPath": "src/DungeonMarketplace.Core/Contracts.cs",
+    "NewPath": "src/DungeonMarketplace.Core/Fulfillment/FulfillmentContracts.cs",
+    "Classification": "MechanicalSplit",
+    "OldMatchesAccepted11": true,
+    "FinalMatchesReviewedSource": true,
+    "LogicalContentUnchanged": true
+  },
+  {
+    "OldPath": "src/DungeonMarketplace.Core/Contracts.cs",
+    "NewPath": "src/DungeonMarketplace.Core/Devices/BoardContracts.cs",
+    "Classification": "MechanicalSplit",
+    "OldMatchesAccepted11": true,
+    "FinalMatchesReviewedSource": true,
+    "LogicalContentUnchanged": true
+  },
+  {
+    "OldPath": "src/DungeonMarketplace.Core/Contracts.cs",
+    "NewPath": "src/DungeonMarketplace.Core/Sync/EventContracts.cs",
+    "Classification": "MechanicalSplit",
+    "OldMatchesAccepted11": true,
+    "FinalMatchesReviewedSource": true,
+    "LogicalContentUnchanged": true
+  },
+  {
+    "OldPath": "src/DungeonMarketplace.Core/CatalogContracts.cs",
+    "NewPath": "src/DungeonMarketplace.Core/Catalog/CatalogContracts.cs",
+    "Classification": "PureMove",
+    "OldMatchesAccepted11": true,
+    "FinalMatchesReviewedSource": true,
+    "LogicalContentUnchanged": true
+  },
+  {
+    "OldPath": "src/DungeonMarketplace.Core/CommitContracts.cs",
+    "NewPath": "src/DungeonMarketplace.Core/Persistence/CommitContracts.cs",
+    "Classification": "PureMove",
+    "OldMatchesAccepted11": true,
+    "FinalMatchesReviewedSource": true,
+    "LogicalContentUnchanged": true
+  },
+  {
+    "OldPath": "src/DungeonMarketplace.Core/IndicatorSignals.cs",
+    "NewPath": "src/DungeonMarketplace.Core/Devices/IndicatorSignals.cs",
+    "Classification": "PureMove",
+    "OldMatchesAccepted11": true,
+    "FinalMatchesReviewedSource": true,
+    "LogicalContentUnchanged": true
+  },
+  {
+    "OldPath": "src/DungeonMarketplace.Core/EmulatorDiagnostics.cs",
+    "NewPath": "src/DungeonMarketplace.Core/Devices/EmulatorDiagnostics.cs",
+    "Classification": "PureMove",
+    "OldMatchesAccepted11": true,
+    "FinalMatchesReviewedSource": true,
+    "LogicalContentUnchanged": true
+  },
+  {
+    "OldPath": "src/DungeonMarketplace.Desktop/MarketplacePages.cs",
+    "NewPath": "src/DungeonMarketplace.Desktop/Presentation/Controls/Ui.cs",
+    "Classification": "MechanicalSplit",
+    "OldMatchesAccepted11": true,
+    "FinalMatchesReviewedSource": true,
+    "LogicalContentUnchanged": true
+  },
+  {
+    "OldPath": "src/DungeonMarketplace.Desktop/MarketplacePages.cs",
+    "NewPath": "src/DungeonMarketplace.Desktop/Views/Account/WalletPage.cs",
+    "Classification": "MechanicalSplit",
+    "OldMatchesAccepted11": true,
+    "FinalMatchesReviewedSource": true,
+    "LogicalContentUnchanged": true
+  },
+  {
+    "OldPath": "src/DungeonMarketplace.Desktop/MarketplacePages.cs",
+    "NewPath": "src/DungeonMarketplace.Desktop/Views/Shared/ConfirmDialog.cs",
+    "Classification": "MechanicalSplit",
+    "OldMatchesAccepted11": true,
+    "FinalMatchesReviewedSource": true,
+    "LogicalContentUnchanged": true
+  },
+  {
+    "OldPath": "src/DungeonMarketplace.Desktop/HomePage.cs",
+    "NewPath": "src/DungeonMarketplace.Desktop/Views/Home/HomePage.cs",
+    "Classification": "PureMove",
+    "OldMatchesAccepted11": true,
+    "FinalMatchesReviewedSource": true,
+    "LogicalContentUnchanged": true
+  },
+  {
+    "OldPath": "src/DungeonMarketplace.Desktop/SpringPage.cs",
+    "NewPath": "src/DungeonMarketplace.Desktop/Views/Spring/SpringPage.cs",
+    "Classification": "PureMove",
+    "OldMatchesAccepted11": true,
+    "FinalMatchesReviewedSource": true,
+    "LogicalContentUnchanged": true
+  },
+  {
+    "OldPath": "src/DungeonMarketplace.Desktop/LockerPage.cs",
+    "NewPath": "src/DungeonMarketplace.Desktop/Views/Locker/LockerPage.cs",
+    "Classification": "MoveAndSemanticEdit",
+    "OldMatchesAccepted11": true,
+    "FinalMatchesReviewedSource": true,
+    "LogicalContentUnchanged": false
+  },
+  {
+    "OldPath": "src/DungeonMarketplace.Desktop/IdlePage.cs",
+    "NewPath": "src/DungeonMarketplace.Desktop/Views/Idle/IdlePage.cs",
+    "Classification": "PureMove",
+    "OldMatchesAccepted11": true,
+    "FinalMatchesReviewedSource": true,
+    "LogicalContentUnchanged": true
+  },
+  {
+    "OldPath": "src/DungeonMarketplace.Desktop/AuthenticationDialogs.cs",
+    "NewPath": "src/DungeonMarketplace.Desktop/Views/Authentication/AuthenticationDialogs.cs",
+    "Classification": "PureMove",
+    "OldMatchesAccepted11": true,
+    "FinalMatchesReviewedSource": true,
+    "LogicalContentUnchanged": true
+  },
+  {
+    "OldPath": "src/DungeonMarketplace.Desktop/StaffPage.cs",
+    "NewPath": "src/DungeonMarketplace.Desktop/Views/Staff/StaffPage.cs",
+    "Classification": "PureMove",
+    "OldMatchesAccepted11": true,
+    "FinalMatchesReviewedSource": true,
+    "LogicalContentUnchanged": true
+  },
+  {
+    "OldPath": "src/DungeonMarketplace.Desktop/QualificationSurfaces.cs",
+    "NewPath": "src/DungeonMarketplace.Desktop/Views/Staff/StaffInteractionSurfaces.cs",
+    "Classification": "PureMove",
+    "OldMatchesAccepted11": true,
+    "FinalMatchesReviewedSource": true,
+    "LogicalContentUnchanged": true
+  },
+  {
+    "OldPath": "src/DungeonMarketplace.Desktop/StaffCatalogPanel.cs",
+    "NewPath": "src/DungeonMarketplace.Desktop/Views/Staff/Catalog/StaffCatalogPanel.cs",
+    "Classification": "PureMove",
+    "OldMatchesAccepted11": true,
+    "FinalMatchesReviewedSource": true,
+    "LogicalContentUnchanged": true
+  },
+  {
+    "OldPath": "src/DungeonMarketplace.Desktop/StaffStockPanel.cs",
+    "NewPath": "src/DungeonMarketplace.Desktop/Views/Staff/Inventory/StaffStockPanel.cs",
+    "Classification": "PureMove",
+    "OldMatchesAccepted11": true,
+    "FinalMatchesReviewedSource": true,
+    "LogicalContentUnchanged": true
+  },
+  {
+    "OldPath": "src/DungeonMarketplace.Desktop/EmulatorDiagnosticPanel.cs",
+    "NewPath": "src/DungeonMarketplace.Desktop/Views/Staff/Diagnostics/EmulatorDiagnosticPanel.cs",
+    "Classification": "PureMove",
+    "OldMatchesAccepted11": true,
+    "FinalMatchesReviewedSource": true,
+    "LogicalContentUnchanged": true
+  },
+  {
+    "OldPath": "src/DungeonMarketplace.Desktop/TerminalDesign.cs",
+    "NewPath": "src/DungeonMarketplace.Desktop/Presentation/Controls/TerminalDesign.cs",
+    "Classification": "PureMove",
+    "OldMatchesAccepted11": true,
+    "FinalMatchesReviewedSource": true,
+    "LogicalContentUnchanged": true
+  },
+  {
+    "OldPath": "src/DungeonMarketplace.Desktop/InteractionDesign.cs",
+    "NewPath": "src/DungeonMarketplace.Desktop/Presentation/Controls/InteractionDesign.cs",
+    "Classification": "PureMove",
+    "OldMatchesAccepted11": true,
+    "FinalMatchesReviewedSource": true,
+    "LogicalContentUnchanged": true
+  },
+  {
+    "OldPath": "src/DungeonMarketplace.Desktop/MarketplaceViewModel.cs",
+    "NewPath": "src/DungeonMarketplace.Desktop/Presentation/ViewModels/MarketplaceViewModel.cs",
+    "Classification": "PureMove",
+    "OldMatchesAccepted11": true,
+    "FinalMatchesReviewedSource": true,
+    "LogicalContentUnchanged": true
+  },
+  {
+    "OldPath": "src/DungeonMarketplace.Desktop/DemoRuntime.cs",
+    "NewPath": "src/DungeonMarketplace.Desktop/Runtime/Composition/DemoRuntime.cs",
+    "Classification": "PureMove",
+    "OldMatchesAccepted11": true,
+    "FinalMatchesReviewedSource": true,
+    "LogicalContentUnchanged": true
+  },
+  {
+    "OldPath": "src/DungeonMarketplace.Desktop/OperationsRuntime.cs",
+    "NewPath": "src/DungeonMarketplace.Desktop/Runtime/Observability/OperationsRuntime.cs",
+    "Classification": "MoveAndSemanticEdit",
+    "OldMatchesAccepted11": true,
+    "FinalMatchesReviewedSource": true,
+    "LogicalContentUnchanged": false
+  },
+  {
+    "OldPath": "src/DungeonMarketplace.Desktop/SupervisorStatusReader.cs",
+    "NewPath": "src/DungeonMarketplace.Desktop/Runtime/Supervision/SupervisorStatusReader.cs",
+    "Classification": "PureMove",
+    "OldMatchesAccepted11": true,
+    "FinalMatchesReviewedSource": true,
+    "LogicalContentUnchanged": true
+  },
+  {
+    "OldPath": "src/DungeonMarketplace.Desktop/DevelopmentFaults.cs",
+    "NewPath": "src/DungeonMarketplace.Desktop/Qualification/Fixtures/DevelopmentFaults.cs",
+    "Classification": "PureMove",
+    "OldMatchesAccepted11": true,
+    "FinalMatchesReviewedSource": true,
+    "LogicalContentUnchanged": true
+  },
+  {
+    "OldPath": "src/DungeonMarketplace.Desktop/DevelopmentPendingBoard.cs",
+    "NewPath": "src/DungeonMarketplace.Desktop/Qualification/Fixtures/DevelopmentPendingBoard.cs",
+    "Classification": "PureMove",
+    "OldMatchesAccepted11": true,
+    "FinalMatchesReviewedSource": true,
+    "LogicalContentUnchanged": true
+  },
+  {
+    "OldPath": "src/DungeonMarketplace.Desktop/VisualMediaCampaign.cs",
+    "NewPath": "src/DungeonMarketplace.Desktop/Qualification/Media/VisualMediaCampaign.cs",
+    "Classification": "PureMove",
+    "OldMatchesAccepted11": true,
+    "FinalMatchesReviewedSource": true,
+    "LogicalContentUnchanged": true
+  },
+  {
+    "OldPath": "src/DungeonMarketplace.Desktop/IdleWakeReview.cs",
+    "NewPath": "src/DungeonMarketplace.Desktop/Qualification/Media/IdleWakeReview.cs",
+    "Classification": "PureMove",
+    "OldMatchesAccepted11": true,
+    "FinalMatchesReviewedSource": true,
+    "LogicalContentUnchanged": true
+  },
+  {
+    "OldPath": "src/DungeonMarketplace.Desktop/ReadOnlyFinalViews.cs",
+    "NewPath": "src/DungeonMarketplace.Desktop/Qualification/Media/ReadOnlyFinalViews.cs",
+    "Classification": "PureMove",
+    "OldMatchesAccepted11": true,
+    "FinalMatchesReviewedSource": true,
+    "LogicalContentUnchanged": true
+  },
+  {
+    "OldPath": "src/DungeonMarketplace.Desktop/DesktopCampaign.cs",
+    "NewPath": "src/DungeonMarketplace.Desktop/Qualification/Campaigns/DesktopCampaign.cs",
+    "Classification": "MoveAndSemanticEdit",
+    "OldMatchesAccepted11": true,
+    "FinalMatchesReviewedSource": true,
+    "LogicalContentUnchanged": false
+  },
+  {
+    "OldPath": "src/DungeonMarketplace.Desktop/FunctionalCampaign.cs",
+    "NewPath": "src/DungeonMarketplace.Desktop/Qualification/Campaigns/FunctionalCampaign.cs",
+    "Classification": "PureMove",
+    "OldMatchesAccepted11": true,
+    "FinalMatchesReviewedSource": true,
+    "LogicalContentUnchanged": true
+  },
+  {
+    "OldPath": "src/DungeonMarketplace.Desktop/FunctionalCampaign.Authentication.cs",
+    "NewPath": "src/DungeonMarketplace.Desktop/Qualification/Campaigns/Business/FunctionalCampaign.Authentication.cs",
+    "Classification": "PureMove",
+    "OldMatchesAccepted11": true,
+    "FinalMatchesReviewedSource": true,
+    "LogicalContentUnchanged": true
+  },
+  {
+    "OldPath": "src/DungeonMarketplace.Desktop/FunctionalCampaign.CatalogPreparation.cs",
+    "NewPath": "src/DungeonMarketplace.Desktop/Qualification/Campaigns/Business/FunctionalCampaign.CatalogPreparation.cs",
+    "Classification": "PureMove",
+    "OldMatchesAccepted11": true,
+    "FinalMatchesReviewedSource": true,
+    "LogicalContentUnchanged": true
+  },
+  {
+    "OldPath": "src/DungeonMarketplace.Desktop/FunctionalCampaign.OperatorFollowup.cs",
+    "NewPath": "src/DungeonMarketplace.Desktop/Qualification/Campaigns/Business/FunctionalCampaign.OperatorFollowup.cs",
+    "Classification": "PureMove",
+    "OldMatchesAccepted11": true,
+    "FinalMatchesReviewedSource": true,
+    "LogicalContentUnchanged": true
+  },
+  {
+    "OldPath": "src/DungeonMarketplace.Desktop/FunctionalCampaign.OperatorValidation.cs",
+    "NewPath": "src/DungeonMarketplace.Desktop/Qualification/Campaigns/Business/FunctionalCampaign.OperatorValidation.cs",
+    "Classification": "PureMove",
+    "OldMatchesAccepted11": true,
+    "FinalMatchesReviewedSource": true,
+    "LogicalContentUnchanged": true
+  },
+  {
+    "OldPath": "src/DungeonMarketplace.Desktop/FunctionalCampaign.StockFreshness.cs",
+    "NewPath": "src/DungeonMarketplace.Desktop/Qualification/Campaigns/Business/FunctionalCampaign.StockFreshness.cs",
+    "Classification": "PureMove",
+    "OldMatchesAccepted11": true,
+    "FinalMatchesReviewedSource": true,
+    "LogicalContentUnchanged": true
+  },
+  {
+    "OldPath": "src/DungeonMarketplace.Desktop/FunctionalCampaign.Staff.cs",
+    "NewPath": "src/DungeonMarketplace.Desktop/Qualification/Campaigns/Business/FunctionalCampaign.Staff.cs",
+    "Classification": "PureMove",
+    "OldMatchesAccepted11": true,
+    "FinalMatchesReviewedSource": true,
+    "LogicalContentUnchanged": true
+  },
+  {
+    "OldPath": "src/DungeonMarketplace.Desktop/FunctionalCampaign.Ui.cs",
+    "NewPath": "src/DungeonMarketplace.Desktop/Qualification/Campaigns/Navigation/FunctionalCampaign.Ui.cs",
+    "Classification": "PureMove",
+    "OldMatchesAccepted11": true,
+    "FinalMatchesReviewedSource": true,
+    "LogicalContentUnchanged": true
+  },
+  {
+    "OldPath": "src/DungeonMarketplace.Desktop/FunctionalCampaign.Surfaces.cs",
+    "NewPath": "src/DungeonMarketplace.Desktop/Qualification/Campaigns/Navigation/FunctionalCampaign.Surfaces.cs",
+    "Classification": "PureMove",
+    "OldMatchesAccepted11": true,
+    "FinalMatchesReviewedSource": true,
+    "LogicalContentUnchanged": true
+  },
+  {
+    "OldPath": "src/DungeonMarketplace.Desktop/FunctionalCampaign.NavigationErrors.cs",
+    "NewPath": "src/DungeonMarketplace.Desktop/Qualification/Campaigns/Navigation/FunctionalCampaign.NavigationErrors.cs",
+    "Classification": "PureMove",
+    "OldMatchesAccepted11": true,
+    "FinalMatchesReviewedSource": true,
+    "LogicalContentUnchanged": true
+  },
+  {
+    "OldPath": "src/DungeonMarketplace.Desktop/FunctionalCampaign.LatePurchase.cs",
+    "NewPath": "src/DungeonMarketplace.Desktop/Qualification/Campaigns/Navigation/FunctionalCampaign.LatePurchase.cs",
+    "Classification": "PureMove",
+    "OldMatchesAccepted11": true,
+    "FinalMatchesReviewedSource": true,
+    "LogicalContentUnchanged": true
+  },
+  {
+    "OldPath": "src/DungeonMarketplace.Desktop/FunctionalCampaign.Idle.cs",
+    "NewPath": "src/DungeonMarketplace.Desktop/Qualification/Campaigns/Navigation/FunctionalCampaign.Idle.cs",
+    "Classification": "PureMove",
+    "OldMatchesAccepted11": true,
+    "FinalMatchesReviewedSource": true,
+    "LogicalContentUnchanged": true
+  },
+  {
+    "OldPath": "src/DungeonMarketplace.Desktop/FunctionalCampaign.IdleStaff.cs",
+    "NewPath": "src/DungeonMarketplace.Desktop/Qualification/Campaigns/Navigation/FunctionalCampaign.IdleStaff.cs",
+    "Classification": "PureMove",
+    "OldMatchesAccepted11": true,
+    "FinalMatchesReviewedSource": true,
+    "LogicalContentUnchanged": true
+  },
+  {
+    "OldPath": "src/DungeonMarketplace.Desktop/FunctionalCampaign.Adverse.cs",
+    "NewPath": "src/DungeonMarketplace.Desktop/Qualification/Campaigns/Devices/FunctionalCampaign.Adverse.cs",
+    "Classification": "PureMove",
+    "OldMatchesAccepted11": true,
+    "FinalMatchesReviewedSource": true,
+    "LogicalContentUnchanged": true
+  },
+  {
+    "OldPath": "src/DungeonMarketplace.Desktop/FunctionalCampaign.ReceiveClassification.cs",
+    "NewPath": "src/DungeonMarketplace.Desktop/Qualification/Campaigns/Devices/FunctionalCampaign.ReceiveClassification.cs",
+    "Classification": "PureMove",
+    "OldMatchesAccepted11": true,
+    "FinalMatchesReviewedSource": true,
+    "LogicalContentUnchanged": true
+  },
+  {
+    "OldPath": "src/DungeonMarketplace.Desktop/FunctionalCampaign.PcbVisual.cs",
+    "NewPath": "src/DungeonMarketplace.Desktop/Qualification/Campaigns/Devices/FunctionalCampaign.PcbVisual.cs",
+    "Classification": "PureMove",
+    "OldMatchesAccepted11": true,
+    "FinalMatchesReviewedSource": true,
+    "LogicalContentUnchanged": true
+  },
+  {
+    "OldPath": "src/DungeonMarketplace.Desktop/FunctionalCampaign.StatusNative.cs",
+    "NewPath": "src/DungeonMarketplace.Desktop/Qualification/Campaigns/Devices/FunctionalCampaign.StatusNative.cs",
+    "Classification": "PureMove",
+    "OldMatchesAccepted11": true,
+    "FinalMatchesReviewedSource": true,
+    "LogicalContentUnchanged": true
+  },
+  {
+    "OldPath": "src/DungeonMarketplace.Desktop/FunctionalCampaign.PendingCrash.cs",
+    "NewPath": "src/DungeonMarketplace.Desktop/Qualification/Campaigns/Devices/FunctionalCampaign.PendingCrash.cs",
+    "Classification": "PureMove",
+    "OldMatchesAccepted11": true,
+    "FinalMatchesReviewedSource": true,
+    "LogicalContentUnchanged": true
+  },
+  {
+    "OldPath": "src/DungeonMarketplace.Desktop/FunctionalCampaign.Operations.cs",
+    "NewPath": "src/DungeonMarketplace.Desktop/Qualification/Campaigns/Operations/FunctionalCampaign.Operations.cs",
+    "Classification": "PureMove",
+    "OldMatchesAccepted11": true,
+    "FinalMatchesReviewedSource": true,
+    "LogicalContentUnchanged": true
+  },
+  {
+    "OldPath": "src/DungeonMarketplace.Desktop/FunctionalCampaign.Process.cs",
+    "NewPath": "src/DungeonMarketplace.Desktop/Qualification/Campaigns/Operations/FunctionalCampaign.Process.cs",
+    "Classification": "PureMove",
+    "OldMatchesAccepted11": true,
+    "FinalMatchesReviewedSource": true,
+    "LogicalContentUnchanged": true
+  },
+  {
+    "OldPath": "src/DungeonMarketplace.Desktop/FunctionalCampaign.FaultGates.cs",
+    "NewPath": "src/DungeonMarketplace.Desktop/Qualification/Campaigns/Operations/FunctionalCampaign.FaultGates.cs",
+    "Classification": "PureMove",
+    "OldMatchesAccepted11": true,
+    "FinalMatchesReviewedSource": true,
+    "LogicalContentUnchanged": true
+  },
+  {
+    "OldPath": "src/DungeonMarketplace.Persistence/Marketplace.Inventory.cs",
+    "NewPath": "src/DungeonMarketplace.Persistence/Catalog/Marketplace.Catalog.cs",
+    "Classification": "MechanicalSplit",
+    "OldMatchesAccepted11": true,
+    "FinalMatchesReviewedSource": true,
+    "LogicalContentUnchanged": true
+  },
+  {
+    "OldPath": "src/DungeonMarketplace.Persistence/Marketplace.Inventory.cs",
+    "NewPath": "src/DungeonMarketplace.Persistence/Inventory/Marketplace.Inventory.cs",
+    "Classification": "MechanicalSplit",
+    "OldMatchesAccepted11": true,
+    "FinalMatchesReviewedSource": true,
+    "LogicalContentUnchanged": true
+  },
+  {
+    "OldPath": "src/DungeonMarketplace.Persistence/AccessStore.cs",
+    "NewPath": "src/DungeonMarketplace.Persistence/Stores/AccessStore.cs",
+    "Classification": "PureMove",
+    "OldMatchesAccepted11": true,
+    "FinalMatchesReviewedSource": true,
+    "LogicalContentUnchanged": true
+  },
+  {
+    "OldPath": "src/DungeonMarketplace.Persistence/TerminalWriterLease.cs",
+    "NewPath": "src/DungeonMarketplace.Persistence/Stores/TerminalWriterLease.cs",
+    "Classification": "PureMove",
+    "OldMatchesAccepted11": true,
+    "FinalMatchesReviewedSource": true,
+    "LogicalContentUnchanged": true
+  },
+  {
+    "OldPath": "src/DungeonMarketplace.Persistence/FreshDemoProvisioner.cs",
+    "NewPath": "src/DungeonMarketplace.Persistence/Stores/FreshDemoProvisioner.cs",
+    "Classification": "PureMove",
+    "OldMatchesAccepted11": true,
+    "FinalMatchesReviewedSource": true,
+    "LogicalContentUnchanged": true
+  },
+  {
+    "OldPath": "src/DungeonMarketplace.Persistence/SqlSchemaMaintenance.cs",
+    "NewPath": "src/DungeonMarketplace.Persistence/Stores/SqlSchemaMaintenance.cs",
+    "Classification": "PureMove",
+    "OldMatchesAccepted11": true,
+    "FinalMatchesReviewedSource": true,
+    "LogicalContentUnchanged": true
+  },
+  {
+    "OldPath": "src/DungeonMarketplace.Persistence/IdentityKeys.cs",
+    "NewPath": "src/DungeonMarketplace.Persistence/Security/IdentityKeys.cs",
+    "Classification": "PureMove",
+    "OldMatchesAccepted11": true,
+    "FinalMatchesReviewedSource": true,
+    "LogicalContentUnchanged": true
+  },
+  {
+    "OldPath": "src/DungeonMarketplace.Persistence/Marketplace.Identity.cs",
+    "NewPath": "src/DungeonMarketplace.Persistence/Security/Marketplace.Identity.cs",
+    "Classification": "PureMove",
+    "OldMatchesAccepted11": true,
+    "FinalMatchesReviewedSource": true,
+    "LogicalContentUnchanged": true
+  },
+  {
+    "OldPath": "src/DungeonMarketplace.Persistence/Marketplace.Validation.cs",
+    "NewPath": "src/DungeonMarketplace.Persistence/Security/Marketplace.Validation.cs",
+    "Classification": "PureMove",
+    "OldMatchesAccepted11": true,
+    "FinalMatchesReviewedSource": true,
+    "LogicalContentUnchanged": true
+  },
+  {
+    "OldPath": "src/DungeonMarketplace.Persistence/CatalogPersistence.cs",
+    "NewPath": "src/DungeonMarketplace.Persistence/Catalog/CatalogPersistence.cs",
+    "Classification": "PureMove",
+    "OldMatchesAccepted11": true,
+    "FinalMatchesReviewedSource": true,
+    "LogicalContentUnchanged": true
+  },
+  {
+    "OldPath": "src/DungeonMarketplace.Persistence/SqlCatalogVariants.cs",
+    "NewPath": "src/DungeonMarketplace.Persistence/Catalog/SqlCatalogVariants.cs",
+    "Classification": "PureMove",
+    "OldMatchesAccepted11": true,
+    "FinalMatchesReviewedSource": true,
+    "LogicalContentUnchanged": true
+  },
+  {
+    "OldPath": "src/DungeonMarketplace.Persistence/Marketplace.PhysicalPositions.cs",
+    "NewPath": "src/DungeonMarketplace.Persistence/Inventory/Marketplace.PhysicalPositions.cs",
+    "Classification": "PureMove",
+    "OldMatchesAccepted11": true,
+    "FinalMatchesReviewedSource": true,
+    "LogicalContentUnchanged": true
+  },
+  {
+    "OldPath": "src/DungeonMarketplace.Persistence/Marketplace.Fulfillment.cs",
+    "NewPath": "src/DungeonMarketplace.Persistence/Fulfillment/Marketplace.Fulfillment.cs",
+    "Classification": "PureMove",
+    "OldMatchesAccepted11": true,
+    "FinalMatchesReviewedSource": true,
+    "LogicalContentUnchanged": true
+  },
+  {
+    "OldPath": "src/DungeonMarketplace.Persistence/Marketplace.Wallet.cs",
+    "NewPath": "src/DungeonMarketplace.Persistence/Wallet/Marketplace.Wallet.cs",
+    "Classification": "PureMove",
+    "OldMatchesAccepted11": true,
+    "FinalMatchesReviewedSource": true,
+    "LogicalContentUnchanged": true
+  },
+  {
+    "OldPath": "src/DungeonMarketplace.Persistence/Marketplace.Operations.cs",
+    "NewPath": "src/DungeonMarketplace.Persistence/Administration/Marketplace.Operations.cs",
+    "Classification": "PureMove",
+    "OldMatchesAccepted11": true,
+    "FinalMatchesReviewedSource": true,
+    "LogicalContentUnchanged": true
+  },
+  {
+    "OldPath": "src/DungeonMarketplace.Persistence/Marketplace.EmulatorDiagnostics.cs",
+    "NewPath": "src/DungeonMarketplace.Persistence/Devices/Marketplace.EmulatorDiagnostics.cs",
+    "Classification": "PureMove",
+    "OldMatchesAccepted11": true,
+    "FinalMatchesReviewedSource": true,
+    "LogicalContentUnchanged": true
+  },
+  {
+    "OldPath": "src/DungeonMarketplace.Persistence/Marketplace.IndicatorSignals.cs",
+    "NewPath": "src/DungeonMarketplace.Persistence/Devices/Marketplace.IndicatorSignals.cs",
+    "Classification": "PureMove",
+    "OldMatchesAccepted11": true,
+    "FinalMatchesReviewedSource": true,
+    "LogicalContentUnchanged": true
+  },
+  {
+    "OldPath": "src/DungeonMarketplace.Persistence/SqlEventSink.cs",
+    "NewPath": "src/DungeonMarketplace.Persistence/Sync/SqlEventSink.cs",
+    "Classification": "PureMove",
+    "OldMatchesAccepted11": true,
+    "FinalMatchesReviewedSource": true,
+    "LogicalContentUnchanged": true
+  },
+  {
+    "OldPath": "src/DungeonMarketplace.Persistence/Marketplace.SyncControl.cs",
+    "NewPath": "src/DungeonMarketplace.Persistence/Sync/Marketplace.SyncControl.cs",
+    "Classification": "PureMove",
+    "OldMatchesAccepted11": true,
+    "FinalMatchesReviewedSource": true,
+    "LogicalContentUnchanged": true
+  },
+  {
+    "OldPath": "src/DungeonMarketplace.Persistence/SyncService.cs",
+    "NewPath": "src/DungeonMarketplace.Persistence/Sync/SyncService.cs",
+    "Classification": "PureMove",
+    "OldMatchesAccepted11": true,
+    "FinalMatchesReviewedSource": true,
+    "LogicalContentUnchanged": true
+  },
+  {
+    "OldPath": "src/DungeonMarketplace.Integrations/DndCatalogSource.cs",
+    "NewPath": "src/DungeonMarketplace.Integrations/Catalog/DndCatalogSource.cs",
+    "Classification": "MoveAndSemanticEdit",
+    "OldMatchesAccepted11": true,
+    "FinalMatchesReviewedSource": true,
+    "LogicalContentUnchanged": false
+  },
+  {
+    "OldPath": "src/DungeonMarketplace.Integrations/CatalogMediaCache.cs",
+    "NewPath": "src/DungeonMarketplace.Integrations/Media/CatalogMediaCache.cs",
+    "Classification": "PureMove",
+    "OldMatchesAccepted11": true,
+    "FinalMatchesReviewedSource": true,
+    "LogicalContentUnchanged": true
+  },
+  {
+    "OldPath": "src/DungeonMarketplace.Integrations/SerialControllerAdapter.cs",
+    "NewPath": "src/DungeonMarketplace.Integrations/Devices/SerialControllerAdapter.cs",
+    "Classification": "PureMove",
+    "OldMatchesAccepted11": true,
+    "FinalMatchesReviewedSource": true,
+    "LogicalContentUnchanged": true
+  },
+  {
+    "OldPath": "src/DungeonMarketplace.Integrations/SerialPairProbe.cs",
+    "NewPath": "src/DungeonMarketplace.Integrations/Devices/SerialPairProbe.cs",
+    "Classification": "PureMove",
+    "OldMatchesAccepted11": true,
+    "FinalMatchesReviewedSource": true,
+    "LogicalContentUnchanged": true
+  },
+  {
+    "OldPath": "src/DungeonMarketplace.Integrations/PcbCodecs.cs",
+    "NewPath": "src/DungeonMarketplace.Integrations/Devices/Protocols/PcbCodecs.cs",
+    "Classification": "PureMove",
+    "OldMatchesAccepted11": true,
+    "FinalMatchesReviewedSource": true,
+    "LogicalContentUnchanged": true
+  },
+  {
+    "OldPath": "tests/DungeonMarketplace.Core.Data.Tests/Infrastructure.cs",
+    "NewPath": "tests/DungeonMarketplace.Core.Data.Tests/Infrastructure/Infrastructure.cs",
+    "Classification": "PureMove",
+    "OldMatchesAccepted11": true,
+    "FinalMatchesReviewedSource": true,
+    "LogicalContentUnchanged": true
+  },
+  {
+    "OldPath": "tests/DungeonMarketplace.Core.Data.Tests/SerialSubstitutePeer.cs",
+    "NewPath": "tests/DungeonMarketplace.Core.Data.Tests/Infrastructure/SerialSubstitutePeer.cs",
+    "Classification": "PureMove",
+    "OldMatchesAccepted11": true,
+    "FinalMatchesReviewedSource": true,
+    "LogicalContentUnchanged": true
+  },
+  {
+    "OldPath": "tests/DungeonMarketplace.Core.Data.Tests/CodecQualification.cs",
+    "NewPath": "tests/DungeonMarketplace.Core.Data.Tests/Scenarios/Devices/CodecQualification.cs",
+    "Classification": "PureMove",
+    "OldMatchesAccepted11": true,
+    "FinalMatchesReviewedSource": true,
+    "LogicalContentUnchanged": true
+  },
+  {
+    "OldPath": "tests/DungeonMarketplace.Core.Data.Tests/Scenarios.SerialState.cs",
+    "NewPath": "tests/DungeonMarketplace.Core.Data.Tests/Scenarios/Devices/Scenarios.SerialState.cs",
+    "Classification": "PureMove",
+    "OldMatchesAccepted11": true,
+    "FinalMatchesReviewedSource": true,
+    "LogicalContentUnchanged": true
+  },
+  {
+    "OldPath": "tests/DungeonMarketplace.Core.Data.Tests/Scenarios.Serial.cs",
+    "NewPath": "tests/DungeonMarketplace.Core.Data.Tests/Scenarios/Devices/Scenarios.Serial.cs",
+    "Classification": "PureMove",
+    "OldMatchesAccepted11": true,
+    "FinalMatchesReviewedSource": true,
+    "LogicalContentUnchanged": true
+  },
+  {
+    "OldPath": "tests/DungeonMarketplace.Core.Data.Tests/Scenarios.Indicator.cs",
+    "NewPath": "tests/DungeonMarketplace.Core.Data.Tests/Scenarios/Devices/Scenarios.Indicator.cs",
+    "Classification": "PureMove",
+    "OldMatchesAccepted11": true,
+    "FinalMatchesReviewedSource": true,
+    "LogicalContentUnchanged": true
+  },
+  {
+    "OldPath": "tests/DungeonMarketplace.Core.Data.Tests/Scenarios.EmulatorDiagnostics.cs",
+    "NewPath": "tests/DungeonMarketplace.Core.Data.Tests/Scenarios/Devices/Scenarios.EmulatorDiagnostics.cs",
+    "Classification": "PureMove",
+    "OldMatchesAccepted11": true,
+    "FinalMatchesReviewedSource": true,
+    "LogicalContentUnchanged": true
+  },
+  {
+    "OldPath": "tests/DungeonMarketplace.Core.Data.Tests/Scenarios.Emulator.cs",
+    "NewPath": "tests/DungeonMarketplace.Core.Data.Tests/Scenarios/Devices/Scenarios.Emulator.cs",
+    "Classification": "PureMove",
+    "OldMatchesAccepted11": true,
+    "FinalMatchesReviewedSource": true,
+    "LogicalContentUnchanged": true
+  },
+  {
+    "OldPath": "tests/DungeonMarketplace.Core.Data.Tests/Scenarios.Identity.cs",
+    "NewPath": "tests/DungeonMarketplace.Core.Data.Tests/Scenarios/Identity/Scenarios.Identity.cs",
+    "Classification": "PureMove",
+    "OldMatchesAccepted11": true,
+    "FinalMatchesReviewedSource": true,
+    "LogicalContentUnchanged": true
+  },
+  {
+    "OldPath": "tests/DungeonMarketplace.Core.Data.Tests/Scenarios.CatalogUpgrade.cs",
+    "NewPath": "tests/DungeonMarketplace.Core.Data.Tests/Scenarios/Catalog/Scenarios.CatalogUpgrade.cs",
+    "Classification": "PureMove",
+    "OldMatchesAccepted11": true,
+    "FinalMatchesReviewedSource": true,
+    "LogicalContentUnchanged": true
+  },
+  {
+    "OldPath": "tests/DungeonMarketplace.Core.Data.Tests/Scenarios.Http.cs",
+    "NewPath": "tests/DungeonMarketplace.Core.Data.Tests/Scenarios/Http/Scenarios.Http.cs",
+    "Classification": "PureMove",
+    "OldMatchesAccepted11": true,
+    "FinalMatchesReviewedSource": true,
+    "LogicalContentUnchanged": true
+  },
+  {
+    "OldPath": "tests/DungeonMarketplace.Core.Data.Tests/Scenarios.Sync.cs",
+    "NewPath": "tests/DungeonMarketplace.Core.Data.Tests/Scenarios/Sync/Scenarios.Sync.cs",
+    "Classification": "PureMove",
+    "OldMatchesAccepted11": true,
+    "FinalMatchesReviewedSource": true,
+    "LogicalContentUnchanged": true
+  },
+  {
+    "OldPath": "tests/DungeonMarketplace.Core.Data.Tests/Scenarios.Backlog.cs",
+    "NewPath": "tests/DungeonMarketplace.Core.Data.Tests/Scenarios/Sync/Scenarios.Backlog.cs",
+    "Classification": "PureMove",
+    "OldMatchesAccepted11": true,
+    "FinalMatchesReviewedSource": true,
+    "LogicalContentUnchanged": true
+  },
+  {
+    "OldPath": "tests/DungeonMarketplace.Core.Data.Tests/Scenarios.Flow.cs",
+    "NewPath": "tests/DungeonMarketplace.Core.Data.Tests/Scenarios/Fulfillment/Scenarios.Flow.cs",
+    "Classification": "PureMove",
+    "OldMatchesAccepted11": true,
+    "FinalMatchesReviewedSource": true,
+    "LogicalContentUnchanged": true
+  },
+  {
+    "OldPath": "tools/DungeonMarketplace.FoundationProbe/ProviderChecks.cs",
+    "NewPath": "tools/DungeonMarketplace.FoundationProbe/Providers/ProviderChecks.cs",
+    "Classification": "PureMove",
+    "OldMatchesAccepted11": true,
+    "FinalMatchesReviewedSource": true,
+    "LogicalContentUnchanged": true
+  },
+  {
+    "OldPath": "tools/DungeonMarketplace.FoundationProbe/SqlProvisioner.cs",
+    "NewPath": "tools/DungeonMarketplace.FoundationProbe/Providers/SqlProvisioner.cs",
+    "Classification": "PureMove",
+    "OldMatchesAccepted11": true,
+    "FinalMatchesReviewedSource": true,
+    "LogicalContentUnchanged": true
+  },
+  {
+    "OldPath": "tools/DungeonMarketplace.FoundationProbe/WpfSmokeRunner.cs",
+    "NewPath": "tools/DungeonMarketplace.FoundationProbe/Wpf/WpfSmokeRunner.cs",
+    "Classification": "PureMove",
+    "OldMatchesAccepted11": true,
+    "FinalMatchesReviewedSource": true,
+    "LogicalContentUnchanged": true
+  },
+  {
+    "OldPath": "src/DungeonMarketplace.Desktop/App.xaml.cs",
+    "NewPath": "src/DungeonMarketplace.Desktop/App.xaml.cs",
+    "Classification": "UnmovedIdentity",
+    "OldMatchesAccepted11": true,
+    "FinalMatchesReviewedSource": true,
+    "LogicalContentUnchanged": true
+  },
+  {
+    "OldPath": "src/DungeonMarketplace.Desktop/MainWindow.xaml.cs",
+    "NewPath": "src/DungeonMarketplace.Desktop/MainWindow.xaml.cs",
+    "Classification": "UnmovedIdentity",
+    "OldMatchesAccepted11": true,
+    "FinalMatchesReviewedSource": true,
+    "LogicalContentUnchanged": true
+  },
+  {
+    "OldPath": "src/DungeonMarketplace.Persistence/Schema/CatalogSchemaRows.cs",
+    "NewPath": "src/DungeonMarketplace.Persistence/Schema/CatalogSchemaRows.cs",
+    "Classification": "UnmovedIdentity",
+    "OldMatchesAccepted11": true,
+    "FinalMatchesReviewedSource": true,
+    "LogicalContentUnchanged": true
+  },
+  {
+    "OldPath": "src/DungeonMarketplace.Persistence/Schema/RowModels.cs",
+    "NewPath": "src/DungeonMarketplace.Persistence/Schema/RowModels.cs",
+    "Classification": "UnmovedIdentity",
+    "OldMatchesAccepted11": true,
+    "FinalMatchesReviewedSource": true,
+    "LogicalContentUnchanged": true
+  },
+  {
+    "OldPath": "tests/DungeonMarketplace.Core.Data.Tests/Program.cs",
+    "NewPath": "tests/DungeonMarketplace.Core.Data.Tests/Program.cs",
+    "Classification": "UnmovedIdentity",
+    "OldMatchesAccepted11": true,
+    "FinalMatchesReviewedSource": true,
+    "LogicalContentUnchanged": true
+  },
+  {
+    "OldPath": "tests/DungeonMarketplace.Core.Data.Tests/Scenarios.cs",
+    "NewPath": "tests/DungeonMarketplace.Core.Data.Tests/Scenarios.cs",
+    "Classification": "UnmovedIdentity",
+    "OldMatchesAccepted11": true,
+    "FinalMatchesReviewedSource": true,
+    "LogicalContentUnchanged": true
+  },
+  {
+    "OldPath": "tools/DungeonMarketplace.FoundationProbe/Program.cs",
+    "NewPath": "tools/DungeonMarketplace.FoundationProbe/Program.cs",
+    "Classification": "UnmovedIdentity",
+    "OldMatchesAccepted11": true,
+    "FinalMatchesReviewedSource": true,
+    "LogicalContentUnchanged": true
+  },
+  {
+    "OldPath": "tools/DungeonMarketplace.FunctionalProbe/Program.cs",
+    "NewPath": "tools/DungeonMarketplace.FunctionalProbe/Program.cs",
+    "Classification": "UnmovedIdentity",
+    "OldMatchesAccepted11": true,
+    "FinalMatchesReviewedSource": true,
+    "LogicalContentUnchanged": true
+  }
+]

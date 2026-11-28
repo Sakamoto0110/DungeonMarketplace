@@ -1,0 +1,84 @@
+{
+  "Utc": "2026-11-24T22:06:57.3530779+00:00",
+  "Reviewer": "/root/independent_judge",
+  "Verdict": "PASS_FOR_T01_FOUNDATION",
+  "BlockingFindings": [],
+  "OtherDefects": [],
+  "ContractVersion": "dmp-contracts/1.1.0",
+  "OriginalT00SnapshotPreserved": true,
+  "SourceAndBuildFileCount": 27,
+  "QualifiedPublishedFileCount": 69,
+  "ProbeFileCount": 45,
+  "PriorEvidenceFileCount": 44,
+  "ClaimedSourceIdentity": "9B6AF5F52331A9565FC657C99DAD102FDFBCF335FB2139AD96ED39C05E907018",
+  "IndependentSourceIdentity": "534CCF833021DC5536F8DC24EE03C02B799634ADBBEBECC90F12376D5D4397E3",
+  "IndependentSourceIdentityAlgorithm": "UTF8 sorted exact relative path|decimal byte length|uppercase SHA256, LF join, no trailing LF",
+  "Checks": [
+    {
+      "Passed": true,
+      "Id": "J-T00-COMPILED-READS",
+      "Classification": "Built only",
+      "Evidence": "compiled-contract-and-packages.json"
+    },
+    {
+      "Passed": true,
+      "Id": "J-T01-ACE-SQL",
+      "Classification": "Implemented and validated with real dependencies",
+      "Evidence": "providers-replay-01/providers.json"
+    },
+    {
+      "Passed": true,
+      "Id": "J-T01-WPF-HOST-PIPES",
+      "Classification": "Implemented and validated with real dependencies",
+      "Evidence": "wpf-replay-01/application-smoke.json"
+    },
+    {
+      "Passed": true,
+      "Id": "J-T01-FIRST-SHOW-CLEANUP",
+      "Classification": "Implemented and validated with real dependencies",
+      "Evidence": "wpf-replay-01/external-window-and-cleanup.json"
+    },
+    {
+      "Passed": true,
+      "Id": "J-T01-EVIDENCE-REUSE",
+      "Classification": "Implemented and validated with real dependencies",
+      "Evidence": "reused-directory-negative.json"
+    }
+  ],
+  "ConsumerPid": 36500,
+  "HostPid": 31352,
+  "FirstShow": {
+    "Utc": "2026-11-24T19:04:23.0549345-03:00",
+    "Pid": 36500,
+    "Hwnd": 462406,
+    "Left": 2700,
+    "Top": -200,
+    "Right": 3540,
+    "Bottom": 980,
+    "Dpi": 96
+  },
+  "Runtime": ".NET 9.0.22",
+  "HostRuntimeModule": "C:\\Program Files\\dotnet\\shared\\Microsoft.NETCore.App\\9.0.22\\coreclr.dll",
+  "MaximumVisiblePrimaryWindows": 1,
+  "NoConsumerOrHostRemains": true,
+  "ProductFilesUnchanged": true,
+  "Rebuilt": false,
+  "Restored": false,
+  "Republished": false,
+  "HardwareActuationCount": 0,
+  "SubstituteUsed": false,
+  "FullApplicationAcceptance": "OPEN",
+  "RemainingGates": [
+    "T03/T06 commit record fields and business DDL",
+    "T03/T04 real account, wallet, inventory, durable attempt, key and role invariants",
+    "T06 receipt/projection replay and ten synchronization cases",
+    "T07 actual codecs, both COM pairs and repaired emulator",
+    "T08 complete WPF/navigation/MVVM/auth/session/idle flows",
+    "T02/T09 diagnostics and recovery/fault campaign",
+    "Independent final release qualification",
+    "External Idle video and previously recorded policy/data/art decisions"
+  ],
+  "PreventiveIsolation": "NOT ESTABLISHED",
+  "CompleteIndependentReadAudit": "UNKNOWN",
+  "NoBackgroundWriter": true
+}

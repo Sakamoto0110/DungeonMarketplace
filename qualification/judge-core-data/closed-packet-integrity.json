@@ -1,0 +1,44 @@
+{
+  "Utc": "2026-11-24T23:43:11.7255115+00:00",
+  "ClosedManifestChecks": [
+    {
+      "Manifest": "source-manifest.json",
+      "Count": 44,
+      "AllMatch": true,
+      "Mismatches": []
+    },
+    {
+      "Manifest": "published-output-manifest.json",
+      "Count": 47,
+      "AllMatch": true,
+      "Mismatches": []
+    },
+    {
+      "Manifest": "artifact-manifest.json",
+      "Count": 54,
+      "AllMatch": true,
+      "Mismatches": []
+    },
+    {
+      "Manifest": "schema-freeze-final.json",
+      "Count": 11,
+      "AllMatch": true,
+      "Mismatches": []
+    }
+  ],
+  "CoordinatorDeliveryHashes": [
+    {
+      "Path": "qualification\\core-data\\final-report.md",
+      "Matches": true
+    },
+    {
+      "Path": "qualification\\core-data\\artifact-manifest.json",
+      "Matches": true
+    },
+    {
+      "Path": "qualification\\core-data\\schema-freeze-final.json",
+      "Matches": true
+    }
+  ],
+  "AllMatch": true
+}

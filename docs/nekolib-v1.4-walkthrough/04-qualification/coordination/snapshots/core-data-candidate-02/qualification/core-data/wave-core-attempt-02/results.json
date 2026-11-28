@@ -1,0 +1,53 @@
+{
+  "RunId": "wave-core-attempt-02",
+  "GeneratedUtc": "2026-11-24T22:39:59.7032272+00:00",
+  "SqlDatabase": "DungeonMarketplace_CoreData_94af058fc7f8",
+  "LoginName": "dmp_core_94af058fc7f8",
+  "Passed": false,
+  "Cases": [
+    {
+      "Id": "B02-WELCOME",
+      "Name": "Durable signup and one welcome effect",
+      "Passed": true,
+      "ElapsedMs": 1459,
+      "Dependencies": {
+        "Access": "Real ACE 16 x64",
+        "Sql": "Real dedicated SQL Server",
+        "Board": "Substitute when exercised; no serial",
+        "Catalog": "Substitute source / real SQL master when exercised",
+        "Clock": "Accelerated substitute for cycle/lease time"
+      },
+      "Evidence": {
+        "FirstUser": "b93c62fa-8bb7-40a3-aec3-17e15f3ef312",
+        "SecondUser": "a367712e-3806-4ced-b7a5-70147e6c49a8",
+        "PostedPerUser": 1000,
+        "WelcomeEffects": 2,
+        "SqlReceipts": 7,
+        "DistinctSaltAndVerifier": true,
+        "NoSecretInEvents": true,
+        "Counts": {
+          "Terminal": "DMP-2a954ae62fd370fff15c0311",
+          "Ledger": 2,
+          "Holds": 0,
+          "OnHand": 0,
+          "OutboxPending": 0,
+          "OutboxConflicts": 0,
+          "ActuationCommands": 0,
+          "ReadOnlyProbes": 0
+        }
+      }
+    },
+    {
+      "Id": "X17-PARTIAL",
+      "Name": "Real-store partial Spring and original-hold D10",
+      "Passed": false,
+      "ElapsedMs": 531,
+      "SafeError": "AssertionFailure",
+      "HResult": -2146233088,
+      "Assertion": "Approve [Approve:InvalidOperationException:-2146233079]: expected Succeeded, observed LocalStoreUnavailable",
+      "Stage": null,
+      "StoreError": null,
+      "SqlNumber": null
+    }
+  ]
+}

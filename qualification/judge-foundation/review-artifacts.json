@@ -1,0 +1,58 @@
+{
+  "Utc": "2026-11-24T22:07:20.0426132+00:00",
+  "Reviewer": "/root/independent_judge",
+  "Files": [
+    {
+      "Path": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\qualification\\judge-foundation\\compiled-contract-and-packages.json",
+      "Bytes": 5949,
+      "Sha256": "90122D54C7915353A04362965903F75C71CBD1EF35F0EC7517FCC180687BF211"
+    },
+    {
+      "Path": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\qualification\\judge-foundation\\findings.json",
+      "Bytes": 3099,
+      "Sha256": "95070DFDB1B344B941F0F29484204A3AEDD53224E8BBD0AAC1036BB3156A4701"
+    },
+    {
+      "Path": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\qualification\\judge-foundation\\integrity-after-and-cleanup.json",
+      "Bytes": 784,
+      "Sha256": "5F048E458A746E74BF596A078CE595FDE0D45CD65C4ACFA8DA1A574DC0E811B3"
+    },
+    {
+      "Path": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\qualification\\judge-foundation\\integrity-before.json",
+      "Bytes": 76876,
+      "Sha256": "E905552966CA62A6DE30771AF0656CE4F6CD0DA08622B4FCED035CE5178916A0"
+    },
+    {
+      "Path": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\qualification\\judge-foundation\\providers-replay-01\\providers.json",
+      "Bytes": 2463,
+      "Sha256": "CC0BCD6067AEF3E6212B2086272E52AE807AE2AAE1FF96F694AFFA1E6C8AA151"
+    },
+    {
+      "Path": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\qualification\\judge-foundation\\reused-directory-negative.json",
+      "Bytes": 1268,
+      "Sha256": "D98B5BAA8AC8C49B4C1001CAEC3BCD5235F58D14A97D7DC4CBA691567FA2F3B6"
+    },
+    {
+      "Path": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\qualification\\judge-foundation\\VERDICT.md",
+      "Bytes": 6972,
+      "Sha256": "9E5685686C19F3F41CAA467D119BA73134577060D61B82C71C29B2EC1F94DA1A"
+    },
+    {
+      "Path": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\qualification\\judge-foundation\\wpf-replay-01\\application-cleanup.json",
+      "Bytes": 180,
+      "Sha256": "178EBC1A30D4869D9670DF20E96A0D998DFD83A681D9D25A8162ABA37743D6A7"
+    },
+    {
+      "Path": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\qualification\\judge-foundation\\wpf-replay-01\\application-smoke.json",
+      "Bytes": 3836,
+      "Sha256": "1D1DECF718D25E153182C2468325FEB59AB4ECBCFBF39D317C6E62938542CCB8"
+    },
+    {
+      "Path": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\qualification\\judge-foundation\\wpf-replay-01\\external-window-and-cleanup.json",
+      "Bytes": 1403,
+      "Sha256": "20C6E56BB471D5D2920E1D325A7B2F0B6008847CC76116EBFF56D8F5DADAB221"
+    }
+  ],
+  "Verdict": "PASS_FOR_T01_FOUNDATION",
+  "NoBackgroundProcess": true
+}

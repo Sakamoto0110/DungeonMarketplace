@@ -1,0 +1,271 @@
+{
+  "Utc": "2026-11-25T13:33:55.7840549+00:00",
+  "Scope": "Independent frozen-file/source review only; no app/build/UI/provider execution",
+  "Fixture": {
+    "TerminalId": "DMP-FRESH-b20791f32c034ba7",
+    "DatabaseName": "DungeonMarketplace_FreshDemo_b20791f32c034ba7"
+  },
+  "Purchase": {
+    "PurchaseId": "6e3532a6-0a88-488f-b54e-8745eb771287",
+    "OperationId": "e09913a7-8fc6-44d5-8833-683580e97230",
+    "State": 3,
+    "RequestedQuantity": 3,
+    "UnitPrice": 10,
+    "UnitStates": [
+      3,
+      4,
+      4
+    ],
+    "AttemptCount": 1,
+    "AttemptOutcomes": [
+      1
+    ],
+    "AttemptReasons": [
+      "RejectedBeforeTransport"
+    ],
+    "AttemptDurationMs": [
+      2500
+    ],
+    "PostedCredits": 1000.0,
+    "WelcomeEntriesForUser": 1,
+    "ActiveHoldRows": 0,
+    "HoldRowStatuses": [
+      2,
+      2,
+      2
+    ],
+    "SpringOnHand": 6,
+    "UserDebitRows": 0,
+    "DispenseMovementRows": 0,
+    "TotalWelcomeEntries": 2,
+    "OutboxEvents": 34,
+    "PurchaseOperationOutboxEvents": 12,
+    "RemoteReceipts": 0,
+    "RemoteFinancialProjectionRows": 0,
+    "HasIndependentBeforeSnapshot": false,
+    "IndependentTransportWitnessPresent": false
+  },
+  "NativeObserver": {
+    "Path": "observer-tool/first-business/native-observation.json",
+    "Sha256": "04ADFF7391E446A5D327039A69D925C374C37A12C1B6474C76AD4BB639CF5EBE",
+    "ExpectedHash": "04ADFF7391E446A5D327039A69D925C374C37A12C1B6474C76AD4BB639CF5EBE",
+    "HashMatches": true,
+    "PrimaryShowCount": 2,
+    "UnexpectedFirstPresentationCount": 0,
+    "MaximumOnePrimaryObserved": true,
+    "IdentityResolutionFailures": 8598,
+    "SampleCount": 7954,
+    "FirstShows": [
+      {
+        "Utc": "2026-11-25T10:23:40.8785127-03:00",
+        "NativeEventTimeMs": 67056750,
+        "Event": "SHOW",
+        "IsRootWindow": true,
+        "IsUnowned": true,
+        "Visible": true,
+        "Pid": 32260,
+        "ProcessStartUtc": "2026-11-25T13:23:39.970317Z",
+        "Executable": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\work\\desktop-publish\\fresh-demo-all-five-responsive-final-04\\DungeonMarketplace.Desktop.exe",
+        "Hwnd": 1511266,
+        "RectRead": true,
+        "Left": 2552,
+        "Top": -356,
+        "Right": 3648,
+        "Bottom": 1532,
+        "Dpi": 96,
+        "IsZoomed": true,
+        "MonitorHandle": 131073,
+        "IsTargetMonitor": true,
+        "MonitorInfoRead": true,
+        "MonitorBounds": {
+          "Left": 2560,
+          "Top": -348,
+          "Right": 3640,
+          "Bottom": 1572
+        },
+        "WorkArea": {
+          "Left": 2560,
+          "Top": -348,
+          "Right": 3640,
+          "Bottom": 1524
+        },
+        "ExtendedFrameRead": true,
+        "ExtendedFrameBounds": {
+          "Left": 2560,
+          "Top": -348,
+          "Right": 3640,
+          "Bottom": 1524
+        },
+        "NativeRectCoversWorkArea": true,
+        "ExtendedFrameMatchesWorkArea": true,
+        "WindowPlacementRead": true,
+        "WindowPlacementShowCommand": 3,
+        "NormalPlacementWorkspaceRaw": {
+          "Left": 2700,
+          "Top": -200,
+          "Right": 3800,
+          "Bottom": 700
+        }
+      },
+      {
+        "Utc": "2026-11-25T10:23:04.3873997-03:00",
+        "NativeEventTimeMs": 67020250,
+        "Event": "SHOW",
+        "IsRootWindow": true,
+        "IsUnowned": true,
+        "Visible": true,
+        "Pid": 33740,
+        "ProcessStartUtc": "2026-11-25T13:23:03.4792034Z",
+        "Executable": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\work\\desktop-publish\\fresh-demo-all-five-responsive-final-04\\DungeonMarketplace.Desktop.exe",
+        "Hwnd": 1708640,
+        "RectRead": true,
+        "Left": 2552,
+        "Top": -356,
+        "Right": 3648,
+        "Bottom": 1532,
+        "Dpi": 96,
+        "IsZoomed": true,
+        "MonitorHandle": 131073,
+        "IsTargetMonitor": true,
+        "MonitorInfoRead": true,
+        "MonitorBounds": {
+          "Left": 2560,
+          "Top": -348,
+          "Right": 3640,
+          "Bottom": 1572
+        },
+        "WorkArea": {
+          "Left": 2560,
+          "Top": -348,
+          "Right": 3640,
+          "Bottom": 1524
+        },
+        "ExtendedFrameRead": true,
+        "ExtendedFrameBounds": {
+          "Left": 2560,
+          "Top": -348,
+          "Right": 3640,
+          "Bottom": 1524
+        },
+        "NativeRectCoversWorkArea": true,
+        "ExtendedFrameMatchesWorkArea": true,
+        "WindowPlacementRead": true,
+        "WindowPlacementShowCommand": 3,
+        "NormalPlacementWorkspaceRaw": {
+          "Left": 2700,
+          "Top": -200,
+          "Right": 3800,
+          "Bottom": 700
+        }
+      }
+    ],
+    "Limits": "Global unclassified MainModule access failures; positive callback observations only; sampled/asynchronous coverage; not absolute exclusion or replacement proof"
+  },
+  "Inputs": [
+    {
+      "Path": "exact04-populate-attempt01\\application-cleanup.json",
+      "Bytes": 179,
+      "Sha256": "33DBE0F46F2782EA52F2CB27C02B40A2CB628A2D657758FE5FFC0301EC1EDB63"
+    },
+    {
+      "Path": "exact04-populate-attempt01\\application-smoke.json",
+      "Bytes": 5115,
+      "Sha256": "9DAAE6BD23E0C868BE5BA482D5AB51A9473340D20B26966F5668F4DC87915D0F"
+    },
+    {
+      "Path": "exact04-populate-attempt01\\catalog-observation.json",
+      "Bytes": 23827,
+      "Sha256": "42AC106F61EAC1294BC8E84D9DC672603283CEE13A8FD283DD8A0F7F4A58BB8D"
+    },
+    {
+      "Path": "exact04-populate-attempt01\\home.png",
+      "Bytes": 49357,
+      "Sha256": "D25EB4E54E936EFDCA629F20E30D82F5EE4AA1C81FF67350FBE5A40EF52B838C"
+    },
+    {
+      "Path": "exact04-populate-attempt01\\idle-media-lifecycle.json",
+      "Bytes": 3052,
+      "Sha256": "9D84C25D797CC6466435A3564516E12E1A1C128A6CFF70350247D014D005549D"
+    },
+    {
+      "Path": "exact04-populate-attempt01\\inspection.json",
+      "Bytes": 45432,
+      "Sha256": "DC06CFAA5C1C972FC7A2356AF50C5B6A2DD069848F9A85C09295DB6DC8CDA2EB"
+    },
+    {
+      "Path": "exact04-populate-attempt01\\locker.png",
+      "Bytes": 91769,
+      "Sha256": "92A66907D73E72F5BC48D6247E00478B5E3A5EC9E745A5848C4B4CB831964207"
+    },
+    {
+      "Path": "exact04-populate-attempt01\\population.json",
+      "Bytes": 262,
+      "Sha256": "2FF9B8A3DEE4E4A9BBC3E808174BB0BF27A8AA8392BE4111321C64DD7380CDAB"
+    },
+    {
+      "Path": "exact04-populate-attempt01\\scenario-results.json",
+      "Bytes": 553,
+      "Sha256": "34B3950FFD11C2044AF1AF7CA479E5E5DF364784F428CA39973E4A650FD7255D"
+    },
+    {
+      "Path": "exact04-populate-attempt01\\spring.png",
+      "Bytes": 59436,
+      "Sha256": "2754ED97DF145F5A77850227045C83BD234A4D8745849447D6EA570F24D622D2"
+    },
+    {
+      "Path": "exact04-purchase-attempt01\\application-cleanup.json",
+      "Bytes": 179,
+      "Sha256": "B8F86F494AAFE0285E9ACBAAA23BACA2519F2E64D1C7D78095C238F00FF22CFD"
+    },
+    {
+      "Path": "exact04-purchase-attempt01\\application-smoke.json",
+      "Bytes": 5118,
+      "Sha256": "6D66C32D0C073036E1E64509D1D216632F6C7E5535EBA5EA29C7A4055A16F8E0"
+    },
+    {
+      "Path": "exact04-purchase-attempt01\\idle-media-lifecycle.json",
+      "Bytes": 4286,
+      "Sha256": "81E6A7ECE611F982E7BA0D61FA7BD7CF0DD23D51887AC9C9FADF336D0BAE49B2"
+    },
+    {
+      "Path": "exact04-purchase-attempt01\\scenario-results.json",
+      "Bytes": 338,
+      "Sha256": "18433748AB26572B4B001092CD91361A101D66156292F89169F9A7EC05FEBAD1"
+    },
+    {
+      "Path": "exact04-after-failed-purchase-readonly02.json",
+      "Bytes": 28135,
+      "Sha256": "314601F97C9326ECABA45CA64988A517BCFA03A38F632185CDFBC7F7B1ACBE50"
+    },
+    {
+      "Path": "exact04-failed-purchase-durable-summary.json",
+      "Bytes": 3052,
+      "Sha256": "21740E0C3908A39A17113184CE7DD6D350AB7BBC9B9D8BAD2CF7DFEBC4371B25"
+    },
+    {
+      "Path": "exact04-native-observer-summary.json",
+      "Bytes": 343,
+      "Sha256": "0716A8A3621639DA23CAFB891FE322D5AD8C9C6C9AEFCE275ACCC0961948A38F"
+    },
+    {
+      "Path": "observer-tool\\first-business\\native-observation.json",
+      "Bytes": 10051,
+      "Sha256": "04ADFF7391E446A5D327039A69D925C374C37A12C1B6474C76AD4BB639CF5EBE"
+    },
+    {
+      "Path": "observer-tool\\first-business\\ready.json",
+      "Bytes": 546,
+      "Sha256": "C7DA3805594B4D32EA4CA622ED3572D0FC9F3F1830FB05253302DF6CD52031B0"
+    },
+    {
+      "Path": "observer-tool\\NativeArtifactObserver.cs",
+      "Bytes": 17798,
+      "Sha256": "A9DB74224B22170E0A3DBA6156A0A26A9F79EEBB152FD1DAA9D9AB24949AA64A"
+    },
+    {
+      "Path": "observer-tool\\Observe-NativeArtifact.ps1",
+      "Bytes": 4527,
+      "Sha256": "11099D41E16B4D633768E3FCDCBD43037003E7B8227FC3DE6462C7E02A3F1848"
+    }
+  ]
+}

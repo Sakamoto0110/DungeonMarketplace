@@ -1,0 +1,37 @@
+{
+  "Utc": "2026-11-28T06:44:40.6028050+00:00",
+  "Scope": "Root independent frozen15b source/archive/application/reused-tools check before judge transfer; no provider access",
+  "Passed": true,
+  "Manifests": [
+    {
+      "Name": "source-manifest.json",
+      "Count": 215,
+      "Passed": true,
+      "Failures": []
+    },
+    {
+      "Name": "output-manifest.json",
+      "Count": 76,
+      "Passed": true,
+      "Failures": []
+    },
+    {
+      "Name": "mcp-tools-manifest.json",
+      "Count": 66,
+      "Passed": true,
+      "Failures": []
+    }
+  ],
+  "Archive": {
+    "Count": 215,
+    "Expected": 215,
+    "Passed": true,
+    "Failures": []
+  },
+  "Runtime": [],
+  "AppActualFiles": 76,
+  "ToolsActualFiles": 66,
+  "ChangedAppFilesFrom15": [
+    "DungeonMarketplace.Desktop.dll"
+  ]
+}

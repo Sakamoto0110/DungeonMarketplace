@@ -1,0 +1,56 @@
+<Application x:Class="DungeonMarketplace.Desktop.App"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             ShutdownMode="OnExplicitShutdown">
+    <Application.Resources>
+        <ResourceDictionary>
+        <ResourceDictionary.MergedDictionaries>
+            <ResourceDictionary Source="Presentation/Styles/ComboBoxTheme.xaml"/>
+        </ResourceDictionary.MergedDictionaries>
+        <SolidColorBrush x:Key="BackgroundBrush" Color="#17120E" />
+        <SolidColorBrush x:Key="PanelBrush" Color="#211A13" />
+        <SolidColorBrush x:Key="AmberBrush" Color="#E6AE4C" />
+        <SolidColorBrush x:Key="TextBrush" Color="#F6E8CB" />
+        <Style TargetType="TextBlock">
+            <Setter Property="TextWrapping" Value="Wrap" />
+        </Style>
+        <Style TargetType="Button">
+            <Setter Property="FontSize" Value="18" />
+            <Setter Property="MinHeight" Value="56" />
+            <Setter Property="Padding" Value="24,12" />
+            <Setter Property="Foreground" Value="{StaticResource TextBrush}" />
+            <Setter Property="Background" Value="{StaticResource PanelBrush}" />
+            <Setter Property="BorderBrush" Value="#997138" />
+            <Setter Property="BorderThickness" Value="1" />
+            <Setter Property="HorizontalContentAlignment" Value="Center" />
+            <Setter Property="VerticalContentAlignment" Value="Center" />
+            <Setter Property="Cursor" Value="Hand" />
+            <Setter Property="Template">
+                <Setter.Value>
+                    <ControlTemplate TargetType="Button">
+                        <Grid>
+                            <Border x:Name="Surface" CornerRadius="8" Background="{TemplateBinding Background}" BorderBrush="{TemplateBinding BorderBrush}" BorderThickness="{TemplateBinding BorderThickness}" Padding="{TemplateBinding Padding}">
+                                <ContentPresenter HorizontalAlignment="{TemplateBinding HorizontalContentAlignment}" VerticalAlignment="{TemplateBinding VerticalContentAlignment}" RecognizesAccessKey="True"/>
+                            </Border>
+                            <Border x:Name="FocusRing" CornerRadius="9" Margin="-3" BorderBrush="#FFE1A5" BorderThickness="2" Opacity="0" IsHitTestVisible="False"/>
+                        </Grid>
+                        <ControlTemplate.Triggers>
+                            <Trigger Property="IsMouseOver" Value="True"><Setter TargetName="Surface" Property="Background" Value="#392B1B"/><Setter TargetName="Surface" Property="BorderBrush" Value="#F2C76D"/></Trigger>
+                            <Trigger Property="IsPressed" Value="True"><Setter TargetName="Surface" Property="Background" Value="#B2823D"/><Setter Property="Foreground" Value="#17120E"/></Trigger>
+                            <Trigger Property="IsKeyboardFocused" Value="True"><Setter TargetName="FocusRing" Property="Opacity" Value="1"/></Trigger>
+                            <Trigger Property="IsEnabled" Value="False"><Setter TargetName="Surface" Property="Background" Value="#282219"/><Setter TargetName="Surface" Property="BorderBrush" Value="#62533D"/><Setter Property="Foreground" Value="#C6B99F"/><Setter Property="Cursor" Value="Arrow"/></Trigger>
+                        </ControlTemplate.Triggers>
+                    </ControlTemplate>
+                </Setter.Value>
+            </Setter>
+            <EventSetter Event="MouseEnter" Handler="Button_MouseEnter" />
+        </Style>
+        <Style TargetType="TextBox">
+            <Setter Property="Background" Value="#17120E"/><Setter Property="Foreground" Value="#F6E8CB"/><Setter Property="BorderBrush" Value="#997138"/><Setter Property="CaretBrush" Value="#F2C76D"/><Setter Property="SelectionBrush" Value="#705124"/>
+        </Style>
+        <Style TargetType="PasswordBox">
+            <Setter Property="Background" Value="#17120E"/><Setter Property="Foreground" Value="#F6E8CB"/><Setter Property="BorderBrush" Value="#997138"/><Setter Property="CaretBrush" Value="#F2C76D"/>
+        </Style>
+        </ResourceDictionary>
+    </Application.Resources>
+</Application>

@@ -1,0 +1,14 @@
+{
+  "Utc": "2026-11-28T09:58:35.1161420Z",
+  "Passed": true,
+  "SourceChanged": [
+    "src/DungeonMarketplace.Desktop/Qualification/Mcp/QualificationBridge.cs",
+    "src/DungeonMarketplace.Desktop/Views/Staff/Inventory/StockNotePrompt.cs",
+    "tools/start-fresh-demo.ps1"
+  ],
+  "AppChanged": [
+    "DungeonMarketplace.Desktop.dll"
+  ],
+  "SourceAddedOrRemoved": [],
+  "ToolsManifestUnchanged": true
+}

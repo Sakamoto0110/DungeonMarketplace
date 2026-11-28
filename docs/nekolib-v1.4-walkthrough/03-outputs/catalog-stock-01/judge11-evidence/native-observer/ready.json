@@ -1,0 +1,11 @@
+{
+  "Utc": "2026-11-25T22:02:03.8949543+00:00",
+  "ObserverPid": 27280,
+  "Ready": true,
+  "ExactExecutablePaths": [
+    "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\work\\desktop-publish\\fresh-demo-delivery-20261125-11\\DungeonMarketplace.Desktop.exe"
+  ],
+  "PriorProcesses": [],
+  "StopRequestPath": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\qualification\\judge-fresh-demo\\catalog-followup\\final11-own\\native-observer\\stop.request",
+  "Scope": "Passive observer only; does not launch or control the product"
+}

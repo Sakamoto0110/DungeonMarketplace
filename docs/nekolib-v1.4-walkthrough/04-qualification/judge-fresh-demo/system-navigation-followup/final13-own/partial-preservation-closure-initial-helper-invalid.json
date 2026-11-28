@@ -1,0 +1,202 @@
+{
+  "Utc": "2026-11-28T02:40:06.4653472+00:00",
+  "Scope": "Partial13 native campaign interrupted by reported physical Escape, then superseded by human request14. Normal native Alt+F4 closure only on renewed turn; no old acceptance resumed. Selected-columnset preservation, not full database byte equality.",
+  "LocalSets": 14,
+  "RemoteSets": 10,
+  "Sets": [
+    {
+      "Side": "Local",
+      "Name": "AccountRow",
+      "BeforeRows": 4,
+      "AfterRows": 4,
+      "Equal": true
+    },
+    {
+      "Side": "Local",
+      "Name": "LedgerRow",
+      "BeforeRows": 1,
+      "AfterRows": 1,
+      "Equal": true
+    },
+    {
+      "Side": "Local",
+      "Name": "SlotRow",
+      "BeforeRows": 41,
+      "AfterRows": 41,
+      "Equal": true
+    },
+    {
+      "Side": "Local",
+      "Name": "HoldRow",
+      "BeforeRows": 0,
+      "AfterRows": 0,
+      "Equal": true
+    },
+    {
+      "Side": "Local",
+      "Name": "PurchaseRow",
+      "BeforeRows": 0,
+      "AfterRows": 0,
+      "Equal": true
+    },
+    {
+      "Side": "Local",
+      "Name": "UnitRow",
+      "BeforeRows": 0,
+      "AfterRows": 0,
+      "Equal": true
+    },
+    {
+      "Side": "Local",
+      "Name": "AttemptRow",
+      "BeforeRows": 0,
+      "AfterRows": 0,
+      "Equal": true
+    },
+    {
+      "Side": "Local",
+      "Name": "OutboxRow",
+      "BeforeRows": 8,
+      "AfterRows": 8,
+      "Equal": true
+    },
+    {
+      "Side": "Local",
+      "Name": "MovementRow",
+      "BeforeRows": 0,
+      "AfterRows": 0,
+      "Equal": true
+    },
+    {
+      "Side": "Local",
+      "Name": "ResolutionRow",
+      "BeforeRows": 0,
+      "AfterRows": 0,
+      "Equal": true
+    },
+    {
+      "Side": "Local",
+      "Name": "AuditRow",
+      "BeforeRows": 7,
+      "AfterRows": 7,
+      "Equal": true
+    },
+    {
+      "Side": "Local",
+      "Name": "OperationRow",
+      "BeforeRows": 7,
+      "AfterRows": 7,
+      "Equal": true
+    },
+    {
+      "Side": "Local",
+      "Name": "ProductRow",
+      "BeforeRows": 1,
+      "AfterRows": 1,
+      "Equal": true
+    },
+    {
+      "Side": "Local",
+      "Name": "ExemplarRow",
+      "BeforeRows": 0,
+      "AfterRows": 0,
+      "Equal": true
+    },
+    {
+      "Side": "Remote",
+      "Name": "DmpInbox",
+      "BeforeRows": 8,
+      "AfterRows": 8,
+      "Equal": true
+    },
+    {
+      "Side": "Remote",
+      "Name": "DmpLedgerRow",
+      "BeforeRows": 1,
+      "AfterRows": 1,
+      "Equal": true
+    },
+    {
+      "Side": "Remote",
+      "Name": "DmpMovementRow",
+      "BeforeRows": 0,
+      "AfterRows": 0,
+      "Equal": true
+    },
+    {
+      "Side": "Remote",
+      "Name": "DmpPurchaseRow",
+      "BeforeRows": 0,
+      "AfterRows": 0,
+      "Equal": true
+    },
+    {
+      "Side": "Remote",
+      "Name": "DmpUnitRow",
+      "BeforeRows": 0,
+      "AfterRows": 0,
+      "Equal": true
+    },
+    {
+      "Side": "Remote",
+      "Name": "DmpHoldRow",
+      "BeforeRows": 0,
+      "AfterRows": 0,
+      "Equal": true
+    },
+    {
+      "Side": "Remote",
+      "Name": "DmpSlotRow",
+      "BeforeRows": 0,
+      "AfterRows": 0,
+      "Equal": true
+    },
+    {
+      "Side": "Remote",
+      "Name": "DmpProductRow",
+      "BeforeRows": 1,
+      "AfterRows": 1,
+      "Equal": true
+    },
+    {
+      "Side": "Remote",
+      "Name": "DmpCatalogMaster",
+      "BeforeRows": 1,
+      "AfterRows": 1,
+      "Equal": true
+    },
+    {
+      "Side": "Remote",
+      "Name": "DmpExemplarRow",
+      "BeforeRows": 0,
+      "AfterRows": 0,
+      "Equal": true
+    }
+  ],
+  "SetDifferences": [],
+  "Keys": [
+    {
+      "Path": "fresh-demo.dpapi",
+      "Bytes": 790,
+      "Sha256": "4866F5B52A32E5BE911F1F8D154F467674C7C647E9D803FD5B5EB334280C715F",
+      "Match": true
+    },
+    {
+      "Path": "identity.dpapi",
+      "Bytes": 438,
+      "Sha256": "106604285E094CAB2EF620DFED2E0384B4425C154C8B81FA542E30A3D8130D12",
+      "Match": true
+    },
+    {
+      "Path": "synthetic-account.dpapi",
+      "Bytes": 278,
+      "Sha256": "74202E4F3129D812A497006BD6F6E6CF98A9185FBA0F84A1A51A01D2A6E2D819",
+      "Match": true
+    }
+  ],
+  "Exclusive": [],
+  "AccessSidecarAbsent": true,
+  "Runtime": [],
+  "LauncherSessionExitCode": 0,
+  "Passed": true
+}

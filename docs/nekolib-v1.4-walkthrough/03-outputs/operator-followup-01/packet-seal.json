@@ -1,0 +1,12 @@
+{
+  "Utc": "2026-11-25T20:15:37.7505182+00:00",
+  "EvidenceRoot": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\qualification\\desktop\\operator-followup-20261125-01",
+  "EvidenceFiles": 378,
+  "EvidenceManifestSha256": "411F961DE805449BB8CCB927E26B6BA1224ACCF9CA585C78901578FC9E72F2A2",
+  "SourceArchiveSha256": "14CF0FACA23D44D8B54C241B9A002188737D95C896BB0C0FD8761EE8930A47D8",
+  "ReportSha256": "772CA05D9ED0F9951C9202242A2CBD51879EA85464136E889A5806F15497F65C",
+  "CompletionSha256": "C77CAE33B4B1CBDF717EB47FBB5CBC024497262DE3BE9D0BFB9D488CF1FCAB8C",
+  "SourceManifestSha256": "AF522952F5CB802089BD219D8172E4FFF4E8B6B351B6FC8B0D5F8BE93383A1AB",
+  "OutputManifestSha256": "16A6A394FC29C589F455313FA521CAC67A3E0D41FCA5B0672D1D23B58D686D0A",
+  "Scope": "All implementer evidence frozen, excluding reviewed-source directory already bound by source-manifest+archive; seal and evidence manifest are nonrecursive external roots. Independent judge report is separate."
+}

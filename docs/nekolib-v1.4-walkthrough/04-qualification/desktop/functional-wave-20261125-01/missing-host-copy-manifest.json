@@ -1,0 +1,6 @@
+{
+  "Copy": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\work\\desktop-publish\\fresh-demo-missing-host-negative-01",
+  "Scope": "Intentional copied publication missing the complete Host directory; original retained; no mismatch variant exercised",
+  "ExcludedPayload": "NekoLib.Watchdog.Host",
+  "Source": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\work\\desktop-publish\\fresh-demo-functional-candidate-14"
+}

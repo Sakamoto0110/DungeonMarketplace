@@ -1,0 +1,77 @@
+[
+  {
+    "file": "REPORT.md",
+    "source": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\qualification\\desktop\\operator-followup-20261125-01\\final05\\REPORT.md",
+    "sha256": "772CA05D9ED0F9951C9202242A2CBD51879EA85464136E889A5806F15497F65C"
+  },
+  {
+    "file": "COMPLETION.md",
+    "source": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\qualification\\desktop\\operator-followup-20261125-01\\final05\\COMPLETION.md",
+    "sha256": "C77CAE33B4B1CBDF717EB47FBB5CBC024497262DE3BE9D0BFB9D488CF1FCAB8C"
+  },
+  {
+    "file": "targeted-disposition.json",
+    "source": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\qualification\\desktop\\operator-followup-20261125-01\\final05\\targeted-disposition.json",
+    "sha256": "3C5D2927E6D023D2E144389C21D037539A6FD2CE4116FD96AC9329D11606BA49"
+  },
+  {
+    "file": "freeze.json",
+    "source": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\qualification\\desktop\\operator-followup-20261125-01\\final05\\freeze.json",
+    "sha256": "23A30276C49FBF6352D582152B02EBE48EA12E199ECDA45172ED5994CA376173"
+  },
+  {
+    "file": "runtime-handoff.json",
+    "source": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\qualification\\desktop\\operator-followup-20261125-01\\final05\\runtime-handoff.json",
+    "sha256": "43ED523864B13ADC1F9B1F91CDBC40D2BB8C5A7CE69BC12550B0E4C50A07BAA0"
+  },
+  {
+    "file": "source-manifest.json",
+    "source": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\qualification\\desktop\\operator-followup-20261125-01\\final05\\source-manifest.json",
+    "sha256": "AF522952F5CB802089BD219D8172E4FFF4E8B6B351B6FC8B0D5F8BE93383A1AB"
+  },
+  {
+    "file": "output-manifest.json",
+    "source": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\qualification\\desktop\\operator-followup-20261125-01\\final05\\output-manifest.json",
+    "sha256": "16A6A394FC29C589F455313FA521CAC67A3E0D41FCA5B0672D1D23B58D686D0A"
+  },
+  {
+    "file": "evidence-manifest.json",
+    "source": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\qualification\\desktop\\operator-followup-20261125-01\\final05\\evidence-manifest.json",
+    "sha256": "411F961DE805449BB8CCB927E26B6BA1224ACCF9CA585C78901578FC9E72F2A2"
+  },
+  {
+    "file": "packet-seal.json",
+    "source": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\qualification\\desktop\\operator-followup-20261125-01\\final05\\packet-seal.json",
+    "sha256": "0A14498EDF4C95A6FA819238CC0AB46C373DC2675273E8CD06D3AFE3AA235C9E"
+  },
+  {
+    "file": "packet-seal-addendum.json",
+    "source": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\qualification\\desktop\\operator-followup-20261125-01\\final05\\packet-seal-addendum.json",
+    "sha256": "580697F73B5112AAAF9E1C7F8355CB369E56BE3DE2AC999A187CAEA45D923387"
+  },
+  {
+    "file": "backend-focused-binding.json",
+    "source": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\qualification\\desktop\\operator-followup-20261125-01\\final05\\backend-focused-binding.json",
+    "sha256": "D78599532E4FC5115FEFCB87840FA83AD2426CA2892AE001B4A44BFDE39F733E"
+  },
+  {
+    "file": "validation-stock-handler-binding.json",
+    "source": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\qualification\\desktop\\operator-followup-20261125-01\\final05\\validation-stock-handler-binding.json",
+    "sha256": "B2C5689D68E5215616E900E7913B74F8900901DEA66868225D0AC009CE34DBE5"
+  },
+  {
+    "file": "actual-artifact-binding-classified.json",
+    "source": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\qualification\\desktop\\operator-followup-20261125-01\\final05\\actual-artifact-binding-classified.json",
+    "sha256": "F69132474E3DB52458B053FF254BECA150C2350CA428CFE6D8A73B42CFAC9EF4"
+  },
+  {
+    "file": "delta-from-delivery02.json",
+    "source": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\qualification\\desktop\\operator-followup-20261125-01\\final05\\delta-from-delivery02.json",
+    "sha256": "C6B7B234054FEECFAF6C558501791C759CED03D77B5BD608449058605F7E616F"
+  },
+  {
+    "file": "selectonly-reconciliation.json",
+    "source": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\qualification\\desktop\\operator-followup-20261125-01\\final05\\selectonly-reconciliation.json",
+    "sha256": "55206FCEA6B2EBEAE7C0C5E14E180DE451008D4A7EE309D89E12107B3172F2B8"
+  }
+]

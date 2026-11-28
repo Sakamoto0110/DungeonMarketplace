@@ -1,0 +1,202 @@
+{
+  "Utc": "2026-11-26T00:10:15.0220119+00:00",
+  "Passed": true,
+  "Mode": "regressions",
+  "Pid": 43720,
+  "Bindings": [
+    {
+      "FullName": "DungeonMarketplace.Core, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null",
+      "LoadedPath": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\tools\\DungeonMarketplace.AdoptionProbe\\bin\\Release\\net9.0-windows\\win-x64\\DungeonMarketplace.Core.dll",
+      "LoadedSha256": "56AA46D42AEBDA3AC5744A01FF2EB7E6740521948CB979AEC5C48AE9AF96FD31",
+      "DeliveredPath": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\work\\desktop-publish\\fresh-demo-adoption-candidate12-01\\DungeonMarketplace.Core.dll",
+      "DeliveredSha256": "56AA46D42AEBDA3AC5744A01FF2EB7E6740521948CB979AEC5C48AE9AF96FD31"
+    },
+    {
+      "FullName": "DungeonMarketplace.Persistence, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null",
+      "LoadedPath": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\tools\\DungeonMarketplace.AdoptionProbe\\bin\\Release\\net9.0-windows\\win-x64\\DungeonMarketplace.Persistence.dll",
+      "LoadedSha256": "3154231C2B7ABB66A80D12BD0A320BCBDD353B9C00740C8E7F6318B98502BD17",
+      "DeliveredPath": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\work\\desktop-publish\\fresh-demo-adoption-candidate12-01\\DungeonMarketplace.Persistence.dll",
+      "DeliveredSha256": "3154231C2B7ABB66A80D12BD0A320BCBDD353B9C00740C8E7F6318B98502BD17"
+    },
+    {
+      "FullName": "DungeonMarketplace.Integrations, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null",
+      "LoadedPath": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\tools\\DungeonMarketplace.AdoptionProbe\\bin\\Release\\net9.0-windows\\win-x64\\DungeonMarketplace.Integrations.dll",
+      "LoadedSha256": "6FCE02057C404454409E894E36100B06EE3EB0DDFE1A684B9BD2CD4EA61B9DB4",
+      "DeliveredPath": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\work\\desktop-publish\\fresh-demo-adoption-candidate12-01\\DungeonMarketplace.Integrations.dll",
+      "DeliveredSha256": "6FCE02057C404454409E894E36100B06EE3EB0DDFE1A684B9BD2CD4EA61B9DB4"
+    },
+    {
+      "FullName": "DungeonMarketplace.Desktop, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null",
+      "LoadedPath": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\tools\\DungeonMarketplace.AdoptionProbe\\bin\\Release\\net9.0-windows\\win-x64\\DungeonMarketplace.Desktop.dll",
+      "LoadedSha256": "AF8C993F59D2F98E0DC8DEF13390052C3FBB8E9635AA01C6BE1051205CB27BB4",
+      "DeliveredPath": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\work\\desktop-publish\\fresh-demo-adoption-candidate12-01\\DungeonMarketplace.Desktop.dll",
+      "DeliveredSha256": "AF8C993F59D2F98E0DC8DEF13390052C3FBB8E9635AA01C6BE1051205CB27BB4"
+    }
+  ],
+  "Result": {
+    "EffectiveHttp": {
+      "Passed": true,
+      "EffectiveTransportBoundaryRequests": [
+        {
+          "Method": "GET",
+          "Uri": "https://www.dnd5eapi.co/api/2014/equipment?lang=pt-BR",
+          "Accept": "application/json",
+          "AcceptLanguage": "pt-BR"
+        },
+        {
+          "Method": "GET",
+          "Uri": "https://www.dnd5eapi.co/api/2014/equipment/abacus?lang=pt-BR",
+          "Accept": "application/json",
+          "AcceptLanguage": "pt-BR"
+        },
+        {
+          "Method": "GET",
+          "Uri": "https://www.dnd5eapi.co/api/2014/equipment?lang=en",
+          "Accept": "application/json",
+          "AcceptLanguage": "pt-BR"
+        },
+        {
+          "Method": "GET",
+          "Uri": "https://www.dnd5eapi.co/api/2014/equipment/abacus?lang=en",
+          "Accept": "application/json",
+          "AcceptLanguage": "pt-BR"
+        }
+      ],
+      "Outcomes": [
+        {
+          "Locale": "pt-BR",
+          "Discovery": "Succeeded",
+          "Detail": "Succeeded",
+          "Source": {
+            "Provider": "dnd5eapi",
+            "Ruleset": "2014",
+            "Collection": "equipment",
+            "Index": "abacus"
+          },
+          "RequestedLanguage": "pt-BR"
+        },
+        {
+          "Locale": "en",
+          "Discovery": "Succeeded",
+          "Detail": "Succeeded",
+          "Source": {
+            "Provider": "dnd5eapi",
+            "Ruleset": "2014",
+            "Collection": "equipment",
+            "Index": "abacus"
+          },
+          "RequestedLanguage": "en"
+        }
+      ]
+    },
+    "UnitTelemetry": {
+      "Passed": true,
+      "QueueDrain": "Waited for all three matching completed unit snapshots before assertion",
+      "Rows": [
+        {
+          "Purchase": "ff591740-3c57-49f3-aa62-617758f907e0",
+          "Unit": "aa5b9e31-7964-4d90-9bb1-b4f22c5e344b",
+          "Attempt": "63cc202c-b8c5-4c5f-a32c-ee23eccbac45",
+          "Expected": "Succeeded",
+          "Actual": "Succeeded",
+          "Snapshot": {
+            "StartedUtc": "2026-11-26T00:10:14.9955037Z",
+            "Module": "Marketplace",
+            "Name": "unit",
+            "OperationId": "63cc202c-b8c5-4c5f-a32c-ee23eccbac45",
+            "ParentOperationId": "a964cb1a-1017-4006-9d5b-4a8cb5a7eaf5",
+            "Outcome": 1,
+            "Duration": "00:00:00.0020205",
+            "Checkpoints": [
+              {
+                "Name": "MarkDispatch",
+                "Elapsed": "00:00:00.0001134",
+                "Dimensions": {}
+              },
+              {
+                "Name": "Disposition",
+                "Elapsed": "00:00:00.0016796",
+                "Dimensions": {}
+              }
+            ],
+            "Dimensions": {
+              "purchaseId": "ff591740-3c57-49f3-aa62-617758f907e0",
+              "unitId": "aa5b9e31-7964-4d90-9bb1-b4f22c5e344b",
+              "attemptId": "63cc202c-b8c5-4c5f-a32c-ee23eccbac45"
+            },
+            "Measurements": {}
+          }
+        },
+        {
+          "Purchase": "046a3584-eee2-4c91-a84a-c22cc73127cb",
+          "Unit": "3ec20d0d-a1b8-4d14-a9e5-54d0ccec1bdf",
+          "Attempt": "70b9ee99-d3b2-4ab2-b0fd-eaad90a17f9e",
+          "Expected": "Failed",
+          "Actual": "Failed",
+          "Snapshot": {
+            "StartedUtc": "2026-11-26T00:10:14.998795Z",
+            "Module": "Marketplace",
+            "Name": "unit",
+            "OperationId": "70b9ee99-d3b2-4ab2-b0fd-eaad90a17f9e",
+            "ParentOperationId": "a714de22-9dec-49ea-9238-923994a46973",
+            "Outcome": 2,
+            "Duration": "00:00:00.0003716",
+            "Checkpoints": [
+              {
+                "Name": "MarkDispatch",
+                "Elapsed": "00:00:00.0000007",
+                "Dimensions": {}
+              },
+              {
+                "Name": "Disposition",
+                "Elapsed": "00:00:00.0003665",
+                "Dimensions": {}
+              }
+            ],
+            "Dimensions": {
+              "purchaseId": "046a3584-eee2-4c91-a84a-c22cc73127cb",
+              "unitId": "3ec20d0d-a1b8-4d14-a9e5-54d0ccec1bdf",
+              "attemptId": "70b9ee99-d3b2-4ab2-b0fd-eaad90a17f9e"
+            },
+            "Measurements": {}
+          }
+        },
+        {
+          "Purchase": "cad76f2b-323b-410e-ab9a-6b2515ea451c",
+          "Unit": "bbb46c07-f4a5-4803-8254-c8b6d39d2ef3",
+          "Attempt": "3e5749b4-1bf3-4263-bbae-97caa1a7e67e",
+          "Expected": "Unknown",
+          "Actual": "Unknown",
+          "Snapshot": {
+            "StartedUtc": "2026-11-26T00:10:14.9995633Z",
+            "Module": "Marketplace",
+            "Name": "unit",
+            "OperationId": "3e5749b4-1bf3-4263-bbae-97caa1a7e67e",
+            "ParentOperationId": "42538488-7ed1-4520-aeda-75440724e691",
+            "Outcome": 0,
+            "Duration": "00:00:00.0004132",
+            "Checkpoints": [
+              {
+                "Name": "MarkDispatch",
+                "Elapsed": "00:00:00.0000006",
+                "Dimensions": {}
+              },
+              {
+                "Name": "Disposition",
+                "Elapsed": "00:00:00.0004120",
+                "Dimensions": {}
+              }
+            ],
+            "Dimensions": {
+              "purchaseId": "cad76f2b-323b-410e-ab9a-6b2515ea451c",
+              "unitId": "bbb46c07-f4a5-4803-8254-c8b6d39d2ef3",
+              "attemptId": "3e5749b4-1bf3-4263-bbae-97caa1a7e67e"
+            },
+            "Measurements": {}
+          }
+        }
+      ]
+    },
+    "Scope": "Actual new Release consumer DLLs; deterministic HTTP transport and synthetic commit observations; no database, hardware, authentication or business mutation."
+  }
+}

@@ -1,0 +1,44 @@
+[
+  {
+    "Table": "LedgerRow",
+    "Before": 8,
+    "After": 8,
+    "Equal": true
+  },
+  {
+    "Table": "HoldRow",
+    "Before": 9,
+    "After": 9,
+    "Equal": true
+  },
+  {
+    "Table": "PurchaseRow",
+    "Before": 7,
+    "After": 7,
+    "Equal": true
+  },
+  {
+    "Table": "UnitRow",
+    "Before": 9,
+    "After": 9,
+    "Equal": true
+  },
+  {
+    "Table": "AttemptRow",
+    "Before": 8,
+    "After": 8,
+    "Equal": true
+  },
+  {
+    "Table": "MovementRow",
+    "Before": 6,
+    "After": 6,
+    "Equal": true
+  },
+  {
+    "Table": "ResolutionRow",
+    "Before": 5,
+    "After": 5,
+    "Equal": true
+  }
+]

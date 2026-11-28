@@ -1,0 +1,197 @@
+{
+  "TestId": "T01-WPF-SIDECAR",
+  "Utc": "2026-11-25T22:16:18.3432501+00:00",
+  "Classification": "Implemented and validated with real dependencies",
+  "ConsumerPid": 12280,
+  "Target": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\work\\desktop-publish\\fresh-demo-delivery-20261125-11\\DungeonMarketplace.Desktop.exe",
+  "Runtime": ".NET 9.0.22",
+  "ProcessArchitecture": "X64",
+  "ActiveHandshake": true,
+  "HostingMode": "Sidecar",
+  "PingOk": true,
+  "PingData": "pong",
+  "StatusOk": true,
+  "Status": {
+    "state": "running",
+    "uptimeMs": 434,
+    "childUptimeMs": 421,
+    "restartCount": 0,
+    "restartReason": "startup",
+    "eventsDropped": 0,
+    "eventQueueDropped": 0,
+    "historyEvictions": 0,
+    "eventPublishFailures": 0,
+    "childPid": 12280,
+    "attachedInitialProcessId": 12280,
+    "lastExitCode": null,
+    "uiResponsiveness": {
+      "enabled": true,
+      "state": "warming_up",
+      "pid": 12280,
+      "windowHandle": null,
+      "consecutiveFailureMs": 0,
+      "timeoutMs": 15000,
+      "startupGraceMs": 30000,
+      "lastErrorCode": 0
+    },
+    "metrics": {
+      "server": {
+        "ConnectedClients": 1,
+        "Requests": 4,
+        "Success": 3,
+        "Failures": 0,
+        "LastLatencyMs": 0,
+        "MaxLatencyMs": 8,
+        "AverageLatencyMs": 2.67,
+        "EmaLatencyMs": 5.12
+      },
+      "events": {
+        "Published": 2,
+        "Delivered": 0,
+        "Failed": 0
+      },
+      "errors": {
+        "Total": 0
+      }
+    }
+  },
+  "ChildPidMatches": true,
+  "Hosts": [
+    {
+      "Pid": 40544,
+      "Path": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\work\\desktop-publish\\fresh-demo-delivery-20261125-11\\NekoLib.Watchdog.Host\\NekoLib.Watchdog.Host.exe",
+      "StartedUtc": "2026-11-25T22:16:17.4509862Z",
+      "ProcessMachine": "0x0000",
+      "NativeMachine": "0x8664",
+      "NativeX64": true,
+      "RuntimeModule": "C:\\Program Files\\dotnet\\shared\\Microsoft.NETCore.App\\9.0.22\\coreclr.dll",
+      "RuntimeMajor9": true
+    }
+  ],
+  "PayloadPath": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\work\\desktop-publish\\fresh-demo-delivery-20261125-11\\NekoLib.Watchdog.Host\\NekoLib.Watchdog.Host.exe",
+  "PayloadExists": true,
+  "NativePlacementPassed": true,
+  "NativeWindowEvents": [
+    {
+      "Stage": "SourceInitializedBeforeShow",
+      "Utc": "2026-11-25T22:16:17.786009+00:00",
+      "Pid": 12280,
+      "Hwnd": 40506992,
+      "Left": 2700,
+      "Top": -200,
+      "Right": 3800,
+      "Bottom": 700,
+      "ClientWidth": 1084,
+      "ClientHeight": 861,
+      "Dpi": 96,
+      "Visible": false,
+      "IsZoomed": false,
+      "Monitor": {
+        "Left": 2560,
+        "Top": -348,
+        "Right": 3640,
+        "Bottom": 1572
+      },
+      "WorkArea": {
+        "Left": 2560,
+        "Top": -348,
+        "Right": 3640,
+        "Bottom": 1524
+      },
+      "RestoreLeft": 2700,
+      "RestoreTop": -200
+    },
+    {
+      "Stage": "ContentRendered",
+      "Utc": "2026-11-25T22:16:17.9850799+00:00",
+      "Pid": 12280,
+      "Hwnd": 40506992,
+      "Left": 2552,
+      "Top": -356,
+      "Right": 3648,
+      "Bottom": 1532,
+      "ClientWidth": 1080,
+      "ClientHeight": 1849,
+      "Dpi": 96,
+      "Visible": true,
+      "IsZoomed": true,
+      "Monitor": {
+        "Left": 2560,
+        "Top": -348,
+        "Right": 3640,
+        "Bottom": 1572
+      },
+      "WorkArea": {
+        "Left": 2560,
+        "Top": -348,
+        "Right": 3640,
+        "Bottom": 1524
+      },
+      "RestoreLeft": 2700,
+      "RestoreTop": -200
+    },
+    {
+      "Stage": "SmokeRead",
+      "Utc": "2026-11-25T22:16:18.3433335+00:00",
+      "Pid": 12280,
+      "Hwnd": 40506992,
+      "Left": 2552,
+      "Top": -356,
+      "Right": 3648,
+      "Bottom": 1532,
+      "ClientWidth": 1080,
+      "ClientHeight": 1849,
+      "Dpi": 96,
+      "Visible": true,
+      "IsZoomed": true,
+      "Monitor": {
+        "Left": 2560,
+        "Top": -348,
+        "Right": 3640,
+        "Bottom": 1572
+      },
+      "WorkArea": {
+        "Left": 2560,
+        "Top": -348,
+        "Right": 3640,
+        "Bottom": 1524
+      },
+      "RestoreLeft": 2700,
+      "RestoreTop": -200
+    }
+  ],
+  "NativeWindowRect": {
+    "Stage": "SmokeRead",
+    "Utc": "2026-11-25T22:16:18.3433335+00:00",
+    "Pid": 12280,
+    "Hwnd": 40506992,
+    "Left": 2552,
+    "Top": -356,
+    "Right": 3648,
+    "Bottom": 1532,
+    "ClientWidth": 1080,
+    "ClientHeight": 1849,
+    "Dpi": 96,
+    "Visible": true,
+    "IsZoomed": true,
+    "Monitor": {
+      "Left": 2560,
+      "Top": -348,
+      "Right": 3640,
+      "Bottom": 1572
+    },
+    "WorkArea": {
+      "Left": 2560,
+      "Top": -348,
+      "Right": 3640,
+      "Bottom": 1524
+    },
+    "RestoreLeft": 2700,
+    "RestoreTop": -200
+  },
+  "UnavailableBounded": true,
+  "UnavailableElapsedMs": 324,
+  "UnavailableError": "OperationCanceledException",
+  "WarningCount": 0,
+  "Passed": true
+}

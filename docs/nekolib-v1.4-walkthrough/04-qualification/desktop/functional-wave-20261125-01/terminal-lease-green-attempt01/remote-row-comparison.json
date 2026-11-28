@@ -1,0 +1,44 @@
+[
+  {
+    "Table": "DmpInbox",
+    "Before": 164,
+    "After": 164,
+    "Equal": true
+  },
+  {
+    "Table": "DmpLedgerRow",
+    "Before": 8,
+    "After": 8,
+    "Equal": true
+  },
+  {
+    "Table": "DmpMovementRow",
+    "Before": 6,
+    "After": 6,
+    "Equal": true
+  },
+  {
+    "Table": "DmpPurchaseRow",
+    "Before": 7,
+    "After": 7,
+    "Equal": true
+  },
+  {
+    "Table": "DmpUnitRow",
+    "Before": 9,
+    "After": 9,
+    "Equal": true
+  },
+  {
+    "Table": "DmpHoldRow",
+    "Before": 9,
+    "After": 9,
+    "Equal": true
+  },
+  {
+    "Table": "DmpSlotRow",
+    "Before": 5,
+    "After": 5,
+    "Equal": true
+  }
+]

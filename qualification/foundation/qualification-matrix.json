@@ -1,0 +1,23 @@
+{
+  "contractVersion": "dmp-contracts/1.1.0",
+  "wave": "T00-delta-and-T01-foundation-20261124",
+  "owner": "/root/consumer_owner",
+  "canonicalRun": "t01-final-20261124-02",
+  "checks": [
+    { "id": "T00-API-DELTA", "classification": "Built only", "passed": true, "scope": "Compiled read surfaces/history fields and versioned ownership/transaction contract; business services not implemented", "evidence": ["contracts/v1.1.0/public-api.md", "contracts/v1.1.0/delta.md", "contracts/v1.1.0/persistence-seam.md", "qualification/foundation/closure-checks.json"] },
+    { "id": "T01-RESTORE-BUILD-PUBLISH", "classification": "Implemented and validated with real dependencies", "passed": true, "scope": "SDK 9.0.319; exact NuGet graph; WPF net9.0-windows x64/win-x64; clean final build and publish", "evidence": ["qualification/foundation/t01-final-20261124-02/restore.log", "qualification/foundation/t01-final-20261124-02/build.log", "qualification/foundation/t01-final-20261124-02/publish.log", "qualification/foundation/resolved-package-graph.json"] },
+    { "id": "T01-ACE-PRIMITIVES", "classification": "Implemented and validated with real dependencies", "passed": true, "scope": "Real ACE 16 x64 create/open/commit/rollback/reopen/PK/asymmetric positional repeated parameters through NekoLib.Data; disposable primitive schema only", "evidence": ["qualification/foundation/t01-final-20261124-02/providers-final-probe/providers.json"] },
+    { "id": "T01-SQL-PRIMITIVES", "classification": "Implemented and validated with real dependencies", "passed": true, "scope": "Real dedicated database and scoped DML login; transaction/rollback/reopen/PK/parameters; no shared server outage", "evidence": ["qualification/foundation/t01-final-20261124-02/providers-final-probe/providers.json"] },
+    { "id": "T01-WPF-SIDECAR-PIPES", "classification": "Implemented and validated with real dependencies", "passed": true, "scope": "Exact published product: active automatic Sidecar, distinct PIDs, actual Host x64/.NET9 runtime, genuine read-only ping/status and bounded unavailable endpoint", "evidence": ["qualification/foundation/t01-final-20261124-02/wpf-final-probe/application-smoke.json", "qualification/foundation/t01-final-20261124-02/final-run-inputs.json"] },
+    { "id": "T01-FIRST-SHOW-AND-CLEANUP", "classification": "Implemented and validated with real dependencies", "passed": true, "scope": "External first-show event at physical 2700,-200/96DPI; one visible primary window; cleanup before detach and zero owned app/Host after exit", "evidence": ["qualification/foundation/t01-final-20261124-02/wpf-final-probe/external-window-and-cleanup.json", "qualification/foundation/t01-final-20261124-02/wpf-final-probe/application-cleanup.json"] },
+    { "id": "T01-EVIDENCE-HYGIENE", "classification": "Implemented and validated with real dependencies", "passed": true, "scope": "Fresh evidence/PID correlation, reused-directory rejection without overwrite, exact two authorized secret values absent from bounded text scan", "evidence": ["qualification/foundation/reused-directory-rejection.json", "qualification/foundation/secret-scan.json"] }
+  ],
+  "fullApplicationAcceptance": "Open: F01-F15, B01-B07, X01-X17 and ten sync cases. T01 primitive coverage does not close complete module/business/recovery rows.",
+  "remainingPersistenceGate": "Commit record fields and physical business DDL require the same Core/Data owner's T03/T06 packet before cross-owner business adapters.",
+  "independentJudgeCompleted": false,
+  "preventiveIsolation": "NOT ESTABLISHED",
+  "completeIndependentReadAudit": "UNKNOWN",
+  "hardwareActuationEnabled": false,
+  "upstream168ScenariosRun": false,
+  "externalIdleVideo": "Pending"
+}

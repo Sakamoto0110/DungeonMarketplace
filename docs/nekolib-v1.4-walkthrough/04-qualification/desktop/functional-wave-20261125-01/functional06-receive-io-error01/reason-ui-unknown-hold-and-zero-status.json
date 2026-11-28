@@ -1,0 +1,100 @@
+{
+  "Id": "reason-ui-unknown-hold-and-zero-status",
+  "Passed": true,
+  "Utc": "2026-11-25T16:21:15.952887+00:00",
+  "Evidence": {
+    "Before": {
+      "UserId": "f361cb83-56d9-4309-8576-963a0c1d9287",
+      "PostedCredits": 425,
+      "HeldCredits": 0,
+      "AvailableCredits": 425
+    },
+    "UnknownWallet": {
+      "UserId": "f361cb83-56d9-4309-8576-963a0c1d9287",
+      "PostedCredits": 425,
+      "HeldCredits": 99,
+      "AvailableCredits": 326
+    },
+    "Purchase": {
+      "PurchaseId": "f2c49895-c6cf-4a3e-a730-d225ae70888b",
+      "UserId": "f361cb83-56d9-4309-8576-963a0c1d9287",
+      "SlotId": "01701f81-2ebc-470f-916f-10feb5cf2606",
+      "RequestedQuantity": 1,
+      "State": 6,
+      "Units": [
+        {
+          "UnitId": "fc18180c-d6f9-4401-89f2-809f22f26cff",
+          "UnitIndex": 1,
+          "AttemptId": "34639082-f42f-46e8-8aa5-a54759a7b603",
+          "State": 5,
+          "UnitPriceCredits": 99,
+          "HardwareReasonCode": "TransportIoFailure"
+        }
+      ],
+      "CreatedUtc": "2026-11-25T16:21:15.5779731+00:00",
+      "UpdatedUtc": "2026-11-25T16:21:15.7434306+00:00",
+      "AuthorizedTotalCredits": 99,
+      "PostedTotalCredits": 0,
+      "HeldTotalCredits": 99
+    },
+    "UiSeverity": "ConfirmedError",
+    "Status": "Falha confirmada na opera\u00E7\u00E3o ou conex\u00E3o. Resultado f\u00EDsico incerto. Reserva mantida para confer\u00EAncia.",
+    "HardwareStatus": "Erro de comunica\u00E7\u00E3o \u2022 compras bloqueadas \u2022 consulte a opera\u00E7\u00E3o",
+    "WithdrawalTx": 1,
+    "StatusTx": 0,
+    "TotalLedTx": 1,
+    "Counters": [
+      {
+        "BoardId": "PCB-A",
+        "ActuationCommands": 1,
+        "ReadOnlyProbes": 1,
+        "ActuationTxBytes": 30,
+        "ProbeTxBytes": 7,
+        "ResynchronizationTxBytes": 0,
+        "RxBytes": 61,
+        "Quarantined": true,
+        "StatusCommands": 0,
+        "StatusTxBytes": 0,
+        "TotalLedCommands": 1
+      },
+      {
+        "BoardId": "PCB-B",
+        "ActuationCommands": 0,
+        "ReadOnlyProbes": 1,
+        "ActuationTxBytes": 0,
+        "ProbeTxBytes": 7,
+        "ResynchronizationTxBytes": 0,
+        "RxBytes": 15,
+        "Quarantined": false,
+        "StatusCommands": 0,
+        "StatusTxBytes": 0,
+        "TotalLedCommands": 0
+      }
+    ],
+    "Traffic": [
+      {
+        "Utc": "2026-11-25T16:21:15.6857221+00:00",
+        "MonotonicTimestamp": 777115869361,
+        "BoardId": "PCB-A",
+        "Port": "COM6",
+        "Direction": "TX",
+        "Purpose": "Actuation",
+        "AttemptId": "34639082-f42f-46e8-8aa5-a54759a7b603",
+        "Hex": "4C494748545B305D2030783030464630304646207472756520353030303B",
+        "SignalId": null
+      },
+      {
+        "Utc": "2026-11-25T16:21:15.7163512+00:00",
+        "MonotonicTimestamp": 777116175655,
+        "BoardId": "PCB-A",
+        "Port": "COM6",
+        "Direction": "RX",
+        "Purpose": "Actuation",
+        "AttemptId": "34639082-f42f-46e8-8aa5-a54759a7b603",
+        "Hex": "4F4B3B0D0A",
+        "SignalId": null
+      }
+    ],
+    "Scope": "Actual release emulator/COM and normal Spring action; explicitly injected receive-boundary loss/IO after raw ACK bytes, before normal decoder accepts them. This is not a claim the emulator suppressed its reply. Physical result stays Unknown; dirty link receives no recolor; last received green expires normally."
+  }
+}

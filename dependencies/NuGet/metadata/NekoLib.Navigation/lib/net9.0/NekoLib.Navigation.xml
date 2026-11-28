@@ -1,0 +1,2260 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>NekoLib.Navigation</name>
+    </assembly>
+    <members>
+        <member name="T:NekoLib.Navigation.Bootstrap.AssemblyTypeScanner">
+            <summary>
+            The one tolerant assembly scan the bootstrap uses. <c>Assembly.GetTypes()</c>
+            throws <see cref="T:System.Reflection.ReflectionTypeLoadException"/> when any single type fails to
+            load — a missing optional dependency is enough — which would abort the whole
+            scan. Recover the types that DID load instead (NEW-5).
+            </summary>
+            <remarks>
+            NAV-008(b): both the page scan and the custom-loading-mask probe go through
+            here. The probe used to call <c>GetTypes()</c> directly, so a partially
+            loadable assembly aborted <c>Start()</c> at the first line, before the
+            tolerance the rest of bootstrap advertises could ever apply.
+            </remarks>
+        </member>
+        <member name="T:NekoLib.Navigation.Bootstrap.NavigationBootstrapLifetime">
+            <summary>
+            Owns native bootstrap resources that are not part of the page runtime:
+            the idle timer, the interaction observer and their event subscriptions.
+            Ownership transfers to <see cref="T:NekoLib.Navigation.NavigationService"/> on a successful mount.
+            </summary>
+        </member>
+        <member name="M:NekoLib.Navigation.Bootstrap.NavigationBootstrapLifetime.StopIdle">
+            <summary>
+            Stops idle activity without disposing the shared interaction observer.
+            Shutdown calls this before runtime teardown so a timer tick cannot enqueue
+            a fresh navigation while pages are being detached.
+            </summary>
+        </member>
+        <member name="M:NekoLib.Navigation.Bootstrap.NavigationBootstrapLifetime.IsIdleStateSettled(NekoLib.Navigation.Runtime.Core.NavigationContext)">
+            <summary>
+            True when a tick has nothing to do: the runtime already shows the idle
+            page and the session is already signed out.
+            <para>
+            Only meaningful when this lifetime owns the real idle navigation. A
+            caller-supplied navigation is opaque — its effect cannot be verified —
+            so it is never skipped.
+            </para>
+            </summary>
+        </member>
+        <member name="T:NekoLib.Navigation.Bootstrap.PageBuilderConfigurator">
+            <summary>
+            Fluent entry point for applying manual metadata overrides to registered
+            page types during bootstrap composition.
+            </summary>
+        </member>
+        <member name="M:NekoLib.Navigation.Bootstrap.PageBuilderConfigurator.Page``1">
+            <summary>Selects a page type for fluent metadata configuration.</summary>
+            <typeparam name="T">Concrete page type to configure.</typeparam>
+            <returns>A rule builder that records overrides for <typeparamref name="T"/>.</returns>
+        </member>
+        <member name="T:NekoLib.Navigation.Bootstrap.PageRuleBuilder`1">
+            <summary>
+            Applies manual metadata overrides for one page type. Later calls for the
+            same type are composed in call order and override attribute-derived values.
+            </summary>
+            <typeparam name="T">Concrete page type being configured.</typeparam>
+        </member>
+        <member name="M:NekoLib.Navigation.Bootstrap.PageRuleBuilder`1.AsIdle">
+            <summary>Marks the page as the context's idle page.</summary>
+            <returns>This builder for further configuration.</returns>
+        </member>
+        <member name="M:NekoLib.Navigation.Bootstrap.PageRuleBuilder`1.Named(System.String)">
+            <summary>Sets the registry name used for name-based lookup and diagnostics.</summary>
+            <param name="name">Non-empty page name validated when the descriptor is built.</param>
+            <returns>This builder for further configuration.</returns>
+        </member>
+        <member name="M:NekoLib.Navigation.Bootstrap.PageRuleBuilder`1.Cache(NekoLib.Navigation.Metadata.PageReusePolicy)">
+            <summary>Sets the instance reuse policy for the page.</summary>
+            <param name="policy">Supported reuse policy validated when the descriptor is built.</param>
+            <returns>This builder for further configuration.</returns>
+        </member>
+        <member name="M:NekoLib.Navigation.Bootstrap.PageRuleBuilder`1.StrongSingleton">
+            <summary>Uses one strongly held instance for the context lifetime.</summary>
+            <returns>This builder for further configuration.</returns>
+        </member>
+        <member name="M:NekoLib.Navigation.Bootstrap.PageRuleBuilder`1.WeakSingleton">
+            <summary>Reuses the instance while it remains alive through a weak reference.</summary>
+            <returns>This builder for further configuration.</returns>
+        </member>
+        <member name="M:NekoLib.Navigation.Bootstrap.PageRuleBuilder`1.Transient">
+            <summary>Creates a new instance for each navigation and disposes it on leave.</summary>
+            <returns>This builder for further configuration.</returns>
+        </member>
+        <member name="M:NekoLib.Navigation.Bootstrap.PageRuleBuilder`1.LoadMode(NekoLib.Navigation.Metadata.NavigationLoadMode)">
+            <summary>Sets when the page becomes visible relative to loading.</summary>
+            <param name="mode">Supported load mode validated when the descriptor is built.</param>
+            <returns>This builder for further configuration.</returns>
+        </member>
+        <member name="M:NekoLib.Navigation.Bootstrap.PageRuleBuilder`1.IdleTimeout(System.Int32)">
+            <summary>
+            Idle timeout, in seconds, for the idle page. Overrides a <c>[PageTimeout]</c>
+            attribute and the global <c>UseIdleTimeout(ms)</c>. Only valid on the idle
+            page; the bootstrap throws if the page is not the idle page.
+            </summary>
+            <param name="seconds">Positive inactivity timeout in seconds.</param>
+            <returns>This builder for further configuration.</returns>
+            <exception cref="T:System.ArgumentOutOfRangeException">
+            <paramref name="seconds"/> is not positive.
+            </exception>
+        </member>
+        <member name="M:NekoLib.Navigation.Bootstrap.PageRuleBuilder`1.Tag(System.String)">
+            <summary>Adds a classification tag to the page descriptor.</summary>
+            <param name="tag">Non-empty tag validated when the descriptor is built.</param>
+            <returns>This builder for further configuration.</returns>
+        </member>
+        <member name="T:NekoLib.Navigation.Bootstrap.PageMetadataBuilder">
+            <summary>
+            Collects assembly scans and explicit page registrations used to build an
+            immutable <see cref="T:NekoLib.Navigation.Runtime.Registry.PageRegistry"/>.
+            </summary>
+        </member>
+        <member name="M:NekoLib.Navigation.Bootstrap.PageMetadataBuilder.RegisterFromAssembly(System.Reflection.Assembly)">
+            <summary>Queues one assembly for concrete <see cref="T:NekoLib.Navigation.Contracts.Pages.IPageView"/> discovery.</summary>
+            <param name="assembly">Assembly to scan during registry construction.</param>
+            <exception cref="T:System.ArgumentNullException"><paramref name="assembly"/> is <see langword="null"/>.</exception>
+        </member>
+        <member name="M:NekoLib.Navigation.Bootstrap.PageMetadataBuilder.RegisterFromAssemblies(System.Collections.Generic.IEnumerable{System.Reflection.Assembly})">
+            <summary>Queues each supplied assembly for page discovery.</summary>
+            <param name="assemblies">Assemblies enumerated immediately.</param>
+            <exception cref="T:System.ArgumentNullException"><paramref name="assemblies"/> or an element is <see langword="null"/>.</exception>
+        </member>
+        <member name="M:NekoLib.Navigation.Bootstrap.PageMetadataBuilder.RegisterFromAssemblies(System.Reflection.Assembly[])">
+            <summary>Queues the supplied assemblies for page discovery.</summary>
+            <param name="assemblies">Assemblies to scan during registry construction.</param>
+            <exception cref="T:System.ArgumentNullException"><paramref name="assemblies"/> or an element is <see langword="null"/>.</exception>
+        </member>
+        <member name="M:NekoLib.Navigation.Bootstrap.PageMetadataBuilder.RegisterFromAssemblyAndReferences(System.Reflection.Assembly)">
+            <summary>
+            Queues an assembly and every reference that can be loaded transitively.
+            References that cannot be loaded are skipped and reported to the debug output.
+            </summary>
+            <param name="root">Root assembly for the breadth-first reference scan.</param>
+            <exception cref="T:System.ArgumentNullException"><paramref name="root"/> is <see langword="null"/>.</exception>
+        </member>
+        <member name="M:NekoLib.Navigation.Bootstrap.PageMetadataBuilder.RegisterType(System.Type,System.Action{NekoLib.Navigation.Metadata.PageDescriptorBuilder})">
+            <summary>
+            Explicitly registers one concrete page type and optionally appends a
+            manual descriptor override.
+            </summary>
+            <param name="type">Concrete type implementing <see cref="T:NekoLib.Navigation.Contracts.Pages.IPageView"/>.</param>
+            <param name="configure">Optional override applied after attributes.</param>
+            <exception cref="T:System.ArgumentNullException"><paramref name="type"/> is <see langword="null"/>.</exception>
+            <exception cref="T:System.InvalidOperationException"><paramref name="type"/> is abstract or does not implement <see cref="T:NekoLib.Navigation.Contracts.Pages.IPageView"/>.</exception>
+        </member>
+        <member name="M:NekoLib.Navigation.Bootstrap.PageMetadataBuilder.Register``1(System.Action{NekoLib.Navigation.Metadata.PageDescriptorBuilder})">
+            <summary>Explicitly registers a concrete page type.</summary>
+            <typeparam name="TPage">Page type to register.</typeparam>
+            <param name="configure">Optional override applied after attributes.</param>
+        </member>
+        <member name="T:NekoLib.Navigation.Bootstrap.PageNavBootstrap">
+            <summary>
+            Fluent bootstrap for creating a navigation context, registering pages,
+            wiring platform services, and mounting the static <c>NavigationService</c>
+            facade.
+            </summary>
+        </member>
+        <member name="M:NekoLib.Navigation.Bootstrap.PageNavBootstrap.Use``1(System.Object)">
+            <summary>
+            Start a bootstrap chain with a concrete platform adapter such as
+            <c>WinFormsPlatformAdapter</c> or <c>WpfPlatformAdapter</c>.
+            </summary>
+        </member>
+        <member name="M:NekoLib.Navigation.Bootstrap.PageNavBootstrap.UseInteractionObserver(System.Func{NekoLib.Navigation.Contracts.Runtime.IInteractionObserverService})">
+            <summary>Uses an application-selected interaction policy instead of the platform default.</summary>
+            <param name="factory">Creates a fresh observer on the UI thread for each Start. Bootstrap owns and disposes the result on shutdown or failed startup.</param>
+            <returns>This bootstrap for chaining.</returns>
+            <exception cref="T:System.ArgumentNullException"><paramref name="factory"/> is null.</exception>
+        </member>
+        <member name="M:NekoLib.Navigation.Bootstrap.PageNavBootstrap.UseRegistry(NekoLib.Navigation.Runtime.Registry.PageRegistry)">
+            <summary>
+            Use a prebuilt registry instead of assembly scanning/manual page
+            configuration. Page configuration methods cannot be combined with this.
+            </summary>
+        </member>
+        <member name="M:NekoLib.Navigation.Bootstrap.PageNavBootstrap.UseLogging(NekoLib.Core.Logging.ILogger)">
+            <summary>
+            Project navigation outcomes into the independent logging pipeline.
+            </summary>
+        </member>
+        <member name="M:NekoLib.Navigation.Bootstrap.PageNavBootstrap.UseTelemetry(NekoLib.Core.Telemetry.ITelemetry)">
+            <summary>
+            Capture correlated page-switch operations in the independent telemetry
+            pipeline. Authentication remains application-owned and is reported
+            through <c>NavigationTimingContext</c> when supplied in the arguments.
+            </summary>
+        </member>
+        <member name="M:NekoLib.Navigation.Bootstrap.PageNavBootstrap.UseInspection(NekoLib.Core.Inspection.IInspectionRecorder)">
+            <summary>
+            Forward navigation events into an opt-in observability sink (debug builds).
+            A disabled sink (e.g. <see cref="T:NekoLib.Core.Inspection.NullInspection"/>) is a no-op. Events stay
+            available through the context event hub regardless.
+            </summary>
+        </member>
+        <member name="M:NekoLib.Navigation.Bootstrap.PageNavBootstrap.UseInspection">
+            <summary>
+            Resolve the opt-in process-wide observability hub from
+            <see cref="P:NekoLib.Core.Inspection.InspectionProvider.Current"/> when <see cref="M:NekoLib.Navigation.Bootstrap.PageNavBootstrap.Start"/> runs.
+            If the current hub is the no-op implementation, no observer is attached.
+            </summary>
+        </member>
+        <member name="M:NekoLib.Navigation.Bootstrap.PageNavBootstrap.UseIdleTimeout(System.Int32)">
+            <summary>
+            Return to the idle page after <paramref name="milliseconds"/> ms without
+            any user interaction; also signs the framework-owned session out so
+            guards re-evaluate on the next attempt. The bootstrap wires the
+            platform interaction observer and timer adapter automatically; no
+            consumer code is required.
+            <para>
+            The idle page is resolved through the standard registry mechanism:
+            the page tagged with <c>.AsIdle()</c> / <c>PageRole.Idle</c>, with a
+            name fallback to a registered page named <c>IdlePage</c>.
+            </para>
+            </summary>
+        </member>
+        <member name="M:NekoLib.Navigation.Bootstrap.PageNavBootstrap.SetIdle``1">
+            <summary>
+            Declarative shortcut for marking <typeparamref name="TPage"/> as the idle
+            page (equivalent to <c>ConfigurePages(cfg =&gt; cfg.Page&lt;TPage&gt;().AsIdle())</c>),
+            surfaced at the top level of the fluent chain.
+            <para>
+            Throws if called more than once on the same bootstrap, or if a
+            <c>.AsIdle()</c> call in <see cref="M:NekoLib.Navigation.Bootstrap.PageNavBootstrap.ConfigurePages(System.Action{NekoLib.Navigation.Bootstrap.PageBuilderConfigurator})"/>
+            targets a different page. The idle page is exclusive, and split
+            declarations make navigation behaviour non-obvious.
+            </para>
+            </summary>
+        </member>
+        <member name="M:NekoLib.Navigation.Bootstrap.PageNavBootstrap.RegisterPagesFromAssembly(System.Reflection.Assembly)">
+            <summary>
+            Auto-register pages by scanning an assembly for <c>IPageView</c>
+            implementations and page metadata attributes.
+            </summary>
+        </member>
+        <member name="M:NekoLib.Navigation.Bootstrap.PageNavBootstrap.ConfigureServices(System.Action{NekoLib.Navigation.Runtime.Services.ServiceLocator,NekoLib.Navigation.Contracts.Platform.IPlatformAdapter})">
+            <summary>
+            Add application-specific services before the runtime service locator is locked.
+            </summary>
+        </member>
+        <member name="M:NekoLib.Navigation.Bootstrap.PageNavBootstrap.ConfigurePages(System.Action{NekoLib.Navigation.Bootstrap.PageMetadataBuilder})">
+            <summary>
+            Apply manual page metadata overrides after attribute defaults.
+            </summary>
+        </member>
+        <member name="M:NekoLib.Navigation.Bootstrap.PageNavBootstrap.ConfigurePages(System.Action{NekoLib.Navigation.Bootstrap.PageBuilderConfigurator})">
+            <summary>
+            Apply manual page metadata overrides through the fluent page DSL.
+            </summary>
+        </member>
+        <member name="M:NekoLib.Navigation.Bootstrap.PageNavBootstrap.Start">
+            <summary>
+            Build the registry and runtime services, lock the service locator, wire
+            optional idle timeout, mount <c>NavigationService</c>, and return the
+            created context.
+            </summary>
+        </member>
+        <member name="T:NekoLib.Navigation.Contracts.Guards.GuardContext">
+            <summary>Data passed to guards for a single navigation attempt.</summary>
+        </member>
+        <member name="M:NekoLib.Navigation.Contracts.Guards.GuardContext.#ctor(System.Type,NekoLib.Navigation.Contracts.Guards.IUserContext,NekoLib.Navigation.Telemetry.NavigationTimingContext)">
+            <summary>Initializes the immutable context for one guard evaluation.</summary>
+            <param name="targetPage">Concrete page type requested by the navigation attempt.</param>
+            <param name="user">Read-only session state evaluated by the guard.</param>
+            <param name="timing">Optional application timing correlation.</param>
+            <exception cref="T:System.ArgumentNullException"><paramref name="targetPage"/> or <paramref name="user"/> is <see langword="null"/>.</exception>
+        </member>
+        <member name="P:NekoLib.Navigation.Contracts.Guards.GuardContext.TargetPage">
+            <summary>Gets the concrete target page type.</summary>
+        </member>
+        <member name="P:NekoLib.Navigation.Contracts.Guards.GuardContext.User">
+            <summary>Gets the read-only authentication state for this evaluation.</summary>
+        </member>
+        <member name="P:NekoLib.Navigation.Contracts.Guards.GuardContext.Timing">
+            <summary>
+            Optional timing correlation supplied with the navigation request.
+            Application guards may mark authentication completion through it.
+            </summary>
+        </member>
+        <member name="T:NekoLib.Navigation.Contracts.Guards.GuardResult">
+            <summary>
+            Result returned by a navigation guard. A result either allows navigation,
+            denies it, or denies and supplies a redirect page.
+            </summary>
+        </member>
+        <member name="P:NekoLib.Navigation.Contracts.Guards.GuardResult.Allowed">
+            <summary>True when navigation may continue to the requested target page.</summary>
+        </member>
+        <member name="P:NekoLib.Navigation.Contracts.Guards.GuardResult.RedirectPage">
+            <summary>
+            If not null, the runtime should navigate to this page instead.
+            </summary>
+        </member>
+        <member name="P:NekoLib.Navigation.Contracts.Guards.GuardResult.Reason">
+            <summary>
+            Optional diagnostic reason.
+            </summary>
+        </member>
+        <member name="M:NekoLib.Navigation.Contracts.Guards.GuardResult.Allow">
+            <summary>Create an allow result.</summary>
+        </member>
+        <member name="M:NekoLib.Navigation.Contracts.Guards.GuardResult.Deny(System.String)">
+            <summary>Create a deny result with an optional diagnostic reason.</summary>
+        </member>
+        <member name="M:NekoLib.Navigation.Contracts.Guards.GuardResult.Redirect``1(System.String)">
+            <summary>Create a redirect result to <typeparamref name="TPage"/>.</summary>
+        </member>
+        <member name="M:NekoLib.Navigation.Contracts.Guards.GuardResult.Redirect(System.Type,System.String)">
+            <summary>Create a redirect result to a runtime page type.</summary>
+        </member>
+        <member name="T:NekoLib.Navigation.Contracts.Guards.IGuard">
+            <summary>
+            Navigation authorization hook evaluated before a target page is shown.
+            Guards may allow, deny, or redirect the navigation.
+            </summary>
+        </member>
+        <member name="M:NekoLib.Navigation.Contracts.Guards.IGuard.EvaluateAsync(NekoLib.Navigation.Contracts.Guards.GuardContext)">
+            <summary>Evaluate access for the target page described by <paramref name="context"/>.</summary>
+        </member>
+        <member name="T:NekoLib.Navigation.Contracts.Guards.IUserContext">
+            <summary>
+            Read-only authentication state consumed by navigation guards. The default
+            implementation is <c>NavigationSession</c>, exposed as
+            <c>NavigationService.Session</c>.
+            </summary>
+        </member>
+        <member name="P:NekoLib.Navigation.Contracts.Guards.IUserContext.IsAuthenticated">
+            <summary>True when the current navigation session is signed in.</summary>
+        </member>
+        <member name="P:NekoLib.Navigation.Contracts.Guards.IUserContext.Roles">
+            <summary>Role names available to role-based guards.</summary>
+        </member>
+        <member name="P:NekoLib.Navigation.Contracts.Guards.IUserContext.Permissions">
+            <summary>Permission names available to permission-based guards.</summary>
+        </member>
+        <member name="T:NekoLib.Navigation.Contracts.Pages.IBackgroundLoadable">
+            <summary>
+            Indicates that a page has load work that can be separated from UI attach.
+            The target descriptor's <c>NavigationLoadMode</c> decides whether this work
+            completes before show, immediately after show, or continues in a guarded
+            background path.
+            </summary>
+        </member>
+        <member name="M:NekoLib.Navigation.Contracts.Pages.IBackgroundLoadable.LoadInBackgroundAsync(System.Object)">
+            <summary>
+            May be executed off the UI thread. Must not touch UI elements directly.
+            </summary>
+        </member>
+        <member name="M:NekoLib.Navigation.Contracts.Pages.IBackgroundLoadable.ApplyBackgroundResultAsync">
+            <summary>
+            Executed on the UI thread after background load completes. In
+            <c>LoadInBackground</c> mode it is skipped if the page is no longer the
+            live destination or has already been disposed.
+            </summary>
+        </member>
+        <member name="T:NekoLib.Navigation.Contracts.Pages.IDialogView">
+            <summary>
+            Represents a modal "choose" dialog: the user picks between confirm / cancel
+            and the service resolves to a <see cref="T:System.Boolean"/>.
+            </summary>
+        </member>
+        <member name="M:NekoLib.Navigation.Contracts.Pages.IDialogView.OnShownAsync(System.Object)">
+            <summary>
+            Called by the DialogService right after the view is attached and made visible.
+            </summary>
+        </member>
+        <member name="M:NekoLib.Navigation.Contracts.Pages.IDialogView.BindCompletion(System.Action{System.Boolean})">
+            <summary>
+            Supplies the completion callback that the view invokes with the user choice.
+            </summary>
+        </member>
+        <member name="T:NekoLib.Navigation.Contracts.Pages.IGlobalLoadingMask">
+            <summary>
+            Identifies the global loading overlay selected by bootstrap. At most one
+            instance is opened around navigation load work.
+            </summary>
+        </member>
+        <member name="T:NekoLib.Navigation.Contracts.Pages.IHostAttachable">
+            <summary>
+            Optional notification implemented by a page whose native view needs to know
+            about real host membership changes. Platform hosts invoke these callbacks on
+            the UI thread only when an add/remove actually occurs; repeated attach or
+            detach requests do not repeat the callback.
+            </summary>
+        </member>
+        <member name="M:NekoLib.Navigation.Contracts.Pages.IHostAttachable.OnAttach(NekoLib.Navigation.Contracts.Pages.IPageHost)">
+            <summary>Called after the native view is added to <paramref name="host"/>.</summary>
+        </member>
+        <member name="M:NekoLib.Navigation.Contracts.Pages.IHostAttachable.OnDetach">
+            <summary>Called after the native view is removed from its host.</summary>
+        </member>
+        <member name="T:NekoLib.Navigation.Contracts.Pages.IPageHost">
+            <summary>
+            Platform host that attaches, detaches, and orders page views inside a
+            native container. Implemented by platform projects, not application pages.
+            </summary>
+        </member>
+        <member name="M:NekoLib.Navigation.Contracts.Pages.IPageHost.Attach(NekoLib.Navigation.Contracts.Pages.IPageView)">
+            <summary>Add the page native view to the host if needed.</summary>
+        </member>
+        <member name="M:NekoLib.Navigation.Contracts.Pages.IPageHost.Detach(NekoLib.Navigation.Contracts.Pages.IPageView)">
+            <summary>Remove the page native view from the host if present.</summary>
+        </member>
+        <member name="M:NekoLib.Navigation.Contracts.Pages.IPageHost.BringToFront(NekoLib.Navigation.Contracts.Pages.IPageView)">
+            <summary>Make the page the active content layer.</summary>
+        </member>
+        <member name="T:NekoLib.Navigation.Contracts.Pages.IPageLifecycle">
+            <summary>
+            Optional lifecycle callbacks invoked by the runtime on the UI thread.
+            Implementations should avoid throwing after mutating external state: the
+            runtime reports hook failures, but cannot transactionally undo arbitrary
+            page-side effects.
+            </summary>
+        </member>
+        <member name="M:NekoLib.Navigation.Contracts.Pages.IPageLifecycle.OnNavigatedToAsync(NekoLib.Navigation.Metadata.NavigationArgs)">
+            <summary>
+            Called after the page is attached, shown, restored (for back navigation),
+            and after any load work that must complete before entry.
+            </summary>
+        </member>
+        <member name="M:NekoLib.Navigation.Contracts.Pages.IPageLifecycle.OnNavigatedFromAsync">
+            <summary>
+            Called after <c>IPageVisibility.HidePage()</c> and before detach/dispose
+            when the page is replaced, reset, or shut down. A hidden keep-attached
+            page is not called a second time during teardown.
+            </summary>
+        </member>
+        <member name="T:NekoLib.Navigation.Contracts.Pages.IPageOverlay">
+            <summary>
+            Represents a visual overlay rendered above the current page. The built-in
+            runtime consumes this contract for <see cref="T:NekoLib.Navigation.Contracts.Pages.IGlobalLoadingMask"/>
+            instances. Toast, dialog, prompt, and popover surfaces use their dedicated
+            contracts; merely implementing <see cref="T:NekoLib.Navigation.Contracts.Pages.IPageOverlay"/> does not turn a
+            registered page into a surface.
+            </summary>
+        </member>
+        <member name="M:NekoLib.Navigation.Contracts.Pages.IPageOverlay.OnOverlayOpenedAsync(System.Object)">
+            <summary>
+            Called after the overlay native view has been added and brought to front.
+            </summary>
+        </member>
+        <member name="M:NekoLib.Navigation.Contracts.Pages.IPageOverlay.OnOverlayClosingAsync">
+            <summary>
+            Called before the overlay native view is removed and disposed.
+            </summary>
+        </member>
+        <member name="T:NekoLib.Navigation.Contracts.Pages.IPageStateful">
+            <summary>
+            Implemented by pages that want to participate in navigation history with state
+            restoration. When the user navigates away, the runtime calls
+            <see cref="M:NekoLib.Navigation.Contracts.Pages.IPageStateful.CaptureState"/> and stores the result in the history entry. When the
+            user navigates <em>back</em> to this page, the runtime calls
+            <see cref="M:NekoLib.Navigation.Contracts.Pages.IPageStateful.RestoreState(System.Object)"/> with that blob <b>before</b> the page's
+            <c>OnNavigatedToAsync</c> runs. The same blob is also exposed as
+            <c>NavigationArgs.Payload</c> (with <c>NavigationArgs.IsBackNavigation == true</c>),
+            but <see cref="M:NekoLib.Navigation.Contracts.Pages.IPageStateful.RestoreState(System.Object)"/> is the preferred, unambiguous channel.
+            </summary>
+        </member>
+        <member name="M:NekoLib.Navigation.Contracts.Pages.IPageStateful.CaptureState">
+            <summary>
+            Capture the minimal state needed to restore this page later. Must be safe to
+            hold in memory for the lifetime of the history entry. Return <c>null</c> if
+            there is nothing to restore.
+            </summary>
+        </member>
+        <member name="M:NekoLib.Navigation.Contracts.Pages.IPageStateful.RestoreState(System.Object)">
+            <summary>
+            Restore state previously produced by <see cref="M:NekoLib.Navigation.Contracts.Pages.IPageStateful.CaptureState"/>. Called by the
+            runtime only on back-navigation, before <c>OnNavigatedToAsync</c>. The argument
+            is whatever <see cref="M:NekoLib.Navigation.Contracts.Pages.IPageStateful.CaptureState"/> returned (may be <c>null</c>).
+            </summary>
+        </member>
+        <member name="T:NekoLib.Navigation.Contracts.Pages.IPageView">
+            <summary>
+            Minimal, framework-agnostic representation of a navigable view. The
+            runtime owns attach/detach through <see cref="T:NekoLib.Navigation.Contracts.Pages.IPageHost"/>; the page owns
+            its native view and disposal state.
+            </summary>
+        </member>
+        <member name="P:NekoLib.Navigation.Contracts.Pages.IPageView.Name">
+            <summary>
+            Page-provided display name used as a fallback. The immutable
+            <c>PageDescriptor.Name</c> is authoritative for registration, history,
+            and runtime diagnostics.
+            </summary>
+        </member>
+        <member name="P:NekoLib.Navigation.Contracts.Pages.IPageView.NativeView">
+            <summary>Native UI object, for example a WinForms <c>Control</c> or WPF <c>FrameworkElement</c>.</summary>
+        </member>
+        <member name="P:NekoLib.Navigation.Contracts.Pages.IPageView.IsDisposed">
+            <summary>True once the page has released its native resources.</summary>
+        </member>
+        <member name="T:NekoLib.Navigation.Contracts.Pages.IPageVisibility">
+            <summary>
+            Optional native visibility hook invoked on the UI thread when a page becomes
+            the active destination or leaves the active position. Runtime visibility
+            accounting is independent of this hook, so custom pages need not implement
+            it merely to appear in diagnostics.
+            </summary>
+        </member>
+        <member name="M:NekoLib.Navigation.Contracts.Pages.IPageVisibility.ShowPage">
+            <summary>Show the page after it has been attached and brought to front.</summary>
+        </member>
+        <member name="M:NekoLib.Navigation.Contracts.Pages.IPageVisibility.HidePage">
+            <summary>Hide the active page before its leave lifecycle hook runs.</summary>
+        </member>
+        <member name="T:NekoLib.Navigation.Contracts.Pages.IPopoverView">
+            <summary>
+            Non-blocking, light-dismissable overlay. Same shape as <see cref="T:NekoLib.Navigation.Contracts.Pages.IDialogView"/>
+            but the service that owns it never blocks background interaction, and the
+            view may opt into auto-dismissal on focus loss by implementing
+            <see cref="T:NekoLib.Navigation.Contracts.Pages.IUnfocusAware"/>.
+            </summary>
+        </member>
+        <member name="M:NekoLib.Navigation.Contracts.Pages.IPopoverView.OnShownAsync(System.Object)">
+            <summary>
+            Called by the PopoverService right after the view is attached and made visible.
+            </summary>
+        </member>
+        <member name="M:NekoLib.Navigation.Contracts.Pages.IPopoverView.BindCompletion(System.Action{System.Boolean})">
+            <summary>
+            Supplies the completion callback the view invokes to dismiss itself.
+            The boolean carries the view's chosen outcome, typically <c>true</c>
+            for an explicit user action and <c>false</c> for cancel / auto-dismiss.
+            </summary>
+        </member>
+        <member name="T:NekoLib.Navigation.Contracts.Pages.IPromptView">
+            <summary>
+            Non-generic marker for prompt views. Prefer <see cref="T:NekoLib.Navigation.Contracts.Pages.IPromptView`1"/>
+            when implementing concrete prompts.
+            </summary>
+        </member>
+        <member name="M:NekoLib.Navigation.Contracts.Pages.IPromptView.OnShownAsync(System.Object)">
+            <summary>
+            Called by the PromptService right after the view is attached and made visible.
+            </summary>
+        </member>
+        <member name="T:NekoLib.Navigation.Contracts.Pages.IPromptView`1">
+            <summary>
+            Represents a modal prompt view that completes asynchronously with a typed result.
+            </summary>
+        </member>
+        <member name="M:NekoLib.Navigation.Contracts.Pages.IPromptView`1.BindCompletion(System.Action{`0})">
+            <summary>
+            Supplies the completion callback that the view should invoke when the user
+            confirms or cancels the prompt and a result is available.
+            </summary>
+        </member>
+        <member name="T:NekoLib.Navigation.Contracts.Pages.IToastView">
+            <summary>
+            Represents an ephemeral, fire-and-forget visual surface (a "toast").
+            The view must wire an external dismiss callback supplied by the ToastService
+            and may be auto-dismissed by the service when the timer elapses.
+            </summary>
+        </member>
+        <member name="M:NekoLib.Navigation.Contracts.Pages.IToastView.OnShown(System.Object)">
+            <summary>
+            Called by the ToastService right after the view is attached and made visible.
+            </summary>
+        </member>
+        <member name="M:NekoLib.Navigation.Contracts.Pages.IToastView.BindDismiss(System.Action)">
+            <summary>
+            Supplies the dismiss callback that the view should invoke when the user
+            requests an early dismissal (e.g. tapping the toast).
+            </summary>
+        </member>
+        <member name="T:NekoLib.Navigation.Contracts.Pages.IUnfocusAware">
+            <summary>
+            Optional hook implemented by views that want to react when focus leaves
+            them. The service raises <see cref="M:NekoLib.Navigation.Contracts.Pages.IUnfocusAware.OnUnfocusAsync"/> via the platform's
+            focus observer; the view decides what to do. Popovers typically resolve
+            their own completion callback to dismiss, but the contract itself is
+            neutral about that behavior.
+            </summary>
+            <remarks>
+            <b>This is a focus signal, not a click-outside signal.</b> It is raised
+            when keyboard focus leaves the view's subtree, or when the owning
+            form/window is deactivated. Clicking an area that cannot take focus —
+            labels, panels, a page built only from static content — moves no focus and
+            therefore raises nothing, so a light-dismiss surface stays open. Moving
+            focus inside the view (tabbing between its own fields) does not raise it
+            either. A true click-outside model would need mouse capture or a hit-test
+            scrim and is deliberately not implemented; see the overlay section of the
+            Navigation README.
+            </remarks>
+        </member>
+        <member name="M:NekoLib.Navigation.Contracts.Pages.IUnfocusAware.OnUnfocusAsync">
+            <summary>
+            Handles focus leaving the view subtree or deactivation of its owning
+            window. Implementations may complete their own surface to dismiss it.
+            </summary>
+            <returns>A task that completes when the focus-loss reaction finishes.</returns>
+        </member>
+        <member name="T:NekoLib.Navigation.Contracts.Pages.IViewHost">
+            <summary>
+            Low-level view operations for platform-specific services (overlays, focus, z-order).
+            </summary>
+        </member>
+        <member name="M:NekoLib.Navigation.Contracts.Pages.IViewHost.AddView(System.Object)">
+            <summary>Adds a native view to the host.</summary>
+            <param name="view">Platform-native view owned by a Navigation view contract.</param>
+        </member>
+        <member name="M:NekoLib.Navigation.Contracts.Pages.IViewHost.RemoveView(System.Object)">
+            <summary>Removes a native view from the host.</summary>
+            <param name="view">Previously added native view.</param>
+        </member>
+        <member name="M:NekoLib.Navigation.Contracts.Pages.IViewHost.BringToFront(System.Object)">
+            <summary>Moves a native view above its siblings in the host z-order.</summary>
+            <param name="view">Previously added native view.</param>
+        </member>
+        <member name="M:NekoLib.Navigation.Contracts.Pages.IViewHost.Focus(System.Object)">
+            <summary>Requests keyboard focus for a native view.</summary>
+            <param name="view">Previously added native view.</param>
+        </member>
+        <member name="T:NekoLib.Navigation.Contracts.Platform.IEventDispatcherAdapter">
+            <summary>
+            Dispatches actions onto the UI thread.
+            If already on UI thread, Invoke MUST execute inline.
+            Must be safe to call multiple times.
+            </summary>
+            <remarks>
+            <para>
+            <b>UI-thread identity must be decided, not inferred.</b> An implementation has
+            to answer "am I on the UI thread?" truthfully at every moment of the host's
+            life, including before the host is realized and after it is torn down. A
+            platform helper that only works once the host exists is not enough:
+            <c>Control.InvokeRequired</c> answers <c>false</c> on every thread while the
+            WinForms host has no window handle (NAV-006). Capture the owning thread
+            instead.
+            </para>
+            <para>
+            <b>Unreachable UI thread.</b> When there is no way to reach the UI thread —
+            no message queue yet, or one that is already gone — the rule is: execute the
+            action inline when the caller *is* the UI thread, and throw
+            <see cref="T:System.InvalidOperationException"/> otherwise. Never run the action on the
+            calling thread as a substitute, because it would execute page lifecycle and
+            view mutation off the UI thread. Callers may react to that exception: the
+            runtime's teardown path reports dispatch failure without running UI cleanup
+            on a worker. Await shutdown on the owning thread before destroying the host
+            or stopping its message loop. Already accepted asynchronous posts require a
+            live message loop until completion; this interface cannot acknowledge a post
+            abandoned by the native framework during shutdown.
+            </para>
+            </remarks>
+        </member>
+        <member name="M:NekoLib.Navigation.Contracts.Platform.IEventDispatcherAdapter.Invoke(System.Action)">
+            <summary>
+            Executes the action synchronously on the UI thread.
+            </summary>
+        </member>
+        <member name="M:NekoLib.Navigation.Contracts.Platform.IEventDispatcherAdapter.BeginInvoke(System.Action)">
+            <summary>
+            Executes the action asynchronously on the UI thread.
+            </summary>
+        </member>
+        <member name="T:NekoLib.Navigation.Contracts.Platform.IEventSubscriptionAdapter">
+            <summary>
+            Attaches and detaches event handlers dynamically.
+            </summary>
+        </member>
+        <member name="M:NekoLib.Navigation.Contracts.Platform.IEventSubscriptionAdapter.Attach``1(System.Object,System.String,``0)">
+            <summary>
+            Attaches the supplied delegate to a named public instance event on the
+            receiver.
+            </summary>
+        </member>
+        <member name="M:NekoLib.Navigation.Contracts.Platform.IEventSubscriptionAdapter.Detach``1(System.Object,System.String,``0)">
+            <summary>
+            Detaches the same delegate instance from the named event. Implementations
+            should tolerate cleanup after a partially completed attachment.
+            </summary>
+        </member>
+        <member name="T:NekoLib.Navigation.Contracts.Platform.IFocusObserverAdapter">
+            <summary>
+            Platform abstraction for "focus left this native view". Used by
+            <see cref="T:NekoLib.Navigation.Contracts.Runtime.IPopoverService"/>
+            to drive auto-dismissal of views that implement
+            <see cref="T:NekoLib.Navigation.Contracts.Pages.IUnfocusAware"/>.
+            </summary>
+            <remarks>
+            <b>The contract is focus, not hit testing.</b> An implementation reports
+            focus leaving the tracked view's <i>subtree</i> — a move between the view's
+            own children is not a loss — and additionally reports the owning
+            form/window being deactivated, so app-level focus loss dismisses too. It
+            must not attempt to detect clicks outside the view: a click on an area that
+            cannot take focus moves no focus and correctly raises nothing. The shipped
+            adapters observe <c>Control.Leave</c> + <c>Form.Deactivate</c> on WinForms
+            and <c>LostKeyboardFocus</c> + <c>Window.Deactivated</c> on WPF.
+            </remarks>
+        </member>
+        <member name="M:NekoLib.Navigation.Contracts.Platform.IFocusObserverAdapter.Track(System.Object,System.Action)">
+            <summary>
+            Subscribes to focus-loss notifications on <paramref name="nativeView"/>.
+            The returned disposable, when disposed, unsubscribes; the service
+            MUST dispose it when the view is closed or the runtime tears down.
+            </summary>
+            <param name="nativeView">The platform handle (e.g. WinForms <c>Control</c>).</param>
+            <param name="onUnfocus">Callback invoked when the view loses focus.</param>
+        </member>
+        <member name="T:NekoLib.Navigation.Contracts.Platform.IInteractionBlocker">
+            <summary>
+            Platform service that temporarily prevents user interaction with the
+            navigation host while a modal surface is active.
+            </summary>
+        </member>
+        <member name="M:NekoLib.Navigation.Contracts.Platform.IInteractionBlocker.Block">
+            <summary>
+            Disable background interaction. The bootstrap coordinates overlapping
+            modal surfaces before invoking the platform implementation.
+            </summary>
+        </member>
+        <member name="M:NekoLib.Navigation.Contracts.Platform.IInteractionBlocker.Unblock">
+            <summary>
+            Restore the interaction state changed by <see cref="M:NekoLib.Navigation.Contracts.Platform.IInteractionBlocker.Block"/>.
+            </summary>
+        </member>
+        <member name="T:NekoLib.Navigation.Contracts.Platform.IPageAwareInteractionBlocker">
+            <summary>
+            Optional extension for hosts whose view collection can change while a
+            modal surface is active. Implementations keep late pages and overlays
+            blocked while allowing only the top-most modal surface to interact.
+            </summary>
+        </member>
+        <member name="M:NekoLib.Navigation.Contracts.Platform.IPageAwareInteractionBlocker.OnViewAdded(System.Object,System.Boolean)">
+            <summary>
+            Notifies the blocker that a native view was added to the host.
+            Modal surfaces participate in the interactive modal stack; every
+            other view remains background while blocking is active.
+            </summary>
+        </member>
+        <member name="M:NekoLib.Navigation.Contracts.Platform.IPageAwareInteractionBlocker.OnViewRemoved(System.Object)">
+            <summary>
+            Notifies the blocker that a native view left the host.
+            </summary>
+        </member>
+        <member name="T:NekoLib.Navigation.Contracts.Platform.IPlatformAdapter">
+            <summary>
+            Factory boundary between the platform-agnostic navigation runtime and a
+            concrete UI stack such as WinForms or WPF. Implementations create native
+            host, dispatcher, timer, interaction, focus, and loading-mask services for
+            one navigation root.
+            </summary>
+        </member>
+        <member name="M:NekoLib.Navigation.Contracts.Platform.IPlatformAdapter.CanHandle(System.Object)">
+            <summary>Returns <c>true</c> when this adapter can own <paramref name="host"/>.</summary>
+        </member>
+        <member name="M:NekoLib.Navigation.Contracts.Platform.IPlatformAdapter.CreateHost(System.Object)">
+            <summary>Create the page host that attaches and detaches page views.</summary>
+        </member>
+        <member name="M:NekoLib.Navigation.Contracts.Platform.IPlatformAdapter.CreateEventDispatcher(System.Object)">
+            <summary>Create the UI dispatcher used to marshal runtime work.</summary>
+        </member>
+        <member name="M:NekoLib.Navigation.Contracts.Platform.IPlatformAdapter.CreateEventSubscriber(System.Object)">
+            <summary>Create optional platform event subscription support.</summary>
+        </member>
+        <member name="M:NekoLib.Navigation.Contracts.Platform.IPlatformAdapter.CreateInteractionBlocker(System.Object)">
+            <summary>Create the blocker used by modal dialogs and prompts.</summary>
+        </member>
+        <member name="M:NekoLib.Navigation.Contracts.Platform.IPlatformAdapter.CreateTimerAdapter">
+            <summary>Create a timer suitable for idle timeout wiring.</summary>
+        </member>
+        <member name="M:NekoLib.Navigation.Contracts.Platform.IPlatformAdapter.GetDefaultLoadingMaskType">
+            <summary>
+            Return the platform default loading mask type, or <c>null</c> when no
+            default mask should be auto-registered.
+            </summary>
+        </member>
+        <member name="M:NekoLib.Navigation.Contracts.Platform.IPlatformAdapter.CreateInteractionObserverAdapter(System.Object)">
+            <summary>
+            Create an observer for user input under the host. Used by idle timeout.
+            Return <c>null</c> when the platform cannot observe interaction.
+            </summary>
+        </member>
+        <member name="M:NekoLib.Navigation.Contracts.Platform.IPlatformAdapter.CreateFocusObserver(System.Object)">
+            <summary>
+            Builds a focus observer for the given host. Required by <c>PopoverService</c>
+            to wire <c>IUnfocusAware</c> views; adapters that cannot observe focus may
+            return <c>null</c>, in which case popovers will simply not auto-dismiss.
+            </summary>
+        </member>
+        <member name="T:NekoLib.Navigation.Contracts.Platform.ITimerAdapter">
+            <summary>
+            Platform timer used by navigation infrastructure, primarily idle timeout.
+            Implementations should raise <see cref="E:NekoLib.Navigation.Contracts.Platform.ITimerAdapter.Tick"/> on the UI thread when the
+            native platform requires UI work to stay on that thread.
+            </summary>
+        </member>
+        <member name="P:NekoLib.Navigation.Contracts.Platform.ITimerAdapter.IntervalMilliseconds">
+            <summary>
+            Gets or sets the timer interval in milliseconds.
+            Must be set before <see cref="M:NekoLib.Navigation.Contracts.Platform.ITimerAdapter.Start"/>.
+            </summary>
+        </member>
+        <member name="E:NekoLib.Navigation.Contracts.Platform.ITimerAdapter.Tick">
+            <summary>
+            Raised when the timer interval elapses.
+            </summary>
+        </member>
+        <member name="M:NekoLib.Navigation.Contracts.Platform.ITimerAdapter.Start">
+            <summary>
+            Starts or resumes the timer.
+            </summary>
+        </member>
+        <member name="M:NekoLib.Navigation.Contracts.Platform.ITimerAdapter.Stop">
+            <summary>
+            Stops the timer.
+            </summary>
+        </member>
+        <member name="T:NekoLib.Navigation.Contracts.Runtime.IDialogService">
+            <summary>
+            Blocking, awaitable service for binary-choice dialogs (Confirm / Cancel).
+            Background interaction is blocked while the dialog is on screen.
+            </summary>
+        </member>
+        <member name="M:NekoLib.Navigation.Contracts.Runtime.IDialogService.ShowDialogAsync``1(System.Object)">
+            <summary>
+            Shows a dialog of type <typeparamref name="TDialog"/> and awaits the user's
+            boolean answer. Returns <c>true</c> when the user confirms.
+            </summary>
+        </member>
+        <member name="M:NekoLib.Navigation.Contracts.Runtime.IDialogService.CloseAll">
+            <summary>
+            Forcibly closes every dialog currently on screen, resolving each pending
+            awaiter with <c>false</c> (treated as a cancel/negative answer). Used during
+            runtime reset/teardown so awaiting callers never hang.
+            </summary>
+        </member>
+        <member name="T:NekoLib.Navigation.Contracts.Runtime.IInteractionObserverService">
+            <summary>
+            Reports host-level user interaction used to restart the idle timeout.
+            </summary>
+        </member>
+        <member name="E:NekoLib.Navigation.Contracts.Runtime.IInteractionObserverService.InteractionDetected">
+            <summary>
+            Called when any user interaction is detected.
+            </summary>
+        </member>
+        <member name="T:NekoLib.Navigation.Contracts.Runtime.InteractionObservationMode">
+            <summary>Chooses which native events renew navigation idle activity.</summary>
+        </member>
+        <member name="F:NekoLib.Navigation.Contracts.Runtime.InteractionObservationMode.InputOnly">
+            <summary>Observe mouse, key and text input events, excluding control value changes and clicks.</summary>
+        </member>
+        <member name="F:NekoLib.Navigation.Contracts.Runtime.InteractionObservationMode.InputAndControlChanges">
+            <summary>Also observe button clicks and text-control changes, including programmatic changes.</summary>
+        </member>
+        <member name="T:NekoLib.Navigation.Contracts.Runtime.IPopoverService">
+            <summary>
+            Non-blocking overlay service. Mirrors <see cref="T:NekoLib.Navigation.Contracts.Runtime.IDialogService"/> in shape
+            but never engages an <see cref="T:NekoLib.Navigation.Contracts.Platform.IInteractionBlocker"/>.
+            Views that implement <see cref="T:NekoLib.Navigation.Contracts.Pages.IUnfocusAware"/> receive an unfocus
+            notification from the platform focus observer and may resolve their own
+            completion callback to auto-dismiss.
+            </summary>
+        </member>
+        <member name="M:NekoLib.Navigation.Contracts.Runtime.IPopoverService.ShowPopoverAsync``1(System.Object)">
+            <summary>
+            Shows a popover of type <typeparamref name="TPopover"/> and asynchronously
+            awaits its boolean completion. Background interaction is NOT blocked
+            while the popover is on screen.
+            </summary>
+        </member>
+        <member name="M:NekoLib.Navigation.Contracts.Runtime.IPopoverService.CloseAll">
+            <summary>
+            Forcibly closes every popover currently on screen, resolving each pending
+            awaiter with <c>false</c>. Used during runtime reset/teardown.
+            </summary>
+        </member>
+        <member name="T:NekoLib.Navigation.Contracts.Runtime.IPromptService">
+            <summary>
+            Blocking, awaitable service for modal prompts that produce a typed result.
+            Background interaction is blocked (when an IInteractionBlocker is available)
+            while a prompt is visible.
+            </summary>
+        </member>
+        <member name="M:NekoLib.Navigation.Contracts.Runtime.IPromptService.ShowPromptAsync``2(System.Object)">
+            <summary>
+            Shows a prompt of type <typeparamref name="TPrompt"/> and asynchronously
+            awaits its <typeparamref name="TResult"/> completion. The view is removed
+            and interaction is unblocked once the task is resolved.
+            </summary>
+        </member>
+        <member name="M:NekoLib.Navigation.Contracts.Runtime.IPromptService.CloseAll">
+            <summary>
+            Forcibly closes every prompt currently on screen, resolving each pending
+            awaiter with the default result for its type. Used during runtime
+            reset/teardown so awaiting callers never hang.
+            </summary>
+        </member>
+        <member name="T:NekoLib.Navigation.Contracts.Runtime.IToastService">
+            <summary>
+            Fire-and-forget service for ephemeral visual surfaces (toasts).
+            Calling <see cref="M:NekoLib.Navigation.Contracts.Runtime.IToastService.ShowToast``1(System.Object,System.Int32)"/> replaces any toast currently on screen.
+            </summary>
+        </member>
+        <member name="M:NekoLib.Navigation.Contracts.Runtime.IToastService.ShowToast``1(System.Object,System.Int32)">
+            <summary>
+            Shows a toast of type <typeparamref name="TToast"/>. If another toast is
+            already visible, it is cancelled and removed before the new one is shown.
+            </summary>
+            <param name="payload">Optional data passed to the toast view.</param>
+            <param name="durationMs">Auto-dismiss timeout in milliseconds.</param>
+        </member>
+        <member name="M:NekoLib.Navigation.Contracts.Runtime.IToastService.DismissCurrentToast">
+            <summary>
+            Dismisses the toast currently on screen, if any.
+            </summary>
+        </member>
+        <member name="T:NekoLib.Navigation.Diagnostics.GuardDeniedEvent">
+            <summary>
+            Immutable diagnostic record emitted when a guard denies or redirects a
+            navigation attempt. Correlation fields may be absent for legacy events.
+            </summary>
+        </member>
+        <member name="P:NekoLib.Navigation.Diagnostics.GuardDeniedEvent.FromPage">
+            <summary>Gets the page active before the denied attempt, if any.</summary>
+        </member>
+        <member name="P:NekoLib.Navigation.Diagnostics.GuardDeniedEvent.TargetPage">
+            <summary>Gets the requested page type, if it was resolved.</summary>
+        </member>
+        <member name="P:NekoLib.Navigation.Diagnostics.GuardDeniedEvent.RedirectPage">
+            <summary>Gets the redirect target selected by the guard, if any.</summary>
+        </member>
+        <member name="P:NekoLib.Navigation.Diagnostics.GuardDeniedEvent.Reason">
+            <summary>Gets the guard-supplied denial reason, if any.</summary>
+        </member>
+        <member name="P:NekoLib.Navigation.Diagnostics.GuardDeniedEvent.TimestampUtc">
+            <summary>Gets the UTC time at which the denial was recorded.</summary>
+        </member>
+        <member name="P:NekoLib.Navigation.Diagnostics.GuardDeniedEvent.RuntimeId">
+            <summary>Gets the runtime correlation identifier, or <see langword="null"/> for an uncorrelated event.</summary>
+        </member>
+        <member name="P:NekoLib.Navigation.Diagnostics.GuardDeniedEvent.RequestId">
+            <summary>Gets the request correlation identifier, or <see langword="null"/> for an uncorrelated event.</summary>
+        </member>
+        <member name="P:NekoLib.Navigation.Diagnostics.GuardDeniedEvent.AttemptId">
+            <summary>Gets the attempt correlation identifier, or <see langword="null"/> for an uncorrelated event.</summary>
+        </member>
+        <member name="P:NekoLib.Navigation.Diagnostics.GuardDeniedEvent.ParentAttemptId">
+            <summary>Gets the parent attempt identifier for a redirect child, if any.</summary>
+        </member>
+        <member name="P:NekoLib.Navigation.Diagnostics.GuardDeniedEvent.RedirectDepth">
+            <summary>Gets the zero-based redirect depth of the denied attempt.</summary>
+        </member>
+        <member name="P:NekoLib.Navigation.Diagnostics.GuardDeniedEvent.Trigger">
+            <summary>Gets the trigger name recorded by the correlated trace, if any.</summary>
+        </member>
+        <member name="P:NekoLib.Navigation.Diagnostics.GuardDeniedEvent.DurationMilliseconds">
+            <summary>Gets elapsed monotonic milliseconds from attempt start to denial.</summary>
+        </member>
+        <member name="M:NekoLib.Navigation.Diagnostics.GuardDeniedEvent.#ctor(NekoLib.Navigation.Contracts.Pages.IPageView,System.Type,System.Type,System.String)">
+            <summary>Internal constructor for uncorrelated runtime and test events.</summary>
+        </member>
+        <member name="T:NekoLib.Navigation.Diagnostics.INavigationDiagnosticsSink">
+            <summary>
+            Optional sink that forwards navigation events to an external diagnostics system.
+            </summary>
+        </member>
+        <member name="T:NekoLib.Navigation.Diagnostics.InspectionNavigationObserver">
+            <summary>
+            Projects the scalar navigation trace into Inspection operations and
+            pull-based state. Providers only read immutable copies maintained by this
+            observer; <see cref="T:NekoLib.Core.Inspection.IInspectionRecorder"/> consumers never touch UI objects,
+            navigation history, caches or the runtime itself.
+            </summary>
+        </member>
+        <member name="F:NekoLib.Navigation.Diagnostics.InspectionNavigationObserver.Module">
+            <summary>Module name used for every Inspection provider and operation.</summary>
+        </member>
+        <member name="M:NekoLib.Navigation.Diagnostics.InspectionNavigationObserver.Attach(NekoLib.Navigation.Runtime.Core.NavigationContext,NekoLib.Core.Inspection.IInspectionRecorder)">
+            <summary>
+            Attaches Inspection recording and the full context-backed state provider set.
+            </summary>
+            <param name="context">Mounted context whose state and events are observed.</param>
+            <param name="debug">Recorder that owns the registered providers.</param>
+            <returns>An idempotent lifetime that unregisters providers and event handlers, or an empty lifetime when Inspection is disabled.</returns>
+            <exception cref="T:System.ArgumentNullException"><paramref name="context"/> is <see langword="null"/>.</exception>
+        </member>
+        <member name="M:NekoLib.Navigation.Diagnostics.InspectionNavigationObserver.Attach(NekoLib.Navigation.Diagnostics.NavigationEventHub,NekoLib.Core.Inspection.IInspectionRecorder)">
+            <summary>
+            Attaches Inspection recording to a standalone event hub without
+            context-backed registry, history, or session providers.
+            </summary>
+            <param name="hub">Event hub to observe.</param>
+            <param name="debug">Recorder that owns the registered providers.</param>
+            <returns>An idempotent lifetime that unregisters providers and event handlers, or an empty lifetime when Inspection is disabled.</returns>
+            <exception cref="T:System.ArgumentNullException"><paramref name="hub"/> is <see langword="null"/>.</exception>
+        </member>
+        <member name="M:NekoLib.Navigation.Diagnostics.InspectionNavigationObserver.Dispose">
+            <summary>Detaches every event and unregisters every provider owned by this observer.</summary>
+        </member>
+        <member name="T:NekoLib.Navigation.Diagnostics.LoggingNavigationSink">
+            <summary>Projects Navigation outcomes into the independent logging channel.</summary>
+        </member>
+        <member name="T:NekoLib.Navigation.Diagnostics.INavigationDiagnosticsAware">
+            <summary>
+            Internal opt-in seam used by runtime-owned services without changing their
+            public constructors or adding diagnostics to the public service contracts.
+            </summary>
+        </member>
+        <member name="T:NekoLib.Navigation.Diagnostics.INavigationRuntimeTeardownAware">
+            <summary>
+            Lets the runtime distinguish an explicit reset from final runtime teardown.
+            </summary>
+        </member>
+        <member name="T:NekoLib.Navigation.Diagnostics.SurfaceTraceScope">
+            <summary>
+            Correlates the scalar lifecycle emitted for one transient surface. The
+            terminal transition is guarded so replacement, callbacks and rollback
+            races cannot publish both Closed and Failed.
+            </summary>
+        </member>
+        <member name="T:NekoLib.Navigation.Diagnostics.NavigationDiagnostics">
+            <summary>
+            Emits public navigation outcomes and the internal scalar runtime trace.
+            Diagnostics are subscriber-safe and never alter navigation control flow.
+            </summary>
+        </member>
+        <member name="P:NekoLib.Navigation.Diagnostics.NavigationDiagnostics.Hub">
+            <summary>Gets the subscriber-safe public outcome event hub for this context.</summary>
+        </member>
+        <member name="M:NekoLib.Navigation.Diagnostics.NavigationDiagnostics.EmitStarted(NekoLib.Navigation.Contracts.Pages.IPageView,System.Type,NekoLib.Navigation.Metadata.NavigationArgs)">
+            <summary>
+            Legacy start helper retained for the hub tests and internal callers that
+            do not participate in correlated runtime tracing.
+            </summary>
+        </member>
+        <member name="T:NekoLib.Navigation.Diagnostics.NavigationEventHub">
+            <summary>
+            Internal navigation event pipeline.
+            Consumers (UI, tests, etc.) can subscribe without depending on NekoLib.Diagnostics.
+            </summary>
+        </member>
+        <member name="E:NekoLib.Navigation.Diagnostics.NavigationEventHub.NavigationLogged">
+            <summary>
+            Raised for terminal navigation outcomes. Each subscriber is isolated;
+            an exception does not affect navigation or later subscribers.
+            </summary>
+        </member>
+        <member name="E:NekoLib.Navigation.Diagnostics.NavigationEventHub.GuardDenied">
+            <summary>
+            Raised when a guard denies or redirects an attempt. Each subscriber is
+            isolated from navigation control flow and from other subscribers.
+            </summary>
+        </member>
+        <member name="T:NekoLib.Navigation.Diagnostics.NavigationStartedEvent">
+            <summary>
+            Compatibility signal for the beginning of a navigation request. It is
+            emitted at API entry, before UI dispatch and navigation-gate waiting.
+            New diagnostics should use the scalar <see cref="T:NekoLib.Navigation.Diagnostics.NavigationTraceEvent"/>
+            stream; this event retains the page/args shape used by the existing bridge.
+            </summary>
+        </member>
+        <member name="T:NekoLib.Navigation.Diagnostics.NavigationTraceKind">
+            <summary>
+            Kind of internal runtime trace. This channel intentionally carries only
+            scalar values so diagnostics never retain a page, payload or captured state.
+            </summary>
+        </member>
+        <member name="T:NekoLib.Navigation.Diagnostics.NavigationTraceEvent">
+            <summary>
+            Immutable, scalar-only trace emitted by the navigation runtime.
+            Optional values are null when they do not apply to a given kind.
+            </summary>
+        </member>
+        <member name="T:NekoLib.Navigation.Diagnostics.NavigationTraceScope">
+            <summary>
+            Correlates one API request across UI dispatch, gate wait and one or more
+            target attempts. Stopwatch supplies monotonic durations; DateTime is used
+            only as the wall-clock timestamp exposed to consumers.
+            </summary>
+        </member>
+        <member name="T:NekoLib.Navigation.Diagnostics.PageLogEntry">
+            <summary>
+            Immutable navigation outcome used for diagnostics and tracing.
+            This is not a general-purpose logger entry.
+            </summary>
+        </member>
+        <member name="P:NekoLib.Navigation.Diagnostics.PageLogEntry.FromPageType">
+            <summary>Gets the previous page type, or <see langword="null"/> when navigation started without one.</summary>
+        </member>
+        <member name="P:NekoLib.Navigation.Diagnostics.PageLogEntry.FromPageName">
+            <summary>Gets the previous page's descriptor name, if one was available.</summary>
+        </member>
+        <member name="P:NekoLib.Navigation.Diagnostics.PageLogEntry.ToPageType">
+            <summary>Gets the resolved target page type.</summary>
+        </member>
+        <member name="P:NekoLib.Navigation.Diagnostics.PageLogEntry.ToPageName">
+            <summary>Gets the target page's descriptor name.</summary>
+        </member>
+        <member name="P:NekoLib.Navigation.Diagnostics.PageLogEntry.TimestampUtc">
+            <summary>UTC timestamp at which the correlated request began.</summary>
+        </member>
+        <member name="P:NekoLib.Navigation.Diagnostics.PageLogEntry.LoadMode">
+            <summary>Gets the descriptor-effective page load mode.</summary>
+        </member>
+        <member name="P:NekoLib.Navigation.Diagnostics.PageLogEntry.ReusePolicy">
+            <summary>Gets the descriptor-effective instance reuse policy.</summary>
+        </member>
+        <member name="P:NekoLib.Navigation.Diagnostics.PageLogEntry.IsTimeout">
+            <summary>Gets whether the terminal outcome represents an idle-timeout navigation failure.</summary>
+        </member>
+        <member name="P:NekoLib.Navigation.Diagnostics.PageLogEntry.IsBackNavigation">
+            <summary>Gets whether this outcome belongs to a back-navigation request.</summary>
+        </member>
+        <member name="P:NekoLib.Navigation.Diagnostics.PageLogEntry.Success">
+            <summary>Gets whether navigation completed successfully.</summary>
+        </member>
+        <member name="P:NekoLib.Navigation.Diagnostics.PageLogEntry.Error">
+            <summary>Gets captured failure text, or <see langword="null"/> when none was recorded.</summary>
+        </member>
+        <member name="P:NekoLib.Navigation.Diagnostics.PageLogEntry.FailureKind">
+            <summary>Gets the normalized failure category.</summary>
+        </member>
+        <member name="P:NekoLib.Navigation.Diagnostics.PageLogEntry.RuntimeId">
+            <summary>Correlation is null for entries built through the legacy constructor.</summary>
+        </member>
+        <member name="P:NekoLib.Navigation.Diagnostics.PageLogEntry.RequestId">
+            <summary>Gets the request correlation identifier, or <see langword="null"/> for a legacy entry.</summary>
+        </member>
+        <member name="P:NekoLib.Navigation.Diagnostics.PageLogEntry.AttemptId">
+            <summary>Gets the attempt correlation identifier, or <see langword="null"/> for a legacy entry.</summary>
+        </member>
+        <member name="P:NekoLib.Navigation.Diagnostics.PageLogEntry.ParentAttemptId">
+            <summary>Gets the parent attempt identifier for a redirect child, if any.</summary>
+        </member>
+        <member name="P:NekoLib.Navigation.Diagnostics.PageLogEntry.RedirectDepth">
+            <summary>Gets the zero-based redirect depth.</summary>
+        </member>
+        <member name="P:NekoLib.Navigation.Diagnostics.PageLogEntry.Trigger">
+            <summary>Gets the request trigger name, or <see langword="null"/> for a legacy entry.</summary>
+        </member>
+        <member name="P:NekoLib.Navigation.Diagnostics.PageLogEntry.DurationMilliseconds">
+            <summary>Gets elapsed monotonic milliseconds from request start to this outcome.</summary>
+        </member>
+        <member name="M:NekoLib.Navigation.Diagnostics.PageLogEntry.#ctor(System.Type,System.String,System.Type,System.String,NekoLib.Navigation.Metadata.NavigationArgs,System.Boolean,NekoLib.Navigation.Metadata.NavigationLoadMode,NekoLib.Navigation.Metadata.PageReusePolicy,NekoLib.Navigation.Runtime.NavigationFailureKind,System.Boolean,System.Boolean,System.String)">
+            <summary>
+            Internal constructor used by tests and runtime helpers that do not carry a
+            correlated trace scope.
+            </summary>
+        </member>
+        <member name="M:NekoLib.Navigation.Diagnostics.PageLogEntry.ToString">
+            <summary>Formats a compact timestamped navigation outcome for diagnostics.</summary>
+            <returns>A single-line outcome containing direction, page names, status, load mode, and reuse policy.</returns>
+        </member>
+        <member name="T:NekoLib.Navigation.Metadata.Attributes.AllowAnonymousAttribute">
+            <summary>
+            Marks a page as exempt from the runtime's implicit authentication guard.
+            Explicit guards declared on the same page are still evaluated.
+            </summary>
+        </member>
+        <member name="T:NekoLib.Navigation.Metadata.Attributes.GuardAttribute">
+            <summary>
+            Base class for page attributes that create an <see cref="T:NekoLib.Navigation.Contracts.Guards.IGuard"/> during
+            registry construction. Built-in attributes apply <see cref="P:NekoLib.Navigation.Metadata.Attributes.GuardAttribute.RedirectTo"/>
+            to their guards; a consumer-defined attribute must implement any redirect
+            behavior in the guard it returns.
+            </summary>
+        </member>
+        <member name="P:NekoLib.Navigation.Metadata.Attributes.GuardAttribute.RedirectTo">
+            <summary>
+            Gets or sets an optional concrete <see cref="T:NekoLib.Navigation.Contracts.Pages.IPageView"/> redirect target.
+            The assignment is validated immediately.
+            </summary>
+        </member>
+        <member name="M:NekoLib.Navigation.Metadata.Attributes.GuardAttribute.CreateGuard">
+            <summary>Creates the guard represented by this attribute.</summary>
+            <returns>The guard added to the page descriptor.</returns>
+        </member>
+        <member name="T:NekoLib.Navigation.Metadata.Attributes.KeepAttachedAttribute">
+            <summary>
+            Requests that a reusable page remain attached to the visual tree when
+            navigated away from. The page must implement <c>IPageVisibility</c>;
+            otherwise the runtime falls back to detaching it.
+            </summary>
+        </member>
+        <member name="T:NekoLib.Navigation.Metadata.Attributes.PageLoadAttribute">
+            <summary>Declares when a page becomes visible relative to its loading work.</summary>
+        </member>
+        <member name="P:NekoLib.Navigation.Metadata.Attributes.PageLoadAttribute.Mode">
+            <summary>Gets the declared page load mode.</summary>
+        </member>
+        <member name="M:NekoLib.Navigation.Metadata.Attributes.PageLoadAttribute.#ctor(NekoLib.Navigation.Metadata.NavigationLoadMode)">
+            <summary>Initializes the attribute with a supported load mode.</summary>
+            <param name="mode">Load mode recorded in the page descriptor.</param>
+            <exception cref="T:System.ArgumentOutOfRangeException"><paramref name="mode"/> is not a defined <see cref="T:NekoLib.Navigation.Metadata.NavigationLoadMode"/> value.</exception>
+        </member>
+        <member name="T:NekoLib.Navigation.Metadata.Attributes.PageMetadataAttribute">
+            <summary>Declares a page's role, optional registry name, and classification tags.</summary>
+        </member>
+        <member name="P:NekoLib.Navigation.Metadata.Attributes.PageMetadataAttribute.Role">
+            <summary>
+            Logical role of the page.
+            </summary>
+        </member>
+        <member name="P:NekoLib.Navigation.Metadata.Attributes.PageMetadataAttribute.Name">
+            <summary>
+            Optional explicit name override.
+            </summary>
+        </member>
+        <member name="P:NekoLib.Navigation.Metadata.Attributes.PageMetadataAttribute.Tags">
+            <summary>
+            Optional classification tags.
+            </summary>
+        </member>
+        <member name="T:NekoLib.Navigation.Metadata.Attributes.PageReuseAttribute">
+            <summary>
+            Declares how the runtime caches the page instance:
+            <see cref="F:NekoLib.Navigation.Metadata.PageReusePolicy.Transient"/> (new each navigation, disposed on
+            leave), <see cref="F:NekoLib.Navigation.Metadata.PageReusePolicy.StrongSingleton"/> (one strong-referenced
+            instance for the context lifetime), or <see cref="F:NekoLib.Navigation.Metadata.PageReusePolicy.WeakSingleton"/>
+            (one weakly-referenced instance reused while still alive, recreated after GC).
+            <para>
+            The bootstrap DSL (<c>.Transient()</c> / <c>.StrongSingleton()</c> /
+            <c>.WeakSingleton()</c>) overrides this attribute.
+            </para>
+            </summary>
+        </member>
+        <member name="P:NekoLib.Navigation.Metadata.Attributes.PageReuseAttribute.Policy">
+            <summary>Gets the declared reuse policy.</summary>
+        </member>
+        <member name="M:NekoLib.Navigation.Metadata.Attributes.PageReuseAttribute.#ctor(NekoLib.Navigation.Metadata.PageReusePolicy)">
+            <summary>Initializes the attribute with a supported reuse policy.</summary>
+            <param name="policy">Reuse policy recorded in the page descriptor.</param>
+            <exception cref="T:System.ArgumentOutOfRangeException"><paramref name="policy"/> is not a defined <see cref="T:NekoLib.Navigation.Metadata.PageReusePolicy"/> value.</exception>
+        </member>
+        <member name="T:NekoLib.Navigation.Metadata.Attributes.PageTimeoutAttribute">
+            <summary>
+            Declares the idle timeout, in seconds, of inactivity that returns the app
+            to the idle page. Only valid on the idle page itself (a page with
+            <see cref="F:NekoLib.Navigation.Metadata.PageRole.Idle"/>, the <c>idle</c> tag, or a name containing
+            "Idle"); the bootstrap throws if it is applied elsewhere.
+            <para>
+            Precedence (highest first): the bootstrap DSL <c>.IdleTimeout(seconds)</c>
+            overrides this attribute, which overrides the global
+            <c>UseIdleTimeout(milliseconds)</c> fallback.
+            </para>
+            </summary>
+        </member>
+        <member name="P:NekoLib.Navigation.Metadata.Attributes.PageTimeoutAttribute.Seconds">
+            <summary>Idle timeout in seconds.</summary>
+        </member>
+        <member name="M:NekoLib.Navigation.Metadata.Attributes.PageTimeoutAttribute.#ctor(System.Int32)">
+            <summary>Initializes the idle-page timeout declaration.</summary>
+            <param name="seconds">Positive inactivity timeout in seconds.</param>
+            <exception cref="T:System.ArgumentOutOfRangeException"><paramref name="seconds"/> is not positive.</exception>
+        </member>
+        <member name="T:NekoLib.Navigation.Metadata.Attributes.RequireAllPermissionsAttribute">
+            <summary>Requires every configured permission before entering the attributed page.</summary>
+        </member>
+        <member name="M:NekoLib.Navigation.Metadata.Attributes.RequireAllPermissionsAttribute.#ctor(System.String[])">
+            <summary>Initializes the attribute with the complete required permission set.</summary>
+            <param name="permissions">Permission names copied and validated immediately; an empty set allows access.</param>
+        </member>
+        <member name="M:NekoLib.Navigation.Metadata.Attributes.RequireAllPermissionsAttribute.CreateGuard">
+            <inheritdoc />
+        </member>
+        <member name="T:NekoLib.Navigation.Metadata.Attributes.RequireAnyPermissionsAttribute">
+            <summary>Requires at least one configured permission before entering the attributed page.</summary>
+        </member>
+        <member name="M:NekoLib.Navigation.Metadata.Attributes.RequireAnyPermissionsAttribute.#ctor(System.String[])">
+            <summary>Initializes the attribute with alternative permission names.</summary>
+            <param name="permissions">Permission names copied and validated immediately; an empty set allows access.</param>
+        </member>
+        <member name="M:NekoLib.Navigation.Metadata.Attributes.RequireAnyPermissionsAttribute.CreateGuard">
+            <inheritdoc />
+        </member>
+        <member name="T:NekoLib.Navigation.Metadata.Attributes.RequireAuthenticatedAttribute">
+            <summary>Requires the built-in navigation session to be authenticated.</summary>
+        </member>
+        <member name="M:NekoLib.Navigation.Metadata.Attributes.RequireAuthenticatedAttribute.CreateGuard">
+            <inheritdoc />
+        </member>
+        <member name="T:NekoLib.Navigation.Metadata.Attributes.RequirePermissionAttribute">
+            <summary>Requires one named permission before entering the attributed page.</summary>
+        </member>
+        <member name="P:NekoLib.Navigation.Metadata.Attributes.RequirePermissionAttribute.Permission">
+            <summary>Gets the required permission name.</summary>
+        </member>
+        <member name="M:NekoLib.Navigation.Metadata.Attributes.RequirePermissionAttribute.#ctor(System.String)">
+            <summary>Initializes a deny-only permission requirement.</summary>
+            <param name="permission">Non-empty permission name.</param>
+        </member>
+        <member name="M:NekoLib.Navigation.Metadata.Attributes.RequirePermissionAttribute.#ctor(System.String,System.Type)">
+            <summary>Initializes a permission requirement with a concrete redirect page.</summary>
+            <param name="permission">Non-empty permission name.</param>
+            <param name="redirect">Concrete <see cref="T:NekoLib.Navigation.Contracts.Pages.IPageView"/> type used when permission is missing.</param>
+        </member>
+        <member name="M:NekoLib.Navigation.Metadata.Attributes.RequirePermissionAttribute.CreateGuard">
+            <inheritdoc />
+        </member>
+        <member name="T:NekoLib.Navigation.Metadata.Attributes.RequireRoleAttribute">
+            <summary>Requires one named role before entering the attributed page.</summary>
+        </member>
+        <member name="P:NekoLib.Navigation.Metadata.Attributes.RequireRoleAttribute.Role">
+            <summary>Gets the required role name.</summary>
+        </member>
+        <member name="M:NekoLib.Navigation.Metadata.Attributes.RequireRoleAttribute.#ctor(System.String)">
+            <summary>Initializes a deny-only role requirement.</summary>
+            <param name="role">Non-empty role name.</param>
+        </member>
+        <member name="M:NekoLib.Navigation.Metadata.Attributes.RequireRoleAttribute.CreateGuard">
+            <inheritdoc />
+        </member>
+        <member name="T:NekoLib.Navigation.Metadata.IdlePageRules">
+            <summary>
+            Single source of truth for "which registered page is the idle page". Shared
+            by the runtime (idle/timeout navigation) and the bootstrap (idle-timeout
+            wiring + <c>[PageTimeout]</c> placement validation) so the two never drift.
+            </summary>
+        </member>
+        <member name="M:NekoLib.Navigation.Metadata.IdlePageRules.IsIdleCandidate(NekoLib.Navigation.Metadata.PageDescriptor)">
+            <summary>
+            True when a page qualifies as the idle page. Any one condition is enough
+            (order independent):
+            <list type="bullet">
+            <item><description><see cref="F:NekoLib.Navigation.Metadata.PageRole.Idle"/> (set via <c>.AsIdle()</c> / <c>SetIdle&lt;T&gt;()</c>)</description></item>
+            <item><description>carries the <c>idle</c> tag</description></item>
+            <item><description>its <see cref="P:NekoLib.Navigation.Metadata.PageDescriptor.Name"/> contains "idle" (covers <c>Idle</c>, <c>IdlePage</c>, ...)</description></item>
+            </list>
+            </summary>
+        </member>
+        <member name="M:NekoLib.Navigation.Metadata.IdlePageRules.Resolve(System.Collections.Generic.IEnumerable{NekoLib.Navigation.Metadata.PageDescriptor})">
+            <summary>
+            Resolves the idle descriptor by priority: explicit role first, then the
+            <c>idle</c> tag, then the name convention. Returns <c>null</c> when no page
+            qualifies. "MainPage" is deliberately not a fallback — a hub page is not
+            the same as the page the runtime drops back to on inactivity.
+            </summary>
+        </member>
+        <member name="T:NekoLib.Navigation.Metadata.NavigationArgs">
+            <summary>
+            Immutable navigation request passed from a call site to the runtime.
+            Carries the optional user <see cref="P:NekoLib.Navigation.Metadata.NavigationArgs.Payload"/>, the requested
+            <see cref="P:NekoLib.Navigation.Metadata.NavigationArgs.LoadMode"/>, and the <see cref="P:NekoLib.Navigation.Metadata.NavigationArgs.IsBackNavigation"/> flag the
+            runtime sets when this request is a history back-step. Once the target is
+            resolved, its immutable <c>PageDescriptor.LoadMode</c> is authoritative; the
+            runtime passes an effective copy of these arguments to events and page hooks.
+            Instances are created via the static factories and are never mutated after
+            construction, so they are safe to share across threads.
+            </summary>
+        </member>
+        <member name="F:NekoLib.Navigation.Metadata.NavigationArgs.Empty">
+            <summary>Gets the shared request with no payload and immediate display requested.</summary>
+        </member>
+        <member name="P:NekoLib.Navigation.Metadata.NavigationArgs.Payload">
+            <summary>
+            Caller-supplied payload. On a back-navigation (<see cref="P:NekoLib.Navigation.Metadata.NavigationArgs.IsBackNavigation"/>
+            is <c>true</c>) this carries the state previously captured by
+            <c>IPageStateful.CaptureState()</c>; the runtime also pushes it through
+            <c>IPageStateful.RestoreState(object)</c> before the page's
+            <c>OnNavigatedToAsync</c> runs, so stateful pages should prefer that channel.
+            </summary>
+        </member>
+        <member name="P:NekoLib.Navigation.Metadata.NavigationArgs.LoadMode">
+            <summary>
+            Requested load mode before registry lookup, and the descriptor-effective
+            mode on arguments delivered by the runtime to events and lifecycle hooks.
+            </summary>
+        </member>
+        <member name="P:NekoLib.Navigation.Metadata.NavigationArgs.IsBackNavigation">
+            <summary>
+            <c>true</c> when the runtime is replaying a history entry via <c>GoBack</c>.
+            In that case <see cref="P:NekoLib.Navigation.Metadata.NavigationArgs.Payload"/> is the restored state blob (see its docs).
+            Forward navigations are always <c>false</c>.
+            </summary>
+        </member>
+        <member name="P:NekoLib.Navigation.Metadata.NavigationArgs.Timing">
+            <summary>
+            Optional application-owned timing correlation. Custom guards can report
+            authentication completion without exposing authentication or API details
+            to the Navigation runtime.
+            </summary>
+        </member>
+        <member name="M:NekoLib.Navigation.Metadata.NavigationArgs.Default(System.Object)">
+            <summary>
+            Requests immediate display. Registered descriptor metadata remains
+            authoritative after the target is resolved.
+            </summary>
+        </member>
+        <member name="M:NekoLib.Navigation.Metadata.NavigationArgs.Back(System.Object)">
+            <summary>
+            Back-navigation request created by the runtime when replaying a history
+            entry. <paramref name="state"/> is the blob captured by
+            <c>IPageStateful.CaptureState()</c>; it is delivered both via
+            <see cref="P:NekoLib.Navigation.Metadata.NavigationArgs.Payload"/> and via <c>IPageStateful.RestoreState(object)</c>.
+            </summary>
+        </member>
+        <member name="M:NekoLib.Navigation.Metadata.NavigationArgs.WithTiming(NekoLib.Navigation.Telemetry.NavigationTimingContext)">
+            <summary>
+            Returns a request copy correlated with application-supplied page-switch
+            timing checkpoints.
+            </summary>
+            <param name="timing">Application-owned timing correlation to attach.</param>
+            <returns>A new immutable request carrying <paramref name="timing"/>.</returns>
+            <exception cref="T:System.ArgumentNullException"><paramref name="timing"/> is <see langword="null"/>.</exception>
+        </member>
+        <member name="M:NekoLib.Navigation.Metadata.NavigationArgs.WithLoadMode(NekoLib.Navigation.Metadata.NavigationLoadMode)">
+            <summary>
+            Creates the runtime-effective arguments after descriptor resolution while
+            preserving the caller payload and the back-navigation marker.
+            </summary>
+        </member>
+        <member name="T:NekoLib.Navigation.Metadata.NavigationLoadMode">
+            <summary>
+            Defines when page loading occurs relative to UI attachment.
+            
+            This controls perceived responsiveness vs. preload behavior.
+            </summary>
+        </member>
+        <member name="F:NekoLib.Navigation.Metadata.NavigationLoadMode.ShowImmediately">
+            <summary>
+            Attach immediately, then load synchronously.
+            </summary>
+        </member>
+        <member name="F:NekoLib.Navigation.Metadata.NavigationLoadMode.LoadBeforeShow">
+            <summary>
+            Fully load before attaching to UI.
+            </summary>
+        </member>
+        <member name="F:NekoLib.Navigation.Metadata.NavigationLoadMode.LoadInBackground">
+            <summary>
+            Attach immediately and load asynchronously.
+            </summary>
+        </member>
+        <member name="T:NekoLib.Navigation.Metadata.NavigationResult">
+            <summary>
+            Immutable completion result for one forward navigation request. Operational,
+            registration, loading, and lifecycle failures still throw; guard denial and
+            redirect are normal outcomes represented here.
+            </summary>
+        </member>
+        <member name="P:NekoLib.Navigation.Metadata.NavigationResult.RequestedPage">
+            <summary>The page type supplied by the caller.</summary>
+        </member>
+        <member name="P:NekoLib.Navigation.Metadata.NavigationResult.FinalPage">
+            <summary>
+            The page that completed its lifecycle, or <c>null</c> when the request was
+            denied without navigating a page.
+            </summary>
+        </member>
+        <member name="P:NekoLib.Navigation.Metadata.NavigationResult.Succeeded">
+            <summary>True when a page completed the synchronous navigation lifecycle.</summary>
+        </member>
+        <member name="P:NekoLib.Navigation.Metadata.NavigationResult.WasRedirected">
+            <summary>True when at least one guard redirected the original request.</summary>
+        </member>
+        <member name="P:NekoLib.Navigation.Metadata.NavigationResult.DenialReason">
+            <summary>Optional reason for the terminal guard denial.</summary>
+        </member>
+        <member name="T:NekoLib.Navigation.Metadata.PageDescriptor">
+            <summary>
+            Immutable metadata describing a registered page. Built during bootstrap by
+            merging descriptor defaults, attributes, and manual configuration.
+            </summary>
+        </member>
+        <member name="P:NekoLib.Navigation.Metadata.PageDescriptor.PageType">
+            <summary>Concrete page type registered with the runtime.</summary>
+        </member>
+        <member name="P:NekoLib.Navigation.Metadata.PageDescriptor.Name">
+            <summary>Logical name used for lookup, diagnostics, and history display.</summary>
+        </member>
+        <member name="P:NekoLib.Navigation.Metadata.PageDescriptor.Role">
+            <summary>Semantic role such as normal or idle page.</summary>
+        </member>
+        <member name="P:NekoLib.Navigation.Metadata.PageDescriptor.ReusePolicy">
+            <summary>Instance reuse policy used by the runtime page cache.</summary>
+        </member>
+        <member name="P:NekoLib.Navigation.Metadata.PageDescriptor.IdleTimeoutSeconds">
+            <summary>
+            Idle timeout in seconds declared on the idle page, or <c>null</c> when the
+            page declares none. Only the idle page may carry a value (enforced at
+            bootstrap); it overrides the global <c>UseIdleTimeout(milliseconds)</c>.
+            </summary>
+        </member>
+        <member name="P:NekoLib.Navigation.Metadata.PageDescriptor.LoadMode">
+            <summary>Preferred load timing for pages that implement background loading.</summary>
+        </member>
+        <member name="P:NekoLib.Navigation.Metadata.PageDescriptor.AllowAnonymous">
+            <summary>Whether authentication/authorization guards should be bypassed.</summary>
+        </member>
+        <member name="P:NekoLib.Navigation.Metadata.PageDescriptor.Tags">
+            <summary>
+            Classification tags used for querying and grouping.
+            </summary>
+        </member>
+        <member name="P:NekoLib.Navigation.Metadata.PageDescriptor.Guard">
+            <summary>
+            Navigation guard pipeline. <c>null</c> means no restrictions.
+            </summary>
+        </member>
+        <member name="P:NekoLib.Navigation.Metadata.PageDescriptor.KeepAttachedWhenHidden">
+            <summary>
+            When true, the runtime hides the page but keeps it attached when another
+            page replaces it, provided the page is reusable, not disposed, and
+            implements <c>IPageVisibility</c>. Otherwise it is detached.
+            </summary>
+        </member>
+        <member name="T:NekoLib.Navigation.Metadata.PageDescriptorBuilder">
+            <summary>
+            Mutable composition object used to construct one validated immutable
+            <see cref="T:NekoLib.Navigation.Metadata.PageDescriptor"/>. Manual configuration runs after attributes.
+            </summary>
+        </member>
+        <member name="P:NekoLib.Navigation.Metadata.PageDescriptorBuilder.PageType">
+            <summary>Gets the concrete page type being described.</summary>
+        </member>
+        <member name="P:NekoLib.Navigation.Metadata.PageDescriptorBuilder.Name">
+            <summary>Gets or sets the unique case-insensitive registry name.</summary>
+        </member>
+        <member name="P:NekoLib.Navigation.Metadata.PageDescriptorBuilder.Role">
+            <summary>Gets or sets the page's logical role.</summary>
+        </member>
+        <member name="P:NekoLib.Navigation.Metadata.PageDescriptorBuilder.ReusePolicy">
+            <summary>Gets or sets the page instance reuse policy.</summary>
+        </member>
+        <member name="P:NekoLib.Navigation.Metadata.PageDescriptorBuilder.IdleTimeoutSeconds">
+            <summary>
+            Idle timeout in seconds for the idle page; <c>null</c> means "not declared".
+            Set by <c>[PageTimeout]</c> (attribute phase) or by the DSL
+            <c>.IdleTimeout(seconds)</c> (manual phase, which overrides the attribute).
+            </summary>
+        </member>
+        <member name="P:NekoLib.Navigation.Metadata.PageDescriptorBuilder.LoadMode">
+            <summary>Gets or sets when the page becomes visible relative to loading.</summary>
+        </member>
+        <member name="P:NekoLib.Navigation.Metadata.PageDescriptorBuilder.AllowAnonymous">
+            <summary>Gets or sets whether the implicit authentication guard is omitted.</summary>
+        </member>
+        <member name="P:NekoLib.Navigation.Metadata.PageDescriptorBuilder.KeepAttachedWhenHidden">
+            <summary>Gets or sets whether the host retains the native view while the page is hidden.</summary>
+        </member>
+        <member name="M:NekoLib.Navigation.Metadata.PageDescriptorBuilder.AddTag(System.String)">
+            <summary>Adds a classification tag to the descriptor.</summary>
+            <param name="tag">Non-empty tag; duplicates are retained in insertion order.</param>
+            <exception cref="T:System.ArgumentException"><paramref name="tag"/> is null, empty, or whitespace.</exception>
+        </member>
+        <member name="M:NekoLib.Navigation.Metadata.PageDescriptorBuilder.AddGuard(NekoLib.Navigation.Contracts.Guards.IGuard)">
+            <summary>Adds a guard to the ordered conjunction evaluated for the page.</summary>
+            <param name="guard">Guard instance retained by the resulting descriptor.</param>
+            <exception cref="T:System.ArgumentNullException"><paramref name="guard"/> is <see langword="null"/>.</exception>
+        </member>
+        <member name="M:NekoLib.Navigation.Metadata.PageDescriptorBuilder.Build">
+            <summary>Validates the accumulated metadata and creates an immutable descriptor.</summary>
+            <returns>The descriptor, with multiple guards composed in insertion order by <see cref="T:NekoLib.Navigation.Runtime.Guards.AndGuard"/>.</returns>
+            <exception cref="T:System.InvalidOperationException">The page type or a configured enum, name, or idle timeout is invalid.</exception>
+        </member>
+        <member name="T:NekoLib.Navigation.Metadata.PageHistoryEntry">
+            <summary>
+            Snapshot stored in navigation history for a page that can be revisited with
+            <c>GoBackAsync</c>. The state value is captured from <c>IPageStateful</c>
+            when available and passed back to the page during back-navigation.
+            </summary>
+        </member>
+        <member name="P:NekoLib.Navigation.Metadata.PageHistoryEntry.PageType">
+            <summary>Concrete page type to recreate or resolve from cache.</summary>
+        </member>
+        <member name="P:NekoLib.Navigation.Metadata.PageHistoryEntry.PageName">
+            <summary>Logical page name captured for diagnostics and history display.</summary>
+        </member>
+        <member name="P:NekoLib.Navigation.Metadata.PageHistoryEntry.State">
+            <summary>
+            Page-owned history state. This is not the original forward-navigation
+            payload; it is the value returned by <c>IPageStateful.CaptureState()</c>.
+            </summary>
+        </member>
+        <member name="P:NekoLib.Navigation.Metadata.PageHistoryEntry.Timestamp">
+            <summary>Time the history entry was created.</summary>
+        </member>
+        <member name="T:NekoLib.Navigation.Metadata.PageReusePolicy">
+            <summary>
+            Defines how page instances are reused by the navigation runtime.
+            </summary>
+        </member>
+        <member name="F:NekoLib.Navigation.Metadata.PageReusePolicy.Transient">
+            <summary>
+            Always create a new instance and dispose it when detached.
+            </summary>
+        </member>
+        <member name="F:NekoLib.Navigation.Metadata.PageReusePolicy.WeakSingleton">
+            <summary>
+            Keep a weakly referenced instance that may be reused while it remains
+            alive and undisposed; recreated after the GC reclaims it.
+            </summary>
+        </member>
+        <member name="F:NekoLib.Navigation.Metadata.PageReusePolicy.StrongSingleton">
+            <summary>
+            Keep one strongly referenced instance for the lifetime of the navigation
+            context, or until the runtime is reset/disposed.
+            </summary>
+        </member>
+        <member name="T:NekoLib.Navigation.Metadata.PageRole">
+            <summary>
+            Logical role of a page within the navigation system.
+            
+            This does NOT affect presentation or caching.
+            It defines semantic identity used by registry,
+            timeout resolution, and flow logic.
+            </summary>
+        </member>
+        <member name="F:NekoLib.Navigation.Metadata.PageRole.Normal">
+            <summary>
+            Standard navigable page.
+            </summary>
+        </member>
+        <member name="F:NekoLib.Navigation.Metadata.PageRole.Idle">
+            <summary>
+            Idle / default-state page. The system returns here when the user
+            is inactive (idle timeout) and uses it as the fallback or reset
+            target. Replaces the older "Home" name to make the semantics
+            explicit. This is not necessarily the app's launch page; it is
+            the page the runtime falls back to when there is nothing else
+            to show.
+            </summary>
+        </member>
+        <member name="T:NekoLib.Navigation.NavigationService">
+            <summary>
+            Static facade over the active navigation context created by
+            <see cref="M:NekoLib.Navigation.Bootstrap.PageNavBootstrap.Start"/>. This is the intended
+            application-facing entrypoint for view-models and code-behind after
+            bootstrap has completed.
+            </summary>
+        </member>
+        <member name="P:NekoLib.Navigation.NavigationService.Current">
+            <summary>Gets the current page, or <see langword="null"/> before mounting or after teardown.</summary>
+        </member>
+        <member name="P:NekoLib.Navigation.NavigationService.Session">
+            <summary>
+            The framework-owned mutable session. Use
+            <c>NavigationService.Session.SignIn("admin")</c> / <c>SignOut()</c> from
+            view-models; role/auth guards see the change immediately on the next
+            navigation.
+            </summary>
+            <exception cref="T:System.InvalidOperationException">No context is currently mounted.</exception>
+        </member>
+        <member name="P:NekoLib.Navigation.NavigationService.History">
+            <summary>Back/forward stacks for the active context.</summary>
+            <exception cref="T:System.InvalidOperationException">No context is currently mounted.</exception>
+        </member>
+        <member name="P:NekoLib.Navigation.NavigationService.CanGoBack">
+            <summary>True when there is at least one entry on the back-stack.</summary>
+            <exception cref="T:System.InvalidOperationException">No context is currently mounted.</exception>
+        </member>
+        <member name="P:NekoLib.Navigation.NavigationService.Events">
+            <summary>
+            Navigation diagnostics hub (NavigationLogged / GuardDenied). Use this
+            instead of holding a reference to the NavigationContext just to subscribe.
+            </summary>
+            <exception cref="T:System.InvalidOperationException">No context is currently mounted.</exception>
+        </member>
+        <member name="E:NekoLib.Navigation.NavigationService.Navigating">
+            <summary>
+            Raised on the UI thread after target resolution and before guard
+            evaluation. Arguments contain descriptor-effective metadata.
+            Subscriber exceptions are isolated.
+            </summary>
+        </member>
+        <member name="E:NekoLib.Navigation.NavigationService.Navigated">
+            <summary>
+            Raised on the UI thread after the target completes its synchronous
+            navigation lifecycle. Subscriber exceptions are isolated.
+            </summary>
+        </member>
+        <member name="E:NekoLib.Navigation.NavigationService.NavigationFailed">
+            <summary>
+            Raised for navigation exceptions after diagnostics capture. Guard
+            denials and normal redirects are outcomes, not failures.
+            </summary>
+        </member>
+        <member name="E:NekoLib.Navigation.NavigationService.CurrentChanged">
+            <summary>Raised after the current page reference changes; the value may be <see langword="null"/> during teardown.</summary>
+        </member>
+        <member name="E:NekoLib.Navigation.NavigationService.HistoryChanged">
+            <summary>Raised after a committed change to the active context's history stacks.</summary>
+        </member>
+        <member name="E:NekoLib.Navigation.NavigationService.OnFirstPageAttached">
+            <summary>Raised when the first native page view becomes attached to an empty host.</summary>
+        </member>
+        <member name="E:NekoLib.Navigation.NavigationService.OnNoPageAttached">
+            <summary>Raised when no page views remain attached to the host.</summary>
+        </member>
+        <member name="E:NekoLib.Navigation.NavigationService.OnNoPageVisible">
+            <summary>Raised when attached page views exist but none is visible.</summary>
+        </member>
+        <member name="M:NekoLib.Navigation.NavigationService.Shutdown">
+            <summary>
+            Stops admission, waits for admitted operations, tears down the runtime,
+            releases composition lifetimes, and clears every static subscriber.
+            Concurrent callers receive the same task.
+            </summary>
+            <returns>A task that completes when the static facade is fully unmounted.</returns>
+        </member>
+        <member name="M:NekoLib.Navigation.NavigationService.SwitchPage``1(NekoLib.Navigation.Metadata.NavigationArgs)">
+            <summary>
+            Navigate to a registered page using an immutable request and return its
+            normal success, denial, or redirect outcome.
+            </summary>
+        </member>
+        <member name="M:NekoLib.Navigation.NavigationService.SwitchPage(System.Type,NekoLib.Navigation.Metadata.NavigationArgs)">
+            <summary>
+            Navigate to a registered runtime page type using an immutable request.
+            </summary>
+        </member>
+        <member name="M:NekoLib.Navigation.NavigationService.GoIdleAsync">
+            <summary>Navigate to the configured idle page if one can be resolved.</summary>
+        </member>
+        <member name="M:NekoLib.Navigation.NavigationService.GoBackAsync">
+            <summary>Navigate to the most recent back-stack entry, if any.</summary>
+        </member>
+        <member name="M:NekoLib.Navigation.NavigationService.ResetAsync">
+            <summary>
+            Tears down every page (current, cached, overlays), clears history, and
+            leaves the runtime ready to navigate again. The context, session and
+            adapter stay alive; use <see cref="M:NekoLib.Navigation.NavigationService.Shutdown"/> if you want a full
+            teardown.
+            </summary>
+        </member>
+        <member name="M:NekoLib.Navigation.NavigationService.ShowToast``1(System.Object,System.Int32)">
+            <summary>Show a non-blocking toast surface.</summary>
+        </member>
+        <member name="M:NekoLib.Navigation.NavigationService.DismissCurrentToast">
+            <summary>Dismiss the current toast, if one is visible.</summary>
+        </member>
+        <member name="M:NekoLib.Navigation.NavigationService.ShowDialogAsync``1(System.Object)">
+            <summary>Show a modal binary dialog and await its confirm/cancel result.</summary>
+        </member>
+        <member name="M:NekoLib.Navigation.NavigationService.ShowPromptAsync``2(System.Object)">
+            <summary>Show a modal prompt and await its typed result.</summary>
+        </member>
+        <member name="M:NekoLib.Navigation.NavigationService.ShowPopoverAsync``1(System.Object)">
+            <summary>Show a non-blocking popover and await its completion result.</summary>
+        </member>
+        <member name="T:NekoLib.Navigation.Runtime.Core.NavigationContext">
+            <summary>
+            Navigation-scoped state created by <c>PageNavBootstrap.Start()</c>.
+            Consumers usually access it through <c>NavigationService</c>.
+            </summary>
+        </member>
+        <member name="P:NekoLib.Navigation.Runtime.Core.NavigationContext.Host">
+            <summary>Gets the platform page host owned by this context.</summary>
+        </member>
+        <member name="P:NekoLib.Navigation.Runtime.Core.NavigationContext.Services">
+            <summary>Gets the locked context-scoped service registry.</summary>
+        </member>
+        <member name="P:NekoLib.Navigation.Runtime.Core.NavigationContext.Registry">
+            <summary>Gets the immutable page metadata registry.</summary>
+        </member>
+        <member name="P:NekoLib.Navigation.Runtime.Core.NavigationContext.History">
+            <summary>Gets the mutable back/forward history owned by this context.</summary>
+        </member>
+        <member name="P:NekoLib.Navigation.Runtime.Core.NavigationContext.Session">
+            <summary>Gets the built-in mutable authentication session.</summary>
+        </member>
+        <member name="P:NekoLib.Navigation.Runtime.Core.NavigationContext.User">
+            <summary>Gets the session through the read-only guard contract.</summary>
+        </member>
+        <member name="P:NekoLib.Navigation.Runtime.Core.NavigationContext.Platform">
+            <summary>Gets the platform adapter used to compose this context.</summary>
+        </member>
+        <member name="P:NekoLib.Navigation.Runtime.Core.NavigationContext.Diagnostics">
+            <summary>Gets the context-owned diagnostics publisher.</summary>
+        </member>
+        <member name="P:NekoLib.Navigation.Runtime.Core.NavigationContext.Logger">
+            <summary>Optional independent logging writer selected at composition.</summary>
+        </member>
+        <member name="P:NekoLib.Navigation.Runtime.Core.NavigationContext.Events">
+            <summary>Gets the public subscriber-safe navigation outcome hub.</summary>
+        </member>
+        <member name="P:NekoLib.Navigation.Runtime.Core.NavigationRuntime.Current">
+            <summary>
+            The current visible page.
+            </summary>
+        </member>
+        <member name="M:NekoLib.Navigation.Runtime.Core.NavigationRuntime.ExecuteSafeOnUiAsync(System.Func{System.Threading.Tasks.Task})">
+            <summary>
+            Reports dispatch failure to the shutdown awaiter. Native UI teardown
+            must never be substituted onto a worker when its owner is unreachable.
+            Applications must await shutdown before stopping the UI message loop.
+            </summary>
+        </member>
+        <member name="T:NekoLib.Navigation.Runtime.Factories.PageFactory">
+            <summary>
+            Responsible ONLY for creating page instances.
+            </summary>
+        </member>
+        <member name="P:NekoLib.Navigation.Runtime.Factories.PageFactory.AllowUnregisteredPages">
+            <summary>
+            If true, page types not explicitly registered will be created via default ctor.
+            This is intended for migration / demos. Prefer explicit registration.
+            </summary>
+        </member>
+        <member name="M:NekoLib.Navigation.Runtime.Factories.PageFactory.Register``1">
+            <summary>Registers the public parameterless constructor for a page type.</summary>
+            <typeparam name="T">Page type to create.</typeparam>
+        </member>
+        <member name="M:NekoLib.Navigation.Runtime.Factories.PageFactory.Register(System.Type,System.Func{NekoLib.Navigation.Contracts.Pages.IPageView})">
+            <summary>Registers or replaces the factory for a page type.</summary>
+            <param name="pageType">Type implementing <see cref="T:NekoLib.Navigation.Contracts.Pages.IPageView"/>.</param>
+            <param name="factory">Factory invoked for every requested instance; it must return a compatible non-null view.</param>
+            <exception cref="T:System.ArgumentNullException"><paramref name="pageType"/> or <paramref name="factory"/> is <see langword="null"/>.</exception>
+            <exception cref="T:System.InvalidOperationException"><paramref name="pageType"/> does not implement <see cref="T:NekoLib.Navigation.Contracts.Pages.IPageView"/>.</exception>
+        </member>
+        <member name="M:NekoLib.Navigation.Runtime.Factories.PageFactory.AutoWireFromRegistry(System.Collections.Generic.IEnumerable{System.Type},System.Func{System.Type,NekoLib.Navigation.Contracts.Pages.IPageView})">
+            <summary>Creates a factory with registrations for every supplied registry page type.</summary>
+            <param name="registeredPageTypes">Page types enumerated and registered immediately.</param>
+            <param name="defaultFactory">Optional application factory; the public parameterless constructor is used when omitted.</param>
+            <returns>A new mutable page factory.</returns>
+            <exception cref="T:System.ArgumentNullException"><paramref name="registeredPageTypes"/> is <see langword="null"/>.</exception>
+        </member>
+        <member name="M:NekoLib.Navigation.Runtime.Factories.PageFactory.Create(System.Type)">
+            <summary>Creates one page instance through a registered factory or the enabled fallback.</summary>
+            <param name="pageType">Concrete page type to create.</param>
+            <returns>The newly created page instance.</returns>
+            <exception cref="T:System.ArgumentNullException"><paramref name="pageType"/> is <see langword="null"/>.</exception>
+            <exception cref="T:System.InvalidOperationException">The type is invalid, unregistered while fallback is disabled, or its factory fails.</exception>
+        </member>
+        <member name="M:NekoLib.Navigation.Runtime.Factories.PageFactory.Create``1">
+            <summary>Creates one page instance through the registration for <typeparamref name="T"/>.</summary>
+            <typeparam name="T">Concrete page type to create.</typeparam>
+            <returns>The newly created page instance.</returns>
+        </member>
+        <member name="T:NekoLib.Navigation.Runtime.Guards.AndGuard">
+            <summary>
+            Evaluates guards in order and returns the first denial or redirect; an
+            empty collection allows navigation.
+            </summary>
+        </member>
+        <member name="M:NekoLib.Navigation.Runtime.Guards.AndGuard.#ctor(NekoLib.Navigation.Contracts.Guards.IGuard[])">
+            <summary>Initializes the conjunction with a defensive copy of its guards.</summary>
+            <param name="guards">Ordered guards; null elements are rejected.</param>
+        </member>
+        <member name="M:NekoLib.Navigation.Runtime.Guards.AndGuard.EvaluateAsync(NekoLib.Navigation.Contracts.Guards.GuardContext)">
+            <inheritdoc />
+        </member>
+        <member name="T:NekoLib.Navigation.Runtime.Guards.OrGuard">
+            <summary>
+            Evaluates guards in order until one allows navigation; when all deny, the
+            last denial is returned. An empty collection denies navigation.
+            </summary>
+        </member>
+        <member name="M:NekoLib.Navigation.Runtime.Guards.OrGuard.#ctor(NekoLib.Navigation.Contracts.Guards.IGuard[])">
+            <summary>Initializes the disjunction with a defensive copy of its guards.</summary>
+            <param name="guards">Ordered guards; null elements are rejected.</param>
+        </member>
+        <member name="M:NekoLib.Navigation.Runtime.Guards.OrGuard.EvaluateAsync(NekoLib.Navigation.Contracts.Guards.GuardContext)">
+            <inheritdoc />
+        </member>
+        <member name="T:NekoLib.Navigation.Runtime.Guards.RequireAuthenticatedGuard">
+            <summary>
+            Denies navigation unless the session is authenticated. The denial carries a
+            stable reason so <c>GuardDeniedEvent</c>, Logging, and Inspection can explain
+            the refusal, matching the reasons the role and permission guards already
+            report.
+            </summary>
+        </member>
+        <member name="M:NekoLib.Navigation.Runtime.Guards.RequireAuthenticatedGuard.EvaluateAsync(NekoLib.Navigation.Contracts.Guards.GuardContext)">
+            <inheritdoc />
+        </member>
+        <member name="T:NekoLib.Navigation.Runtime.Guards.RequireAllPermissionsGuard">
+            <summary>Allows navigation only when the user has every configured permission.</summary>
+        </member>
+        <member name="M:NekoLib.Navigation.Runtime.Guards.RequireAllPermissionsGuard.#ctor(System.String[])">
+            <summary>Initializes the guard with a defensive copy of required names.</summary>
+            <param name="requiredPermissions">Permission names; an empty set allows navigation.</param>
+        </member>
+        <member name="M:NekoLib.Navigation.Runtime.Guards.RequireAllPermissionsGuard.EvaluateAsync(NekoLib.Navigation.Contracts.Guards.GuardContext)">
+            <inheritdoc />
+        </member>
+        <member name="T:NekoLib.Navigation.Runtime.Guards.RequireAnyPermissionGuard">
+            <summary>Allows navigation when the user has at least one configured permission.</summary>
+        </member>
+        <member name="M:NekoLib.Navigation.Runtime.Guards.RequireAnyPermissionGuard.#ctor(System.String[])">
+            <summary>Initializes the guard with a defensive copy of alternative names.</summary>
+            <param name="requiredPermissions">Permission names; an empty set allows navigation.</param>
+        </member>
+        <member name="M:NekoLib.Navigation.Runtime.Guards.RequireAnyPermissionGuard.EvaluateAsync(NekoLib.Navigation.Contracts.Guards.GuardContext)">
+            <inheritdoc />
+        </member>
+        <member name="T:NekoLib.Navigation.Runtime.Guards.RequirePermissionGuard">
+            <summary>Requires one named permission and optionally redirects when it is absent.</summary>
+        </member>
+        <member name="M:NekoLib.Navigation.Runtime.Guards.RequirePermissionGuard.#ctor(System.String,System.Type)">
+            <summary>Initializes the permission requirement.</summary>
+            <param name="permission">Non-empty permission name.</param>
+            <param name="redirect">Optional concrete <see cref="T:NekoLib.Navigation.Contracts.Pages.IPageView"/> redirect type.</param>
+        </member>
+        <member name="M:NekoLib.Navigation.Runtime.Guards.RequirePermissionGuard.EvaluateAsync(NekoLib.Navigation.Contracts.Guards.GuardContext)">
+            <inheritdoc />
+        </member>
+        <member name="T:NekoLib.Navigation.Runtime.Guards.RequireRoleGuard">
+            <summary>Requires one named role and optionally redirects when it is absent.</summary>
+        </member>
+        <member name="M:NekoLib.Navigation.Runtime.Guards.RequireRoleGuard.#ctor(System.String,System.Type)">
+            <summary>Initializes the role requirement.</summary>
+            <param name="role">Non-empty role name.</param>
+            <param name="redirect">Optional concrete <see cref="T:NekoLib.Navigation.Contracts.Pages.IPageView"/> redirect type.</param>
+        </member>
+        <member name="M:NekoLib.Navigation.Runtime.Guards.RequireRoleGuard.EvaluateAsync(NekoLib.Navigation.Contracts.Guards.GuardContext)">
+            <inheritdoc />
+        </member>
+        <member name="T:NekoLib.Navigation.Runtime.History.NavigationHistory">
+            <summary>
+            Instance-scoped navigation history.
+            Owned by NavigationContext.
+            </summary>
+        </member>
+        <member name="P:NekoLib.Navigation.Runtime.History.NavigationHistory.CanGoBack">
+            <summary>Gets whether a committed back-stack entry is available.</summary>
+        </member>
+        <member name="P:NekoLib.Navigation.Runtime.History.NavigationHistory.CanGoForward">
+            <summary>Gets whether a committed forward-stack entry is available.</summary>
+        </member>
+        <member name="M:NekoLib.Navigation.Runtime.History.NavigationHistory.TryPopExpectedBack(NekoLib.Navigation.Metadata.PageHistoryEntry,NekoLib.Navigation.Metadata.PageHistoryEntry@)">
+            <summary>
+            Commits a previously inspected back entry only when it is still the
+            current stack head. Lifecycle callbacks can reach this public history
+            object, so the navigation gate alone cannot guarantee that the entry
+            has not changed while a back navigation was in progress.
+            </summary>
+        </member>
+        <member name="P:NekoLib.Navigation.Runtime.History.NavigationHistory.HistoryBack">
+            <summary>Top-first snapshot of the back stack.</summary>
+        </member>
+        <member name="P:NekoLib.Navigation.Runtime.History.NavigationHistory.HistoryForward">
+            <summary>Top-first snapshot of the forward stack.</summary>
+        </member>
+        <member name="P:NekoLib.Navigation.Runtime.History.NavigationHistory.HasHistory">
+            <summary>Gets whether either history stack contains an entry.</summary>
+        </member>
+        <member name="T:NekoLib.Navigation.Runtime.NavigationFailureKind">
+            <summary>
+            Categorizes navigation failures for diagnostics
+            and telemetry reporting.
+            </summary>
+        </member>
+        <member name="F:NekoLib.Navigation.Runtime.NavigationFailureKind.None">
+            <summary>No failure was recorded.</summary>
+        </member>
+        <member name="F:NekoLib.Navigation.Runtime.NavigationFailureKind.ReentrancyBlocked">
+            <summary>A nested navigation attempt was rejected by the navigation gate.</summary>
+        </member>
+        <member name="F:NekoLib.Navigation.Runtime.NavigationFailureKind.PageNotRegistered">
+            <summary>The requested target was absent from the page registry.</summary>
+        </member>
+        <member name="F:NekoLib.Navigation.Runtime.NavigationFailureKind.PageCreationFailed">
+            <summary>The page factory could not create the target instance.</summary>
+        </member>
+        <member name="F:NekoLib.Navigation.Runtime.NavigationFailureKind.LifecycleFailed">
+            <summary>A page navigation lifecycle callback failed.</summary>
+        </member>
+        <member name="F:NekoLib.Navigation.Runtime.NavigationFailureKind.LoadFailed">
+            <summary>Foreground or background page loading failed.</summary>
+        </member>
+        <member name="F:NekoLib.Navigation.Runtime.NavigationFailureKind.TimeoutNavigationFailed">
+            <summary>The idle timeout attempted navigation but did not complete it.</summary>
+        </member>
+        <member name="F:NekoLib.Navigation.Runtime.NavigationFailureKind.UnhandledException">
+            <summary>An exception escaped a navigation stage without a more specific category.</summary>
+        </member>
+        <member name="T:NekoLib.Navigation.Runtime.Registry.PageRegistry">
+            <summary>
+            Instance-scoped page metadata registry.
+            Responsible ONLY for describing pages.
+            No runtime state. No instance caching.
+            </summary>
+        </member>
+        <member name="M:NekoLib.Navigation.Runtime.Registry.PageRegistry.Create(System.Action{NekoLib.Navigation.Bootstrap.PageMetadataBuilder})">
+            <summary>Builds a registry from an explicitly configured metadata builder.</summary>
+            <param name="configure">Callback that adds scans and explicit page registrations.</param>
+            <returns>An immutable registry with case-insensitive name lookup.</returns>
+            <exception cref="T:System.ArgumentNullException"><paramref name="configure"/> is <see langword="null"/>.</exception>
+            <exception cref="T:System.InvalidOperationException">A page descriptor is invalid or a type or name is duplicated.</exception>
+        </member>
+        <member name="M:NekoLib.Navigation.Runtime.Registry.PageRegistry.CreateFromAssembly(System.Reflection.Assembly)">
+            <summary>Builds a registry by scanning one assembly for concrete page types.</summary>
+            <param name="assembly">Assembly to scan.</param>
+            <returns>An immutable page registry.</returns>
+        </member>
+        <member name="M:NekoLib.Navigation.Runtime.Registry.PageRegistry.TryGetDescriptor(System.Type,NekoLib.Navigation.Metadata.PageDescriptor@)">
+            <summary>Attempts to resolve metadata by concrete page type.</summary>
+            <param name="pageType">Registered page type.</param>
+            <param name="descriptor">Resolved descriptor when the method returns <see langword="true"/>.</param>
+            <returns><see langword="true"/> when the type is registered.</returns>
+        </member>
+        <member name="M:NekoLib.Navigation.Runtime.Registry.PageRegistry.GetDescriptor(System.Type)">
+            <summary>Resolves metadata by concrete page type.</summary>
+            <param name="pageType">Registered page type.</param>
+            <returns>The matching immutable descriptor.</returns>
+            <exception cref="T:System.Collections.Generic.KeyNotFoundException"><paramref name="pageType"/> is not registered.</exception>
+        </member>
+        <member name="M:NekoLib.Navigation.Runtime.Registry.PageRegistry.GetDescriptor(System.String)">
+            <summary>Resolves metadata by case-insensitive registry name.</summary>
+            <param name="name">Registered page name.</param>
+            <returns>The matching immutable descriptor.</returns>
+            <exception cref="T:System.Collections.Generic.KeyNotFoundException"><paramref name="name"/> is not registered.</exception>
+        </member>
+        <member name="M:NekoLib.Navigation.Runtime.Registry.PageRegistry.AllDescriptors">
+            <summary>Enumerates every immutable descriptor in registry order.</summary>
+            <returns>A read-only enumeration backed by the immutable registry.</returns>
+        </member>
+        <member name="T:NekoLib.Navigation.Runtime.Services.DialogService">
+            <summary>
+            Modal, awaitable dialog service. Mirrors <see cref="T:NekoLib.Navigation.Runtime.Services.PromptService"/> semantics
+            but is constrained to a boolean outcome.
+            </summary>
+        </member>
+        <member name="M:NekoLib.Navigation.Runtime.Services.DialogService.#ctor(NekoLib.Navigation.Contracts.Pages.IViewHost,NekoLib.Navigation.Runtime.Factories.PageFactory,NekoLib.Navigation.Contracts.Platform.IInteractionBlocker)">
+            <summary>Initializes a dialog service for one host and page factory.</summary>
+            <param name="viewHost">Host that owns native dialog views.</param>
+            <param name="factory">Factory used to create dialog view instances.</param>
+            <param name="interactionBlocker">Optional blocker shared by modal surfaces.</param>
+        </member>
+        <member name="M:NekoLib.Navigation.Runtime.Services.DialogService.ShowDialogAsync``1(System.Object)">
+            <inheritdoc />
+        </member>
+        <member name="M:NekoLib.Navigation.Runtime.Services.DialogService.CloseAll">
+            <inheritdoc />
+        </member>
+        <member name="T:NekoLib.Navigation.Runtime.Services.INavigationInteractionBlockerAware">
+            <summary>
+            Internal attachment seam that keeps the public surface-service
+            constructors unchanged while allowing the runtime/bootstrap to provide
+            the optional late-view blocker extension.
+            </summary>
+        </member>
+        <member name="T:NekoLib.Navigation.Runtime.Services.PopoverService">
+            <summary>
+            Non-blocking overlay service. Mirrors <see cref="T:NekoLib.Navigation.Runtime.Services.DialogService"/> but never
+            engages an <see cref="T:NekoLib.Navigation.Contracts.Platform.IInteractionBlocker"/>, and wires every popover whose
+            view implements <see cref="T:NekoLib.Navigation.Contracts.Pages.IUnfocusAware"/> to the platform's
+            <see cref="T:NekoLib.Navigation.Contracts.Platform.IFocusObserverAdapter"/> so it can auto-dismiss on focus loss.
+            </summary>
+        </member>
+        <member name="M:NekoLib.Navigation.Runtime.Services.PopoverService.#ctor(NekoLib.Navigation.Contracts.Pages.IViewHost,NekoLib.Navigation.Runtime.Factories.PageFactory,NekoLib.Navigation.Contracts.Platform.IFocusObserverAdapter)">
+            <summary>Initializes a popover service for one host and page factory.</summary>
+            <param name="viewHost">Host that owns native popover views.</param>
+            <param name="factory">Factory used to create popover view instances.</param>
+            <param name="focusObserver">Optional observer that enables focus-loss notification.</param>
+        </member>
+        <member name="M:NekoLib.Navigation.Runtime.Services.PopoverService.ShowPopoverAsync``1(System.Object)">
+            <inheritdoc />
+        </member>
+        <member name="M:NekoLib.Navigation.Runtime.Services.PopoverService.CloseAll">
+            <inheritdoc />
+        </member>
+        <member name="T:NekoLib.Navigation.Runtime.Services.PromptService">
+            <summary>
+            Modal, awaitable prompt service. Blocks background interaction (when an
+            <see cref="T:NekoLib.Navigation.Contracts.Platform.IInteractionBlocker"/> is available) while a prompt is live and
+            resolves the awaited <see cref="T:System.Threading.Tasks.Task`1"/> through the view's
+            completion callback.
+            </summary>
+        </member>
+        <member name="M:NekoLib.Navigation.Runtime.Services.PromptService.#ctor(NekoLib.Navigation.Contracts.Pages.IViewHost,NekoLib.Navigation.Runtime.Factories.PageFactory,NekoLib.Navigation.Contracts.Platform.IInteractionBlocker)">
+            <summary>Initializes a prompt service for one host and page factory.</summary>
+            <param name="viewHost">Host that owns native prompt views.</param>
+            <param name="factory">Factory used to create prompt view instances.</param>
+            <param name="interactionBlocker">Optional blocker shared by modal surfaces.</param>
+        </member>
+        <member name="M:NekoLib.Navigation.Runtime.Services.PromptService.ShowPromptAsync``2(System.Object)">
+            <inheritdoc />
+        </member>
+        <member name="M:NekoLib.Navigation.Runtime.Services.PromptService.CloseAll">
+            <inheritdoc />
+        </member>
+        <member name="T:NekoLib.Navigation.Runtime.Services.ReferenceCountedInteractionBlocker">
+            <summary>
+            Coordinates overlapping modal services over one platform blocker. Platform
+            implementations written before nested Dialog/Prompt support may be boolean;
+            the wrapper therefore calls them only for the outermost transition.
+            </summary>
+        </member>
+        <member name="T:NekoLib.Navigation.Runtime.Services.ServiceLocator">
+             <summary>
+             Deterministic, thread-safe service locator used by PageNav runtime.
+            
+             Rules:
+             - Services must be registered before Lock()
+             - After Lock(), registration is forbidden
+             - CanResolve(type) is safe but not required before Get(type)
+             - Get(type) is fully thread-safe
+             </summary>
+        </member>
+        <member name="M:NekoLib.Navigation.Runtime.Services.ServiceLocator.Register(System.Type,System.Object)">
+            <summary>Registers one exact service type before the locator is locked.</summary>
+            <param name="serviceType">Exact key used for later resolution; assignable types are not searched.</param>
+            <param name="instance">Context-scoped instance retained without automatic disposal.</param>
+            <exception cref="T:System.ArgumentNullException">Either argument is <see langword="null"/>.</exception>
+            <exception cref="T:System.InvalidOperationException">Registration is locked or the key is already present.</exception>
+        </member>
+        <member name="M:NekoLib.Navigation.Runtime.Services.ServiceLocator.Register``1(``0)">
+            <summary>Registers an instance under the exact compile-time type <typeparamref name="T"/>.</summary>
+            <typeparam name="T">Service key type.</typeparam>
+            <param name="instance">Context-scoped instance retained without automatic disposal.</param>
+        </member>
+        <member name="M:NekoLib.Navigation.Runtime.Services.ServiceLocator.CanResolve(System.Type)">
+            <summary>Checks whether an exact service type is registered.</summary>
+            <param name="type">Exact service key; <see langword="null"/> returns <see langword="false"/>.</param>
+            <returns><see langword="true"/> when the key is present.</returns>
+        </member>
+        <member name="M:NekoLib.Navigation.Runtime.Services.ServiceLocator.Get(System.Type)">
+            <summary>Resolves an instance by its exact registered type.</summary>
+            <param name="type">Exact service key.</param>
+            <returns>The registered instance.</returns>
+            <exception cref="T:System.ArgumentNullException"><paramref name="type"/> is <see langword="null"/>.</exception>
+            <exception cref="T:System.InvalidOperationException">The key is not registered.</exception>
+        </member>
+        <member name="M:NekoLib.Navigation.Runtime.Services.ServiceLocator.Get``1">
+            <summary>Resolves an instance by the exact compile-time type <typeparamref name="T"/>.</summary>
+            <typeparam name="T">Registered service key type.</typeparam>
+            <returns>The registered instance cast to <typeparamref name="T"/>.</returns>
+        </member>
+        <member name="M:NekoLib.Navigation.Runtime.Services.ServiceLocator.Lock">
+            <summary>Permanently closes registration while leaving resolution available.</summary>
+        </member>
+        <member name="T:NekoLib.Navigation.Runtime.Services.SurfaceCleanup">
+            <summary>
+            Runs teardown steps best-effort while preserving the first failure for
+            the public caller/runtime after every owned resource has been reclaimed.
+            </summary>
+        </member>
+        <member name="T:NekoLib.Navigation.Runtime.Services.ToastService">
+            <summary>
+            Fire-and-forget toast service. Keeps at most one toast on screen.
+            New calls cancel the previous timer and replace the live view to avoid leaks.
+            </summary>
+        </member>
+        <member name="M:NekoLib.Navigation.Runtime.Services.ToastService.#ctor(NekoLib.Navigation.Contracts.Pages.IViewHost,NekoLib.Navigation.Runtime.Factories.PageFactory,NekoLib.Navigation.Contracts.Platform.IEventDispatcherAdapter)">
+            <summary>Initializes a toast service for one host and page factory.</summary>
+            <param name="viewHost">Host that owns native toast views.</param>
+            <param name="factory">Factory used to create toast view instances.</param>
+            <param name="dispatcher">Optional dispatcher used for timer-driven dismissal.</param>
+        </member>
+        <member name="M:NekoLib.Navigation.Runtime.Services.ToastService.ShowToast``1(System.Object,System.Int32)">
+            <inheritdoc />
+        </member>
+        <member name="M:NekoLib.Navigation.Runtime.Services.ToastService.DismissCurrentToast">
+            <inheritdoc />
+        </member>
+        <member name="T:NekoLib.Navigation.Runtime.Session.NavigationSession">
+            <summary>
+            The navigation module's built-in mutable session. Instantiated by every
+            <see cref="T:NekoLib.Navigation.Runtime.Core.NavigationContext"/> and exposed
+            at the consumer through <c>NavigationService.Session</c>.
+            <para>
+            Implements <see cref="T:NekoLib.Navigation.Contracts.Guards.IUserContext"/> so guards (e.g.
+            <c>[RequireRole]</c>, <c>[RequireAuthenticated]</c>) see live state without
+            the consumer ever implementing an auth contract. The bootstrap's idle
+            timeout calls <see cref="M:NekoLib.Navigation.Runtime.Session.NavigationSession.SignOut"/> automatically when configured via
+            <c>PageNavBootstrap.UseIdleTimeout(int)</c>.
+            </para>
+            </summary>
+        </member>
+        <member name="P:NekoLib.Navigation.Runtime.Session.NavigationSession.IsAuthenticated">
+            <inheritdoc />
+        </member>
+        <member name="P:NekoLib.Navigation.Runtime.Session.NavigationSession.Roles">
+            <inheritdoc />
+        </member>
+        <member name="P:NekoLib.Navigation.Runtime.Session.NavigationSession.Permissions">
+            <inheritdoc />
+        </member>
+        <member name="M:NekoLib.Navigation.Runtime.Session.NavigationSession.SignIn(System.String[])">
+            <summary>Marks the session authenticated with the given roles and clears permissions.</summary>
+            <param name="roles">Role names copied and validated immediately.</param>
+        </member>
+        <member name="M:NekoLib.Navigation.Runtime.Session.NavigationSession.SignIn(System.Collections.Generic.IEnumerable{System.String},System.Collections.Generic.IEnumerable{System.String})">
+            <summary>Marks the session authenticated with explicit roles and permissions.</summary>
+            <param name="roles">Role names copied and validated immediately.</param>
+            <param name="permissions">Permission names copied and validated immediately.</param>
+        </member>
+        <member name="M:NekoLib.Navigation.Runtime.Session.NavigationSession.SignOut">
+            <summary>Clear authentication state.</summary>
+        </member>
+        <member name="T:NekoLib.Navigation.Telemetry.NavigationTimingContext">
+            <summary>
+            Correlates application-owned milestones with one page-switch operation.
+            Custom guards can call <see cref="M:NekoLib.Navigation.Telemetry.NavigationTimingContext.AuthenticationCompleted"/> after their
+            authentication work; Navigation still owns the request start and page-ready
+            terminal boundaries.
+            </summary>
+        </member>
+        <member name="M:NekoLib.Navigation.Telemetry.NavigationTimingContext.AuthenticationCompleted">
+            <summary>
+            Records the first authentication-completed checkpoint. Calls before
+            Navigation binds telemetry are retained; duplicate calls are ignored.
+            Telemetry failures never escape this method.
+            </summary>
+        </member>
+        <member name="T:NekoLib.Navigation.Toolkit.Abstractions.INavigationSurface">
+            <summary>
+            Read-only description of the visual surface where pages/overlays render.
+            This lives OUTSIDE PageNav.Core on purpose.
+            </summary>
+        </member>
+        <member name="P:NekoLib.Navigation.Toolkit.Abstractions.INavigationSurface.ClientBounds">
+            <summary>Gets client bounds in native surface coordinates: WPF DIPs or WinForms client units. Read on the UI thread.</summary>
+        </member>
+        <member name="P:NekoLib.Navigation.Toolkit.Abstractions.INavigationSurface.Scale">
+            <summary>Gets the platform scale factor applied to the surface.</summary>
+        </member>
+        <member name="P:NekoLib.Navigation.Toolkit.Abstractions.INavigationSurface.IsActive">
+            <summary>Gets whether the surface is visible and enabled; this does not report foreground-window activation.</summary>
+        </member>
+        <member name="M:NekoLib.Navigation.Toolkit.Abstractions.INavigationSurface.ResolveAnchor(NekoLib.Navigation.Toolkit.Models.SurfaceAnchor)">
+            <summary>Resolves a named anchor to a point within <see cref="P:NekoLib.Navigation.Toolkit.Abstractions.INavigationSurface.ClientBounds"/>.</summary>
+            <param name="anchor">Named surface anchor.</param>
+            <returns>The anchor point in surface coordinates.</returns>
+        </member>
+        <member name="T:NekoLib.Navigation.Toolkit.Abstractions.INavigationToolkit">
+            <summary>
+            Platform helper toolkit for navigation hosts.
+            Optional service; Core does not depend on this.
+            </summary>
+        </member>
+        <member name="P:NekoLib.Navigation.Toolkit.Abstractions.INavigationToolkit.Surface">
+            <summary>Gets the read-only navigation surface description.</summary>
+        </member>
+        <member name="M:NekoLib.Navigation.Toolkit.Abstractions.INavigationToolkit.FocusSurface">
+            <summary>Requests focus for the native navigation root.</summary>
+        </member>
+        <member name="T:NekoLib.Navigation.Toolkit.Models.SurfaceAnchor">
+            <summary>
+            Named anchor points on the navigation surface.
+            Used to position overlays, dialogs, keyboards, debug panels.
+            </summary>
+        </member>
+        <member name="F:NekoLib.Navigation.Toolkit.Models.SurfaceAnchor.TopLeft">
+            <summary>Top-left corner.</summary>
+        </member>
+        <member name="F:NekoLib.Navigation.Toolkit.Models.SurfaceAnchor.TopCenter">
+            <summary>Horizontal center of the top edge.</summary>
+        </member>
+        <member name="F:NekoLib.Navigation.Toolkit.Models.SurfaceAnchor.TopRight">
+            <summary>Top-right corner.</summary>
+        </member>
+        <member name="F:NekoLib.Navigation.Toolkit.Models.SurfaceAnchor.CenterLeft">
+            <summary>Vertical center of the left edge.</summary>
+        </member>
+        <member name="F:NekoLib.Navigation.Toolkit.Models.SurfaceAnchor.Center">
+            <summary>Center of the surface.</summary>
+        </member>
+        <member name="F:NekoLib.Navigation.Toolkit.Models.SurfaceAnchor.CenterRight">
+            <summary>Vertical center of the right edge.</summary>
+        </member>
+        <member name="F:NekoLib.Navigation.Toolkit.Models.SurfaceAnchor.BottomLeft">
+            <summary>Bottom-left corner.</summary>
+        </member>
+        <member name="F:NekoLib.Navigation.Toolkit.Models.SurfaceAnchor.BottomCenter">
+            <summary>Horizontal center of the bottom edge.</summary>
+        </member>
+        <member name="F:NekoLib.Navigation.Toolkit.Models.SurfaceAnchor.BottomRight">
+            <summary>Bottom-right corner.</summary>
+        </member>
+    </members>
+</doc>

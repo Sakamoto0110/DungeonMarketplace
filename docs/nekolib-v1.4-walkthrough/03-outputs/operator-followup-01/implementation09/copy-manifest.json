@@ -1,0 +1,52 @@
+[
+  {
+    "file": "archive-verification.json",
+    "source": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\qualification\\desktop\\operator-followup-20261125-01\\final09\\archive-verification.json",
+    "sha256": "046C9C52D267774C178CF00A9D7277C4F4C10A123B2CFD137B39E73D805CD459"
+  },
+  {
+    "file": "delta-from-final05.json",
+    "source": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\qualification\\desktop\\operator-followup-20261125-01\\final09\\delta-from-final05.json",
+    "sha256": "BA562761CD456679B1BA68433781FA9D016251C532838F07B58C59CCC7C260A8"
+  },
+  {
+    "file": "evidence-manifest.json",
+    "source": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\qualification\\desktop\\operator-followup-20261125-01\\final09\\evidence-manifest.json",
+    "sha256": "1911E563FB9BFB288C2563E80D8213EB848FDFA356EF2D7CEC6BEF9A43D4CA56"
+  },
+  {
+    "file": "freeze-and-runtime-handoff.json",
+    "source": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\qualification\\desktop\\operator-followup-20261125-01\\final09\\freeze-and-runtime-handoff.json",
+    "sha256": "86646EC37436181665B3F00B262CF71E5AA21625813638F7C98E9047F1B4FEE9"
+  },
+  {
+    "file": "output-manifest.json",
+    "source": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\qualification\\desktop\\operator-followup-20261125-01\\final09\\output-manifest.json",
+    "sha256": "2C48F0599F326F6C8748BEB978D2DE18CFB480C8BED0A5A7936F989F5433136B"
+  },
+  {
+    "file": "packet-seal.json",
+    "source": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\qualification\\desktop\\operator-followup-20261125-01\\final09\\packet-seal.json",
+    "sha256": "93FC52349542F3372093458B1B6A58F5548879153E2E08FDD18D94E55D4C33BB"
+  },
+  {
+    "file": "REPORT.md",
+    "source": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\qualification\\desktop\\operator-followup-20261125-01\\final09\\REPORT.md",
+    "sha256": "F02783A8812FFF304FB36C771B0765BF76649ECAF31E0933B3CED8A3D91FE21C"
+  },
+  {
+    "file": "run-closure.json",
+    "source": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\qualification\\desktop\\operator-followup-20261125-01\\final09\\run-closure.json",
+    "sha256": "43F00BF67D19B72F2BEB48E82334233C965C590812619F18BB6CEABCFB3E4E64"
+  },
+  {
+    "file": "source-manifest.json",
+    "source": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\qualification\\desktop\\operator-followup-20261125-01\\final09\\source-manifest.json",
+    "sha256": "5C1D54C00E64C41102313AB628165D706B637F8BC0AADFACE4D9F278AFEA2298"
+  },
+  {
+    "file": "unchanged-input-binding.json",
+    "source": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\qualification\\desktop\\operator-followup-20261125-01\\final09\\unchanged-input-binding.json",
+    "sha256": "EB1BF0093FF5A8D65E29270A72F731234DEEA340546EE7A14427460CEFFDED9E"
+  }
+]

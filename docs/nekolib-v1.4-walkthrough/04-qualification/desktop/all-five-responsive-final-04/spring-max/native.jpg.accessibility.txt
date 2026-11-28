@@ -1,0 +1,77 @@
+Window: "NEKO MARKETPLACE — Demonstração", App: DungeonMarketplace.Desktop.exe.
+	0 window NEKO MARKETPLACE — Demonstração Secondary Actions: Raise
+		1 title bar (settable, string) Value: NEKO MARKETPLACE — Demonstração
+			2 menu bar System ID: MenuBar
+				3 menu item System
+			4 button Minimize
+			5 button Restore
+			6 button Close
+		7 text N
+		8 text NEKO
+		9 text MARKETPLACE
+		10 button ♙ Entrar ID: AccountButton
+			11 text ♙ Entrar
+		12 text POSTO DA GUILDA · TERMINAL 01
+		13 text DEMONSTRAÇÃO
+		32 button ID: SpringModeButton
+			33 text ♧
+			34 text Spring
+			35 text Suprimentos
+		36 button ID: LockerModeButton
+			37 text ▦
+			38 text Locker
+			39 text Exemplares
+		40 custom ID: SpringPage
+			41 text SUPRIMENTOS DE AVENTURA
+			42 button Atualizar
+				43 text Atualizar
+			44 text Prepare sua jornada.
+			45 text Escolha um produto e a quantidade para retirada no canal indicado.
+			46 pane
+				47 button Canal S1 • Oil of Etherealness selecionado
+					48 text ♧
+					49 text CANAL S1
+					50 text Oil of Etherealness
+					51 text Suprimento · retirada por unidade
+					52 text 6 disponíveis
+					53 text 10 créditos
+				54 button (disabled) Canal S2 • vazio
+					55 text (disabled) ♧
+					56 text (disabled) CANAL S2
+					57 text (disabled) Canal sem produto
+					58 text (disabled) Aguardando preparação da equipe
+					59 text (disabled) 0 disponíveis
+					60 text (disabled) —
+				61 button (disabled) Canal S3 • vazio
+					62 text (disabled) ♧
+					63 text (disabled) CANAL S3
+					64 text (disabled) Canal sem produto
+					65 text (disabled) Aguardando preparação da equipe
+					66 text (disabled) 0 disponíveis
+					67 text (disabled) —
+			68 text SUA SELEÇÃO
+			69 text Oil of Etherealness
+			70 button −
+				71 text −
+			72 text field (edit) (settable, string) Value: 2
+			73 button +
+				74 text +
+			75 text Quantidade
+			76 button Comprar seleção →
+				77 text Comprar seleção →
+			78 text 20 créditos
+		79 button ← Voltar ID: BackButton
+			80 text ← Voltar
+		23 button ⌂ Início
+			24 text ⌂ Início
+		25 button ♙ Minha conta
+			26 text ♙ Minha conta
+		27 text AMBIENTE DE DEMONSTRAÇÃO
+		28 button ↓
+			29 text ↓
+		30 button (disabled) ⌁ Sistema ID: StaffButton
+			31 text (disabled) ⌁ Sistema
+
+Document text: ```
+2
+```

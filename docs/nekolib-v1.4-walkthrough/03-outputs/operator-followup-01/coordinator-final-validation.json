@@ -1,0 +1,27 @@
+{
+  "utc": "2026-11-25T21:07:40.490022+00:00",
+  "acceptedArtifact": "fresh-demo-delivery-20261125-09",
+  "independentReportSha256": "D2FD4E5F15F7D98D90DE26392C86B65C1CD4BE5176D5C4831ECE8529D7F33C87",
+  "coverageRows": 19,
+  "coverageIsNotExecutionCount": true,
+  "openMaterialFailures": 0,
+  "artifactChecks": [
+    {
+      "manifest": "source-manifest.json",
+      "entries": 152,
+      "mismatches": []
+    },
+    {
+      "manifest": "output-manifest.json",
+      "entries": 76,
+      "mismatches": []
+    }
+  ],
+  "judgeEvidenceEntries": 118,
+  "judgeEvidenceMismatches": [],
+  "exportedReopenTables": 12,
+  "rawFactsRecalculatedByCoordinator": true,
+  "failures": [],
+  "passed": true,
+  "scope": "Accepted within targeted fresh-install realACE/SQL/release-emulator follow-up; physical hardware/touch and old maintenance retain their exclusions"
+}

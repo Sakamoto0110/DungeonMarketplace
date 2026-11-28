@@ -1,0 +1,1 @@
+Native physical-location Spring stock current6of10 plus2 preview8of10; noLockerfields.

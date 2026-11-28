@@ -1,0 +1,21 @@
+{
+  "Utc": "2026-11-28T12:02:36.8023561+00:00",
+  "Released": true,
+  "SourceAppToolsFrozen": true,
+  "RemainingProductProcesses": [],
+  "ExclusiveFiles": [
+    {
+      "ExclusiveOpen": true,
+      "File": "marketplace.accdb"
+    },
+    {
+      "ExclusiveOpen": true,
+      "File": "marketplace.accdb.writer.lock"
+    }
+  ],
+  "AccessLockFileCount": 0,
+  "ProtectedKeys": "Three hashes unchanged; see preservation-and-runtime-verification.json",
+  "SdkLeaseExists": false,
+  "OwnerRestrictionsAfterRelease": "Report/evidence/seal only; no product/source/build/provider/app/MCP/emulator/native runtime",
+  "NewFixtureOnly": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\work\\fresh-demo\\functional-position-offer17-20261128-01"
+}

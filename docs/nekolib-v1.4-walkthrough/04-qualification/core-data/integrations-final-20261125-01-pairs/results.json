@@ -1,0 +1,25 @@
+{
+  "RunId": "integrations-final-20261125-01-pairs",
+  "GeneratedUtc": "2026-11-25T01:28:36.1629458+00:00",
+  "RunComplete": true,
+  "Passed": true,
+  "Results": [
+    {
+      "Client": "COM6",
+      "Peer": "COM5",
+      "Passed": true,
+      "Classification": "Real serial pair, bidirectional nonce bytes; no emulator/actuation",
+      "SafeError": null,
+      "BytesEachDirection": 41
+    },
+    {
+      "Client": "COM3",
+      "Peer": "COM4",
+      "Passed": true,
+      "Classification": "Real serial pair, bidirectional nonce bytes; no emulator/actuation",
+      "SafeError": null,
+      "BytesEachDirection": 41
+    }
+  ],
+  "Classification": "Real serial pair proof only; no provider/GUI/emulator/actuation"
+}

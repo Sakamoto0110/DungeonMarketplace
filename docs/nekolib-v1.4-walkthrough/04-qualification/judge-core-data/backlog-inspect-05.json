@@ -1,0 +1,249 @@
+[
+  {
+    "Name": "blocked-4096",
+    "CompletedOrConflict": [
+      {
+        "EventSeq": 1,
+        "StreamId": "wallet:47b606f4-f73d-4f4b-9a7a-0c2266655a5a",
+        "Version": 1,
+        "State": 3,
+        "TransactionId": "648813ff-25d9-4049-ba28-b50ab26c26b0"
+      },
+      {
+        "EventSeq": 2502,
+        "StreamId": "wallet:47b606f4-f73d-4f4b-9a7a-0c2266655a5a",
+        "Version": 2502,
+        "State": 2,
+        "TransactionId": "6b62eba9-300e-4619-94bb-a81ae0cd1e0d"
+      },
+      {
+        "EventSeq": 4098,
+        "StreamId": "account:7ed47d08-89a8-41d8-b11b-76c4bb320b30",
+        "Version": 1,
+        "State": 2,
+        "TransactionId": "0a2f3b3f-88ca-41bc-9da2-9814d4366daf"
+      }
+    ],
+    "FirstPending": [
+      {
+        "EventSeq": 2,
+        "StreamId": "wallet:47b606f4-f73d-4f4b-9a7a-0c2266655a5a",
+        "Version": 2,
+        "State": 0,
+        "TransactionId": "87861587-5234-4699-b69b-92ccf2d449a2"
+      },
+      {
+        "EventSeq": 3,
+        "StreamId": "wallet:47b606f4-f73d-4f4b-9a7a-0c2266655a5a",
+        "Version": 3,
+        "State": 0,
+        "TransactionId": "fc09048b-c655-4cc6-8b75-94ead532628a"
+      },
+      {
+        "EventSeq": 4,
+        "StreamId": "wallet:47b606f4-f73d-4f4b-9a7a-0c2266655a5a",
+        "Version": 4,
+        "State": 0,
+        "TransactionId": "3ce403b5-3aa4-4ca2-bc92-f9a7126ce542"
+      },
+      {
+        "EventSeq": 5,
+        "StreamId": "wallet:47b606f4-f73d-4f4b-9a7a-0c2266655a5a",
+        "Version": 5,
+        "State": 0,
+        "TransactionId": "999b8e1d-5e9d-4d9d-bf13-4e828cef7297"
+      },
+      {
+        "EventSeq": 6,
+        "StreamId": "wallet:47b606f4-f73d-4f4b-9a7a-0c2266655a5a",
+        "Version": 6,
+        "State": 0,
+        "TransactionId": "ce7393b4-c649-40e0-95b6-b6e9226c4885"
+      },
+      {
+        "EventSeq": 7,
+        "StreamId": "wallet:47b606f4-f73d-4f4b-9a7a-0c2266655a5a",
+        "Version": 7,
+        "State": 0,
+        "TransactionId": "b4c8721a-f5f4-43c7-860b-809f06011bbf"
+      },
+      {
+        "EventSeq": 8,
+        "StreamId": "wallet:47b606f4-f73d-4f4b-9a7a-0c2266655a5a",
+        "Version": 8,
+        "State": 0,
+        "TransactionId": "39332dcd-000a-42dc-b748-81e4d6e6c507"
+      },
+      {
+        "EventSeq": 9,
+        "StreamId": "wallet:47b606f4-f73d-4f4b-9a7a-0c2266655a5a",
+        "Version": 9,
+        "State": 0,
+        "TransactionId": "03b98506-9e5b-419b-92ae-e7dc5bf508da"
+      }
+    ],
+    "BlockingComparisons": [
+      {
+        "Version": 2,
+        "CandidateStream": "wallet:47b606f4-f73d-4f4b-9a7a-0c2266655a5a",
+        "CandidateTransaction": "87861587-5234-4699-b69b-92ccf2d449a2",
+        "FirstRowPredicates": {
+          "StoredVersion": 1,
+          "VersionPredicate": -1,
+          "TransactionPredicate": -1,
+          "StatePredicate": -1
+        },
+        "RawBlockingCount": 1,
+        "LiteralBlockingCount": 1,
+        "GatewayBlockingCount": 1,
+        "FirstVersion": 1
+      },
+      {
+        "Version": 2502,
+        "CandidateStream": "wallet:47b606f4-f73d-4f4b-9a7a-0c2266655a5a",
+        "CandidateTransaction": "6b62eba9-300e-4619-94bb-a81ae0cd1e0d",
+        "FirstRowPredicates": {
+          "StoredVersion": 1,
+          "VersionPredicate": -1,
+          "TransactionPredicate": -1,
+          "StatePredicate": -1
+        },
+        "RawBlockingCount": 0,
+        "LiteralBlockingCount": 0,
+        "GatewayBlockingCount": 0,
+        "FirstVersion": null
+      },
+      {
+        "Version": 4097,
+        "CandidateStream": "wallet:47b606f4-f73d-4f4b-9a7a-0c2266655a5a",
+        "CandidateTransaction": "f33e27eb-6bdd-44bb-8e7b-a8ae783c8a84",
+        "FirstRowPredicates": {
+          "StoredVersion": 1,
+          "VersionPredicate": -1,
+          "TransactionPredicate": -1,
+          "StatePredicate": -1
+        },
+        "RawBlockingCount": 4095,
+        "LiteralBlockingCount": 4095,
+        "GatewayBlockingCount": 1,
+        "FirstVersion": 1
+      }
+    ]
+  },
+  {
+    "Name": "control-4095",
+    "CompletedOrConflict": [
+      {
+        "EventSeq": 1,
+        "StreamId": "wallet:402292f4-24c1-40f3-887d-27187e0ba08b",
+        "Version": 1,
+        "State": 3,
+        "TransactionId": "00257600-6992-43f4-8a19-407ecf0048d1"
+      },
+      {
+        "EventSeq": 2502,
+        "StreamId": "wallet:402292f4-24c1-40f3-887d-27187e0ba08b",
+        "Version": 2502,
+        "State": 2,
+        "TransactionId": "7bfafd4e-9998-4753-9ac8-e19cadcecbc2"
+      },
+      {
+        "EventSeq": 4097,
+        "StreamId": "account:d9ffb8f9-7d80-4d1d-a17d-5aa281078163",
+        "Version": 1,
+        "State": 2,
+        "TransactionId": "0cc485f6-2323-4224-b610-d4618cbfc8c2"
+      }
+    ],
+    "FirstPending": [
+      {
+        "EventSeq": 2,
+        "StreamId": "wallet:402292f4-24c1-40f3-887d-27187e0ba08b",
+        "Version": 2,
+        "State": 0,
+        "TransactionId": "76f4fd21-0078-4247-aa47-08c88a1a7dfe"
+      },
+      {
+        "EventSeq": 3,
+        "StreamId": "wallet:402292f4-24c1-40f3-887d-27187e0ba08b",
+        "Version": 3,
+        "State": 0,
+        "TransactionId": "38cc2e05-435f-46fc-bdaf-3215cc176253"
+      },
+      {
+        "EventSeq": 4,
+        "StreamId": "wallet:402292f4-24c1-40f3-887d-27187e0ba08b",
+        "Version": 4,
+        "State": 0,
+        "TransactionId": "da96794f-25a6-41af-aa87-1895215793ed"
+      },
+      {
+        "EventSeq": 5,
+        "StreamId": "wallet:402292f4-24c1-40f3-887d-27187e0ba08b",
+        "Version": 5,
+        "State": 0,
+        "TransactionId": "cfbf5548-24c6-4965-8763-e11bdb06e36e"
+      },
+      {
+        "EventSeq": 6,
+        "StreamId": "wallet:402292f4-24c1-40f3-887d-27187e0ba08b",
+        "Version": 6,
+        "State": 0,
+        "TransactionId": "9e125c8a-76e4-4606-909c-f5e834c0b173"
+      },
+      {
+        "EventSeq": 7,
+        "StreamId": "wallet:402292f4-24c1-40f3-887d-27187e0ba08b",
+        "Version": 7,
+        "State": 0,
+        "TransactionId": "f0926e78-ba6c-470e-a8ce-431df9331be2"
+      },
+      {
+        "EventSeq": 8,
+        "StreamId": "wallet:402292f4-24c1-40f3-887d-27187e0ba08b",
+        "Version": 8,
+        "State": 0,
+        "TransactionId": "8c396d5c-50e3-48f0-b4ac-16745aecef9b"
+      },
+      {
+        "EventSeq": 9,
+        "StreamId": "wallet:402292f4-24c1-40f3-887d-27187e0ba08b",
+        "Version": 9,
+        "State": 0,
+        "TransactionId": "4a54dc6a-cfc8-4c0c-9693-ff6389af25c3"
+      }
+    ],
+    "BlockingComparisons": [
+      {
+        "Version": 2,
+        "CandidateStream": "wallet:402292f4-24c1-40f3-887d-27187e0ba08b",
+        "CandidateTransaction": "76f4fd21-0078-4247-aa47-08c88a1a7dfe",
+        "FirstRowPredicates": {
+          "StoredVersion": 1,
+          "VersionPredicate": -1,
+          "TransactionPredicate": -1,
+          "StatePredicate": -1
+        },
+        "RawBlockingCount": 1,
+        "LiteralBlockingCount": 1,
+        "GatewayBlockingCount": 1,
+        "FirstVersion": 1
+      },
+      {
+        "Version": 2502,
+        "CandidateStream": "wallet:402292f4-24c1-40f3-887d-27187e0ba08b",
+        "CandidateTransaction": "7bfafd4e-9998-4753-9ac8-e19cadcecbc2",
+        "FirstRowPredicates": {
+          "StoredVersion": 1,
+          "VersionPredicate": -1,
+          "TransactionPredicate": -1,
+          "StatePredicate": -1
+        },
+        "RawBlockingCount": 0,
+        "LiteralBlockingCount": 0,
+        "GatewayBlockingCount": 0,
+        "FirstVersion": null
+      }
+    ]
+  }
+]

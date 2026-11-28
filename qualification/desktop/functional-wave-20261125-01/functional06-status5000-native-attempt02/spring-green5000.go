@@ -1,0 +1,1 @@
+PCB-A ready for current5000 normal cycle capture.

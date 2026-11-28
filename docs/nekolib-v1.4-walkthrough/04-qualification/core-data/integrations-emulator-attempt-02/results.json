@@ -1,0 +1,23 @@
+{
+  "RunId": "integrations-emulator-attempt-02",
+  "GeneratedUtc": "2026-11-25T01:18:55.9029992+00:00",
+  "SqlDatabase": "DungeonMarketplace_CoreData_341889cf1a53",
+  "LoginName": "dmp_core_341889cf1a53",
+  "RunComplete": true,
+  "ExpectedCases": 1,
+  "Passed": false,
+  "Cases": [
+    {
+      "Id": "I-EMULATOR",
+      "Name": "Verified real emulator serial Spring/Locker through durable services",
+      "Passed": false,
+      "ElapsedMs": 4110,
+      "SafeError": "AssertionFailure",
+      "HResult": -2146233088,
+      "Assertion": "Credit denial emits no hardware: expected InsufficientCredit, observed Succeeded",
+      "Stage": null,
+      "StoreError": null,
+      "SqlNumber": null
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "FrozenUtc": "2026-11-24T22:17:17.5313966Z",
+  "Contract": "dmp-contracts/1.2.0",
+  "Files": [
+    {
+      "Path": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\contracts\\v1.2.0\\commit-records.cs.txt",
+      "Sha256": "006B88DBFC4863198CE65940A958036FC033C2976178272ABF0B6AF1F993FE59"
+    },
+    {
+      "Path": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\contracts\\v1.2.0\\delta.md",
+      "Sha256": "3CCABC8FC5AA3953057FD35253205A741DBF933B720858A64434444DA85A3282"
+    },
+    {
+      "Path": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\contracts\\v1.2.0\\physical-schema.md",
+      "Sha256": "F6C162BF9F695C3141CB2C57C91EE3F711A69DCA14D07AE184D968F813AC5BB9"
+    },
+    {
+      "Path": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\src\\DungeonMarketplace.Persistence\\Schema\\AccessV1.sql",
+      "Sha256": "3027100F6702559241F58FE9D44E494F49D0C04E1779EE3EE90E0171D6320A55"
+    },
+    {
+      "Path": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\src\\DungeonMarketplace.Persistence\\Schema\\SqlV1.sql",
+      "Sha256": "588660D5BA82169E8674696A1FC577ABA13D5006A038BEEE16A118F8BFF55444"
+    },
+    {
+      "Path": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\src\\DungeonMarketplace.Core\\CommitContracts.cs",
+      "Sha256": "BA5D7A33415D8DD2A801DACA42A5069AA28BBF6EF429017CDCA489B05824C9D1"
+    }
+  ]
+}

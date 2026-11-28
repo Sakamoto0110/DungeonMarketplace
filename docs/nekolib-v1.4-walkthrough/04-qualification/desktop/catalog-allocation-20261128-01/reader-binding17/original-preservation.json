@@ -1,0 +1,11 @@
+{
+  "Passed": true,
+  "Mismatches": {
+    "Source": [],
+    "Application": [],
+    "Sdk": [],
+    "Original191": [],
+    "OriginalPacket": []
+  },
+  "Scope": "Read-only hashes only; no consumer/provider runtime; old final17 sealed artifacts unchanged"
+}

@@ -1,0 +1,3348 @@
+{
+  "Passed": true,
+  "Scenario": "functional-operator-catalog",
+  "Pid": 30148,
+  "ElapsedMs": 108310,
+  "Steps": [
+    {
+      "Id": "catalog-normal-no-hardware",
+      "Passed": true,
+      "Utc": "2026-11-25T21:40:44.1510464+00:00",
+      "Evidence": {
+        "DevelopmentToolsEnabled": false,
+        "Hardware": "Unavailable board; no serial/emulator opened. All catalog/stock paths use real ACE/dedicatedSQL/publicHTTP."
+      }
+    },
+    {
+      "Id": "login-neko-adm-1",
+      "Passed": true,
+      "Utc": "2026-11-25T21:40:44.2758253+00:00",
+      "Evidence": {
+        "LastAuthenticationResult": 0,
+        "User": {
+          "UserId": "f91b0f33-ef00-47ec-bafa-a0125a333eb0",
+          "Username": "neko-adm",
+          "Role": 2
+        }
+      }
+    },
+    {
+      "Id": "new-catalog-fixture-baseline",
+      "Passed": true,
+      "Utc": "2026-11-25T21:40:44.5433555+00:00",
+      "Evidence": {
+        "Products": [],
+        "Slots": [
+          {
+            "SlotId": "5b606af4-a30a-427f-9bf0-a78b88258dac",
+            "Kind": 0,
+            "BoardId": "PCB-A",
+            "Address": 0,
+            "Label": "S1",
+            "ProductId": null,
+            "ExemplarId": null,
+            "Capacity": 10,
+            "OnHand": 0,
+            "Held": 0,
+            "Enabled": true,
+            "Busy": false,
+            "HasUnknown": false,
+            "Revision": 1
+          },
+          {
+            "SlotId": "1be154ca-cb61-43e0-bfa6-f4b7253d93ba",
+            "Kind": 0,
+            "BoardId": "PCB-A",
+            "Address": 1,
+            "Label": "S2",
+            "ProductId": null,
+            "ExemplarId": null,
+            "Capacity": 10,
+            "OnHand": 0,
+            "Held": 0,
+            "Enabled": true,
+            "Busy": false,
+            "HasUnknown": false,
+            "Revision": 1
+          },
+          {
+            "SlotId": "932c973e-27c4-4879-b579-30fb7c9e3054",
+            "Kind": 0,
+            "BoardId": "PCB-A",
+            "Address": 2,
+            "Label": "S3",
+            "ProductId": null,
+            "ExemplarId": null,
+            "Capacity": 10,
+            "OnHand": 0,
+            "Held": 0,
+            "Enabled": true,
+            "Busy": false,
+            "HasUnknown": false,
+            "Revision": 1
+          },
+          {
+            "SlotId": "46127268-1ede-42de-a049-687a1dc8b9d7",
+            "Kind": 0,
+            "BoardId": "PCB-A",
+            "Address": 3,
+            "Label": "S4",
+            "ProductId": null,
+            "ExemplarId": null,
+            "Capacity": 10,
+            "OnHand": 0,
+            "Held": 0,
+            "Enabled": true,
+            "Busy": false,
+            "HasUnknown": false,
+            "Revision": 1
+          },
+          {
+            "SlotId": "5baac6b8-871b-4cbb-ae26-43a8838605a5",
+            "Kind": 0,
+            "BoardId": "PCB-A",
+            "Address": 4,
+            "Label": "S5",
+            "ProductId": null,
+            "ExemplarId": null,
+            "Capacity": 10,
+            "OnHand": 0,
+            "Held": 0,
+            "Enabled": true,
+            "Busy": false,
+            "HasUnknown": false,
+            "Revision": 1
+          },
+          {
+            "SlotId": "e11832d2-58cd-4154-8063-21bdc7daf0ff",
+            "Kind": 0,
+            "BoardId": "PCB-A",
+            "Address": 5,
+            "Label": "S6",
+            "ProductId": null,
+            "ExemplarId": null,
+            "Capacity": 10,
+            "OnHand": 0,
+            "Held": 0,
+            "Enabled": true,
+            "Busy": false,
+            "HasUnknown": false,
+            "Revision": 1
+          },
+          {
+            "SlotId": "4178a9c5-ff5d-4a02-b768-d045d7b82f07",
+            "Kind": 0,
+            "BoardId": "PCB-A",
+            "Address": 6,
+            "Label": "S7",
+            "ProductId": null,
+            "ExemplarId": null,
+            "Capacity": 10,
+            "OnHand": 0,
+            "Held": 0,
+            "Enabled": true,
+            "Busy": false,
+            "HasUnknown": false,
+            "Revision": 1
+          },
+          {
+            "SlotId": "79e08825-b51a-40e3-90ab-23cfa06b44db",
+            "Kind": 0,
+            "BoardId": "PCB-A",
+            "Address": 7,
+            "Label": "S8",
+            "ProductId": null,
+            "ExemplarId": null,
+            "Capacity": 10,
+            "OnHand": 0,
+            "Held": 0,
+            "Enabled": true,
+            "Busy": false,
+            "HasUnknown": false,
+            "Revision": 1
+          },
+          {
+            "SlotId": "e510ad94-c884-4ccf-bef2-0229d11c6946",
+            "Kind": 0,
+            "BoardId": "PCB-A",
+            "Address": 8,
+            "Label": "S9",
+            "ProductId": null,
+            "ExemplarId": null,
+            "Capacity": 10,
+            "OnHand": 0,
+            "Held": 0,
+            "Enabled": true,
+            "Busy": false,
+            "HasUnknown": false,
+            "Revision": 1
+          },
+          {
+            "SlotId": "ee6cac10-bef7-41d0-bc3e-83c5f349a9da",
+            "Kind": 0,
+            "BoardId": "PCB-A",
+            "Address": 9,
+            "Label": "S10",
+            "ProductId": null,
+            "ExemplarId": null,
+            "Capacity": 10,
+            "OnHand": 0,
+            "Held": 0,
+            "Enabled": true,
+            "Busy": false,
+            "HasUnknown": false,
+            "Revision": 1
+          },
+          {
+            "SlotId": "1165a80f-5bd9-46a7-baf6-0283e12f347e",
+            "Kind": 0,
+            "BoardId": "PCB-A",
+            "Address": 10,
+            "Label": "S11",
+            "ProductId": null,
+            "ExemplarId": null,
+            "Capacity": 10,
+            "OnHand": 0,
+            "Held": 0,
+            "Enabled": true,
+            "Busy": false,
+            "HasUnknown": false,
+            "Revision": 1
+          },
+          {
+            "SlotId": "e9e72018-8409-438d-8a64-b74c5eeefe48",
+            "Kind": 0,
+            "BoardId": "PCB-A",
+            "Address": 11,
+            "Label": "S12",
+            "ProductId": null,
+            "ExemplarId": null,
+            "Capacity": 10,
+            "OnHand": 0,
+            "Held": 0,
+            "Enabled": true,
+            "Busy": false,
+            "HasUnknown": false,
+            "Revision": 1
+          },
+          {
+            "SlotId": "77843ec1-0700-41d4-8f5a-8a0a43314188",
+            "Kind": 0,
+            "BoardId": "PCB-A",
+            "Address": 12,
+            "Label": "S13",
+            "ProductId": null,
+            "ExemplarId": null,
+            "Capacity": 10,
+            "OnHand": 0,
+            "Held": 0,
+            "Enabled": true,
+            "Busy": false,
+            "HasUnknown": false,
+            "Revision": 1
+          },
+          {
+            "SlotId": "317559a2-d1d4-4478-8813-02cea6e76a05",
+            "Kind": 0,
+            "BoardId": "PCB-A",
+            "Address": 13,
+            "Label": "S14",
+            "ProductId": null,
+            "ExemplarId": null,
+            "Capacity": 10,
+            "OnHand": 0,
+            "Held": 0,
+            "Enabled": true,
+            "Busy": false,
+            "HasUnknown": false,
+            "Revision": 1
+          },
+          {
+            "SlotId": "dec7325b-11d4-457c-9ccf-3a8da9ab360d",
+            "Kind": 0,
+            "BoardId": "PCB-A",
+            "Address": 14,
+            "Label": "S15",
+            "ProductId": null,
+            "ExemplarId": null,
+            "Capacity": 10,
+            "OnHand": 0,
+            "Held": 0,
+            "Enabled": true,
+            "Busy": false,
+            "HasUnknown": false,
+            "Revision": 1
+          },
+          {
+            "SlotId": "c68fd2bb-b686-4e7c-98a6-f15267d4e02d",
+            "Kind": 0,
+            "BoardId": "PCB-A",
+            "Address": 15,
+            "Label": "S16",
+            "ProductId": null,
+            "ExemplarId": null,
+            "Capacity": 10,
+            "OnHand": 0,
+            "Held": 0,
+            "Enabled": true,
+            "Busy": false,
+            "HasUnknown": false,
+            "Revision": 1
+          },
+          {
+            "SlotId": "8a972c0b-7bef-4756-b090-9b5ff5f8bb06",
+            "Kind": 1,
+            "BoardId": "PCB-B",
+            "Address": 0,
+            "Label": "A1",
+            "ProductId": null,
+            "ExemplarId": null,
+            "Capacity": 1,
+            "OnHand": 0,
+            "Held": 0,
+            "Enabled": true,
+            "Busy": false,
+            "HasUnknown": false,
+            "Revision": 1
+          },
+          {
+            "SlotId": "9a2bcc38-785d-45fe-9297-b3138d45b6e0",
+            "Kind": 1,
+            "BoardId": "PCB-B",
+            "Address": 1,
+            "Label": "A2",
+            "ProductId": null,
+            "ExemplarId": null,
+            "Capacity": 1,
+            "OnHand": 0,
+            "Held": 0,
+            "Enabled": true,
+            "Busy": false,
+            "HasUnknown": false,
+            "Revision": 1
+          },
+          {
+            "SlotId": "2ed8d136-202d-4ffb-9336-3092fb9dfd90",
+            "Kind": 1,
+            "BoardId": "PCB-B",
+            "Address": 2,
+            "Label": "A3",
+            "ProductId": null,
+            "ExemplarId": null,
+            "Capacity": 1,
+            "OnHand": 0,
+            "Held": 0,
+            "Enabled": true,
+            "Busy": false,
+            "HasUnknown": false,
+            "Revision": 1
+          },
+          {
+            "SlotId": "61501834-f9b4-4175-adeb-16899acda5ed",
+            "Kind": 1,
+            "BoardId": "PCB-B",
+            "Address": 3,
+            "Label": "A4",
+            "ProductId": null,
+            "ExemplarId": null,
+            "Capacity": 1,
+            "OnHand": 0,
+            "Held": 0,
+            "Enabled": true,
+            "Busy": false,
+            "HasUnknown": false,
+            "Revision": 1
+          },
+          {
+            "SlotId": "a404e4f8-29e1-4fbe-8392-e47542432c1b",
+            "Kind": 1,
+            "BoardId": "PCB-B",
+            "Address": 4,
+            "Label": "A5",
+            "ProductId": null,
+            "ExemplarId": null,
+            "Capacity": 1,
+            "OnHand": 0,
+            "Held": 0,
+            "Enabled": true,
+            "Busy": false,
+            "HasUnknown": false,
+            "Revision": 1
+          },
+          {
+            "SlotId": "5b1d428a-612e-48ae-8a75-35d3f3a7dbed",
+            "Kind": 1,
+            "BoardId": "PCB-B",
+            "Address": 5,
+            "Label": "B1",
+            "ProductId": null,
+            "ExemplarId": null,
+            "Capacity": 1,
+            "OnHand": 0,
+            "Held": 0,
+            "Enabled": true,
+            "Busy": false,
+            "HasUnknown": false,
+            "Revision": 1
+          },
+          {
+            "SlotId": "4a1090b3-3857-46cd-98e0-cecbb2f89ff3",
+            "Kind": 1,
+            "BoardId": "PCB-B",
+            "Address": 6,
+            "Label": "B2",
+            "ProductId": null,
+            "ExemplarId": null,
+            "Capacity": 1,
+            "OnHand": 0,
+            "Held": 0,
+            "Enabled": true,
+            "Busy": false,
+            "HasUnknown": false,
+            "Revision": 1
+          },
+          {
+            "SlotId": "538be740-c8b1-4874-992c-ad3ee2b96e9a",
+            "Kind": 1,
+            "BoardId": "PCB-B",
+            "Address": 7,
+            "Label": "B3",
+            "ProductId": null,
+            "ExemplarId": null,
+            "Capacity": 1,
+            "OnHand": 0,
+            "Held": 0,
+            "Enabled": true,
+            "Busy": false,
+            "HasUnknown": false,
+            "Revision": 1
+          },
+          {
+            "SlotId": "8bdfab82-dc41-48a1-bd49-75e917beb439",
+            "Kind": 1,
+            "BoardId": "PCB-B",
+            "Address": 8,
+            "Label": "B4",
+            "ProductId": null,
+            "ExemplarId": null,
+            "Capacity": 1,
+            "OnHand": 0,
+            "Held": 0,
+            "Enabled": true,
+            "Busy": false,
+            "HasUnknown": false,
+            "Revision": 1
+          },
+          {
+            "SlotId": "a2258ef2-5e8b-466e-9f07-a35fd82c8ff0",
+            "Kind": 1,
+            "BoardId": "PCB-B",
+            "Address": 9,
+            "Label": "B5",
+            "ProductId": null,
+            "ExemplarId": null,
+            "Capacity": 1,
+            "OnHand": 0,
+            "Held": 0,
+            "Enabled": true,
+            "Busy": false,
+            "HasUnknown": false,
+            "Revision": 1
+          },
+          {
+            "SlotId": "77c175b6-93c1-4253-b7ca-2b9b79ebf504",
+            "Kind": 1,
+            "BoardId": "PCB-B",
+            "Address": 10,
+            "Label": "C1",
+            "ProductId": null,
+            "ExemplarId": null,
+            "Capacity": 1,
+            "OnHand": 0,
+            "Held": 0,
+            "Enabled": true,
+            "Busy": false,
+            "HasUnknown": false,
+            "Revision": 1
+          },
+          {
+            "SlotId": "b7adff18-46f4-4fac-bf46-7c586f8d68ae",
+            "Kind": 1,
+            "BoardId": "PCB-B",
+            "Address": 11,
+            "Label": "C2",
+            "ProductId": null,
+            "ExemplarId": null,
+            "Capacity": 1,
+            "OnHand": 0,
+            "Held": 0,
+            "Enabled": true,
+            "Busy": false,
+            "HasUnknown": false,
+            "Revision": 1
+          },
+          {
+            "SlotId": "09dd074e-e09a-450e-8cc7-bfa28ab9f8d0",
+            "Kind": 1,
+            "BoardId": "PCB-B",
+            "Address": 12,
+            "Label": "C3",
+            "ProductId": null,
+            "ExemplarId": null,
+            "Capacity": 1,
+            "OnHand": 0,
+            "Held": 0,
+            "Enabled": true,
+            "Busy": false,
+            "HasUnknown": false,
+            "Revision": 1
+          },
+          {
+            "SlotId": "76f0802c-780f-4381-8d62-c97119d40c42",
+            "Kind": 1,
+            "BoardId": "PCB-B",
+            "Address": 13,
+            "Label": "C4",
+            "ProductId": null,
+            "ExemplarId": null,
+            "Capacity": 1,
+            "OnHand": 0,
+            "Held": 0,
+            "Enabled": true,
+            "Busy": false,
+            "HasUnknown": false,
+            "Revision": 1
+          },
+          {
+            "SlotId": "6df462dd-be67-4e16-ae96-91fe953bdad8",
+            "Kind": 1,
+            "BoardId": "PCB-B",
+            "Address": 14,
+            "Label": "C5",
+            "ProductId": null,
+            "ExemplarId": null,
+            "Capacity": 1,
+            "OnHand": 0,
+            "Held": 0,
+            "Enabled": true,
+            "Busy": false,
+            "HasUnknown": false,
+            "Revision": 1
+          },
+          {
+            "SlotId": "c014d0ab-722e-4e9d-9fe1-fd83be2bd47c",
+            "Kind": 1,
+            "BoardId": "PCB-B",
+            "Address": 15,
+            "Label": "D1",
+            "ProductId": null,
+            "ExemplarId": null,
+            "Capacity": 1,
+            "OnHand": 0,
+            "Held": 0,
+            "Enabled": true,
+            "Busy": false,
+            "HasUnknown": false,
+            "Revision": 1
+          },
+          {
+            "SlotId": "cd9e3414-31a9-4fa8-8af7-e188ff136273",
+            "Kind": 1,
+            "BoardId": "PCB-B",
+            "Address": 16,
+            "Label": "D2",
+            "ProductId": null,
+            "ExemplarId": null,
+            "Capacity": 1,
+            "OnHand": 0,
+            "Held": 0,
+            "Enabled": true,
+            "Busy": false,
+            "HasUnknown": false,
+            "Revision": 1
+          },
+          {
+            "SlotId": "29958cad-76b9-4791-87dc-3f9e9ede70f4",
+            "Kind": 1,
+            "BoardId": "PCB-B",
+            "Address": 17,
+            "Label": "D3",
+            "ProductId": null,
+            "ExemplarId": null,
+            "Capacity": 1,
+            "OnHand": 0,
+            "Held": 0,
+            "Enabled": true,
+            "Busy": false,
+            "HasUnknown": false,
+            "Revision": 1
+          },
+          {
+            "SlotId": "c4eaec5d-a518-4a63-ae0d-37721941b20a",
+            "Kind": 1,
+            "BoardId": "PCB-B",
+            "Address": 18,
+            "Label": "D4",
+            "ProductId": null,
+            "ExemplarId": null,
+            "Capacity": 1,
+            "OnHand": 0,
+            "Held": 0,
+            "Enabled": true,
+            "Busy": false,
+            "HasUnknown": false,
+            "Revision": 1
+          },
+          {
+            "SlotId": "863b043c-897e-4406-863c-e3d2908ec39b",
+            "Kind": 1,
+            "BoardId": "PCB-B",
+            "Address": 19,
+            "Label": "D5",
+            "ProductId": null,
+            "ExemplarId": null,
+            "Capacity": 1,
+            "OnHand": 0,
+            "Held": 0,
+            "Enabled": true,
+            "Busy": false,
+            "HasUnknown": false,
+            "Revision": 1
+          },
+          {
+            "SlotId": "4fb307f5-df50-4fb7-a43d-da532981040a",
+            "Kind": 1,
+            "BoardId": "PCB-B",
+            "Address": 20,
+            "Label": "E1",
+            "ProductId": null,
+            "ExemplarId": null,
+            "Capacity": 1,
+            "OnHand": 0,
+            "Held": 0,
+            "Enabled": true,
+            "Busy": false,
+            "HasUnknown": false,
+            "Revision": 1
+          },
+          {
+            "SlotId": "a1f6c325-0543-4f64-a391-0d793fc9b3ad",
+            "Kind": 1,
+            "BoardId": "PCB-B",
+            "Address": 21,
+            "Label": "E2",
+            "ProductId": null,
+            "ExemplarId": null,
+            "Capacity": 1,
+            "OnHand": 0,
+            "Held": 0,
+            "Enabled": true,
+            "Busy": false,
+            "HasUnknown": false,
+            "Revision": 1
+          },
+          {
+            "SlotId": "0d4a6dfb-c049-4f8e-a714-b79e5cd4cb73",
+            "Kind": 1,
+            "BoardId": "PCB-B",
+            "Address": 22,
+            "Label": "E3",
+            "ProductId": null,
+            "ExemplarId": null,
+            "Capacity": 1,
+            "OnHand": 0,
+            "Held": 0,
+            "Enabled": true,
+            "Busy": false,
+            "HasUnknown": false,
+            "Revision": 1
+          },
+          {
+            "SlotId": "46957f8f-e6ec-4f16-a1f7-3bf18500c86c",
+            "Kind": 1,
+            "BoardId": "PCB-B",
+            "Address": 23,
+            "Label": "E4",
+            "ProductId": null,
+            "ExemplarId": null,
+            "Capacity": 1,
+            "OnHand": 0,
+            "Held": 0,
+            "Enabled": true,
+            "Busy": false,
+            "HasUnknown": false,
+            "Revision": 1
+          },
+          {
+            "SlotId": "8d51fd04-316f-4698-803a-d461c5e46e72",
+            "Kind": 1,
+            "BoardId": "PCB-B",
+            "Address": 24,
+            "Label": "E5",
+            "ProductId": null,
+            "ExemplarId": null,
+            "Capacity": 1,
+            "OnHand": 0,
+            "Held": 0,
+            "Enabled": true,
+            "Busy": false,
+            "HasUnknown": false,
+            "Revision": 1
+          }
+        ]
+      }
+    },
+    {
+      "Id": "first-cached-sentinel-prepared",
+      "Passed": true,
+      "Utc": "2026-11-25T21:40:45.5429545+00:00",
+      "Evidence": {
+        "Product": {
+          "ProductId": "d94c66b1-bd5d-48f8-b635-21ea217e56a2",
+          "Source": {
+            "Provider": "dnd5eapi",
+            "Ruleset": "2014",
+            "Collection": "magic-items",
+            "Index": "oil-of-etherealness"
+          },
+          "Name": "Oil of Etherealness",
+          "Approved": true,
+          "PriceCredits": 19,
+          "Revision": 3,
+          "Variants": []
+        },
+        "Ui": {
+          "Route": 0,
+          "Language": "pt-BR",
+          "SelectedMember": {
+            "Provider": "dnd5eapi",
+            "Ruleset": "2014",
+            "Collection": "magic-items",
+            "Index": "oil-of-etherealness"
+          },
+          "SelectedProduct": {
+            "ProductId": "d94c66b1-bd5d-48f8-b635-21ea217e56a2",
+            "Source": {
+              "Provider": "dnd5eapi",
+              "Ruleset": "2014",
+              "Collection": "magic-items",
+              "Index": "oil-of-etherealness"
+            },
+            "Name": "Oil of Etherealness",
+            "Description": "Potion, rare\nBeads of this cloudy gray oil form on the outside of its container and quickly evaporate. The oil can cover a Medium or smaller creature, along with the equipment it\u0027s wearing and carrying (one additional vial is required for each size category above Medium). Applying the oil takes 10 minutes. The affected creature then gains the effect of the etherealness spell for 1 hour.",
+            "RequestedLanguage": "pt-BR",
+            "ServedLanguage": "en",
+            "Approved": true,
+            "PriceCredits": 19,
+            "Revision": 3,
+            "CatalogVariants": []
+          },
+          "PriceDraft": "19",
+          "Details": "Oil of Etherealness\nAprovado \u2022 19 cr\u00E9ditos",
+          "Eligibility": "Pronto para uma posi\u00E7\u00E3o vazia compat\u00EDvel em Spring ou Locker.",
+          "Notice": "Oil of Etherealness: pre\u00E7o salvo em 19 cr\u00E9ditos. Nenhuma unidade adicionada.",
+          "ReadyForStock": true,
+          "Busy": false
+        }
+      }
+    },
+    {
+      "Id": "missing-api-selection-visible-zero-import",
+      "Passed": true,
+      "Utc": "2026-11-25T21:40:45.8281573+00:00",
+      "Evidence": {
+        "Route": 3,
+        "Language": "pt-BR",
+        "SelectedMember": null,
+        "SelectedProduct": {
+          "ProductId": "d94c66b1-bd5d-48f8-b635-21ea217e56a2",
+          "Source": {
+            "Provider": "dnd5eapi",
+            "Ruleset": "2014",
+            "Collection": "magic-items",
+            "Index": "oil-of-etherealness"
+          },
+          "Name": "Oil of Etherealness",
+          "Description": "Potion, rare\nBeads of this cloudy gray oil form on the outside of its container and quickly evaporate. The oil can cover a Medium or smaller creature, along with the equipment it\u0027s wearing and carrying (one additional vial is required for each size category above Medium). Applying the oil takes 10 minutes. The affected creature then gains the effect of the etherealness spell for 1 hour.",
+          "RequestedLanguage": "pt-BR",
+          "ServedLanguage": "en",
+          "Approved": true,
+          "PriceCredits": 19,
+          "Revision": 3,
+          "CatalogVariants": []
+        },
+        "PriceDraft": "21",
+        "Details": "Oil of Etherealness\nAprovado \u2022 19 cr\u00E9ditos",
+        "Eligibility": "Pronto para uma posi\u00E7\u00E3o vazia compat\u00EDvel em Spring ou Locker.",
+        "Notice": "Selecione um Item da API. Se a lista estiver vazia, clique em Buscar itens na API.",
+        "ReadyForStock": true,
+        "Busy": false
+      }
+    },
+    {
+      "Id": "new-live-resource-retained-after-import",
+      "Passed": true,
+      "Utc": "2026-11-25T21:40:46.1855318+00:00",
+      "Evidence": {
+        "Product": {
+          "ProductId": "752aecf7-21a9-4292-9f32-cec66beecccf",
+          "Source": {
+            "Provider": "dnd5eapi",
+            "Ruleset": "2014",
+            "Collection": "equipment",
+            "Index": "rope-hempen-50-feet"
+          },
+          "Name": "Rope, hempen (50 feet)",
+          "Approved": false,
+          "PriceCredits": 0,
+          "Revision": 1,
+          "Variants": [
+            {
+              "RequestedLanguage": "pt-BR",
+              "ServedLanguage": "en",
+              "SourceUrl": "https://www.dnd5eapi.co/api/2014/equipment/rope-hempen-50-feet?lang=pt-BR",
+              "ContentSha256": "b0703a7718e4162a576679c97a036feb8bee8475842408c5411c77640e36adbb"
+            }
+          ]
+        },
+        "Ui": {
+          "Route": 3,
+          "Language": "pt-BR",
+          "SelectedMember": {
+            "Provider": "dnd5eapi",
+            "Ruleset": "2014",
+            "Collection": "equipment",
+            "Index": "rope-hempen-50-feet"
+          },
+          "SelectedProduct": {
+            "ProductId": "752aecf7-21a9-4292-9f32-cec66beecccf",
+            "Source": {
+              "Provider": "dnd5eapi",
+              "Ruleset": "2014",
+              "Collection": "equipment",
+              "Index": "rope-hempen-50-feet"
+            },
+            "Name": "Rope, hempen (50 feet)",
+            "Description": "Rope, whether made of hemp or silk, has 2 hit points and can be burst with a DC 17 Strength check.",
+            "RequestedLanguage": "pt-BR",
+            "ServedLanguage": "en",
+            "Approved": false,
+            "PriceCredits": 0,
+            "Revision": 1,
+            "CatalogVariants": [
+              {
+                "RequestedLanguage": "pt-BR",
+                "ServedLanguage": "en",
+                "Name": "Rope, hempen (50 feet)",
+                "Description": "Rope, whether made of hemp or silk, has 2 hit points and can be burst with a DC 17 Strength check.",
+                "SourceUrl": "https://www.dnd5eapi.co/api/2014/equipment/rope-hempen-50-feet?lang=pt-BR",
+                "ContentSha256": "b0703a7718e4162a576679c97a036feb8bee8475842408c5411c77640e36adbb",
+                "SourceRevision": "W/\u0022346-3k14NIxkwG01UHj4eXjfyCrIRNQ\u0022",
+                "FetchedUtc": "2026-11-25T21:40:45.9639713+00:00",
+                "Image": {
+                  "SourceUrl": "",
+                  "Sha256": "",
+                  "CacheKey": "",
+                  "MediaType": "",
+                  "Width": 0,
+                  "Height": 0,
+                  "Status": 1
+                },
+                "AttributionStatus": "SourceAttributionRecorded_LicenseUnverified",
+                "AttributionNotice": "D\u0026D 5e SRD 2014 via dnd5eapi.co; artwork licensing not independently established.",
+                "Attributes": [
+                  {
+                    "Name": "contents",
+                    "Kind": 3,
+                    "Value": "[]"
+                  },
+                  {
+                    "Name": "cost",
+                    "Kind": 3,
+                    "Value": "{\u0022quantity\u0022:1,\u0022unit\u0022:\u0022gp\u0022}"
+                  },
+                  {
+                    "Name": "equipment_categories",
+                    "Kind": 3,
+                    "Value": "[{\u0022index\u0022:\u0022adventuring-gear\u0022,\u0022name\u0022:\u0022Adventuring Gear\u0022,\u0022url\u0022:\u0022/api/2014/equipment-categories/adventuring-gear\u0022},{\u0022index\u0022:\u0022standard-gear\u0022,\u0022name\u0022:\u0022Standard Gear\u0022,\u0022url\u0022:\u0022/api/2014/equipment-categories/standard-gear\u0022}]"
+                  },
+                  {
+                    "Name": "equipment_category",
+                    "Kind": 3,
+                    "Value": "{\u0022index\u0022:\u0022adventuring-gear\u0022,\u0022name\u0022:\u0022Adventuring Gear\u0022,\u0022url\u0022:\u0022/api/2014/equipment-categories/adventuring-gear\u0022}"
+                  },
+                  {
+                    "Name": "gear_category",
+                    "Kind": 3,
+                    "Value": "{\u0022index\u0022:\u0022standard-gear\u0022,\u0022name\u0022:\u0022Standard Gear\u0022,\u0022url\u0022:\u0022/api/2014/equipment-categories/standard-gear\u0022}"
+                  },
+                  {
+                    "Name": "properties",
+                    "Kind": 3,
+                    "Value": "[]"
+                  },
+                  {
+                    "Name": "special",
+                    "Kind": 3,
+                    "Value": "[]"
+                  },
+                  {
+                    "Name": "updated_at",
+                    "Kind": 0,
+                    "Value": "2026-09-23T20:15:25.117Z"
+                  },
+                  {
+                    "Name": "weight",
+                    "Kind": 1,
+                    "Value": "10"
+                  }
+                ]
+              }
+            ]
+          },
+          "PriceDraft": "",
+          "Details": "Rope, hempen (50 feet)\nAprova\u00E7\u00E3o pendente \u2022 Pre\u00E7o ainda n\u00E3o definido",
+          "Eligibility": "Para liberar no Estoque: aprovar este produto e salvar um pre\u00E7o inteiro maior que zero.",
+          "Notice": "Rope, hempen (50 feet) cadastrado e selecionado abaixo. Importa\u00E7\u00E3o adicionou zero unidades. Confira aprova\u00E7\u00E3o e pre\u00E7o.",
+          "ReadyForStock": false,
+          "Busy": false
+        },
+        "Http": [
+          {
+            "Utc": "2026-11-25T21:40:45.0426001+00:00",
+            "Endpoint": "equipment-categories/potion",
+            "Status": 200,
+            "RequestedLanguage": "pt-BR",
+            "ServedLanguage": "en",
+            "BodyUtf8Bytes": 5098,
+            "BodySha256": "c2e81c9daa23559317b27322e12dbe1f4208a0b900bf0a9cecd71507ece1d5f0",
+            "Outcome": "Received",
+            "Attempt": 1
+          },
+          {
+            "Utc": "2026-11-25T21:40:45.1960132+00:00",
+            "Endpoint": "magic-items/oil-of-etherealness",
+            "Status": 200,
+            "RequestedLanguage": "pt-BR",
+            "ServedLanguage": "en",
+            "BodyUtf8Bytes": 710,
+            "BodySha256": "6ced14f745a85f00d3da9ef1cc978fc4ecd26d4cb1a1fc88f20e5acad4139c22",
+            "Outcome": "Received",
+            "Attempt": 1
+          },
+          {
+            "Utc": "2026-11-25T21:40:45.8181444+00:00",
+            "Endpoint": "equipment",
+            "Status": 200,
+            "RequestedLanguage": "pt-BR",
+            "ServedLanguage": "en",
+            "BodyUtf8Bytes": 20002,
+            "BodySha256": "9b545d593dd43d70013db9f6b460dd9ac28a1356518053e150de0067be54c318",
+            "Outcome": "Received",
+            "Attempt": 1
+          },
+          {
+            "Utc": "2026-11-25T21:40:45.9637943+00:00",
+            "Endpoint": "equipment/rope-hempen-50-feet",
+            "Status": 200,
+            "RequestedLanguage": "pt-BR",
+            "ServedLanguage": "en",
+            "BodyUtf8Bytes": 838,
+            "BodySha256": "b0703a7718e4162a576679c97a036feb8bee8475842408c5411c77640e36adbb",
+            "Outcome": "Received",
+            "Attempt": 1
+          }
+        ]
+      }
+    },
+    {
+      "Id": "invalid-price-empty",
+      "Passed": true,
+      "Utc": "2026-11-25T21:41:42.6688949+00:00",
+      "Evidence": {
+        "Draft": "",
+        "Ui": {
+          "Route": 3,
+          "Language": "pt-BR",
+          "SelectedMember": {
+            "Provider": "dnd5eapi",
+            "Ruleset": "2014",
+            "Collection": "equipment",
+            "Index": "rope-hempen-50-feet"
+          },
+          "SelectedProduct": {
+            "ProductId": "752aecf7-21a9-4292-9f32-cec66beecccf",
+            "Source": {
+              "Provider": "dnd5eapi",
+              "Ruleset": "2014",
+              "Collection": "equipment",
+              "Index": "rope-hempen-50-feet"
+            },
+            "Name": "Rope, hempen (50 feet)",
+            "Description": "Rope, whether made of hemp or silk, has 2 hit points and can be burst with a DC 17 Strength check.",
+            "RequestedLanguage": "pt-BR",
+            "ServedLanguage": "en",
+            "Approved": false,
+            "PriceCredits": 0,
+            "Revision": 1,
+            "CatalogVariants": [
+              {
+                "RequestedLanguage": "pt-BR",
+                "ServedLanguage": "en",
+                "Name": "Rope, hempen (50 feet)",
+                "Description": "Rope, whether made of hemp or silk, has 2 hit points and can be burst with a DC 17 Strength check.",
+                "SourceUrl": "https://www.dnd5eapi.co/api/2014/equipment/rope-hempen-50-feet?lang=pt-BR",
+                "ContentSha256": "b0703a7718e4162a576679c97a036feb8bee8475842408c5411c77640e36adbb",
+                "SourceRevision": "W/\u0022346-3k14NIxkwG01UHj4eXjfyCrIRNQ\u0022",
+                "FetchedUtc": "2026-11-25T21:40:45.9639713+00:00",
+                "Image": {
+                  "SourceUrl": "",
+                  "Sha256": "",
+                  "CacheKey": "",
+                  "MediaType": "",
+                  "Width": 0,
+                  "Height": 0,
+                  "Status": 1
+                },
+                "AttributionStatus": "SourceAttributionRecorded_LicenseUnverified",
+                "AttributionNotice": "D\u0026D 5e SRD 2014 via dnd5eapi.co; artwork licensing not independently established.",
+                "Attributes": [
+                  {
+                    "Name": "contents",
+                    "Kind": 3,
+                    "Value": "[]"
+                  },
+                  {
+                    "Name": "cost",
+                    "Kind": 3,
+                    "Value": "{\u0022quantity\u0022:1,\u0022unit\u0022:\u0022gp\u0022}"
+                  },
+                  {
+                    "Name": "equipment_categories",
+                    "Kind": 3,
+                    "Value": "[{\u0022index\u0022:\u0022adventuring-gear\u0022,\u0022name\u0022:\u0022Adventuring Gear\u0022,\u0022url\u0022:\u0022/api/2014/equipment-categories/adventuring-gear\u0022},{\u0022index\u0022:\u0022standard-gear\u0022,\u0022name\u0022:\u0022Standard Gear\u0022,\u0022url\u0022:\u0022/api/2014/equipment-categories/standard-gear\u0022}]"
+                  },
+                  {
+                    "Name": "equipment_category",
+                    "Kind": 3,
+                    "Value": "{\u0022index\u0022:\u0022adventuring-gear\u0022,\u0022name\u0022:\u0022Adventuring Gear\u0022,\u0022url\u0022:\u0022/api/2014/equipment-categories/adventuring-gear\u0022}"
+                  },
+                  {
+                    "Name": "gear_category",
+                    "Kind": 3,
+                    "Value": "{\u0022index\u0022:\u0022standard-gear\u0022,\u0022name\u0022:\u0022Standard Gear\u0022,\u0022url\u0022:\u0022/api/2014/equipment-categories/standard-gear\u0022}"
+                  },
+                  {
+                    "Name": "properties",
+                    "Kind": 3,
+                    "Value": "[]"
+                  },
+                  {
+                    "Name": "special",
+                    "Kind": 3,
+                    "Value": "[]"
+                  },
+                  {
+                    "Name": "updated_at",
+                    "Kind": 0,
+                    "Value": "2026-09-23T20:15:25.117Z"
+                  },
+                  {
+                    "Name": "weight",
+                    "Kind": 1,
+                    "Value": "10"
+                  }
+                ]
+              }
+            ]
+          },
+          "PriceDraft": "",
+          "Details": "Rope, hempen (50 feet)\nAprova\u00E7\u00E3o pendente \u2022 Pre\u00E7o ainda n\u00E3o definido",
+          "Eligibility": "Para liberar no Estoque: aprovar este produto e salvar um pre\u00E7o inteiro maior que zero.",
+          "Notice": "Informe o pre\u00E7o em cr\u00E9ditos inteiros.",
+          "ReadyForStock": false,
+          "Busy": false
+        }
+      }
+    },
+    {
+      "Id": "invalid-price-0",
+      "Passed": true,
+      "Utc": "2026-11-25T21:41:42.6851547+00:00",
+      "Evidence": {
+        "Draft": "0",
+        "Ui": {
+          "Route": 3,
+          "Language": "pt-BR",
+          "SelectedMember": {
+            "Provider": "dnd5eapi",
+            "Ruleset": "2014",
+            "Collection": "equipment",
+            "Index": "rope-hempen-50-feet"
+          },
+          "SelectedProduct": {
+            "ProductId": "752aecf7-21a9-4292-9f32-cec66beecccf",
+            "Source": {
+              "Provider": "dnd5eapi",
+              "Ruleset": "2014",
+              "Collection": "equipment",
+              "Index": "rope-hempen-50-feet"
+            },
+            "Name": "Rope, hempen (50 feet)",
+            "Description": "Rope, whether made of hemp or silk, has 2 hit points and can be burst with a DC 17 Strength check.",
+            "RequestedLanguage": "pt-BR",
+            "ServedLanguage": "en",
+            "Approved": false,
+            "PriceCredits": 0,
+            "Revision": 1,
+            "CatalogVariants": [
+              {
+                "RequestedLanguage": "pt-BR",
+                "ServedLanguage": "en",
+                "Name": "Rope, hempen (50 feet)",
+                "Description": "Rope, whether made of hemp or silk, has 2 hit points and can be burst with a DC 17 Strength check.",
+                "SourceUrl": "https://www.dnd5eapi.co/api/2014/equipment/rope-hempen-50-feet?lang=pt-BR",
+                "ContentSha256": "b0703a7718e4162a576679c97a036feb8bee8475842408c5411c77640e36adbb",
+                "SourceRevision": "W/\u0022346-3k14NIxkwG01UHj4eXjfyCrIRNQ\u0022",
+                "FetchedUtc": "2026-11-25T21:40:45.9639713+00:00",
+                "Image": {
+                  "SourceUrl": "",
+                  "Sha256": "",
+                  "CacheKey": "",
+                  "MediaType": "",
+                  "Width": 0,
+                  "Height": 0,
+                  "Status": 1
+                },
+                "AttributionStatus": "SourceAttributionRecorded_LicenseUnverified",
+                "AttributionNotice": "D\u0026D 5e SRD 2014 via dnd5eapi.co; artwork licensing not independently established.",
+                "Attributes": [
+                  {
+                    "Name": "contents",
+                    "Kind": 3,
+                    "Value": "[]"
+                  },
+                  {
+                    "Name": "cost",
+                    "Kind": 3,
+                    "Value": "{\u0022quantity\u0022:1,\u0022unit\u0022:\u0022gp\u0022}"
+                  },
+                  {
+                    "Name": "equipment_categories",
+                    "Kind": 3,
+                    "Value": "[{\u0022index\u0022:\u0022adventuring-gear\u0022,\u0022name\u0022:\u0022Adventuring Gear\u0022,\u0022url\u0022:\u0022/api/2014/equipment-categories/adventuring-gear\u0022},{\u0022index\u0022:\u0022standard-gear\u0022,\u0022name\u0022:\u0022Standard Gear\u0022,\u0022url\u0022:\u0022/api/2014/equipment-categories/standard-gear\u0022}]"
+                  },
+                  {
+                    "Name": "equipment_category",
+                    "Kind": 3,
+                    "Value": "{\u0022index\u0022:\u0022adventuring-gear\u0022,\u0022name\u0022:\u0022Adventuring Gear\u0022,\u0022url\u0022:\u0022/api/2014/equipment-categories/adventuring-gear\u0022}"
+                  },
+                  {
+                    "Name": "gear_category",
+                    "Kind": 3,
+                    "Value": "{\u0022index\u0022:\u0022standard-gear\u0022,\u0022name\u0022:\u0022Standard Gear\u0022,\u0022url\u0022:\u0022/api/2014/equipment-categories/standard-gear\u0022}"
+                  },
+                  {
+                    "Name": "properties",
+                    "Kind": 3,
+                    "Value": "[]"
+                  },
+                  {
+                    "Name": "special",
+                    "Kind": 3,
+                    "Value": "[]"
+                  },
+                  {
+                    "Name": "updated_at",
+                    "Kind": 0,
+                    "Value": "2026-09-23T20:15:25.117Z"
+                  },
+                  {
+                    "Name": "weight",
+                    "Kind": 1,
+                    "Value": "10"
+                  }
+                ]
+              }
+            ]
+          },
+          "PriceDraft": "0",
+          "Details": "Rope, hempen (50 feet)\nAprova\u00E7\u00E3o pendente \u2022 Pre\u00E7o ainda n\u00E3o definido",
+          "Eligibility": "Para liberar no Estoque: aprovar este produto e salvar um pre\u00E7o inteiro maior que zero.",
+          "Notice": "O pre\u00E7o deve ser um n\u00FAmero inteiro maior que zero.",
+          "ReadyForStock": false,
+          "Busy": false
+        }
+      }
+    },
+    {
+      "Id": "invalid-price--1",
+      "Passed": true,
+      "Utc": "2026-11-25T21:41:42.6983947+00:00",
+      "Evidence": {
+        "Draft": "-1",
+        "Ui": {
+          "Route": 3,
+          "Language": "pt-BR",
+          "SelectedMember": {
+            "Provider": "dnd5eapi",
+            "Ruleset": "2014",
+            "Collection": "equipment",
+            "Index": "rope-hempen-50-feet"
+          },
+          "SelectedProduct": {
+            "ProductId": "752aecf7-21a9-4292-9f32-cec66beecccf",
+            "Source": {
+              "Provider": "dnd5eapi",
+              "Ruleset": "2014",
+              "Collection": "equipment",
+              "Index": "rope-hempen-50-feet"
+            },
+            "Name": "Rope, hempen (50 feet)",
+            "Description": "Rope, whether made of hemp or silk, has 2 hit points and can be burst with a DC 17 Strength check.",
+            "RequestedLanguage": "pt-BR",
+            "ServedLanguage": "en",
+            "Approved": false,
+            "PriceCredits": 0,
+            "Revision": 1,
+            "CatalogVariants": [
+              {
+                "RequestedLanguage": "pt-BR",
+                "ServedLanguage": "en",
+                "Name": "Rope, hempen (50 feet)",
+                "Description": "Rope, whether made of hemp or silk, has 2 hit points and can be burst with a DC 17 Strength check.",
+                "SourceUrl": "https://www.dnd5eapi.co/api/2014/equipment/rope-hempen-50-feet?lang=pt-BR",
+                "ContentSha256": "b0703a7718e4162a576679c97a036feb8bee8475842408c5411c77640e36adbb",
+                "SourceRevision": "W/\u0022346-3k14NIxkwG01UHj4eXjfyCrIRNQ\u0022",
+                "FetchedUtc": "2026-11-25T21:40:45.9639713+00:00",
+                "Image": {
+                  "SourceUrl": "",
+                  "Sha256": "",
+                  "CacheKey": "",
+                  "MediaType": "",
+                  "Width": 0,
+                  "Height": 0,
+                  "Status": 1
+                },
+                "AttributionStatus": "SourceAttributionRecorded_LicenseUnverified",
+                "AttributionNotice": "D\u0026D 5e SRD 2014 via dnd5eapi.co; artwork licensing not independently established.",
+                "Attributes": [
+                  {
+                    "Name": "contents",
+                    "Kind": 3,
+                    "Value": "[]"
+                  },
+                  {
+                    "Name": "cost",
+                    "Kind": 3,
+                    "Value": "{\u0022quantity\u0022:1,\u0022unit\u0022:\u0022gp\u0022}"
+                  },
+                  {
+                    "Name": "equipment_categories",
+                    "Kind": 3,
+                    "Value": "[{\u0022index\u0022:\u0022adventuring-gear\u0022,\u0022name\u0022:\u0022Adventuring Gear\u0022,\u0022url\u0022:\u0022/api/2014/equipment-categories/adventuring-gear\u0022},{\u0022index\u0022:\u0022standard-gear\u0022,\u0022name\u0022:\u0022Standard Gear\u0022,\u0022url\u0022:\u0022/api/2014/equipment-categories/standard-gear\u0022}]"
+                  },
+                  {
+                    "Name": "equipment_category",
+                    "Kind": 3,
+                    "Value": "{\u0022index\u0022:\u0022adventuring-gear\u0022,\u0022name\u0022:\u0022Adventuring Gear\u0022,\u0022url\u0022:\u0022/api/2014/equipment-categories/adventuring-gear\u0022}"
+                  },
+                  {
+                    "Name": "gear_category",
+                    "Kind": 3,
+                    "Value": "{\u0022index\u0022:\u0022standard-gear\u0022,\u0022name\u0022:\u0022Standard Gear\u0022,\u0022url\u0022:\u0022/api/2014/equipment-categories/standard-gear\u0022}"
+                  },
+                  {
+                    "Name": "properties",
+                    "Kind": 3,
+                    "Value": "[]"
+                  },
+                  {
+                    "Name": "special",
+                    "Kind": 3,
+                    "Value": "[]"
+                  },
+                  {
+                    "Name": "updated_at",
+                    "Kind": 0,
+                    "Value": "2026-09-23T20:15:25.117Z"
+                  },
+                  {
+                    "Name": "weight",
+                    "Kind": 1,
+                    "Value": "10"
+                  }
+                ]
+              }
+            ]
+          },
+          "PriceDraft": "-1",
+          "Details": "Rope, hempen (50 feet)\nAprova\u00E7\u00E3o pendente \u2022 Pre\u00E7o ainda n\u00E3o definido",
+          "Eligibility": "Para liberar no Estoque: aprovar este produto e salvar um pre\u00E7o inteiro maior que zero.",
+          "Notice": "O pre\u00E7o deve ser um n\u00FAmero inteiro maior que zero.",
+          "ReadyForStock": false,
+          "Busy": false
+        }
+      }
+    },
+    {
+      "Id": "invalid-price-1.5",
+      "Passed": true,
+      "Utc": "2026-11-25T21:41:42.7113091+00:00",
+      "Evidence": {
+        "Draft": "1.5",
+        "Ui": {
+          "Route": 3,
+          "Language": "pt-BR",
+          "SelectedMember": {
+            "Provider": "dnd5eapi",
+            "Ruleset": "2014",
+            "Collection": "equipment",
+            "Index": "rope-hempen-50-feet"
+          },
+          "SelectedProduct": {
+            "ProductId": "752aecf7-21a9-4292-9f32-cec66beecccf",
+            "Source": {
+              "Provider": "dnd5eapi",
+              "Ruleset": "2014",
+              "Collection": "equipment",
+              "Index": "rope-hempen-50-feet"
+            },
+            "Name": "Rope, hempen (50 feet)",
+            "Description": "Rope, whether made of hemp or silk, has 2 hit points and can be burst with a DC 17 Strength check.",
+            "RequestedLanguage": "pt-BR",
+            "ServedLanguage": "en",
+            "Approved": false,
+            "PriceCredits": 0,
+            "Revision": 1,
+            "CatalogVariants": [
+              {
+                "RequestedLanguage": "pt-BR",
+                "ServedLanguage": "en",
+                "Name": "Rope, hempen (50 feet)",
+                "Description": "Rope, whether made of hemp or silk, has 2 hit points and can be burst with a DC 17 Strength check.",
+                "SourceUrl": "https://www.dnd5eapi.co/api/2014/equipment/rope-hempen-50-feet?lang=pt-BR",
+                "ContentSha256": "b0703a7718e4162a576679c97a036feb8bee8475842408c5411c77640e36adbb",
+                "SourceRevision": "W/\u0022346-3k14NIxkwG01UHj4eXjfyCrIRNQ\u0022",
+                "FetchedUtc": "2026-11-25T21:40:45.9639713+00:00",
+                "Image": {
+                  "SourceUrl": "",
+                  "Sha256": "",
+                  "CacheKey": "",
+                  "MediaType": "",
+                  "Width": 0,
+                  "Height": 0,
+                  "Status": 1
+                },
+                "AttributionStatus": "SourceAttributionRecorded_LicenseUnverified",
+                "AttributionNotice": "D\u0026D 5e SRD 2014 via dnd5eapi.co; artwork licensing not independently established.",
+                "Attributes": [
+                  {
+                    "Name": "contents",
+                    "Kind": 3,
+                    "Value": "[]"
+                  },
+                  {
+                    "Name": "cost",
+                    "Kind": 3,
+                    "Value": "{\u0022quantity\u0022:1,\u0022unit\u0022:\u0022gp\u0022}"
+                  },
+                  {
+                    "Name": "equipment_categories",
+                    "Kind": 3,
+                    "Value": "[{\u0022index\u0022:\u0022adventuring-gear\u0022,\u0022name\u0022:\u0022Adventuring Gear\u0022,\u0022url\u0022:\u0022/api/2014/equipment-categories/adventuring-gear\u0022},{\u0022index\u0022:\u0022standard-gear\u0022,\u0022name\u0022:\u0022Standard Gear\u0022,\u0022url\u0022:\u0022/api/2014/equipment-categories/standard-gear\u0022}]"
+                  },
+                  {
+                    "Name": "equipment_category",
+                    "Kind": 3,
+                    "Value": "{\u0022index\u0022:\u0022adventuring-gear\u0022,\u0022name\u0022:\u0022Adventuring Gear\u0022,\u0022url\u0022:\u0022/api/2014/equipment-categories/adventuring-gear\u0022}"
+                  },
+                  {
+                    "Name": "gear_category",
+                    "Kind": 3,
+                    "Value": "{\u0022index\u0022:\u0022standard-gear\u0022,\u0022name\u0022:\u0022Standard Gear\u0022,\u0022url\u0022:\u0022/api/2014/equipment-categories/standard-gear\u0022}"
+                  },
+                  {
+                    "Name": "properties",
+                    "Kind": 3,
+                    "Value": "[]"
+                  },
+                  {
+                    "Name": "special",
+                    "Kind": 3,
+                    "Value": "[]"
+                  },
+                  {
+                    "Name": "updated_at",
+                    "Kind": 0,
+                    "Value": "2026-09-23T20:15:25.117Z"
+                  },
+                  {
+                    "Name": "weight",
+                    "Kind": 1,
+                    "Value": "10"
+                  }
+                ]
+              }
+            ]
+          },
+          "PriceDraft": "1.5",
+          "Details": "Rope, hempen (50 feet)\nAprova\u00E7\u00E3o pendente \u2022 Pre\u00E7o ainda n\u00E3o definido",
+          "Eligibility": "Para liberar no Estoque: aprovar este produto e salvar um pre\u00E7o inteiro maior que zero.",
+          "Notice": "O pre\u00E7o deve ser um n\u00FAmero inteiro maior que zero.",
+          "ReadyForStock": false,
+          "Busy": false
+        }
+      }
+    },
+    {
+      "Id": "invalid-price-text",
+      "Passed": true,
+      "Utc": "2026-11-25T21:41:42.7257791+00:00",
+      "Evidence": {
+        "Draft": "text",
+        "Ui": {
+          "Route": 3,
+          "Language": "pt-BR",
+          "SelectedMember": {
+            "Provider": "dnd5eapi",
+            "Ruleset": "2014",
+            "Collection": "equipment",
+            "Index": "rope-hempen-50-feet"
+          },
+          "SelectedProduct": {
+            "ProductId": "752aecf7-21a9-4292-9f32-cec66beecccf",
+            "Source": {
+              "Provider": "dnd5eapi",
+              "Ruleset": "2014",
+              "Collection": "equipment",
+              "Index": "rope-hempen-50-feet"
+            },
+            "Name": "Rope, hempen (50 feet)",
+            "Description": "Rope, whether made of hemp or silk, has 2 hit points and can be burst with a DC 17 Strength check.",
+            "RequestedLanguage": "pt-BR",
+            "ServedLanguage": "en",
+            "Approved": false,
+            "PriceCredits": 0,
+            "Revision": 1,
+            "CatalogVariants": [
+              {
+                "RequestedLanguage": "pt-BR",
+                "ServedLanguage": "en",
+                "Name": "Rope, hempen (50 feet)",
+                "Description": "Rope, whether made of hemp or silk, has 2 hit points and can be burst with a DC 17 Strength check.",
+                "SourceUrl": "https://www.dnd5eapi.co/api/2014/equipment/rope-hempen-50-feet?lang=pt-BR",
+                "ContentSha256": "b0703a7718e4162a576679c97a036feb8bee8475842408c5411c77640e36adbb",
+                "SourceRevision": "W/\u0022346-3k14NIxkwG01UHj4eXjfyCrIRNQ\u0022",
+                "FetchedUtc": "2026-11-25T21:40:45.9639713+00:00",
+                "Image": {
+                  "SourceUrl": "",
+                  "Sha256": "",
+                  "CacheKey": "",
+                  "MediaType": "",
+                  "Width": 0,
+                  "Height": 0,
+                  "Status": 1
+                },
+                "AttributionStatus": "SourceAttributionRecorded_LicenseUnverified",
+                "AttributionNotice": "D\u0026D 5e SRD 2014 via dnd5eapi.co; artwork licensing not independently established.",
+                "Attributes": [
+                  {
+                    "Name": "contents",
+                    "Kind": 3,
+                    "Value": "[]"
+                  },
+                  {
+                    "Name": "cost",
+                    "Kind": 3,
+                    "Value": "{\u0022quantity\u0022:1,\u0022unit\u0022:\u0022gp\u0022}"
+                  },
+                  {
+                    "Name": "equipment_categories",
+                    "Kind": 3,
+                    "Value": "[{\u0022index\u0022:\u0022adventuring-gear\u0022,\u0022name\u0022:\u0022Adventuring Gear\u0022,\u0022url\u0022:\u0022/api/2014/equipment-categories/adventuring-gear\u0022},{\u0022index\u0022:\u0022standard-gear\u0022,\u0022name\u0022:\u0022Standard Gear\u0022,\u0022url\u0022:\u0022/api/2014/equipment-categories/standard-gear\u0022}]"
+                  },
+                  {
+                    "Name": "equipment_category",
+                    "Kind": 3,
+                    "Value": "{\u0022index\u0022:\u0022adventuring-gear\u0022,\u0022name\u0022:\u0022Adventuring Gear\u0022,\u0022url\u0022:\u0022/api/2014/equipment-categories/adventuring-gear\u0022}"
+                  },
+                  {
+                    "Name": "gear_category",
+                    "Kind": 3,
+                    "Value": "{\u0022index\u0022:\u0022standard-gear\u0022,\u0022name\u0022:\u0022Standard Gear\u0022,\u0022url\u0022:\u0022/api/2014/equipment-categories/standard-gear\u0022}"
+                  },
+                  {
+                    "Name": "properties",
+                    "Kind": 3,
+                    "Value": "[]"
+                  },
+                  {
+                    "Name": "special",
+                    "Kind": 3,
+                    "Value": "[]"
+                  },
+                  {
+                    "Name": "updated_at",
+                    "Kind": 0,
+                    "Value": "2026-09-23T20:15:25.117Z"
+                  },
+                  {
+                    "Name": "weight",
+                    "Kind": 1,
+                    "Value": "10"
+                  }
+                ]
+              }
+            ]
+          },
+          "PriceDraft": "text",
+          "Details": "Rope, hempen (50 feet)\nAprova\u00E7\u00E3o pendente \u2022 Pre\u00E7o ainda n\u00E3o definido",
+          "Eligibility": "Para liberar no Estoque: aprovar este produto e salvar um pre\u00E7o inteiro maior que zero.",
+          "Notice": "O pre\u00E7o deve ser um n\u00FAmero inteiro maior que zero.",
+          "ReadyForStock": false,
+          "Busy": false
+        }
+      }
+    },
+    {
+      "Id": "same-new-id-approval-and-price",
+      "Passed": true,
+      "Utc": "2026-11-25T21:41:42.7706761+00:00",
+      "Evidence": {
+        "Product": {
+          "ProductId": "752aecf7-21a9-4292-9f32-cec66beecccf",
+          "Source": {
+            "Provider": "dnd5eapi",
+            "Ruleset": "2014",
+            "Collection": "equipment",
+            "Index": "rope-hempen-50-feet"
+          },
+          "Name": "Rope, hempen (50 feet)",
+          "Approved": true,
+          "PriceCredits": 37,
+          "Revision": 3,
+          "Variants": []
+        },
+        "ApprovedRevision": 2,
+        "Ui": {
+          "Route": 3,
+          "Language": "pt-BR",
+          "SelectedMember": {
+            "Provider": "dnd5eapi",
+            "Ruleset": "2014",
+            "Collection": "equipment",
+            "Index": "rope-hempen-50-feet"
+          },
+          "SelectedProduct": {
+            "ProductId": "752aecf7-21a9-4292-9f32-cec66beecccf",
+            "Source": {
+              "Provider": "dnd5eapi",
+              "Ruleset": "2014",
+              "Collection": "equipment",
+              "Index": "rope-hempen-50-feet"
+            },
+            "Name": "Rope, hempen (50 feet)",
+            "Description": "Rope, whether made of hemp or silk, has 2 hit points and can be burst with a DC 17 Strength check.",
+            "RequestedLanguage": "pt-BR",
+            "ServedLanguage": "en",
+            "Approved": true,
+            "PriceCredits": 37,
+            "Revision": 3,
+            "CatalogVariants": []
+          },
+          "PriceDraft": "37",
+          "Details": "Rope, hempen (50 feet)\nAprovado \u2022 37 cr\u00E9ditos",
+          "Eligibility": "Pronto para uma posi\u00E7\u00E3o vazia compat\u00EDvel em Spring ou Locker.",
+          "Notice": "Rope, hempen (50 feet): pre\u00E7o salvo em 37 cr\u00E9ditos. Nenhuma unidade adicionada.",
+          "ReadyForStock": true,
+          "Busy": false
+        }
+      }
+    },
+    {
+      "Id": "price-draft-belongs-to-product",
+      "Passed": true,
+      "Utc": "2026-11-25T21:41:42.7790524+00:00",
+      "Evidence": {
+        "Route": 3,
+        "Language": "pt-BR",
+        "SelectedMember": {
+          "Provider": "dnd5eapi",
+          "Ruleset": "2014",
+          "Collection": "equipment",
+          "Index": "rope-hempen-50-feet"
+        },
+        "SelectedProduct": {
+          "ProductId": "d94c66b1-bd5d-48f8-b635-21ea217e56a2",
+          "Source": {
+            "Provider": "dnd5eapi",
+            "Ruleset": "2014",
+            "Collection": "magic-items",
+            "Index": "oil-of-etherealness"
+          },
+          "Name": "Oil of Etherealness",
+          "Description": "Potion, rare\nBeads of this cloudy gray oil form on the outside of its container and quickly evaporate. The oil can cover a Medium or smaller creature, along with the equipment it\u0027s wearing and carrying (one additional vial is required for each size category above Medium). Applying the oil takes 10 minutes. The affected creature then gains the effect of the etherealness spell for 1 hour.",
+          "RequestedLanguage": "pt-BR",
+          "ServedLanguage": "en",
+          "Approved": true,
+          "PriceCredits": 19,
+          "Revision": 3,
+          "CatalogVariants": []
+        },
+        "PriceDraft": "21",
+        "Details": "Oil of Etherealness\nAprovado \u2022 19 cr\u00E9ditos",
+        "Eligibility": "Pronto para uma posi\u00E7\u00E3o vazia compat\u00EDvel em Spring ou Locker.",
+        "Notice": "Rope, hempen (50 feet): pre\u00E7o salvo em 37 cr\u00E9ditos. Nenhuma unidade adicionada.",
+        "ReadyForStock": true,
+        "Busy": false
+      }
+    },
+    {
+      "Id": "reimport-single-resource-preserves-target-and-sentinel",
+      "Passed": true,
+      "Utc": "2026-11-25T21:41:43.4677684+00:00",
+      "Evidence": {
+        "Products": [
+          {
+            "ProductId": "d94c66b1-bd5d-48f8-b635-21ea217e56a2",
+            "Source": {
+              "Provider": "dnd5eapi",
+              "Ruleset": "2014",
+              "Collection": "magic-items",
+              "Index": "oil-of-etherealness"
+            },
+            "Name": "Oil of Etherealness",
+            "Approved": true,
+            "PriceCredits": 19,
+            "Revision": 3,
+            "Variants": [
+              {
+                "RequestedLanguage": "pt-BR",
+                "ServedLanguage": "en",
+                "SourceUrl": "https://www.dnd5eapi.co/api/2014/magic-items/oil-of-etherealness?lang=pt-BR",
+                "ContentSha256": "6ced14f745a85f00d3da9ef1cc978fc4ecd26d4cb1a1fc88f20e5acad4139c22"
+              }
+            ]
+          },
+          {
+            "ProductId": "752aecf7-21a9-4292-9f32-cec66beecccf",
+            "Source": {
+              "Provider": "dnd5eapi",
+              "Ruleset": "2014",
+              "Collection": "equipment",
+              "Index": "rope-hempen-50-feet"
+            },
+            "Name": "Rope, hempen (50 feet)",
+            "Approved": true,
+            "PriceCredits": 37,
+            "Revision": 3,
+            "Variants": [
+              {
+                "RequestedLanguage": "pt-BR",
+                "ServedLanguage": "en",
+                "SourceUrl": "https://www.dnd5eapi.co/api/2014/equipment/rope-hempen-50-feet?lang=pt-BR",
+                "ContentSha256": "b0703a7718e4162a576679c97a036feb8bee8475842408c5411c77640e36adbb"
+              }
+            ]
+          }
+        ],
+        "Ui": {
+          "Route": 3,
+          "Language": "pt-BR",
+          "SelectedMember": {
+            "Provider": "dnd5eapi",
+            "Ruleset": "2014",
+            "Collection": "equipment",
+            "Index": "rope-hempen-50-feet"
+          },
+          "SelectedProduct": {
+            "ProductId": "752aecf7-21a9-4292-9f32-cec66beecccf",
+            "Source": {
+              "Provider": "dnd5eapi",
+              "Ruleset": "2014",
+              "Collection": "equipment",
+              "Index": "rope-hempen-50-feet"
+            },
+            "Name": "Rope, hempen (50 feet)",
+            "Description": "Rope, whether made of hemp or silk, has 2 hit points and can be burst with a DC 17 Strength check.",
+            "RequestedLanguage": "pt-BR",
+            "ServedLanguage": "en",
+            "Approved": true,
+            "PriceCredits": 37,
+            "Revision": 3,
+            "CatalogVariants": [
+              {
+                "RequestedLanguage": "pt-BR",
+                "ServedLanguage": "en",
+                "Name": "Rope, hempen (50 feet)",
+                "Description": "Rope, whether made of hemp or silk, has 2 hit points and can be burst with a DC 17 Strength check.",
+                "SourceUrl": "https://www.dnd5eapi.co/api/2014/equipment/rope-hempen-50-feet?lang=pt-BR",
+                "ContentSha256": "b0703a7718e4162a576679c97a036feb8bee8475842408c5411c77640e36adbb",
+                "SourceRevision": "W/\u0022346-3k14NIxkwG01UHj4eXjfyCrIRNQ\u0022",
+                "FetchedUtc": "2026-11-25T21:40:45.9639713+00:00",
+                "Image": {
+                  "SourceUrl": "",
+                  "Sha256": "",
+                  "CacheKey": "",
+                  "MediaType": "",
+                  "Width": 0,
+                  "Height": 0,
+                  "Status": 1
+                },
+                "AttributionStatus": "SourceAttributionRecorded_LicenseUnverified",
+                "AttributionNotice": "D\u0026D 5e SRD 2014 via dnd5eapi.co; artwork licensing not independently established.",
+                "Attributes": [
+                  {
+                    "Name": "contents",
+                    "Kind": 3,
+                    "Value": "[]"
+                  },
+                  {
+                    "Name": "cost",
+                    "Kind": 3,
+                    "Value": "{\u0022quantity\u0022:1,\u0022unit\u0022:\u0022gp\u0022}"
+                  },
+                  {
+                    "Name": "equipment_categories",
+                    "Kind": 3,
+                    "Value": "[{\u0022index\u0022:\u0022adventuring-gear\u0022,\u0022name\u0022:\u0022Adventuring Gear\u0022,\u0022url\u0022:\u0022/api/2014/equipment-categories/adventuring-gear\u0022},{\u0022index\u0022:\u0022standard-gear\u0022,\u0022name\u0022:\u0022Standard Gear\u0022,\u0022url\u0022:\u0022/api/2014/equipment-categories/standard-gear\u0022}]"
+                  },
+                  {
+                    "Name": "equipment_category",
+                    "Kind": 3,
+                    "Value": "{\u0022index\u0022:\u0022adventuring-gear\u0022,\u0022name\u0022:\u0022Adventuring Gear\u0022,\u0022url\u0022:\u0022/api/2014/equipment-categories/adventuring-gear\u0022}"
+                  },
+                  {
+                    "Name": "gear_category",
+                    "Kind": 3,
+                    "Value": "{\u0022index\u0022:\u0022standard-gear\u0022,\u0022name\u0022:\u0022Standard Gear\u0022,\u0022url\u0022:\u0022/api/2014/equipment-categories/standard-gear\u0022}"
+                  },
+                  {
+                    "Name": "properties",
+                    "Kind": 3,
+                    "Value": "[]"
+                  },
+                  {
+                    "Name": "special",
+                    "Kind": 3,
+                    "Value": "[]"
+                  },
+                  {
+                    "Name": "updated_at",
+                    "Kind": 0,
+                    "Value": "2026-09-23T20:15:25.117Z"
+                  },
+                  {
+                    "Name": "weight",
+                    "Kind": 1,
+                    "Value": "10"
+                  }
+                ]
+              }
+            ]
+          },
+          "PriceDraft": "37",
+          "Details": "Rope, hempen (50 feet)\nAprovado \u2022 37 cr\u00E9ditos",
+          "Eligibility": "Pronto para uma posi\u00E7\u00E3o vazia compat\u00EDvel em Spring ou Locker.",
+          "Notice": "Cat\u00E1logo atualizado. Sele\u00E7\u00E3o e rascunhos preservados; estoque e aloca\u00E7\u00F5es n\u00E3o mudaram.",
+          "ReadyForStock": true,
+          "Busy": false
+        },
+        "RemoteCatalog": [
+          {
+            "ProductId": "752aecf7-21a9-4292-9f32-cec66beecccf",
+            "Provider": "dnd5eapi",
+            "Ruleset": "2014",
+            "Collection": "equipment",
+            "Index": "rope-hempen-50-feet"
+          },
+          {
+            "ProductId": "d94c66b1-bd5d-48f8-b635-21ea217e56a2",
+            "Provider": "dnd5eapi",
+            "Ruleset": "2014",
+            "Collection": "magic-items",
+            "Index": "oil-of-etherealness"
+          }
+        ]
+      }
+    },
+    {
+      "Id": "late-query-cannot-replace-new-route",
+      "Passed": true,
+      "Utc": "2026-11-25T21:41:43.7212317+00:00",
+      "Evidence": {
+        "Route": 2,
+        "Language": "en",
+        "SelectedMember": null,
+        "SelectedProduct": {
+          "ProductId": "752aecf7-21a9-4292-9f32-cec66beecccf",
+          "Source": {
+            "Provider": "dnd5eapi",
+            "Ruleset": "2014",
+            "Collection": "equipment",
+            "Index": "rope-hempen-50-feet"
+          },
+          "Name": "Rope, hempen (50 feet)",
+          "Description": "Rope, whether made of hemp or silk, has 2 hit points and can be burst with a DC 17 Strength check.",
+          "RequestedLanguage": "pt-BR",
+          "ServedLanguage": "en",
+          "Approved": true,
+          "PriceCredits": 37,
+          "Revision": 3,
+          "CatalogVariants": [
+            {
+              "RequestedLanguage": "pt-BR",
+              "ServedLanguage": "en",
+              "Name": "Rope, hempen (50 feet)",
+              "Description": "Rope, whether made of hemp or silk, has 2 hit points and can be burst with a DC 17 Strength check.",
+              "SourceUrl": "https://www.dnd5eapi.co/api/2014/equipment/rope-hempen-50-feet?lang=pt-BR",
+              "ContentSha256": "b0703a7718e4162a576679c97a036feb8bee8475842408c5411c77640e36adbb",
+              "SourceRevision": "W/\u0022346-3k14NIxkwG01UHj4eXjfyCrIRNQ\u0022",
+              "FetchedUtc": "2026-11-25T21:40:45.9639713+00:00",
+              "Image": {
+                "SourceUrl": "",
+                "Sha256": "",
+                "CacheKey": "",
+                "MediaType": "",
+                "Width": 0,
+                "Height": 0,
+                "Status": 1
+              },
+              "AttributionStatus": "SourceAttributionRecorded_LicenseUnverified",
+              "AttributionNotice": "D\u0026D 5e SRD 2014 via dnd5eapi.co; artwork licensing not independently established.",
+              "Attributes": [
+                {
+                  "Name": "contents",
+                  "Kind": 3,
+                  "Value": "[]"
+                },
+                {
+                  "Name": "cost",
+                  "Kind": 3,
+                  "Value": "{\u0022quantity\u0022:1,\u0022unit\u0022:\u0022gp\u0022}"
+                },
+                {
+                  "Name": "equipment_categories",
+                  "Kind": 3,
+                  "Value": "[{\u0022index\u0022:\u0022adventuring-gear\u0022,\u0022name\u0022:\u0022Adventuring Gear\u0022,\u0022url\u0022:\u0022/api/2014/equipment-categories/adventuring-gear\u0022},{\u0022index\u0022:\u0022standard-gear\u0022,\u0022name\u0022:\u0022Standard Gear\u0022,\u0022url\u0022:\u0022/api/2014/equipment-categories/standard-gear\u0022}]"
+                },
+                {
+                  "Name": "equipment_category",
+                  "Kind": 3,
+                  "Value": "{\u0022index\u0022:\u0022adventuring-gear\u0022,\u0022name\u0022:\u0022Adventuring Gear\u0022,\u0022url\u0022:\u0022/api/2014/equipment-categories/adventuring-gear\u0022}"
+                },
+                {
+                  "Name": "gear_category",
+                  "Kind": 3,
+                  "Value": "{\u0022index\u0022:\u0022standard-gear\u0022,\u0022name\u0022:\u0022Standard Gear\u0022,\u0022url\u0022:\u0022/api/2014/equipment-categories/standard-gear\u0022}"
+                },
+                {
+                  "Name": "properties",
+                  "Kind": 3,
+                  "Value": "[]"
+                },
+                {
+                  "Name": "special",
+                  "Kind": 3,
+                  "Value": "[]"
+                },
+                {
+                  "Name": "updated_at",
+                  "Kind": 0,
+                  "Value": "2026-09-23T20:15:25.117Z"
+                },
+                {
+                  "Name": "weight",
+                  "Kind": 1,
+                  "Value": "10"
+                }
+              ]
+            }
+          ]
+        },
+        "PriceDraft": "37",
+        "Details": "Rope, hempen (50 feet)\nAprovado \u2022 37 cr\u00E9ditos",
+        "Eligibility": "Pronto para uma posi\u00E7\u00E3o vazia compat\u00EDvel em Spring ou Locker.",
+        "Notice": "Idioma alterado. Busque novamente ou escolha um resultado anterior deste idioma.",
+        "ReadyForStock": true,
+        "Busy": false
+      }
+    },
+    {
+      "Id": "old-panel-completion-does-not-reset-target",
+      "Passed": true,
+      "Utc": "2026-11-25T21:41:43.8598862+00:00",
+      "Evidence": {
+        "Route": 3,
+        "Language": "pt-BR",
+        "SelectedMember": {
+          "Provider": "dnd5eapi",
+          "Ruleset": "2014",
+          "Collection": "equipment",
+          "Index": "rope-hempen-50-feet"
+        },
+        "SelectedProduct": {
+          "ProductId": "752aecf7-21a9-4292-9f32-cec66beecccf",
+          "Source": {
+            "Provider": "dnd5eapi",
+            "Ruleset": "2014",
+            "Collection": "equipment",
+            "Index": "rope-hempen-50-feet"
+          },
+          "Name": "Rope, hempen (50 feet)",
+          "Description": "Rope, whether made of hemp or silk, has 2 hit points and can be burst with a DC 17 Strength check.",
+          "RequestedLanguage": "pt-BR",
+          "ServedLanguage": "en",
+          "Approved": true,
+          "PriceCredits": 37,
+          "Revision": 3,
+          "CatalogVariants": [
+            {
+              "RequestedLanguage": "pt-BR",
+              "ServedLanguage": "en",
+              "Name": "Rope, hempen (50 feet)",
+              "Description": "Rope, whether made of hemp or silk, has 2 hit points and can be burst with a DC 17 Strength check.",
+              "SourceUrl": "https://www.dnd5eapi.co/api/2014/equipment/rope-hempen-50-feet?lang=pt-BR",
+              "ContentSha256": "b0703a7718e4162a576679c97a036feb8bee8475842408c5411c77640e36adbb",
+              "SourceRevision": "W/\u0022346-3k14NIxkwG01UHj4eXjfyCrIRNQ\u0022",
+              "FetchedUtc": "2026-11-25T21:40:45.9639713+00:00",
+              "Image": {
+                "SourceUrl": "",
+                "Sha256": "",
+                "CacheKey": "",
+                "MediaType": "",
+                "Width": 0,
+                "Height": 0,
+                "Status": 1
+              },
+              "AttributionStatus": "SourceAttributionRecorded_LicenseUnverified",
+              "AttributionNotice": "D\u0026D 5e SRD 2014 via dnd5eapi.co; artwork licensing not independently established.",
+              "Attributes": [
+                {
+                  "Name": "contents",
+                  "Kind": 3,
+                  "Value": "[]"
+                },
+                {
+                  "Name": "cost",
+                  "Kind": 3,
+                  "Value": "{\u0022quantity\u0022:1,\u0022unit\u0022:\u0022gp\u0022}"
+                },
+                {
+                  "Name": "equipment_categories",
+                  "Kind": 3,
+                  "Value": "[{\u0022index\u0022:\u0022adventuring-gear\u0022,\u0022name\u0022:\u0022Adventuring Gear\u0022,\u0022url\u0022:\u0022/api/2014/equipment-categories/adventuring-gear\u0022},{\u0022index\u0022:\u0022standard-gear\u0022,\u0022name\u0022:\u0022Standard Gear\u0022,\u0022url\u0022:\u0022/api/2014/equipment-categories/standard-gear\u0022}]"
+                },
+                {
+                  "Name": "equipment_category",
+                  "Kind": 3,
+                  "Value": "{\u0022index\u0022:\u0022adventuring-gear\u0022,\u0022name\u0022:\u0022Adventuring Gear\u0022,\u0022url\u0022:\u0022/api/2014/equipment-categories/adventuring-gear\u0022}"
+                },
+                {
+                  "Name": "gear_category",
+                  "Kind": 3,
+                  "Value": "{\u0022index\u0022:\u0022standard-gear\u0022,\u0022name\u0022:\u0022Standard Gear\u0022,\u0022url\u0022:\u0022/api/2014/equipment-categories/standard-gear\u0022}"
+                },
+                {
+                  "Name": "properties",
+                  "Kind": 3,
+                  "Value": "[]"
+                },
+                {
+                  "Name": "special",
+                  "Kind": 3,
+                  "Value": "[]"
+                },
+                {
+                  "Name": "updated_at",
+                  "Kind": 0,
+                  "Value": "2026-09-23T20:15:25.117Z"
+                },
+                {
+                  "Name": "weight",
+                  "Kind": 1,
+                  "Value": "10"
+                }
+              ]
+            }
+          ]
+        },
+        "PriceDraft": "37",
+        "Details": "Rope, hempen (50 feet)\nAprovado \u2022 37 cr\u00E9ditos",
+        "Eligibility": "Pronto para uma posi\u00E7\u00E3o vazia compat\u00EDvel em Spring ou Locker.",
+        "Notice": "Cat\u00E1logo atualizado. Confira o produto selecionado; seus campos foram preservados.",
+        "ReadyForStock": true,
+        "Busy": false
+      }
+    },
+    {
+      "Id": "concurrent-parent-reads-keep-current-target",
+      "Passed": true,
+      "Utc": "2026-11-25T21:41:44.0230746+00:00",
+      "Evidence": {
+        "Lifetime": {
+          "Requested": 4,
+          "Published": 4,
+          "CatalogView": 7
+        },
+        "Ui": {
+          "Route": 3,
+          "Language": "pt-BR",
+          "SelectedMember": {
+            "Provider": "dnd5eapi",
+            "Ruleset": "2014",
+            "Collection": "equipment",
+            "Index": "rope-hempen-50-feet"
+          },
+          "SelectedProduct": {
+            "ProductId": "752aecf7-21a9-4292-9f32-cec66beecccf",
+            "Source": {
+              "Provider": "dnd5eapi",
+              "Ruleset": "2014",
+              "Collection": "equipment",
+              "Index": "rope-hempen-50-feet"
+            },
+            "Name": "Rope, hempen (50 feet)",
+            "Description": "Rope, whether made of hemp or silk, has 2 hit points and can be burst with a DC 17 Strength check.",
+            "RequestedLanguage": "pt-BR",
+            "ServedLanguage": "en",
+            "Approved": true,
+            "PriceCredits": 37,
+            "Revision": 3,
+            "CatalogVariants": [
+              {
+                "RequestedLanguage": "pt-BR",
+                "ServedLanguage": "en",
+                "Name": "Rope, hempen (50 feet)",
+                "Description": "Rope, whether made of hemp or silk, has 2 hit points and can be burst with a DC 17 Strength check.",
+                "SourceUrl": "https://www.dnd5eapi.co/api/2014/equipment/rope-hempen-50-feet?lang=pt-BR",
+                "ContentSha256": "b0703a7718e4162a576679c97a036feb8bee8475842408c5411c77640e36adbb",
+                "SourceRevision": "W/\u0022346-3k14NIxkwG01UHj4eXjfyCrIRNQ\u0022",
+                "FetchedUtc": "2026-11-25T21:40:45.9639713+00:00",
+                "Image": {
+                  "SourceUrl": "",
+                  "Sha256": "",
+                  "CacheKey": "",
+                  "MediaType": "",
+                  "Width": 0,
+                  "Height": 0,
+                  "Status": 1
+                },
+                "AttributionStatus": "SourceAttributionRecorded_LicenseUnverified",
+                "AttributionNotice": "D\u0026D 5e SRD 2014 via dnd5eapi.co; artwork licensing not independently established.",
+                "Attributes": [
+                  {
+                    "Name": "contents",
+                    "Kind": 3,
+                    "Value": "[]"
+                  },
+                  {
+                    "Name": "cost",
+                    "Kind": 3,
+                    "Value": "{\u0022quantity\u0022:1,\u0022unit\u0022:\u0022gp\u0022}"
+                  },
+                  {
+                    "Name": "equipment_categories",
+                    "Kind": 3,
+                    "Value": "[{\u0022index\u0022:\u0022adventuring-gear\u0022,\u0022name\u0022:\u0022Adventuring Gear\u0022,\u0022url\u0022:\u0022/api/2014/equipment-categories/adventuring-gear\u0022},{\u0022index\u0022:\u0022standard-gear\u0022,\u0022name\u0022:\u0022Standard Gear\u0022,\u0022url\u0022:\u0022/api/2014/equipment-categories/standard-gear\u0022}]"
+                  },
+                  {
+                    "Name": "equipment_category",
+                    "Kind": 3,
+                    "Value": "{\u0022index\u0022:\u0022adventuring-gear\u0022,\u0022name\u0022:\u0022Adventuring Gear\u0022,\u0022url\u0022:\u0022/api/2014/equipment-categories/adventuring-gear\u0022}"
+                  },
+                  {
+                    "Name": "gear_category",
+                    "Kind": 3,
+                    "Value": "{\u0022index\u0022:\u0022standard-gear\u0022,\u0022name\u0022:\u0022Standard Gear\u0022,\u0022url\u0022:\u0022/api/2014/equipment-categories/standard-gear\u0022}"
+                  },
+                  {
+                    "Name": "properties",
+                    "Kind": 3,
+                    "Value": "[]"
+                  },
+                  {
+                    "Name": "special",
+                    "Kind": 3,
+                    "Value": "[]"
+                  },
+                  {
+                    "Name": "updated_at",
+                    "Kind": 0,
+                    "Value": "2026-09-23T20:15:25.117Z"
+                  },
+                  {
+                    "Name": "weight",
+                    "Kind": 1,
+                    "Value": "10"
+                  }
+                ]
+              }
+            ]
+          },
+          "PriceDraft": "37",
+          "Details": "Rope, hempen (50 feet)\nAprovado \u2022 37 cr\u00E9ditos",
+          "Eligibility": "Pronto para uma posi\u00E7\u00E3o vazia compat\u00EDvel em Spring ou Locker.",
+          "Notice": "Cat\u00E1logo atualizado. Confira o produto selecionado; seus campos foram preservados.",
+          "ReadyForStock": true,
+          "Busy": false
+        }
+      }
+    },
+    {
+      "Id": "old-product-shortcut-cannot-offer-after-selection-change",
+      "Passed": true,
+      "Utc": "2026-11-25T21:41:44.1307975+00:00",
+      "Evidence": {
+        "Stock": {
+          "Kind": "Spring",
+          "Address": 3,
+          "Slot": {
+            "SlotId": "46127268-1ede-42de-a049-687a1dc8b9d7",
+            "Kind": 0,
+            "BoardId": "PCB-A",
+            "Address": 3,
+            "Label": "S4",
+            "ProductId": null,
+            "ExemplarId": null,
+            "Capacity": 10,
+            "OnHand": 0,
+            "Held": 0,
+            "Enabled": true,
+            "Busy": false,
+            "HasUnknown": false,
+            "Revision": 1
+          },
+          "ProductId": null,
+          "Quantity": "1",
+          "Preview": "Primeiro aloque o produto; depois adicione as unidades.",
+          "LockerFieldsVisible": false,
+          "Validation": [],
+          "FirstInvalidField": null,
+          "ServiceSubmissions": 0,
+          "LastAuditReason": null,
+          "LastResultCode": null,
+          "CanReplenish": false,
+          "Notice": "",
+          "Refreshing": false,
+          "DraftValues": {
+            "quantity": "1",
+            "capacity": "10",
+            "name": "",
+            "category": "",
+            "hp": "",
+            "strength": "",
+            "dexterity": "",
+            "constitution": "",
+            "intelligence": "",
+            "wisdom": "",
+            "charisma": "",
+            "trait": "",
+            "reason": ""
+          }
+        },
+        "Catalog": {
+          "Route": 3,
+          "Language": "pt-BR",
+          "SelectedMember": {
+            "Provider": "dnd5eapi",
+            "Ruleset": "2014",
+            "Collection": "equipment",
+            "Index": "rope-hempen-50-feet"
+          },
+          "SelectedProduct": {
+            "ProductId": "d94c66b1-bd5d-48f8-b635-21ea217e56a2",
+            "Source": {
+              "Provider": "dnd5eapi",
+              "Ruleset": "2014",
+              "Collection": "magic-items",
+              "Index": "oil-of-etherealness"
+            },
+            "Name": "Oil of Etherealness",
+            "Description": "Potion, rare\nBeads of this cloudy gray oil form on the outside of its container and quickly evaporate. The oil can cover a Medium or smaller creature, along with the equipment it\u0027s wearing and carrying (one additional vial is required for each size category above Medium). Applying the oil takes 10 minutes. The affected creature then gains the effect of the etherealness spell for 1 hour.",
+            "RequestedLanguage": "pt-BR",
+            "ServedLanguage": "en",
+            "Approved": true,
+            "PriceCredits": 19,
+            "Revision": 3,
+            "CatalogVariants": [
+              {
+                "RequestedLanguage": "pt-BR",
+                "ServedLanguage": "en",
+                "Name": "Oil of Etherealness",
+                "Description": "Potion, rare\nBeads of this cloudy gray oil form on the outside of its container and quickly evaporate. The oil can cover a Medium or smaller creature, along with the equipment it\u0027s wearing and carrying (one additional vial is required for each size category above Medium). Applying the oil takes 10 minutes. The affected creature then gains the effect of the etherealness spell for 1 hour.",
+                "SourceUrl": "https://www.dnd5eapi.co/api/2014/magic-items/oil-of-etherealness?lang=pt-BR",
+                "ContentSha256": "6ced14f745a85f00d3da9ef1cc978fc4ecd26d4cb1a1fc88f20e5acad4139c22",
+                "SourceRevision": "W/\u00222c6-Jjc66whhXht3WLbRAVl6RYGzujc\u0022",
+                "FetchedUtc": "2026-11-25T21:40:45.2006986+00:00",
+                "Image": {
+                  "SourceUrl": "",
+                  "Sha256": "",
+                  "CacheKey": "",
+                  "MediaType": "",
+                  "Width": 0,
+                  "Height": 0,
+                  "Status": 1
+                },
+                "AttributionStatus": "SourceAttributionRecorded_LicenseUnverified",
+                "AttributionNotice": "D\u0026D 5e SRD 2014 via dnd5eapi.co; artwork licensing not independently established.",
+                "Attributes": [
+                  {
+                    "Name": "equipment_category",
+                    "Kind": 3,
+                    "Value": "{\u0022index\u0022:\u0022potion\u0022,\u0022name\u0022:\u0022Potion\u0022,\u0022url\u0022:\u0022/api/2014/equipment-categories/potion\u0022}"
+                  },
+                  {
+                    "Name": "rarity",
+                    "Kind": 3,
+                    "Value": "{\u0022name\u0022:\u0022Rare\u0022}"
+                  },
+                  {
+                    "Name": "updated_at",
+                    "Kind": 0,
+                    "Value": "2026-04-01T20:35:37.946Z"
+                  },
+                  {
+                    "Name": "variant",
+                    "Kind": 2,
+                    "Value": "false"
+                  },
+                  {
+                    "Name": "variants",
+                    "Kind": 3,
+                    "Value": "[]"
+                  }
+                ]
+              }
+            ]
+          },
+          "PriceDraft": "21",
+          "Details": "Oil of Etherealness\nAprovado \u2022 19 cr\u00E9ditos",
+          "Eligibility": "Pronto para uma posi\u00E7\u00E3o vazia compat\u00EDvel em Spring ou Locker.",
+          "Notice": "Cat\u00E1logo atualizado. Confira o produto selecionado; seus campos foram preservados.",
+          "ReadyForStock": true,
+          "Busy": false
+        }
+      }
+    },
+    {
+      "Id": "prepared-product-preserves-physical-position",
+      "Passed": true,
+      "Utc": "2026-11-25T21:41:44.2387661+00:00",
+      "Evidence": {
+        "Kind": "Spring",
+        "Address": 3,
+        "Slot": {
+          "SlotId": "46127268-1ede-42de-a049-687a1dc8b9d7",
+          "Kind": 0,
+          "BoardId": "PCB-A",
+          "Address": 3,
+          "Label": "S4",
+          "ProductId": null,
+          "ExemplarId": null,
+          "Capacity": 10,
+          "OnHand": 0,
+          "Held": 0,
+          "Enabled": true,
+          "Busy": false,
+          "HasUnknown": false,
+          "Revision": 1
+        },
+        "ProductId": "752aecf7-21a9-4292-9f32-cec66beecccf",
+        "Quantity": "1",
+        "Preview": "Primeiro aloque o produto; depois adicione as unidades.",
+        "LockerFieldsVisible": false,
+        "Validation": [],
+        "FirstInvalidField": null,
+        "ServiceSubmissions": 0,
+        "LastAuditReason": null,
+        "LastResultCode": null,
+        "CanReplenish": false,
+        "Notice": "",
+        "Refreshing": false,
+        "DraftValues": {
+          "quantity": "1",
+          "capacity": "10",
+          "name": "",
+          "category": "Rope, hempen (50 feet)",
+          "hp": "",
+          "strength": "",
+          "dexterity": "",
+          "constitution": "",
+          "intelligence": "",
+          "wisdom": "",
+          "charisma": "",
+          "trait": "",
+          "reason": ""
+        }
+      }
+    },
+    {
+      "Id": "new-product-zero-stock-allocation",
+      "Passed": true,
+      "Utc": "2026-11-25T21:41:44.452972+00:00",
+      "Evidence": {
+        "Kind": "Spring",
+        "Address": 3,
+        "Slot": {
+          "SlotId": "46127268-1ede-42de-a049-687a1dc8b9d7",
+          "Kind": 0,
+          "BoardId": "PCB-A",
+          "Address": 3,
+          "Label": "S4",
+          "ProductId": "752aecf7-21a9-4292-9f32-cec66beecccf",
+          "ExemplarId": null,
+          "Capacity": 5,
+          "OnHand": 0,
+          "Held": 0,
+          "Enabled": true,
+          "Busy": false,
+          "HasUnknown": false,
+          "Revision": 2
+        },
+        "ProductId": "752aecf7-21a9-4292-9f32-cec66beecccf",
+        "Quantity": "1",
+        "Preview": "0 de 5 \u2192 1 de 5",
+        "LockerFieldsVisible": false,
+        "Validation": [],
+        "FirstInvalidField": null,
+        "ServiceSubmissions": 1,
+        "LastAuditReason": "Allocate S4: product 752aecf7-21a9-4292-9f32-cec66beecccf, capacity 5.",
+        "LastResultCode": 0,
+        "CanReplenish": true,
+        "Notice": "",
+        "Refreshing": false,
+        "DraftValues": {
+          "quantity": "1",
+          "capacity": "5",
+          "name": "",
+          "category": "Rope, hempen (50 feet)",
+          "hp": "",
+          "strength": "",
+          "dexterity": "",
+          "constitution": "",
+          "intelligence": "",
+          "wisdom": "",
+          "charisma": "",
+          "trait": "",
+          "reason": ""
+        }
+      }
+    },
+    {
+      "Id": "explicit-new-product-replenishment",
+      "Passed": true,
+      "Utc": "2026-11-25T21:42:28.5804488+00:00",
+      "Evidence": {
+        "Kind": "Spring",
+        "Address": 3,
+        "Slot": {
+          "SlotId": "46127268-1ede-42de-a049-687a1dc8b9d7",
+          "Kind": 0,
+          "BoardId": "PCB-A",
+          "Address": 3,
+          "Label": "S4",
+          "ProductId": "752aecf7-21a9-4292-9f32-cec66beecccf",
+          "ExemplarId": null,
+          "Capacity": 5,
+          "OnHand": 3,
+          "Held": 0,
+          "Enabled": true,
+          "Busy": false,
+          "HasUnknown": false,
+          "Revision": 3
+        },
+        "ProductId": "752aecf7-21a9-4292-9f32-cec66beecccf",
+        "Quantity": "3",
+        "Preview": "3 de 5 \u2192 6 de 5 \u2022 acima da capacidade",
+        "LockerFieldsVisible": false,
+        "Validation": [],
+        "FirstInvalidField": null,
+        "ServiceSubmissions": 2,
+        "LastAuditReason": "Replenish S4: product 752aecf7-21a9-4292-9f32-cec66beecccf, units 3.",
+        "LastResultCode": 0,
+        "CanReplenish": true,
+        "Notice": "",
+        "Refreshing": false,
+        "DraftValues": {
+          "quantity": "3",
+          "capacity": "5",
+          "name": "",
+          "category": "Rope, hempen (50 feet)",
+          "hp": "",
+          "strength": "",
+          "dexterity": "",
+          "constitution": "",
+          "intelligence": "",
+          "wisdom": "",
+          "charisma": "",
+          "trait": "",
+          "reason": ""
+        }
+      }
+    },
+    {
+      "Id": "distinct-live-Locker-product-position",
+      "Passed": true,
+      "Utc": "2026-11-25T21:42:30.80028+00:00",
+      "Evidence": {
+        "ProductId": "049a5fe2-d0dd-4769-b453-28abc56d24dc",
+        "Ui": {
+          "Kind": "Locker",
+          "Address": 3,
+          "Slot": {
+            "SlotId": "61501834-f9b4-4175-adeb-16899acda5ed",
+            "Kind": 1,
+            "BoardId": "PCB-B",
+            "Address": 3,
+            "Label": "A4",
+            "ProductId": null,
+            "ExemplarId": null,
+            "Capacity": 1,
+            "OnHand": 0,
+            "Held": 0,
+            "Enabled": true,
+            "Busy": false,
+            "HasUnknown": false,
+            "Revision": 1
+          },
+          "ProductId": "049a5fe2-d0dd-4769-b453-28abc56d24dc",
+          "Quantity": "1",
+          "Preview": "Primeiro aloque o produto; depois adicione as unidades.",
+          "LockerFieldsVisible": false,
+          "Validation": [],
+          "FirstInvalidField": null,
+          "ServiceSubmissions": 2,
+          "LastAuditReason": "Replenish S4: product 752aecf7-21a9-4292-9f32-cec66beecccf, units 3.",
+          "LastResultCode": 0,
+          "CanReplenish": false,
+          "Notice": "",
+          "Refreshing": false,
+          "DraftValues": {
+            "quantity": "1",
+            "capacity": "1",
+            "name": "",
+            "category": "Rato Gigante",
+            "hp": "7",
+            "strength": "7",
+            "dexterity": "15",
+            "constitution": "11",
+            "intelligence": "2",
+            "wisdom": "10",
+            "charisma": "4",
+            "trait": "",
+            "reason": ""
+          }
+        }
+      }
+    },
+    {
+      "Id": "live-Locker-name-only-optional-empty",
+      "Passed": true,
+      "Utc": "2026-11-25T21:42:31.0414251+00:00",
+      "Evidence": {
+        "Kind": "Locker",
+        "Address": 3,
+        "Slot": {
+          "SlotId": "61501834-f9b4-4175-adeb-16899acda5ed",
+          "Kind": 1,
+          "BoardId": "PCB-B",
+          "Address": 3,
+          "Label": "A4",
+          "ProductId": "049a5fe2-d0dd-4769-b453-28abc56d24dc",
+          "ExemplarId": "656093cd-59be-4619-ba18-4f98a734c4e8",
+          "Capacity": 1,
+          "OnHand": 1,
+          "Held": 0,
+          "Enabled": true,
+          "Busy": false,
+          "HasUnknown": false,
+          "Revision": 3
+        },
+        "ProductId": "049a5fe2-d0dd-4769-b453-28abc56d24dc",
+        "Quantity": "1",
+        "Preview": "Porta ocupada. Aguarde a retirada confirmada antes de repor outro exemplar.",
+        "LockerFieldsVisible": false,
+        "Validation": [],
+        "FirstInvalidField": null,
+        "ServiceSubmissions": 4,
+        "LastAuditReason": "Replenish A4: product 049a5fe2-d0dd-4769-b453-28abc56d24dc, units 1.",
+        "LastResultCode": 0,
+        "CanReplenish": false,
+        "Notice": "",
+        "Refreshing": false,
+        "DraftValues": {
+          "quantity": "1",
+          "capacity": "1",
+          "name": "Catalog qualification unit",
+          "category": "",
+          "hp": "",
+          "strength": "",
+          "dexterity": "",
+          "constitution": "",
+          "intelligence": "",
+          "wisdom": "",
+          "charisma": "",
+          "trait": "",
+          "reason": ""
+        }
+      }
+    },
+    {
+      "Id": "login-neko-op-23",
+      "Passed": true,
+      "Utc": "2026-11-25T21:42:31.1721415+00:00",
+      "Evidence": {
+        "LastAuthenticationResult": 0,
+        "User": {
+          "UserId": "1349b2d7-71c1-4058-b691-dd3de653dbff",
+          "Username": "neko-op",
+          "Role": 1
+        }
+      }
+    },
+    {
+      "Id": "operator-cannot-prepare-new-catalog",
+      "Passed": true,
+      "Utc": "2026-11-25T21:42:31.2007627+00:00",
+      "Evidence": {
+        "Code": 4,
+        "Products": [
+          {
+            "ProductId": "d94c66b1-bd5d-48f8-b635-21ea217e56a2",
+            "Source": {
+              "Provider": "dnd5eapi",
+              "Ruleset": "2014",
+              "Collection": "magic-items",
+              "Index": "oil-of-etherealness"
+            },
+            "Name": "Oil of Etherealness",
+            "Approved": true,
+            "PriceCredits": 19,
+            "Revision": 3,
+            "Variants": [
+              {
+                "RequestedLanguage": "pt-BR",
+                "ServedLanguage": "en",
+                "SourceUrl": "https://www.dnd5eapi.co/api/2014/magic-items/oil-of-etherealness?lang=pt-BR",
+                "ContentSha256": "6ced14f745a85f00d3da9ef1cc978fc4ecd26d4cb1a1fc88f20e5acad4139c22"
+              }
+            ]
+          },
+          {
+            "ProductId": "752aecf7-21a9-4292-9f32-cec66beecccf",
+            "Source": {
+              "Provider": "dnd5eapi",
+              "Ruleset": "2014",
+              "Collection": "equipment",
+              "Index": "rope-hempen-50-feet"
+            },
+            "Name": "Rope, hempen (50 feet)",
+            "Approved": true,
+            "PriceCredits": 37,
+            "Revision": 3,
+            "Variants": [
+              {
+                "RequestedLanguage": "pt-BR",
+                "ServedLanguage": "en",
+                "SourceUrl": "https://www.dnd5eapi.co/api/2014/equipment/rope-hempen-50-feet?lang=pt-BR",
+                "ContentSha256": "b0703a7718e4162a576679c97a036feb8bee8475842408c5411c77640e36adbb"
+              }
+            ]
+          },
+          {
+            "ProductId": "049a5fe2-d0dd-4769-b453-28abc56d24dc",
+            "Source": {
+              "Provider": "dnd5eapi",
+              "Ruleset": "2014",
+              "Collection": "monsters",
+              "Index": "giant-rat"
+            },
+            "Name": "Rato Gigante",
+            "Approved": true,
+            "PriceCredits": 23,
+            "Revision": 3,
+            "Variants": [
+              {
+                "RequestedLanguage": "pt-BR",
+                "ServedLanguage": "pt-BR",
+                "SourceUrl": "https://www.dnd5eapi.co/api/2014/monsters/giant-rat?lang=pt-BR",
+                "ContentSha256": "49c6dda575a6b731b76986cecd024284e5680483f802c3973411f7d6e0c4f6ed"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "Id": "login-neko-adm-25",
+      "Passed": true,
+      "Utc": "2026-11-25T21:42:31.3040473+00:00",
+      "Evidence": {
+        "LastAuthenticationResult": 0,
+        "User": {
+          "UserId": "f91b0f33-ef00-47ec-bafa-a0125a333eb0",
+          "Username": "neko-adm",
+          "Role": 2
+        }
+      }
+    },
+    {
+      "Id": "catalog-finance-and-hardware-unchanged",
+      "Passed": true,
+      "Utc": "2026-11-25T21:42:31.3877042+00:00",
+      "Evidence": {
+        "BeforeWallet": {
+          "UserId": "f91b0f33-ef00-47ec-bafa-a0125a333eb0",
+          "PostedCredits": 0,
+          "HeldCredits": 0,
+          "AvailableCredits": 0
+        },
+        "AfterWallet": {
+          "UserId": "f91b0f33-ef00-47ec-bafa-a0125a333eb0",
+          "PostedCredits": 0,
+          "HeldCredits": 0,
+          "AvailableCredits": 0
+        },
+        "Hardware": "No serial adapter or emulator created",
+        "Products": [
+          {
+            "ProductId": "d94c66b1-bd5d-48f8-b635-21ea217e56a2",
+            "Source": {
+              "Provider": "dnd5eapi",
+              "Ruleset": "2014",
+              "Collection": "magic-items",
+              "Index": "oil-of-etherealness"
+            },
+            "Name": "Oil of Etherealness",
+            "Approved": true,
+            "PriceCredits": 19,
+            "Revision": 3,
+            "Variants": [
+              {
+                "RequestedLanguage": "pt-BR",
+                "ServedLanguage": "en",
+                "SourceUrl": "https://www.dnd5eapi.co/api/2014/magic-items/oil-of-etherealness?lang=pt-BR",
+                "ContentSha256": "6ced14f745a85f00d3da9ef1cc978fc4ecd26d4cb1a1fc88f20e5acad4139c22"
+              }
+            ]
+          },
+          {
+            "ProductId": "752aecf7-21a9-4292-9f32-cec66beecccf",
+            "Source": {
+              "Provider": "dnd5eapi",
+              "Ruleset": "2014",
+              "Collection": "equipment",
+              "Index": "rope-hempen-50-feet"
+            },
+            "Name": "Rope, hempen (50 feet)",
+            "Approved": true,
+            "PriceCredits": 37,
+            "Revision": 3,
+            "Variants": [
+              {
+                "RequestedLanguage": "pt-BR",
+                "ServedLanguage": "en",
+                "SourceUrl": "https://www.dnd5eapi.co/api/2014/equipment/rope-hempen-50-feet?lang=pt-BR",
+                "ContentSha256": "b0703a7718e4162a576679c97a036feb8bee8475842408c5411c77640e36adbb"
+              }
+            ]
+          },
+          {
+            "ProductId": "049a5fe2-d0dd-4769-b453-28abc56d24dc",
+            "Source": {
+              "Provider": "dnd5eapi",
+              "Ruleset": "2014",
+              "Collection": "monsters",
+              "Index": "giant-rat"
+            },
+            "Name": "Rato Gigante",
+            "Approved": true,
+            "PriceCredits": 23,
+            "Revision": 3,
+            "Variants": [
+              {
+                "RequestedLanguage": "pt-BR",
+                "ServedLanguage": "pt-BR",
+                "SourceUrl": "https://www.dnd5eapi.co/api/2014/monsters/giant-rat?lang=pt-BR",
+                "ContentSha256": "49c6dda575a6b731b76986cecd024284e5680483f802c3973411f7d6e0c4f6ed"
+              }
+            ]
+          }
+        ],
+        "Slots": [
+          {
+            "SlotId": "5b606af4-a30a-427f-9bf0-a78b88258dac",
+            "Kind": 0,
+            "BoardId": "PCB-A",
+            "Address": 0,
+            "Label": "S1",
+            "ProductId": null,
+            "ExemplarId": null,
+            "Capacity": 10,
+            "OnHand": 0,
+            "Held": 0,
+            "Enabled": true,
+            "Busy": false,
+            "HasUnknown": false,
+            "Revision": 1
+          },
+          {
+            "SlotId": "1be154ca-cb61-43e0-bfa6-f4b7253d93ba",
+            "Kind": 0,
+            "BoardId": "PCB-A",
+            "Address": 1,
+            "Label": "S2",
+            "ProductId": null,
+            "ExemplarId": null,
+            "Capacity": 10,
+            "OnHand": 0,
+            "Held": 0,
+            "Enabled": true,
+            "Busy": false,
+            "HasUnknown": false,
+            "Revision": 1
+          },
+          {
+            "SlotId": "932c973e-27c4-4879-b579-30fb7c9e3054",
+            "Kind": 0,
+            "BoardId": "PCB-A",
+            "Address": 2,
+            "Label": "S3",
+            "ProductId": null,
+            "ExemplarId": null,
+            "Capacity": 10,
+            "OnHand": 0,
+            "Held": 0,
+            "Enabled": true,
+            "Busy": false,
+            "HasUnknown": false,
+            "Revision": 1
+          },
+          {
+            "SlotId": "46127268-1ede-42de-a049-687a1dc8b9d7",
+            "Kind": 0,
+            "BoardId": "PCB-A",
+            "Address": 3,
+            "Label": "S4",
+            "ProductId": "752aecf7-21a9-4292-9f32-cec66beecccf",
+            "ExemplarId": null,
+            "Capacity": 5,
+            "OnHand": 3,
+            "Held": 0,
+            "Enabled": true,
+            "Busy": false,
+            "HasUnknown": false,
+            "Revision": 3
+          },
+          {
+            "SlotId": "5baac6b8-871b-4cbb-ae26-43a8838605a5",
+            "Kind": 0,
+            "BoardId": "PCB-A",
+            "Address": 4,
+            "Label": "S5",
+            "ProductId": null,
+            "ExemplarId": null,
+            "Capacity": 10,
+            "OnHand": 0,
+            "Held": 0,
+            "Enabled": true,
+            "Busy": false,
+            "HasUnknown": false,
+            "Revision": 1
+          },
+          {
+            "SlotId": "e11832d2-58cd-4154-8063-21bdc7daf0ff",
+            "Kind": 0,
+            "BoardId": "PCB-A",
+            "Address": 5,
+            "Label": "S6",
+            "ProductId": null,
+            "ExemplarId": null,
+            "Capacity": 10,
+            "OnHand": 0,
+            "Held": 0,
+            "Enabled": true,
+            "Busy": false,
+            "HasUnknown": false,
+            "Revision": 1
+          },
+          {
+            "SlotId": "4178a9c5-ff5d-4a02-b768-d045d7b82f07",
+            "Kind": 0,
+            "BoardId": "PCB-A",
+            "Address": 6,
+            "Label": "S7",
+            "ProductId": null,
+            "ExemplarId": null,
+            "Capacity": 10,
+            "OnHand": 0,
+            "Held": 0,
+            "Enabled": true,
+            "Busy": false,
+            "HasUnknown": false,
+            "Revision": 1
+          },
+          {
+            "SlotId": "79e08825-b51a-40e3-90ab-23cfa06b44db",
+            "Kind": 0,
+            "BoardId": "PCB-A",
+            "Address": 7,
+            "Label": "S8",
+            "ProductId": null,
+            "ExemplarId": null,
+            "Capacity": 10,
+            "OnHand": 0,
+            "Held": 0,
+            "Enabled": true,
+            "Busy": false,
+            "HasUnknown": false,
+            "Revision": 1
+          },
+          {
+            "SlotId": "e510ad94-c884-4ccf-bef2-0229d11c6946",
+            "Kind": 0,
+            "BoardId": "PCB-A",
+            "Address": 8,
+            "Label": "S9",
+            "ProductId": null,
+            "ExemplarId": null,
+            "Capacity": 10,
+            "OnHand": 0,
+            "Held": 0,
+            "Enabled": true,
+            "Busy": false,
+            "HasUnknown": false,
+            "Revision": 1
+          },
+          {
+            "SlotId": "ee6cac10-bef7-41d0-bc3e-83c5f349a9da",
+            "Kind": 0,
+            "BoardId": "PCB-A",
+            "Address": 9,
+            "Label": "S10",
+            "ProductId": null,
+            "ExemplarId": null,
+            "Capacity": 10,
+            "OnHand": 0,
+            "Held": 0,
+            "Enabled": true,
+            "Busy": false,
+            "HasUnknown": false,
+            "Revision": 1
+          },
+          {
+            "SlotId": "1165a80f-5bd9-46a7-baf6-0283e12f347e",
+            "Kind": 0,
+            "BoardId": "PCB-A",
+            "Address": 10,
+            "Label": "S11",
+            "ProductId": null,
+            "ExemplarId": null,
+            "Capacity": 10,
+            "OnHand": 0,
+            "Held": 0,
+            "Enabled": true,
+            "Busy": false,
+            "HasUnknown": false,
+            "Revision": 1
+          },
+          {
+            "SlotId": "e9e72018-8409-438d-8a64-b74c5eeefe48",
+            "Kind": 0,
+            "BoardId": "PCB-A",
+            "Address": 11,
+            "Label": "S12",
+            "ProductId": null,
+            "ExemplarId": null,
+            "Capacity": 10,
+            "OnHand": 0,
+            "Held": 0,
+            "Enabled": true,
+            "Busy": false,
+            "HasUnknown": false,
+            "Revision": 1
+          },
+          {
+            "SlotId": "77843ec1-0700-41d4-8f5a-8a0a43314188",
+            "Kind": 0,
+            "BoardId": "PCB-A",
+            "Address": 12,
+            "Label": "S13",
+            "ProductId": null,
+            "ExemplarId": null,
+            "Capacity": 10,
+            "OnHand": 0,
+            "Held": 0,
+            "Enabled": true,
+            "Busy": false,
+            "HasUnknown": false,
+            "Revision": 1
+          },
+          {
+            "SlotId": "317559a2-d1d4-4478-8813-02cea6e76a05",
+            "Kind": 0,
+            "BoardId": "PCB-A",
+            "Address": 13,
+            "Label": "S14",
+            "ProductId": null,
+            "ExemplarId": null,
+            "Capacity": 10,
+            "OnHand": 0,
+            "Held": 0,
+            "Enabled": true,
+            "Busy": false,
+            "HasUnknown": false,
+            "Revision": 1
+          },
+          {
+            "SlotId": "dec7325b-11d4-457c-9ccf-3a8da9ab360d",
+            "Kind": 0,
+            "BoardId": "PCB-A",
+            "Address": 14,
+            "Label": "S15",
+            "ProductId": null,
+            "ExemplarId": null,
+            "Capacity": 10,
+            "OnHand": 0,
+            "Held": 0,
+            "Enabled": true,
+            "Busy": false,
+            "HasUnknown": false,
+            "Revision": 1
+          },
+          {
+            "SlotId": "c68fd2bb-b686-4e7c-98a6-f15267d4e02d",
+            "Kind": 0,
+            "BoardId": "PCB-A",
+            "Address": 15,
+            "Label": "S16",
+            "ProductId": null,
+            "ExemplarId": null,
+            "Capacity": 10,
+            "OnHand": 0,
+            "Held": 0,
+            "Enabled": true,
+            "Busy": false,
+            "HasUnknown": false,
+            "Revision": 1
+          },
+          {
+            "SlotId": "8a972c0b-7bef-4756-b090-9b5ff5f8bb06",
+            "Kind": 1,
+            "BoardId": "PCB-B",
+            "Address": 0,
+            "Label": "A1",
+            "ProductId": null,
+            "ExemplarId": null,
+            "Capacity": 1,
+            "OnHand": 0,
+            "Held": 0,
+            "Enabled": true,
+            "Busy": false,
+            "HasUnknown": false,
+            "Revision": 1
+          },
+          {
+            "SlotId": "9a2bcc38-785d-45fe-9297-b3138d45b6e0",
+            "Kind": 1,
+            "BoardId": "PCB-B",
+            "Address": 1,
+            "Label": "A2",
+            "ProductId": null,
+            "ExemplarId": null,
+            "Capacity": 1,
+            "OnHand": 0,
+            "Held": 0,
+            "Enabled": true,
+            "Busy": false,
+            "HasUnknown": false,
+            "Revision": 1
+          },
+          {
+            "SlotId": "2ed8d136-202d-4ffb-9336-3092fb9dfd90",
+            "Kind": 1,
+            "BoardId": "PCB-B",
+            "Address": 2,
+            "Label": "A3",
+            "ProductId": null,
+            "ExemplarId": null,
+            "Capacity": 1,
+            "OnHand": 0,
+            "Held": 0,
+            "Enabled": true,
+            "Busy": false,
+            "HasUnknown": false,
+            "Revision": 1
+          },
+          {
+            "SlotId": "61501834-f9b4-4175-adeb-16899acda5ed",
+            "Kind": 1,
+            "BoardId": "PCB-B",
+            "Address": 3,
+            "Label": "A4",
+            "ProductId": "049a5fe2-d0dd-4769-b453-28abc56d24dc",
+            "ExemplarId": "656093cd-59be-4619-ba18-4f98a734c4e8",
+            "Capacity": 1,
+            "OnHand": 1,
+            "Held": 0,
+            "Enabled": true,
+            "Busy": false,
+            "HasUnknown": false,
+            "Revision": 3
+          },
+          {
+            "SlotId": "a404e4f8-29e1-4fbe-8392-e47542432c1b",
+            "Kind": 1,
+            "BoardId": "PCB-B",
+            "Address": 4,
+            "Label": "A5",
+            "ProductId": null,
+            "ExemplarId": null,
+            "Capacity": 1,
+            "OnHand": 0,
+            "Held": 0,
+            "Enabled": true,
+            "Busy": false,
+            "HasUnknown": false,
+            "Revision": 1
+          },
+          {
+            "SlotId": "5b1d428a-612e-48ae-8a75-35d3f3a7dbed",
+            "Kind": 1,
+            "BoardId": "PCB-B",
+            "Address": 5,
+            "Label": "B1",
+            "ProductId": null,
+            "ExemplarId": null,
+            "Capacity": 1,
+            "OnHand": 0,
+            "Held": 0,
+            "Enabled": true,
+            "Busy": false,
+            "HasUnknown": false,
+            "Revision": 1
+          },
+          {
+            "SlotId": "4a1090b3-3857-46cd-98e0-cecbb2f89ff3",
+            "Kind": 1,
+            "BoardId": "PCB-B",
+            "Address": 6,
+            "Label": "B2",
+            "ProductId": null,
+            "ExemplarId": null,
+            "Capacity": 1,
+            "OnHand": 0,
+            "Held": 0,
+            "Enabled": true,
+            "Busy": false,
+            "HasUnknown": false,
+            "Revision": 1
+          },
+          {
+            "SlotId": "538be740-c8b1-4874-992c-ad3ee2b96e9a",
+            "Kind": 1,
+            "BoardId": "PCB-B",
+            "Address": 7,
+            "Label": "B3",
+            "ProductId": null,
+            "ExemplarId": null,
+            "Capacity": 1,
+            "OnHand": 0,
+            "Held": 0,
+            "Enabled": true,
+            "Busy": false,
+            "HasUnknown": false,
+            "Revision": 1
+          },
+          {
+            "SlotId": "8bdfab82-dc41-48a1-bd49-75e917beb439",
+            "Kind": 1,
+            "BoardId": "PCB-B",
+            "Address": 8,
+            "Label": "B4",
+            "ProductId": null,
+            "ExemplarId": null,
+            "Capacity": 1,
+            "OnHand": 0,
+            "Held": 0,
+            "Enabled": true,
+            "Busy": false,
+            "HasUnknown": false,
+            "Revision": 1
+          },
+          {
+            "SlotId": "a2258ef2-5e8b-466e-9f07-a35fd82c8ff0",
+            "Kind": 1,
+            "BoardId": "PCB-B",
+            "Address": 9,
+            "Label": "B5",
+            "ProductId": null,
+            "ExemplarId": null,
+            "Capacity": 1,
+            "OnHand": 0,
+            "Held": 0,
+            "Enabled": true,
+            "Busy": false,
+            "HasUnknown": false,
+            "Revision": 1
+          },
+          {
+            "SlotId": "77c175b6-93c1-4253-b7ca-2b9b79ebf504",
+            "Kind": 1,
+            "BoardId": "PCB-B",
+            "Address": 10,
+            "Label": "C1",
+            "ProductId": null,
+            "ExemplarId": null,
+            "Capacity": 1,
+            "OnHand": 0,
+            "Held": 0,
+            "Enabled": true,
+            "Busy": false,
+            "HasUnknown": false,
+            "Revision": 1
+          },
+          {
+            "SlotId": "b7adff18-46f4-4fac-bf46-7c586f8d68ae",
+            "Kind": 1,
+            "BoardId": "PCB-B",
+            "Address": 11,
+            "Label": "C2",
+            "ProductId": null,
+            "ExemplarId": null,
+            "Capacity": 1,
+            "OnHand": 0,
+            "Held": 0,
+            "Enabled": true,
+            "Busy": false,
+            "HasUnknown": false,
+            "Revision": 1
+          },
+          {
+            "SlotId": "09dd074e-e09a-450e-8cc7-bfa28ab9f8d0",
+            "Kind": 1,
+            "BoardId": "PCB-B",
+            "Address": 12,
+            "Label": "C3",
+            "ProductId": null,
+            "ExemplarId": null,
+            "Capacity": 1,
+            "OnHand": 0,
+            "Held": 0,
+            "Enabled": true,
+            "Busy": false,
+            "HasUnknown": false,
+            "Revision": 1
+          },
+          {
+            "SlotId": "76f0802c-780f-4381-8d62-c97119d40c42",
+            "Kind": 1,
+            "BoardId": "PCB-B",
+            "Address": 13,
+            "Label": "C4",
+            "ProductId": null,
+            "ExemplarId": null,
+            "Capacity": 1,
+            "OnHand": 0,
+            "Held": 0,
+            "Enabled": true,
+            "Busy": false,
+            "HasUnknown": false,
+            "Revision": 1
+          },
+          {
+            "SlotId": "6df462dd-be67-4e16-ae96-91fe953bdad8",
+            "Kind": 1,
+            "BoardId": "PCB-B",
+            "Address": 14,
+            "Label": "C5",
+            "ProductId": null,
+            "ExemplarId": null,
+            "Capacity": 1,
+            "OnHand": 0,
+            "Held": 0,
+            "Enabled": true,
+            "Busy": false,
+            "HasUnknown": false,
+            "Revision": 1
+          },
+          {
+            "SlotId": "c014d0ab-722e-4e9d-9fe1-fd83be2bd47c",
+            "Kind": 1,
+            "BoardId": "PCB-B",
+            "Address": 15,
+            "Label": "D1",
+            "ProductId": null,
+            "ExemplarId": null,
+            "Capacity": 1,
+            "OnHand": 0,
+            "Held": 0,
+            "Enabled": true,
+            "Busy": false,
+            "HasUnknown": false,
+            "Revision": 1
+          },
+          {
+            "SlotId": "cd9e3414-31a9-4fa8-8af7-e188ff136273",
+            "Kind": 1,
+            "BoardId": "PCB-B",
+            "Address": 16,
+            "Label": "D2",
+            "ProductId": null,
+            "ExemplarId": null,
+            "Capacity": 1,
+            "OnHand": 0,
+            "Held": 0,
+            "Enabled": true,
+            "Busy": false,
+            "HasUnknown": false,
+            "Revision": 1
+          },
+          {
+            "SlotId": "29958cad-76b9-4791-87dc-3f9e9ede70f4",
+            "Kind": 1,
+            "BoardId": "PCB-B",
+            "Address": 17,
+            "Label": "D3",
+            "ProductId": null,
+            "ExemplarId": null,
+            "Capacity": 1,
+            "OnHand": 0,
+            "Held": 0,
+            "Enabled": true,
+            "Busy": false,
+            "HasUnknown": false,
+            "Revision": 1
+          },
+          {
+            "SlotId": "c4eaec5d-a518-4a63-ae0d-37721941b20a",
+            "Kind": 1,
+            "BoardId": "PCB-B",
+            "Address": 18,
+            "Label": "D4",
+            "ProductId": null,
+            "ExemplarId": null,
+            "Capacity": 1,
+            "OnHand": 0,
+            "Held": 0,
+            "Enabled": true,
+            "Busy": false,
+            "HasUnknown": false,
+            "Revision": 1
+          },
+          {
+            "SlotId": "863b043c-897e-4406-863c-e3d2908ec39b",
+            "Kind": 1,
+            "BoardId": "PCB-B",
+            "Address": 19,
+            "Label": "D5",
+            "ProductId": null,
+            "ExemplarId": null,
+            "Capacity": 1,
+            "OnHand": 0,
+            "Held": 0,
+            "Enabled": true,
+            "Busy": false,
+            "HasUnknown": false,
+            "Revision": 1
+          },
+          {
+            "SlotId": "4fb307f5-df50-4fb7-a43d-da532981040a",
+            "Kind": 1,
+            "BoardId": "PCB-B",
+            "Address": 20,
+            "Label": "E1",
+            "ProductId": null,
+            "ExemplarId": null,
+            "Capacity": 1,
+            "OnHand": 0,
+            "Held": 0,
+            "Enabled": true,
+            "Busy": false,
+            "HasUnknown": false,
+            "Revision": 1
+          },
+          {
+            "SlotId": "a1f6c325-0543-4f64-a391-0d793fc9b3ad",
+            "Kind": 1,
+            "BoardId": "PCB-B",
+            "Address": 21,
+            "Label": "E2",
+            "ProductId": null,
+            "ExemplarId": null,
+            "Capacity": 1,
+            "OnHand": 0,
+            "Held": 0,
+            "Enabled": true,
+            "Busy": false,
+            "HasUnknown": false,
+            "Revision": 1
+          },
+          {
+            "SlotId": "0d4a6dfb-c049-4f8e-a714-b79e5cd4cb73",
+            "Kind": 1,
+            "BoardId": "PCB-B",
+            "Address": 22,
+            "Label": "E3",
+            "ProductId": null,
+            "ExemplarId": null,
+            "Capacity": 1,
+            "OnHand": 0,
+            "Held": 0,
+            "Enabled": true,
+            "Busy": false,
+            "HasUnknown": false,
+            "Revision": 1
+          },
+          {
+            "SlotId": "46957f8f-e6ec-4f16-a1f7-3bf18500c86c",
+            "Kind": 1,
+            "BoardId": "PCB-B",
+            "Address": 23,
+            "Label": "E4",
+            "ProductId": null,
+            "ExemplarId": null,
+            "Capacity": 1,
+            "OnHand": 0,
+            "Held": 0,
+            "Enabled": true,
+            "Busy": false,
+            "HasUnknown": false,
+            "Revision": 1
+          },
+          {
+            "SlotId": "8d51fd04-316f-4698-803a-d461c5e46e72",
+            "Kind": 1,
+            "BoardId": "PCB-B",
+            "Address": 24,
+            "Label": "E5",
+            "ProductId": null,
+            "ExemplarId": null,
+            "Capacity": 1,
+            "OnHand": 0,
+            "Held": 0,
+            "Enabled": true,
+            "Busy": false,
+            "HasUnknown": false,
+            "Revision": 1
+          }
+        ]
+      }
+    },
+    {
+      "Id": "real-sql-convergence",
+      "Passed": true,
+      "Utc": "2026-11-25T21:42:32.4402199+00:00",
+      "Evidence": {
+        "PendingCount": 0,
+        "ConflictCount": 0,
+        "OldestPendingUtc": null,
+        "LastSuccessUtc": "2026-11-25T21:42:32.4142749+00:00",
+        "Running": false
+      }
+    }
+  ],
+  "Mode": "In-process normal WPF actions with explicit synthetic confirmation; not native UI input"
+}

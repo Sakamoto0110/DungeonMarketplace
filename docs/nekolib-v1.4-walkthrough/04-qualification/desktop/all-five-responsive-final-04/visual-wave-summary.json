@@ -1,0 +1,156 @@
+{
+  "Candidate": "work\\desktop-publish\\fresh-demo-all-five-responsive-final-04",
+  "Scope": "Five-screen visual/read-only wave; no full business acceptance",
+  "IndependentDisposition": "Pending coordinator-arranged review",
+  "NativeCaptureFacility": "Documented sky native Screenshot.url; original JPEG bytes",
+  "AuthoritativeCaptures": [
+    {
+      "Scene": "home-max",
+      "ImagePath": "home-max\\native.jpg",
+      "Sha256": "A6DBCC25E0E885A1BF1D744EF1A4F5DCD34F4080D9DE6C2F524FCFA5F9EE2E1D",
+      "Pid": 10464,
+      "Hwnd": 29822896,
+      "ClientWidth": 1080,
+      "ClientHeight": 1849,
+      "Dpi": 96,
+      "Maximized": true,
+      "Page": "HomePage",
+      "SelectedSlotId": null,
+      "Quantity": null,
+      "Modal": {
+        "Depth": 0,
+        "ChromeBlocked": false,
+        "HeaderEnabled": true,
+        "ModesEnabled": true,
+        "NavigationEnabled": true,
+        "FooterEnabled": true,
+        "ScrimZ": 0,
+        "Surfaces": []
+      }
+    },
+    {
+      "Scene": "spring-max",
+      "ImagePath": "spring-max\\native.jpg",
+      "Sha256": "F7EB1947A807E897E5D576AAB7CFA9320CDFB03DB51791179ABA2481236FB770",
+      "Pid": 37992,
+      "Hwnd": 8261536,
+      "ClientWidth": 1080,
+      "ClientHeight": 1849,
+      "Dpi": 96,
+      "Maximized": true,
+      "Page": "SpringPage",
+      "SelectedSlotId": "05ca7ac9-4c4d-4438-8d36-8e239a9e11d7",
+      "Quantity": 2,
+      "Modal": {
+        "Depth": 0,
+        "ChromeBlocked": false,
+        "HeaderEnabled": true,
+        "ModesEnabled": true,
+        "NavigationEnabled": true,
+        "FooterEnabled": true,
+        "ScrimZ": 0,
+        "Surfaces": []
+      }
+    },
+    {
+      "Scene": "locker-max",
+      "ImagePath": "locker-max\\native.jpg",
+      "Sha256": "5CAF2044F06CFF985AE279009EC39C262FE6A532F5B5AD189F1FDE886FBB4727",
+      "Pid": 22004,
+      "Hwnd": 3739652,
+      "ClientWidth": 1080,
+      "ClientHeight": 1849,
+      "Dpi": 96,
+      "Maximized": true,
+      "Page": "LockerPage",
+      "SelectedSlotId": "671aadd0-6a40-49e1-b449-ad774b5abf90",
+      "Quantity": null,
+      "Modal": {
+        "Depth": 0,
+        "ChromeBlocked": false,
+        "HeaderEnabled": true,
+        "ModesEnabled": true,
+        "NavigationEnabled": true,
+        "FooterEnabled": true,
+        "ScrimZ": 0,
+        "Surfaces": []
+      }
+    },
+    {
+      "Scene": "login-max",
+      "ImagePath": "login-max\\native.jpg",
+      "Sha256": "C6817A3C1E6E88468838A46C3C45B03DFFBF595755EA59E6E8D1B638DF32719C",
+      "Pid": 34788,
+      "Hwnd": 2363966,
+      "ClientWidth": 1080,
+      "ClientHeight": 1849,
+      "Dpi": 96,
+      "Maximized": true,
+      "Page": "SpringPage",
+      "SelectedSlotId": "05ca7ac9-4c4d-4438-8d36-8e239a9e11d7",
+      "Quantity": 2,
+      "Modal": {
+        "Depth": 1,
+        "ChromeBlocked": true,
+        "HeaderEnabled": false,
+        "ModesEnabled": false,
+        "NavigationEnabled": false,
+        "FooterEnabled": false,
+        "ScrimZ": 1002,
+        "Surfaces": [
+          {
+            "Type": "LoginDialog",
+            "Z": 1003,
+            "HostedDirectly": true
+          }
+        ]
+      }
+    },
+    {
+      "Scene": "signup-max",
+      "ImagePath": "signup-max\\native.jpg",
+      "Sha256": "50B2CE4AE3CC67336FA77B1C1282FDB82394FBC8123A967309338DF5975B7B7C",
+      "Pid": 35300,
+      "Hwnd": 24711186,
+      "ClientWidth": 1080,
+      "ClientHeight": 1849,
+      "Dpi": 96,
+      "Maximized": true,
+      "Page": "SpringPage",
+      "SelectedSlotId": "05ca7ac9-4c4d-4438-8d36-8e239a9e11d7",
+      "Quantity": 2,
+      "Modal": {
+        "Depth": 2,
+        "ChromeBlocked": true,
+        "HeaderEnabled": false,
+        "ModesEnabled": false,
+        "NavigationEnabled": false,
+        "FooterEnabled": false,
+        "ScrimZ": 1005,
+        "Surfaces": [
+          {
+            "Type": "LoginDialog",
+            "Z": 1003,
+            "HostedDirectly": true
+          },
+          {
+            "Type": "RegistrationDialog",
+            "Z": 1006,
+            "HostedDirectly": true
+          }
+        ]
+      }
+    }
+  ],
+  "FinalScenes": 13,
+  "EveryCleanupPresent": true,
+  "EveryPublicFingerprintUnchanged": true,
+  "VisibleButtonLabelFailures": 0,
+  "FirstShowNotMaximized": 0,
+  "RuntimeClosed": true,
+  "ProductWritesClosed": true,
+  "PhysicalTouch": "Pending; digitizer0 and no actualTouchEvents",
+  "NativeBehindModalClick": "Not qualified; unexpected restore/draft change in earlier attempt",
+  "OldInstallationMaintenance": "Deferred/excluded",
+  "FinancialCampaigns": "Not run in this visual wave"
+}

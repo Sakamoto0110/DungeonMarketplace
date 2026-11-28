@@ -1,0 +1,24 @@
+{
+  "SameSlot": true,
+  "SameProduct": true,
+  "QuantityBefore": 2,
+  "QuantityAfter": 2,
+  "TotalBefore": 20,
+  "TotalAfter": 20,
+  "OffsetBefore": 0,
+  "OffsetAfter": 357,
+  "Wheel": {
+    "Animating": false,
+    "Target": 357,
+    "HasAnimatedProperties": false,
+    "Offset": 357,
+    "AnimationsEnabled": true
+  },
+  "SummaryUnmoved": true,
+  "BuyUnmoved": true,
+  "WindowUnmoved": true,
+  "NativeWheelEvents": 1,
+  "TouchEvents": 0,
+  "DigitizerCapabilities": 0,
+  "MaximumTouchContacts": 0
+}

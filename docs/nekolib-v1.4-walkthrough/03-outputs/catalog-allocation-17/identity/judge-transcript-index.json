@@ -1,0 +1,93 @@
+[
+  {
+    "File": "01-role-routes-admin-transcript.json",
+    "Passed": true,
+    "Complete": true,
+    "Calls": 21,
+    "Failed": 0
+  },
+  {
+    "File": "02-admin-local-drafts-combo-transcript.json",
+    "Passed": false,
+    "Complete": false,
+    "Calls": 3,
+    "Failed": 1
+  },
+  {
+    "File": "02b-admin-physical-price-prefill-transcript.json",
+    "Passed": true,
+    "Complete": true,
+    "Calls": 9,
+    "Failed": 0
+  },
+  {
+    "File": "03-admin-locker-readonly-transcript.json",
+    "Passed": true,
+    "Complete": true,
+    "Calls": 3,
+    "Failed": 0
+  },
+  {
+    "File": "04-superuser-API-search-transcript.json",
+    "Passed": true,
+    "Complete": true,
+    "Calls": 10,
+    "Failed": 0
+  },
+  {
+    "File": "05-API-selection-and-real-Back-transcript.json",
+    "Passed": true,
+    "Complete": true,
+    "Calls": 8,
+    "Failed": 0
+  },
+  {
+    "File": "06-authorized-readonly-facts-and-replay-transcript.json",
+    "Passed": true,
+    "Complete": true,
+    "Calls": 8,
+    "Failed": 0
+  },
+  {
+    "File": "07-customer-door-price-readonly-transcript.json",
+    "Passed": true,
+    "Complete": true,
+    "Calls": 5,
+    "Failed": 0
+  },
+  {
+    "File": "08a-cancel-quote-only-transcript.json",
+    "Passed": true,
+    "Complete": true,
+    "Calls": 1,
+    "Failed": 0
+  },
+  {
+    "File": "08b-normal-signout-close-transcript.json",
+    "Passed": true,
+    "Complete": true,
+    "Calls": 2,
+    "Failed": 0
+  },
+  {
+    "File": "09-S16-native-readonly-transcript.json",
+    "Passed": true,
+    "Complete": true,
+    "Calls": 7,
+    "Failed": 0
+  },
+  {
+    "File": "10-customer-A1-native-no-quote-transcript.json",
+    "Passed": true,
+    "Complete": true,
+    "Calls": 5,
+    "Failed": 0
+  },
+  {
+    "File": "11-sync-normal-close-transcript.json",
+    "Passed": true,
+    "Complete": true,
+    "Calls": 7,
+    "Failed": 0
+  }
+]

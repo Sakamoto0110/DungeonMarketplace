@@ -1,0 +1,415 @@
+{
+  "Utc": "2026-11-25T17:11:21.9521578+00:00",
+  "Artifact": "fresh-demo-delivery-20261125-02",
+  "Verdict": "PASS declared fresh-install emulator demo, with explicit pending/deferred subscopes",
+  "CoverageRows": 49,
+  "OwnExecutionCount": "No scenario-count sum inferred from coverage rows",
+  "Rows": [
+    {
+      "Id": "F01",
+      "Requirement": "Same operation/unit correlation across business/navigation/sinks; optional null observer identical effects",
+      "Verdict": "Passed within declared scope",
+      "Basis": "Own + reviewed",
+      "IndependentFinding": "Own operation/attempt/event correlation; reviewed optional-observer absent equality/current status lane.",
+      "Limits": "Own normal WPF/real stores; saved current emulator and explicit substitute S01."
+    },
+    {
+      "Id": "F02",
+      "Requirement": "Bounded rolling/recent logs/flush; seeded synthetic secret scan incl. exceptions",
+      "Verdict": "Passed within declared scope",
+      "Basis": "Own + reviewed",
+      "IndependentFinding": "Current fatal redaction3seeds/36files/0leaks; reviewed6500-write rolling/recent/flush bounds.",
+      "Limits": "No native dumps; bounded runtime-root scan, not universal secret absence."
+    },
+    {
+      "Id": "F03",
+      "Requirement": "Reservation/dispatch/settle/sync timing; one terminal, retry distinguished from delivery",
+      "Verdict": "Passed within declared scope",
+      "Basis": "Own + reviewed",
+      "IndependentFinding": "Own unit/TX/event/receipt correlation; saved actual recovered-Unknown telemetry/sync timeline.",
+      "Limits": "Instrumentation timing/one-terminal claims retain saved-run artifact scope."
+    },
+    {
+      "Id": "F04",
+      "Requirement": "Safe bounded/partial read-only snapshot; slow/unavailable provider/disposal",
+      "Verdict": "Passed within declared scope",
+      "Basis": "Own + reviewed",
+      "IndependentFinding": "Own current worker/provider/hook cleanup; reviewed bounded partial/throwing provider and passive snapshot equivalence.",
+      "Limits": "200ms provider case reviewed, not own provider-injection execution."
+    },
+    {
+      "Id": "F05",
+      "Requirement": "Single fatal incident; bundle/partial/failed contributor evidence, safe contents",
+      "Verdict": "Passed within declared scope",
+      "Basis": "Own + reviewed",
+      "IndependentFinding": "Own exact-final single fatal report/replacement/redaction; saved53ms failed-output callback with0Written.",
+      "Limits": "Output-failure API label erratum retained; nonterminating test distinct from actual fatal."
+    },
+    {
+      "Id": "F06",
+      "Requirement": "WPF hook ownership; recoverable same PID/fatal new PID; scoped disposal; dump only on confirmed synthetic dump",
+      "Verdict": "Passed within declared scope",
+      "Basis": "Own + reviewed",
+      "IndependentFinding": "Own final fatal WPF hook; reviewed same-PID recoverable refresh/next-success with retained usable data.",
+      "Limits": "Recoverable path reviewed/source inspected, not independently injected in final UI."
+    },
+    {
+      "Id": "F07",
+      "Requirement": "Actual potion typed member + level-one spell + goblin import; dedup/localization/zero stock/cache/offline; 404/429/timeout/malformed fixtures",
+      "Verdict": "Passed within declared scope",
+      "Basis": "Own + reviewed",
+      "IndependentFinding": "Own live normal WPF potion/spell/goblin import/repeat/zero-stock/cache; reviewed HTTP error fixtures.",
+      "Limits": "Live HTTP/SQL/ACE own; fixture404/429/malformed/timeout labels retained."
+    },
+    {
+      "Id": "F08",
+      "Requirement": "Three reuse/load policies, selection/auth/back/guards, idle/reset, no cross-user data",
+      "Verdict": "Passed within declared scope",
+      "Basis": "Own + reviewed",
+      "IndependentFinding": "Own native navigation/selection cancellation and session cleanup; saved three policies/guard/stale-load/120s cases.",
+      "Limits": "Long InputOnly/policy cases reused with limits; no repeated120s run."
+    },
+    {
+      "Id": "F09",
+      "Requirement": "Native focus/touch/nested input block/IsEnabled/mask/popover/shutdown; actual coordinates per PID",
+      "Verdict": "Passed within declared scope",
+      "Basis": "Own + reviewed",
+      "IndependentFinding": "Own mouse/keyboard nested modal dim/inert/top-only close/focus; saved native wheel/min/surface checks.",
+      "Limits": "Physical touch pending environment; wheel/programmatic touch support are separate."
+    },
+    {
+      "Id": "F10",
+      "Requirement": "Real ACE reserve/settle/rollback/race/parameter ordering + SQL receipt transaction/lost ACK",
+      "Verdict": "Passed within declared scope",
+      "Basis": "Own + reviewed",
+      "IndependentFinding": "Own ACE/SQL89matching events/receipts/projections plus offline/reopen/D10; reviewed atomicity/remote-gap cases.",
+      "Limits": "Current R9 changed-input scope and preserved R32 substitutes retained."
+    },
+    {
+      "Id": "F11",
+      "Requirement": "Actual property/command state, direct invalid-role/quantity bypass rejection, late results",
+      "Verdict": "Passed within declared scope",
+      "Basis": "Own + reviewed",
+      "IndependentFinding": "Own qty2/total20/Buy-auth-cancel intent, credit/stock denials and timed unit sale; reviewed stale/draft/race guards.",
+      "Limits": "Native auth drafts unsent; actual registration/purchase calls were programmatic WPF."
+    },
+    {
+      "Id": "F12",
+      "Requirement": "Codec/fake/loopback/emulator separately; exact TX/unit, timing, wrong/partial/late/reconnect and holds",
+      "Verdict": "Passed within declared scope",
+      "Basis": "Own + reviewed",
+      "IndependentFinding": "Own6actualCOM withdrawals and retained-ACK Unknown; reviewed current green/red/amber/state and malformed peers.",
+      "Limits": "Release emulator/paired COM; physical PCB hardware pending environment."
+    },
+    {
+      "Id": "F13",
+      "Requirement": "Real distinct Host PID structured ping/status and bounded unavailable path; read-only",
+      "Verdict": "Passed within declared scope",
+      "Basis": "Own + reviewed",
+      "IndependentFinding": "Own distinct Host Ping/Status and final restart timeline; reviewed normal Staff bounded-unavailable panel.",
+      "Limits": "Read-only supervision; unavailable-endpoint variant reviewed."
+    },
+    {
+      "Id": "F14",
+      "Requirement": "Fatal/forced/sustained-hang replacement once; short stall/modal negatives; clean session/position/cleanup",
+      "Verdict": "Passed within declared scope",
+      "Basis": "Own + bound saved",
+      "IndependentFinding": "Own exact-final DispatcherFatal/report/anonymous replacement/max SHOW; bound saved worker/kill/hang/short/modal.",
+      "Limits": "Bounded trigger/config/dependency equality; not whole changed startup/async body equivalence."
+    },
+    {
+      "Id": "F15",
+      "Requirement": "Exact package/TFM/RID/payload/runtime/handshake/status/restart/clean stop",
+      "Verdict": "Passed within declared scope",
+      "Basis": "Own + reviewed",
+      "IndependentFinding": "Own exact76-file payload/activeSidecar/CLR9x64/handshake and clean family stop; reviewed missing-Host negative.",
+      "Limits": "Mismatched-payload variant not exercised; no dependency implementation inspected."
+    },
+    {
+      "Id": "B01",
+      "Requirement": "Restore graph/one entry/window/Host/dependencies/roles/canary coverage",
+      "Verdict": "Passed within declared scope",
+      "Basis": "Own + reviewed",
+      "IndependentFinding": "Own143live/archive+76output+1731evidence checks; same/correct-pair duplicate losers before shell; own max first SHOW.",
+      "Limits": "Preventive isolation and complete read-audit coverage remain UNKNOWN; global visibility completeness limited."
+    },
+    {
+      "Id": "B02",
+      "Requirement": "Two Ana accounts/distinct usernames/emails/same password; duplicate constraints; 1,000 once/restart/login/roles/own history",
+      "Verdict": "Passed within declared scope",
+      "Basis": "Own",
+      "IndependentFinding": "Own two Ana registrations/username/email uniqueness, welcome once, login/own history/reopen and persisted role denial.",
+      "Limits": "Third adverse account was headless synthetic setup through the same normal identity service."
+    },
+    {
+      "Id": "B03",
+      "Requirement": "Idle/Home/Spring/Locker, nested auth and preserved quote/quantity, revalidation/focus/video fallback/input timeout",
+      "Verdict": "Passed within declared scope",
+      "Basis": "Own + reviewed",
+      "IndependentFinding": "Own native Home/Spring/login/signup/Idle and actual Locker-opening capture; final six source-bound worker originals reviewed.",
+      "Limits": "Own/saved native and programmatic images distinct; no mechanical mock-pixel match or60fps claim."
+    },
+    {
+      "Id": "B04",
+      "Requirement": "Import/approve/allocate/replenish/overfill/audit/disable/test, durable exemplar and historical prices",
+      "Verdict": "Passed within declared scope",
+      "Basis": "Own + reviewed",
+      "IndependentFinding": "Own import/approve/allocate/replenish synthetic stock; reviewed staff grant/refund/capacity/SU empty-test audit.",
+      "Limits": "Stocked-content exception/removal, staff reset and physical spell representation deferred policy."
+    },
+    {
+      "Id": "B05",
+      "Requirement": "Spring buy 3/reject 4; insufficient credit/empty/unknown/failure/partial/concurrent; Locker uncollected/unknown; D10 role/evidence/replay/conflict",
+      "Verdict": "Passed within declared scope",
+      "Basis": "Own + reviewed",
+      "IndependentFinding": "Own3Spring/Locker/over-stock/credit/Unknown original10D10 and no resend; reviewed current concurrency/partial/role cases.",
+      "Limits": "No physical pickup sensor or hardware claim; current5000/7500 timing applies."
+    },
+    {
+      "Id": "B06",
+      "Requirement": "Ten sync cases + X06–X08/X13/X16, real Access/SQL ID/version/receipt convergence",
+      "Verdict": "Passed within declared scope",
+      "Basis": "Own + reviewed",
+      "IndependentFinding": "Own same-store offline56to67 backlog/reopen/convergence; final89unique receipts and exact effects; ten sync cases reviewed.",
+      "Limits": "Shared SQL never stopped; client boundary outage and explicit fixtures classified."
+    },
+    {
+      "Id": "B07",
+      "Requirement": "X01–X17, clean shell/recovery/no repeat TX/no duplicate charge",
+      "Verdict": "Passed within declared scope",
+      "Basis": "Own + bound saved",
+      "IndependentFinding": "Own exact-final fatal and original uncertain-attempt recovery with no extra TX; reviewed remaining fault/state lanes.",
+      "Limits": "Not49 own executions; historical pending/ACK-cut/hang remain scoped saved evidence."
+    },
+    {
+      "Id": "X01",
+      "Requirement": "Fatal dispatcher after durable marker; one report/replacement; Unknown/no resend",
+      "Verdict": "Passed within declared scope",
+      "Basis": "Own integration + saved pending",
+      "IndependentFinding": "Saved genuine dispatcher fatal after durable pre-forward marker/no resend; own final fatal closes current hook/report construction.",
+      "Limits": "Own fatal had no pending purchase; saved pending-marker orchestration not claimed byte-identical."
+    },
+    {
+      "Id": "X02",
+      "Requirement": "Truly unhandled worker; prior rows intact; new PID/no extra TX",
+      "Verdict": "Passed within declared scope",
+      "Basis": "Bound saved",
+      "IndependentFinding": "Reviewed genuine unhandled worker, exact trigger plus unchanged Diagnostics/Watchdog/Host; current source installs global hooks.",
+      "Limits": "Own final fatal was dispatcher, not a repeated worker run."
+    },
+    {
+      "Id": "X03",
+      "Requirement": "Kill only owned consumer after Access commit; durable reopen/one replay/new PID",
+      "Verdict": "Passed within declared scope",
+      "Basis": "Bound saved",
+      "IndependentFinding": "Reviewed exact-PID external termination after durable marker, anonymous replacement and retained state.",
+      "Limits": "External kill is distinct from basic Environment.FailFast."
+    },
+    {
+      "Id": "X04",
+      "Requirement": "Recoverable refresh; same PID/last usable catalog/zero money-stock-TX",
+      "Verdict": "Passed within declared scope",
+      "Basis": "Reviewed + source",
+      "IndependentFinding": "Saved actual recoverable Spring refresh retains page/state; next success samePID/zero money-stock-TX.",
+      "Limits": "Not own recoverable injection; current guards inspected."
+    },
+    {
+      "Id": "X05",
+      "Requirement": "Sustained native hang after grace; Host status/reason/new PID; short stall/modal retain PID",
+      "Verdict": "Passed within declared scope",
+      "Basis": "Bound saved",
+      "IndependentFinding": "Independently read raw grace30000/timeout15000,14382no restart,16642ui_hang and one replacement; short/modal negatives.",
+      "Limits": "Exact trigger/config/Host bindings; changed whole startup workflows are not inferred equal."
+    },
+    {
+      "Id": "X06",
+      "Requirement": "Client SQL unavailable at boot/mid-sync; local sale/outbox then one remote effect; server preserved",
+      "Verdict": "Passed within declared scope",
+      "Basis": "Own",
+      "IndependentFinding": "Own audited client SQL outage, local sale/outbox, same-store reopen and unique convergence.",
+      "Limits": "Actual ACE/SQL/emulator; shared server remained running."
+    },
+    {
+      "Id": "X07",
+      "Requirement": "Disposable Access unavailable; degraded/zero writes/TX/SQL bypass",
+      "Verdict": "Passed within declared scope",
+      "Basis": "Reviewed + source",
+      "IndependentFinding": "Reviewed actual exclusive ACE lock/OleDb degraded startup, no sales/TX and subsequent successful reopen.",
+      "Limits": "Safe visible degraded window is distinct from operational-primary-created flag."
+    },
+    {
+      "Id": "X08",
+      "Requirement": "Pre-reserve commit failure rolls back/zero TX; post-send settle failure retains marker/holds",
+      "Verdict": "Passed within declared scope",
+      "Basis": "Own recovery + reviewed cuts",
+      "IndependentFinding": "R32 local rollback plus actual saved postACK cut; own original-hold recovery checks current final services.",
+      "Limits": "Precommit/process-cut injection not repeated on final; current R9/final backend applicability retained."
+    },
+    {
+      "Id": "X09",
+      "Requirement": "Independently proven pre-send failure; zero TX/release/no debit",
+      "Verdict": "Passed within declared scope",
+      "Basis": "Reviewed current + own denial",
+      "IndependentFinding": "Reviewed actual zero-byte failure0withdrawal+1status/total1 and stale-signal0extra; own denied sales0withdrawal.",
+      "Limits": "Status is a real extra LED write; not zero total transport."
+    },
+    {
+      "Id": "X10",
+      "Requirement": "Peer consumes/suppresses ACK; one TX/Unknown/holds",
+      "Verdict": "Passed within declared scope",
+      "Basis": "Own boundary + reviewed peer",
+      "IndependentFinding": "Saved actual COM peer consumed/suppressed reply; own real emulator rawACK then consumer receive-loss yielded Unknown/hold.",
+      "Limits": "Own boundary fault does not assert emulator silence."
+    },
+    {
+      "Id": "X11",
+      "Requirement": "Late generic A OK/mismatched B seq; no wrong settlement; fenced readiness",
+      "Verdict": "Passed within declared scope",
+      "Basis": "Reviewed current + own quarantine",
+      "IndependentFinding": "Current explicit malformed/partial/late/seq/CRC/STATE peers, dirty-link guards; own journal unchanged through D10.",
+      "Limits": "No physical status/probe used to rearm own uncertain link."
+    },
+    {
+      "Id": "X12",
+      "Requirement": "Post-send crash or ACK/local commit gap; one TX/Unknown/no replay",
+      "Verdict": "Passed within declared scope",
+      "Basis": "Own recovery + reviewed cut",
+      "IndependentFinding": "Actual saved ACK/local commit gap plus final R9 paired-peer case; own original retainedACK recovery once/no extra TX.",
+      "Limits": "Saved process-cut timing2500 retained; final current profile5000 separately validated."
+    },
+    {
+      "Id": "X13",
+      "Requirement": "SQL receipt+effect commit/ACK loss; matching ID/hash one effect on restart",
+      "Verdict": "Passed within declared scope",
+      "Basis": "Reviewed + own convergence",
+      "IndependentFinding": "Real-store remote commit/lostACK replay evidence; own repeated exact IDs/digests/unique effects.",
+      "Limits": "LostACK injection reviewed, not own SQL transport fault."
+    },
+    {
+      "Id": "X14",
+      "Requirement": "Failing guard/navigation before activation; current page/focus recover/zero effects",
+      "Verdict": "Passed within declared scope",
+      "Basis": "Reviewed + own surfaces",
+      "IndependentFinding": "Saved actual persisted-role guard denial/recovery and next navigation; own normal native chrome/modal lifecycle.",
+      "Limits": "Own did not inject navigation failure."
+    },
+    {
+      "Id": "X15",
+      "Requirement": "Late/failing load after nav/signout; no replacement-page/user exposure; mask clears",
+      "Verdict": "Passed within declared scope",
+      "Basis": "Reviewed + source",
+      "IndependentFinding": "Saved actual late purchase/load/auth completion fences after leave/signout/new session; current guards inspected.",
+      "Limits": "Programmatic lifecycle gates remain distinct from native input."
+    },
+    {
+      "Id": "X16",
+      "Requirement": "Conflicting SQL digest/version; original retained/dependent wait/independent progress",
+      "Verdict": "Passed within declared scope",
+      "Basis": "Reviewed",
+      "IndependentFinding": "R32 conflict/version/order/independent progress and explicit backlog substitute, unchanged sender/schema applicability.",
+      "Limits": "Real/store/substitute boundaries retained; no own conflict seeding."
+    },
+    {
+      "Id": "X17",
+      "Requirement": "Three Spring: first settled, second marked unknown, third unsent; restart no TX; original holds/deltas; D10 once",
+      "Verdict": "Passed within declared scope",
+      "Basis": "Own current + reviewed partial",
+      "IndependentFinding": "Own current3unit ACK pacing/price and original10D10; saved firstsettled/secondUnknown/thirdunsent cut plus R9 current partial.",
+      "Limits": "Saved process cut is not relabeled as final5000 native run."
+    },
+    {
+      "Id": "SY01",
+      "Requirement": "Both stores available",
+      "Verdict": "Passed within declared scope",
+      "Basis": "Own + reviewed",
+      "IndependentFinding": "Own healthy stores and final89distinct matching receipts/effects; reviewed baseline.",
+      "Limits": "Matching exported overlapping projection fields; unemitted bootstrap slots distinguished."
+    },
+    {
+      "Id": "SY02",
+      "Requirement": "SQL absent at boot",
+      "Verdict": "Passed within declared scope",
+      "Basis": "Own + reviewed",
+      "IndependentFinding": "Own persisted offline local operation; reviewed client-unavailable boot case.",
+      "Limits": "No shared-server outage."
+    },
+    {
+      "Id": "SY03",
+      "Requirement": "SQL drop mid-batch",
+      "Verdict": "Passed within declared scope",
+      "Basis": "Reviewed",
+      "IndependentFinding": "Real ACE/SQL injected midbatch failure and identity-preserving retry in selected R32.",
+      "Limits": "Boundary injection is reviewed saved evidence."
+    },
+    {
+      "Id": "SY04",
+      "Requirement": "Remote commit with lost acknowledgement",
+      "Verdict": "Passed within declared scope",
+      "Basis": "Reviewed + own idempotence",
+      "IndependentFinding": "Real SQL commit/reply-loss boundary in selected R32; own multiple convergence/reopen effects unique.",
+      "Limits": "Own did not suppress SQL acknowledgement."
+    },
+    {
+      "Id": "SY05",
+      "Requirement": "Crash while holding sync lease",
+      "Verdict": "Passed within declared scope",
+      "Basis": "Reviewed + own reopen",
+      "IndependentFinding": "Durable lease/crash recovery in selected R32, own persisted same-store queue/reopen.",
+      "Limits": "Lease cut fixture reviewed, no hardware replay claim from a substitute alone."
+    },
+    {
+      "Id": "SY06",
+      "Requirement": "Restart pending queue without hardware replay",
+      "Verdict": "Passed within declared scope",
+      "Basis": "Own",
+      "IndependentFinding": "Own pending67/56 reopened to67/67; original Unknown survived close/reopen; final89/89 with zero replay TX.",
+      "Limits": "New audit/deadline events preserved and separately explained."
+    },
+    {
+      "Id": "SY07",
+      "Requirement": "Matching duplicate and changed-payload duplicate",
+      "Verdict": "Passed within declared scope",
+      "Basis": "Reviewed + own receipts",
+      "IndependentFinding": "Selected matching/conflicting duplicate tests; own receipt hashes/versions exact and distinct.",
+      "Limits": "Changed-payload conflict injection reviewed."
+    },
+    {
+      "Id": "SY08",
+      "Requirement": "Conflict, version gap and ordering",
+      "Verdict": "Passed within declared scope",
+      "Basis": "Reviewed",
+      "IndependentFinding": "Selected version gap/conflict/quarantine and independent-stream progression; sender/schema hashes unchanged.",
+      "Limits": "Explicit backlog sink substitute remains labeled."
+    },
+    {
+      "Id": "SY09",
+      "Requirement": "Access write failure before/after I/O",
+      "Verdict": "Passed within declared scope",
+      "Basis": "Own recovery + reviewed cuts",
+      "IndependentFinding": "Actual ACE rollback/postACK gap saved; own retained original hold and one D10 effect without resend.",
+      "Limits": "No Access-unavailable bypass or direct row edits."
+    },
+    {
+      "Id": "SY10",
+      "Requirement": "New events beyond watermark and overlapping ticks",
+      "Verdict": "Passed within declared scope",
+      "Basis": "Reviewed",
+      "IndependentFinding": "Selected watermark/overlap/bounded sender fairness; final SyncService relevant source unchanged.",
+      "Limits": "Not an own tick-concurrency stress run."
+    }
+  ],
+  "PendingEnvironment": [
+    "Physical PCB hardware",
+    "Native physical touch",
+    "Preventive isolation/read-audit completeness UNKNOWN"
+  ],
+  "DeferredPolicy": [
+    "Stocked-content test/removal exception",
+    "Staff reset",
+    "Physical spell representation"
+  ],
+  "DeferredOutsideAssignment": [
+    "All previous-installation maintenance"
+  ],
+  "HistoricalFailures": "Preserved and separated in independent-review.md and original campaign index; own interrupted receive gate and missing-SNI helper FALSE are not promoted."
+}

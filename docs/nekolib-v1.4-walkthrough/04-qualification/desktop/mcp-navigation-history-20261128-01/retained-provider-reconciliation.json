@@ -1,0 +1,10 @@
+{
+  "Passed": true,
+  "Scope": "SELECT-only retained e313 provider supplement after explicitly requested two LED diagnostics, not a UI substitute. No recovery or business commands. Diagnostic audit/lease events account for252 to342 receipts; no account/grant replay.",
+  "Accounts": 213,
+  "Ledger": 4,
+  "LedgerSum": 3037,
+  "LocalEvents": 342,
+  "SqlReceipts": 342,
+  "Mismatches": []
+}

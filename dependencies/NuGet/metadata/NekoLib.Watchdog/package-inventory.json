@@ -1,0 +1,54 @@
+[
+  {
+    "Name": "_rels/.rels",
+    "Bytes": 483
+  },
+  {
+    "Name": "NekoLib.Watchdog.nuspec",
+    "Bytes": 1562
+  },
+  {
+    "Name": "LICENSE.txt",
+    "Bytes": 1093
+  },
+  {
+    "Name": "README.md",
+    "Bytes": 24369
+  },
+  {
+    "Name": "analyzers/dotnet/cs/NekoLib.Watchdog.Generators.dll",
+    "Bytes": 18432
+  },
+  {
+    "Name": "build/NekoLib.Watchdog.targets",
+    "Bytes": 3468
+  },
+  {
+    "Name": "lib/net481/NekoLib.Watchdog.dll",
+    "Bytes": 105472
+  },
+  {
+    "Name": "lib/net481/NekoLib.Watchdog.xml",
+    "Bytes": 35764
+  },
+  {
+    "Name": "lib/net9.0-windows7.0/NekoLib.Watchdog.dll",
+    "Bytes": 106496
+  },
+  {
+    "Name": "lib/net9.0-windows7.0/NekoLib.Watchdog.xml",
+    "Bytes": 35764
+  },
+  {
+    "Name": "[Content_Types].xml",
+    "Bytes": 720
+  },
+  {
+    "Name": "package/services/metadata/core-properties/nuget.psmdcp",
+    "Bytes": 821
+  },
+  {
+    "Name": ".signature.p7s",
+    "Bytes": 12981
+  }
+]

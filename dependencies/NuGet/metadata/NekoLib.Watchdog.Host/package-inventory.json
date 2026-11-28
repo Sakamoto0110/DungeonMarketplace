@@ -1,0 +1,198 @@
+[
+  {
+    "Name": "_rels/.rels",
+    "Bytes": 488
+  },
+  {
+    "Name": "NekoLib.Watchdog.Host.nuspec",
+    "Bytes": 1264
+  },
+  {
+    "Name": "LICENSE.txt",
+    "Bytes": 1093
+  },
+  {
+    "Name": "README.md",
+    "Bytes": 24369
+  },
+  {
+    "Name": "build/NekoLib.Watchdog.Host.targets",
+    "Bytes": 7342
+  },
+  {
+    "Name": "tools/net481/NekoLib.Core.dll",
+    "Bytes": 17408
+  },
+  {
+    "Name": "tools/net481/NekoLib.Core.pdb",
+    "Bytes": 7068
+  },
+  {
+    "Name": "tools/net481/NekoLib.Core.xml",
+    "Bytes": 44182
+  },
+  {
+    "Name": "tools/net481/NekoLib.Pipes.dll",
+    "Bytes": 67584
+  },
+  {
+    "Name": "tools/net481/NekoLib.Pipes.pdb",
+    "Bytes": 19984
+  },
+  {
+    "Name": "tools/net481/NekoLib.Pipes.xml",
+    "Bytes": 51219
+  },
+  {
+    "Name": "tools/net481/NekoLib.Watchdog.Host.exe",
+    "Bytes": 11264
+  },
+  {
+    "Name": "tools/net481/NekoLib.Watchdog.Host.exe.config",
+    "Bytes": 176
+  },
+  {
+    "Name": "tools/net481/NekoLib.Watchdog.Host.pdb",
+    "Bytes": 3860
+  },
+  {
+    "Name": "tools/net481/NekoLib.Watchdog.dll",
+    "Bytes": 105472
+  },
+  {
+    "Name": "tools/net481/NekoLib.Watchdog.pdb",
+    "Bytes": 27744
+  },
+  {
+    "Name": "tools/net481/NekoLib.Watchdog.xml",
+    "Bytes": 35764
+  },
+  {
+    "Name": "tools/net481/Newtonsoft.Json.dll",
+    "Bytes": 711952
+  },
+  {
+    "Name": "tools/net9.0-windows7.0/win-x64/NekoLib.Core.dll",
+    "Bytes": 17408
+  },
+  {
+    "Name": "tools/net9.0-windows7.0/win-x64/NekoLib.Core.pdb",
+    "Bytes": 16256
+  },
+  {
+    "Name": "tools/net9.0-windows7.0/win-x64/NekoLib.Core.xml",
+    "Bytes": 44182
+  },
+  {
+    "Name": "tools/net9.0-windows7.0/win-x64/NekoLib.Pipes.dll",
+    "Bytes": 69632
+  },
+  {
+    "Name": "tools/net9.0-windows7.0/win-x64/NekoLib.Pipes.pdb",
+    "Bytes": 29564
+  },
+  {
+    "Name": "tools/net9.0-windows7.0/win-x64/NekoLib.Pipes.xml",
+    "Bytes": 52170
+  },
+  {
+    "Name": "tools/net9.0-windows7.0/win-x64/NekoLib.Watchdog.Host.deps.json",
+    "Bytes": 1651
+  },
+  {
+    "Name": "tools/net9.0-windows7.0/win-x64/NekoLib.Watchdog.Host.dll",
+    "Bytes": 10240
+  },
+  {
+    "Name": "tools/net9.0-windows7.0/win-x64/NekoLib.Watchdog.Host.exe",
+    "Bytes": 156672
+  },
+  {
+    "Name": "tools/net9.0-windows7.0/win-x64/NekoLib.Watchdog.Host.pdb",
+    "Bytes": 13300
+  },
+  {
+    "Name": "tools/net9.0-windows7.0/win-x64/NekoLib.Watchdog.Host.runtimeconfig.json",
+    "Bytes": 397
+  },
+  {
+    "Name": "tools/net9.0-windows7.0/win-x64/NekoLib.Watchdog.dll",
+    "Bytes": 106496
+  },
+  {
+    "Name": "tools/net9.0-windows7.0/win-x64/NekoLib.Watchdog.pdb",
+    "Bytes": 37392
+  },
+  {
+    "Name": "tools/net9.0-windows7.0/win-x64/NekoLib.Watchdog.xml",
+    "Bytes": 35764
+  },
+  {
+    "Name": "tools/net9.0-windows7.0/win-x86/NekoLib.Core.dll",
+    "Bytes": 17408
+  },
+  {
+    "Name": "tools/net9.0-windows7.0/win-x86/NekoLib.Core.pdb",
+    "Bytes": 16256
+  },
+  {
+    "Name": "tools/net9.0-windows7.0/win-x86/NekoLib.Core.xml",
+    "Bytes": 44182
+  },
+  {
+    "Name": "tools/net9.0-windows7.0/win-x86/NekoLib.Pipes.dll",
+    "Bytes": 69632
+  },
+  {
+    "Name": "tools/net9.0-windows7.0/win-x86/NekoLib.Pipes.pdb",
+    "Bytes": 29564
+  },
+  {
+    "Name": "tools/net9.0-windows7.0/win-x86/NekoLib.Pipes.xml",
+    "Bytes": 52170
+  },
+  {
+    "Name": "tools/net9.0-windows7.0/win-x86/NekoLib.Watchdog.Host.deps.json",
+    "Bytes": 1651
+  },
+  {
+    "Name": "tools/net9.0-windows7.0/win-x86/NekoLib.Watchdog.Host.dll",
+    "Bytes": 10752
+  },
+  {
+    "Name": "tools/net9.0-windows7.0/win-x86/NekoLib.Watchdog.Host.exe",
+    "Bytes": 124928
+  },
+  {
+    "Name": "tools/net9.0-windows7.0/win-x86/NekoLib.Watchdog.Host.pdb",
+    "Bytes": 13300
+  },
+  {
+    "Name": "tools/net9.0-windows7.0/win-x86/NekoLib.Watchdog.Host.runtimeconfig.json",
+    "Bytes": 397
+  },
+  {
+    "Name": "tools/net9.0-windows7.0/win-x86/NekoLib.Watchdog.dll",
+    "Bytes": 106496
+  },
+  {
+    "Name": "tools/net9.0-windows7.0/win-x86/NekoLib.Watchdog.pdb",
+    "Bytes": 37392
+  },
+  {
+    "Name": "tools/net9.0-windows7.0/win-x86/NekoLib.Watchdog.xml",
+    "Bytes": 35764
+  },
+  {
+    "Name": "[Content_Types].xml",
+    "Bytes": 976
+  },
+  {
+    "Name": "package/services/metadata/core-properties/nuget.psmdcp",
+    "Bytes": 768
+  },
+  {
+    "Name": ".signature.p7s",
+    "Bytes": 12982
+  }
+]

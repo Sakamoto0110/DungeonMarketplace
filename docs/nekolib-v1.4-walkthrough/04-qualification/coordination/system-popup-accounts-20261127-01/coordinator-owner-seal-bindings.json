@@ -1,0 +1,70 @@
+{
+  "Utc": "2026-11-28T04:09:40.7995594+00:00",
+  "Scope": "Corrected actual final14 seal schema; all bound files rehashed.",
+  "TopIdentities": [
+    {
+      "Path": "REPORT.md",
+      "Expected": "F2E8782855282B96B6BD711F11FDA23D90717B101CB2B82C0ACFD92B0806A2A2",
+      "Actual": "F2E8782855282B96B6BD711F11FDA23D90717B101CB2B82C0ACFD92B0806A2A2",
+      "Match": true
+    },
+    {
+      "Path": "evidence-manifest.json",
+      "Expected": "D5BE88CF447610EC7E4486C75AD5A83528FD437A507E224B12D0DACA80E697E8",
+      "Actual": "D5BE88CF447610EC7E4486C75AD5A83528FD437A507E224B12D0DACA80E697E8",
+      "Match": true
+    },
+    {
+      "Path": "packet-seal.json",
+      "Expected": "5F4B0F82C24699FC9F8A787CA8A1C6F02D9E1D911F225CBB4F9DF964E41C0301",
+      "Actual": "5F4B0F82C24699FC9F8A787CA8A1C6F02D9E1D911F225CBB4F9DF964E41C0301",
+      "Match": true
+    }
+  ],
+  "Bindings": [
+    {
+      "Path": "REPORT.md",
+      "Match": true
+    },
+    {
+      "Path": "source-manifest.json",
+      "Match": true
+    },
+    {
+      "Path": "output-manifest.json",
+      "Match": true
+    },
+    {
+      "Path": "reviewed-source.zip",
+      "Match": true
+    },
+    {
+      "Path": "evidence-manifest.json",
+      "Match": true
+    },
+    {
+      "Path": "freeze.json",
+      "Match": true
+    },
+    {
+      "Path": "runtime-handoff.json",
+      "Match": true
+    },
+    {
+      "Path": "core-case-source-artifact-binding.json",
+      "Match": true
+    },
+    {
+      "Path": "tested-publication-binding.json",
+      "Match": true
+    },
+    {
+      "Path": "expected-ui-effects-and-sql.json",
+      "Match": true
+    }
+  ],
+  "EvidenceEntries": 429,
+  "SourceFiles": 196,
+  "PublicationFiles": 76,
+  "Passed": true
+}

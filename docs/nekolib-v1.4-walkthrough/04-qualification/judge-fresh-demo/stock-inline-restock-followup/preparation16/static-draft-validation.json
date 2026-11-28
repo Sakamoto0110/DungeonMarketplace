@@ -1,0 +1,45 @@
+{
+  "Status": "PREPARED_NOT_EXECUTED",
+  "RuntimeStarted": false,
+  "ProductEdits": false,
+  "SourceBuild": false,
+  "SnapshotUtc": "2026-11-28T08:12:21.1157198Z",
+  "FrozenArtifactBound": false,
+  "FixtureBound": false,
+  "Calls": 33,
+  "DistinctIds": 33,
+  "Correlations": 26,
+  "DistinctCorrelations": 26,
+  "InvalidCorrelations": [],
+  "CurrentDraftSourceTools": 21,
+  "UnknownTools": [],
+  "NonArrayFiles": [],
+  "RequiresFinalSchemaAndStateRevalidation": true,
+  "PreparedNoStockOrAccountSubmissions": true,
+  "HelperAttempts": [
+    "An initial PowerShell draft-only generator failed before writing because its parameter used the automatic variable args. Replaced with direct JSON generation; no MCP/application/provider/product action occurred."
+  ],
+  "NotPrepared": "Positive stock saves, row-specific Cancel and note-use adapters await the final Save/Cancel schema and declared fixture. No inventory, account or financial submission is present in prepared files.",
+  "Groups": [
+    {
+      "File": "01-admin-supervision-modal-open.draft.calls.json",
+      "Calls": 13,
+      "SHA256": "F9AE87023E57824E77D0FCA01434602F1F1B98CCD48C8A8EFE3D3370A4EDE8C0"
+    },
+    {
+      "File": "02-modal-cancel-stock-inspect.draft.calls.json",
+      "Calls": 11,
+      "SHA256": "9D68254C5FBC07F7C3BD9C894031EB2163C7D53E0535C16EC3495320A4AE4FD6"
+    },
+    {
+      "File": "03-super-modal-open-cancel.draft.calls.json",
+      "Calls": 8,
+      "SHA256": "DD4A481F498E90B05C15C7F52D3BCDD7C5EDB02229FECEF7B5DA03BB77591CD1"
+    },
+    {
+      "File": "90-normal-close.draft.calls.json",
+      "Calls": 1,
+      "SHA256": "9F6A732D68596C63AB4C0C23E34E4022EFB0A85EDD445DC0354E2C190B696B7A"
+    }
+  ]
+}

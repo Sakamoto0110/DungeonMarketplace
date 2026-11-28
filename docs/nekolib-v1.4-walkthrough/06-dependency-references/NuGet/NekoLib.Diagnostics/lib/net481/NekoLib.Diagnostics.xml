@@ -1,0 +1,298 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>NekoLib.Diagnostics</name>
+    </assembly>
+    <members>
+        <member name="T:NekoLib.Diagnostics.CrashDumpLevel">
+            <summary>
+            Dump-content requests passed unchanged to the configured writer. Values
+            are not cumulative; the platform writer defines their exact mapping.
+            Keep MiniDumpNormal as the conservative default for field machines.
+            </summary>
+        </member>
+        <member name="F:NekoLib.Diagnostics.CrashDumpLevel.None">
+            <summary>Requests no dump artifact.</summary>
+        </member>
+        <member name="F:NekoLib.Diagnostics.CrashDumpLevel.MiniDumpNormal">
+            <summary>Requests the platform writer's normal minimal dump.</summary>
+        </member>
+        <member name="F:NekoLib.Diagnostics.CrashDumpLevel.WithDataSegs">
+            <summary>Requests a normal dump plus writable data segments.</summary>
+        </member>
+        <member name="F:NekoLib.Diagnostics.CrashDumpLevel.WithHandleData">
+            <summary>Requests a normal dump plus operating-system handle data.</summary>
+        </member>
+        <member name="F:NekoLib.Diagnostics.CrashDumpLevel.WithThreadInfo">
+            <summary>Requests a normal dump plus thread information.</summary>
+        </member>
+        <member name="F:NekoLib.Diagnostics.CrashDumpLevel.WithFullMemory">
+            <summary>Requests a full-memory dump, which can be large and contain sensitive process memory.</summary>
+        </member>
+        <member name="T:NekoLib.Diagnostics.CrashDumpWriter">
+            <summary>
+            Writes a crash dump to <paramref name="filePath"/> at the requested
+            <paramref name="level"/>. Returns true on success. This is the extension
+            point filled by the OS-specific package (e.g. NekoLib.Diagnostics.Windows
+            wires the dbghelp.dll minidump writer here) so the cross-platform crash
+            orchestration never depends on a Windows-only assembly.
+            </summary>
+            <param name="filePath">Reserved artifact path the writer must create on success.</param>
+            <param name="level">Captured dump level requested by the application.</param>
+            <returns><c>true</c> only when a complete artifact was written at <paramref name="filePath"/>.</returns>
+            <remarks>
+            Diagnostics invokes the writer on a bounded background contributor without
+            cancellation. A writer abandoned after timeout can still complete later;
+            the crash-bundle event records the outcome observed at its own publication time.
+            </remarks>
+        </member>
+        <member name="T:NekoLib.Diagnostics.CrashHandlerOptions">
+            <summary>
+            Composition-root configuration for <see cref="T:NekoLib.Diagnostics.CrashHandler"/>. Every value
+            is captured when the handler is constructed; mutating this object
+            afterwards does not affect that handler.
+            </summary>
+        </member>
+        <member name="P:NekoLib.Diagnostics.CrashHandlerOptions.CrashRootDirectory">
+            <summary>
+            Gets or sets the crash-bundle root. It is required when
+            <see cref="P:NekoLib.Diagnostics.CrashHandlerOptions.WriteCrashFolder"/> is <c>true</c> and is captured without creating it.
+            </summary>
+        </member>
+        <member name="P:NekoLib.Diagnostics.CrashHandlerOptions.DumpLevel">
+            <summary>Gets or sets the requested dump level. The default is <see cref="F:NekoLib.Diagnostics.CrashDumpLevel.MiniDumpNormal"/>.</summary>
+        </member>
+        <member name="P:NekoLib.Diagnostics.CrashHandlerOptions.TailFiles">
+            <summary>Gets or sets caller-owned file paths whose newest lines are copied into each bundle.</summary>
+        </member>
+        <member name="P:NekoLib.Diagnostics.CrashHandlerOptions.TailLines">
+            <summary>Gets or sets the maximum lines copied from each tail file. The default is 400; a non-positive value writes no tail content.</summary>
+        </member>
+        <member name="P:NekoLib.Diagnostics.CrashHandlerOptions.WriteCrashFolder">
+            <summary>
+            Gets or sets whether crash folders are written. The default is
+            <c>true</c>; when false, no bundle success or failure event is raised.
+            </summary>
+        </member>
+        <member name="P:NekoLib.Diagnostics.CrashHandlerOptions.ExtraLines">
+            <summary>
+            Optional caller-owned evidence. The returned record count is not bounded,
+            but the callback is time-bounded and persisted lines are redacted and
+            truncated to <see cref="P:NekoLib.Diagnostics.CrashHandlerOptions.MaxEvidenceLineLength"/>.
+            </summary>
+        </member>
+        <member name="P:NekoLib.Diagnostics.CrashHandlerOptions.DumpWriter">
+            <summary>
+            Optional OS-specific dump writer. When null (no platform package wired),
+            no dump is produced and the crash bundle still contains crash.txt + tails.
+            </summary>
+        </member>
+        <member name="P:NekoLib.Diagnostics.CrashHandlerOptions.Logger">
+            <summary>Optional fatal-event writer supplied by the composition root.</summary>
+        </member>
+        <member name="P:NekoLib.Diagnostics.CrashHandlerOptions.LogFlusher">
+            <summary>
+            Optional flush capability. When omitted, Diagnostics uses
+            <see cref="P:NekoLib.Diagnostics.CrashHandlerOptions.Logger"/> if it also implements <see cref="T:NekoLib.Core.Logging.ILogFlusher"/>.
+            </summary>
+        </member>
+        <member name="P:NekoLib.Diagnostics.CrashHandlerOptions.LogSnapshotSource">
+            <summary>
+            Optional recent-log reader. When omitted, Diagnostics uses
+            <see cref="P:NekoLib.Diagnostics.CrashHandlerOptions.Logger"/> if it also implements <see cref="T:NekoLib.Core.Logging.ILogSnapshotSource"/>.
+            </summary>
+        </member>
+        <member name="P:NekoLib.Diagnostics.CrashHandlerOptions.TelemetrySnapshotSource">
+            <summary>Gets or sets the optional caller-owned source of recent completed telemetry operations.</summary>
+        </member>
+        <member name="P:NekoLib.Diagnostics.CrashHandlerOptions.InspectionSnapshotSource">
+            <summary>Gets or sets the optional caller-owned read-only inspection snapshot source.</summary>
+        </member>
+        <member name="P:NekoLib.Diagnostics.CrashHandlerOptions.EvidenceCollectionTimeout">
+            <summary>
+            Cooperative budget handed to each optional crash-evidence contributor.
+            A contributor that ignores it is abandoned shortly afterwards; see the
+            module reference for the exact settle margin.
+            </summary>
+        </member>
+        <member name="P:NekoLib.Diagnostics.CrashHandlerOptions.MaxRecentLogEntries">
+            <summary>Gets or sets the locally enforced recent-log entry limit. The default is 200 and the value cannot be negative.</summary>
+        </member>
+        <member name="P:NekoLib.Diagnostics.CrashHandlerOptions.MaxRecentTelemetryOperations">
+            <summary>Gets or sets the locally enforced completed-telemetry limit. The default is 100 and the value cannot be negative.</summary>
+        </member>
+        <member name="P:NekoLib.Diagnostics.CrashHandlerOptions.MaxInspectionOperations">
+            <summary>Gets or sets the locally enforced retained-inspection-operation limit. The default is 100 and the value cannot be negative.</summary>
+        </member>
+        <member name="P:NekoLib.Diagnostics.CrashHandlerOptions.MaxEvidenceLineLength">
+            <summary>Gets or sets the maximum persisted evidence-line length. The default is 4096 and the minimum is 64.</summary>
+        </member>
+        <member name="P:NekoLib.Diagnostics.CrashHandlerOptions.Redact">
+            <summary>
+            Optional line-oriented redactor applied to dynamic crash evidence and
+            configured file tails before it is persisted. Failure or timeout fails
+            closed and disables further redaction attempts for this handler. It
+            governs persisted text only: native dump bytes are not redacted, and
+            subscribers, <see cref="P:NekoLib.Diagnostics.CrashHandlerOptions.Logger"/>, and <see cref="P:NekoLib.Diagnostics.CrashHandlerOptions.ExternalNotifier"/>
+            receive raw data.
+            </summary>
+        </member>
+        <member name="P:NekoLib.Diagnostics.CrashHandlerOptions.ExternalNotifier">
+            <summary>
+            Optional notification callback supplied by the application composition
+            root. Diagnostics invokes it inline after the artifact stage completes or
+            fails, including when crash-folder writing is disabled. The callback is
+            unbudgeted and its exceptions are isolated. Leave it null when no external
+            notification is required.
+            </summary>
+        </member>
+        <member name="T:NekoLib.Diagnostics.CrashDetectedEventArgs">
+            <summary>Describes one crash report accepted by a handler before evidence collection begins.</summary>
+        </member>
+        <member name="P:NekoLib.Diagnostics.CrashDetectedEventArgs.Source">
+            <summary>Gets the process or adapter source that reported the crash.</summary>
+        </member>
+        <member name="P:NekoLib.Diagnostics.CrashDetectedEventArgs.Exception">
+            <summary>Gets the raw exception, or <c>null</c> when the reporting boundary supplied no exception object.</summary>
+        </member>
+        <member name="P:NekoLib.Diagnostics.CrashDetectedEventArgs.IsTerminating">
+            <summary>Gets whether the reporting source identified the process event as terminating.</summary>
+        </member>
+        <member name="M:NekoLib.Diagnostics.CrashDetectedEventArgs.#ctor(System.String,System.Exception,System.Boolean)">
+            <summary>Creates crash-detected event data.</summary>
+            <param name="source">Reporting source identifier.</param>
+            <param name="ex">Raw reported exception, if available.</param>
+            <param name="terminating">Whether the source identified the report as terminating.</param>
+        </member>
+        <member name="T:NekoLib.Diagnostics.CrashBundleWrittenEventArgs">
+            <summary>Describes a crash bundle whose mandatory text artifact was written.</summary>
+        </member>
+        <member name="P:NekoLib.Diagnostics.CrashBundleWrittenEventArgs.BundleDirectory">
+            <summary>Gets the created bundle directory.</summary>
+        </member>
+        <member name="P:NekoLib.Diagnostics.CrashBundleWrittenEventArgs.CrashTextPath">
+            <summary>Gets the path of the written <c>crash.txt</c> artifact.</summary>
+        </member>
+        <member name="P:NekoLib.Diagnostics.CrashBundleWrittenEventArgs.DumpPath">
+            <summary>
+            Reserved dump path inside the bundle. The file exists only when
+            <see cref="P:NekoLib.Diagnostics.CrashBundleWrittenEventArgs.DumpWritten"/> is true.
+            </summary>
+        </member>
+        <member name="P:NekoLib.Diagnostics.CrashBundleWrittenEventArgs.DumpWritten">
+            <summary>Gets whether the configured dump writer reported a completed dump artifact.</summary>
+        </member>
+        <member name="M:NekoLib.Diagnostics.CrashBundleWrittenEventArgs.#ctor(System.String,System.String,System.String,System.Boolean)">
+            <summary>Creates crash-bundle success event data.</summary>
+            <param name="dir">Created bundle directory.</param>
+            <param name="crashTxt">Written crash-text path.</param>
+            <param name="dump">Reserved dump path.</param>
+            <param name="dumpWritten">Whether a complete dump was reported at the reserved path.</param>
+        </member>
+        <member name="T:NekoLib.Diagnostics.CrashBundleFailedEventArgs">
+            <summary>
+            Raised when crash-bundle creation failed, so an unattended application can
+            observe that incident evidence was lost instead of assuming it was written.
+            </summary>
+        </member>
+        <member name="P:NekoLib.Diagnostics.CrashBundleFailedEventArgs.BundleDirectory">
+            <summary>
+            Directory the handler was writing to, or the configured crash root when
+            the bundle directory itself could not be created.
+            </summary>
+        </member>
+        <member name="P:NekoLib.Diagnostics.CrashBundleFailedEventArgs.Reason">
+            <summary>Failure type and message, for logging or notification.</summary>
+        </member>
+        <member name="M:NekoLib.Diagnostics.CrashBundleFailedEventArgs.#ctor(System.String,System.String)">
+            <summary>Creates crash-bundle failure event data.</summary>
+            <param name="bundleDirectory">Attempted bundle directory or configured root.</param>
+            <param name="reason">Failure type and message.</param>
+        </member>
+        <member name="T:NekoLib.Diagnostics.CrashHandler">
+            <summary>
+            Installs caller-owned crash reporting into process-wide exception sources
+            and writes bounded incident evidence. Installation is idempotent; disposal
+            is terminal and removes global hooks after the last installed handler leaves.
+            </summary>
+        </member>
+        <member name="F:NekoLib.Diagnostics.CrashHandler.ContributorSettleMargin">
+            <summary>
+            Extra wall-clock time a contributor is given, beyond its own cooperative
+            budget, purely so it can return an answer it has already computed.
+            </summary>
+        </member>
+        <member name="E:NekoLib.Diagnostics.CrashHandler.CrashDetected">
+            <summary>
+            Occurs inline after a report is accepted and before evidence collection.
+            Subscriber failures are isolated, but subscribers have no timeout.
+            </summary>
+        </member>
+        <member name="E:NekoLib.Diagnostics.CrashHandler.CrashBundleWritten">
+            <summary>
+            Occurs inline after a crash folder is written. Exactly one bundle
+            success or failure event occurs when folder writing is enabled.
+            </summary>
+        </member>
+        <member name="E:NekoLib.Diagnostics.CrashHandler.CrashBundleFailed">
+            <summary>
+            Occurs inline when crash-folder creation or mandatory text persistence
+            fails. Subscriber failures are isolated.
+            </summary>
+        </member>
+        <member name="M:NekoLib.Diagnostics.CrashHandler.#ctor(NekoLib.Diagnostics.CrashHandlerOptions)">
+            <summary>
+            Creates a handler from a defensive snapshot of the supplied options.
+            Contributor, sink, and callback objects remain caller-owned references.
+            </summary>
+            <param name="options">Required composition-root configuration.</param>
+            <exception cref="T:System.ArgumentNullException"><paramref name="options"/> is <c>null</c>.</exception>
+            <exception cref="T:System.ArgumentException">Folder writing is enabled without a crash root.</exception>
+            <exception cref="T:System.ArgumentOutOfRangeException">An evidence budget or bound is outside its supported range.</exception>
+        </member>
+        <member name="M:NekoLib.Diagnostics.CrashHandler.Install">
+            <summary>
+            Registers this handler for process-wide unhandled and unobserved-task
+            exception sources. Repeated calls are inert.
+            </summary>
+            <exception cref="T:System.ObjectDisposedException">The handler has been disposed.</exception>
+        </member>
+        <member name="M:NekoLib.Diagnostics.CrashHandler.RemoveGlobalHandlersIfUnused">
+            <summary>
+            Restores the process to its prior exception semantics once no handler is
+            installed. A library must not keep observing process-wide events after
+            the application has disposed the last handler that asked for them.
+            </summary>
+        </member>
+        <member name="M:NekoLib.Diagnostics.CrashHandler.ReportExternalCrash(System.String,System.Exception,System.Boolean)">
+            <summary>
+            Feeds a crash from an external, OS-specific source (e.g. the WinForms
+            <c>Application.ThreadException</c> hook installed by
+            NekoLib.Diagnostics.Windows) into the installed handlers. Never throws.
+            </summary>
+            <param name="source">Reporting source identifier.</param>
+            <param name="ex">Reported exception.</param>
+            <param name="terminating">Whether the external source considers the report terminating.</param>
+        </member>
+        <member name="M:NekoLib.Diagnostics.CrashHandler.HandleCrash(System.String,System.Exception,System.Boolean)">
+            <summary>
+            Returns true when this handler actually processed the report, and false
+            when it was dropped because the handler is disposed or already handling
+            another crash.
+            </summary>
+        </member>
+        <member name="M:NekoLib.Diagnostics.CrashHandler.RedactLines(System.Collections.Generic.IReadOnlyList{System.String})">
+            <summary>
+            Applies the configured redactor to a whole block under one bounded
+            contributor. A failing or hanging redactor fails closed: nothing from
+            the block is persisted unredacted, and the redactor is not retried.
+            </summary>
+        </member>
+        <member name="M:NekoLib.Diagnostics.CrashHandler.Dispose">
+            <summary>
+            Terminal and idempotent. The handler stops receiving reports, and the
+            process-wide hooks are removed when no handler remains installed.
+            </summary>
+        </member>
+    </members>
+</doc>

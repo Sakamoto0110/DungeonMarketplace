@@ -1,0 +1,26 @@
+[
+  {
+    "Path": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\work\\desktop-publish\\fresh-demo-delivery-20261128-17\\DungeonMarketplace.Desktop.dll",
+    "ObservedSHA256": "F8183F68681BA633231B03465ACBFCC6FA27B8B9355D20BED87F1776F5591292",
+    "CurrentSHA256": "F8183F68681BA633231B03465ACBFCC6FA27B8B9355D20BED87F1776F5591292",
+    "ModuleVersionId": "d026376d-31e0-41b1-84af-72fc821e2074"
+  },
+  {
+    "Path": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\work\\desktop-publish\\fresh-demo-delivery-20261128-17\\DungeonMarketplace.Core.dll",
+    "ObservedSHA256": "6C77CD9248384348C71116DC156FC1855B0B05F2D6D2B5C16AAB835146F60DE1",
+    "CurrentSHA256": "6C77CD9248384348C71116DC156FC1855B0B05F2D6D2B5C16AAB835146F60DE1",
+    "ModuleVersionId": "85934677-ec0d-45f2-a287-0f9acc6def1d"
+  },
+  {
+    "Path": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\work\\desktop-publish\\fresh-demo-delivery-20261128-17\\DungeonMarketplace.Persistence.dll",
+    "ObservedSHA256": "A306E86FB85EF1CF244ADAE9480F32376D1FB7094C76895D143C82A34FC30FD5",
+    "CurrentSHA256": "A306E86FB85EF1CF244ADAE9480F32376D1FB7094C76895D143C82A34FC30FD5",
+    "ModuleVersionId": "437ed592-f7cf-46b4-91c3-715c9e117da7"
+  },
+  {
+    "Path": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\work\\desktop-publish\\fresh-demo-delivery-20261128-17\\DungeonMarketplace.Integrations.dll",
+    "ObservedSHA256": "6FCE02057C404454409E894E36100B06EE3EB0DDFE1A684B9BD2CD4EA61B9DB4",
+    "CurrentSHA256": "6FCE02057C404454409E894E36100B06EE3EB0DDFE1A684B9BD2CD4EA61B9DB4",
+    "ModuleVersionId": "c5476d3e-9aef-4d5e-aa0e-ca779f755e6a"
+  }
+]

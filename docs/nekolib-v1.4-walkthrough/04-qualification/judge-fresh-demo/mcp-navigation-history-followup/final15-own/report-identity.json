@@ -1,0 +1,20 @@
+{
+  "Utc": "2026-11-28T06:29:37.8575643Z",
+  "Disposition": "NOT_ACCEPTED_DISPLAY_UNIT_INDEX",
+  "Report": "independent-partial-review.md",
+  "ReportSha256": "70162883D9C137E4735A28A35A91D8E915BBEC32D50F34DA79A726EDB2DCD205",
+  "McpCalls": 97,
+  "McpTools": 18,
+  "ReadonlyReconciliationChecks": 32,
+  "NativeOriginals": 1,
+  "SourceArchiveFiles": 215,
+  "AppFiles": 76,
+  "ToolsFiles": 66,
+  "OwnerEvidenceFiles": 161,
+  "RuntimeReleased": true,
+  "HistoryEventsAfter": 86,
+  "HistoryReceiptsAfter": 86,
+  "RetainedEventsAfter": 342,
+  "RetainedReceiptsAfter": 342,
+  "NoNewFinancialStockEffects": true
+}

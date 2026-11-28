@@ -1,0 +1,46 @@
+[
+  {
+    "Name": "_rels/.rels",
+    "Bytes": 479
+  },
+  {
+    "Name": "NekoLib.Data.nuspec",
+    "Bytes": 1059
+  },
+  {
+    "Name": "LICENSE.txt",
+    "Bytes": 1093
+  },
+  {
+    "Name": "README.md",
+    "Bytes": 24369
+  },
+  {
+    "Name": "lib/net481/NekoLib.Data.dll",
+    "Bytes": 156672
+  },
+  {
+    "Name": "lib/net481/NekoLib.Data.xml",
+    "Bytes": 138071
+  },
+  {
+    "Name": "lib/net9.0/NekoLib.Data.dll",
+    "Bytes": 171520
+  },
+  {
+    "Name": "lib/net9.0/NekoLib.Data.xml",
+    "Bytes": 145145
+  },
+  {
+    "Name": "[Content_Types].xml",
+    "Bytes": 653
+  },
+  {
+    "Name": "package/services/metadata/core-properties/nuget.psmdcp",
+    "Bytes": 787
+  },
+  {
+    "Name": ".signature.p7s",
+    "Bytes": 12981
+  }
+]

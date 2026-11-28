@@ -1,0 +1,18 @@
+[
+  {
+    "Path": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\work\\desktop-publish\\fresh-demo-feature-tools-20261128-17-candidate03\\legacy\\DungeonMarketplace.PositionOfferLegacyProbe.exe",
+    "Hash": "848AE60976D0E062E75A60EE1F02C9C3EBE71CC21F5CA428D13F8AA3E52953D2"
+  },
+  {
+    "Path": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\work\\desktop-publish\\fresh-demo-feature-tools-20261128-17-candidate03\\legacy\\DungeonMarketplace.PositionOfferLegacyProbe.dll",
+    "Hash": "5F62B15E0DFE977BBC31EA377D426932957F4857782F7276165EB19C99FDA048"
+  },
+  {
+    "Path": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\work\\desktop-publish\\fresh-demo-feature-tools-20261128-17-candidate03\\legacy\\DungeonMarketplace.Core.dll",
+    "Hash": "D14F1F5149C48EAF60B39F44BB9C9E2B3A6FE6E4BA5927CFD5A0D194E7616F8E"
+  },
+  {
+    "Path": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\work\\desktop-publish\\fresh-demo-feature-tools-20261128-17-candidate03\\legacy\\DungeonMarketplace.Persistence.dll",
+    "Hash": "CD9013655304D9A9DC2E0FAE0ECA337EB759B4CCF62D2CF0A93535693E27F22D"
+  }
+]

@@ -1,0 +1,179 @@
+{
+  "Utc": "2026-11-28T02:12:12.9843994+00:00",
+  "Scope": "Coordinator recalculation of the exact exported business SELECT column sets; no provider opened and no whole-database equivalence asserted.",
+  "BeforeSha256": "7B68BDD2AECDD9990C08469BA480AE32944A1A2E4C0228D477EC7E78856527BB",
+  "AfterSha256": "0EF8167831D852A3C40CE5E8C491D3CE3402729D3670F096794E6E4CFB0DB9E8",
+  "TerminalMatches": true,
+  "DatabaseMatches": true,
+  "Sets": [
+    {
+      "Scope": "Local",
+      "Table": "AccountRow",
+      "BeforeRows": 4,
+      "AfterRows": 4,
+      "Equal": true
+    },
+    {
+      "Scope": "Local",
+      "Table": "LedgerRow",
+      "BeforeRows": 1,
+      "AfterRows": 1,
+      "Equal": true
+    },
+    {
+      "Scope": "Local",
+      "Table": "SlotRow",
+      "BeforeRows": 41,
+      "AfterRows": 41,
+      "Equal": true
+    },
+    {
+      "Scope": "Local",
+      "Table": "HoldRow",
+      "BeforeRows": 0,
+      "AfterRows": 0,
+      "Equal": true
+    },
+    {
+      "Scope": "Local",
+      "Table": "PurchaseRow",
+      "BeforeRows": 0,
+      "AfterRows": 0,
+      "Equal": true
+    },
+    {
+      "Scope": "Local",
+      "Table": "UnitRow",
+      "BeforeRows": 0,
+      "AfterRows": 0,
+      "Equal": true
+    },
+    {
+      "Scope": "Local",
+      "Table": "AttemptRow",
+      "BeforeRows": 0,
+      "AfterRows": 0,
+      "Equal": true
+    },
+    {
+      "Scope": "Local",
+      "Table": "OutboxRow",
+      "BeforeRows": 8,
+      "AfterRows": 8,
+      "Equal": true
+    },
+    {
+      "Scope": "Local",
+      "Table": "MovementRow",
+      "BeforeRows": 0,
+      "AfterRows": 0,
+      "Equal": true
+    },
+    {
+      "Scope": "Local",
+      "Table": "ResolutionRow",
+      "BeforeRows": 0,
+      "AfterRows": 0,
+      "Equal": true
+    },
+    {
+      "Scope": "Local",
+      "Table": "AuditRow",
+      "BeforeRows": 7,
+      "AfterRows": 7,
+      "Equal": true
+    },
+    {
+      "Scope": "Local",
+      "Table": "OperationRow",
+      "BeforeRows": 7,
+      "AfterRows": 7,
+      "Equal": true
+    },
+    {
+      "Scope": "Local",
+      "Table": "ProductRow",
+      "BeforeRows": 1,
+      "AfterRows": 1,
+      "Equal": true
+    },
+    {
+      "Scope": "Local",
+      "Table": "ExemplarRow",
+      "BeforeRows": 0,
+      "AfterRows": 0,
+      "Equal": true
+    },
+    {
+      "Scope": "Remote",
+      "Table": "DmpInbox",
+      "BeforeRows": 8,
+      "AfterRows": 8,
+      "Equal": true
+    },
+    {
+      "Scope": "Remote",
+      "Table": "DmpLedgerRow",
+      "BeforeRows": 1,
+      "AfterRows": 1,
+      "Equal": true
+    },
+    {
+      "Scope": "Remote",
+      "Table": "DmpMovementRow",
+      "BeforeRows": 0,
+      "AfterRows": 0,
+      "Equal": true
+    },
+    {
+      "Scope": "Remote",
+      "Table": "DmpPurchaseRow",
+      "BeforeRows": 0,
+      "AfterRows": 0,
+      "Equal": true
+    },
+    {
+      "Scope": "Remote",
+      "Table": "DmpUnitRow",
+      "BeforeRows": 0,
+      "AfterRows": 0,
+      "Equal": true
+    },
+    {
+      "Scope": "Remote",
+      "Table": "DmpHoldRow",
+      "BeforeRows": 0,
+      "AfterRows": 0,
+      "Equal": true
+    },
+    {
+      "Scope": "Remote",
+      "Table": "DmpSlotRow",
+      "BeforeRows": 0,
+      "AfterRows": 0,
+      "Equal": true
+    },
+    {
+      "Scope": "Remote",
+      "Table": "DmpProductRow",
+      "BeforeRows": 1,
+      "AfterRows": 1,
+      "Equal": true
+    },
+    {
+      "Scope": "Remote",
+      "Table": "DmpCatalogMaster",
+      "BeforeRows": 1,
+      "AfterRows": 1,
+      "Equal": true
+    },
+    {
+      "Scope": "Remote",
+      "Table": "DmpExemplarRow",
+      "BeforeRows": 0,
+      "AfterRows": 0,
+      "Equal": true
+    }
+  ],
+  "Passed": true
+}

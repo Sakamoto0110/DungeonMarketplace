@@ -1,0 +1,1 @@
+Actual native unknown/orange account state observed; no physical signal write.

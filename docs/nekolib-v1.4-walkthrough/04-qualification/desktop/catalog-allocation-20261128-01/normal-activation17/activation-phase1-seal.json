@@ -1,0 +1,76 @@
+{
+  "Schema": "DungeonMarketplace.NormalActivationPhase1Seal/1",
+  "Utc": "2026-11-28T13:02:59.426416+00:00",
+  "Files": [
+    {
+      "Path": "frozen-bindings-check.json",
+      "Bytes": 218,
+      "Sha256": "E2D9268640DDAA423D019DCB6CA44DAEFCEDF72F694AF4167FE88D81FFFF94C3"
+    },
+    {
+      "Path": "observer-after-execution.json",
+      "Bytes": 269,
+      "Sha256": "C0324906E05036BF4673CB7AC40B3C342B39DF0A0097FFEB07CF89EF86A08678"
+    },
+    {
+      "Path": "observer-after-stderr.log",
+      "Bytes": 0,
+      "Sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+    },
+    {
+      "Path": "observer-after-stdout.log",
+      "Bytes": 39,
+      "Sha256": "AA6BB88C7D852D0AD2D0759C4F7F243A96F87A9B872C2A687167D284B7E99836"
+    },
+    {
+      "Path": "prepare-admission.json",
+      "Bytes": 823,
+      "Sha256": "BF6919A0FBF77FF58C225B1DEA92C945DD0B2D3CCA6A514ACA1BDECBF6EAA09A"
+    },
+    {
+      "Path": "prepare-comparison.json",
+      "Bytes": 15278,
+      "Sha256": "B696753491DDDD488A3D7C13FD83FB7566E1374D7432E429D1FC5163BE5CC678"
+    },
+    {
+      "Path": "prepare-execution.json",
+      "Bytes": 312,
+      "Sha256": "6EF987FE7BEE10D996A63ABD459B5C90CCAB97BCB9AF5EFE5AFC9B7C9EDDD651"
+    },
+    {
+      "Path": "prepare-stderr.log",
+      "Bytes": 0,
+      "Sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+    },
+    {
+      "Path": "prepare-stdout.log",
+      "Bytes": 36,
+      "Sha256": "4A28F56918E6CD94A78DD3F5D2DF6997C6C6A68867A986FCF4B838D9A3556606"
+    },
+    {
+      "Path": "provider-closure.json",
+      "Bytes": 697,
+      "Sha256": "EA0A3641D16789432DAD2DFC3404577B4ECD35FEE52FE8870C84F8D39F7B4240"
+    },
+    {
+      "Path": "verify-prepare.py",
+      "Bytes": 8748,
+      "Sha256": "00F01AA612BA387EECCF8D47FBE7CAACE4798BDEFDCBE4F449C0B23F24297C8E"
+    }
+  ],
+  "PrivateReports": [
+    {
+      "Path": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\qualification\\desktop\\catalog-allocation-20261128-01\\normal-observer17\\private-exports\\before-activation01.json",
+      "Sha256": "A2D2EAE43595F8593A2F123B7FE66FFC3034E6BFBBB9C7396DAE7A772BF75121"
+    },
+    {
+      "Path": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\qualification\\desktop\\catalog-allocation-20261128-01\\normal-observer17\\private-exports\\feature-activation01.json",
+      "Sha256": "6BC9235B23A98129ABFC1D8E9A9CD7EEF7189A6969FE20E2FEF9C133BE40B4A3"
+    },
+    {
+      "Path": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\qualification\\desktop\\catalog-allocation-20261128-01\\normal-observer17\\private-exports\\after-activation01.json",
+      "Sha256": "BD89FF9B293EA59F548B4BEA39228F93286B7C6F047848F36F2375701AFFD228"
+    }
+  ],
+  "State": "Prepare and exact verification PASS; all providers closed; no app/recovery/sync; waiting root SMOKE GO"
+}

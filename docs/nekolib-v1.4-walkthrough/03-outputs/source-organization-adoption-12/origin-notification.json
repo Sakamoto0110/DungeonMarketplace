@@ -1,0 +1,11 @@
+{
+  "Utc": "2026-11-26T07:01:47.5191138+00:00",
+  "Status": "Sent",
+  "HostId": "local",
+  "ThreadId": "01a20f2b-4f8e-73c0-99e8-c6c6c42916ba",
+  "ToolIsError": false,
+  "Delivery": "fresh-demo-delivery-20261125-12",
+  "Verdict": "ACCEPTED_SCOPED_ORGANIZATION_ADOPTION_FINAL12",
+  "IndependentReportSha256": "1CF4478D69C78875B6DA4C30AE52FA8B6D1DA0AB6094AD294A3B5597D09BA655",
+  "Scope": "Final validated organization/adoption result, application versus experiment API disposition, native closure and preserved-data limits."
+}

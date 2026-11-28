@@ -1,0 +1,1244 @@
+{
+  "Utc": "2026-11-25T12:39:21.2915591+00:00",
+  "Artifact": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\work\\desktop-publish\\fresh-demo-locker-responsive-candidate-05",
+  "SourceCount": 61,
+  "PublicationCount": 76,
+  "MismatchCount": 0,
+  "UnexpectedPublicationFiles": [],
+  "Checks": [
+    {
+      "Kind": "Source",
+      "Path": "Directory.Build.props",
+      "ExpectedBytes": 595,
+      "ActualBytes": 595,
+      "ExpectedSha256": "9E802DBDF3516FF630A7B4E13372E4743F3B754D9D28D6F2B4AD44FBCED60148",
+      "ActualSha256": "9E802DBDF3516FF630A7B4E13372E4743F3B754D9D28D6F2B4AD44FBCED60148",
+      "Matches": true
+    },
+    {
+      "Kind": "Source",
+      "Path": "DungeonMarketplace.sln",
+      "ExpectedBytes": 8391,
+      "ActualBytes": 8391,
+      "ExpectedSha256": "D59B7EC10C69D7B4F519AE9C7755426515F3FCFB0F9CF4122E6D6118869A7AB8",
+      "ActualSha256": "D59B7EC10C69D7B4F519AE9C7755426515F3FCFB0F9CF4122E6D6118869A7AB8",
+      "Matches": true
+    },
+    {
+      "Kind": "Source",
+      "Path": "global.json",
+      "ExpectedBytes": 74,
+      "ActualBytes": 74,
+      "ExpectedSha256": "A2FC42903F6116E827B05C71B1944329E1C9D40BBBCE5A9C9B611934A5F64789",
+      "ActualSha256": "A2FC42903F6116E827B05C71B1944329E1C9D40BBBCE5A9C9B611934A5F64789",
+      "Matches": true
+    },
+    {
+      "Kind": "Source",
+      "Path": "NuGet.Config",
+      "ExpectedBytes": 355,
+      "ActualBytes": 355,
+      "ExpectedSha256": "CB93C65E28718AA9075FCE221E9F9CEA9E72D3FE1B30462383448A591F5B3AA1",
+      "ActualSha256": "CB93C65E28718AA9075FCE221E9F9CEA9E72D3FE1B30462383448A591F5B3AA1",
+      "Matches": true
+    },
+    {
+      "Kind": "Source",
+      "Path": "src\\DungeonMarketplace.Core\\CatalogContracts.cs",
+      "ExpectedBytes": 2288,
+      "ActualBytes": 2288,
+      "ExpectedSha256": "35D506B8CD9DBD4C08C3A5B2563F9273E7FD29A3C32A0FEDC4586BCDBA2ECB8D",
+      "ActualSha256": "35D506B8CD9DBD4C08C3A5B2563F9273E7FD29A3C32A0FEDC4586BCDBA2ECB8D",
+      "Matches": true
+    },
+    {
+      "Kind": "Source",
+      "Path": "src\\DungeonMarketplace.Core\\CommitContracts.cs",
+      "ExpectedBytes": 3048,
+      "ActualBytes": 3048,
+      "ExpectedSha256": "7D0940BCB0EC9AE5C4BC6B57590C66AB442AB125D686B1BD043563B1B7B08AEF",
+      "ActualSha256": "7D0940BCB0EC9AE5C4BC6B57590C66AB442AB125D686B1BD043563B1B7B08AEF",
+      "Matches": true
+    },
+    {
+      "Kind": "Source",
+      "Path": "src\\DungeonMarketplace.Core\\Contracts.cs",
+      "ExpectedBytes": 10452,
+      "ActualBytes": 10452,
+      "ExpectedSha256": "4D7B2D68E1C9E6CF5CEEB726D35A23E006F96D5748A58D162945CBCED5EF52A3",
+      "ActualSha256": "4D7B2D68E1C9E6CF5CEEB726D35A23E006F96D5748A58D162945CBCED5EF52A3",
+      "Matches": true
+    },
+    {
+      "Kind": "Source",
+      "Path": "src\\DungeonMarketplace.Core\\DungeonMarketplace.Core.csproj",
+      "ExpectedBytes": 136,
+      "ActualBytes": 136,
+      "ExpectedSha256": "BCE53F73D28A00EB0C148581E67ED15EC97F5712B2A91CDDA2CBD111404A6857",
+      "ActualSha256": "BCE53F73D28A00EB0C148581E67ED15EC97F5712B2A91CDDA2CBD111404A6857",
+      "Matches": true
+    },
+    {
+      "Kind": "Source",
+      "Path": "src\\DungeonMarketplace.Core\\packages.lock.json",
+      "ExpectedBytes": 114,
+      "ActualBytes": 114,
+      "ExpectedSha256": "9C7CDDAC1CBB27BE1AE8DD25F5B540E55F28C56879C06134D191E071B4D3ADE2",
+      "ActualSha256": "9C7CDDAC1CBB27BE1AE8DD25F5B540E55F28C56879C06134D191E071B4D3ADE2",
+      "Matches": true
+    },
+    {
+      "Kind": "Source",
+      "Path": "src\\DungeonMarketplace.Desktop\\app.manifest",
+      "ExpectedBytes": 727,
+      "ActualBytes": 727,
+      "ExpectedSha256": "F5137F4DD9B2F7D39211947C889B33C9383C05FC9E5AF9A23D3542940965E18D",
+      "ActualSha256": "F5137F4DD9B2F7D39211947C889B33C9383C05FC9E5AF9A23D3542940965E18D",
+      "Matches": true
+    },
+    {
+      "Kind": "Source",
+      "Path": "src\\DungeonMarketplace.Desktop\\App.xaml",
+      "ExpectedBytes": 3963,
+      "ActualBytes": 3963,
+      "ExpectedSha256": "08B7F4D676C8F3F1ED4804F9E7CBAC58EFEB244528819173E6AF987B8D16D4A6",
+      "ActualSha256": "08B7F4D676C8F3F1ED4804F9E7CBAC58EFEB244528819173E6AF987B8D16D4A6",
+      "Matches": true
+    },
+    {
+      "Kind": "Source",
+      "Path": "src\\DungeonMarketplace.Desktop\\App.xaml.cs",
+      "ExpectedBytes": 17863,
+      "ActualBytes": 17863,
+      "ExpectedSha256": "89741DE5B01ABF46B0B725C7DE9466AA04D101EAE1276C9019B3CEF01DF1E7AD",
+      "ActualSha256": "89741DE5B01ABF46B0B725C7DE9466AA04D101EAE1276C9019B3CEF01DF1E7AD",
+      "Matches": true
+    },
+    {
+      "Kind": "Source",
+      "Path": "src\\DungeonMarketplace.Desktop\\Assets\\Media\\neko-idle-amber-4k60.mp4",
+      "ExpectedBytes": 155966270,
+      "ActualBytes": 155966270,
+      "ExpectedSha256": "6BD37F24391D953C8703F47A7EDA693CD2DA81C0F327BC39F0FEE1C136EFD9CC",
+      "ActualSha256": "6BD37F24391D953C8703F47A7EDA693CD2DA81C0F327BC39F0FEE1C136EFD9CC",
+      "Matches": true
+    },
+    {
+      "Kind": "Source",
+      "Path": "src\\DungeonMarketplace.Desktop\\DemoRuntime.cs",
+      "ExpectedBytes": 6166,
+      "ActualBytes": 6166,
+      "ExpectedSha256": "70962BCA3D8C77CB4EBF1389A8D3C34E9617B9CDC0251A5A713808411E77DA92",
+      "ActualSha256": "70962BCA3D8C77CB4EBF1389A8D3C34E9617B9CDC0251A5A713808411E77DA92",
+      "Matches": true
+    },
+    {
+      "Kind": "Source",
+      "Path": "src\\DungeonMarketplace.Desktop\\DesktopCampaign.cs",
+      "ExpectedBytes": 23248,
+      "ActualBytes": 23248,
+      "ExpectedSha256": "E3C83B7B89E8C6660061CFDEF57EBCA37987A41B2841B8DBD5ED7528DAEB9E04",
+      "ActualSha256": "E3C83B7B89E8C6660061CFDEF57EBCA37987A41B2841B8DBD5ED7528DAEB9E04",
+      "Matches": true
+    },
+    {
+      "Kind": "Source",
+      "Path": "src\\DungeonMarketplace.Desktop\\DevelopmentFaults.cs",
+      "ExpectedBytes": 956,
+      "ActualBytes": 956,
+      "ExpectedSha256": "FE23E69B00520FECAF3EB370D01ACFA20AE1DEF2F129D067B41E1A9177D05B11",
+      "ActualSha256": "FE23E69B00520FECAF3EB370D01ACFA20AE1DEF2F129D067B41E1A9177D05B11",
+      "Matches": true
+    },
+    {
+      "Kind": "Source",
+      "Path": "src\\DungeonMarketplace.Desktop\\DungeonMarketplace.Desktop.csproj",
+      "ExpectedBytes": 2249,
+      "ActualBytes": 2249,
+      "ExpectedSha256": "1174404982B2F11B2DF30D3BD05871E31808E6CDE794CBA4BA123E1E53ECBCA4",
+      "ActualSha256": "1174404982B2F11B2DF30D3BD05871E31808E6CDE794CBA4BA123E1E53ECBCA4",
+      "Matches": true
+    },
+    {
+      "Kind": "Source",
+      "Path": "src\\DungeonMarketplace.Desktop\\IdlePage.cs",
+      "ExpectedBytes": 5832,
+      "ActualBytes": 5832,
+      "ExpectedSha256": "4ED228008F1019B1D2AA5B73F2A60D84B89DB2A5FE6D915D70FDCE4290B4F6AF",
+      "ActualSha256": "4ED228008F1019B1D2AA5B73F2A60D84B89DB2A5FE6D915D70FDCE4290B4F6AF",
+      "Matches": true
+    },
+    {
+      "Kind": "Source",
+      "Path": "src\\DungeonMarketplace.Desktop\\InteractionDesign.cs",
+      "ExpectedBytes": 2856,
+      "ActualBytes": 2856,
+      "ExpectedSha256": "D0C850777CBAD5CCFC2C3B7FB67948AD1388E03165D29670B2C1C0795654664F",
+      "ActualSha256": "D0C850777CBAD5CCFC2C3B7FB67948AD1388E03165D29670B2C1C0795654664F",
+      "Matches": true
+    },
+    {
+      "Kind": "Source",
+      "Path": "src\\DungeonMarketplace.Desktop\\LockerPage.cs",
+      "ExpectedBytes": 18328,
+      "ActualBytes": 18328,
+      "ExpectedSha256": "2AF6833A08EDBB61A61A453EC6417C9DF8FB6D9501EF84F7790B5E5C4B0127C0",
+      "ActualSha256": "2AF6833A08EDBB61A61A453EC6417C9DF8FB6D9501EF84F7790B5E5C4B0127C0",
+      "Matches": true
+    },
+    {
+      "Kind": "Source",
+      "Path": "src\\DungeonMarketplace.Desktop\\MainWindow.xaml",
+      "ExpectedBytes": 5468,
+      "ActualBytes": 5468,
+      "ExpectedSha256": "5508CF74FEA40C30F015538984147D63CBCCC20592A3FB519581162105796ADA",
+      "ActualSha256": "5508CF74FEA40C30F015538984147D63CBCCC20592A3FB519581162105796ADA",
+      "Matches": true
+    },
+    {
+      "Kind": "Source",
+      "Path": "src\\DungeonMarketplace.Desktop\\MainWindow.xaml.cs",
+      "ExpectedBytes": 11544,
+      "ActualBytes": 11544,
+      "ExpectedSha256": "573AB3B5AFBB47B66A8274AC7569F6B85B63F6FCBAD00AC82E460CCA2D324552",
+      "ActualSha256": "573AB3B5AFBB47B66A8274AC7569F6B85B63F6FCBAD00AC82E460CCA2D324552",
+      "Matches": true
+    },
+    {
+      "Kind": "Source",
+      "Path": "src\\DungeonMarketplace.Desktop\\MarketplacePages.cs",
+      "ExpectedBytes": 20554,
+      "ActualBytes": 20554,
+      "ExpectedSha256": "C0594C303F373A33B84F54D7FECF18C1BF7294C846FD6ED15F6B6BD9258E5B44",
+      "ActualSha256": "C0594C303F373A33B84F54D7FECF18C1BF7294C846FD6ED15F6B6BD9258E5B44",
+      "Matches": true
+    },
+    {
+      "Kind": "Source",
+      "Path": "src\\DungeonMarketplace.Desktop\\MarketplaceViewModel.cs",
+      "ExpectedBytes": 7188,
+      "ActualBytes": 7188,
+      "ExpectedSha256": "AE2F736BCAA4C236ABEA49D25806850E9DEB2A732330FCD5D7F8B73566A0F1CD",
+      "ActualSha256": "AE2F736BCAA4C236ABEA49D25806850E9DEB2A732330FCD5D7F8B73566A0F1CD",
+      "Matches": true
+    },
+    {
+      "Kind": "Source",
+      "Path": "src\\DungeonMarketplace.Desktop\\OperationsRuntime.cs",
+      "ExpectedBytes": 9081,
+      "ActualBytes": 9081,
+      "ExpectedSha256": "4344FFE80B0D2B809839F9C869ACA1EEF8926B92828CC62A4635BF44867F0906",
+      "ActualSha256": "4344FFE80B0D2B809839F9C869ACA1EEF8926B92828CC62A4635BF44867F0906",
+      "Matches": true
+    },
+    {
+      "Kind": "Source",
+      "Path": "src\\DungeonMarketplace.Desktop\\packages.lock.json",
+      "ExpectedBytes": 27156,
+      "ActualBytes": 27156,
+      "ExpectedSha256": "5318B23EC4D87D6360C96ED285BB39614902371A016A19C1D2E432ECD82102D5",
+      "ActualSha256": "5318B23EC4D87D6360C96ED285BB39614902371A016A19C1D2E432ECD82102D5",
+      "Matches": true
+    },
+    {
+      "Kind": "Source",
+      "Path": "src\\DungeonMarketplace.Desktop\\StaffPage.cs",
+      "ExpectedBytes": 17819,
+      "ActualBytes": 17819,
+      "ExpectedSha256": "C9B4590EDA95E44B2C5BAE47AEDE48E6D73BF1CC4A539A8F986A0F44450D7592",
+      "ActualSha256": "C9B4590EDA95E44B2C5BAE47AEDE48E6D73BF1CC4A539A8F986A0F44450D7592",
+      "Matches": true
+    },
+    {
+      "Kind": "Source",
+      "Path": "src\\DungeonMarketplace.Desktop\\VisualMediaCampaign.cs",
+      "ExpectedBytes": 6206,
+      "ActualBytes": 6206,
+      "ExpectedSha256": "B89400D6525C59DE9B62CB3408310E10A924DE4C82F311B8BDE3342B1A4BFF30",
+      "ActualSha256": "B89400D6525C59DE9B62CB3408310E10A924DE4C82F311B8BDE3342B1A4BFF30",
+      "Matches": true
+    },
+    {
+      "Kind": "Source",
+      "Path": "src\\DungeonMarketplace.Integrations\\CatalogMediaCache.cs",
+      "ExpectedBytes": 9005,
+      "ActualBytes": 9005,
+      "ExpectedSha256": "E5400340D9CF870455DDAC2A175431CC53993B544CAF7EE7750265D904E42EF1",
+      "ActualSha256": "E5400340D9CF870455DDAC2A175431CC53993B544CAF7EE7750265D904E42EF1",
+      "Matches": true
+    },
+    {
+      "Kind": "Source",
+      "Path": "src\\DungeonMarketplace.Integrations\\DndCatalogSource.cs",
+      "ExpectedBytes": 13509,
+      "ActualBytes": 13509,
+      "ExpectedSha256": "EF6019B794030CBF3F2838B9B16E3D599F41CA7A75A9E55F2786687F1EDD292D",
+      "ActualSha256": "EF6019B794030CBF3F2838B9B16E3D599F41CA7A75A9E55F2786687F1EDD292D",
+      "Matches": true
+    },
+    {
+      "Kind": "Source",
+      "Path": "src\\DungeonMarketplace.Integrations\\DungeonMarketplace.Integrations.csproj",
+      "ExpectedBytes": 406,
+      "ActualBytes": 406,
+      "ExpectedSha256": "90A937B86DDC0153F46517123038BAC26752BCEDE5D925F8FDBCF85CAE2F8A78",
+      "ActualSha256": "90A937B86DDC0153F46517123038BAC26752BCEDE5D925F8FDBCF85CAE2F8A78",
+      "Matches": true
+    },
+    {
+      "Kind": "Source",
+      "Path": "src\\DungeonMarketplace.Integrations\\packages.lock.json",
+      "ExpectedBytes": 11170,
+      "ActualBytes": 11170,
+      "ExpectedSha256": "FAF853A2FE1291F1E6759B0A8E9E2CC662EA7177E3C4FCAA87571DEA18B15ABD",
+      "ActualSha256": "FAF853A2FE1291F1E6759B0A8E9E2CC662EA7177E3C4FCAA87571DEA18B15ABD",
+      "Matches": true
+    },
+    {
+      "Kind": "Source",
+      "Path": "src\\DungeonMarketplace.Integrations\\PcbCodecs.cs",
+      "ExpectedBytes": 5477,
+      "ActualBytes": 5477,
+      "ExpectedSha256": "D9C948010160B769A1EBC0C21A9B64CAD40322A8331AE3CCDC9B829DF4EDC961",
+      "ActualSha256": "D9C948010160B769A1EBC0C21A9B64CAD40322A8331AE3CCDC9B829DF4EDC961",
+      "Matches": true
+    },
+    {
+      "Kind": "Source",
+      "Path": "src\\DungeonMarketplace.Integrations\\SerialControllerAdapter.cs",
+      "ExpectedBytes": 16756,
+      "ActualBytes": 16756,
+      "ExpectedSha256": "DCFD9907BABEE62ADF97A7C53830461C3967E3A7A78AC17A1FA50FF591C392BA",
+      "ActualSha256": "DCFD9907BABEE62ADF97A7C53830461C3967E3A7A78AC17A1FA50FF591C392BA",
+      "Matches": true
+    },
+    {
+      "Kind": "Source",
+      "Path": "src\\DungeonMarketplace.Integrations\\SerialPairProbe.cs",
+      "ExpectedBytes": 2145,
+      "ActualBytes": 2145,
+      "ExpectedSha256": "B5C22D4E665A4E1C200BBC005A82045EC38F808A3DC6FBA8EAA1E662621EE40C",
+      "ActualSha256": "B5C22D4E665A4E1C200BBC005A82045EC38F808A3DC6FBA8EAA1E662621EE40C",
+      "Matches": true
+    },
+    {
+      "Kind": "Source",
+      "Path": "src\\DungeonMarketplace.Persistence\\AccessStore.cs",
+      "ExpectedBytes": 25172,
+      "ActualBytes": 25172,
+      "ExpectedSha256": "697F3799B9A3B8051FD115B366E98223A57FDB381776791489EA0A5908D2EA0F",
+      "ActualSha256": "697F3799B9A3B8051FD115B366E98223A57FDB381776791489EA0A5908D2EA0F",
+      "Matches": true
+    },
+    {
+      "Kind": "Source",
+      "Path": "src\\DungeonMarketplace.Persistence\\CatalogPersistence.cs",
+      "ExpectedBytes": 6131,
+      "ActualBytes": 6131,
+      "ExpectedSha256": "BCD1AC8D9CBAA8E4C59DC57B0012E9F6DEFAF0921B3B664E3715EE367265D5EB",
+      "ActualSha256": "BCD1AC8D9CBAA8E4C59DC57B0012E9F6DEFAF0921B3B664E3715EE367265D5EB",
+      "Matches": true
+    },
+    {
+      "Kind": "Source",
+      "Path": "src\\DungeonMarketplace.Persistence\\DungeonMarketplace.Persistence.csproj",
+      "ExpectedBytes": 535,
+      "ActualBytes": 535,
+      "ExpectedSha256": "A67E1B310F7EC8728B18EC6D0CFFCF9EF02FD0BEFB0E5CB2E8E2E87BC5F8430D",
+      "ActualSha256": "A67E1B310F7EC8728B18EC6D0CFFCF9EF02FD0BEFB0E5CB2E8E2E87BC5F8430D",
+      "Matches": true
+    },
+    {
+      "Kind": "Source",
+      "Path": "src\\DungeonMarketplace.Persistence\\FreshDemoProvisioner.cs",
+      "ExpectedBytes": 5477,
+      "ActualBytes": 5477,
+      "ExpectedSha256": "C80E9447CA0F89FA364A6E2D57D08F23226943AFAA48789015AB3E068A1FBE44",
+      "ActualSha256": "C80E9447CA0F89FA364A6E2D57D08F23226943AFAA48789015AB3E068A1FBE44",
+      "Matches": true
+    },
+    {
+      "Kind": "Source",
+      "Path": "src\\DungeonMarketplace.Persistence\\IdentityKeys.cs",
+      "ExpectedBytes": 7201,
+      "ActualBytes": 7201,
+      "ExpectedSha256": "8C4BF5FAD472E1D3437EA13849C00DB0012026692D5C6610ACDCFD8A36E8242F",
+      "ActualSha256": "8C4BF5FAD472E1D3437EA13849C00DB0012026692D5C6610ACDCFD8A36E8242F",
+      "Matches": true
+    },
+    {
+      "Kind": "Source",
+      "Path": "src\\DungeonMarketplace.Persistence\\Marketplace.Fulfillment.cs",
+      "ExpectedBytes": 32087,
+      "ActualBytes": 32087,
+      "ExpectedSha256": "49B924B57D06423EAF73A20249E698793B73C6F32B01FB35E806D78C56C4909D",
+      "ActualSha256": "49B924B57D06423EAF73A20249E698793B73C6F32B01FB35E806D78C56C4909D",
+      "Matches": true
+    },
+    {
+      "Kind": "Source",
+      "Path": "src\\DungeonMarketplace.Persistence\\Marketplace.Identity.cs",
+      "ExpectedBytes": 12808,
+      "ActualBytes": 12808,
+      "ExpectedSha256": "7D2BF3FEE419EDADC8D806AF62082F844AD695D2E3E2BDE25A410BCDBA097D17",
+      "ActualSha256": "7D2BF3FEE419EDADC8D806AF62082F844AD695D2E3E2BDE25A410BCDBA097D17",
+      "Matches": true
+    },
+    {
+      "Kind": "Source",
+      "Path": "src\\DungeonMarketplace.Persistence\\Marketplace.Inventory.cs",
+      "ExpectedBytes": 18704,
+      "ActualBytes": 18704,
+      "ExpectedSha256": "49A7EEC0A802AF2C8C3813D8FEE58C00973136632ED6A9A50C6549CD6784FDC9",
+      "ActualSha256": "49A7EEC0A802AF2C8C3813D8FEE58C00973136632ED6A9A50C6549CD6784FDC9",
+      "Matches": true
+    },
+    {
+      "Kind": "Source",
+      "Path": "src\\DungeonMarketplace.Persistence\\Marketplace.Operations.cs",
+      "ExpectedBytes": 4672,
+      "ActualBytes": 4672,
+      "ExpectedSha256": "B7033D01C01F05DFEF3B885F79E5B1408BEFD1EB26F7E8AD67E864C376FAEC44",
+      "ActualSha256": "B7033D01C01F05DFEF3B885F79E5B1408BEFD1EB26F7E8AD67E864C376FAEC44",
+      "Matches": true
+    },
+    {
+      "Kind": "Source",
+      "Path": "src\\DungeonMarketplace.Persistence\\Marketplace.SyncControl.cs",
+      "ExpectedBytes": 1827,
+      "ActualBytes": 1827,
+      "ExpectedSha256": "D57C3C36A3673BDB2E100F3D7AE0BF198A38FE404FEB63E9177920AD8E64908A",
+      "ActualSha256": "D57C3C36A3673BDB2E100F3D7AE0BF198A38FE404FEB63E9177920AD8E64908A",
+      "Matches": true
+    },
+    {
+      "Kind": "Source",
+      "Path": "src\\DungeonMarketplace.Persistence\\Marketplace.Validation.cs",
+      "ExpectedBytes": 3943,
+      "ActualBytes": 3943,
+      "ExpectedSha256": "59D903D094BC7D297A5F15F029E7730E9821E9894C2D8330698948508E57E614",
+      "ActualSha256": "59D903D094BC7D297A5F15F029E7730E9821E9894C2D8330698948508E57E614",
+      "Matches": true
+    },
+    {
+      "Kind": "Source",
+      "Path": "src\\DungeonMarketplace.Persistence\\Marketplace.Wallet.cs",
+      "ExpectedBytes": 6652,
+      "ActualBytes": 6652,
+      "ExpectedSha256": "8C0835801250AD82A0B3E29FA689112076651A61EC5A7E36090E017900CBE04B",
+      "ActualSha256": "8C0835801250AD82A0B3E29FA689112076651A61EC5A7E36090E017900CBE04B",
+      "Matches": true
+    },
+    {
+      "Kind": "Source",
+      "Path": "src\\DungeonMarketplace.Persistence\\packages.lock.json",
+      "ExpectedBytes": 11847,
+      "ActualBytes": 11847,
+      "ExpectedSha256": "1CB1D087A38C4B18D8CF891E12D632E4195176FDCFC607F70F7FC3D95DE98D35",
+      "ActualSha256": "1CB1D087A38C4B18D8CF891E12D632E4195176FDCFC607F70F7FC3D95DE98D35",
+      "Matches": true
+    },
+    {
+      "Kind": "Source",
+      "Path": "src\\DungeonMarketplace.Persistence\\Schema\\AccessUpgradeV2.sql",
+      "ExpectedBytes": 1236,
+      "ActualBytes": 1236,
+      "ExpectedSha256": "D879B6131198F1C0B32E3B6A7A9EFBCB2963F1C93B6264320D42D1005699EEF8",
+      "ActualSha256": "D879B6131198F1C0B32E3B6A7A9EFBCB2963F1C93B6264320D42D1005699EEF8",
+      "Matches": true
+    },
+    {
+      "Kind": "Source",
+      "Path": "src\\DungeonMarketplace.Persistence\\Schema\\AccessV1.sql",
+      "ExpectedBytes": 8455,
+      "ActualBytes": 8455,
+      "ExpectedSha256": "A04FF049D8899074F019617E251C2AAA7836A616F66262B676F9535F6B87BC5F",
+      "ActualSha256": "A04FF049D8899074F019617E251C2AAA7836A616F66262B676F9535F6B87BC5F",
+      "Matches": true
+    },
+    {
+      "Kind": "Source",
+      "Path": "src\\DungeonMarketplace.Persistence\\Schema\\AccessV2.sql",
+      "ExpectedBytes": 9691,
+      "ActualBytes": 9691,
+      "ExpectedSha256": "ACF8B4F7A36A62E26CB39B4520B13EFFDC2CC87C81EC240740B263E0FB86408C",
+      "ActualSha256": "ACF8B4F7A36A62E26CB39B4520B13EFFDC2CC87C81EC240740B263E0FB86408C",
+      "Matches": true
+    },
+    {
+      "Kind": "Source",
+      "Path": "src\\DungeonMarketplace.Persistence\\Schema\\CatalogSchemaRows.cs",
+      "ExpectedBytes": 1213,
+      "ActualBytes": 1213,
+      "ExpectedSha256": "8FF2DA681AAA98011CEEAB9C6ABBD5BF636ABE7B552854C70094451DFB350C8F",
+      "ActualSha256": "8FF2DA681AAA98011CEEAB9C6ABBD5BF636ABE7B552854C70094451DFB350C8F",
+      "Matches": true
+    },
+    {
+      "Kind": "Source",
+      "Path": "src\\DungeonMarketplace.Persistence\\Schema\\RowModels.cs",
+      "ExpectedBytes": 9817,
+      "ActualBytes": 9817,
+      "ExpectedSha256": "2F33246CC4466C7E369B54CE8B46835DA29245AA79799B81A7598B3C339C3510",
+      "ActualSha256": "2F33246CC4466C7E369B54CE8B46835DA29245AA79799B81A7598B3C339C3510",
+      "Matches": true
+    },
+    {
+      "Kind": "Source",
+      "Path": "src\\DungeonMarketplace.Persistence\\Schema\\SqlUpgradeV2.sql",
+      "ExpectedBytes": 1322,
+      "ActualBytes": 1322,
+      "ExpectedSha256": "DE41380002AEB4F91D449F8BB2DAB3EC8E367951F68C3CDB23C1242FBF074D5A",
+      "ActualSha256": "DE41380002AEB4F91D449F8BB2DAB3EC8E367951F68C3CDB23C1242FBF074D5A",
+      "Matches": true
+    },
+    {
+      "Kind": "Source",
+      "Path": "src\\DungeonMarketplace.Persistence\\Schema\\SqlV1.sql",
+      "ExpectedBytes": 8017,
+      "ActualBytes": 8017,
+      "ExpectedSha256": "BC9F8A6D03F920F282BB7CA625A124F429BD54E695DF444260B1D924C6810100",
+      "ActualSha256": "BC9F8A6D03F920F282BB7CA625A124F429BD54E695DF444260B1D924C6810100",
+      "Matches": true
+    },
+    {
+      "Kind": "Source",
+      "Path": "src\\DungeonMarketplace.Persistence\\Schema\\SqlV2.sql",
+      "ExpectedBytes": 9339,
+      "ActualBytes": 9339,
+      "ExpectedSha256": "03DD8A702A9C564C2A6684A9A0FC2598377C86611755F0B46F7C7B3738554DB8",
+      "ActualSha256": "03DD8A702A9C564C2A6684A9A0FC2598377C86611755F0B46F7C7B3738554DB8",
+      "Matches": true
+    },
+    {
+      "Kind": "Source",
+      "Path": "src\\DungeonMarketplace.Persistence\\SqlCatalogVariants.cs",
+      "ExpectedBytes": 3776,
+      "ActualBytes": 3776,
+      "ExpectedSha256": "3383A38EB38984E9934D0B356CF97A9E66E808313984A14863CEE54BD4F915A9",
+      "ActualSha256": "3383A38EB38984E9934D0B356CF97A9E66E808313984A14863CEE54BD4F915A9",
+      "Matches": true
+    },
+    {
+      "Kind": "Source",
+      "Path": "src\\DungeonMarketplace.Persistence\\SqlEventSink.cs",
+      "ExpectedBytes": 22309,
+      "ActualBytes": 22309,
+      "ExpectedSha256": "D841E032ADBF32A99AD46111F6DE6C1D2A9DCB3EEAAA0DF9435826C9D3AD8F3E",
+      "ActualSha256": "D841E032ADBF32A99AD46111F6DE6C1D2A9DCB3EEAAA0DF9435826C9D3AD8F3E",
+      "Matches": true
+    },
+    {
+      "Kind": "Source",
+      "Path": "src\\DungeonMarketplace.Persistence\\SqlSchemaMaintenance.cs",
+      "ExpectedBytes": 3017,
+      "ActualBytes": 3017,
+      "ExpectedSha256": "0E6A413EF27B1FE7DE2D77A609E695591BB4CE9F010BF9F3B2BC344966A41534",
+      "ActualSha256": "0E6A413EF27B1FE7DE2D77A609E695591BB4CE9F010BF9F3B2BC344966A41534",
+      "Matches": true
+    },
+    {
+      "Kind": "Source",
+      "Path": "src\\DungeonMarketplace.Persistence\\SyncService.cs",
+      "ExpectedBytes": 16484,
+      "ActualBytes": 16484,
+      "ExpectedSha256": "A68BEC508F98CDCF025BE3C80E29F939EC79199CE4DBC1754AE07B33C29974DA",
+      "ActualSha256": "A68BEC508F98CDCF025BE3C80E29F939EC79199CE4DBC1754AE07B33C29974DA",
+      "Matches": true
+    },
+    {
+      "Kind": "Source",
+      "Path": "src\\DungeonMarketplace.Persistence\\TerminalWriterLease.cs",
+      "ExpectedBytes": 2375,
+      "ActualBytes": 2375,
+      "ExpectedSha256": "706E39E20AF8B2929F1C399BE6A57C5809E231C27A53C463B9CD4B6AEF76020E",
+      "ActualSha256": "706E39E20AF8B2929F1C399BE6A57C5809E231C27A53C463B9CD4B6AEF76020E",
+      "Matches": true
+    },
+    {
+      "Kind": "Publication",
+      "Path": "DungeonMarketplace.Core.dll",
+      "ExpectedBytes": 112640,
+      "ActualBytes": 112640,
+      "ExpectedSha256": "B3A4678A12B71B93507E635CBA19932F601CA7B44B123A25AFC96B14336E9589",
+      "ActualSha256": "B3A4678A12B71B93507E635CBA19932F601CA7B44B123A25AFC96B14336E9589",
+      "Matches": true
+    },
+    {
+      "Kind": "Publication",
+      "Path": "DungeonMarketplace.Desktop.deps.json",
+      "ExpectedBytes": 42693,
+      "ActualBytes": 42693,
+      "ExpectedSha256": "4DBF9827E85045ADA5721940984BF4D54A3DF0C583EF0A454D36BA5122AEA0BC",
+      "ActualSha256": "4DBF9827E85045ADA5721940984BF4D54A3DF0C583EF0A454D36BA5122AEA0BC",
+      "Matches": true
+    },
+    {
+      "Kind": "Publication",
+      "Path": "DungeonMarketplace.Desktop.dll",
+      "ExpectedBytes": 332288,
+      "ActualBytes": 332288,
+      "ExpectedSha256": "F5D9328BEFA0F640C7DAD2E7EAB0DDF26EB0D2F49D8EEB9B27C200DF341AB8BD",
+      "ActualSha256": "F5D9328BEFA0F640C7DAD2E7EAB0DDF26EB0D2F49D8EEB9B27C200DF341AB8BD",
+      "Matches": true
+    },
+    {
+      "Kind": "Publication",
+      "Path": "DungeonMarketplace.Desktop.exe",
+      "ExpectedBytes": 156672,
+      "ActualBytes": 156672,
+      "ExpectedSha256": "05D0ED9FC26EDE382F502D49C0268AB1056FD920916C8241E5F14F882189D322",
+      "ActualSha256": "05D0ED9FC26EDE382F502D49C0268AB1056FD920916C8241E5F14F882189D322",
+      "Matches": true
+    },
+    {
+      "Kind": "Publication",
+      "Path": "DungeonMarketplace.Desktop.runtimeconfig.json",
+      "ExpectedBytes": 516,
+      "ActualBytes": 516,
+      "ExpectedSha256": "05917B409D59AF31BC8D3021BC06302A0C21C7D05B449603D6CC9F0301A2B66C",
+      "ActualSha256": "05917B409D59AF31BC8D3021BC06302A0C21C7D05B449603D6CC9F0301A2B66C",
+      "Matches": true
+    },
+    {
+      "Kind": "Publication",
+      "Path": "DungeonMarketplace.Integrations.dll",
+      "ExpectedBytes": 85504,
+      "ActualBytes": 85504,
+      "ExpectedSha256": "AB0225D05B59F3EF6B8F53392A0707031CAB42C7B0698EBF8CE839BF948E1556",
+      "ActualSha256": "AB0225D05B59F3EF6B8F53392A0707031CAB42C7B0698EBF8CE839BF948E1556",
+      "Matches": true
+    },
+    {
+      "Kind": "Publication",
+      "Path": "DungeonMarketplace.Persistence.dll",
+      "ExpectedBytes": 384000,
+      "ActualBytes": 384000,
+      "ExpectedSha256": "CC97A7B07D29DB0C6DE26E5E27F67576B9429D1A28970EA7F9BD2C8638AC6CFD",
+      "ActualSha256": "CC97A7B07D29DB0C6DE26E5E27F67576B9429D1A28970EA7F9BD2C8638AC6CFD",
+      "Matches": true
+    },
+    {
+      "Kind": "Publication",
+      "Path": "Microsoft.Bcl.Cryptography.dll",
+      "ExpectedBytes": 16168,
+      "ActualBytes": 16168,
+      "ExpectedSha256": "E7C1072A8E23A72529CB98B6918F8CA849338FF6A956B04DF5C2720F5F58189B",
+      "ActualSha256": "E7C1072A8E23A72529CB98B6918F8CA849338FF6A956B04DF5C2720F5F58189B",
+      "Matches": true
+    },
+    {
+      "Kind": "Publication",
+      "Path": "Microsoft.Data.SqlClient.dll",
+      "ExpectedBytes": 1676184,
+      "ActualBytes": 1676184,
+      "ExpectedSha256": "8DC77DB19AE7F65EFC609E8989D4F4B720638529E1AF089B15469A52F019322D",
+      "ActualSha256": "8DC77DB19AE7F65EFC609E8989D4F4B720638529E1AF089B15469A52F019322D",
+      "Matches": true
+    },
+    {
+      "Kind": "Publication",
+      "Path": "Microsoft.Data.SqlClient.Extensions.Abstractions.dll",
+      "ExpectedBytes": 23488,
+      "ActualBytes": 23488,
+      "ExpectedSha256": "335BDF70C3C90EEEAC9A34F703F1F5318FEB53C8BD33E22551E3B12A2AD7DF3E",
+      "ActualSha256": "335BDF70C3C90EEEAC9A34F703F1F5318FEB53C8BD33E22551E3B12A2AD7DF3E",
+      "Matches": true
+    },
+    {
+      "Kind": "Publication",
+      "Path": "Microsoft.Data.SqlClient.Internal.Logging.dll",
+      "ExpectedBytes": 53696,
+      "ActualBytes": 53696,
+      "ExpectedSha256": "C3B9046D0C2481A4A35DCB9FC93669A0AF9D70586BDD0A00F04249680351C134",
+      "ActualSha256": "C3B9046D0C2481A4A35DCB9FC93669A0AF9D70586BDD0A00F04249680351C134",
+      "Matches": true
+    },
+    {
+      "Kind": "Publication",
+      "Path": "Microsoft.Data.SqlClient.SNI.dll",
+      "ExpectedBytes": 555416,
+      "ActualBytes": 555416,
+      "ExpectedSha256": "148451836C0D3D5B2076C095140FC770062B93E0969C840C33446FFF6E528DE1",
+      "ActualSha256": "148451836C0D3D5B2076C095140FC770062B93E0969C840C33446FFF6E528DE1",
+      "Matches": true
+    },
+    {
+      "Kind": "Publication",
+      "Path": "Microsoft.Extensions.Caching.Abstractions.dll",
+      "ExpectedBytes": 36136,
+      "ActualBytes": 36136,
+      "ExpectedSha256": "63466921440BDBBFD72807373C83775A7A8C4CB74EA46EB12B7C333F40E9B56C",
+      "ActualSha256": "63466921440BDBBFD72807373C83775A7A8C4CB74EA46EB12B7C333F40E9B56C",
+      "Matches": true
+    },
+    {
+      "Kind": "Publication",
+      "Path": "Microsoft.Extensions.Caching.Memory.dll",
+      "ExpectedBytes": 48464,
+      "ActualBytes": 48464,
+      "ExpectedSha256": "2E7315065FD68E8FD5EDB160357C33691958B5CEBCD7D6E0DA53E28934C530F2",
+      "ActualSha256": "2E7315065FD68E8FD5EDB160357C33691958B5CEBCD7D6E0DA53E28934C530F2",
+      "Matches": true
+    },
+    {
+      "Kind": "Publication",
+      "Path": "Microsoft.Extensions.DependencyInjection.Abstractions.dll",
+      "ExpectedBytes": 65872,
+      "ActualBytes": 65872,
+      "ExpectedSha256": "89D5C3E6921ADD4190C1560953050DBD0D319AD928C2B2B7B057B81D7BBD2782",
+      "ActualSha256": "89D5C3E6921ADD4190C1560953050DBD0D319AD928C2B2B7B057B81D7BBD2782",
+      "Matches": true
+    },
+    {
+      "Kind": "Publication",
+      "Path": "Microsoft.Extensions.Logging.Abstractions.dll",
+      "ExpectedBytes": 66896,
+      "ActualBytes": 66896,
+      "ExpectedSha256": "D16C3D50A73A157A224AC6765C485E71A37CA08B0674C831BF78A17699D3E7D7",
+      "ActualSha256": "D16C3D50A73A157A224AC6765C485E71A37CA08B0674C831BF78A17699D3E7D7",
+      "Matches": true
+    },
+    {
+      "Kind": "Publication",
+      "Path": "Microsoft.Extensions.Options.dll",
+      "ExpectedBytes": 65832,
+      "ActualBytes": 65832,
+      "ExpectedSha256": "BFA1C470A5326ABD4F51DAC1A3634ADD6D7A084752005B37BB5F4E24EA9FC5DB",
+      "ActualSha256": "BFA1C470A5326ABD4F51DAC1A3634ADD6D7A084752005B37BB5F4E24EA9FC5DB",
+      "Matches": true
+    },
+    {
+      "Kind": "Publication",
+      "Path": "Microsoft.Extensions.Primitives.dll",
+      "ExpectedBytes": 44880,
+      "ActualBytes": 44880,
+      "ExpectedSha256": "FD3AF3078083BB227526B8F91FC980DCB497002C9927DEE9FDC97034CD6FE782",
+      "ActualSha256": "FD3AF3078083BB227526B8F91FC980DCB497002C9927DEE9FDC97034CD6FE782",
+      "Matches": true
+    },
+    {
+      "Kind": "Publication",
+      "Path": "Microsoft.IdentityModel.Abstractions.dll",
+      "ExpectedBytes": 19488,
+      "ActualBytes": 19488,
+      "ExpectedSha256": "621B689A3F3567A7020B0D7EA34E40D5353B0F219831A4F374F397630B867EE0",
+      "ActualSha256": "621B689A3F3567A7020B0D7EA34E40D5353B0F219831A4F374F397630B867EE0",
+      "Matches": true
+    },
+    {
+      "Kind": "Publication",
+      "Path": "Microsoft.IdentityModel.JsonWebTokens.dll",
+      "ExpectedBytes": 173088,
+      "ActualBytes": 173088,
+      "ExpectedSha256": "3F4DE251B07B2AFB0E96DE356C4AD7030D9F7F73BDF1D13408C9DEC428175F29",
+      "ActualSha256": "3F4DE251B07B2AFB0E96DE356C4AD7030D9F7F73BDF1D13408C9DEC428175F29",
+      "Matches": true
+    },
+    {
+      "Kind": "Publication",
+      "Path": "Microsoft.IdentityModel.Logging.dll",
+      "ExpectedBytes": 38432,
+      "ActualBytes": 38432,
+      "ExpectedSha256": "477EC89CC9F88C5558BC3EEB6CEF854374B5BF6B258B2732EA19DED4BCC98EA2",
+      "ActualSha256": "477EC89CC9F88C5558BC3EEB6CEF854374B5BF6B258B2732EA19DED4BCC98EA2",
+      "Matches": true
+    },
+    {
+      "Kind": "Publication",
+      "Path": "Microsoft.IdentityModel.Protocols.dll",
+      "ExpectedBytes": 53320,
+      "ActualBytes": 53320,
+      "ExpectedSha256": "6A4CA6CCDD4D47150111D651A9EB46963C77D9366F8723C4F903C54885C31DF3",
+      "ActualSha256": "6A4CA6CCDD4D47150111D651A9EB46963C77D9366F8723C4F903C54885C31DF3",
+      "Matches": true
+    },
+    {
+      "Kind": "Publication",
+      "Path": "Microsoft.IdentityModel.Protocols.OpenIdConnect.dll",
+      "ExpectedBytes": 137240,
+      "ActualBytes": 137240,
+      "ExpectedSha256": "FFBA379B3DA6061D8C8ABFB3F9853D327472FE902F0B8FC81182C65ADD126F5E",
+      "ActualSha256": "FFBA379B3DA6061D8C8ABFB3F9853D327472FE902F0B8FC81182C65ADD126F5E",
+      "Matches": true
+    },
+    {
+      "Kind": "Publication",
+      "Path": "Microsoft.IdentityModel.Tokens.dll",
+      "ExpectedBytes": 391240,
+      "ActualBytes": 391240,
+      "ExpectedSha256": "9B11ED6D0A0600ACE15F0BD34E830F2EE9326615B8F6592DFB0735B1C1318538",
+      "ActualSha256": "9B11ED6D0A0600ACE15F0BD34E830F2EE9326615B8F6592DFB0735B1C1318538",
+      "Matches": true
+    },
+    {
+      "Kind": "Publication",
+      "Path": "Microsoft.SqlServer.Server.dll",
+      "ExpectedBytes": 23976,
+      "ActualBytes": 23976,
+      "ExpectedSha256": "A9DCA1B42BC875F966B78B2C0880E62B838F0ED6567166D7F1F07AE4B76EC4BF",
+      "ActualSha256": "A9DCA1B42BC875F966B78B2C0880E62B838F0ED6567166D7F1F07AE4B76EC4BF",
+      "Matches": true
+    },
+    {
+      "Kind": "Publication",
+      "Path": "NekoLib.Core.dll",
+      "ExpectedBytes": 17408,
+      "ActualBytes": 17408,
+      "ExpectedSha256": "821489A17B226AEEBB36F68F1CCC0EC70D5086066C1DB820BBD19DAE4F61F36F",
+      "ActualSha256": "821489A17B226AEEBB36F68F1CCC0EC70D5086066C1DB820BBD19DAE4F61F36F",
+      "Matches": true
+    },
+    {
+      "Kind": "Publication",
+      "Path": "NekoLib.Data.dll",
+      "ExpectedBytes": 171520,
+      "ActualBytes": 171520,
+      "ExpectedSha256": "5869E5EA235DE11B2C2BDEAACBFCF3E91BE9B71CC466EDAE993AB83B30BBF027",
+      "ActualSha256": "5869E5EA235DE11B2C2BDEAACBFCF3E91BE9B71CC466EDAE993AB83B30BBF027",
+      "Matches": true
+    },
+    {
+      "Kind": "Publication",
+      "Path": "NekoLib.Devices.dll",
+      "ExpectedBytes": 61952,
+      "ActualBytes": 61952,
+      "ExpectedSha256": "755CC05E0A71F84C7333AF3FFB957CF09642C53504FE0BA60F37D9F08C391426",
+      "ActualSha256": "755CC05E0A71F84C7333AF3FFB957CF09642C53504FE0BA60F37D9F08C391426",
+      "Matches": true
+    },
+    {
+      "Kind": "Publication",
+      "Path": "NekoLib.Diagnostics.dll",
+      "ExpectedBytes": 36352,
+      "ActualBytes": 36352,
+      "ExpectedSha256": "B77C22187AAB358BA5BA6CD96C1ABDDA83F9F38E75CDBB3DDB9C92175FDE1BB5",
+      "ActualSha256": "B77C22187AAB358BA5BA6CD96C1ABDDA83F9F38E75CDBB3DDB9C92175FDE1BB5",
+      "Matches": true
+    },
+    {
+      "Kind": "Publication",
+      "Path": "NekoLib.Diagnostics.Windows.dll",
+      "ExpectedBytes": 10752,
+      "ActualBytes": 10752,
+      "ExpectedSha256": "0A30FAFA6E547CAAA928E41B0E6B7598E2D009ED12D769DA326DA094E8E24C71",
+      "ActualSha256": "0A30FAFA6E547CAAA928E41B0E6B7598E2D009ED12D769DA326DA094E8E24C71",
+      "Matches": true
+    },
+    {
+      "Kind": "Publication",
+      "Path": "NekoLib.Http.dll",
+      "ExpectedBytes": 26112,
+      "ActualBytes": 26112,
+      "ExpectedSha256": "2C543B3703A95CC9C5D853FDF24985F8789BBAC1A1A6EA4FF20604CC904D6343",
+      "ActualSha256": "2C543B3703A95CC9C5D853FDF24985F8789BBAC1A1A6EA4FF20604CC904D6343",
+      "Matches": true
+    },
+    {
+      "Kind": "Publication",
+      "Path": "NekoLib.Inspection.dll",
+      "ExpectedBytes": 17920,
+      "ActualBytes": 17920,
+      "ExpectedSha256": "26D52291C54C54089FFB330C9A818EAD7A3B00B413CF714CA690B960B5FDEE5B",
+      "ActualSha256": "26D52291C54C54089FFB330C9A818EAD7A3B00B413CF714CA690B960B5FDEE5B",
+      "Matches": true
+    },
+    {
+      "Kind": "Publication",
+      "Path": "NekoLib.Logging.dll",
+      "ExpectedBytes": 12288,
+      "ActualBytes": 12288,
+      "ExpectedSha256": "F830CB3AED8594FCFE0F118DEAE8B04A6CE23DA32D6FE0916D24A7E8BE494799",
+      "ActualSha256": "F830CB3AED8594FCFE0F118DEAE8B04A6CE23DA32D6FE0916D24A7E8BE494799",
+      "Matches": true
+    },
+    {
+      "Kind": "Publication",
+      "Path": "NekoLib.Mvvm.dll",
+      "ExpectedBytes": 8704,
+      "ActualBytes": 8704,
+      "ExpectedSha256": "AF453EF1544FCC31F26D5C11E83E13C5578E67AC335ACE13FD8461FCE250ACDE",
+      "ActualSha256": "AF453EF1544FCC31F26D5C11E83E13C5578E67AC335ACE13FD8461FCE250ACDE",
+      "Matches": true
+    },
+    {
+      "Kind": "Publication",
+      "Path": "NekoLib.Navigation.dll",
+      "ExpectedBytes": 278016,
+      "ActualBytes": 278016,
+      "ExpectedSha256": "7D267D57B7E3F81B4A6CDC9F3270E1936612A37549A4D26356974C1E4202B35F",
+      "ActualSha256": "7D267D57B7E3F81B4A6CDC9F3270E1936612A37549A4D26356974C1E4202B35F",
+      "Matches": true
+    },
+    {
+      "Kind": "Publication",
+      "Path": "NekoLib.Navigation.Wpf.dll",
+      "ExpectedBytes": 28160,
+      "ActualBytes": 28160,
+      "ExpectedSha256": "80784A640ACF5A47C666C63740DBBF34491DECA6C373D88CF4E331D10D8350E3",
+      "ActualSha256": "80784A640ACF5A47C666C63740DBBF34491DECA6C373D88CF4E331D10D8350E3",
+      "Matches": true
+    },
+    {
+      "Kind": "Publication",
+      "Path": "NekoLib.Pipes.dll",
+      "ExpectedBytes": 69632,
+      "ActualBytes": 69632,
+      "ExpectedSha256": "78B0CF2754352F6EFAAA8E8B433A0C348B9D69B5C5FF8820D1039D3943E51AFD",
+      "ActualSha256": "78B0CF2754352F6EFAAA8E8B433A0C348B9D69B5C5FF8820D1039D3943E51AFD",
+      "Matches": true
+    },
+    {
+      "Kind": "Publication",
+      "Path": "NekoLib.Telemetry.dll",
+      "ExpectedBytes": 9728,
+      "ActualBytes": 9728,
+      "ExpectedSha256": "EB51629FCCF91B88B0E5B4003048A1C0C8FF928E21D57966E84741033BBDDF62",
+      "ActualSha256": "EB51629FCCF91B88B0E5B4003048A1C0C8FF928E21D57966E84741033BBDDF62",
+      "Matches": true
+    },
+    {
+      "Kind": "Publication",
+      "Path": "NekoLib.Watchdog.dll",
+      "ExpectedBytes": 106496,
+      "ActualBytes": 106496,
+      "ExpectedSha256": "D2154167CAF0D4E00807E3B06048199DD99BF6FB7A3EBDA8AE12DAE31971CCFB",
+      "ActualSha256": "D2154167CAF0D4E00807E3B06048199DD99BF6FB7A3EBDA8AE12DAE31971CCFB",
+      "Matches": true
+    },
+    {
+      "Kind": "Publication",
+      "Path": "Newtonsoft.Json.dll",
+      "ExpectedBytes": 712464,
+      "ActualBytes": 712464,
+      "ExpectedSha256": "22C649F75FCE5BE7C7CCDA8880473B634EF69ECF33F5D1AB8AD892CAF47D5A07",
+      "ActualSha256": "22C649F75FCE5BE7C7CCDA8880473B634EF69ECF33F5D1AB8AD892CAF47D5A07",
+      "Matches": true
+    },
+    {
+      "Kind": "Publication",
+      "Path": "System.Configuration.ConfigurationManager.dll",
+      "ExpectedBytes": 442664,
+      "ActualBytes": 442664,
+      "ExpectedSha256": "0EA7759736CCFEAC8732DBBAAEDA4D67A18C459B99CA3985E88FBB15FF0DE2A8",
+      "ActualSha256": "0EA7759736CCFEAC8732DBBAAEDA4D67A18C459B99CA3985E88FBB15FF0DE2A8",
+      "Matches": true
+    },
+    {
+      "Kind": "Publication",
+      "Path": "System.Data.OleDb.dll",
+      "ExpectedBytes": 388904,
+      "ActualBytes": 388904,
+      "ExpectedSha256": "2A7E12AC713CC673EBA7D5DCB55D383BC0E096595BE81AB4B7641C39E6C255BB",
+      "ActualSha256": "2A7E12AC713CC673EBA7D5DCB55D383BC0E096595BE81AB4B7641C39E6C255BB",
+      "Matches": true
+    },
+    {
+      "Kind": "Publication",
+      "Path": "System.Diagnostics.EventLog.dll",
+      "ExpectedBytes": 174416,
+      "ActualBytes": 174416,
+      "ExpectedSha256": "5562F4DF71A63620A0528ABDA8E245FC0D6391C52941CF87A9379474C38DC7FF",
+      "ActualSha256": "5562F4DF71A63620A0528ABDA8E245FC0D6391C52941CF87A9379474C38DC7FF",
+      "Matches": true
+    },
+    {
+      "Kind": "Publication",
+      "Path": "System.Diagnostics.PerformanceCounter.dll",
+      "ExpectedBytes": 138536,
+      "ActualBytes": 138536,
+      "ExpectedSha256": "3716AF853E734FC893C8C850A189AD569603E4AACB0B8D729FB64BCE25C3BEFC",
+      "ActualSha256": "3716AF853E734FC893C8C850A189AD569603E4AACB0B8D729FB64BCE25C3BEFC",
+      "Matches": true
+    },
+    {
+      "Kind": "Publication",
+      "Path": "System.IdentityModel.Tokens.Jwt.dll",
+      "ExpectedBytes": 92192,
+      "ActualBytes": 92192,
+      "ExpectedSha256": "64FD86C2F3A7762B124CE02215E5D00EE106A943E58BA3C01CC591747028283C",
+      "ActualSha256": "64FD86C2F3A7762B124CE02215E5D00EE106A943E58BA3C01CC591747028283C",
+      "Matches": true
+    },
+    {
+      "Kind": "Publication",
+      "Path": "System.IO.Ports.dll",
+      "ExpectedBytes": 89392,
+      "ActualBytes": 89392,
+      "ExpectedSha256": "A487D82F7293CE45A17DA8D770A65EFF62BA94332B0EFF7D65F53C344DAB01CB",
+      "ActualSha256": "A487D82F7293CE45A17DA8D770A65EFF62BA94332B0EFF7D65F53C344DAB01CB",
+      "Matches": true
+    },
+    {
+      "Kind": "Publication",
+      "Path": "System.Security.Cryptography.ProtectedData.dll",
+      "ExpectedBytes": 38224,
+      "ActualBytes": 38224,
+      "ExpectedSha256": "8D96FE5C89305BD9361A84381E74C89C3396C9E0F1D93C24CBA90D0D327EAE40",
+      "ActualSha256": "8D96FE5C89305BD9361A84381E74C89C3396C9E0F1D93C24CBA90D0D327EAE40",
+      "Matches": true
+    },
+    {
+      "Kind": "Publication",
+      "Path": "System.Threading.RateLimiting.dll",
+      "ExpectedBytes": 69408,
+      "ActualBytes": 69408,
+      "ExpectedSha256": "E818CF973F40EF47C86BF750BCDFE51EBDCAE5180236B3411540A5E8612810B9",
+      "ActualSha256": "E818CF973F40EF47C86BF750BCDFE51EBDCAE5180236B3411540A5E8612810B9",
+      "Matches": true
+    },
+    {
+      "Kind": "Publication",
+      "Path": "Assets\\Media\\neko-idle-amber-4k60.mp4",
+      "ExpectedBytes": 155966270,
+      "ActualBytes": 155966270,
+      "ExpectedSha256": "6BD37F24391D953C8703F47A7EDA693CD2DA81C0F327BC39F0FEE1C136EFD9CC",
+      "ActualSha256": "6BD37F24391D953C8703F47A7EDA693CD2DA81C0F327BC39F0FEE1C136EFD9CC",
+      "Matches": true
+    },
+    {
+      "Kind": "Publication",
+      "Path": "cs\\Microsoft.Data.SqlClient.resources.dll",
+      "ExpectedBytes": 139672,
+      "ActualBytes": 139672,
+      "ExpectedSha256": "B6DD6D3FAB53D5DEEA43D73A82CD06B95BAE3CFBE8723CDF4F347578B7EA0A56",
+      "ActualSha256": "B6DD6D3FAB53D5DEEA43D73A82CD06B95BAE3CFBE8723CDF4F347578B7EA0A56",
+      "Matches": true
+    },
+    {
+      "Kind": "Publication",
+      "Path": "de\\Microsoft.Data.SqlClient.resources.dll",
+      "ExpectedBytes": 144792,
+      "ActualBytes": 144792,
+      "ExpectedSha256": "BC6B39F38C1B9826C03C4B8442D2375C37D80735717BFEFB295A38EB2C7146B3",
+      "ActualSha256": "BC6B39F38C1B9826C03C4B8442D2375C37D80735717BFEFB295A38EB2C7146B3",
+      "Matches": true
+    },
+    {
+      "Kind": "Publication",
+      "Path": "es\\Microsoft.Data.SqlClient.resources.dll",
+      "ExpectedBytes": 141720,
+      "ActualBytes": 141720,
+      "ExpectedSha256": "39334A280C50D93ADD362D72BF5918FEE95A96DBCCBBD8050E9CB118E084C9C9",
+      "ActualSha256": "39334A280C50D93ADD362D72BF5918FEE95A96DBCCBBD8050E9CB118E084C9C9",
+      "Matches": true
+    },
+    {
+      "Kind": "Publication",
+      "Path": "fr\\Microsoft.Data.SqlClient.resources.dll",
+      "ExpectedBytes": 147392,
+      "ActualBytes": 147392,
+      "ExpectedSha256": "03DF8C51B3C0183B3E4D85001D821384B3FF5022E14C348645A5F55BD16614DC",
+      "ActualSha256": "03DF8C51B3C0183B3E4D85001D821384B3FF5022E14C348645A5F55BD16614DC",
+      "Matches": true
+    },
+    {
+      "Kind": "Publication",
+      "Path": "it\\Microsoft.Data.SqlClient.resources.dll",
+      "ExpectedBytes": 142232,
+      "ActualBytes": 142232,
+      "ExpectedSha256": "3349BD32DDD9BE9236C8463D39EEB71B706DECF4E996C9B4E938E3B2DD82812C",
+      "ActualSha256": "3349BD32DDD9BE9236C8463D39EEB71B706DECF4E996C9B4E938E3B2DD82812C",
+      "Matches": true
+    },
+    {
+      "Kind": "Publication",
+      "Path": "ja\\Microsoft.Data.SqlClient.resources.dll",
+      "ExpectedBytes": 156568,
+      "ActualBytes": 156568,
+      "ExpectedSha256": "70C057A982DB701369D0F7DB6A21C2AE252F0606866B0B859861256F8A684320",
+      "ActualSha256": "70C057A982DB701369D0F7DB6A21C2AE252F0606866B0B859861256F8A684320",
+      "Matches": true
+    },
+    {
+      "Kind": "Publication",
+      "Path": "ko\\Microsoft.Data.SqlClient.resources.dll",
+      "ExpectedBytes": 144272,
+      "ActualBytes": 144272,
+      "ExpectedSha256": "042B66940A42784EBD1F670638C9211954731FD02C3B89960D7EDC17E7738487",
+      "ActualSha256": "042B66940A42784EBD1F670638C9211954731FD02C3B89960D7EDC17E7738487",
+      "Matches": true
+    },
+    {
+      "Kind": "Publication",
+      "Path": "NekoLib.Watchdog.Host\\NekoLib.Core.dll",
+      "ExpectedBytes": 17408,
+      "ActualBytes": 17408,
+      "ExpectedSha256": "821489A17B226AEEBB36F68F1CCC0EC70D5086066C1DB820BBD19DAE4F61F36F",
+      "ActualSha256": "821489A17B226AEEBB36F68F1CCC0EC70D5086066C1DB820BBD19DAE4F61F36F",
+      "Matches": true
+    },
+    {
+      "Kind": "Publication",
+      "Path": "NekoLib.Watchdog.Host\\NekoLib.Core.pdb",
+      "ExpectedBytes": 16256,
+      "ActualBytes": 16256,
+      "ExpectedSha256": "9C7207BB71E52E2FE34682810D4CD7AEA78B754F1EA3B7FDCB6BF42B17AB9A81",
+      "ActualSha256": "9C7207BB71E52E2FE34682810D4CD7AEA78B754F1EA3B7FDCB6BF42B17AB9A81",
+      "Matches": true
+    },
+    {
+      "Kind": "Publication",
+      "Path": "NekoLib.Watchdog.Host\\NekoLib.Core.xml",
+      "ExpectedBytes": 44182,
+      "ActualBytes": 44182,
+      "ExpectedSha256": "1064C7DDA0CA72D163BEA951B43EE1AB3CF76A640C90DD5F6972BEF5166E0528",
+      "ActualSha256": "1064C7DDA0CA72D163BEA951B43EE1AB3CF76A640C90DD5F6972BEF5166E0528",
+      "Matches": true
+    },
+    {
+      "Kind": "Publication",
+      "Path": "NekoLib.Watchdog.Host\\NekoLib.Pipes.dll",
+      "ExpectedBytes": 69632,
+      "ActualBytes": 69632,
+      "ExpectedSha256": "78B0CF2754352F6EFAAA8E8B433A0C348B9D69B5C5FF8820D1039D3943E51AFD",
+      "ActualSha256": "78B0CF2754352F6EFAAA8E8B433A0C348B9D69B5C5FF8820D1039D3943E51AFD",
+      "Matches": true
+    },
+    {
+      "Kind": "Publication",
+      "Path": "NekoLib.Watchdog.Host\\NekoLib.Pipes.pdb",
+      "ExpectedBytes": 29564,
+      "ActualBytes": 29564,
+      "ExpectedSha256": "B99C2D18B43EC63CB3DA8B7CE3B59EEC88297946A3CB82A4F57F13F40C72EE23",
+      "ActualSha256": "B99C2D18B43EC63CB3DA8B7CE3B59EEC88297946A3CB82A4F57F13F40C72EE23",
+      "Matches": true
+    },
+    {
+      "Kind": "Publication",
+      "Path": "NekoLib.Watchdog.Host\\NekoLib.Pipes.xml",
+      "ExpectedBytes": 52170,
+      "ActualBytes": 52170,
+      "ExpectedSha256": "52D76EA4CE9F3A97BB42F12DD556A4A7B9E5412868555C292BE7DA58D8D8EFDB",
+      "ActualSha256": "52D76EA4CE9F3A97BB42F12DD556A4A7B9E5412868555C292BE7DA58D8D8EFDB",
+      "Matches": true
+    },
+    {
+      "Kind": "Publication",
+      "Path": "NekoLib.Watchdog.Host\\NekoLib.Watchdog.dll",
+      "ExpectedBytes": 106496,
+      "ActualBytes": 106496,
+      "ExpectedSha256": "D2154167CAF0D4E00807E3B06048199DD99BF6FB7A3EBDA8AE12DAE31971CCFB",
+      "ActualSha256": "D2154167CAF0D4E00807E3B06048199DD99BF6FB7A3EBDA8AE12DAE31971CCFB",
+      "Matches": true
+    },
+    {
+      "Kind": "Publication",
+      "Path": "NekoLib.Watchdog.Host\\NekoLib.Watchdog.Host.deps.json",
+      "ExpectedBytes": 1651,
+      "ActualBytes": 1651,
+      "ExpectedSha256": "D27A382B2E872755D16A8468F0848F56AB6E3FBC3EFD95CBA05ED957892EC9D0",
+      "ActualSha256": "D27A382B2E872755D16A8468F0848F56AB6E3FBC3EFD95CBA05ED957892EC9D0",
+      "Matches": true
+    },
+    {
+      "Kind": "Publication",
+      "Path": "NekoLib.Watchdog.Host\\NekoLib.Watchdog.Host.dll",
+      "ExpectedBytes": 10240,
+      "ActualBytes": 10240,
+      "ExpectedSha256": "03251383DB827E9A32D751CEE3E153CA6D938882C7DDF9476879955DFAF10817",
+      "ActualSha256": "03251383DB827E9A32D751CEE3E153CA6D938882C7DDF9476879955DFAF10817",
+      "Matches": true
+    },
+    {
+      "Kind": "Publication",
+      "Path": "NekoLib.Watchdog.Host\\NekoLib.Watchdog.Host.exe",
+      "ExpectedBytes": 156672,
+      "ActualBytes": 156672,
+      "ExpectedSha256": "AC57EC26AF7B3D7EDA928952792C53C526C9A3BA6EF474B3DEC0376DF2E934BB",
+      "ActualSha256": "AC57EC26AF7B3D7EDA928952792C53C526C9A3BA6EF474B3DEC0376DF2E934BB",
+      "Matches": true
+    },
+    {
+      "Kind": "Publication",
+      "Path": "NekoLib.Watchdog.Host\\NekoLib.Watchdog.Host.pdb",
+      "ExpectedBytes": 13300,
+      "ActualBytes": 13300,
+      "ExpectedSha256": "E3AD6287919EB7ECF04228B0E92BC19BF37604CC79BCD84147B21800CB5A1705",
+      "ActualSha256": "E3AD6287919EB7ECF04228B0E92BC19BF37604CC79BCD84147B21800CB5A1705",
+      "Matches": true
+    },
+    {
+      "Kind": "Publication",
+      "Path": "NekoLib.Watchdog.Host\\NekoLib.Watchdog.Host.runtimeconfig.json",
+      "ExpectedBytes": 397,
+      "ActualBytes": 397,
+      "ExpectedSha256": "E3A9D5D0A25CA066E8B70401B5869B5CFC92D16F5FE89B83077CDFD4B7427711",
+      "ActualSha256": "E3A9D5D0A25CA066E8B70401B5869B5CFC92D16F5FE89B83077CDFD4B7427711",
+      "Matches": true
+    },
+    {
+      "Kind": "Publication",
+      "Path": "NekoLib.Watchdog.Host\\NekoLib.Watchdog.pdb",
+      "ExpectedBytes": 37392,
+      "ActualBytes": 37392,
+      "ExpectedSha256": "5B9E57A1F572EDA243B3F9EB5C40E2F34789BDD72502F41134F6E32FE0E580D2",
+      "ActualSha256": "5B9E57A1F572EDA243B3F9EB5C40E2F34789BDD72502F41134F6E32FE0E580D2",
+      "Matches": true
+    },
+    {
+      "Kind": "Publication",
+      "Path": "NekoLib.Watchdog.Host\\NekoLib.Watchdog.xml",
+      "ExpectedBytes": 35764,
+      "ActualBytes": 35764,
+      "ExpectedSha256": "DDDD754FAC5DA3ACE1A9E6D8D778674F9803F534C3D6337E056B65D336BB7CA4",
+      "ActualSha256": "DDDD754FAC5DA3ACE1A9E6D8D778674F9803F534C3D6337E056B65D336BB7CA4",
+      "Matches": true
+    },
+    {
+      "Kind": "Publication",
+      "Path": "pl\\Microsoft.Data.SqlClient.resources.dll",
+      "ExpectedBytes": 144792,
+      "ActualBytes": 144792,
+      "ExpectedSha256": "88FD0A578F7D574832887A669753A7674965F99D3D9133C40D33390256C3DDE5",
+      "ActualSha256": "88FD0A578F7D574832887A669753A7674965F99D3D9133C40D33390256C3DDE5",
+      "Matches": true
+    },
+    {
+      "Kind": "Publication",
+      "Path": "pt-BR\\Microsoft.Data.SqlClient.resources.dll",
+      "ExpectedBytes": 138648,
+      "ActualBytes": 138648,
+      "ExpectedSha256": "1E20C81756EDF95C2B491CA2C5197A6284542A9F099FEC794080438A005E0BD6",
+      "ActualSha256": "1E20C81756EDF95C2B491CA2C5197A6284542A9F099FEC794080438A005E0BD6",
+      "Matches": true
+    },
+    {
+      "Kind": "Publication",
+      "Path": "ru\\Microsoft.Data.SqlClient.resources.dll",
+      "ExpectedBytes": 186776,
+      "ActualBytes": 186776,
+      "ExpectedSha256": "CE676C909F1A2579406F7B8E3FA4C8EC1A2666D51522618F81B13CC3AF0388EB",
+      "ActualSha256": "CE676C909F1A2579406F7B8E3FA4C8EC1A2666D51522618F81B13CC3AF0388EB",
+      "Matches": true
+    },
+    {
+      "Kind": "Publication",
+      "Path": "tr\\Microsoft.Data.SqlClient.resources.dll",
+      "ExpectedBytes": 135616,
+      "ActualBytes": 135616,
+      "ExpectedSha256": "38B87E81E8EEF3E59F388B0F139D499387BB9395F0F1CE0AB55E848A774EC526",
+      "ActualSha256": "38B87E81E8EEF3E59F388B0F139D499387BB9395F0F1CE0AB55E848A774EC526",
+      "Matches": true
+    },
+    {
+      "Kind": "Publication",
+      "Path": "zh-Hans\\Microsoft.Data.SqlClient.resources.dll",
+      "ExpectedBytes": 122304,
+      "ActualBytes": 122304,
+      "ExpectedSha256": "FFE3693804A1F41D7EA47AC05A5E0203A72B7280B94FD880DB369802F696AA30",
+      "ActualSha256": "FFE3693804A1F41D7EA47AC05A5E0203A72B7280B94FD880DB369802F696AA30",
+      "Matches": true
+    },
+    {
+      "Kind": "Publication",
+      "Path": "zh-Hant\\Microsoft.Data.SqlClient.resources.dll",
+      "ExpectedBytes": 123800,
+      "ActualBytes": 123800,
+      "ExpectedSha256": "01971B0AE675748076095F0210F7828E00C04AC9F48DD4A68D7A21C2EFF1F8FC",
+      "ActualSha256": "01971B0AE675748076095F0210F7828E00C04AC9F48DD4A68D7A21C2EFF1F8FC",
+      "Matches": true
+    }
+  ],
+  "Scope": "Independent read-only source/output hash and complete publication inventory check; no build/runtime/provider activity"
+}

@@ -1,0 +1,5 @@
+# Keep the idle video available to builds without storing it as a regular Git blob.
+src/DungeonMarketplace.Desktop/Assets/Media/neko-idle-amber-4k60.mp4 filter=lfs diff=lfs merge=lfs -text
+
+# Preserve the byte identities recorded in the walkthrough inventory.
+docs/nekolib-v1.4-walkthrough/** -text

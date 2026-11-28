@@ -1,0 +1,66 @@
+{
+  "Passed": true,
+  "Answers": [
+    {
+      "Id": "E01",
+      "Passed": true,
+      "GoldAnswer": "800 posted; 0 held",
+      "ActualSdkCall": "persisted-all-account-roles"
+    },
+    {
+      "Id": "E02",
+      "Passed": true,
+      "GoldAnswer": "4 rows; 200 credits",
+      "ActualSdkCall": "persisted-history-for-evaluation"
+    },
+    {
+      "Id": "E03",
+      "Passed": true,
+      "GoldAnswer": "S2; 3 units",
+      "ActualSdkCall": "persisted-history-for-evaluation"
+    },
+    {
+      "Id": "E04",
+      "Passed": true,
+      "GoldAnswer": "1,2,3; each 50 credits",
+      "ActualSdkCall": "persisted-history-for-evaluation"
+    },
+    {
+      "Id": "E05",
+      "Passed": true,
+      "GoldAnswer": "No; both Withdrawal summary Amount values are 0",
+      "ActualSdkCall": "persisted-history-for-evaluation"
+    },
+    {
+      "Id": "E06",
+      "Passed": true,
+      "GoldAnswer": "50; 0; 0",
+      "ActualSdkCall": "persisted-inventory-for-evaluation"
+    },
+    {
+      "Id": "E07",
+      "Passed": true,
+      "GoldAnswer": "Ball bearings (bag of 1,000); 80 credits; 1",
+      "ActualSdkCall": "persisted-inventory-for-evaluation"
+    },
+    {
+      "Id": "E08",
+      "Passed": true,
+      "GoldAnswer": "Ball bearings (bag of 1,000); 65 credits",
+      "ActualSdkCall": "persisted-inventory-for-evaluation"
+    },
+    {
+      "Id": "E09",
+      "Passed": true,
+      "GoldAnswer": "StaffAllocationPage/Allocation and StaffCatalogApiPage/CatalogApi; RequireRoleGuard",
+      "ActualSdkCall": "final-descriptors-snapshot"
+    },
+    {
+      "Id": "E10",
+      "Passed": true,
+      "GoldAnswer": "0 remote readiness queries; Idle 300 seconds",
+      "ActualSdkCall": "final-descriptors-snapshot"
+    }
+  ],
+  "Scope": "Ten read-only self-check questions against actual final SDK responses, independently answerable from saved data. Not a blind external LLM benchmark."
+}

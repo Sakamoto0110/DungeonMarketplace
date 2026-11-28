@@ -1,0 +1,55 @@
+{
+  "Status": "DRAFT_NOT_EXECUTED",
+  "Utc": "2026-11-28T05:45:47.0326417Z",
+  "ReferenceTranscript": "qualification\\desktop\\mcp-navigation-history-20261128-01\\history-ui01\\mcp-transcript.json",
+  "ReferenceSha256": "4475DDCD3FE156FB69C2BF61BE29CA37379C905441D901ECCB44276F30BBA5E4",
+  "ReferenceTools": 17,
+  "Fixture": "functional-history-20261128-01",
+  "Terminal": "DMP-FRESH-f5b8eebb3d8a4fe7",
+  "Authority": "Preparation only. No app/server/client/provider/build/test process execution authorized before exact freeze and sole runtime transfer.",
+  "ProvisionalFacts": {
+    "Ledger": 7,
+    "Feed": 11,
+    "Accounts": 6,
+    "AllAccountLedgerSignedTotal": 966,
+    "Receipts": 76,
+    "CustomerWalletAvailable": 919,
+    "CustomerWalletHeld": 10,
+    "CustomerWalletPosted": 929,
+    "Withdrawal": 4
+  },
+  "Scripts": [
+    {
+      "Name": "01-profile-navigation.draft.calls.json",
+      "Calls": 45,
+      "Sha256": "39F42F1DC0FE373104ED1B1F362BB0D205B1AE2CB9076815D1D2EB67FDF49A77"
+    },
+    {
+      "Name": "02-history-display.draft.calls.json",
+      "Calls": 28,
+      "Sha256": "A5C03C9CE1C51C5F7F69FD1B11D66D19843CBCCF740C8CCC09AB5B9A6725E575"
+    },
+    {
+      "Name": "03-readonly-evaluations.draft.calls.json",
+      "Calls": 10,
+      "Sha256": "62FE6EF9F0E34CFED2D5B6597E677C48E23A149E91464A00BC46990515706161"
+    },
+    {
+      "Name": "04-protocol-expiry.draft.calls.json",
+      "Calls": 10,
+      "Sha256": "40D65A1330F011C4D28F439486E16ABAE570F0BEC4DDEF40D10103339AC85F6F"
+    },
+    {
+      "Name": "05-normal-close.draft.calls.json",
+      "Calls": 1,
+      "Sha256": "E351B46BF6DC4F15580872FE418E9BFAECE61834F55259BBD87A8A37E11A03EE"
+    }
+  ],
+  "PendingCapabilities": [
+    "E10 audit/idempotency/receipt effect counts are not exposed by narrow read tools; partial InitialCredit/operation relation only, no new tool required.",
+    "Actual loaded hashes, UTC boundary, revision and SELECT facts must be independently reconciled after frozen artifact handoff.",
+    "MCP scroll proves actual WPF offset/controller behavior, not physical wheel/touch.",
+    "Large History volume not qualified by11 rows; forced2-row provider paging remains separate owner setup evidence.",
+    "Accounts213 fixture is separate from History6 and is not created/replayed by these scripts."
+  ]
+}

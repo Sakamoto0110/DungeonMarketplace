@@ -1,0 +1,757 @@
+{
+  "ReviewedUtc": "2026-11-25T15:34:33.5597716+00:00",
+  "Scope": "Independent read-only review of saved worker native captures, protocol bytes, counters and closure; no judge runtime, provider connection, moving-source review or final demo acceptance.",
+  "Packet": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\qualification\\desktop\\functional-wave-20261125-01\\functional06-pcb-green-native-attempt02",
+  "ConstraintSha256": "E389011685297DDAB48227E4E9691B1E42AA9B6EFF40D882069B6CAA43319FB6",
+  "InputFiles": [
+    {
+      "File": "application-cleanup.37712.json",
+      "Bytes": 180,
+      "Sha256": "D95D54AA0A9767DB9C397748E38C20F44D70FE0EC2F434822B41E4A6F8DE62B8"
+    },
+    {
+      "File": "application-cleanup.json",
+      "Bytes": 180,
+      "Sha256": "D95D54AA0A9767DB9C397748E38C20F44D70FE0EC2F434822B41E4A6F8DE62B8"
+    },
+    {
+      "File": "application-smoke.37712.json",
+      "Bytes": 5101,
+      "Sha256": "BD200730B84F00A9BBCEB2618002C790D5A1DD8A47B4228E07705B087EFEFFF9"
+    },
+    {
+      "File": "application-smoke.json",
+      "Bytes": 5101,
+      "Sha256": "BD200730B84F00A9BBCEB2618002C790D5A1DD8A47B4228E07705B087EFEFFF9"
+    },
+    {
+      "File": "campaign-traffic.json",
+      "Bytes": 2,
+      "Sha256": "4F53CDA18C2BAA0C0354BB5F9A3ECBE5ED12AB4D8E11BA873C2F11161202B945"
+    },
+    {
+      "File": "idle-media-lifecycle.37712.json",
+      "Bytes": 25232,
+      "Sha256": "5F2EB5D8F303E0C6837F435187F25D0466CC585313789F9257B6592BF5920444"
+    },
+    {
+      "File": "idle-media-lifecycle.json",
+      "Bytes": 25232,
+      "Sha256": "5F2EB5D8F303E0C6837F435187F25D0466CC585313789F9257B6592BF5920444"
+    },
+    {
+      "File": "launcher-ownership.json",
+      "Bytes": 981,
+      "Sha256": "ADB531973A85B1EB6D7CD9DCCB04DA49A8CF3CE2FA977292638A34C08288809F"
+    },
+    {
+      "File": "login-neko-su-0.json",
+      "Bytes": 282,
+      "Sha256": "7F1BBFD3931A721B0CE87802AAA67C0559DA222DD3CD6831C1A7A383F14D5B65"
+    },
+    {
+      "File": "native-image-manifest.json",
+      "Bytes": 902,
+      "Sha256": "AABCA2442CF454EA298CF35B81EE9F3ADBD38928A79E9BDC552FB1CE7070AAB0"
+    },
+    {
+      "File": "operations-cleanup.json",
+      "Bytes": 324,
+      "Sha256": "023475F517B5D7F3FD5BE7262E586FAF40402660CE95C79BF43968CAE948DFD8"
+    },
+    {
+      "File": "pcb-a-accepted-green-duration.json",
+      "Bytes": 5015,
+      "Sha256": "4BAAFE316370BC0F2F6FFDEE56264F5ADB79A3DE5CAA75F75A1A272CF2A892E6"
+    },
+    {
+      "File": "pcb-a-after-expiry.jpg",
+      "Bytes": 123341,
+      "Sha256": "2EA728AF71F725F0F5207E692F17E9766E2052659023B9C4B54BD43299E749CB"
+    },
+    {
+      "File": "pcb-a-after-expiry.jpg.json",
+      "Bytes": 599,
+      "Sha256": "6D5212F20B47BE8BEA4CC5EE439ACB6BD6BAE34397B0988C54C74D77F96234BF"
+    },
+    {
+      "File": "pcb-a-before.jpg",
+      "Bytes": 123331,
+      "Sha256": "6DC69873F8462823C9A5CB9AED4E71F7031FD5132A8698820B782F0E38E12727"
+    },
+    {
+      "File": "pcb-a-before.jpg.json",
+      "Bytes": 599,
+      "Sha256": "1E6858BAF347D8C393C2AB15629077E1DFE8483CA044D6BFFE9A7C21F7F3A6BF"
+    },
+    {
+      "File": "pcb-a-during.jpg",
+      "Bytes": 123511,
+      "Sha256": "949A34E055BE2735B599DBCF4055075900A67171F79AA03B63858C43FB41D6A6"
+    },
+    {
+      "File": "pcb-a-during.jpg.json",
+      "Bytes": 599,
+      "Sha256": "C1E696E9202AFD7184DDC70852D2F2796B1720CCA5F2F18F792D1CAB43798F9C"
+    },
+    {
+      "File": "pcb-a-expired.ready.json",
+      "Bytes": 50,
+      "Sha256": "A70AF6548BD9341DE00A285DFAC8C4AD87B633D42AFA0AC03CA18935CF56EB4C"
+    },
+    {
+      "File": "pcb-a-expiry-no-extra-command.json",
+      "Bytes": 1079,
+      "Sha256": "117A771AFFCBE47933E634C40F9F9C6D6E30A4091EEB5BC0A2834B81E3146FB4"
+    },
+    {
+      "File": "pcb-a-ready.json",
+      "Bytes": 541,
+      "Sha256": "B0116AB976B537DCA17730F20E66AE254F3F5539692CBBA258227CCBE96E9D04"
+    },
+    {
+      "File": "pcb-a.captured",
+      "Bytes": 43,
+      "Sha256": "C2F2B01441CB51B9FFE10D8DCE718BFD621F3891E0798C6C96C092896EA927C0"
+    },
+    {
+      "File": "pcb-a.go",
+      "Bytes": 34,
+      "Sha256": "36B6A28B0174C6DE5803434552482433F3417C3237F79631855FA036866896CD"
+    },
+    {
+      "File": "pcb-b-accepted-green-duration.json",
+      "Bytes": 7991,
+      "Sha256": "F8CAD91EAD4305F9DB103045F73E6FDA908381CB0A4B8722CA86FF92BFA9AAFA"
+    },
+    {
+      "File": "pcb-b-after-expiry.jpg",
+      "Bytes": 65204,
+      "Sha256": "0B38A17689CAD8C5F08AD3EE6FE6FF9D068FC57B70552B4C7548805248CE029B"
+    },
+    {
+      "File": "pcb-b-after-expiry.jpg.json",
+      "Bytes": 599,
+      "Sha256": "4DADD49461FE685337D09862F6F99C3EF000C53EF47D56F32AB34DD5DE8BA8FA"
+    },
+    {
+      "File": "pcb-b-before.jpg",
+      "Bytes": 65241,
+      "Sha256": "3A1517A2D5117EA7A2AF42C84743BEF401888DB194E2529B74A3213655BD0B0C"
+    },
+    {
+      "File": "pcb-b-before.jpg.json",
+      "Bytes": 599,
+      "Sha256": "A10984040AC9FD51992A1476D28B0DC2313CED9C49A4212C5DF90D31A97253E8"
+    },
+    {
+      "File": "pcb-b-during.jpg",
+      "Bytes": 70791,
+      "Sha256": "423DF4A89708494F18F9C919B4FC9FB0F2F8CD610C1562EF7864E6BF04C20753"
+    },
+    {
+      "File": "pcb-b-during.jpg.json",
+      "Bytes": 599,
+      "Sha256": "FFCD435BAA157DF234D22BC50533A48FE4A4222FDCE2678BB28887CAAD4C4B9C"
+    },
+    {
+      "File": "pcb-b-expired.ready.json",
+      "Bytes": 50,
+      "Sha256": "34CBFFEA713C3CF8066AF418CF014465CF1F6B9E58AD7C5D0F6D648C433BA30D"
+    },
+    {
+      "File": "pcb-b-expiry-no-extra-command.json",
+      "Bytes": 1228,
+      "Sha256": "44B1AEB7B8BBBD557F3E4085CCF3E2C837B759F29C05AE9EA88DA537E0094C6C"
+    },
+    {
+      "File": "pcb-b-ready.json",
+      "Bytes": 540,
+      "Sha256": "B4E6AE6A437F8B91E9980BF688067CFA646F3E330CCDDF7FDCC617A43BBB50EB"
+    },
+    {
+      "File": "pcb-b.captured",
+      "Bytes": 43,
+      "Sha256": "C2F2B01441CB51B9FFE10D8DCE718BFD621F3891E0798C6C96C092896EA927C0"
+    },
+    {
+      "File": "pcb-b.go",
+      "Bytes": 34,
+      "Sha256": "36B6A28B0174C6DE5803434552482433F3417C3237F79631855FA036866896CD"
+    },
+    {
+      "File": "real-sql-convergence.json",
+      "Bytes": 287,
+      "Sha256": "05A9CF25B82FD40C91C693A28CECBD8E4D1DB70711B5BB6B3B10EA172938529D"
+    },
+    {
+      "File": "scenario-progress.json",
+      "Bytes": 16961,
+      "Sha256": "9D327CC28370CAE69AAD674219D4C36AB9CDEB7B28B672FDA04275F5CC181B35"
+    },
+    {
+      "File": "scenario-results.json",
+      "Bytes": 18239,
+      "Sha256": "5A717793DAE26BE1E674104CBE08DE1C691810E234AD5E9A31E157686D226E73"
+    },
+    {
+      "File": "serial-lifecycle.37712.json",
+      "Bytes": 6570,
+      "Sha256": "80556B0ACE256B3030B83D4251D3F1AE2C996FF14D142007094D9FC98F7FA0F9"
+    },
+    {
+      "File": "serial-lifecycle.json",
+      "Bytes": 6570,
+      "Sha256": "80556B0ACE256B3030B83D4251D3F1AE2C996FF14D142007094D9FC98F7FA0F9"
+    },
+    {
+      "File": "startup-and-serial.json",
+      "Bytes": 7936,
+      "Sha256": "C6F20A90C09BB718623F7D56C2A214D1DAA5E4B78685E78947FC55DEBD19D7F4"
+    },
+    {
+      "File": "sync-progress.json",
+      "Bytes": 156,
+      "Sha256": "76334CE52FC6790C830642E5B82C3822ECCC0FF148AB6129CB7A1A0AD8B33E86"
+    },
+    {
+      "File": "ui-completions.37712.json",
+      "Bytes": 2,
+      "Sha256": "4F53CDA18C2BAA0C0354BB5F9A3ECBE5ED12AB4D8E11BA873C2F11161202B945"
+    },
+    {
+      "File": "ui-completions.json",
+      "Bytes": 2,
+      "Sha256": "4F53CDA18C2BAA0C0354BB5F9A3ECBE5ED12AB4D8E11BA873C2F11161202B945"
+    }
+  ],
+  "ImageChecks": [
+    {
+      "File": "pcb-a-after-expiry.jpg",
+      "Bytes": 123341,
+      "Sha256": "2EA728AF71F725F0F5207E692F17E9766E2052659023B9C4B54BD43299E749CB",
+      "ManifestMatch": true,
+      "MetadataHashMatch": true,
+      "ObservedUtc": "2026-11-25T15:24:26.394Z",
+      "Window": {
+        "app": "process:C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\work\\integrations\\emulator-v1.2.1\\NekoPcbEmulator.App.exe",
+        "id": 42800052,
+        "title": "PCB-A · ASCII  —  serial://COM5@115200  —  1 client(s)"
+      },
+      "Screenshot": {
+        "height": 829,
+        "id": "screenshot-0",
+        "originX": 668,
+        "originY": 120,
+        "width": 1100,
+        "zIndex": 0
+      }
+    },
+    {
+      "File": "pcb-a-before.jpg",
+      "Bytes": 123331,
+      "Sha256": "6DC69873F8462823C9A5CB9AED4E71F7031FD5132A8698820B782F0E38E12727",
+      "ManifestMatch": true,
+      "MetadataHashMatch": true,
+      "ObservedUtc": "2026-11-25T15:24:07.581Z",
+      "Window": {
+        "app": "process:C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\work\\integrations\\emulator-v1.2.1\\NekoPcbEmulator.App.exe",
+        "id": 42800052,
+        "title": "PCB-A · ASCII  —  serial://COM5@115200  —  1 client(s)"
+      },
+      "Screenshot": {
+        "height": 829,
+        "id": "screenshot-0",
+        "originX": 668,
+        "originY": 120,
+        "width": 1100,
+        "zIndex": 0
+      }
+    },
+    {
+      "File": "pcb-a-during.jpg",
+      "Bytes": 123511,
+      "Sha256": "949A34E055BE2735B599DBCF4055075900A67171F79AA03B63858C43FB41D6A6",
+      "ManifestMatch": true,
+      "MetadataHashMatch": true,
+      "ObservedUtc": "2026-11-25T15:24:17.33Z",
+      "Window": {
+        "app": "process:C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\work\\integrations\\emulator-v1.2.1\\NekoPcbEmulator.App.exe",
+        "id": 42800052,
+        "title": "PCB-A · ASCII  —  serial://COM5@115200  —  1 client(s)"
+      },
+      "Screenshot": {
+        "height": 829,
+        "id": "screenshot-0",
+        "originX": 668,
+        "originY": 120,
+        "width": 1100,
+        "zIndex": 0
+      }
+    },
+    {
+      "File": "pcb-b-after-expiry.jpg",
+      "Bytes": 65204,
+      "Sha256": "0B38A17689CAD8C5F08AD3EE6FE6FF9D068FC57B70552B4C7548805248CE029B",
+      "ManifestMatch": true,
+      "MetadataHashMatch": true,
+      "ObservedUtc": "2026-11-25T15:24:52.354Z",
+      "Window": {
+        "app": "process:C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\work\\integrations\\emulator-v1.2.1\\NekoPcbEmulator.App.exe",
+        "id": 6166370,
+        "title": "PCB-B · Binary  —  serial://COM4@115200  —  1 client(s)"
+      },
+      "Screenshot": {
+        "height": 798,
+        "id": "screenshot-0",
+        "originX": 1823,
+        "originY": 158,
+        "width": 714,
+        "zIndex": 0
+      }
+    },
+    {
+      "File": "pcb-b-before.jpg",
+      "Bytes": 65241,
+      "Sha256": "3A1517A2D5117EA7A2AF42C84743BEF401888DB194E2529B74A3213655BD0B0C",
+      "ManifestMatch": true,
+      "MetadataHashMatch": true,
+      "ObservedUtc": "2026-11-25T15:24:26.64Z",
+      "Window": {
+        "app": "process:C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\work\\integrations\\emulator-v1.2.1\\NekoPcbEmulator.App.exe",
+        "id": 6166370,
+        "title": "PCB-B · Binary  —  serial://COM4@115200  —  1 client(s)"
+      },
+      "Screenshot": {
+        "height": 798,
+        "id": "screenshot-0",
+        "originX": 1823,
+        "originY": 158,
+        "width": 714,
+        "zIndex": 0
+      }
+    },
+    {
+      "File": "pcb-b-during.jpg",
+      "Bytes": 70791,
+      "Sha256": "423DF4A89708494F18F9C919B4FC9FB0F2F8CD610C1562EF7864E6BF04C20753",
+      "ManifestMatch": true,
+      "MetadataHashMatch": true,
+      "ObservedUtc": "2026-11-25T15:24:36.137Z",
+      "Window": {
+        "app": "process:C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\work\\integrations\\emulator-v1.2.1\\NekoPcbEmulator.App.exe",
+        "id": 6166370,
+        "title": "PCB-B · Binary  —  serial://COM4@115200  —  1 client(s)"
+      },
+      "Screenshot": {
+        "height": 798,
+        "id": "screenshot-0",
+        "originX": 1823,
+        "originY": 158,
+        "width": 714,
+        "zIndex": 0
+      }
+    }
+  ],
+  "Scenario": {
+    "Passed": true,
+    "Scenario": "functional-pcb-visual",
+    "Pid": 37712,
+    "Mode": "In-process normal WPF actions with explicit synthetic confirmation; not native UI input",
+    "Steps": [
+      {
+        "Id": "login-neko-su-0",
+        "Passed": true,
+        "Utc": "2026-11-25T12:23:45.8538265-03:00"
+      },
+      {
+        "Id": "pcb-a-accepted-green-duration",
+        "Passed": true,
+        "Utc": "2026-11-25T12:24:17.0464426-03:00"
+      },
+      {
+        "Id": "pcb-a-expiry-no-extra-command",
+        "Passed": true,
+        "Utc": "2026-11-25T12:24:19.9924597-03:00"
+      },
+      {
+        "Id": "pcb-b-accepted-green-duration",
+        "Passed": true,
+        "Utc": "2026-11-25T12:24:35.7819894-03:00"
+      },
+      {
+        "Id": "pcb-b-expiry-no-extra-command",
+        "Passed": true,
+        "Utc": "2026-11-25T12:24:43.7602865-03:00"
+      },
+      {
+        "Id": "real-sql-convergence",
+        "Passed": true,
+        "Utc": "2026-11-25T12:24:53.2952049-03:00"
+      }
+    ]
+  },
+  "ProcessBinding": {
+    "ConsumerPid": 37712,
+    "Target": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\work\\desktop-publish\\fresh-demo-pcb-green-candidate-01\\DungeonMarketplace.Desktop.exe",
+    "Runtime": ".NET 9.0.22",
+    "Architecture": "X64",
+    "Hosts": [
+      {
+        "Pid": 2988,
+        "Path": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\work\\desktop-publish\\fresh-demo-pcb-green-candidate-01\\NekoLib.Watchdog.Host\\NekoLib.Watchdog.Host.exe",
+        "StartedUtc": "2026-11-25T15:23:44.5373597Z",
+        "ProcessMachine": "0x0000",
+        "NativeMachine": "0x8664",
+        "NativeX64": true,
+        "RuntimeModule": "C:\\Program Files\\dotnet\\shared\\Microsoft.NETCore.App\\9.0.22\\coreclr.dll",
+        "RuntimeMajor9": true
+      }
+    ],
+    "Scope": "Saved path/PID/runtime identity; no candidate source/publication hash manifest in this bounded packet."
+  },
+  "Traffic": {
+    "RowCount": 16,
+    "AllRowsOffDispatcher": true,
+    "Groups": [
+      {
+        "Key": "PCB-A, RX, Actuation",
+        "Rows": 1,
+        "Bytes": 5.0
+      },
+      {
+        "Key": "PCB-A, RX, Probe",
+        "Rows": 2,
+        "Bytes": 112.0
+      },
+      {
+        "Key": "PCB-A, TX, Actuation",
+        "Rows": 1,
+        "Bytes": 30.0
+      },
+      {
+        "Key": "PCB-A, TX, Probe",
+        "Rows": 2,
+        "Bytes": 14.0
+      },
+      {
+        "Key": "PCB-B, RX, Actuation",
+        "Rows": 1,
+        "Bytes": 8.0
+      },
+      {
+        "Key": "PCB-B, RX, Probe",
+        "Rows": 2,
+        "Bytes": 30.0
+      },
+      {
+        "Key": "PCB-B, RX, StateProbe",
+        "Rows": 2,
+        "Bytes": 364.0
+      },
+      {
+        "Key": "PCB-B, TX, Actuation",
+        "Rows": 1,
+        "Bytes": 14.0
+      },
+      {
+        "Key": "PCB-B, TX, Probe",
+        "Rows": 2,
+        "Bytes": 14.0
+      },
+      {
+        "Key": "PCB-B, TX, StateProbe",
+        "Rows": 2,
+        "Bytes": 14.0
+      }
+    ],
+    "ActuationRows": [
+      {
+        "Utc": "2026-11-25T12:24:16.9966097-03:00",
+        "MonotonicTimestamp": 742928978236,
+        "BoardId": "PCB-A",
+        "Port": "COM6",
+        "Direction": "TX",
+        "Purpose": "Actuation",
+        "AttemptId": "70c10730-e722-4334-a9f0-9634c5621647",
+        "Hex": "4C494748545B325D2030783030464630304646207472756520323530303B"
+      },
+      {
+        "Utc": "2026-11-25T12:24:35.7106529-03:00",
+        "MonotonicTimestamp": 743116118669,
+        "BoardId": "PCB-B",
+        "Port": "COM3",
+        "Direction": "TX",
+        "Purpose": "Actuation",
+        "AttemptId": "93361e9f-df91-4054-b333-5991a2c07edf",
+        "Hex": "A55A0902010100FF00FF1D4C9449"
+      }
+    ],
+    "AsciiActuation": "LIGHT[2] 0x00FF00FF true 2500;",
+    "BinaryFrames": [
+      {
+        "Utc": "2026-11-25T12:23:45.2539357-03:00",
+        "Direction": "TX",
+        "Purpose": "Probe",
+        "ByteCount": 7,
+        "Sequence": 0,
+        "Opcode": "0x12",
+        "HeaderValid": true,
+        "LengthValid": true,
+        "CrcValid": true
+      },
+      {
+        "Utc": "2026-11-25T12:23:45.2845132-03:00",
+        "Direction": "RX",
+        "Purpose": "Probe",
+        "ByteCount": 15,
+        "Sequence": 0,
+        "Opcode": "0x92",
+        "HeaderValid": true,
+        "LengthValid": true,
+        "CrcValid": true
+      },
+      {
+        "Utc": "2026-11-25T12:24:35.6628982-03:00",
+        "Direction": "TX",
+        "Purpose": "Probe",
+        "ByteCount": 7,
+        "Sequence": 1,
+        "Opcode": "0x12",
+        "HeaderValid": true,
+        "LengthValid": true,
+        "CrcValid": true
+      },
+      {
+        "Utc": "2026-11-25T12:24:35.6987392-03:00",
+        "Direction": "RX",
+        "Purpose": "Probe",
+        "ByteCount": 15,
+        "Sequence": 1,
+        "Opcode": "0x92",
+        "HeaderValid": true,
+        "LengthValid": true,
+        "CrcValid": true
+      },
+      {
+        "Utc": "2026-11-25T12:24:35.7106529-03:00",
+        "Direction": "TX",
+        "Purpose": "Actuation",
+        "ByteCount": 14,
+        "Sequence": 2,
+        "Opcode": "0x01",
+        "HeaderValid": true,
+        "LengthValid": true,
+        "CrcValid": true,
+        "Address": 1,
+        "RgbaHex": "00FF00FF",
+        "DurationMs": 7500
+      },
+      {
+        "Utc": "2026-11-25T12:24:35.745864-03:00",
+        "Direction": "RX",
+        "Purpose": "Actuation",
+        "ByteCount": 8,
+        "Sequence": 2,
+        "Opcode": "0x80",
+        "HeaderValid": true,
+        "LengthValid": true,
+        "CrcValid": true
+      },
+      {
+        "Utc": "2026-11-25T12:24:35.7696672-03:00",
+        "Direction": "TX",
+        "Purpose": "StateProbe",
+        "ByteCount": 7,
+        "Sequence": 3,
+        "Opcode": "0x11",
+        "HeaderValid": true,
+        "LengthValid": true,
+        "CrcValid": true
+      },
+      {
+        "Utc": "2026-11-25T12:24:35.776066-03:00",
+        "Direction": "RX",
+        "Purpose": "StateProbe",
+        "ByteCount": 182,
+        "Sequence": 3,
+        "Opcode": "0x91",
+        "HeaderValid": true,
+        "LengthValid": true,
+        "CrcValid": true,
+        "Address1": {
+          "On": true,
+          "RgbaHex": "00FF00FF",
+          "RemainingMs": 7438
+        }
+      },
+      {
+        "Utc": "2026-11-25T12:24:43.7049303-03:00",
+        "Direction": "TX",
+        "Purpose": "StateProbe",
+        "ByteCount": 7,
+        "Sequence": 4,
+        "Opcode": "0x11",
+        "HeaderValid": true,
+        "LengthValid": true,
+        "CrcValid": true
+      },
+      {
+        "Utc": "2026-11-25T12:24:43.7405902-03:00",
+        "Direction": "RX",
+        "Purpose": "StateProbe",
+        "ByteCount": 182,
+        "Sequence": 4,
+        "Opcode": "0x91",
+        "HeaderValid": true,
+        "LengthValid": true,
+        "CrcValid": true,
+        "Address1": {
+          "On": false,
+          "RgbaHex": "00000000",
+          "RemainingMs": 0
+        }
+      }
+    ],
+    "FinalCounters": [
+      {
+        "BoardId": "PCB-A",
+        "ActuationCommands": 1,
+        "ReadOnlyProbes": 2,
+        "ActuationTxBytes": 30,
+        "ProbeTxBytes": 14,
+        "ResynchronizationTxBytes": 0,
+        "RxBytes": 117,
+        "Quarantined": false
+      },
+      {
+        "BoardId": "PCB-B",
+        "ActuationCommands": 1,
+        "ReadOnlyProbes": 4,
+        "ActuationTxBytes": 14,
+        "ProbeTxBytes": 28,
+        "ResynchronizationTxBytes": 0,
+        "RxBytes": 402,
+        "Quarantined": false
+      }
+    ],
+    "Timing": [
+      {
+        "Board": "PCB-A",
+        "ActuationTxUtc": "2026-11-25T15:24:16.9966097+00:00",
+        "RequestedDurationMs": 2500,
+        "DuringCaptureAfterTxMs": 333.3903,
+        "OffCaptureAfterTxMs": 9397.3903,
+        "Scope": "Capture timestamp bounds only; neither a measured exact board expiry nor physical-hardware timing."
+      },
+      {
+        "Board": "PCB-B",
+        "ActuationTxUtc": "2026-11-25T15:24:35.7106529+00:00",
+        "RequestedDurationMs": 7500,
+        "DuringCaptureAfterTxMs": 426.3471,
+        "OffCaptureAfterTxMs": 16643.3471,
+        "Scope": "Capture timestamp bounds only; neither a measured exact board expiry nor physical-hardware timing."
+      }
+    ]
+  },
+  "FinanceScope": {
+    "FinalWallet": {
+      "UserId": "08534f75-1d37-417b-a446-2b1cf52eceed",
+      "PostedCredits": 0,
+      "HeldCredits": 0,
+      "AvailableCredits": 0
+    },
+    "Scope": "Worker admitted empty-slot inspection lane; saved zero-balance/zero-hold wallet and no extra transport. This packet is not an independent before/after durable financial-state comparison or a green customer purchase campaign."
+  },
+  "ExpiryScope": {
+    "AStateReadback": null,
+    "BOn": {
+      "Address": 1,
+      "On": true,
+      "Rgba": 16711935,
+      "RemainingMs": 7438,
+      "ObservedUtc": "2026-11-25T12:24:35.7764818-03:00"
+    },
+    "BOff": {
+      "Address": 1,
+      "On": false,
+      "Rgba": 0,
+      "RemainingMs": 0,
+      "ObservedUtc": "2026-11-25T12:24:43.7407288-03:00"
+    },
+    "Scope": "Original configured 2500/7500 ms unchanged and no second actuation in lifecycle; exact expiry instant not measured."
+  },
+  "Cleanup": {
+    "Launcher": {
+      "Utc": "2026-11-25T12:24:56.4259326-03:00",
+      "InitialPid": 37712,
+      "InitialExitCode": 0,
+      "ObservedTargetPids": [
+        37712
+      ],
+      "ObservedHostPids": [
+        2988
+      ],
+      "EmulatorPid": 41068,
+      "FamilyClosed": true,
+      "EmulatorStoppedAfterFamilyClosed": true,
+      "RemainingExactFamily": [],
+      "RawClrStreamsPersisted": false,
+      "SafeStreams": [
+        {
+          "Pid": 41068,
+          "Stream": "stdout",
+          "Complete": true,
+          "RawContentSuppressed": true,
+          "CharacterCount": 0
+        },
+        {
+          "Pid": 41068,
+          "Stream": "stderr",
+          "Complete": true,
+          "RawContentSuppressed": true,
+          "CharacterCount": 0
+        },
+        {
+          "Pid": 37712,
+          "Stream": "stdout",
+          "Complete": true,
+          "RawContentSuppressed": true,
+          "CharacterCount": 0
+        },
+        {
+          "Pid": 37712,
+          "Stream": "stderr",
+          "Complete": true,
+          "RawContentSuppressed": true,
+          "CharacterCount": 0
+        }
+      ]
+    },
+    "Application": {
+      "Utc": "2026-11-25T12:24:53.3502288-03:00",
+      "ConsumerPid": 37712,
+      "CleanupCompletedBeforeWatchdogShutdown": true,
+      "PendingWorkers": 0,
+      "OpenProviderSessions": 0
+    },
+    "Operations": {
+      "ProviderCallsBeforePostDisposeProbe": 0,
+      "ProviderCallsAfterProbe": 0,
+      "PostDisposeSnapshot": "ReturnedWithoutRegisteredProvider",
+      "WorkerDrained": true,
+      "WpfHookRemoved": true,
+      "CrashHandlersRemoved": true,
+      "InspectionDisposed": true,
+      "LoggerDisposedOffDispatcher": true,
+      "BundleEvents": []
+    }
+  },
+  "Limits": [
+    "COM release emulator, not physical hardware.",
+    "No live replay by judge.",
+    "Red decision and final artifact/source binding pending.",
+    "No established initial-darkness/opacity cause.",
+    "B during frame includes an unrelated toast; LED1 remains visible."
+  ]
+}

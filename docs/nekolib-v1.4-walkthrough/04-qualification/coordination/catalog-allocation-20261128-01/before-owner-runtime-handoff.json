@@ -1,0 +1,6 @@
+{
+  "Utc": "2026-11-28T11:03:03.4060630Z",
+  "Runtime": [],
+  "NormalCloseRequestSent": false,
+  "Observation": "Original observed16b PID was already absent before CloseMainWindow; no process was force-stopped and no cause is inferred."
+}

@@ -1,0 +1,160 @@
+[
+  {
+    "Utc": "2026-11-26T06:45:59.545Z",
+    "Name": "resumed-home-before-maximize",
+    "Action": "Fresh same-app observation and explicit activation after user resume",
+    "Window": {
+      "app": "process:C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\work\\desktop-publish\\fresh-demo-delivery-20261125-12\\DungeonMarketplace.Desktop.exe",
+      "id": 29560682,
+      "title": "NEKO MARKETPLACE — Demonstração"
+    },
+    "Accessibility": {
+      "document_text": "BEM-VINDO AO POSTO DA GUILDA\nToda jornada\ncomeça com uma\nescolha.\nSuprimentos para seguir. Exemplares para descobrir.\n♧\nSPRING\nAbasteça a mochila.\nPoções, munição e provisões nos canais disponíveis.\n▦\nLOCKER\nEscolha seu exemplar.\nCriaturas e equipamentos com identidade própria.\nUma loja. Duas formas de encontrar\no que acompanha você.",
+      "focused_element": "36 button ⌂ Início",
+      "tree": "Window: \"NEKO MARKETPLACE — Demonstração\", App: DungeonMarketplace.Desktop.exe.\n\t0 window NEKO MARKETPLACE — Demonstração Secondary Actions: Raise\n\t\t1 title bar (settable, string) Value: NEKO MARKETPLACE — Demonstração\n\t\t\t2 menu bar System ID: MenuBar\n\t\t\t\t45 menu item System\n\t\t\t4 button Minimize\n\t\t\t5 button Maximize\n\t\t\t6 button Close\n\t\t7 text N\n\t\t8 text NEKO\n\t\t9 text MARKETPLACE\n\t\t10 button ♙ Entrar ID: AccountButton\n\t\t\t11 text ♙ Entrar\n\t\t12 text POSTO DA GUILDA · TERMINAL 01\n\t\t13 text DEMONSTRAÇÃO\n\t\t14 custom ID: HomePage\n\t\t\t15 pane\n\t\t\t\t16 text BEM-VINDO AO POSTO DA GUILDA\n\t\t\t\t17 text Toda jornada começa com uma escolha.\n\t\t\t\t18 text Suprimentos para seguir. Exemplares para descobrir.\n\t\t\t\t19 button\n\t\t\t\t\t20 text ♧\n\t\t\t\t\t21 text SPRING\n\t\t\t\t\t22 text Abasteça a mochila.\n\t\t\t\t\t23 text Poções, munição e provisões nos canais disponíveis.\n\t\t\t\t24 button\n\t\t\t\t\t25 text ▦\n\t\t\t\t\t26 text LOCKER\n\t\t\t\t\t27 text Escolha seu exemplar.\n\t\t\t\t\t28 text Criaturas e equipamentos com identidade própria.\n\t\t\t\t29 text Uma loja. Duas formas de encontrar o que acompanha você.\n\t\t\t\t30 scroll bar (settable, float) Value: 0 ID: VerticalScrollBar\n\t\t\t\t\t31 button (disabled) ID: PART_LineUpButton\n\t\t\t\t\t32 button (disabled) ID: PageUp\n\t\t\t\t\t33 button (disabled) ID: PageDown\n\t\t\t\t\t34 thumb (disabled)\n\t\t\t\t\t35 button (disabled) ID: PART_LineDownButton\n\t\t36 button ⌂ Início\n\t\t\t37 text ⌂ Início\n\t\t38 button ♙ Minha conta\n\t\t\t39 text ♙ Minha conta\n\t\t40 text AMBIENTE DE DEMONSTRAÇÃO\n\t\t41 button ↓\n\t\t\t42 text ↓\n\t\t43 button (disabled) ⌁ Sistema ID: StaffButton\n\t\t\t44 text (disabled) ⌁ Sistema\n\nDocument text: ```\nBEM-VINDO AO POSTO DA GUILDA\nToda jornada\ncomeça com uma\nescolha.\nSuprimentos para seguir. Exemplares para descobrir.\n♧\nSPRING\nAbasteça a mochila.\nPoções, munição e provisões nos canais disponíveis.\n▦\nLOCKER\nEscolha seu exemplar.\nCriaturas e equipamentos com identidade própria.\nUma loja. Duas formas de encontrar\no que acompanha você.\n```"
+    },
+    "Screenshots": [
+      {
+        "height": 893,
+        "id": "screenshot-0",
+        "originX": 2455,
+        "originY": -132,
+        "width": 981,
+        "zIndex": 0
+      }
+    ]
+  },
+  {
+    "Utc": "2026-11-26T06:45:59.994Z",
+    "Name": "home-maximized",
+    "Action": "Native Maximize control",
+    "Window": {
+      "app": "process:C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\work\\desktop-publish\\fresh-demo-delivery-20261125-12\\DungeonMarketplace.Desktop.exe",
+      "id": 29560682,
+      "title": "NEKO MARKETPLACE — Demonstração"
+    },
+    "Accessibility": {
+      "document_text": "BEM-VINDO AO POSTO DA GUILDA\nToda jornada\ncomeça com uma\nescolha.\nSuprimentos para seguir. Exemplares para descobrir.\n♧\nSPRING\nAbasteça a mochila.\nPoções, munição e provisões nos canais disponíveis.\n▦\nLOCKER\nEscolha seu exemplar.\nCriaturas e equipamentos com identidade própria.\nUma loja. Duas formas de encontrar\no que acompanha você.",
+      "focused_element": "36 button ⌂ Início",
+      "tree": "Window: \"NEKO MARKETPLACE — Demonstração\", App: DungeonMarketplace.Desktop.exe.\n\t0 window NEKO MARKETPLACE — Demonstração Secondary Actions: Raise\n\t\t1 title bar (settable, string) Value: NEKO MARKETPLACE — Demonstração\n\t\t\t2 menu bar System ID: MenuBar\n\t\t\t\t45 menu item System\n\t\t\t4 button Minimize\n\t\t\t5 button Restore\n\t\t\t6 button Close\n\t\t7 text N\n\t\t8 text NEKO\n\t\t9 text MARKETPLACE\n\t\t10 button ♙ Entrar ID: AccountButton\n\t\t\t11 text ♙ Entrar\n\t\t12 text POSTO DA GUILDA · TERMINAL 01\n\t\t13 text DEMONSTRAÇÃO\n\t\t14 custom ID: HomePage\n\t\t\t15 pane\n\t\t\t\t16 text BEM-VINDO AO POSTO DA GUILDA\n\t\t\t\t17 text Toda jornada começa com uma escolha.\n\t\t\t\t18 text Suprimentos para seguir. Exemplares para descobrir.\n\t\t\t\t19 button\n\t\t\t\t\t20 text ♧\n\t\t\t\t\t21 text SPRING\n\t\t\t\t\t22 text Abasteça a mochila.\n\t\t\t\t\t23 text Poções, munição e provisões nos canais disponíveis.\n\t\t\t\t24 button\n\t\t\t\t\t25 text ▦\n\t\t\t\t\t26 text LOCKER\n\t\t\t\t\t27 text Escolha seu exemplar.\n\t\t\t\t\t28 text Criaturas e equipamentos com identidade própria.\n\t\t\t\t29 text Uma loja. Duas formas de encontrar o que acompanha você.\n\t\t36 button ⌂ Início\n\t\t\t37 text ⌂ Início\n\t\t38 button ♙ Minha conta\n\t\t\t39 text ♙ Minha conta\n\t\t40 text AMBIENTE DE DEMONSTRAÇÃO\n\t\t41 button ↓\n\t\t\t42 text ↓\n\t\t43 button (disabled) ⌁ Sistema ID: StaffButton\n\t\t\t44 text (disabled) ⌁ Sistema\n\nDocument text: ```\nBEM-VINDO AO POSTO DA GUILDA\nToda jornada\ncomeça com uma\nescolha.\nSuprimentos para seguir. Exemplares para descobrir.\n♧\nSPRING\nAbasteça a mochila.\nPoções, munição e provisões nos canais disponíveis.\n▦\nLOCKER\nEscolha seu exemplar.\nCriaturas e equipamentos com identidade própria.\nUma loja. Duas formas de encontrar\no que acompanha você.\n```"
+    },
+    "Screenshots": [
+      {
+        "height": 1872,
+        "id": "screenshot-0",
+        "originX": 2560,
+        "originY": -348,
+        "width": 1080,
+        "zIndex": 0
+      }
+    ]
+  },
+  {
+    "Utc": "2026-11-26T06:46:08.813Z",
+    "Name": "native-locker-open",
+    "Action": "Native indexed click on observed Locker card",
+    "Window": {
+      "app": "process:C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\work\\desktop-publish\\fresh-demo-delivery-20261125-12\\DungeonMarketplace.Desktop.exe",
+      "id": 29560682,
+      "title": "NEKO MARKETPLACE — Demonstração"
+    },
+    "Accessibility": {
+      "document_text": "CRIATURAS & EQUIPAMENTOS\nLocker 01\nEncontre seu exemplar.\nA1\nA2\nA3\nA4\nA5\nB1\nB2\nB3\nB4\nB5\nC1\nC2\nC3\nC4\nC5\nD1\nD2\nD3\nD4\nD5\nE1\nE2\nE3\nE4\nE5\nSelecionado: A1\n0 ocupados · 0 desativados\nCompartimento sem exemplar disponível.",
+      "focused_element": "0 window NEKO MARKETPLACE — Demonstração Secondary Actions: Raise",
+      "tree": "Window: \"NEKO MARKETPLACE — Demonstração\", App: DungeonMarketplace.Desktop.exe.\n\t0 window NEKO MARKETPLACE — Demonstração Secondary Actions: Raise\n\t\t1 title bar (settable, string) Value: NEKO MARKETPLACE — Demonstração\n\t\t\t2 menu bar System ID: MenuBar\n\t\t\t\t45 menu item System\n\t\t\t4 button Minimize\n\t\t\t5 button Restore\n\t\t\t6 button Close\n\t\t7 text N\n\t\t8 text NEKO\n\t\t9 text MARKETPLACE\n\t\t10 button ♙ Entrar ID: AccountButton\n\t\t\t11 text ♙ Entrar\n\t\t12 text POSTO DA GUILDA · TERMINAL 01\n\t\t13 text DEMONSTRAÇÃO\n\t\t46 button ID: SpringModeButton\n\t\t\t47 text ♧\n\t\t\t48 text Spring\n\t\t\t49 text Suprimentos\n\t\t50 button ID: LockerModeButton\n\t\t\t51 text ▦\n\t\t\t52 text Locker\n\t\t\t53 text Exemplares\n\t\t54 custom ID: LockerPage\n\t\t\t55 pane\n\t\t\t\t60 text CRIATURAS & EQUIPAMENTOS\n\t\t\t\t61 text Locker 01\n\t\t\t\t62 text Encontre seu exemplar.\n\t\t\t\t63 button Compartimento A1 selecionado vazio Description: Compartimento vazio\n\t\t\t\t\t64 text A1\n\t\t\t\t65 button Compartimento A2 vazio Description: Compartimento vazio\n\t\t\t\t\t66 text A2\n\t\t\t\t67 button Compartimento A3 vazio Description: Compartimento vazio\n\t\t\t\t\t68 text A3\n\t\t\t\t69 button Compartimento A4 vazio Description: Compartimento vazio\n\t\t\t\t\t70 text A4\n\t\t\t\t71 button Compartimento A5 vazio Description: Compartimento vazio\n\t\t\t\t\t72 text A5\n\t\t\t\t73 button Compartimento B1 vazio Description: Compartimento vazio\n\t\t\t\t\t74 text B1\n\t\t\t\t75 button Compartimento B2 vazio Description: Compartimento vazio\n\t\t\t\t\t76 text B2\n\t\t\t\t77 button Compartimento B3 vazio Description: Compartimento vazio\n\t\t\t\t\t78 text B3\n\t\t\t\t79 button Compartimento B4 vazio Description: Compartimento vazio\n\t\t\t\t\t80 text B4\n\t\t\t\t81 button Compartimento B5 vazio Description: Compartimento vazio\n\t\t\t\t\t82 text B5\n\t\t\t\t83 button Compartimento C1 vazio Description: Compartimento vazio\n\t\t\t\t\t84 text C1\n\t\t\t\t85 button Compartimento C2 vazio Description: Compartimento vazio\n\t\t\t\t\t86 text C2\n\t\t\t\t87 button Compartimento C3 vazio Description: Compartimento vazio\n\t\t\t\t\t88 text C3\n\t\t\t\t89 button Compartimento C4 vazio Description: Compartimento vazio\n\t\t\t\t\t90 text C4\n\t\t\t\t91 button Compartimento C5 vazio Description: Compartimento vazio\n\t\t\t\t\t92 text C5\n\t\t\t\t93 button Compartimento D1 vazio Description: Compartimento vazio\n\t\t\t\t\t94 text D1\n\t\t\t\t95 button Compartimento D2 vazio Description: Compartimento vazio\n\t\t\t\t\t96 text D2\n\t\t\t\t97 button Compartimento D3 vazio Description: Compartimento vazio\n\t\t\t\t\t98 text D3\n\t\t\t\t99 button Compartimento D4 vazio Description: Compartimento vazio\n\t\t\t\t\t100 text D4\n\t\t\t\t101 button Compartimento D5 vazio Description: Compartimento vazio\n\t\t\t\t\t102 text D5\n\t\t\t\t103 button Compartimento E1 vazio Description: Compartimento vazio\n\t\t\t\t\t104 text E1\n\t\t\t\t105 button Compartimento E2 vazio Description: Compartimento vazio\n\t\t\t\t\t106 text E2\n\t\t\t\t107 button Compartimento E3 vazio Description: Compartimento vazio\n\t\t\t\t\t108 text E3\n\t\t\t\t109 button Compartimento E4 vazio Description: Compartimento vazio\n\t\t\t\t\t110 text E4\n\t\t\t\t111 button Compartimento E5 vazio Description: Compartimento vazio\n\t\t\t\t\t112 text E5\n\t\t\t\t113 text Selecionado: A1\n\t\t\t\t114 text 0 ocupados · 0 desativados\n\t\t\t\t115 text A1\n\t\t\t\t116 text Compartimento sem exemplar disponível.\n\t\t58 button ← Voltar ID: BackButton\n\t\t\t59 text ← Voltar\n\t\t36 button ⌂ Início\n\t\t\t37 text ⌂ Início\n\t\t38 button ♙ Minha conta\n\t\t\t39 text ♙ Minha conta\n\t\t40 text AMBIENTE DE DEMONSTRAÇÃO\n\t\t41 button ↓\n\t\t\t42 text ↓\n\t\t43 button (disabled) ⌁ Sistema ID: StaffButton\n\t\t\t44 text (disabled) ⌁ Sistema\n\nDocument text: ```\nCRIATURAS & EQUIPAMENTOS\nLocker 01\nEncontre seu exemplar.\nA1\nA2\nA3\nA4\nA5\nB1\nB2\nB3\nB4\nB5\nC1\nC2\nC3\nC4\nC5\nD1\nD2\nD3\nD4\nD5\nE1\nE2\nE3\nE4\nE5\nSelecionado: A1\n0 ocupados · 0 desativados\nCompartimento sem exemplar disponível.\n```"
+    },
+    "Screenshots": [
+      {
+        "height": 1872,
+        "id": "screenshot-0",
+        "originX": 2560,
+        "originY": -348,
+        "width": 1080,
+        "zIndex": 0
+      }
+    ]
+  },
+  {
+    "Utc": "2026-11-26T06:46:19.689Z",
+    "Name": "native-a2-selected",
+    "Action": "Native indexed cell click A2, distinct from initial A1",
+    "Window": {
+      "app": "process:C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\work\\desktop-publish\\fresh-demo-delivery-20261125-12\\DungeonMarketplace.Desktop.exe",
+      "id": 29560682,
+      "title": "NEKO MARKETPLACE — Demonstração"
+    },
+    "Accessibility": {
+      "document_text": "CRIATURAS & EQUIPAMENTOS\nLocker 01\nEncontre seu exemplar.\nA1\nA2\nA3\nA4\nA5\nB1\nB2\nB3\nB4\nB5\nC1\nC2\nC3\nC4\nC5\nD1\nD2\nD3\nD4\nD5\nE1\nE2\nE3\nE4\nE5\nSelecionado: A2\n0 ocupados · 0 desativados\nCompartimento sem exemplar disponível.",
+      "focused_element": "0 window NEKO MARKETPLACE — Demonstração Secondary Actions: Raise",
+      "tree": "Window: \"NEKO MARKETPLACE — Demonstração\", App: DungeonMarketplace.Desktop.exe.\n\t0 window NEKO MARKETPLACE — Demonstração Secondary Actions: Raise\n\t\t120 window Secondary Actions: Raise\n\t\t\t121 tooltip (tool tip) Compartimento vazio\n\t\t\t\t122 text Compartimento vazio\n\t\t1 title bar (settable, string) Value: NEKO MARKETPLACE — Demonstração\n\t\t\t2 menu bar System ID: MenuBar\n\t\t\t\t45 menu item System\n\t\t\t4 button Minimize\n\t\t\t5 button Restore\n\t\t\t6 button Close\n\t\t7 text N\n\t\t8 text NEKO\n\t\t9 text MARKETPLACE\n\t\t10 button ♙ Entrar ID: AccountButton\n\t\t\t11 text ♙ Entrar\n\t\t12 text POSTO DA GUILDA · TERMINAL 01\n\t\t13 text DEMONSTRAÇÃO\n\t\t46 button ID: SpringModeButton\n\t\t\t47 text ♧\n\t\t\t48 text Spring\n\t\t\t49 text Suprimentos\n\t\t50 button ID: LockerModeButton\n\t\t\t51 text ▦\n\t\t\t52 text Locker\n\t\t\t53 text Exemplares\n\t\t54 custom ID: LockerPage\n\t\t\t55 pane\n\t\t\t\t123 text CRIATURAS & EQUIPAMENTOS\n\t\t\t\t124 text Locker 01\n\t\t\t\t125 text Encontre seu exemplar.\n\t\t\t\t126 button Compartimento A1 vazio Description: Compartimento vazio\n\t\t\t\t\t127 text A1\n\t\t\t\t128 button Compartimento A2 selecionado vazio Description: Compartimento vazio\n\t\t\t\t\t129 text A2\n\t\t\t\t130 button Compartimento A3 vazio Description: Compartimento vazio\n\t\t\t\t\t131 text A3\n\t\t\t\t132 button Compartimento A4 vazio Description: Compartimento vazio\n\t\t\t\t\t133 text A4\n\t\t\t\t134 button Compartimento A5 vazio Description: Compartimento vazio\n\t\t\t\t\t135 text A5\n\t\t\t\t136 button Compartimento B1 vazio Description: Compartimento vazio\n\t\t\t\t\t137 text B1\n\t\t\t\t138 button Compartimento B2 vazio Description: Compartimento vazio\n\t\t\t\t\t139 text B2\n\t\t\t\t140 button Compartimento B3 vazio Description: Compartimento vazio\n\t\t\t\t\t141 text B3\n\t\t\t\t142 button Compartimento B4 vazio Description: Compartimento vazio\n\t\t\t\t\t143 text B4\n\t\t\t\t144 button Compartimento B5 vazio Description: Compartimento vazio\n\t\t\t\t\t145 text B5\n\t\t\t\t146 button Compartimento C1 vazio Description: Compartimento vazio\n\t\t\t\t\t147 text C1\n\t\t\t\t148 button Compartimento C2 vazio Description: Compartimento vazio\n\t\t\t\t\t149 text C2\n\t\t\t\t150 button Compartimento C3 vazio Description: Compartimento vazio\n\t\t\t\t\t151 text C3\n\t\t\t\t152 button Compartimento C4 vazio Description: Compartimento vazio\n\t\t\t\t\t153 text C4\n\t\t\t\t154 button Compartimento C5 vazio Description: Compartimento vazio\n\t\t\t\t\t155 text C5\n\t\t\t\t156 button Compartimento D1 vazio Description: Compartimento vazio\n\t\t\t\t\t157 text D1\n\t\t\t\t158 button Compartimento D2 vazio Description: Compartimento vazio\n\t\t\t\t\t159 text D2\n\t\t\t\t160 button Compartimento D3 vazio Description: Compartimento vazio\n\t\t\t\t\t161 text D3\n\t\t\t\t162 button Compartimento D4 vazio Description: Compartimento vazio\n\t\t\t\t\t163 text D4\n\t\t\t\t164 button Compartimento D5 vazio Description: Compartimento vazio\n\t\t\t\t\t165 text D5\n\t\t\t\t166 button Compartimento E1 vazio Description: Compartimento vazio\n\t\t\t\t\t167 text E1\n\t\t\t\t168 button Compartimento E2 vazio Description: Compartimento vazio\n\t\t\t\t\t169 text E2\n\t\t\t\t170 button Compartimento E3 vazio Description: Compartimento vazio\n\t\t\t\t\t171 text E3\n\t\t\t\t172 button Compartimento E4 vazio Description: Compartimento vazio\n\t\t\t\t\t173 text E4\n\t\t\t\t174 button Compartimento E5 vazio Description: Compartimento vazio\n\t\t\t\t\t175 text E5\n\t\t\t\t176 text Selecionado: A2\n\t\t\t\t177 text 0 ocupados · 0 desativados\n\t\t\t\t178 text A2\n\t\t\t\t179 text Compartimento sem exemplar disponível.\n\t\t58 button ← Voltar ID: BackButton\n\t\t\t59 text ← Voltar\n\t\t36 button ⌂ Início\n\t\t\t37 text ⌂ Início\n\t\t38 button ♙ Minha conta\n\t\t\t39 text ♙ Minha conta\n\t\t40 text AMBIENTE DE DEMONSTRAÇÃO\n\t\t41 button ↓\n\t\t\t42 text ↓\n\t\t43 button (disabled) ⌁ Sistema ID: StaffButton\n\t\t\t44 text (disabled) ⌁ Sistema\n\nDocument text: ```\nCRIATURAS & EQUIPAMENTOS\nLocker 01\nEncontre seu exemplar.\nA1\nA2\nA3\nA4\nA5\nB1\nB2\nB3\nB4\nB5\nC1\nC2\nC3\nC4\nC5\nD1\nD2\nD3\nD4\nD5\nE1\nE2\nE3\nE4\nE5\nSelecionado: A2\n0 ocupados · 0 desativados\nCompartimento sem exemplar disponível.\n```"
+    },
+    "Screenshots": [
+      {
+        "height": 1872,
+        "id": "screenshot-0",
+        "originX": 2560,
+        "originY": -348,
+        "width": 1080,
+        "zIndex": 0
+      },
+      {
+        "height": 25,
+        "id": "screenshot-1",
+        "originX": 2893,
+        "originY": 39,
+        "width": 129,
+        "zIndex": 1
+      }
+    ]
+  },
+  {
+    "Utc": "2026-11-26T06:46:28.525Z",
+    "Name": "native-a1-selected",
+    "Action": "Native indexed cell click A1 after actual A2 selection",
+    "Window": {
+      "app": "process:C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\work\\desktop-publish\\fresh-demo-delivery-20261125-12\\DungeonMarketplace.Desktop.exe",
+      "id": 29560682,
+      "title": "NEKO MARKETPLACE — Demonstração"
+    },
+    "Accessibility": {
+      "document_text": "CRIATURAS & EQUIPAMENTOS\nLocker 01\nEncontre seu exemplar.\nA1\nA2\nA3\nA4\nA5\nB1\nB2\nB3\nB4\nB5\nC1\nC2\nC3\nC4\nC5\nD1\nD2\nD3\nD4\nD5\nE1\nE2\nE3\nE4\nE5\nSelecionado: A1\n0 ocupados · 0 desativados\nCompartimento sem exemplar disponível.",
+      "focused_element": "0 window NEKO MARKETPLACE — Demonstração Secondary Actions: Raise",
+      "tree": "Window: \"NEKO MARKETPLACE — Demonstração\", App: DungeonMarketplace.Desktop.exe.\n\t0 window NEKO MARKETPLACE — Demonstração Secondary Actions: Raise\n\t\t180 window Secondary Actions: Raise\n\t\t\t181 tooltip (tool tip) Compartimento vazio\n\t\t\t\t182 text Compartimento vazio\n\t\t1 title bar (settable, string) Value: NEKO MARKETPLACE — Demonstração\n\t\t\t2 menu bar System ID: MenuBar\n\t\t\t\t45 menu item System\n\t\t\t4 button Minimize\n\t\t\t5 button Restore\n\t\t\t6 button Close\n\t\t7 text N\n\t\t8 text NEKO\n\t\t9 text MARKETPLACE\n\t\t10 button ♙ Entrar ID: AccountButton\n\t\t\t11 text ♙ Entrar\n\t\t12 text POSTO DA GUILDA · TERMINAL 01\n\t\t13 text DEMONSTRAÇÃO\n\t\t46 button ID: SpringModeButton\n\t\t\t47 text ♧\n\t\t\t48 text Spring\n\t\t\t49 text Suprimentos\n\t\t50 button ID: LockerModeButton\n\t\t\t51 text ▦\n\t\t\t52 text Locker\n\t\t\t53 text Exemplares\n\t\t54 custom ID: LockerPage\n\t\t\t55 pane\n\t\t\t\t183 text CRIATURAS & EQUIPAMENTOS\n\t\t\t\t184 text Locker 01\n\t\t\t\t185 text Encontre seu exemplar.\n\t\t\t\t186 button Compartimento A1 selecionado vazio Description: Compartimento vazio\n\t\t\t\t\t187 text A1\n\t\t\t\t188 button Compartimento A2 vazio Description: Compartimento vazio\n\t\t\t\t\t189 text A2\n\t\t\t\t190 button Compartimento A3 vazio Description: Compartimento vazio\n\t\t\t\t\t191 text A3\n\t\t\t\t192 button Compartimento A4 vazio Description: Compartimento vazio\n\t\t\t\t\t193 text A4\n\t\t\t\t194 button Compartimento A5 vazio Description: Compartimento vazio\n\t\t\t\t\t195 text A5\n\t\t\t\t196 button Compartimento B1 vazio Description: Compartimento vazio\n\t\t\t\t\t197 text B1\n\t\t\t\t198 button Compartimento B2 vazio Description: Compartimento vazio\n\t\t\t\t\t199 text B2\n\t\t\t\t200 button Compartimento B3 vazio Description: Compartimento vazio\n\t\t\t\t\t201 text B3\n\t\t\t\t202 button Compartimento B4 vazio Description: Compartimento vazio\n\t\t\t\t\t203 text B4\n\t\t\t\t204 button Compartimento B5 vazio Description: Compartimento vazio\n\t\t\t\t\t205 text B5\n\t\t\t\t206 button Compartimento C1 vazio Description: Compartimento vazio\n\t\t\t\t\t207 text C1\n\t\t\t\t208 button Compartimento C2 vazio Description: Compartimento vazio\n\t\t\t\t\t209 text C2\n\t\t\t\t210 button Compartimento C3 vazio Description: Compartimento vazio\n\t\t\t\t\t211 text C3\n\t\t\t\t212 button Compartimento C4 vazio Description: Compartimento vazio\n\t\t\t\t\t213 text C4\n\t\t\t\t214 button Compartimento C5 vazio Description: Compartimento vazio\n\t\t\t\t\t215 text C5\n\t\t\t\t216 button Compartimento D1 vazio Description: Compartimento vazio\n\t\t\t\t\t217 text D1\n\t\t\t\t218 button Compartimento D2 vazio Description: Compartimento vazio\n\t\t\t\t\t219 text D2\n\t\t\t\t220 button Compartimento D3 vazio Description: Compartimento vazio\n\t\t\t\t\t221 text D3\n\t\t\t\t222 button Compartimento D4 vazio Description: Compartimento vazio\n\t\t\t\t\t223 text D4\n\t\t\t\t224 button Compartimento D5 vazio Description: Compartimento vazio\n\t\t\t\t\t225 text D5\n\t\t\t\t226 button Compartimento E1 vazio Description: Compartimento vazio\n\t\t\t\t\t227 text E1\n\t\t\t\t228 button Compartimento E2 vazio Description: Compartimento vazio\n\t\t\t\t\t229 text E2\n\t\t\t\t230 button Compartimento E3 vazio Description: Compartimento vazio\n\t\t\t\t\t231 text E3\n\t\t\t\t232 button Compartimento E4 vazio Description: Compartimento vazio\n\t\t\t\t\t233 text E4\n\t\t\t\t234 button Compartimento E5 vazio Description: Compartimento vazio\n\t\t\t\t\t235 text E5\n\t\t\t\t236 text Selecionado: A1\n\t\t\t\t237 text 0 ocupados · 0 desativados\n\t\t\t\t238 text A1\n\t\t\t\t239 text Compartimento sem exemplar disponível.\n\t\t58 button ← Voltar ID: BackButton\n\t\t\t59 text ← Voltar\n\t\t36 button ⌂ Início\n\t\t\t37 text ⌂ Início\n\t\t38 button ♙ Minha conta\n\t\t\t39 text ♙ Minha conta\n\t\t40 text AMBIENTE DE DEMONSTRAÇÃO\n\t\t41 button ↓\n\t\t\t42 text ↓\n\t\t43 button (disabled) ⌁ Sistema ID: StaffButton\n\t\t\t44 text (disabled) ⌁ Sistema\n\nDocument text: ```\nCRIATURAS & EQUIPAMENTOS\nLocker 01\nEncontre seu exemplar.\nA1\nA2\nA3\nA4\nA5\nB1\nB2\nB3\nB4\nB5\nC1\nC2\nC3\nC4\nC5\nD1\nD2\nD3\nD4\nD5\nE1\nE2\nE3\nE4\nE5\nSelecionado: A1\n0 ocupados · 0 desativados\nCompartimento sem exemplar disponível.\n```"
+    },
+    "Screenshots": [
+      {
+        "height": 1872,
+        "id": "screenshot-0",
+        "originX": 2560,
+        "originY": -348,
+        "width": 1080,
+        "zIndex": 0
+      },
+      {
+        "height": 25,
+        "id": "screenshot-1",
+        "originX": 2687,
+        "originY": 39,
+        "width": 129,
+        "zIndex": 1
+      }
+    ]
+  },
+  {
+    "Utc": "2026-11-26T06:46:42.367Z",
+    "Name": "native-normal-close",
+    "Action": "Native indexed Close control",
+    "Window": {
+      "app": "process:C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\work\\desktop-publish\\fresh-demo-delivery-20261125-12\\DungeonMarketplace.Desktop.exe",
+      "id": 29560682,
+      "title": "NEKO MARKETPLACE — Demonstração"
+    },
+    "RemainingExactWindows": [
+      {
+        "app": "process:C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\work\\desktop-publish\\fresh-demo-delivery-20261125-12\\DungeonMarketplace.Desktop.exe",
+        "id": 29560682,
+        "title": "NEKO MARKETPLACE — Demonstração"
+      }
+    ]
+  }
+]

@@ -1,0 +1,176 @@
+{
+  "Passed": true,
+  "TerminalId": "DMP-FRESH-16207c73ded64cfb",
+  "DatabaseName": "DungeonMarketplace_FreshDemo_16207c73ded64cfb",
+  "Scope": "Fourteen local and ten remote exported SELECT column sets. Baseline follows one-time setup convergence; not full-database byte identity or a claim about ephemeral authentication/session rows.",
+  "Sets": [
+    {
+      "Scope": "Local",
+      "Table": "AccountRow",
+      "BeforeRows": 4,
+      "AfterRows": 4,
+      "Equal": true
+    },
+    {
+      "Scope": "Local",
+      "Table": "LedgerRow",
+      "BeforeRows": 1,
+      "AfterRows": 1,
+      "Equal": true
+    },
+    {
+      "Scope": "Local",
+      "Table": "SlotRow",
+      "BeforeRows": 41,
+      "AfterRows": 41,
+      "Equal": true
+    },
+    {
+      "Scope": "Local",
+      "Table": "HoldRow",
+      "BeforeRows": 0,
+      "AfterRows": 0,
+      "Equal": true
+    },
+    {
+      "Scope": "Local",
+      "Table": "PurchaseRow",
+      "BeforeRows": 0,
+      "AfterRows": 0,
+      "Equal": true
+    },
+    {
+      "Scope": "Local",
+      "Table": "UnitRow",
+      "BeforeRows": 0,
+      "AfterRows": 0,
+      "Equal": true
+    },
+    {
+      "Scope": "Local",
+      "Table": "AttemptRow",
+      "BeforeRows": 0,
+      "AfterRows": 0,
+      "Equal": true
+    },
+    {
+      "Scope": "Local",
+      "Table": "OutboxRow",
+      "BeforeRows": 8,
+      "AfterRows": 8,
+      "Equal": true
+    },
+    {
+      "Scope": "Local",
+      "Table": "MovementRow",
+      "BeforeRows": 0,
+      "AfterRows": 0,
+      "Equal": true
+    },
+    {
+      "Scope": "Local",
+      "Table": "ResolutionRow",
+      "BeforeRows": 0,
+      "AfterRows": 0,
+      "Equal": true
+    },
+    {
+      "Scope": "Local",
+      "Table": "AuditRow",
+      "BeforeRows": 7,
+      "AfterRows": 7,
+      "Equal": true
+    },
+    {
+      "Scope": "Local",
+      "Table": "OperationRow",
+      "BeforeRows": 7,
+      "AfterRows": 7,
+      "Equal": true
+    },
+    {
+      "Scope": "Local",
+      "Table": "ProductRow",
+      "BeforeRows": 1,
+      "AfterRows": 1,
+      "Equal": true
+    },
+    {
+      "Scope": "Local",
+      "Table": "ExemplarRow",
+      "BeforeRows": 0,
+      "AfterRows": 0,
+      "Equal": true
+    },
+    {
+      "Scope": "Remote",
+      "Table": "DmpInbox",
+      "BeforeRows": 8,
+      "AfterRows": 8,
+      "Equal": true
+    },
+    {
+      "Scope": "Remote",
+      "Table": "DmpLedgerRow",
+      "BeforeRows": 1,
+      "AfterRows": 1,
+      "Equal": true
+    },
+    {
+      "Scope": "Remote",
+      "Table": "DmpMovementRow",
+      "BeforeRows": 0,
+      "AfterRows": 0,
+      "Equal": true
+    },
+    {
+      "Scope": "Remote",
+      "Table": "DmpPurchaseRow",
+      "BeforeRows": 0,
+      "AfterRows": 0,
+      "Equal": true
+    },
+    {
+      "Scope": "Remote",
+      "Table": "DmpUnitRow",
+      "BeforeRows": 0,
+      "AfterRows": 0,
+      "Equal": true
+    },
+    {
+      "Scope": "Remote",
+      "Table": "DmpHoldRow",
+      "BeforeRows": 0,
+      "AfterRows": 0,
+      "Equal": true
+    },
+    {
+      "Scope": "Remote",
+      "Table": "DmpSlotRow",
+      "BeforeRows": 0,
+      "AfterRows": 0,
+      "Equal": true
+    },
+    {
+      "Scope": "Remote",
+      "Table": "DmpProductRow",
+      "BeforeRows": 1,
+      "AfterRows": 1,
+      "Equal": true
+    },
+    {
+      "Scope": "Remote",
+      "Table": "DmpCatalogMaster",
+      "BeforeRows": 1,
+      "AfterRows": 1,
+      "Equal": true
+    },
+    {
+      "Scope": "Remote",
+      "Table": "DmpExemplarRow",
+      "BeforeRows": 0,
+      "AfterRows": 0,
+      "Equal": true
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "Utc": "2026-11-28T09:52:47.242669+00:00",
+  "Status": "FROZEN_FOR_INDEPENDENT_REVIEW",
+  "SourceFiles": 220,
+  "PublicationFiles": 76,
+  "McpToolsFiles": 66,
+  "SourceChanged": [
+    "src/DungeonMarketplace.Desktop/Qualification/Mcp/QualificationBridge.cs",
+    "src/DungeonMarketplace.Desktop/Views/Staff/Inventory/StockNotePrompt.cs",
+    "tools/start-fresh-demo.ps1"
+  ],
+  "DesktopDllSha256": "D6302E54B1F6E1746387831075E89609E49B6B9E1D016CF158A50B10F731C840",
+  "SourceManifestSha256": "AA5EE75B6B8DF982AE7189C88F5D7182FA1D44DCCC2463EBB713CC428F6F4807",
+  "OutputManifestSha256": "33FB11B757FD03E32CD5DB7ECD3156A8B97EC22E641D2E45DEE40846D5B40F0E",
+  "McpToolsManifestSha256": "530885C1FD7DC054FBC022A62BA0E110A95351181A56D67BDCDD2A239D22C6FE",
+  "SourceArchiveSha256": "A194D313B6FFA49A00AFB6BD1FA96EBCE056ABF187CB520D573E1A5EFE9B9163",
+  "NativeAcceptance": "Owner original confirms corrected text and existing actions. Startup max1080x1849 at monitor containing2700,-200 is recorded; later native capture is933x893 and is not claimed as final maximized geometry. Independent focused acceptance pending.",
+  "PriorDelivery16": "Preserved immutable; existing16 business/functional results retain their own scope."
+}

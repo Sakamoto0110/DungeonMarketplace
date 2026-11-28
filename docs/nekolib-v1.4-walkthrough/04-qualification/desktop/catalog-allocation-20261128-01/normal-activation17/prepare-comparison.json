@@ -1,0 +1,608 @@
+{
+  "Passed": true,
+  "Checks": [
+    {
+      "Id": "one-explicit-prepare-succeeded-initialized3",
+      "Passed": true,
+      "Actual": null
+    },
+    {
+      "Id": "same-known-terminal-database",
+      "Passed": true,
+      "Actual": null
+    },
+    {
+      "Id": "both-complete-selected-exports",
+      "Passed": true,
+      "Actual": null
+    },
+    {
+      "Id": "Local-selected-table-set-preserved",
+      "Passed": true,
+      "Actual": null
+    },
+    {
+      "Id": "full-selected-AccountRow-unchanged",
+      "Passed": true,
+      "Actual": 4
+    },
+    {
+      "Id": "full-selected-LedgerRow-unchanged",
+      "Passed": true,
+      "Actual": 6
+    },
+    {
+      "Id": "full-selected-HoldRow-unchanged",
+      "Passed": true,
+      "Actual": 4
+    },
+    {
+      "Id": "full-selected-PurchaseRow-unchanged",
+      "Passed": true,
+      "Actual": 2
+    },
+    {
+      "Id": "full-selected-UnitRow-unchanged",
+      "Passed": true,
+      "Actual": 4
+    },
+    {
+      "Id": "full-selected-AttemptRow-unchanged",
+      "Passed": true,
+      "Actual": 4
+    },
+    {
+      "Id": "full-selected-MovementRow-unchanged",
+      "Passed": true,
+      "Actual": 9
+    },
+    {
+      "Id": "full-selected-ResolutionRow-unchanged",
+      "Passed": true,
+      "Actual": 0
+    },
+    {
+      "Id": "full-selected-ProductRow-unchanged",
+      "Passed": true,
+      "Actual": 37
+    },
+    {
+      "Id": "full-selected-ExemplarRow-unchanged",
+      "Passed": true,
+      "Actual": 1
+    },
+    {
+      "Id": "full-selected-PriceRow-unchanged",
+      "Passed": true,
+      "Actual": 8
+    },
+    {
+      "Id": "full-selected-EvidenceRow-unchanged",
+      "Passed": true,
+      "Actual": 0
+    },
+    {
+      "Id": "Remote-selected-table-set-preserved",
+      "Passed": true,
+      "Actual": null
+    },
+    {
+      "Id": "full-selected-DmpInbox-unchanged",
+      "Passed": true,
+      "Actual": 119
+    },
+    {
+      "Id": "full-selected-DmpLedgerRow-unchanged",
+      "Passed": true,
+      "Actual": 6
+    },
+    {
+      "Id": "full-selected-DmpMovementRow-unchanged",
+      "Passed": true,
+      "Actual": 9
+    },
+    {
+      "Id": "full-selected-DmpPurchaseRow-unchanged",
+      "Passed": true,
+      "Actual": 2
+    },
+    {
+      "Id": "full-selected-DmpUnitRow-unchanged",
+      "Passed": true,
+      "Actual": 4
+    },
+    {
+      "Id": "full-selected-DmpHoldRow-unchanged",
+      "Passed": true,
+      "Actual": 4
+    },
+    {
+      "Id": "full-selected-DmpSlotRow-unchanged",
+      "Passed": true,
+      "Actual": 5
+    },
+    {
+      "Id": "full-selected-DmpAccountProjectionRow-unchanged",
+      "Passed": true,
+      "Actual": 4
+    },
+    {
+      "Id": "full-selected-DmpAuditRow-unchanged",
+      "Passed": true,
+      "Actual": 60
+    },
+    {
+      "Id": "full-selected-DmpProductRow-unchanged",
+      "Passed": true,
+      "Actual": 37
+    },
+    {
+      "Id": "full-selected-DmpCatalogMaster-unchanged",
+      "Passed": true,
+      "Actual": 37
+    },
+    {
+      "Id": "full-selected-DmpExemplarRow-unchanged",
+      "Passed": true,
+      "Actual": 1
+    },
+    {
+      "Id": "full-selected-DmpSlotOfferRow-unchanged",
+      "Passed": true,
+      "Actual": 0
+    },
+    {
+      "Id": "all28-slot-identities-retained",
+      "Passed": true,
+      "Actual": null
+    },
+    {
+      "Id": "exact-three-new-offers",
+      "Passed": true,
+      "Actual": null
+    },
+    {
+      "Id": "offer-identities-match-allocated-three",
+      "Passed": true,
+      "Actual": null
+    },
+    {
+      "Id": "slot-revision-only-S1",
+      "Passed": true,
+      "Actual": null
+    },
+    {
+      "Id": "slot-revision-only-S2",
+      "Passed": true,
+      "Actual": null
+    },
+    {
+      "Id": "slot-revision-only-S3",
+      "Passed": true,
+      "Actual": null
+    },
+    {
+      "Id": "slot-revision-only-A1",
+      "Passed": true,
+      "Actual": null
+    },
+    {
+      "Id": "slot-revision-only-A2",
+      "Passed": true,
+      "Actual": null
+    },
+    {
+      "Id": "slot-revision-only-A3",
+      "Passed": true,
+      "Actual": null
+    },
+    {
+      "Id": "slot-revision-only-A4",
+      "Passed": true,
+      "Actual": null
+    },
+    {
+      "Id": "slot-revision-only-A5",
+      "Passed": true,
+      "Actual": null
+    },
+    {
+      "Id": "slot-revision-only-B1",
+      "Passed": true,
+      "Actual": null
+    },
+    {
+      "Id": "slot-revision-only-B2",
+      "Passed": true,
+      "Actual": null
+    },
+    {
+      "Id": "slot-revision-only-B3",
+      "Passed": true,
+      "Actual": null
+    },
+    {
+      "Id": "slot-revision-only-B4",
+      "Passed": true,
+      "Actual": null
+    },
+    {
+      "Id": "slot-revision-only-B5",
+      "Passed": true,
+      "Actual": null
+    },
+    {
+      "Id": "slot-revision-only-C1",
+      "Passed": true,
+      "Actual": null
+    },
+    {
+      "Id": "slot-revision-only-C2",
+      "Passed": true,
+      "Actual": null
+    },
+    {
+      "Id": "slot-revision-only-C3",
+      "Passed": true,
+      "Actual": null
+    },
+    {
+      "Id": "slot-revision-only-C4",
+      "Passed": true,
+      "Actual": null
+    },
+    {
+      "Id": "slot-revision-only-C5",
+      "Passed": true,
+      "Actual": null
+    },
+    {
+      "Id": "slot-revision-only-D1",
+      "Passed": true,
+      "Actual": null
+    },
+    {
+      "Id": "slot-revision-only-D2",
+      "Passed": true,
+      "Actual": null
+    },
+    {
+      "Id": "slot-revision-only-D3",
+      "Passed": true,
+      "Actual": null
+    },
+    {
+      "Id": "slot-revision-only-D4",
+      "Passed": true,
+      "Actual": null
+    },
+    {
+      "Id": "slot-revision-only-D5",
+      "Passed": true,
+      "Actual": null
+    },
+    {
+      "Id": "slot-revision-only-E1",
+      "Passed": true,
+      "Actual": null
+    },
+    {
+      "Id": "slot-revision-only-E2",
+      "Passed": true,
+      "Actual": null
+    },
+    {
+      "Id": "slot-revision-only-E3",
+      "Passed": true,
+      "Actual": null
+    },
+    {
+      "Id": "slot-revision-only-E4",
+      "Passed": true,
+      "Actual": null
+    },
+    {
+      "Id": "slot-revision-only-E5",
+      "Passed": true,
+      "Actual": null
+    },
+    {
+      "Id": "offer-price-product-revision-S1",
+      "Passed": true,
+      "Actual": null
+    },
+    {
+      "Id": "offer-price-product-revision-S2",
+      "Passed": true,
+      "Actual": null
+    },
+    {
+      "Id": "offer-price-product-revision-A1",
+      "Passed": true,
+      "Actual": null
+    },
+    {
+      "Id": "Local-one-schema-marker",
+      "Passed": true,
+      "Actual": null
+    },
+    {
+      "Id": "Local-schema-only-known-hash-cas",
+      "Passed": true,
+      "Actual": null
+    },
+    {
+      "Id": "Remote-one-schema-marker",
+      "Passed": true,
+      "Actual": null
+    },
+    {
+      "Id": "Remote-schema-only-known-hash-cas",
+      "Passed": true,
+      "Actual": null
+    },
+    {
+      "Id": "AuditRow-all-old-keyed-rows-unchanged",
+      "Passed": true,
+      "Actual": null
+    },
+    {
+      "Id": "AuditRow-exact-addition-count",
+      "Passed": true,
+      "Actual": null
+    },
+    {
+      "Id": "OperationRow-all-old-keyed-rows-unchanged",
+      "Passed": true,
+      "Actual": null
+    },
+    {
+      "Id": "OperationRow-exact-addition-count",
+      "Passed": true,
+      "Actual": null
+    },
+    {
+      "Id": "OutboxRow-all-old-keyed-rows-unchanged",
+      "Passed": true,
+      "Actual": null
+    },
+    {
+      "Id": "OutboxRow-exact-addition-count",
+      "Passed": true,
+      "Actual": null
+    },
+    {
+      "Id": "one-fixed-feature-operation",
+      "Passed": true,
+      "Actual": null
+    },
+    {
+      "Id": "activation-audit-only",
+      "Passed": true,
+      "Actual": null
+    },
+    {
+      "Id": "four-event-types-exact",
+      "Passed": true,
+      "Actual": null
+    },
+    {
+      "Id": "single-activation-transaction-operation",
+      "Passed": true,
+      "Actual": null
+    },
+    {
+      "Id": "expected-slot-stream-version-S1",
+      "Passed": true,
+      "Actual": null
+    },
+    {
+      "Id": "expected-slot-stream-version-S2",
+      "Passed": true,
+      "Actual": null
+    },
+    {
+      "Id": "expected-slot-stream-version-A1",
+      "Passed": true,
+      "Actual": null
+    },
+    {
+      "Id": "feature-event-stream1",
+      "Passed": true,
+      "Actual": null
+    },
+    {
+      "Id": "123local-119prior-receipts-no-projection",
+      "Passed": true,
+      "Actual": null
+    },
+    {
+      "Id": "local-remote-marker-one-added",
+      "Passed": true,
+      "Actual": null
+    },
+    {
+      "Id": "ledger6-sum10600-purchases2-units4-movements9",
+      "Passed": true,
+      "Actual": null
+    },
+    {
+      "Id": "protected-feature-backup-created-under-normal",
+      "Passed": true,
+      "Actual": null
+    },
+    {
+      "Id": "feature-backup-terminal-database-bound",
+      "Passed": true,
+      "Actual": null
+    },
+    {
+      "Id": "original-private-backup-installation.json",
+      "Passed": true,
+      "Actual": null
+    },
+    {
+      "Id": "unchanged-normal-file-installation.json",
+      "Passed": true,
+      "Actual": null
+    },
+    {
+      "Id": "original-private-backup-marketplace.accdb",
+      "Passed": true,
+      "Actual": null
+    },
+    {
+      "Id": "new-feature-backup-matches-before-marketplace.accdb",
+      "Passed": true,
+      "Actual": null
+    },
+    {
+      "Id": "original-private-backup-pcb-a-journal.json",
+      "Passed": true,
+      "Actual": null
+    },
+    {
+      "Id": "unchanged-normal-file-pcb-a-journal.json",
+      "Passed": true,
+      "Actual": null
+    },
+    {
+      "Id": "original-private-backup-pcb-b-journal.json",
+      "Passed": true,
+      "Actual": null
+    },
+    {
+      "Id": "unchanged-normal-file-pcb-b-journal.json",
+      "Passed": true,
+      "Actual": null
+    },
+    {
+      "Id": "original-private-backup-fresh-demo.dpapi",
+      "Passed": true,
+      "Actual": null
+    },
+    {
+      "Id": "unchanged-normal-file-fresh-demo.dpapi",
+      "Passed": true,
+      "Actual": null
+    },
+    {
+      "Id": "new-feature-backup-matches-before-fresh-demo.dpapi",
+      "Passed": true,
+      "Actual": null
+    },
+    {
+      "Id": "original-private-backup-identity.dpapi",
+      "Passed": true,
+      "Actual": null
+    },
+    {
+      "Id": "unchanged-normal-file-identity.dpapi",
+      "Passed": true,
+      "Actual": null
+    },
+    {
+      "Id": "new-feature-backup-matches-before-identity.dpapi",
+      "Passed": true,
+      "Actual": null
+    },
+    {
+      "Id": "paired-backup-three-files",
+      "Passed": true,
+      "Actual": null
+    }
+  ],
+  "ExpectedBudget": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\qualification\\desktop\\catalog-allocation-20261128-01\\normal-preflight17\\activation-effect-budget.json",
+  "PrivateBefore": {
+    "Path": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\qualification\\desktop\\catalog-allocation-20261128-01\\normal-observer17\\private-exports\\before-activation01.json",
+    "Sha256": "A2D2EAE43595F8593A2F123B7FE66FFC3034E6BFBBB9C7396DAE7A772BF75121"
+  },
+  "PrivateAfter": {
+    "Path": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\qualification\\desktop\\catalog-allocation-20261128-01\\normal-observer17\\private-exports\\after-activation01.json",
+    "Sha256": "BD89FF9B293EA59F548B4BEA39228F93286B7C6F047848F36F2375701AFFD228"
+  },
+  "NewEvents": [
+    {
+      "EventId": "a6bea845-26ff-4bff-9255-92644d4e912e",
+      "TransactionId": "f86f8ffd-6d79-4e8a-ad8c-a477a19e2dfb",
+      "StreamId": "slot:05ca7ac9-4c4d-4438-8d36-8e239a9e11d7",
+      "StreamVersion": 5,
+      "EventType": "PositionPriceInitialized",
+      "OperationId": "4470aa28-d1a0-4b20-a849-33d857ebbd84",
+      "PayloadHash": "831ead9800f9779d197a1a4fd2899c5ecdaef5996d3d1475498509b4142922b8",
+      "State": 0,
+      "Attempts": 0
+    },
+    {
+      "EventId": "6fec669b-e813-410a-ad0e-cf60fbe2bee7",
+      "TransactionId": "f86f8ffd-6d79-4e8a-ad8c-a477a19e2dfb",
+      "StreamId": "slot:5263f9e3-ec0b-4d96-a860-dc46c254bfd0",
+      "StreamVersion": 19,
+      "EventType": "PositionPriceInitialized",
+      "OperationId": "4470aa28-d1a0-4b20-a849-33d857ebbd84",
+      "PayloadHash": "b3057959ad39739955301e50b8536f4a273c0648bfe77882a6dcfc49e89c8cc9",
+      "State": 0,
+      "Attempts": 0
+    },
+    {
+      "EventId": "2fa46350-67a7-42c5-a177-36ab88442919",
+      "TransactionId": "f86f8ffd-6d79-4e8a-ad8c-a477a19e2dfb",
+      "StreamId": "slot:671aadd0-6a40-49e1-b449-ad774b5abf90",
+      "StreamVersion": 3,
+      "EventType": "PositionPriceInitialized",
+      "OperationId": "4470aa28-d1a0-4b20-a849-33d857ebbd84",
+      "PayloadHash": "4d921d1dd6b68d81ce33ce2cd705128ca51c40de2a16b2a9ce392a6ddc90dcac",
+      "State": 0,
+      "Attempts": 0
+    },
+    {
+      "EventId": "f280f17d-73b9-4c96-b45d-6e1d659931f2",
+      "TransactionId": "f86f8ffd-6d79-4e8a-ad8c-a477a19e2dfb",
+      "StreamId": "feature:4470aa28-d1a0-4b20-a849-33d857ebbd84",
+      "StreamVersion": 1,
+      "EventType": "PositionOffersActivated",
+      "OperationId": "4470aa28-d1a0-4b20-a849-33d857ebbd84",
+      "PayloadHash": "1f3dc6f7a9ae8e958d9e4d9a7bdfce5c8f79d59120d7544babde56056c261cfa",
+      "State": 0,
+      "Attempts": 0
+    }
+  ],
+  "NewAudit": [
+    {
+      "AuditId": "0b3ae64a-aa22-487f-a667-9013ad264c58",
+      "Kind": "PositionOffersActivation",
+      "ActorId": "",
+      "ActorRole": -1,
+      "OperationId": "4470aa28-d1a0-4b20-a849-33d857ebbd84",
+      "Reason": "Activated current-fresh physical position offers; copied existing positive prices once; no stock or credit changes",
+      "SubjectId": "05ca7ac9-4c4d-4438-8d36-8e239a9e11d7",
+      "OccurredUtc": "2026-11-28T13:00:45.2080494+00:00"
+    }
+  ],
+  "NewOperation": [
+    {
+      "OperationKey": "feature:PositionOffers.v1",
+      "ResultId": "4470aa28-d1a0-4b20-a849-33d857ebbd84",
+      "Kind": "PositionOffersActivation"
+    }
+  ],
+  "ProtectedFeatureBackup": {
+    "Directory": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\work\\fresh-demo\\installation-20261125-01\\feature-preparation\\PositionOffers.v1-20261128T130044935-8fae51c4007a462c8298dc4382a4fa4b",
+    "Files": [
+      {
+        "Name": "marketplace.accdb",
+        "Sha256": "7A18172544915A93C177130DD4F825D4DBF22656F02AAE75DF05474666A8DD44"
+      },
+      {
+        "Name": "fresh-demo.dpapi",
+        "Sha256": "33A99035A8CF84C7E32E4EEBC94BE808327684EC0C3EF38EAFB7EE2D0A2BF9A4"
+      },
+      {
+        "Name": "identity.dpapi",
+        "Sha256": "2776AB41A9AE1418CA7162A69852314FFB00E13327F0DE5BEB2358C46A54294E"
+      }
+    ],
+    "ManifestSha256": "AB482B054FD2010B7BD4714D616777A24DB7FF651DB3E406937582E693EC9D06"
+  },
+  "Scope": "Full keyed selected-row comparison; no additional provider execution. Normal app/recovery/sync not started. Private data remains private."
+}

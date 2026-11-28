@@ -1,0 +1,8 @@
+{
+  "Utc": "2026-11-25T21:50:04.9937710+00:00",
+  "Runtime": [],
+  "NoRuntime": true,
+  "Publication": "work\\desktop-publish\\fresh-demo-delivery-20261125-10",
+  "DesktopDllSha256": "2507DB2F0B1A8E3DF3A156F056C783DBD600AE95E2F0768DC823065760E17B9B",
+  "Scope": "Read-only coordinator checkpoint before independent runtime transfer; no close/reset/input action."
+}

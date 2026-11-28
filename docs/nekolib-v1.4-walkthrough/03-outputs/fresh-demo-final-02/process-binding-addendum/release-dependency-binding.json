@@ -1,0 +1,562 @@
+[
+  {
+    "Publication": "fresh-demo-functional-candidate-05",
+    "RelativePath": "DungeonMarketplace.Desktop.runtimeconfig.json",
+    "OldSha256": "05917B409D59AF31BC8D3021BC06302A0C21C7D05B449603D6CC9F0301A2B66C",
+    "FinalSha256": "05917B409D59AF31BC8D3021BC06302A0C21C7D05B449603D6CC9F0301A2B66C",
+    "Match": true
+  },
+  {
+    "Publication": "fresh-demo-functional-candidate-05",
+    "RelativePath": "DungeonMarketplace.Desktop.deps.json",
+    "OldSha256": "4DBF9827E85045ADA5721940984BF4D54A3DF0C583EF0A454D36BA5122AEA0BC",
+    "FinalSha256": "4DBF9827E85045ADA5721940984BF4D54A3DF0C583EF0A454D36BA5122AEA0BC",
+    "Match": true
+  },
+  {
+    "Publication": "fresh-demo-functional-candidate-05",
+    "RelativePath": "NekoLib.Core.dll",
+    "OldSha256": "821489A17B226AEEBB36F68F1CCC0EC70D5086066C1DB820BBD19DAE4F61F36F",
+    "FinalSha256": "821489A17B226AEEBB36F68F1CCC0EC70D5086066C1DB820BBD19DAE4F61F36F",
+    "Match": true
+  },
+  {
+    "Publication": "fresh-demo-functional-candidate-05",
+    "RelativePath": "NekoLib.Watchdog.dll",
+    "OldSha256": "D2154167CAF0D4E00807E3B06048199DD99BF6FB7A3EBDA8AE12DAE31971CCFB",
+    "FinalSha256": "D2154167CAF0D4E00807E3B06048199DD99BF6FB7A3EBDA8AE12DAE31971CCFB",
+    "Match": true
+  },
+  {
+    "Publication": "fresh-demo-functional-candidate-05",
+    "RelativePath": "NekoLib.Diagnostics.dll",
+    "OldSha256": "B77C22187AAB358BA5BA6CD96C1ABDDA83F9F38E75CDBB3DDB9C92175FDE1BB5",
+    "FinalSha256": "B77C22187AAB358BA5BA6CD96C1ABDDA83F9F38E75CDBB3DDB9C92175FDE1BB5",
+    "Match": true
+  },
+  {
+    "Publication": "fresh-demo-functional-candidate-05",
+    "RelativePath": "NekoLib.Diagnostics.Windows.dll",
+    "OldSha256": "0A30FAFA6E547CAAA928E41B0E6B7598E2D009ED12D769DA326DA094E8E24C71",
+    "FinalSha256": "0A30FAFA6E547CAAA928E41B0E6B7598E2D009ED12D769DA326DA094E8E24C71",
+    "Match": true
+  },
+  {
+    "Publication": "fresh-demo-functional-candidate-05",
+    "RelativePath": "NekoLib.Watchdog.Host\\NekoLib.Core.dll",
+    "OldSha256": "821489A17B226AEEBB36F68F1CCC0EC70D5086066C1DB820BBD19DAE4F61F36F",
+    "FinalSha256": "821489A17B226AEEBB36F68F1CCC0EC70D5086066C1DB820BBD19DAE4F61F36F",
+    "Match": true
+  },
+  {
+    "Publication": "fresh-demo-functional-candidate-05",
+    "RelativePath": "NekoLib.Watchdog.Host\\NekoLib.Core.pdb",
+    "OldSha256": "9C7207BB71E52E2FE34682810D4CD7AEA78B754F1EA3B7FDCB6BF42B17AB9A81",
+    "FinalSha256": "9C7207BB71E52E2FE34682810D4CD7AEA78B754F1EA3B7FDCB6BF42B17AB9A81",
+    "Match": true
+  },
+  {
+    "Publication": "fresh-demo-functional-candidate-05",
+    "RelativePath": "NekoLib.Watchdog.Host\\NekoLib.Core.xml",
+    "OldSha256": "1064C7DDA0CA72D163BEA951B43EE1AB3CF76A640C90DD5F6972BEF5166E0528",
+    "FinalSha256": "1064C7DDA0CA72D163BEA951B43EE1AB3CF76A640C90DD5F6972BEF5166E0528",
+    "Match": true
+  },
+  {
+    "Publication": "fresh-demo-functional-candidate-05",
+    "RelativePath": "NekoLib.Watchdog.Host\\NekoLib.Pipes.dll",
+    "OldSha256": "78B0CF2754352F6EFAAA8E8B433A0C348B9D69B5C5FF8820D1039D3943E51AFD",
+    "FinalSha256": "78B0CF2754352F6EFAAA8E8B433A0C348B9D69B5C5FF8820D1039D3943E51AFD",
+    "Match": true
+  },
+  {
+    "Publication": "fresh-demo-functional-candidate-05",
+    "RelativePath": "NekoLib.Watchdog.Host\\NekoLib.Pipes.pdb",
+    "OldSha256": "B99C2D18B43EC63CB3DA8B7CE3B59EEC88297946A3CB82A4F57F13F40C72EE23",
+    "FinalSha256": "B99C2D18B43EC63CB3DA8B7CE3B59EEC88297946A3CB82A4F57F13F40C72EE23",
+    "Match": true
+  },
+  {
+    "Publication": "fresh-demo-functional-candidate-05",
+    "RelativePath": "NekoLib.Watchdog.Host\\NekoLib.Pipes.xml",
+    "OldSha256": "52D76EA4CE9F3A97BB42F12DD556A4A7B9E5412868555C292BE7DA58D8D8EFDB",
+    "FinalSha256": "52D76EA4CE9F3A97BB42F12DD556A4A7B9E5412868555C292BE7DA58D8D8EFDB",
+    "Match": true
+  },
+  {
+    "Publication": "fresh-demo-functional-candidate-05",
+    "RelativePath": "NekoLib.Watchdog.Host\\NekoLib.Watchdog.dll",
+    "OldSha256": "D2154167CAF0D4E00807E3B06048199DD99BF6FB7A3EBDA8AE12DAE31971CCFB",
+    "FinalSha256": "D2154167CAF0D4E00807E3B06048199DD99BF6FB7A3EBDA8AE12DAE31971CCFB",
+    "Match": true
+  },
+  {
+    "Publication": "fresh-demo-functional-candidate-05",
+    "RelativePath": "NekoLib.Watchdog.Host\\NekoLib.Watchdog.Host.deps.json",
+    "OldSha256": "D27A382B2E872755D16A8468F0848F56AB6E3FBC3EFD95CBA05ED957892EC9D0",
+    "FinalSha256": "D27A382B2E872755D16A8468F0848F56AB6E3FBC3EFD95CBA05ED957892EC9D0",
+    "Match": true
+  },
+  {
+    "Publication": "fresh-demo-functional-candidate-05",
+    "RelativePath": "NekoLib.Watchdog.Host\\NekoLib.Watchdog.Host.dll",
+    "OldSha256": "03251383DB827E9A32D751CEE3E153CA6D938882C7DDF9476879955DFAF10817",
+    "FinalSha256": "03251383DB827E9A32D751CEE3E153CA6D938882C7DDF9476879955DFAF10817",
+    "Match": true
+  },
+  {
+    "Publication": "fresh-demo-functional-candidate-05",
+    "RelativePath": "NekoLib.Watchdog.Host\\NekoLib.Watchdog.Host.exe",
+    "OldSha256": "AC57EC26AF7B3D7EDA928952792C53C526C9A3BA6EF474B3DEC0376DF2E934BB",
+    "FinalSha256": "AC57EC26AF7B3D7EDA928952792C53C526C9A3BA6EF474B3DEC0376DF2E934BB",
+    "Match": true
+  },
+  {
+    "Publication": "fresh-demo-functional-candidate-05",
+    "RelativePath": "NekoLib.Watchdog.Host\\NekoLib.Watchdog.Host.pdb",
+    "OldSha256": "E3AD6287919EB7ECF04228B0E92BC19BF37604CC79BCD84147B21800CB5A1705",
+    "FinalSha256": "E3AD6287919EB7ECF04228B0E92BC19BF37604CC79BCD84147B21800CB5A1705",
+    "Match": true
+  },
+  {
+    "Publication": "fresh-demo-functional-candidate-05",
+    "RelativePath": "NekoLib.Watchdog.Host\\NekoLib.Watchdog.Host.runtimeconfig.json",
+    "OldSha256": "E3A9D5D0A25CA066E8B70401B5869B5CFC92D16F5FE89B83077CDFD4B7427711",
+    "FinalSha256": "E3A9D5D0A25CA066E8B70401B5869B5CFC92D16F5FE89B83077CDFD4B7427711",
+    "Match": true
+  },
+  {
+    "Publication": "fresh-demo-functional-candidate-05",
+    "RelativePath": "NekoLib.Watchdog.Host\\NekoLib.Watchdog.pdb",
+    "OldSha256": "5B9E57A1F572EDA243B3F9EB5C40E2F34789BDD72502F41134F6E32FE0E580D2",
+    "FinalSha256": "5B9E57A1F572EDA243B3F9EB5C40E2F34789BDD72502F41134F6E32FE0E580D2",
+    "Match": true
+  },
+  {
+    "Publication": "fresh-demo-functional-candidate-05",
+    "RelativePath": "NekoLib.Watchdog.Host\\NekoLib.Watchdog.xml",
+    "OldSha256": "DDDD754FAC5DA3ACE1A9E6D8D778674F9803F534C3D6337E056B65D336BB7CA4",
+    "FinalSha256": "DDDD754FAC5DA3ACE1A9E6D8D778674F9803F534C3D6337E056B65D336BB7CA4",
+    "Match": true
+  },
+  {
+    "Publication": "fresh-demo-functional-candidate-06",
+    "RelativePath": "DungeonMarketplace.Desktop.runtimeconfig.json",
+    "OldSha256": "05917B409D59AF31BC8D3021BC06302A0C21C7D05B449603D6CC9F0301A2B66C",
+    "FinalSha256": "05917B409D59AF31BC8D3021BC06302A0C21C7D05B449603D6CC9F0301A2B66C",
+    "Match": true
+  },
+  {
+    "Publication": "fresh-demo-functional-candidate-06",
+    "RelativePath": "DungeonMarketplace.Desktop.deps.json",
+    "OldSha256": "4DBF9827E85045ADA5721940984BF4D54A3DF0C583EF0A454D36BA5122AEA0BC",
+    "FinalSha256": "4DBF9827E85045ADA5721940984BF4D54A3DF0C583EF0A454D36BA5122AEA0BC",
+    "Match": true
+  },
+  {
+    "Publication": "fresh-demo-functional-candidate-06",
+    "RelativePath": "NekoLib.Core.dll",
+    "OldSha256": "821489A17B226AEEBB36F68F1CCC0EC70D5086066C1DB820BBD19DAE4F61F36F",
+    "FinalSha256": "821489A17B226AEEBB36F68F1CCC0EC70D5086066C1DB820BBD19DAE4F61F36F",
+    "Match": true
+  },
+  {
+    "Publication": "fresh-demo-functional-candidate-06",
+    "RelativePath": "NekoLib.Watchdog.dll",
+    "OldSha256": "D2154167CAF0D4E00807E3B06048199DD99BF6FB7A3EBDA8AE12DAE31971CCFB",
+    "FinalSha256": "D2154167CAF0D4E00807E3B06048199DD99BF6FB7A3EBDA8AE12DAE31971CCFB",
+    "Match": true
+  },
+  {
+    "Publication": "fresh-demo-functional-candidate-06",
+    "RelativePath": "NekoLib.Diagnostics.dll",
+    "OldSha256": "B77C22187AAB358BA5BA6CD96C1ABDDA83F9F38E75CDBB3DDB9C92175FDE1BB5",
+    "FinalSha256": "B77C22187AAB358BA5BA6CD96C1ABDDA83F9F38E75CDBB3DDB9C92175FDE1BB5",
+    "Match": true
+  },
+  {
+    "Publication": "fresh-demo-functional-candidate-06",
+    "RelativePath": "NekoLib.Diagnostics.Windows.dll",
+    "OldSha256": "0A30FAFA6E547CAAA928E41B0E6B7598E2D009ED12D769DA326DA094E8E24C71",
+    "FinalSha256": "0A30FAFA6E547CAAA928E41B0E6B7598E2D009ED12D769DA326DA094E8E24C71",
+    "Match": true
+  },
+  {
+    "Publication": "fresh-demo-functional-candidate-06",
+    "RelativePath": "NekoLib.Watchdog.Host\\NekoLib.Core.dll",
+    "OldSha256": "821489A17B226AEEBB36F68F1CCC0EC70D5086066C1DB820BBD19DAE4F61F36F",
+    "FinalSha256": "821489A17B226AEEBB36F68F1CCC0EC70D5086066C1DB820BBD19DAE4F61F36F",
+    "Match": true
+  },
+  {
+    "Publication": "fresh-demo-functional-candidate-06",
+    "RelativePath": "NekoLib.Watchdog.Host\\NekoLib.Core.pdb",
+    "OldSha256": "9C7207BB71E52E2FE34682810D4CD7AEA78B754F1EA3B7FDCB6BF42B17AB9A81",
+    "FinalSha256": "9C7207BB71E52E2FE34682810D4CD7AEA78B754F1EA3B7FDCB6BF42B17AB9A81",
+    "Match": true
+  },
+  {
+    "Publication": "fresh-demo-functional-candidate-06",
+    "RelativePath": "NekoLib.Watchdog.Host\\NekoLib.Core.xml",
+    "OldSha256": "1064C7DDA0CA72D163BEA951B43EE1AB3CF76A640C90DD5F6972BEF5166E0528",
+    "FinalSha256": "1064C7DDA0CA72D163BEA951B43EE1AB3CF76A640C90DD5F6972BEF5166E0528",
+    "Match": true
+  },
+  {
+    "Publication": "fresh-demo-functional-candidate-06",
+    "RelativePath": "NekoLib.Watchdog.Host\\NekoLib.Pipes.dll",
+    "OldSha256": "78B0CF2754352F6EFAAA8E8B433A0C348B9D69B5C5FF8820D1039D3943E51AFD",
+    "FinalSha256": "78B0CF2754352F6EFAAA8E8B433A0C348B9D69B5C5FF8820D1039D3943E51AFD",
+    "Match": true
+  },
+  {
+    "Publication": "fresh-demo-functional-candidate-06",
+    "RelativePath": "NekoLib.Watchdog.Host\\NekoLib.Pipes.pdb",
+    "OldSha256": "B99C2D18B43EC63CB3DA8B7CE3B59EEC88297946A3CB82A4F57F13F40C72EE23",
+    "FinalSha256": "B99C2D18B43EC63CB3DA8B7CE3B59EEC88297946A3CB82A4F57F13F40C72EE23",
+    "Match": true
+  },
+  {
+    "Publication": "fresh-demo-functional-candidate-06",
+    "RelativePath": "NekoLib.Watchdog.Host\\NekoLib.Pipes.xml",
+    "OldSha256": "52D76EA4CE9F3A97BB42F12DD556A4A7B9E5412868555C292BE7DA58D8D8EFDB",
+    "FinalSha256": "52D76EA4CE9F3A97BB42F12DD556A4A7B9E5412868555C292BE7DA58D8D8EFDB",
+    "Match": true
+  },
+  {
+    "Publication": "fresh-demo-functional-candidate-06",
+    "RelativePath": "NekoLib.Watchdog.Host\\NekoLib.Watchdog.dll",
+    "OldSha256": "D2154167CAF0D4E00807E3B06048199DD99BF6FB7A3EBDA8AE12DAE31971CCFB",
+    "FinalSha256": "D2154167CAF0D4E00807E3B06048199DD99BF6FB7A3EBDA8AE12DAE31971CCFB",
+    "Match": true
+  },
+  {
+    "Publication": "fresh-demo-functional-candidate-06",
+    "RelativePath": "NekoLib.Watchdog.Host\\NekoLib.Watchdog.Host.deps.json",
+    "OldSha256": "D27A382B2E872755D16A8468F0848F56AB6E3FBC3EFD95CBA05ED957892EC9D0",
+    "FinalSha256": "D27A382B2E872755D16A8468F0848F56AB6E3FBC3EFD95CBA05ED957892EC9D0",
+    "Match": true
+  },
+  {
+    "Publication": "fresh-demo-functional-candidate-06",
+    "RelativePath": "NekoLib.Watchdog.Host\\NekoLib.Watchdog.Host.dll",
+    "OldSha256": "03251383DB827E9A32D751CEE3E153CA6D938882C7DDF9476879955DFAF10817",
+    "FinalSha256": "03251383DB827E9A32D751CEE3E153CA6D938882C7DDF9476879955DFAF10817",
+    "Match": true
+  },
+  {
+    "Publication": "fresh-demo-functional-candidate-06",
+    "RelativePath": "NekoLib.Watchdog.Host\\NekoLib.Watchdog.Host.exe",
+    "OldSha256": "AC57EC26AF7B3D7EDA928952792C53C526C9A3BA6EF474B3DEC0376DF2E934BB",
+    "FinalSha256": "AC57EC26AF7B3D7EDA928952792C53C526C9A3BA6EF474B3DEC0376DF2E934BB",
+    "Match": true
+  },
+  {
+    "Publication": "fresh-demo-functional-candidate-06",
+    "RelativePath": "NekoLib.Watchdog.Host\\NekoLib.Watchdog.Host.pdb",
+    "OldSha256": "E3AD6287919EB7ECF04228B0E92BC19BF37604CC79BCD84147B21800CB5A1705",
+    "FinalSha256": "E3AD6287919EB7ECF04228B0E92BC19BF37604CC79BCD84147B21800CB5A1705",
+    "Match": true
+  },
+  {
+    "Publication": "fresh-demo-functional-candidate-06",
+    "RelativePath": "NekoLib.Watchdog.Host\\NekoLib.Watchdog.Host.runtimeconfig.json",
+    "OldSha256": "E3A9D5D0A25CA066E8B70401B5869B5CFC92D16F5FE89B83077CDFD4B7427711",
+    "FinalSha256": "E3A9D5D0A25CA066E8B70401B5869B5CFC92D16F5FE89B83077CDFD4B7427711",
+    "Match": true
+  },
+  {
+    "Publication": "fresh-demo-functional-candidate-06",
+    "RelativePath": "NekoLib.Watchdog.Host\\NekoLib.Watchdog.pdb",
+    "OldSha256": "5B9E57A1F572EDA243B3F9EB5C40E2F34789BDD72502F41134F6E32FE0E580D2",
+    "FinalSha256": "5B9E57A1F572EDA243B3F9EB5C40E2F34789BDD72502F41134F6E32FE0E580D2",
+    "Match": true
+  },
+  {
+    "Publication": "fresh-demo-functional-candidate-06",
+    "RelativePath": "NekoLib.Watchdog.Host\\NekoLib.Watchdog.xml",
+    "OldSha256": "DDDD754FAC5DA3ACE1A9E6D8D778674F9803F534C3D6337E056B65D336BB7CA4",
+    "FinalSha256": "DDDD754FAC5DA3ACE1A9E6D8D778674F9803F534C3D6337E056B65D336BB7CA4",
+    "Match": true
+  },
+  {
+    "Publication": "fresh-demo-functional-candidate-08",
+    "RelativePath": "DungeonMarketplace.Desktop.runtimeconfig.json",
+    "OldSha256": "05917B409D59AF31BC8D3021BC06302A0C21C7D05B449603D6CC9F0301A2B66C",
+    "FinalSha256": "05917B409D59AF31BC8D3021BC06302A0C21C7D05B449603D6CC9F0301A2B66C",
+    "Match": true
+  },
+  {
+    "Publication": "fresh-demo-functional-candidate-08",
+    "RelativePath": "DungeonMarketplace.Desktop.deps.json",
+    "OldSha256": "4DBF9827E85045ADA5721940984BF4D54A3DF0C583EF0A454D36BA5122AEA0BC",
+    "FinalSha256": "4DBF9827E85045ADA5721940984BF4D54A3DF0C583EF0A454D36BA5122AEA0BC",
+    "Match": true
+  },
+  {
+    "Publication": "fresh-demo-functional-candidate-08",
+    "RelativePath": "NekoLib.Core.dll",
+    "OldSha256": "821489A17B226AEEBB36F68F1CCC0EC70D5086066C1DB820BBD19DAE4F61F36F",
+    "FinalSha256": "821489A17B226AEEBB36F68F1CCC0EC70D5086066C1DB820BBD19DAE4F61F36F",
+    "Match": true
+  },
+  {
+    "Publication": "fresh-demo-functional-candidate-08",
+    "RelativePath": "NekoLib.Watchdog.dll",
+    "OldSha256": "D2154167CAF0D4E00807E3B06048199DD99BF6FB7A3EBDA8AE12DAE31971CCFB",
+    "FinalSha256": "D2154167CAF0D4E00807E3B06048199DD99BF6FB7A3EBDA8AE12DAE31971CCFB",
+    "Match": true
+  },
+  {
+    "Publication": "fresh-demo-functional-candidate-08",
+    "RelativePath": "NekoLib.Diagnostics.dll",
+    "OldSha256": "B77C22187AAB358BA5BA6CD96C1ABDDA83F9F38E75CDBB3DDB9C92175FDE1BB5",
+    "FinalSha256": "B77C22187AAB358BA5BA6CD96C1ABDDA83F9F38E75CDBB3DDB9C92175FDE1BB5",
+    "Match": true
+  },
+  {
+    "Publication": "fresh-demo-functional-candidate-08",
+    "RelativePath": "NekoLib.Diagnostics.Windows.dll",
+    "OldSha256": "0A30FAFA6E547CAAA928E41B0E6B7598E2D009ED12D769DA326DA094E8E24C71",
+    "FinalSha256": "0A30FAFA6E547CAAA928E41B0E6B7598E2D009ED12D769DA326DA094E8E24C71",
+    "Match": true
+  },
+  {
+    "Publication": "fresh-demo-functional-candidate-08",
+    "RelativePath": "NekoLib.Watchdog.Host\\NekoLib.Core.dll",
+    "OldSha256": "821489A17B226AEEBB36F68F1CCC0EC70D5086066C1DB820BBD19DAE4F61F36F",
+    "FinalSha256": "821489A17B226AEEBB36F68F1CCC0EC70D5086066C1DB820BBD19DAE4F61F36F",
+    "Match": true
+  },
+  {
+    "Publication": "fresh-demo-functional-candidate-08",
+    "RelativePath": "NekoLib.Watchdog.Host\\NekoLib.Core.pdb",
+    "OldSha256": "9C7207BB71E52E2FE34682810D4CD7AEA78B754F1EA3B7FDCB6BF42B17AB9A81",
+    "FinalSha256": "9C7207BB71E52E2FE34682810D4CD7AEA78B754F1EA3B7FDCB6BF42B17AB9A81",
+    "Match": true
+  },
+  {
+    "Publication": "fresh-demo-functional-candidate-08",
+    "RelativePath": "NekoLib.Watchdog.Host\\NekoLib.Core.xml",
+    "OldSha256": "1064C7DDA0CA72D163BEA951B43EE1AB3CF76A640C90DD5F6972BEF5166E0528",
+    "FinalSha256": "1064C7DDA0CA72D163BEA951B43EE1AB3CF76A640C90DD5F6972BEF5166E0528",
+    "Match": true
+  },
+  {
+    "Publication": "fresh-demo-functional-candidate-08",
+    "RelativePath": "NekoLib.Watchdog.Host\\NekoLib.Pipes.dll",
+    "OldSha256": "78B0CF2754352F6EFAAA8E8B433A0C348B9D69B5C5FF8820D1039D3943E51AFD",
+    "FinalSha256": "78B0CF2754352F6EFAAA8E8B433A0C348B9D69B5C5FF8820D1039D3943E51AFD",
+    "Match": true
+  },
+  {
+    "Publication": "fresh-demo-functional-candidate-08",
+    "RelativePath": "NekoLib.Watchdog.Host\\NekoLib.Pipes.pdb",
+    "OldSha256": "B99C2D18B43EC63CB3DA8B7CE3B59EEC88297946A3CB82A4F57F13F40C72EE23",
+    "FinalSha256": "B99C2D18B43EC63CB3DA8B7CE3B59EEC88297946A3CB82A4F57F13F40C72EE23",
+    "Match": true
+  },
+  {
+    "Publication": "fresh-demo-functional-candidate-08",
+    "RelativePath": "NekoLib.Watchdog.Host\\NekoLib.Pipes.xml",
+    "OldSha256": "52D76EA4CE9F3A97BB42F12DD556A4A7B9E5412868555C292BE7DA58D8D8EFDB",
+    "FinalSha256": "52D76EA4CE9F3A97BB42F12DD556A4A7B9E5412868555C292BE7DA58D8D8EFDB",
+    "Match": true
+  },
+  {
+    "Publication": "fresh-demo-functional-candidate-08",
+    "RelativePath": "NekoLib.Watchdog.Host\\NekoLib.Watchdog.dll",
+    "OldSha256": "D2154167CAF0D4E00807E3B06048199DD99BF6FB7A3EBDA8AE12DAE31971CCFB",
+    "FinalSha256": "D2154167CAF0D4E00807E3B06048199DD99BF6FB7A3EBDA8AE12DAE31971CCFB",
+    "Match": true
+  },
+  {
+    "Publication": "fresh-demo-functional-candidate-08",
+    "RelativePath": "NekoLib.Watchdog.Host\\NekoLib.Watchdog.Host.deps.json",
+    "OldSha256": "D27A382B2E872755D16A8468F0848F56AB6E3FBC3EFD95CBA05ED957892EC9D0",
+    "FinalSha256": "D27A382B2E872755D16A8468F0848F56AB6E3FBC3EFD95CBA05ED957892EC9D0",
+    "Match": true
+  },
+  {
+    "Publication": "fresh-demo-functional-candidate-08",
+    "RelativePath": "NekoLib.Watchdog.Host\\NekoLib.Watchdog.Host.dll",
+    "OldSha256": "03251383DB827E9A32D751CEE3E153CA6D938882C7DDF9476879955DFAF10817",
+    "FinalSha256": "03251383DB827E9A32D751CEE3E153CA6D938882C7DDF9476879955DFAF10817",
+    "Match": true
+  },
+  {
+    "Publication": "fresh-demo-functional-candidate-08",
+    "RelativePath": "NekoLib.Watchdog.Host\\NekoLib.Watchdog.Host.exe",
+    "OldSha256": "AC57EC26AF7B3D7EDA928952792C53C526C9A3BA6EF474B3DEC0376DF2E934BB",
+    "FinalSha256": "AC57EC26AF7B3D7EDA928952792C53C526C9A3BA6EF474B3DEC0376DF2E934BB",
+    "Match": true
+  },
+  {
+    "Publication": "fresh-demo-functional-candidate-08",
+    "RelativePath": "NekoLib.Watchdog.Host\\NekoLib.Watchdog.Host.pdb",
+    "OldSha256": "E3AD6287919EB7ECF04228B0E92BC19BF37604CC79BCD84147B21800CB5A1705",
+    "FinalSha256": "E3AD6287919EB7ECF04228B0E92BC19BF37604CC79BCD84147B21800CB5A1705",
+    "Match": true
+  },
+  {
+    "Publication": "fresh-demo-functional-candidate-08",
+    "RelativePath": "NekoLib.Watchdog.Host\\NekoLib.Watchdog.Host.runtimeconfig.json",
+    "OldSha256": "E3A9D5D0A25CA066E8B70401B5869B5CFC92D16F5FE89B83077CDFD4B7427711",
+    "FinalSha256": "E3A9D5D0A25CA066E8B70401B5869B5CFC92D16F5FE89B83077CDFD4B7427711",
+    "Match": true
+  },
+  {
+    "Publication": "fresh-demo-functional-candidate-08",
+    "RelativePath": "NekoLib.Watchdog.Host\\NekoLib.Watchdog.pdb",
+    "OldSha256": "5B9E57A1F572EDA243B3F9EB5C40E2F34789BDD72502F41134F6E32FE0E580D2",
+    "FinalSha256": "5B9E57A1F572EDA243B3F9EB5C40E2F34789BDD72502F41134F6E32FE0E580D2",
+    "Match": true
+  },
+  {
+    "Publication": "fresh-demo-functional-candidate-08",
+    "RelativePath": "NekoLib.Watchdog.Host\\NekoLib.Watchdog.xml",
+    "OldSha256": "DDDD754FAC5DA3ACE1A9E6D8D778674F9803F534C3D6337E056B65D336BB7CA4",
+    "FinalSha256": "DDDD754FAC5DA3ACE1A9E6D8D778674F9803F534C3D6337E056B65D336BB7CA4",
+    "Match": true
+  },
+  {
+    "Publication": "fresh-demo-functional-candidate-09",
+    "RelativePath": "DungeonMarketplace.Desktop.runtimeconfig.json",
+    "OldSha256": "05917B409D59AF31BC8D3021BC06302A0C21C7D05B449603D6CC9F0301A2B66C",
+    "FinalSha256": "05917B409D59AF31BC8D3021BC06302A0C21C7D05B449603D6CC9F0301A2B66C",
+    "Match": true
+  },
+  {
+    "Publication": "fresh-demo-functional-candidate-09",
+    "RelativePath": "DungeonMarketplace.Desktop.deps.json",
+    "OldSha256": "4DBF9827E85045ADA5721940984BF4D54A3DF0C583EF0A454D36BA5122AEA0BC",
+    "FinalSha256": "4DBF9827E85045ADA5721940984BF4D54A3DF0C583EF0A454D36BA5122AEA0BC",
+    "Match": true
+  },
+  {
+    "Publication": "fresh-demo-functional-candidate-09",
+    "RelativePath": "NekoLib.Core.dll",
+    "OldSha256": "821489A17B226AEEBB36F68F1CCC0EC70D5086066C1DB820BBD19DAE4F61F36F",
+    "FinalSha256": "821489A17B226AEEBB36F68F1CCC0EC70D5086066C1DB820BBD19DAE4F61F36F",
+    "Match": true
+  },
+  {
+    "Publication": "fresh-demo-functional-candidate-09",
+    "RelativePath": "NekoLib.Watchdog.dll",
+    "OldSha256": "D2154167CAF0D4E00807E3B06048199DD99BF6FB7A3EBDA8AE12DAE31971CCFB",
+    "FinalSha256": "D2154167CAF0D4E00807E3B06048199DD99BF6FB7A3EBDA8AE12DAE31971CCFB",
+    "Match": true
+  },
+  {
+    "Publication": "fresh-demo-functional-candidate-09",
+    "RelativePath": "NekoLib.Diagnostics.dll",
+    "OldSha256": "B77C22187AAB358BA5BA6CD96C1ABDDA83F9F38E75CDBB3DDB9C92175FDE1BB5",
+    "FinalSha256": "B77C22187AAB358BA5BA6CD96C1ABDDA83F9F38E75CDBB3DDB9C92175FDE1BB5",
+    "Match": true
+  },
+  {
+    "Publication": "fresh-demo-functional-candidate-09",
+    "RelativePath": "NekoLib.Diagnostics.Windows.dll",
+    "OldSha256": "0A30FAFA6E547CAAA928E41B0E6B7598E2D009ED12D769DA326DA094E8E24C71",
+    "FinalSha256": "0A30FAFA6E547CAAA928E41B0E6B7598E2D009ED12D769DA326DA094E8E24C71",
+    "Match": true
+  },
+  {
+    "Publication": "fresh-demo-functional-candidate-09",
+    "RelativePath": "NekoLib.Watchdog.Host\\NekoLib.Core.dll",
+    "OldSha256": "821489A17B226AEEBB36F68F1CCC0EC70D5086066C1DB820BBD19DAE4F61F36F",
+    "FinalSha256": "821489A17B226AEEBB36F68F1CCC0EC70D5086066C1DB820BBD19DAE4F61F36F",
+    "Match": true
+  },
+  {
+    "Publication": "fresh-demo-functional-candidate-09",
+    "RelativePath": "NekoLib.Watchdog.Host\\NekoLib.Core.pdb",
+    "OldSha256": "9C7207BB71E52E2FE34682810D4CD7AEA78B754F1EA3B7FDCB6BF42B17AB9A81",
+    "FinalSha256": "9C7207BB71E52E2FE34682810D4CD7AEA78B754F1EA3B7FDCB6BF42B17AB9A81",
+    "Match": true
+  },
+  {
+    "Publication": "fresh-demo-functional-candidate-09",
+    "RelativePath": "NekoLib.Watchdog.Host\\NekoLib.Core.xml",
+    "OldSha256": "1064C7DDA0CA72D163BEA951B43EE1AB3CF76A640C90DD5F6972BEF5166E0528",
+    "FinalSha256": "1064C7DDA0CA72D163BEA951B43EE1AB3CF76A640C90DD5F6972BEF5166E0528",
+    "Match": true
+  },
+  {
+    "Publication": "fresh-demo-functional-candidate-09",
+    "RelativePath": "NekoLib.Watchdog.Host\\NekoLib.Pipes.dll",
+    "OldSha256": "78B0CF2754352F6EFAAA8E8B433A0C348B9D69B5C5FF8820D1039D3943E51AFD",
+    "FinalSha256": "78B0CF2754352F6EFAAA8E8B433A0C348B9D69B5C5FF8820D1039D3943E51AFD",
+    "Match": true
+  },
+  {
+    "Publication": "fresh-demo-functional-candidate-09",
+    "RelativePath": "NekoLib.Watchdog.Host\\NekoLib.Pipes.pdb",
+    "OldSha256": "B99C2D18B43EC63CB3DA8B7CE3B59EEC88297946A3CB82A4F57F13F40C72EE23",
+    "FinalSha256": "B99C2D18B43EC63CB3DA8B7CE3B59EEC88297946A3CB82A4F57F13F40C72EE23",
+    "Match": true
+  },
+  {
+    "Publication": "fresh-demo-functional-candidate-09",
+    "RelativePath": "NekoLib.Watchdog.Host\\NekoLib.Pipes.xml",
+    "OldSha256": "52D76EA4CE9F3A97BB42F12DD556A4A7B9E5412868555C292BE7DA58D8D8EFDB",
+    "FinalSha256": "52D76EA4CE9F3A97BB42F12DD556A4A7B9E5412868555C292BE7DA58D8D8EFDB",
+    "Match": true
+  },
+  {
+    "Publication": "fresh-demo-functional-candidate-09",
+    "RelativePath": "NekoLib.Watchdog.Host\\NekoLib.Watchdog.dll",
+    "OldSha256": "D2154167CAF0D4E00807E3B06048199DD99BF6FB7A3EBDA8AE12DAE31971CCFB",
+    "FinalSha256": "D2154167CAF0D4E00807E3B06048199DD99BF6FB7A3EBDA8AE12DAE31971CCFB",
+    "Match": true
+  },
+  {
+    "Publication": "fresh-demo-functional-candidate-09",
+    "RelativePath": "NekoLib.Watchdog.Host\\NekoLib.Watchdog.Host.deps.json",
+    "OldSha256": "D27A382B2E872755D16A8468F0848F56AB6E3FBC3EFD95CBA05ED957892EC9D0",
+    "FinalSha256": "D27A382B2E872755D16A8468F0848F56AB6E3FBC3EFD95CBA05ED957892EC9D0",
+    "Match": true
+  },
+  {
+    "Publication": "fresh-demo-functional-candidate-09",
+    "RelativePath": "NekoLib.Watchdog.Host\\NekoLib.Watchdog.Host.dll",
+    "OldSha256": "03251383DB827E9A32D751CEE3E153CA6D938882C7DDF9476879955DFAF10817",
+    "FinalSha256": "03251383DB827E9A32D751CEE3E153CA6D938882C7DDF9476879955DFAF10817",
+    "Match": true
+  },
+  {
+    "Publication": "fresh-demo-functional-candidate-09",
+    "RelativePath": "NekoLib.Watchdog.Host\\NekoLib.Watchdog.Host.exe",
+    "OldSha256": "AC57EC26AF7B3D7EDA928952792C53C526C9A3BA6EF474B3DEC0376DF2E934BB",
+    "FinalSha256": "AC57EC26AF7B3D7EDA928952792C53C526C9A3BA6EF474B3DEC0376DF2E934BB",
+    "Match": true
+  },
+  {
+    "Publication": "fresh-demo-functional-candidate-09",
+    "RelativePath": "NekoLib.Watchdog.Host\\NekoLib.Watchdog.Host.pdb",
+    "OldSha256": "E3AD6287919EB7ECF04228B0E92BC19BF37604CC79BCD84147B21800CB5A1705",
+    "FinalSha256": "E3AD6287919EB7ECF04228B0E92BC19BF37604CC79BCD84147B21800CB5A1705",
+    "Match": true
+  },
+  {
+    "Publication": "fresh-demo-functional-candidate-09",
+    "RelativePath": "NekoLib.Watchdog.Host\\NekoLib.Watchdog.Host.runtimeconfig.json",
+    "OldSha256": "E3A9D5D0A25CA066E8B70401B5869B5CFC92D16F5FE89B83077CDFD4B7427711",
+    "FinalSha256": "E3A9D5D0A25CA066E8B70401B5869B5CFC92D16F5FE89B83077CDFD4B7427711",
+    "Match": true
+  },
+  {
+    "Publication": "fresh-demo-functional-candidate-09",
+    "RelativePath": "NekoLib.Watchdog.Host\\NekoLib.Watchdog.pdb",
+    "OldSha256": "5B9E57A1F572EDA243B3F9EB5C40E2F34789BDD72502F41134F6E32FE0E580D2",
+    "FinalSha256": "5B9E57A1F572EDA243B3F9EB5C40E2F34789BDD72502F41134F6E32FE0E580D2",
+    "Match": true
+  },
+  {
+    "Publication": "fresh-demo-functional-candidate-09",
+    "RelativePath": "NekoLib.Watchdog.Host\\NekoLib.Watchdog.xml",
+    "OldSha256": "DDDD754FAC5DA3ACE1A9E6D8D778674F9803F534C3D6337E056B65D336BB7CA4",
+    "FinalSha256": "DDDD754FAC5DA3ACE1A9E6D8D778674F9803F534C3D6337E056B65D336BB7CA4",
+    "Match": true
+  }
+]

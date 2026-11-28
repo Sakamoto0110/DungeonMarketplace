@@ -1,0 +1,70 @@
+{
+  "Utc": "2026-11-28T05:37:23.3111410+00:00",
+  "Scope": "Selected original prepared files and retained e313 protected-file identity check after dedicated f5b8 setup; hashes only, no provider access or key decryption.",
+  "Passed": true,
+  "Checks": [
+    {
+      "Baseline": "prepared-six-file-baseline.json",
+      "Path": "installation.json",
+      "Bytes": 286,
+      "Sha256": "882C12D0B870FE7EEC5777F312C2D0D69E2E78A3FD1BE6EF676CD1763A09EA3E",
+      "Passed": true
+    },
+    {
+      "Baseline": "prepared-six-file-baseline.json",
+      "Path": "marketplace.accdb",
+      "Bytes": 1630208,
+      "Sha256": "926543E58C8B39DE48596B03D894097AA4A187AF5F54E4DF03B4ADF632BCBFE1",
+      "Passed": true
+    },
+    {
+      "Baseline": "prepared-six-file-baseline.json",
+      "Path": "pcb-a-journal.json",
+      "Bytes": 425,
+      "Sha256": "FB738FAFA1C291C5A1760E7F4951C92F348E1A2733AC98066BF5A0734499C83B",
+      "Passed": true
+    },
+    {
+      "Baseline": "prepared-six-file-baseline.json",
+      "Path": "pcb-b-journal.json",
+      "Bytes": 422,
+      "Sha256": "8C3A745758F5722C7C6C09DC0B2E237E8756F7C24F826C08EAED02AA9215F774",
+      "Passed": true
+    },
+    {
+      "Baseline": "prepared-six-file-baseline.json",
+      "Path": "fresh-demo.dpapi",
+      "Bytes": 790,
+      "Sha256": "33A99035A8CF84C7E32E4EEBC94BE808327684EC0C3EF38EAFB7EE2D0A2BF9A4",
+      "Passed": true
+    },
+    {
+      "Baseline": "prepared-six-file-baseline.json",
+      "Path": "identity.dpapi",
+      "Bytes": 438,
+      "Sha256": "2776AB41A9AE1418CA7162A69852314FFB00E13327F0DE5BEB2358C46A54294E",
+      "Passed": true
+    },
+    {
+      "Baseline": "retained-fixture-protected-baseline.json",
+      "Path": "fresh-demo.dpapi",
+      "Bytes": 790,
+      "Sha256": "6A0E9969B20DA5AF0005CC924FA59EB573D220AB4052DF378C989897FFE3A5B3",
+      "Passed": true
+    },
+    {
+      "Baseline": "retained-fixture-protected-baseline.json",
+      "Path": "identity.dpapi",
+      "Bytes": 422,
+      "Sha256": "7ED695C4BD68450B6FDEB28ED4AFDADDE0CA21EC8BACFF0654F3F54016E4B357",
+      "Passed": true
+    },
+    {
+      "Baseline": "retained-fixture-protected-baseline.json",
+      "Path": "synthetic-account.dpapi",
+      "Bytes": 278,
+      "Sha256": "3B7E415E4198568FB394CD6FCD0D6C6F8DEB015B5ED1C12799F7B3A6031132B0",
+      "Passed": true
+    }
+  ]
+}

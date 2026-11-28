@@ -1,0 +1,1055 @@
+{
+  "Passed": true,
+  "Scenario": "functional-stocked-ui",
+  "Pid": 37904,
+  "ElapsedMs": 62261,
+  "Steps": [
+    {
+      "Id": "login-neko-su-0",
+      "Passed": true,
+      "Utc": "2026-11-25T13:49:24.202383+00:00",
+      "Evidence": {
+        "LastAuthenticationResult": 0,
+        "User": {
+          "UserId": "63e4233c-6ff8-4fcb-b37c-55dfb5a067ee",
+          "Username": "neko-su",
+          "Role": 3
+        }
+      }
+    },
+    {
+      "Id": "fresh-sixteen-channel-addresses",
+      "Passed": true,
+      "Utc": "2026-11-25T13:49:24.2801081+00:00",
+      "Evidence": {
+        "Configured": [
+          {
+            "SlotId": "e1872d0f-2437-421e-b05d-33ca728b79a3",
+            "Kind": 0,
+            "BoardId": "PCB-A",
+            "Address": 0,
+            "Label": "S1",
+            "ProductId": null,
+            "ExemplarId": null,
+            "Capacity": 10,
+            "OnHand": 0,
+            "Held": 0,
+            "Enabled": true,
+            "Busy": false,
+            "HasUnknown": false,
+            "Revision": 1
+          },
+          {
+            "SlotId": "c1916556-acdd-482d-8fa2-2308a104581b",
+            "Kind": 0,
+            "BoardId": "PCB-A",
+            "Address": 1,
+            "Label": "S2",
+            "ProductId": null,
+            "ExemplarId": null,
+            "Capacity": 10,
+            "OnHand": 0,
+            "Held": 0,
+            "Enabled": true,
+            "Busy": false,
+            "HasUnknown": false,
+            "Revision": 1
+          },
+          {
+            "SlotId": "982a30a4-a840-4c39-9d3c-6b18b75335a2",
+            "Kind": 0,
+            "BoardId": "PCB-A",
+            "Address": 2,
+            "Label": "S3",
+            "ProductId": null,
+            "ExemplarId": null,
+            "Capacity": 10,
+            "OnHand": 0,
+            "Held": 0,
+            "Enabled": true,
+            "Busy": false,
+            "HasUnknown": false,
+            "Revision": 1
+          },
+          {
+            "SlotId": "e776a910-a99b-4b26-8ac4-7e61ee3cbddc",
+            "Kind": 0,
+            "BoardId": "PCB-A",
+            "Address": 3,
+            "Label": "S4",
+            "ProductId": null,
+            "ExemplarId": null,
+            "Capacity": 10,
+            "OnHand": 0,
+            "Held": 0,
+            "Enabled": true,
+            "Busy": false,
+            "HasUnknown": false,
+            "Revision": 1
+          },
+          {
+            "SlotId": "f5c08436-8633-49f2-9384-fc093017b84f",
+            "Kind": 0,
+            "BoardId": "PCB-A",
+            "Address": 4,
+            "Label": "S5",
+            "ProductId": null,
+            "ExemplarId": null,
+            "Capacity": 10,
+            "OnHand": 0,
+            "Held": 0,
+            "Enabled": true,
+            "Busy": false,
+            "HasUnknown": false,
+            "Revision": 1
+          },
+          {
+            "SlotId": "ee4de7c0-a0fb-4e2c-b1a5-6d13895a2396",
+            "Kind": 0,
+            "BoardId": "PCB-A",
+            "Address": 5,
+            "Label": "S6",
+            "ProductId": null,
+            "ExemplarId": null,
+            "Capacity": 10,
+            "OnHand": 0,
+            "Held": 0,
+            "Enabled": true,
+            "Busy": false,
+            "HasUnknown": false,
+            "Revision": 1
+          },
+          {
+            "SlotId": "fc5031d1-69a2-49c3-93c6-d62fc4750e37",
+            "Kind": 0,
+            "BoardId": "PCB-A",
+            "Address": 6,
+            "Label": "S7",
+            "ProductId": null,
+            "ExemplarId": null,
+            "Capacity": 10,
+            "OnHand": 0,
+            "Held": 0,
+            "Enabled": true,
+            "Busy": false,
+            "HasUnknown": false,
+            "Revision": 1
+          },
+          {
+            "SlotId": "4164858b-834c-4454-a673-dd8e8f23c536",
+            "Kind": 0,
+            "BoardId": "PCB-A",
+            "Address": 7,
+            "Label": "S8",
+            "ProductId": null,
+            "ExemplarId": null,
+            "Capacity": 10,
+            "OnHand": 0,
+            "Held": 0,
+            "Enabled": true,
+            "Busy": false,
+            "HasUnknown": false,
+            "Revision": 1
+          },
+          {
+            "SlotId": "eea509e1-fc86-43d6-b73f-655d1db67377",
+            "Kind": 0,
+            "BoardId": "PCB-A",
+            "Address": 8,
+            "Label": "S9",
+            "ProductId": null,
+            "ExemplarId": null,
+            "Capacity": 10,
+            "OnHand": 0,
+            "Held": 0,
+            "Enabled": true,
+            "Busy": false,
+            "HasUnknown": false,
+            "Revision": 1
+          },
+          {
+            "SlotId": "26a27ee3-30a3-45e7-9abe-28df77fc952d",
+            "Kind": 0,
+            "BoardId": "PCB-A",
+            "Address": 9,
+            "Label": "S10",
+            "ProductId": null,
+            "ExemplarId": null,
+            "Capacity": 10,
+            "OnHand": 0,
+            "Held": 0,
+            "Enabled": true,
+            "Busy": false,
+            "HasUnknown": false,
+            "Revision": 1
+          },
+          {
+            "SlotId": "aaa92a40-09cc-420a-afdf-480ca36e5b55",
+            "Kind": 0,
+            "BoardId": "PCB-A",
+            "Address": 10,
+            "Label": "S11",
+            "ProductId": null,
+            "ExemplarId": null,
+            "Capacity": 10,
+            "OnHand": 0,
+            "Held": 0,
+            "Enabled": true,
+            "Busy": false,
+            "HasUnknown": false,
+            "Revision": 1
+          },
+          {
+            "SlotId": "6c9bfb56-118d-4aca-a0b3-4d81f2796b76",
+            "Kind": 0,
+            "BoardId": "PCB-A",
+            "Address": 11,
+            "Label": "S12",
+            "ProductId": null,
+            "ExemplarId": null,
+            "Capacity": 10,
+            "OnHand": 0,
+            "Held": 0,
+            "Enabled": true,
+            "Busy": false,
+            "HasUnknown": false,
+            "Revision": 1
+          },
+          {
+            "SlotId": "5bfe030a-cc32-4072-b7b0-f073a142a56f",
+            "Kind": 0,
+            "BoardId": "PCB-A",
+            "Address": 12,
+            "Label": "S13",
+            "ProductId": null,
+            "ExemplarId": null,
+            "Capacity": 10,
+            "OnHand": 0,
+            "Held": 0,
+            "Enabled": true,
+            "Busy": false,
+            "HasUnknown": false,
+            "Revision": 1
+          },
+          {
+            "SlotId": "250b6f03-e107-4820-b00b-145660e7628a",
+            "Kind": 0,
+            "BoardId": "PCB-A",
+            "Address": 13,
+            "Label": "S14",
+            "ProductId": null,
+            "ExemplarId": null,
+            "Capacity": 10,
+            "OnHand": 0,
+            "Held": 0,
+            "Enabled": true,
+            "Busy": false,
+            "HasUnknown": false,
+            "Revision": 1
+          },
+          {
+            "SlotId": "713f31d8-f8c8-4b91-adbd-89ca8b86d403",
+            "Kind": 0,
+            "BoardId": "PCB-A",
+            "Address": 14,
+            "Label": "S15",
+            "ProductId": null,
+            "ExemplarId": null,
+            "Capacity": 10,
+            "OnHand": 0,
+            "Held": 0,
+            "Enabled": true,
+            "Busy": false,
+            "HasUnknown": false,
+            "Revision": 1
+          },
+          {
+            "SlotId": "e40c58d8-a0a7-433c-ac52-f276f001369c",
+            "Kind": 0,
+            "BoardId": "PCB-A",
+            "Address": 15,
+            "Label": "S16",
+            "ProductId": null,
+            "ExemplarId": null,
+            "Capacity": 10,
+            "OnHand": 0,
+            "Held": 0,
+            "Enabled": true,
+            "Busy": false,
+            "HasUnknown": false,
+            "Revision": 1
+          }
+        ],
+        "Scope": "New empty fixture only; existing installations are not expanded/reset"
+      }
+    },
+    {
+      "Id": "ui-customer-registration",
+      "Passed": true,
+      "Utc": "2026-11-25T13:49:25.7067535+00:00",
+      "Evidence": {
+        "registered": true,
+        "LastAuthenticationResult": 0,
+        "Wallet": {
+          "UserId": "c56ce6c7-49a7-4394-9586-7f2242ef4c51",
+          "PostedCredits": 1000,
+          "HeldCredits": 0,
+          "AvailableCredits": 1000
+        }
+      }
+    },
+    {
+      "Id": "actual-back-restores-spring-state",
+      "Passed": true,
+      "Utc": "2026-11-25T13:49:26.7099325+00:00",
+      "Evidence": {
+        "State": {
+          "Slot": {
+            "SlotId": "e1872d0f-2437-421e-b05d-33ca728b79a3",
+            "Kind": 0,
+            "BoardId": "PCB-A",
+            "Address": 0,
+            "Label": "S1",
+            "ProductId": "302bf0ab-dc92-40f3-bf71-7e9adcd5ab4f",
+            "ExemplarId": null,
+            "Capacity": 10,
+            "OnHand": 2,
+            "Held": 0,
+            "Enabled": true,
+            "Busy": false,
+            "HasUnknown": false,
+            "Revision": 3
+          },
+          "Product": {
+            "ProductId": "302bf0ab-dc92-40f3-bf71-7e9adcd5ab4f",
+            "Name": "Oil of Etherealness",
+            "PriceCredits": 10
+          },
+          "Quantity": 2,
+          "QuantityDraft": "2",
+          "CanBuy": true,
+          "TotalCredits": 20,
+          "VisibleChannels": [
+            {
+              "SlotId": "e1872d0f-2437-421e-b05d-33ca728b79a3",
+              "Label": "S1",
+              "Address": 0,
+              "OnHand": 2,
+              "Held": 0,
+              "Enabled": true,
+              "Busy": false,
+              "HasUnknown": false
+            },
+            {
+              "SlotId": "e40c58d8-a0a7-433c-ac52-f276f001369c",
+              "Label": "S16",
+              "Address": 15,
+              "OnHand": 1,
+              "Held": 0,
+              "Enabled": true,
+              "Busy": false,
+              "HasUnknown": false
+            }
+          ],
+          "ConfiguredChannels": 16,
+          "PhysicalChannelLimit": 16,
+          "StateCaptureCount": 1,
+          "StateRestoreCount": 1,
+          "LastNavigationWasBack": true,
+          "List": {
+            "Left": 28,
+            "Top": 77,
+            "Width": 748,
+            "Height": 68,
+            "FullyInPage": true
+          },
+          "Summary": {
+            "Left": 28,
+            "Top": 157,
+            "Width": 748,
+            "Height": 172,
+            "FullyInPage": true
+          },
+          "Buy": {
+            "Left": 572,
+            "Top": 273,
+            "Width": 204,
+            "Height": 56,
+            "FullyInPage": true
+          },
+          "QuantityControl": {
+            "Left": 662,
+            "Top": 224,
+            "Width": 66,
+            "Height": 41,
+            "FullyInPage": true
+          },
+          "ScrollOffset": 70,
+          "ScrollableHeight": 312,
+          "Wheel": {
+            "Animating": false,
+            "Target": 0,
+            "HasAnimatedProperties": false,
+            "Offset": 70,
+            "AnimationsEnabled": true
+          },
+          "Input": [
+            {
+              "Utc": "2026-11-25T13:49:25.8599799+00:00",
+              "Kind": "ScrollOffsetObserved",
+              "Delta": 0,
+              "Offset": 0,
+              "SlotId": "e1872d0f-2437-421e-b05d-33ca728b79a3",
+              "Quantity": 1
+            },
+            {
+              "Utc": "2026-11-25T13:49:25.8819923+00:00",
+              "Kind": "ScrollOffsetObserved",
+              "Delta": 0,
+              "Offset": 0,
+              "SlotId": "e1872d0f-2437-421e-b05d-33ca728b79a3",
+              "Quantity": 2
+            },
+            {
+              "Utc": "2026-11-25T13:49:25.9020371+00:00",
+              "Kind": "ScrollOffsetObserved",
+              "Delta": 0,
+              "Offset": 0,
+              "SlotId": "e1872d0f-2437-421e-b05d-33ca728b79a3",
+              "Quantity": 2
+            },
+            {
+              "Utc": "2026-11-25T13:49:25.9244491+00:00",
+              "Kind": "ScrollOffsetObserved",
+              "Delta": 0,
+              "Offset": 0,
+              "SlotId": "e1872d0f-2437-421e-b05d-33ca728b79a3",
+              "Quantity": 2
+            },
+            {
+              "Utc": "2026-11-25T13:49:26.0831435+00:00",
+              "Kind": "ScrollOffsetObserved",
+              "Delta": 0,
+              "Offset": 70,
+              "SlotId": "e1872d0f-2437-421e-b05d-33ca728b79a3",
+              "Quantity": 2
+            }
+          ],
+          "Layout": "One column; only stocked assigned channels in addresses0..15; list alone scrolls; selection controls are pinned"
+        },
+        "WeakInstanceRetainedWhileAlive": true,
+        "ActualNavigation": "NavigationService.GoBackAsync; not forward SwitchPage",
+        "Input": "Programmatic offset; not native touch or wheel"
+      }
+    },
+    {
+      "Id": "actual-reuse-policies",
+      "Passed": true,
+      "Utc": "2026-11-25T13:49:26.8136074+00:00",
+      "Evidence": {
+        "HomeStrongReused": true,
+        "WalletFirstDisposed": true,
+        "WalletTransientChanged": true,
+        "LoadPolicies": "Actual Navigation logs: Home/Wallet ShowImmediately; Spring LoadBeforeShow; Locker LoadInBackground"
+      }
+    },
+    {
+      "Id": "mixed-stocked-only-list",
+      "Passed": true,
+      "Utc": "2026-11-25T13:49:27.1861558+00:00",
+      "Evidence": {
+        "Selection": {
+          "Slot": {
+            "SlotId": "e1872d0f-2437-421e-b05d-33ca728b79a3",
+            "Kind": 0,
+            "BoardId": "PCB-A",
+            "Address": 0,
+            "Label": "S1",
+            "ProductId": "302bf0ab-dc92-40f3-bf71-7e9adcd5ab4f",
+            "ExemplarId": null,
+            "Capacity": 10,
+            "OnHand": 2,
+            "Held": 0,
+            "Enabled": true,
+            "Busy": false,
+            "HasUnknown": false,
+            "Revision": 3
+          },
+          "Product": {
+            "ProductId": "302bf0ab-dc92-40f3-bf71-7e9adcd5ab4f",
+            "Name": "Oil of Etherealness",
+            "PriceCredits": 10
+          },
+          "Quantity": 2,
+          "QuantityDraft": "2",
+          "CanBuy": true,
+          "TotalCredits": 20,
+          "VisibleChannels": [
+            {
+              "SlotId": "e1872d0f-2437-421e-b05d-33ca728b79a3",
+              "Label": "S1",
+              "Address": 0,
+              "OnHand": 2,
+              "Held": 0,
+              "Enabled": true,
+              "Busy": false,
+              "HasUnknown": false
+            },
+            {
+              "SlotId": "e40c58d8-a0a7-433c-ac52-f276f001369c",
+              "Label": "S16",
+              "Address": 15,
+              "OnHand": 1,
+              "Held": 0,
+              "Enabled": true,
+              "Busy": false,
+              "HasUnknown": false
+            }
+          ],
+          "ConfiguredChannels": 16,
+          "PhysicalChannelLimit": 16,
+          "StateCaptureCount": 2,
+          "StateRestoreCount": 1,
+          "LastNavigationWasBack": false,
+          "List": {
+            "Left": 28,
+            "Top": 112,
+            "Width": 1024,
+            "Height": 1221,
+            "FullyInPage": true
+          },
+          "Summary": {
+            "Left": 28,
+            "Top": 1345,
+            "Width": 1024,
+            "Height": 172,
+            "FullyInPage": true
+          },
+          "Buy": {
+            "Left": 848,
+            "Top": 1461,
+            "Width": 204,
+            "Height": 56,
+            "FullyInPage": true
+          },
+          "QuantityControl": {
+            "Left": 938,
+            "Top": 1412,
+            "Width": 66,
+            "Height": 41,
+            "FullyInPage": true
+          },
+          "ScrollOffset": 0,
+          "ScrollableHeight": 0,
+          "Wheel": {
+            "Animating": false,
+            "Target": 0,
+            "HasAnimatedProperties": false,
+            "Offset": 0,
+            "AnimationsEnabled": true
+          },
+          "Input": [
+            {
+              "Utc": "2026-11-25T13:49:25.8599799+00:00",
+              "Kind": "ScrollOffsetObserved",
+              "Delta": 0,
+              "Offset": 0,
+              "SlotId": "e1872d0f-2437-421e-b05d-33ca728b79a3",
+              "Quantity": 1
+            },
+            {
+              "Utc": "2026-11-25T13:49:25.8819923+00:00",
+              "Kind": "ScrollOffsetObserved",
+              "Delta": 0,
+              "Offset": 0,
+              "SlotId": "e1872d0f-2437-421e-b05d-33ca728b79a3",
+              "Quantity": 2
+            },
+            {
+              "Utc": "2026-11-25T13:49:25.9020371+00:00",
+              "Kind": "ScrollOffsetObserved",
+              "Delta": 0,
+              "Offset": 0,
+              "SlotId": "e1872d0f-2437-421e-b05d-33ca728b79a3",
+              "Quantity": 2
+            },
+            {
+              "Utc": "2026-11-25T13:49:25.9244491+00:00",
+              "Kind": "ScrollOffsetObserved",
+              "Delta": 0,
+              "Offset": 0,
+              "SlotId": "e1872d0f-2437-421e-b05d-33ca728b79a3",
+              "Quantity": 2
+            },
+            {
+              "Utc": "2026-11-25T13:49:26.0831435+00:00",
+              "Kind": "ScrollOffsetObserved",
+              "Delta": 0,
+              "Offset": 70,
+              "SlotId": "e1872d0f-2437-421e-b05d-33ca728b79a3",
+              "Quantity": 2
+            },
+            {
+              "Utc": "2026-11-25T13:49:26.9844539+00:00",
+              "Kind": "ScrollOffsetObserved",
+              "Delta": 0,
+              "Offset": 0,
+              "SlotId": "e1872d0f-2437-421e-b05d-33ca728b79a3",
+              "Quantity": 2
+            }
+          ],
+          "Layout": "One column; only stocked assigned channels in addresses0..15; list alone scrolls; selection controls are pinned"
+        },
+        "Scope": "Fourteen actual empty channels hidden; upper physical address15 is S16"
+      }
+    },
+    {
+      "Id": "emptied-sixteen-hidden-selection-reconciled",
+      "Passed": true,
+      "Utc": "2026-11-25T13:50:09.1042557+00:00",
+      "Evidence": {
+        "Selection": {
+          "Slot": {
+            "SlotId": "e1872d0f-2437-421e-b05d-33ca728b79a3",
+            "Kind": 0,
+            "BoardId": "PCB-A",
+            "Address": 0,
+            "Label": "S1",
+            "ProductId": "302bf0ab-dc92-40f3-bf71-7e9adcd5ab4f",
+            "ExemplarId": null,
+            "Capacity": 10,
+            "OnHand": 2,
+            "Held": 0,
+            "Enabled": true,
+            "Busy": false,
+            "HasUnknown": false,
+            "Revision": 3
+          },
+          "Product": {
+            "ProductId": "302bf0ab-dc92-40f3-bf71-7e9adcd5ab4f",
+            "Name": "Oil of Etherealness",
+            "PriceCredits": 10
+          },
+          "Quantity": 1,
+          "QuantityDraft": "1",
+          "CanBuy": true,
+          "TotalCredits": 10,
+          "VisibleChannels": [
+            {
+              "SlotId": "e1872d0f-2437-421e-b05d-33ca728b79a3",
+              "Label": "S1",
+              "Address": 0,
+              "OnHand": 2,
+              "Held": 0,
+              "Enabled": true,
+              "Busy": false,
+              "HasUnknown": false
+            }
+          ],
+          "ConfiguredChannels": 16,
+          "PhysicalChannelLimit": 16,
+          "StateCaptureCount": 3,
+          "StateRestoreCount": 1,
+          "LastNavigationWasBack": false,
+          "List": {
+            "Left": 28,
+            "Top": 112,
+            "Width": 1024,
+            "Height": 1221,
+            "FullyInPage": true
+          },
+          "Summary": {
+            "Left": 28,
+            "Top": 1345,
+            "Width": 1024,
+            "Height": 172,
+            "FullyInPage": true
+          },
+          "Buy": {
+            "Left": 848,
+            "Top": 1461,
+            "Width": 204,
+            "Height": 56,
+            "FullyInPage": true
+          },
+          "QuantityControl": {
+            "Left": 938,
+            "Top": 1412,
+            "Width": 66,
+            "Height": 41,
+            "FullyInPage": true
+          },
+          "ScrollOffset": 0,
+          "ScrollableHeight": 0,
+          "Wheel": {
+            "Animating": false,
+            "Target": 0,
+            "HasAnimatedProperties": false,
+            "Offset": 0,
+            "AnimationsEnabled": true
+          },
+          "Input": [
+            {
+              "Utc": "2026-11-25T13:49:25.8599799+00:00",
+              "Kind": "ScrollOffsetObserved",
+              "Delta": 0,
+              "Offset": 0,
+              "SlotId": "e1872d0f-2437-421e-b05d-33ca728b79a3",
+              "Quantity": 1
+            },
+            {
+              "Utc": "2026-11-25T13:49:25.8819923+00:00",
+              "Kind": "ScrollOffsetObserved",
+              "Delta": 0,
+              "Offset": 0,
+              "SlotId": "e1872d0f-2437-421e-b05d-33ca728b79a3",
+              "Quantity": 2
+            },
+            {
+              "Utc": "2026-11-25T13:49:25.9020371+00:00",
+              "Kind": "ScrollOffsetObserved",
+              "Delta": 0,
+              "Offset": 0,
+              "SlotId": "e1872d0f-2437-421e-b05d-33ca728b79a3",
+              "Quantity": 2
+            },
+            {
+              "Utc": "2026-11-25T13:49:25.9244491+00:00",
+              "Kind": "ScrollOffsetObserved",
+              "Delta": 0,
+              "Offset": 0,
+              "SlotId": "e1872d0f-2437-421e-b05d-33ca728b79a3",
+              "Quantity": 2
+            },
+            {
+              "Utc": "2026-11-25T13:49:26.0831435+00:00",
+              "Kind": "ScrollOffsetObserved",
+              "Delta": 0,
+              "Offset": 70,
+              "SlotId": "e1872d0f-2437-421e-b05d-33ca728b79a3",
+              "Quantity": 2
+            },
+            {
+              "Utc": "2026-11-25T13:49:26.9844539+00:00",
+              "Kind": "ScrollOffsetObserved",
+              "Delta": 0,
+              "Offset": 0,
+              "SlotId": "e1872d0f-2437-421e-b05d-33ca728b79a3",
+              "Quantity": 2
+            },
+            {
+              "Utc": "2026-11-25T13:50:06.1437945+00:00",
+              "Kind": "ScrollOffsetObserved",
+              "Delta": 0,
+              "Offset": 0,
+              "SlotId": "e40c58d8-a0a7-433c-ac52-f276f001369c",
+              "Quantity": 1
+            },
+            {
+              "Utc": "2026-11-25T13:50:09.0120087+00:00",
+              "Kind": "ScrollOffsetObserved",
+              "Delta": 0,
+              "Offset": 0,
+              "SlotId": "e1872d0f-2437-421e-b05d-33ca728b79a3",
+              "Quantity": 1
+            }
+          ],
+          "Layout": "One column; only stocked assigned channels in addresses0..15; list alone scrolls; selection controls are pinned"
+        },
+        "History": [
+          {
+            "PurchaseId": "c57840eb-dfce-49b1-9a1e-ca4847bf5642",
+            "UserId": "c56ce6c7-49a7-4394-9586-7f2242ef4c51",
+            "SlotId": "e40c58d8-a0a7-433c-ac52-f276f001369c",
+            "RequestedQuantity": 1,
+            "State": 2,
+            "Units": [
+              {
+                "UnitId": "2411a55f-8e48-4423-8ab3-c59e726ffa37",
+                "UnitIndex": 1,
+                "AttemptId": "a2566fee-5dcd-4641-b86e-9367e214cbdd",
+                "State": 2,
+                "UnitPriceCredits": 10
+              }
+            ],
+            "CreatedUtc": "2026-11-25T13:50:06.1567789+00:00",
+            "UpdatedUtc": "2026-11-25T13:50:06.3394265+00:00",
+            "AuthorizedTotalCredits": 10,
+            "PostedTotalCredits": 10,
+            "HeldTotalCredits": 0
+          }
+        ],
+        "Scope": "Actual normal purchase consumed address15; background apply hides it and selects remaining stocked channel"
+      }
+    },
+    {
+      "Id": "all-empty-no-stale-purchase",
+      "Passed": true,
+      "Utc": "2026-11-25T13:50:14.6259192+00:00",
+      "Evidence": {
+        "Selection": {
+          "Slot": null,
+          "Product": null,
+          "Quantity": 2,
+          "QuantityDraft": "2",
+          "CanBuy": false,
+          "TotalCredits": null,
+          "VisibleChannels": [],
+          "ConfiguredChannels": 16,
+          "PhysicalChannelLimit": 16,
+          "StateCaptureCount": 4,
+          "StateRestoreCount": 1,
+          "LastNavigationWasBack": false,
+          "List": {
+            "Left": 28,
+            "Top": 112,
+            "Width": 1024,
+            "Height": 1221,
+            "FullyInPage": true
+          },
+          "Summary": {
+            "Left": 28,
+            "Top": 1345,
+            "Width": 1024,
+            "Height": 172,
+            "FullyInPage": true
+          },
+          "Buy": {
+            "Left": 848,
+            "Top": 1461,
+            "Width": 204,
+            "Height": 56,
+            "FullyInPage": true
+          },
+          "QuantityControl": {
+            "Left": 938,
+            "Top": 1412,
+            "Width": 66,
+            "Height": 41,
+            "FullyInPage": true
+          },
+          "ScrollOffset": 0,
+          "ScrollableHeight": 0,
+          "Wheel": {
+            "Animating": false,
+            "Target": 0,
+            "HasAnimatedProperties": false,
+            "Offset": 0,
+            "AnimationsEnabled": true
+          },
+          "Input": [
+            {
+              "Utc": "2026-11-25T13:49:25.8599799+00:00",
+              "Kind": "ScrollOffsetObserved",
+              "Delta": 0,
+              "Offset": 0,
+              "SlotId": "e1872d0f-2437-421e-b05d-33ca728b79a3",
+              "Quantity": 1
+            },
+            {
+              "Utc": "2026-11-25T13:49:25.8819923+00:00",
+              "Kind": "ScrollOffsetObserved",
+              "Delta": 0,
+              "Offset": 0,
+              "SlotId": "e1872d0f-2437-421e-b05d-33ca728b79a3",
+              "Quantity": 2
+            },
+            {
+              "Utc": "2026-11-25T13:49:25.9020371+00:00",
+              "Kind": "ScrollOffsetObserved",
+              "Delta": 0,
+              "Offset": 0,
+              "SlotId": "e1872d0f-2437-421e-b05d-33ca728b79a3",
+              "Quantity": 2
+            },
+            {
+              "Utc": "2026-11-25T13:49:25.9244491+00:00",
+              "Kind": "ScrollOffsetObserved",
+              "Delta": 0,
+              "Offset": 0,
+              "SlotId": "e1872d0f-2437-421e-b05d-33ca728b79a3",
+              "Quantity": 2
+            },
+            {
+              "Utc": "2026-11-25T13:49:26.0831435+00:00",
+              "Kind": "ScrollOffsetObserved",
+              "Delta": 0,
+              "Offset": 70,
+              "SlotId": "e1872d0f-2437-421e-b05d-33ca728b79a3",
+              "Quantity": 2
+            },
+            {
+              "Utc": "2026-11-25T13:49:26.9844539+00:00",
+              "Kind": "ScrollOffsetObserved",
+              "Delta": 0,
+              "Offset": 0,
+              "SlotId": "e1872d0f-2437-421e-b05d-33ca728b79a3",
+              "Quantity": 2
+            },
+            {
+              "Utc": "2026-11-25T13:50:06.1437945+00:00",
+              "Kind": "ScrollOffsetObserved",
+              "Delta": 0,
+              "Offset": 0,
+              "SlotId": "e40c58d8-a0a7-433c-ac52-f276f001369c",
+              "Quantity": 1
+            },
+            {
+              "Utc": "2026-11-25T13:50:09.0120087+00:00",
+              "Kind": "ScrollOffsetObserved",
+              "Delta": 0,
+              "Offset": 0,
+              "SlotId": "e1872d0f-2437-421e-b05d-33ca728b79a3",
+              "Quantity": 1
+            },
+            {
+              "Utc": "2026-11-25T13:50:09.1412925+00:00",
+              "Kind": "ScrollOffsetObserved",
+              "Delta": 0,
+              "Offset": 0,
+              "SlotId": "e1872d0f-2437-421e-b05d-33ca728b79a3",
+              "Quantity": 2
+            },
+            {
+              "Utc": "2026-11-25T13:50:14.5423396+00:00",
+              "Kind": "ScrollOffsetObserved",
+              "Delta": 0,
+              "Offset": 0,
+              "SlotId": null,
+              "Quantity": 2
+            }
+          ],
+          "Layout": "One column; only stocked assigned channels in addresses0..15; list alone scrolls; selection controls are pinned"
+        },
+        "History": [
+          {
+            "PurchaseId": "c57840eb-dfce-49b1-9a1e-ca4847bf5642",
+            "UserId": "c56ce6c7-49a7-4394-9586-7f2242ef4c51",
+            "SlotId": "e40c58d8-a0a7-433c-ac52-f276f001369c",
+            "RequestedQuantity": 1,
+            "State": 2,
+            "Units": [
+              {
+                "UnitId": "2411a55f-8e48-4423-8ab3-c59e726ffa37",
+                "UnitIndex": 1,
+                "AttemptId": "a2566fee-5dcd-4641-b86e-9367e214cbdd",
+                "State": 2,
+                "UnitPriceCredits": 10
+              }
+            ],
+            "CreatedUtc": "2026-11-25T13:50:06.1567789+00:00",
+            "UpdatedUtc": "2026-11-25T13:50:06.3394265+00:00",
+            "AuthorizedTotalCredits": 10,
+            "PostedTotalCredits": 10,
+            "HeldTotalCredits": 0
+          },
+          {
+            "PurchaseId": "b23a7d7f-5a4c-438b-a08a-ecf8dd562994",
+            "UserId": "c56ce6c7-49a7-4394-9586-7f2242ef4c51",
+            "SlotId": "e1872d0f-2437-421e-b05d-33ca728b79a3",
+            "RequestedQuantity": 2,
+            "State": 2,
+            "Units": [
+              {
+                "UnitId": "d39dd12b-b2aa-42f4-981d-9f5044d71034",
+                "UnitIndex": 1,
+                "AttemptId": "337ec12a-30a9-439f-b964-80cde1b610b5",
+                "State": 2,
+                "UnitPriceCredits": 10
+              },
+              {
+                "UnitId": "d41f9108-fe5c-4466-aecc-2f87f46b84e7",
+                "UnitIndex": 2,
+                "AttemptId": "05f3608b-1916-4ab9-b5b9-58b5e37fc579",
+                "State": 2,
+                "UnitPriceCredits": 10
+              }
+            ],
+            "CreatedUtc": "2026-11-25T13:50:09.1468452+00:00",
+            "UpdatedUtc": "2026-11-25T13:50:11.846594+00:00",
+            "AuthorizedTotalCredits": 20,
+            "PostedTotalCredits": 20,
+            "HeldTotalCredits": 0
+          }
+        ]
+      }
+    },
+    {
+      "Id": "logout-clears-page-state",
+      "Passed": true,
+      "Utc": "2026-11-25T13:50:26.3329093+00:00",
+      "Evidence": {
+        "Generation": 8,
+        "OldGeneration": 6,
+        "CoreAnonymous": true,
+        "NavigationAnonymous": true,
+        "HistoryClearedBeforeNewNavigation": true,
+        "Selection": {
+          "Slot": null,
+          "Product": null,
+          "Quantity": 1,
+          "QuantityDraft": "1",
+          "CanBuy": false,
+          "TotalCredits": null,
+          "VisibleChannels": [],
+          "ConfiguredChannels": 16,
+          "PhysicalChannelLimit": 16,
+          "StateCaptureCount": 0,
+          "StateRestoreCount": 0,
+          "LastNavigationWasBack": false,
+          "List": {
+            "Left": 28,
+            "Top": 112,
+            "Width": 1024,
+            "Height": 1221,
+            "FullyInPage": true
+          },
+          "Summary": {
+            "Left": 28,
+            "Top": 1345,
+            "Width": 1024,
+            "Height": 172,
+            "FullyInPage": true
+          },
+          "Buy": {
+            "Left": 848,
+            "Top": 1461,
+            "Width": 204,
+            "Height": 56,
+            "FullyInPage": true
+          },
+          "QuantityControl": {
+            "Left": 938,
+            "Top": 1412,
+            "Width": 66,
+            "Height": 41,
+            "FullyInPage": true
+          },
+          "ScrollOffset": 0,
+          "ScrollableHeight": 0,
+          "Wheel": {
+            "Animating": false,
+            "Target": 0,
+            "HasAnimatedProperties": false,
+            "Offset": 0,
+            "AnimationsEnabled": true
+          },
+          "Input": [
+            {
+              "Utc": "2026-11-25T13:50:26.3288799+00:00",
+              "Kind": "ScrollOffsetObserved",
+              "Delta": 0,
+              "Offset": 0,
+              "SlotId": null,
+              "Quantity": 1
+            }
+          ],
+          "Layout": "One column; only stocked assigned channels in addresses0..15; list alone scrolls; selection controls are pinned"
+        },
+        "OldHomeDisposed": true,
+        "OldWalletDisposed": true
+      }
+    }
+  ],
+  "Mode": "In-process normal WPF actions with explicit synthetic confirmation; not native UI input"
+}

@@ -1,0 +1,10 @@
+{
+  "Utc": "2026-11-25T20:16:45.8180249+00:00",
+  "OriginalSealSha256": "0A14498EDF4C95A6FA819238CC0AB46C373DC2675273E8CD06D3AFE3AA235C9E",
+  "LinkedEvidenceManifestSha256": "1A1B797C6E292D47DE4618276D6EEE86E6F9D913F738B6405164840560CB3951",
+  "LinkedFiles": 8,
+  "PreservedDelivery02Files": 76,
+  "PreservedDelivery02Mismatches": [],
+  "IncompleteAttemptNote": "Initial addendum attempted nonexistent output-manifest filename and recorded0 unverified old files; preserved as incomplete-attempt01. Correct canonical prior file is publication-manifest.json; this record supersedes that incomplete count.",
+  "Scope": "Additive binding for referenced completed external evidence. Original sealed packet/source/output unchanged. No product, runtime, dependency implementation or prior installation mutation."
+}

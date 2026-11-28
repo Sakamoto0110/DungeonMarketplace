@@ -1,0 +1,122 @@
+[
+  {
+    "Scene": "home",
+    "Path": "qualification\\desktop\\fresh-demo-final-20261125-02\\native-views\\home.jpg",
+    "Sha256": "39C2DEB98CFD29C53757D08942A39969024D8EE9190270070E8DF77E04A15055",
+    "ObservedUtc": "2026-11-25T16:32:46.375Z",
+    "Window": {
+      "app": "process:C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\work\\desktop-publish\\fresh-demo-delivery-20261125-02\\DungeonMarketplace.Desktop.exe",
+      "id": 47715736,
+      "title": "NEKO MARKETPLACE — Demonstração"
+    },
+    "Screenshot": {
+      "height": 1872,
+      "id": "screenshot-0",
+      "originX": 2560,
+      "originY": -348,
+      "width": 1080,
+      "zIndex": 0
+    },
+    "MetadataHashMatches": true
+  },
+  {
+    "Scene": "spring",
+    "Path": "qualification\\desktop\\fresh-demo-final-20261125-02\\native-views\\spring.jpg",
+    "Sha256": "C248D71DE3DC7434EBD246CB27984BA5FB98D923D2FE1933F535573E32F0D05D",
+    "ObservedUtc": "2026-11-25T16:32:56.978Z",
+    "Window": {
+      "app": "process:C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\work\\desktop-publish\\fresh-demo-delivery-20261125-02\\DungeonMarketplace.Desktop.exe",
+      "id": 47715736,
+      "title": "NEKO MARKETPLACE — Demonstração"
+    },
+    "Screenshot": {
+      "height": 1872,
+      "id": "screenshot-0",
+      "originX": 2560,
+      "originY": -348,
+      "width": 1080,
+      "zIndex": 0
+    },
+    "MetadataHashMatches": true
+  },
+  {
+    "Scene": "locker",
+    "Path": "qualification\\desktop\\fresh-demo-final-20261125-02\\native-views\\locker.jpg",
+    "Sha256": "99171F8C0FB8B8E4205489A3B579B4B6EC458984647918F4E9BD85D1E2D19D3D",
+    "ObservedUtc": "2026-11-25T16:33:08.87Z",
+    "Window": {
+      "app": "process:C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\work\\desktop-publish\\fresh-demo-delivery-20261125-02\\DungeonMarketplace.Desktop.exe",
+      "id": 47715736,
+      "title": "NEKO MARKETPLACE — Demonstração"
+    },
+    "Screenshot": {
+      "height": 1872,
+      "id": "screenshot-0",
+      "originX": 2560,
+      "originY": -348,
+      "width": 1080,
+      "zIndex": 0
+    },
+    "MetadataHashMatches": true
+  },
+  {
+    "Scene": "login",
+    "Path": "qualification\\desktop\\fresh-demo-final-20261125-02\\native-views\\login.jpg",
+    "Sha256": "FA97C4027035CDC8A60247AC44D80C847FE0935348BD6F4023E5020B1DE1AFE9",
+    "ObservedUtc": "2026-11-25T16:33:15.785Z",
+    "Window": {
+      "app": "process:C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\work\\desktop-publish\\fresh-demo-delivery-20261125-02\\DungeonMarketplace.Desktop.exe",
+      "id": 47715736,
+      "title": "NEKO MARKETPLACE — Demonstração"
+    },
+    "Screenshot": {
+      "height": 1872,
+      "id": "screenshot-0",
+      "originX": 2560,
+      "originY": -348,
+      "width": 1080,
+      "zIndex": 0
+    },
+    "MetadataHashMatches": true
+  },
+  {
+    "Scene": "signup",
+    "Path": "qualification\\desktop\\fresh-demo-final-20261125-02\\native-views\\signup.jpg",
+    "Sha256": "110F1482D7AB3ECD0A398DBFBC7E183DD3D7BA2A6B8B6771B6C609CFA21527E3",
+    "ObservedUtc": "2026-11-25T16:33:21.956Z",
+    "Window": {
+      "app": "process:C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\work\\desktop-publish\\fresh-demo-delivery-20261125-02\\DungeonMarketplace.Desktop.exe",
+      "id": 47715736,
+      "title": "NEKO MARKETPLACE — Demonstração"
+    },
+    "Screenshot": {
+      "height": 1872,
+      "id": "screenshot-0",
+      "originX": 2560,
+      "originY": -348,
+      "width": 1080,
+      "zIndex": 0
+    },
+    "MetadataHashMatches": true
+  },
+  {
+    "Scene": "idle",
+    "Path": "qualification\\desktop\\fresh-demo-final-20261125-02\\native-views\\idle.jpg",
+    "Sha256": "3D507DB705EFFC3E5C23B10A6538650499AD6C85E10F20BB3ED81F5760D43F23",
+    "ObservedUtc": "2026-11-25T16:33:29.895Z",
+    "Window": {
+      "app": "process:C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\work\\desktop-publish\\fresh-demo-delivery-20261125-02\\DungeonMarketplace.Desktop.exe",
+      "id": 47715736,
+      "title": "NEKO MARKETPLACE — Demonstração"
+    },
+    "Screenshot": {
+      "height": 1872,
+      "id": "screenshot-0",
+      "originX": 2560,
+      "originY": -348,
+      "width": 1080,
+      "zIndex": 0
+    },
+    "MetadataHashMatches": true
+  }
+]

@@ -1,0 +1,375 @@
+{
+  "Utc": "2026-11-26T00:24:48.4309648+00:00",
+  "Checks": [
+    {
+      "Manifest": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\qualification\\desktop\\organization-adoption-20261125-01\\final12\\source-manifest.json",
+      "Base": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace",
+      "Count": 171,
+      "Failures": [],
+      "Passed": true
+    },
+    {
+      "Manifest": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\qualification\\desktop\\organization-adoption-20261125-01\\final12\\output-manifest.json",
+      "Base": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\work\\desktop-publish\\fresh-demo-delivery-20261125-12",
+      "Count": 76,
+      "Failures": [],
+      "Passed": true
+    },
+    {
+      "Manifest": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\qualification\\desktop\\organization-adoption-20261125-01\\final12\\evidence-manifest.json",
+      "Base": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace",
+      "Count": 85,
+      "Failures": [
+        {
+          "Path": "accepted11-source-binding.json",
+          "Issue": "Missing"
+        },
+        {
+          "Path": "evidence\\after-DungeonMarketplace.AdoptionProbe.json",
+          "Issue": "Missing"
+        },
+        {
+          "Path": "evidence\\after-DungeonMarketplace.Core.Data.Tests.json",
+          "Issue": "Missing"
+        },
+        {
+          "Path": "evidence\\after-DungeonMarketplace.Core.json",
+          "Issue": "Missing"
+        },
+        {
+          "Path": "evidence\\after-DungeonMarketplace.Desktop.json",
+          "Issue": "Missing"
+        },
+        {
+          "Path": "evidence\\after-DungeonMarketplace.FoundationProbe.json",
+          "Issue": "Missing"
+        },
+        {
+          "Path": "evidence\\after-DungeonMarketplace.FunctionalProbe.json",
+          "Issue": "Missing"
+        },
+        {
+          "Path": "evidence\\after-DungeonMarketplace.Integrations.json",
+          "Issue": "Missing"
+        },
+        {
+          "Path": "evidence\\after-DungeonMarketplace.Persistence.json",
+          "Issue": "Missing"
+        },
+        {
+          "Path": "evidence\\after-native-state.json",
+          "Issue": "Missing"
+        },
+        {
+          "Path": "evidence\\before-authored.json",
+          "Issue": "Missing"
+        },
+        {
+          "Path": "evidence\\before-DungeonMarketplace.Core.Data.Tests.json",
+          "Issue": "Missing"
+        },
+        {
+          "Path": "evidence\\before-DungeonMarketplace.Core.json",
+          "Issue": "Missing"
+        },
+        {
+          "Path": "evidence\\before-DungeonMarketplace.Desktop.json",
+          "Issue": "Missing"
+        },
+        {
+          "Path": "evidence\\before-DungeonMarketplace.FoundationProbe.json",
+          "Issue": "Missing"
+        },
+        {
+          "Path": "evidence\\before-DungeonMarketplace.FunctionalProbe.json",
+          "Issue": "Missing"
+        },
+        {
+          "Path": "evidence\\before-DungeonMarketplace.Integrations.json",
+          "Issue": "Missing"
+        },
+        {
+          "Path": "evidence\\before-DungeonMarketplace.Persistence.json",
+          "Issue": "Missing"
+        },
+        {
+          "Path": "evidence\\before-native-state.json",
+          "Issue": "Missing"
+        },
+        {
+          "Path": "evidence\\build-final.log",
+          "Issue": "Missing"
+        },
+        {
+          "Path": "evidence\\build01.log",
+          "Issue": "Missing"
+        },
+        {
+          "Path": "evidence\\build02.log",
+          "Issue": "Missing"
+        },
+        {
+          "Path": "evidence\\build03.log",
+          "Issue": "Missing"
+        },
+        {
+          "Path": "evidence\\final-query.json",
+          "Issue": "Missing"
+        },
+        {
+          "Path": "evidence\\final-regressions\\result.json",
+          "Issue": "Missing"
+        },
+        {
+          "Path": "evidence\\final-regressions\\telemetry\\operations\\marketplace.log",
+          "Issue": "Missing"
+        },
+        {
+          "Path": "evidence\\final-resources.json",
+          "Issue": "Missing"
+        },
+        {
+          "Path": "evidence\\identity01-closure.json",
+          "Issue": "Missing"
+        },
+        {
+          "Path": "evidence\\identity01.json",
+          "Issue": "Missing"
+        },
+        {
+          "Path": "evidence\\move-ledger-final.json",
+          "Issue": "Missing"
+        },
+        {
+          "Path": "evidence\\move-ledger.json",
+          "Issue": "Missing"
+        },
+        {
+          "Path": "evidence\\native12\\adoption-locker-native-metadata.json",
+          "Issue": "Missing"
+        },
+        {
+          "Path": "evidence\\native12\\adoption-readonly-result.json",
+          "Issue": "Missing"
+        },
+        {
+          "Path": "evidence\\native12\\adoption-ready.json",
+          "Issue": "Missing"
+        },
+        {
+          "Path": "evidence\\native12\\application-cleanup.41268.json",
+          "Issue": "Missing"
+        },
+        {
+          "Path": "evidence\\native12\\application-cleanup.json",
+          "Issue": "Missing"
+        },
+        {
+          "Path": "evidence\\native12\\application-smoke.41268.json",
+          "Issue": "Missing"
+        },
+        {
+          "Path": "evidence\\native12\\application-smoke.json",
+          "Issue": "Missing"
+        },
+        {
+          "Path": "evidence\\native12\\idle-media-lifecycle.41268.json",
+          "Issue": "Missing"
+        },
+        {
+          "Path": "evidence\\native12\\idle-media-lifecycle.json",
+          "Issue": "Missing"
+        },
+        {
+          "Path": "evidence\\native12\\launcher-ownership.json",
+          "Issue": "Missing"
+        },
+        {
+          "Path": "evidence\\native12\\locker-a4-native.jpg",
+          "Issue": "Missing"
+        },
+        {
+          "Path": "evidence\\native12\\locker-a4-native.jpg.json",
+          "Issue": "Missing"
+        },
+        {
+          "Path": "evidence\\native12\\operations-cleanup.json",
+          "Issue": "Missing"
+        },
+        {
+          "Path": "evidence\\native12\\serial-lifecycle.41268.json",
+          "Issue": "Missing"
+        },
+        {
+          "Path": "evidence\\native12\\serial-lifecycle.json",
+          "Issue": "Missing"
+        },
+        {
+          "Path": "evidence\\native12\\ui-completions.41268.json",
+          "Issue": "Missing"
+        },
+        {
+          "Path": "evidence\\native12\\ui-completions.json",
+          "Issue": "Missing"
+        },
+        {
+          "Path": "evidence\\observer-process.json",
+          "Issue": "Missing"
+        },
+        {
+          "Path": "evidence\\observer-tool\\NativeArtifactObserver.cs",
+          "Issue": "Missing"
+        },
+        {
+          "Path": "evidence\\observer-tool\\Observe-NativeArtifact.ps1",
+          "Issue": "Missing"
+        },
+        {
+          "Path": "evidence\\observer-tool\\run12\\native-observation.json",
+          "Issue": "Missing"
+        },
+        {
+          "Path": "evidence\\observer-tool\\run12\\observation.partial.json",
+          "Issue": "Missing"
+        },
+        {
+          "Path": "evidence\\observer-tool\\run12\\ready.json",
+          "Issue": "Missing"
+        },
+        {
+          "Path": "evidence\\observer-tool\\run12\\stop.request",
+          "Issue": "Missing"
+        },
+        {
+          "Path": "evidence\\physical-tree-verification.json",
+          "Issue": "Missing"
+        },
+        {
+          "Path": "evidence\\probe-build04.log",
+          "Issue": "Missing"
+        },
+        {
+          "Path": "evidence\\probe-build05.log",
+          "Issue": "Missing"
+        },
+        {
+          "Path": "evidence\\probe-build06.log",
+          "Issue": "Missing"
+        },
+        {
+          "Path": "evidence\\probe-build07.log",
+          "Issue": "Missing"
+        },
+        {
+          "Path": "evidence\\probe-build08.log",
+          "Issue": "Missing"
+        },
+        {
+          "Path": "evidence\\probe-build09.log",
+          "Issue": "Missing"
+        },
+        {
+          "Path": "evidence\\publish01.log",
+          "Issue": "Missing"
+        },
+        {
+          "Path": "evidence\\publish02.log",
+          "Issue": "Missing"
+        },
+        {
+          "Path": "evidence\\publish03.log",
+          "Issue": "Missing"
+        },
+        {
+          "Path": "evidence\\publish04.log",
+          "Issue": "Missing"
+        },
+        {
+          "Path": "evidence\\query01.json",
+          "Issue": "Missing"
+        },
+        {
+          "Path": "evidence\\query02.json",
+          "Issue": "Missing"
+        },
+        {
+          "Path": "evidence\\query03.json",
+          "Issue": "Missing"
+        },
+        {
+          "Path": "evidence\\regressions01\\result.json",
+          "Issue": "Missing"
+        },
+        {
+          "Path": "evidence\\regressions01\\telemetry\\operations\\marketplace.log",
+          "Issue": "Missing"
+        },
+        {
+          "Path": "evidence\\regressions02\\result.json",
+          "Issue": "Missing"
+        },
+        {
+          "Path": "evidence\\regressions02\\telemetry\\operations\\marketplace.log",
+          "Issue": "Missing"
+        },
+        {
+          "Path": "evidence\\resources01.json",
+          "Issue": "Missing"
+        },
+        {
+          "Path": "final-solution-build.log",
+          "Issue": "Missing"
+        },
+        {
+          "Path": "freeze.json",
+          "Issue": "Missing"
+        },
+        {
+          "Path": "move-ledger.json",
+          "Issue": "Missing"
+        },
+        {
+          "Path": "native-observation-scope.json",
+          "Issue": "Missing"
+        },
+        {
+          "Path": "output-delta-from11.json",
+          "Issue": "Missing"
+        },
+        {
+          "Path": "output-manifest.json",
+          "Issue": "Missing"
+        },
+        {
+          "Path": "reconciliation.json",
+          "Issue": "Missing"
+        },
+        {
+          "Path": "REPORT.md",
+          "Issue": "Missing"
+        },
+        {
+          "Path": "retained-state-comparison.json",
+          "Issue": "Missing"
+        },
+        {
+          "Path": "runtime-handoff.json",
+          "Issue": "Missing"
+        },
+        {
+          "Path": "source-manifest.json",
+          "Issue": "Missing"
+        }
+      ],
+      "Passed": false
+    }
+  ],
+  "Archive": {
+    "Path": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\qualification\\desktop\\organization-adoption-20261125-01\\final12\\reviewed-source.zip",
+    "Expected": 171,
+    "Actual": 171,
+    "Failures": [],
+    "Passed": true
+  },
+  "Passed": false
+}

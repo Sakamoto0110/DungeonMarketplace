@@ -1,0 +1,30 @@
+{
+  "Added": [
+    "src/DungeonMarketplace.Desktop/Presentation/Styles/ComboBoxTheme.xaml",
+    "src/DungeonMarketplace.Desktop/Views/Staff/Inventory/StaffStockPanel.Allocation.cs",
+    "src/DungeonMarketplace.Desktop/Views/Staff/Inventory/StaffStockPanel.Commit.cs",
+    "src/DungeonMarketplace.Desktop/Views/Staff/Inventory/StaffStockPanel.SpringRows.cs",
+    "src/DungeonMarketplace.Desktop/Views/Staff/Inventory/StockNotePrompt.cs"
+  ],
+  "Changed": [
+    "src/DungeonMarketplace.Desktop/App.xaml",
+    "src/DungeonMarketplace.Desktop/MainWindow.xaml.cs",
+    "src/DungeonMarketplace.Desktop/Qualification/Mcp/QualificationBridge.cs",
+    "src/DungeonMarketplace.Desktop/Views/Staff/Accounts/StaffAccountDialog.cs",
+    "src/DungeonMarketplace.Desktop/Views/Staff/Accounts/StaffAccountsPanel.cs",
+    "src/DungeonMarketplace.Desktop/Views/Staff/Catalog/StaffCatalogPanel.cs",
+    "src/DungeonMarketplace.Desktop/Views/Staff/Inventory/StaffAreaPage.Stock.cs",
+    "src/DungeonMarketplace.Desktop/Views/Staff/Inventory/StaffStockPanel.cs",
+    "src/DungeonMarketplace.Desktop/Views/Staff/StaffAreaPage.cs",
+    "src/DungeonMarketplace.Desktop/Views/Staff/Supervision/StaffAreaPage.Supervision.cs",
+    "tools/DungeonMarketplace.FunctionalProbe/Program.cs",
+    "tools/DungeonMarketplace.McpClient/Program.cs",
+    "tools/DungeonMarketplace.McpServer/BridgeLeaseReader.cs",
+    "tools/DungeonMarketplace.McpServer/Program.cs",
+    "tools/DungeonMarketplace.McpServer/README.md",
+    "tools/start-fresh-demo.ps1"
+  ],
+  "Removed": [],
+  "SourceFiles": 220,
+  "Scope": "Latest delivery16 allocated-only Spring list, per-position save/cancel, optional note prompt, actual existing account modal hooks, uniform Supervision actions and shared dark combo theme. Catalog change is guarded existing combo callback only; no business redesign."
+}

@@ -1,0 +1,72 @@
+[
+  {
+    "Scene": "home",
+    "File": "home-build.jpg",
+    "Bytes": 99205,
+    "Sha256": "A6DBCC25E0E885A1BF1D744EF1A4F5DCD34F4080D9DE6C2F524FCFA5F9EE2E1D",
+    "NativeWidth": 1080,
+    "NativeHeight": 1872,
+    "CapturedUtc": "2026-11-25T13:05:39.064Z",
+    "Hwnd": 29822896,
+    "Pid": 10464,
+    "Executable": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\work\\desktop-publish\\fresh-demo-all-five-responsive-final-04\\DungeonMarketplace.Desktop.exe",
+    "CaptureUnretouched": true,
+    "Selection": "Anonymous Home"
+  },
+  {
+    "Scene": "spring",
+    "File": "spring-build.jpg",
+    "Bytes": 115106,
+    "Sha256": "F7EB1947A807E897E5D576AAB7CFA9320CDFB03DB51791179ABA2481236FB770",
+    "NativeWidth": 1080,
+    "NativeHeight": 1872,
+    "CapturedUtc": "2026-11-25T13:06:04.89Z",
+    "Hwnd": 8261536,
+    "Pid": 37992,
+    "Executable": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\work\\desktop-publish\\fresh-demo-all-five-responsive-final-04\\DungeonMarketplace.Desktop.exe",
+    "CaptureUnretouched": true,
+    "Selection": "S1 / quantity2 /20credits; auth drafts unsent"
+  },
+  {
+    "Scene": "locker",
+    "File": "locker-build.jpg",
+    "Bytes": 147422,
+    "Sha256": "5CAF2044F06CFF985AE279009EC39C262FE6A532F5B5AD189F1FDE886FBB4727",
+    "NativeWidth": 1080,
+    "NativeHeight": 1872,
+    "CapturedUtc": "2026-11-25T13:06:41.006Z",
+    "Hwnd": 3739652,
+    "Pid": 22004,
+    "Executable": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\work\\desktop-publish\\fresh-demo-all-five-responsive-final-04\\DungeonMarketplace.Desktop.exe",
+    "CaptureUnretouched": true,
+    "Selection": "A1 / actual persisted Grik"
+  },
+  {
+    "Scene": "login",
+    "File": "login-build.jpg",
+    "Bytes": 103731,
+    "Sha256": "C6817A3C1E6E88468838A46C3C45B03DFFBF595755EA59E6E8D1B638DF32719C",
+    "NativeWidth": 1080,
+    "NativeHeight": 1872,
+    "CapturedUtc": "2026-11-25T13:07:01.352Z",
+    "Hwnd": 2363966,
+    "Pid": 34788,
+    "Executable": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\work\\desktop-publish\\fresh-demo-all-five-responsive-final-04\\DungeonMarketplace.Desktop.exe",
+    "CaptureUnretouched": true,
+    "Selection": "S1 / quantity2 /20credits; auth drafts unsent"
+  },
+  {
+    "Scene": "signup",
+    "File": "signup-build.jpg",
+    "Bytes": 115129,
+    "Sha256": "50B2CE4AE3CC67336FA77B1C1282FDB82394FBC8123A967309338DF5975B7B7C",
+    "NativeWidth": 1080,
+    "NativeHeight": 1872,
+    "CapturedUtc": "2026-11-25T13:07:16.497Z",
+    "Hwnd": 24711186,
+    "Pid": 35300,
+    "Executable": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\work\\desktop-publish\\fresh-demo-all-five-responsive-final-04\\DungeonMarketplace.Desktop.exe",
+    "CaptureUnretouched": true,
+    "Selection": "S1 / quantity2 /20credits; auth drafts unsent"
+  }
+]

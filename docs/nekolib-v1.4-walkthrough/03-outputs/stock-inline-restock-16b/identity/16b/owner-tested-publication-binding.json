@@ -1,0 +1,41 @@
+{
+  "Passed": true,
+  "Application": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\work\\desktop-publish\\fresh-demo-delivery-20261128-16b",
+  "ReusedTools": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\work\\desktop-publish\\fresh-demo-tools-20261128-16-final",
+  "ManagedAssemblies": [
+    {
+      "Path": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\work\\desktop-publish\\fresh-demo-delivery-20261128-16b\\DungeonMarketplace.Desktop.dll",
+      "Sha256": "D6302E54B1F6E1746387831075E89609E49B6B9E1D016CF158A50B10F731C840",
+      "LoadedModuleVersionId": "6167f763-4b8f-48eb-b0db-b45fcee27db8"
+    },
+    {
+      "Path": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\work\\desktop-publish\\fresh-demo-delivery-20261128-16b\\DungeonMarketplace.Core.dll",
+      "Sha256": "D14F1F5149C48EAF60B39F44BB9C9E2B3A6FE6E4BA5927CFD5A0D194E7616F8E",
+      "LoadedModuleVersionId": "a694048c-294e-4ad4-aeb1-2da711e11ac3"
+    },
+    {
+      "Path": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\work\\desktop-publish\\fresh-demo-delivery-20261128-16b\\DungeonMarketplace.Persistence.dll",
+      "Sha256": "CD9013655304D9A9DC2E0FAE0ECA337EB759B4CCF62D2CF0A93535693E27F22D",
+      "LoadedModuleVersionId": "2801da0e-893a-4df7-8147-0f8505554960"
+    },
+    {
+      "Path": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\work\\desktop-publish\\fresh-demo-delivery-20261128-16b\\DungeonMarketplace.Integrations.dll",
+      "Sha256": "6FCE02057C404454409E894E36100B06EE3EB0DDFE1A684B9BD2CD4EA61B9DB4",
+      "LoadedModuleVersionId": "c5476d3e-9aef-4d5e-aa0e-ca779f755e6a"
+    }
+  ],
+  "ActualSdkCalls": 8,
+  "Transcripts": [
+    {
+      "Path": "readonly01/01-open-transcript.json",
+      "Bytes": 248196,
+      "Sha256": "FF7FA018FCBD3605AA41D371BDE06AE42C21BF9C28F013AE7C2653359537D797"
+    },
+    {
+      "Path": "readonly01/02-cancel-close-transcript.json",
+      "Bytes": 147329,
+      "Sha256": "1553AD92FE8C686AABB951F30744ADC66FFFB03444FEC2A87ABCAA1352081C12"
+    }
+  ],
+  "Scope": "Existing tools/list and tools/call through the unchanged frozen SDK client/server. Existing note prompt opened, read and canceled on the actual WPF Dispatcher; then normal close. No business action submitted."
+}

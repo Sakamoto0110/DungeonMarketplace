@@ -1,0 +1,134 @@
+{
+  "Passed": true,
+  "Questions": 10,
+  "Scope": "Ten independent, read-only snapshot questions authored after inspecting actual18-tool schemas and exploring actual service results. Golden answers verified from actual MCP responses; this is not a blind external LLM benchmark.",
+  "SnapshotSha256": "24E65199E5B500B147AE346F1C7DD5FB0C459744D2A097DF1EDAEB8E20F9000A",
+  "Checks": [
+    {
+      "Id": "E01",
+      "Passed": true,
+      "Expected": "929",
+      "VerifiedAnswer": "929",
+      "ActualMcpCallIds": [
+        "accounts-0",
+        "history-0",
+        "history-3",
+        "history-6",
+        "history-9"
+      ]
+    },
+    {
+      "Id": "E02",
+      "Passed": true,
+      "Expected": "919",
+      "VerifiedAnswer": "919",
+      "ActualMcpCallIds": [
+        "accounts-0",
+        "history-0",
+        "history-3",
+        "history-6",
+        "history-9"
+      ]
+    },
+    {
+      "Id": "E03",
+      "Passed": true,
+      "Expected": "10",
+      "VerifiedAnswer": "10",
+      "ActualMcpCallIds": [
+        "inventory",
+        "history-0",
+        "history-3",
+        "history-6",
+        "history-9"
+      ]
+    },
+    {
+      "Id": "E04",
+      "Passed": true,
+      "Expected": "neko-adm",
+      "VerifiedAnswer": "neko-adm",
+      "ActualMcpCallIds": [
+        "accounts-2",
+        "accounts-4",
+        "history-0",
+        "history-3"
+      ]
+    },
+    {
+      "Id": "E05",
+      "Passed": true,
+      "Expected": "Grik • histórico",
+      "VerifiedAnswer": "Grik • histórico",
+      "ActualMcpCallIds": [
+        "inventory",
+        "history-0",
+        "history-3"
+      ]
+    },
+    {
+      "Id": "E06",
+      "Passed": true,
+      "Expected": "0",
+      "VerifiedAnswer": "0",
+      "ActualMcpCallIds": [
+        "inventory",
+        "history-3",
+        "history-6",
+        "history-9"
+      ]
+    },
+    {
+      "Id": "E07",
+      "Passed": true,
+      "Expected": "16",
+      "VerifiedAnswer": "16",
+      "ActualMcpCallIds": [
+        "history-0",
+        "history-3",
+        "history-6",
+        "history-9"
+      ]
+    },
+    {
+      "Id": "E08",
+      "Passed": true,
+      "Expected": "966",
+      "VerifiedAnswer": "966",
+      "ActualMcpCallIds": [
+        "accounts-0",
+        "accounts-2",
+        "accounts-4",
+        "history-0",
+        "history-3",
+        "history-6",
+        "history-9"
+      ]
+    },
+    {
+      "Id": "E09",
+      "Passed": true,
+      "Expected": "history-initial",
+      "VerifiedAnswer": "history-initial",
+      "ActualMcpCallIds": [
+        "accounts-0",
+        "history-6",
+        "history-9"
+      ]
+    },
+    {
+      "Id": "E10",
+      "Passed": true,
+      "Expected": "2",
+      "VerifiedAnswer": "2",
+      "ActualMcpCallIds": [
+        "accounts-2",
+        "accounts-4",
+        "history-0",
+        "history-3",
+        "history-6",
+        "history-9"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,138 @@
+[
+  {
+    "Path": "README.md",
+    "Url": "https://raw.githubusercontent.com/Sakamoto0110/NekoLib/v1.4.0/README.md",
+    "Status": "Downloaded",
+    "Sha256": "512A9B4255B155588D9B8201D21BE6BF672B1D6AB2F6C8BA02A29E4FE1F386CA",
+    "Bytes": 23960,
+    "Utc": "2026-11-24T21:27:34.7001313Z"
+  },
+  {
+    "Path": "docs/modules/Core/REFERENCE.md",
+    "Url": "https://raw.githubusercontent.com/Sakamoto0110/NekoLib/v1.4.0/docs/modules/Core/REFERENCE.md",
+    "Status": "Downloaded",
+    "Sha256": "27057CCC7DF350620B4107E39E885B4A3D3075D136CF6BFA6CECDDB26B520F92",
+    "Bytes": 22599,
+    "Utc": "2026-11-24T21:27:34.9501454Z"
+  },
+  {
+    "Path": "docs/modules/Logging/REFERENCE.md",
+    "Url": "https://raw.githubusercontent.com/Sakamoto0110/NekoLib/v1.4.0/docs/modules/Logging/REFERENCE.md",
+    "Status": "Downloaded",
+    "Sha256": "2D4972314B940B2F2968CB9EB2E212495FF7996DE390C206F0EBA46871B21245",
+    "Bytes": 13020,
+    "Utc": "2026-11-24T21:27:35.1866392Z"
+  },
+  {
+    "Path": "docs/modules/Telemetry/REFERENCE.md",
+    "Url": "https://raw.githubusercontent.com/Sakamoto0110/NekoLib/v1.4.0/docs/modules/Telemetry/REFERENCE.md",
+    "Status": "Downloaded",
+    "Sha256": "A8147EBC2855FDEC729D5FD479E9D3B10979792D5666D47790B382BADCC7A670",
+    "Bytes": 11376,
+    "Utc": "2026-11-24T21:27:35.4098407Z"
+  },
+  {
+    "Path": "docs/modules/Inspection/REFERENCE.md",
+    "Url": "https://raw.githubusercontent.com/Sakamoto0110/NekoLib/v1.4.0/docs/modules/Inspection/REFERENCE.md",
+    "Status": "Downloaded",
+    "Sha256": "CFD6B17E2393A782FE74E2F7041FB13AF7CC226E03FE52B0ED74E977476FCB4C",
+    "Bytes": 14093,
+    "Utc": "2026-11-24T21:27:35.6411569Z"
+  },
+  {
+    "Path": "docs/modules/Diagnostics/REFERENCE.md",
+    "Url": "https://raw.githubusercontent.com/Sakamoto0110/NekoLib/v1.4.0/docs/modules/Diagnostics/REFERENCE.md",
+    "Status": "Downloaded",
+    "Sha256": "C8D4A884D8D2542FCDA33CFD2E16AE461DC6E32FB37950B4E33C6EF5F8915913",
+    "Bytes": 18480,
+    "Utc": "2026-11-24T21:27:35.8794706Z"
+  },
+  {
+    "Path": "docs/modules/Mvvm/REFERENCE.md",
+    "Url": "https://raw.githubusercontent.com/Sakamoto0110/NekoLib/v1.4.0/docs/modules/Mvvm/REFERENCE.md",
+    "Status": "Downloaded",
+    "Sha256": "FA6B81068BFCF43B69F4AF3B06349D0A695ADA4B543783E460CC96DE08675B62",
+    "Bytes": 9357,
+    "Utc": "2026-11-24T21:27:36.1087110Z"
+  },
+  {
+    "Path": "docs/modules/Navigation/REFERENCE.md",
+    "Url": "https://raw.githubusercontent.com/Sakamoto0110/NekoLib/v1.4.0/docs/modules/Navigation/REFERENCE.md",
+    "Status": "Downloaded",
+    "Sha256": "D6335D243458917718D5AA540D22C1DBEDFCC9155878A483EF029481274408D6",
+    "Bytes": 47625,
+    "Utc": "2026-11-24T21:27:36.3405894Z"
+  },
+  {
+    "Path": "docs/modules/Http/REFERENCE.md",
+    "Url": "https://raw.githubusercontent.com/Sakamoto0110/NekoLib/v1.4.0/docs/modules/Http/REFERENCE.md",
+    "Status": "Downloaded",
+    "Sha256": "69FA6B6D65C40F933C444C9396D03B870BD57FF05185F17C8180230217DA4A54",
+    "Bytes": 15986,
+    "Utc": "2026-11-24T21:27:36.5804151Z"
+  },
+  {
+    "Path": "docs/modules/Data/REFERENCE.md",
+    "Url": "https://raw.githubusercontent.com/Sakamoto0110/NekoLib/v1.4.0/docs/modules/Data/REFERENCE.md",
+    "Status": "Downloaded",
+    "Sha256": "1A03D22118F2D669910F5B6CD92731405BFA9935942898FE75BCB06CEE78ACDD",
+    "Bytes": 35827,
+    "Utc": "2026-11-24T21:27:36.8263887Z"
+  },
+  {
+    "Path": "docs/modules/Devices/REFERENCE.md",
+    "Url": "https://raw.githubusercontent.com/Sakamoto0110/NekoLib/v1.4.0/docs/modules/Devices/REFERENCE.md",
+    "Status": "Downloaded",
+    "Sha256": "3BEB1309F7215C268703B010A5380846D3E8E90BB89EE14A9A4934D7C866CBAF",
+    "Bytes": 19049,
+    "Utc": "2026-11-24T21:27:37.0519546Z"
+  },
+  {
+    "Path": "docs/modules/Pipes/REFERENCE.md",
+    "Url": "https://raw.githubusercontent.com/Sakamoto0110/NekoLib/v1.4.0/docs/modules/Pipes/REFERENCE.md",
+    "Status": "Downloaded",
+    "Sha256": "42A6090D38261C839F498BFE97C74E2B1D21B950B61F1524B0C0380BB2FB5E07",
+    "Bytes": 22426,
+    "Utc": "2026-11-24T21:27:37.2744713Z"
+  },
+  {
+    "Path": "docs/modules/Watchdog/REFERENCE.md",
+    "Url": "https://raw.githubusercontent.com/Sakamoto0110/NekoLib/v1.4.0/docs/modules/Watchdog/REFERENCE.md",
+    "Status": "Downloaded",
+    "Sha256": "C0F4A9D47C69F1BD498E5FC52D6E5DB916125415067322CDC622ED343B47C3A9",
+    "Bytes": 35233,
+    "Utc": "2026-11-24T21:27:37.3121077Z"
+  },
+  {
+    "Path": "docs/modules/WatchdogHost/REFERENCE.md",
+    "Url": "https://raw.githubusercontent.com/Sakamoto0110/NekoLib/v1.4.0/docs/modules/WatchdogHost/REFERENCE.md",
+    "Status": "Downloaded",
+    "Sha256": "EE3557EAE6B8E5EE8A269FFB114AAD55CCEE7F2A767B3FAF254FE07734F10B6F",
+    "Bytes": 14672,
+    "Utc": "2026-11-24T21:27:37.3475379Z"
+  },
+  {
+    "Path": "docs/watchdog-auto-bootstrap.md",
+    "Url": "https://raw.githubusercontent.com/Sakamoto0110/NekoLib/v1.4.0/docs/watchdog-auto-bootstrap.md",
+    "Status": "Downloaded",
+    "Sha256": "6BD714D7233D8D86F850180A947A40A4074C8EC21217534125D2124B192491EC",
+    "Bytes": 7108,
+    "Utc": "2026-11-24T21:27:37.5837236Z"
+  },
+  {
+    "Path": "docs/watchdog-ui-hang-detection.md",
+    "Url": "https://raw.githubusercontent.com/Sakamoto0110/NekoLib/v1.4.0/docs/watchdog-ui-hang-detection.md",
+    "Status": "Downloaded",
+    "Sha256": "4494A39A64B84698AA86C85ED94F8230308DDB3CD2520F654559FEBC081938FB",
+    "Bytes": 4672,
+    "Utc": "2026-11-24T21:27:37.7998376Z"
+  },
+  {
+    "Path": "docs/desktop-readiness-1.2.1.md",
+    "Url": "https://raw.githubusercontent.com/Sakamoto0110/NekoLib/v1.4.0/docs/desktop-readiness-1.2.1.md",
+    "Status": "Downloaded",
+    "Sha256": "386A8A6B9C14D4CA0C5ABBC62785E3AEAF1188A0E8992BD03F3769895C061FF5",
+    "Bytes": 3453,
+    "Utc": "2026-11-24T21:27:38.0129262Z"
+  }
+]

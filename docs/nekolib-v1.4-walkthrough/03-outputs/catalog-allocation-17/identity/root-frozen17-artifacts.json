@@ -1,0 +1,36 @@
+{
+  "Utc": "2026-11-28T12:05:24.8943534Z",
+  "Passed": true,
+  "Packet": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\qualification\\desktop\\catalog-allocation-20261128-01\\final17",
+  "SourceFiles": 241,
+  "ArchiveFiles": 241,
+  "ApplicationFiles": 76,
+  "ActualApplicationFiles": 76,
+  "ToolsFiles": 66,
+  "ActualToolsFiles": 66,
+  "DesktopSha256": "F8183F68681BA633231B03465ACBFCC6FA27B8B9355D20BED87F1776F5591292",
+  "Identities": [
+    {
+      "Path": "source-manifest.json",
+      "Bytes": 46896,
+      "Sha256": "5D976C83C57A2D550D8341918EA6B53E06DD32858539E5FD64CA9FAF4C5519FE"
+    },
+    {
+      "Path": "output-manifest.json",
+      "Bytes": 12708,
+      "Sha256": "CA0940EC517B645F311DC1C605C6DA39139D45C1F0F7C289026D0C1463CF5966"
+    },
+    {
+      "Path": "mcp-tools-manifest.json",
+      "Bytes": 11728,
+      "Sha256": "719E96A3B2D8A1946121FC7AD6155CA6D6D87BD97A33826A038E363D6F91BD60"
+    },
+    {
+      "Path": "reviewed-source.zip",
+      "Bytes": 156465669,
+      "Sha256": "4A69F35E781CE3D96128717EFD2AA41520EEE77E77D030D34A8AC5A18E90A438"
+    }
+  ],
+  "Runtime": [],
+  "Mismatches": []
+}

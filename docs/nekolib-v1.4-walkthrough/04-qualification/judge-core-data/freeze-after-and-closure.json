@@ -1,0 +1,34 @@
+{
+  "Utc": "2026-11-24T23:55:43.2073306+00:00",
+  "ProductFiles": [
+    {
+      "Path": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\work\\core-data-publish\\core-data-final-20261124-02\\DungeonMarketplace.Core.dll",
+      "Sha256": "8143BF25F545E0A859D1AE9D41AD38BF43A58591BF229ED2D05E5068E4A63830",
+      "Matches": true
+    },
+    {
+      "Path": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\work\\core-data-publish\\core-data-final-20261124-02\\DungeonMarketplace.Persistence.dll",
+      "Sha256": "A526C0BD1312F0A7E6EBAA2D12E30B4DF6381913FB670CE5411F950B5D072703",
+      "Matches": true
+    },
+    {
+      "Path": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\work\\core-data-publish\\core-data-final-20261124-02\\DungeonMarketplace.Core.Data.Tests.dll",
+      "Sha256": "432279689B336B45F080B1240CFDB94FF7A615E1FBA6BA7D6933F5EDBE22C3F6",
+      "Matches": true
+    },
+    {
+      "Path": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\work\\core-data-publish\\core-data-final-20261124-02\\DungeonMarketplace.Core.Data.Tests.exe",
+      "Sha256": "247422B6A9F349364F45C02CB6D9A0CB8B2BD6999863F8514FEF3DA29A995E00",
+      "Matches": true
+    }
+  ],
+  "SourceFilesUnchanged": true,
+  "AllFourFrozenBinariesUnchanged": true,
+  "OwnedOrMarketplaceProcesses": [],
+  "AceLockFiles": [],
+  "SourceArchiveCount": 44,
+  "NoProcessesOrLocks": true,
+  "SqlClosureEvidence": "qualification/core-data/judge-core-replay-20261124-01/closure-observation-01.json",
+  "OnlyJudgeHarnessWasBuilt": true,
+  "ProductRebuilt": false
+}

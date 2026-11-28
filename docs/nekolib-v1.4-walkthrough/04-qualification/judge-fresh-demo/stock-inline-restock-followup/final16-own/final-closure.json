@@ -1,0 +1,618 @@
+{
+  "Utc": "2026-11-28T09:40:49.0072422Z",
+  "Passed": true,
+  "Checks": [
+    {
+      "Name": "Unchanged local AccountRow",
+      "Passed": true,
+      "Detail": 6
+    },
+    {
+      "Name": "Unchanged local LedgerRow",
+      "Passed": true,
+      "Detail": 7
+    },
+    {
+      "Name": "Unchanged local HoldRow",
+      "Passed": true,
+      "Detail": 6
+    },
+    {
+      "Name": "Unchanged local PurchaseRow",
+      "Passed": true,
+      "Detail": 4
+    },
+    {
+      "Name": "Unchanged local UnitRow",
+      "Passed": true,
+      "Detail": 6
+    },
+    {
+      "Name": "Unchanged local AttemptRow",
+      "Passed": true,
+      "Detail": 5
+    },
+    {
+      "Name": "Unchanged local ResolutionRow",
+      "Passed": true,
+      "Detail": 0
+    },
+    {
+      "Name": "Unchanged local ProductRow",
+      "Passed": true,
+      "Detail": 2
+    },
+    {
+      "Name": "Unchanged remote DmpLedgerRow",
+      "Passed": true,
+      "Detail": 7
+    },
+    {
+      "Name": "Unchanged remote DmpPurchaseRow",
+      "Passed": true,
+      "Detail": 4
+    },
+    {
+      "Name": "Unchanged remote DmpUnitRow",
+      "Passed": true,
+      "Detail": 6
+    },
+    {
+      "Name": "Unchanged remote DmpHoldRow",
+      "Passed": true,
+      "Detail": 6
+    },
+    {
+      "Name": "Unchanged remote DmpAccountProjectionRow",
+      "Passed": true,
+      "Detail": 6
+    },
+    {
+      "Name": "Unchanged remote DmpProductRow",
+      "Passed": true,
+      "Detail": 2
+    },
+    {
+      "Name": "Unchanged remote DmpCatalogMaster",
+      "Passed": true,
+      "Detail": 2
+    },
+    {
+      "Name": "Existing local rows preserved MovementRow",
+      "Passed": true,
+      "Detail": null
+    },
+    {
+      "Name": "Existing local rows preserved ExemplarRow",
+      "Passed": true,
+      "Detail": null
+    },
+    {
+      "Name": "Existing local rows preserved OperationRow",
+      "Passed": true,
+      "Detail": null
+    },
+    {
+      "Name": "Existing local rows preserved AuditRow",
+      "Passed": true,
+      "Detail": null
+    },
+    {
+      "Name": "Existing local rows preserved OutboxRow",
+      "Passed": true,
+      "Detail": null
+    },
+    {
+      "Name": "Exactly two additional replenishment movements",
+      "Passed": true,
+      "Detail": [
+        {
+          "MovementId": "0fe69a63-8628-47fb-b99d-c8025e98e708",
+          "SlotId": "a38957fb-f843-4e0b-9081-6f7b451a97e9",
+          "Delta": 1,
+          "EffectKey": "replenish:a8b74798-5333-4bb1-90ad-0f781922626a",
+          "UnitId": "",
+          "OperationId": "a8b74798-5333-4bb1-90ad-0f781922626a",
+          "ProductId": "9a1b84af-94dc-4248-bd24-e986ca094a81",
+          "ExemplarId": "",
+          "ActorId": "f0a6b47b-5a3a-41cd-9592-6f36716f0b7e",
+          "Reason": "Replenish S1: product 9a1b84af-94dc-4248-bd24-e986ca094a81, units 1. Observation: Judge16 S1 282331976297\nlinha\nlinha\nlinha\nlinha\nlinha\nlinha\nlinha\nlinha\nlinha\nlinha\nlinha\nlinha\nlinha\nlinha\nlinha\nlinha\nlinha\nli",
+          "OccurredUtc": "2026-11-28T09:30:40.4267477+00:00"
+        },
+        {
+          "MovementId": "a94c80e7-74a6-4851-82f9-e5e0b1b9a581",
+          "SlotId": "688f60a1-89b0-4626-a1dd-eb270551874c",
+          "Delta": 1,
+          "EffectKey": "replenish:8f3ba23f-0626-4844-b487-2a3c2f0b0fde",
+          "UnitId": "",
+          "OperationId": "8f3ba23f-0626-4844-b487-2a3c2f0b0fde",
+          "ProductId": "77b1eb4b-e1af-4990-92fb-d57249add3b2",
+          "ExemplarId": "2cc41f1b-3be4-41ce-87ea-4f3df048eaae",
+          "ActorId": "53e0a171-6b43-4da1-a3d7-9be3cb20592f",
+          "Reason": "Replenish A2: product 77b1eb4b-e1af-4990-92fb-d57249add3b2, units 1. Observation: Judge16 A2 movement 115248475706",
+          "OccurredUtc": "2026-11-28T09:34:38.0552614+00:00"
+        }
+      ]
+    },
+    {
+      "Name": "Exactly four authorized stock operations",
+      "Passed": true,
+      "Detail": [
+        {
+          "OperationKey": "stock:a8b74798-5333-4bb1-90ad-0f781922626a",
+          "ResultId": "a38957fb-f843-4e0b-9081-6f7b451a97e9",
+          "Kind": "Replenish"
+        },
+        {
+          "OperationKey": "stock:6085254a-80c0-4dee-a422-a6bb481bb0f2",
+          "ResultId": "0d0ead7b-4fb2-4a0b-8242-dc4c26355bba",
+          "Kind": "Allocate"
+        },
+        {
+          "OperationKey": "stock:fb2412aa-a440-4777-91dd-85109463cb8b",
+          "ResultId": "688f60a1-89b0-4626-a1dd-eb270551874c",
+          "Kind": "Allocate"
+        },
+        {
+          "OperationKey": "stock:8f3ba23f-0626-4844-b487-2a3c2f0b0fde",
+          "ResultId": "688f60a1-89b0-4626-a1dd-eb270551874c",
+          "Kind": "Replenish"
+        }
+      ]
+    },
+    {
+      "Name": "Exactly one new exemplar",
+      "Passed": true,
+      "Detail": [
+        {
+          "ExemplarId": "2cc41f1b-3be4-41ce-87ea-4f3df048eaae",
+          "ProductId": "77b1eb4b-e1af-4990-92fb-d57249add3b2",
+          "Name": "Judge16 A2 465095014036",
+          "Category": "Goblin • qualificação de histórico",
+          "HitPoints": -1,
+          "AttributesJson": "{}",
+          "Trait": "Judge16 exemplar trait is independent of movement note"
+        }
+      ]
+    },
+    {
+      "Name": "S1 exact full128 note and bounded automatic audit reason",
+      "Passed": true,
+      "Detail": {
+        "FullReasonLength": 210,
+        "NoteLength": 128
+      }
+    },
+    {
+      "Name": "S1 movement actor is actual Operator",
+      "Passed": true,
+      "Detail": null
+    },
+    {
+      "Name": "A2 movement actor is actual Administrator",
+      "Passed": true,
+      "Detail": null
+    },
+    {
+      "Name": "A2 exact movement note distinct from exemplar trait",
+      "Passed": true,
+      "Detail": null
+    },
+    {
+      "Name": "Movement exact actor/reason audit 0fe69a63-8628-47fb-b99d-c8025e98e708",
+      "Passed": true,
+      "Detail": null
+    },
+    {
+      "Name": "Movement unique SQL projection 0fe69a63-8628-47fb-b99d-c8025e98e708",
+      "Passed": true,
+      "Detail": null
+    },
+    {
+      "Name": "Movement exact actor/reason audit a94c80e7-74a6-4851-82f9-e5e0b1b9a581",
+      "Passed": true,
+      "Detail": null
+    },
+    {
+      "Name": "Movement unique SQL projection a94c80e7-74a6-4851-82f9-e5e0b1b9a581",
+      "Passed": true,
+      "Detail": null
+    },
+    {
+      "Name": "Exactly declared ten additional outbox events",
+      "Passed": true,
+      "Detail": null
+    },
+    {
+      "Name": "Exactly declared seven additional audits",
+      "Passed": true,
+      "Detail": null
+    },
+    {
+      "Name": "S1 onhand2 to3 exact revision+1",
+      "Passed": true,
+      "Detail": null
+    },
+    {
+      "Name": "Only normal deadline fields S2",
+      "Passed": true,
+      "Detail": null
+    },
+    {
+      "Name": "Only normal deadline fields S3",
+      "Passed": true,
+      "Detail": null
+    },
+    {
+      "Name": "Other physical slot preserved S4",
+      "Passed": true,
+      "Detail": null
+    },
+    {
+      "Name": "Other physical slot preserved S5",
+      "Passed": true,
+      "Detail": null
+    },
+    {
+      "Name": "Other physical slot preserved S6",
+      "Passed": true,
+      "Detail": null
+    },
+    {
+      "Name": "Other physical slot preserved S7",
+      "Passed": true,
+      "Detail": null
+    },
+    {
+      "Name": "Other physical slot preserved S8",
+      "Passed": true,
+      "Detail": null
+    },
+    {
+      "Name": "Other physical slot preserved S9",
+      "Passed": true,
+      "Detail": null
+    },
+    {
+      "Name": "Other physical slot preserved S10",
+      "Passed": true,
+      "Detail": null
+    },
+    {
+      "Name": "Other physical slot preserved S11",
+      "Passed": true,
+      "Detail": null
+    },
+    {
+      "Name": "Other physical slot preserved S12",
+      "Passed": true,
+      "Detail": null
+    },
+    {
+      "Name": "Other physical slot preserved S13",
+      "Passed": true,
+      "Detail": null
+    },
+    {
+      "Name": "Other physical slot preserved S14",
+      "Passed": true,
+      "Detail": null
+    },
+    {
+      "Name": "Other physical slot preserved S15",
+      "Passed": true,
+      "Detail": null
+    },
+    {
+      "Name": "S16 allocation only remains zero capacity5",
+      "Passed": true,
+      "Detail": null
+    },
+    {
+      "Name": "Other physical slot preserved A1",
+      "Passed": true,
+      "Detail": null
+    },
+    {
+      "Name": "A2 one allocation and one placement",
+      "Passed": true,
+      "Detail": null
+    },
+    {
+      "Name": "Other physical slot preserved A3",
+      "Passed": true,
+      "Detail": null
+    },
+    {
+      "Name": "Other physical slot preserved A4",
+      "Passed": true,
+      "Detail": null
+    },
+    {
+      "Name": "Other physical slot preserved A5",
+      "Passed": true,
+      "Detail": null
+    },
+    {
+      "Name": "Other physical slot preserved B1",
+      "Passed": true,
+      "Detail": null
+    },
+    {
+      "Name": "Other physical slot preserved B2",
+      "Passed": true,
+      "Detail": null
+    },
+    {
+      "Name": "Other physical slot preserved B3",
+      "Passed": true,
+      "Detail": null
+    },
+    {
+      "Name": "Other physical slot preserved B4",
+      "Passed": true,
+      "Detail": null
+    },
+    {
+      "Name": "Other physical slot preserved B5",
+      "Passed": true,
+      "Detail": null
+    },
+    {
+      "Name": "Other physical slot preserved C1",
+      "Passed": true,
+      "Detail": null
+    },
+    {
+      "Name": "Other physical slot preserved C2",
+      "Passed": true,
+      "Detail": null
+    },
+    {
+      "Name": "Other physical slot preserved C3",
+      "Passed": true,
+      "Detail": null
+    },
+    {
+      "Name": "Other physical slot preserved C4",
+      "Passed": true,
+      "Detail": null
+    },
+    {
+      "Name": "Other physical slot preserved C5",
+      "Passed": true,
+      "Detail": null
+    },
+    {
+      "Name": "Other physical slot preserved D1",
+      "Passed": true,
+      "Detail": null
+    },
+    {
+      "Name": "Other physical slot preserved D2",
+      "Passed": true,
+      "Detail": null
+    },
+    {
+      "Name": "Other physical slot preserved D3",
+      "Passed": true,
+      "Detail": null
+    },
+    {
+      "Name": "Other physical slot preserved D4",
+      "Passed": true,
+      "Detail": null
+    },
+    {
+      "Name": "Other physical slot preserved D5",
+      "Passed": true,
+      "Detail": null
+    },
+    {
+      "Name": "Other physical slot preserved E1",
+      "Passed": true,
+      "Detail": null
+    },
+    {
+      "Name": "Other physical slot preserved E2",
+      "Passed": true,
+      "Detail": null
+    },
+    {
+      "Name": "Other physical slot preserved E3",
+      "Passed": true,
+      "Detail": null
+    },
+    {
+      "Name": "Other physical slot preserved E4",
+      "Passed": true,
+      "Detail": null
+    },
+    {
+      "Name": "Other physical slot preserved E5",
+      "Passed": true,
+      "Detail": null
+    },
+    {
+      "Name": "112 delivered unique local events match112 exact SQL receipts",
+      "Passed": true,
+      "Detail": []
+    },
+    {
+      "Name": "Separate213-account fixture all selected local and remote sets unchanged",
+      "Passed": true,
+      "Detail": null
+    },
+    {
+      "Name": "Protected file preserved C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\work\\fresh-demo\\functional-history-20261128-01/fresh-demo.dpapi",
+      "Passed": true,
+      "Detail": null
+    },
+    {
+      "Name": "Protected file preserved C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\work\\fresh-demo\\functional-history-20261128-01/identity.dpapi",
+      "Passed": true,
+      "Detail": null
+    },
+    {
+      "Name": "Protected file preserved C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\work\\fresh-demo\\functional-history-20261128-01/synthetic-account.dpapi",
+      "Passed": true,
+      "Detail": null
+    },
+    {
+      "Name": "Protected file preserved C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\work\\fresh-demo\\functional-popup-accounts-20261128-01/fresh-demo.dpapi",
+      "Passed": true,
+      "Detail": null
+    },
+    {
+      "Name": "Protected file preserved C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\work\\fresh-demo\\functional-popup-accounts-20261128-01/identity.dpapi",
+      "Passed": true,
+      "Detail": null
+    },
+    {
+      "Name": "Protected file preserved C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\work\\fresh-demo\\functional-popup-accounts-20261128-01/synthetic-account.dpapi",
+      "Passed": true,
+      "Detail": null
+    },
+    {
+      "Name": "Exclusive file functional-history-20261128-01/marketplace.accdb",
+      "Passed": true,
+      "Detail": null
+    },
+    {
+      "Name": "Exclusive file functional-history-20261128-01/marketplace.accdb.writer.lock",
+      "Passed": true,
+      "Detail": null
+    },
+    {
+      "Name": "No ACE sidecar functional-history-20261128-01",
+      "Passed": true,
+      "Detail": null
+    },
+    {
+      "Name": "Exclusive file functional-popup-accounts-20261128-01/marketplace.accdb",
+      "Passed": true,
+      "Detail": null
+    },
+    {
+      "Name": "Exclusive file functional-popup-accounts-20261128-01/marketplace.accdb.writer.lock",
+      "Passed": true,
+      "Detail": null
+    },
+    {
+      "Name": "No ACE sidecar functional-popup-accounts-20261128-01",
+      "Passed": true,
+      "Detail": null
+    },
+    {
+      "Name": "Session cleanup 1",
+      "Passed": true,
+      "Detail": {
+        "Utc": "2026-11-28T06:27:53.3211695-03:00",
+        "ConsumerPid": 42432,
+        "CleanupCompletedBeforeWatchdogShutdown": true,
+        "PendingWorkers": 0,
+        "OpenProviderSessions": 0,
+        "ScrollChromeRegistrations": 0
+      }
+    },
+    {
+      "Name": "Normal launcher closure 1",
+      "Passed": true,
+      "Detail": null
+    },
+    {
+      "Name": "Lease removed 1",
+      "Passed": true,
+      "Detail": null
+    },
+    {
+      "Name": "Session cleanup 2",
+      "Passed": true,
+      "Detail": {
+        "Utc": "2026-11-28T06:31:01.9569962-03:00",
+        "ConsumerPid": 42428,
+        "CleanupCompletedBeforeWatchdogShutdown": true,
+        "PendingWorkers": 0,
+        "OpenProviderSessions": 0,
+        "ScrollChromeRegistrations": 0
+      }
+    },
+    {
+      "Name": "Normal launcher closure 2",
+      "Passed": true,
+      "Detail": null
+    },
+    {
+      "Name": "Lease removed 2",
+      "Passed": true,
+      "Detail": null
+    },
+    {
+      "Name": "Session cleanup 3",
+      "Passed": true,
+      "Detail": {
+        "Utc": "2026-11-28T06:35:36.1208229-03:00",
+        "ConsumerPid": 25604,
+        "CleanupCompletedBeforeWatchdogShutdown": true,
+        "PendingWorkers": 0,
+        "OpenProviderSessions": 0,
+        "ScrollChromeRegistrations": 0
+      }
+    },
+    {
+      "Name": "Normal launcher closure 3",
+      "Passed": true,
+      "Detail": null
+    },
+    {
+      "Name": "Lease removed 3",
+      "Passed": true,
+      "Detail": null
+    },
+    {
+      "Name": "Session cleanup 4",
+      "Passed": true,
+      "Detail": {
+        "Utc": "2026-11-28T06:38:09.3578082-03:00",
+        "ConsumerPid": 14636,
+        "CleanupCompletedBeforeWatchdogShutdown": true,
+        "PendingWorkers": 0,
+        "OpenProviderSessions": 0,
+        "ScrollChromeRegistrations": 0
+      }
+    },
+    {
+      "Name": "Normal launcher closure 4",
+      "Passed": true,
+      "Detail": null
+    },
+    {
+      "Name": "Lease removed 4",
+      "Passed": true,
+      "Detail": null
+    },
+    {
+      "Name": "sql-history-closure.json",
+      "Passed": true,
+      "Detail": null
+    },
+    {
+      "Name": "sql-retained-closure.json",
+      "Passed": true,
+      "Detail": null
+    },
+    {
+      "Name": "No consumer app/provider/client/server/emulator runtime",
+      "Passed": true,
+      "Detail": []
+    }
+  ],
+  "AdditionalCommands": 4,
+  "AdditionalMovements": 2,
+  "HistoryEventsBefore": 102,
+  "HistoryEventsAfter": 112,
+  "ExactSqlReceipts": 112,
+  "RetainedReceipts": 342,
+  "Runtime": [],
+  "Scope": "Independent actual SELECT reconciliation; four explicitly authorized commands, two movements; three ordinary f5 reopens cause six conservative deadline events and three Recover audits. No account/financial/hardware/reset/setup actions; original owner stock effects preserved."
+}

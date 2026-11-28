@@ -1,0 +1,42 @@
+[
+  {
+    "Path": "qualification/core-data/operator-diagnostics-focused-20261125-01/results.json",
+    "Bytes": 18071,
+    "Sha256": "71302D1929D326152F7115299EA5EF48DF4EBD6411C2535E8D8C69EF9990F4BF"
+  },
+  {
+    "Path": "qualification/core-data/operator-diagnostics-focused-20261125-02/results.json",
+    "Bytes": 139120,
+    "Sha256": "342D1271BC8DF8308A7323B4EBDA67C568A0C6CEF8FA92071500248A16D720ED"
+  },
+  {
+    "Path": "qualification/core-data/operator-diagnostic-drain-20261125-03/results.json",
+    "Bytes": 136971,
+    "Sha256": "602CF09F5531FEF1324B4994C71E8B2AED878E7F467CF382AC70B57BC072E067"
+  },
+  {
+    "Path": "qualification/desktop/functional-wave-20261125-01/observer-tool/operator-final05/native-observation.json",
+    "Bytes": 14971,
+    "Sha256": "15A64569ADAA46D39FECCC04F2A886CD7EABEB0139F4D607B4017A1EC0C1C1CE"
+  },
+  {
+    "Path": "qualification/desktop/functional-wave-20261125-01/observer-tool/Observe-NativeArtifact.ps1",
+    "Bytes": 4527,
+    "Sha256": "11099D41E16B4D633768E3FCDCBD43037003E7B8227FC3DE6462C7E02A3F1848"
+  },
+  {
+    "Path": "qualification/desktop/functional-wave-20261125-01/observer-tool/NativeArtifactObserver.cs",
+    "Bytes": 17798,
+    "Sha256": "A9DB74224B22170E0A3DBA6156A0A26A9F79EEBB152FD1DAA9D9AB24949AA64A"
+  },
+  {
+    "Path": "qualification/desktop/fresh-demo-final-20261125-02/process-binding-addendum/ConsumerMethodMetadata.cs",
+    "Bytes": 10401,
+    "Sha256": "E141D729539ED4276C5CBB84C34089EBAA759F8004CB07EA158346907AED222B"
+  },
+  {
+    "Path": "work/integrations/emulator-v1.2.1/NekoPcbEmulator.App.exe",
+    "Bytes": 51958320,
+    "Sha256": "6B84A438463833AD76438AC0F63C675B8F6F2945AD9DA16C8B64E922638C5477"
+  }
+]

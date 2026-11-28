@@ -1,0 +1,48 @@
+{
+  "Passed": true,
+  "Scenario": "functional-modal-negative",
+  "Pid": 23372,
+  "ElapsedMs": 58148,
+  "Steps": [
+    {
+      "Id": "ordinary-modal-loop-does-not-restart",
+      "Passed": true,
+      "Utc": "2026-11-25T14:31:14.5342543+00:00",
+      "Evidence": {
+        "Pid": 23372,
+        "ElapsedMs": 23088,
+        "Owner": {
+          "Stage": "AfterOwnedShowDialog",
+          "Utc": "2026-11-25T14:31:14.5336219+00:00",
+          "Pid": 23372,
+          "Hwnd": 4132646,
+          "Left": 2552,
+          "Top": -356,
+          "Right": 3648,
+          "Bottom": 1532,
+          "ClientWidth": 1080,
+          "ClientHeight": 1849,
+          "Dpi": 96,
+          "Visible": true,
+          "IsZoomed": true,
+          "Monitor": {
+            "Left": 2560,
+            "Top": -348,
+            "Right": 3640,
+            "Bottom": 1572
+          },
+          "WorkArea": {
+            "Left": 2560,
+            "Top": -348,
+            "Right": 3640,
+            "Bottom": 1524
+          },
+          "RestoreLeft": 2700,
+          "RestoreTop": -200
+        },
+        "Scope": "Same process survived actual nested ShowDialog; correlate separate Host Status timeline"
+      }
+    }
+  ],
+  "Mode": "In-process normal WPF actions with explicit synthetic confirmation; not native UI input"
+}

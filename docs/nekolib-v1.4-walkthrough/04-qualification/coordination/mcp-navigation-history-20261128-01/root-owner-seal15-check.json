@@ -1,0 +1,36 @@
+{
+  "Utc": "2026-11-28T06:23:32.9733859+00:00",
+  "Scope": "Root independent owner packet/evidence seal check; no provider or runtime access",
+  "Passed": true,
+  "Evidence": {
+    "Count": 161,
+    "Passed": true,
+    "Failures": []
+  },
+  "Bindings": {
+    "Count": 10,
+    "Passed": true,
+    "Failures": []
+  },
+  "Top": [
+    {
+      "Path": "packet-seal.json",
+      "Passed": true
+    },
+    {
+      "Path": "REPORT.md",
+      "Passed": true
+    },
+    {
+      "Path": "evidence-manifest.json",
+      "Passed": true
+    }
+  ],
+  "PrivateDataFilePaths": null,
+  "Counts": {
+    "App": 76,
+    "Tools": 66,
+    "Evidence": 161,
+    "Source": 215
+  }
+}

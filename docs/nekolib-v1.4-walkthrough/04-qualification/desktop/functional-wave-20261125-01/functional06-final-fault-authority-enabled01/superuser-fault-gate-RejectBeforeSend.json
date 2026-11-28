@@ -1,0 +1,13 @@
+{
+  "Id": "superuser-fault-gate-RejectBeforeSend",
+  "Passed": true,
+  "Utc": "2026-11-25T16:26:13.4481679+00:00",
+  "Evidence": {
+    "OperationId": "c89457d3-bba7-46df-9502-670309366bf4",
+    "First": 0,
+    "Replay": 17,
+    "DevelopmentToolsEnabled": true,
+    "ExpectedDisabled": false,
+    "Scope": "Persisted role checked by service; immutable constructor fault scope; explicit flag and validated synthetic fixture required; no trigger"
+  }
+}

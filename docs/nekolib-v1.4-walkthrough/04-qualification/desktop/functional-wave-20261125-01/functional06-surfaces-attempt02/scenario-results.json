@@ -1,0 +1,94 @@
+{
+  "Passed": true,
+  "Scenario": "functional-surfaces",
+  "Pid": 33084,
+  "ElapsedMs": 1299,
+  "Steps": [
+    {
+      "Id": "nested-prompt-top-only-chrome-inert",
+      "Passed": true,
+      "Utc": "2026-11-25T14:45:31.398958+00:00",
+      "Evidence": {
+        "PromptEnabled": true,
+        "EarlierDialogEnabled": false,
+        "Chrome": {
+          "Depth": 2,
+          "ChromeBlocked": true,
+          "HeaderEnabled": false,
+          "ModesEnabled": false,
+          "NavigationEnabled": false,
+          "FooterEnabled": false,
+          "ScrimZ": 1005,
+          "Surfaces": [
+            {
+              "Type": "ConfirmDialog",
+              "Z": 1003,
+              "HostedDirectly": true
+            },
+            {
+              "Type": "QualificationReasonPrompt",
+              "Z": 1006,
+              "HostedDirectly": true
+            }
+          ]
+        }
+      }
+    },
+    {
+      "Id": "nested-prompt-disposed-chrome-restored",
+      "Passed": true,
+      "Utc": "2026-11-25T14:45:31.4160826+00:00",
+      "Evidence": {
+        "Chrome": {
+          "Depth": 0,
+          "ChromeBlocked": false,
+          "HeaderEnabled": true,
+          "ModesEnabled": true,
+          "NavigationEnabled": true,
+          "FooterEnabled": true,
+          "ScrimZ": 1004,
+          "Surfaces": []
+        }
+      }
+    },
+    {
+      "Id": "popover-focus-loss-dismissal",
+      "Passed": true,
+      "Utc": "2026-11-25T14:45:31.7668572+00:00",
+      "Evidence": {
+        "IsCompleted": true,
+        "IsDisposed": true,
+        "Mode": "Actual WPF focus transition, programmatic, not native keyboard"
+      }
+    },
+    {
+      "Id": "popover-explicit-close",
+      "Passed": true,
+      "Utc": "2026-11-25T14:45:31.9094204+00:00",
+      "Evidence": {
+        "IsDisposed": true
+      }
+    },
+    {
+      "Id": "toast-explicit-close-disposes",
+      "Passed": true,
+      "Utc": "2026-11-25T14:45:32.1245515+00:00",
+      "Evidence": {
+        "IsDisposed": true
+      }
+    },
+    {
+      "Id": "actual-product-failed-load-mask-clears-next-navigation",
+      "Passed": true,
+      "Utc": "2026-11-25T14:45:32.4367072+00:00",
+      "Evidence": {
+        "During": [
+          "NekoLib.Navigation.Wpf.Defaults.DefaultLoadingMask"
+        ],
+        "Remaining": 0,
+        "Current": "HomePage"
+      }
+    }
+  ],
+  "Mode": "In-process normal WPF actions with explicit synthetic confirmation; not native UI input"
+}

@@ -1,0 +1,908 @@
+{
+  "Utc": "2026-11-25T13:46:59.158782+00:00",
+  "Scope": "Independent static analysis of saved worker and external SELECT evidence only; no moving source, application/build/UI/provider action",
+  "Snapshots": [
+    {
+      "Phase": "AfterBusiness",
+      "File": "after-functional02-business-readonly.json",
+      "UserPosted": 945.0,
+      "ActiveUserHolds": 0,
+      "UserWelcomeRows": 1,
+      "UserChargeRows": 4,
+      "UserChargeSum": -55.0,
+      "UserPurchaseCount": 2,
+      "Slots": [
+        {
+          "Label": "S1",
+          "SlotId": "cac6ac36-eb15-4119-882d-857561a83bd6",
+          "OnHand": 3,
+          "ExemplarId": null
+        },
+        {
+          "Label": "A1",
+          "SlotId": "5bc6665a-69f5-4c36-b2b6-83af111dfb7d",
+          "OnHand": 0,
+          "ExemplarId": null
+        }
+      ],
+      "LocalEvents": 74,
+      "RemoteReceipts": 74,
+      "DistinctRemoteReceipts": 74,
+      "ReceiptFieldMismatchCount": 0,
+      "PendingRemoteEventCount": 0,
+      "LocalLedgerRows": 8,
+      "RemoteLedgerRows": 8,
+      "DistinctRemoteLedgerEffects": 8,
+      "ComparableProjectionDifferences": [],
+      "UnavailableSlotColumns": [
+        "Kind",
+        "BoardId",
+        "Address",
+        "ProductId",
+        "ExemplarId",
+        "Capacity"
+      ],
+      "OldFailedPurchaseCount": 1,
+      "OldFailedPurchaseState": 3,
+      "OldFailedAttemptCount": 1,
+      "OldFailedAttemptReason": "RejectedBeforeTransport",
+      "TerminalId": "DMP-FRESH-b20791f32c034ba7",
+      "DatabaseName": "DungeonMarketplace_FreshDemo_b20791f32c034ba7"
+    },
+    {
+      "Phase": "OfflineStopped",
+      "File": "offline-stopped-before-sync-readonly.json",
+      "UserPosted": 935.0,
+      "ActiveUserHolds": 0,
+      "UserWelcomeRows": 1,
+      "UserChargeRows": 5,
+      "UserChargeSum": -65.0,
+      "UserPurchaseCount": 3,
+      "Slots": [
+        {
+          "Label": "S1",
+          "SlotId": "cac6ac36-eb15-4119-882d-857561a83bd6",
+          "OnHand": 2,
+          "ExemplarId": null
+        },
+        {
+          "Label": "A1",
+          "SlotId": "5bc6665a-69f5-4c36-b2b6-83af111dfb7d",
+          "OnHand": 0,
+          "ExemplarId": null
+        }
+      ],
+      "LocalEvents": 85,
+      "RemoteReceipts": 74,
+      "DistinctRemoteReceipts": 74,
+      "ReceiptFieldMismatchCount": 0,
+      "PendingRemoteEventCount": 11,
+      "LocalLedgerRows": 9,
+      "RemoteLedgerRows": 8,
+      "DistinctRemoteLedgerEffects": 8,
+      "ComparableProjectionDifferences": [
+        {
+          "Table": "SlotRow",
+          "Key": "cac6ac36-eb15-4119-882d-857561a83bd6",
+          "Field": "OnHand"
+        },
+        {
+          "Table": "SlotRow",
+          "Key": "cac6ac36-eb15-4119-882d-857561a83bd6",
+          "Field": "Revision"
+        }
+      ],
+      "UnavailableSlotColumns": [
+        "Kind",
+        "BoardId",
+        "Address",
+        "ProductId",
+        "ExemplarId",
+        "Capacity"
+      ],
+      "OldFailedPurchaseCount": 1,
+      "OldFailedPurchaseState": 3,
+      "OldFailedAttemptCount": 1,
+      "OldFailedAttemptReason": "RejectedBeforeTransport",
+      "TerminalId": "DMP-FRESH-b20791f32c034ba7",
+      "DatabaseName": "DungeonMarketplace_FreshDemo_b20791f32c034ba7"
+    },
+    {
+      "Phase": "AfterReopenSync",
+      "File": "reopened-after-sync-readonly.json",
+      "UserPosted": 935.0,
+      "ActiveUserHolds": 0,
+      "UserWelcomeRows": 1,
+      "UserChargeRows": 5,
+      "UserChargeSum": -65.0,
+      "UserPurchaseCount": 3,
+      "Slots": [
+        {
+          "Label": "S1",
+          "SlotId": "cac6ac36-eb15-4119-882d-857561a83bd6",
+          "OnHand": 2,
+          "ExemplarId": null
+        },
+        {
+          "Label": "A1",
+          "SlotId": "5bc6665a-69f5-4c36-b2b6-83af111dfb7d",
+          "OnHand": 0,
+          "ExemplarId": null
+        }
+      ],
+      "LocalEvents": 85,
+      "RemoteReceipts": 85,
+      "DistinctRemoteReceipts": 85,
+      "ReceiptFieldMismatchCount": 0,
+      "PendingRemoteEventCount": 0,
+      "LocalLedgerRows": 9,
+      "RemoteLedgerRows": 9,
+      "DistinctRemoteLedgerEffects": 9,
+      "ComparableProjectionDifferences": [],
+      "UnavailableSlotColumns": [
+        "Kind",
+        "BoardId",
+        "Address",
+        "ProductId",
+        "ExemplarId",
+        "Capacity"
+      ],
+      "OldFailedPurchaseCount": 1,
+      "OldFailedPurchaseState": 3,
+      "OldFailedAttemptCount": 1,
+      "OldFailedAttemptReason": "RejectedBeforeTransport",
+      "TerminalId": "DMP-FRESH-b20791f32c034ba7",
+      "DatabaseName": "DungeonMarketplace_FreshDemo_b20791f32c034ba7"
+    }
+  ],
+  "Identity": [
+    {
+      "Scene": "functional02-business-attempt01",
+      "Passed": true,
+      "Mode": "In-process normal WPF actions with explicit synthetic confirmation; not native UI input",
+      "Pid": 35548,
+      "Target": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\work\\desktop-publish\\fresh-demo-functional-candidate-02\\DungeonMarketplace.Desktop.exe",
+      "Runtime": ".NET 9.0.22",
+      "Architecture": "X64",
+      "PidMatches": true,
+      "CleanupBeforeSupervisor": true,
+      "PendingWorkers": 0,
+      "OpenProviderSessions": 0,
+      "DeclaredSourceOutputHashBinding": "Not supplied in reviewed scene evidence; final freeze/replay pending"
+    },
+    {
+      "Scene": "functional02-offline-attempt01",
+      "Passed": true,
+      "Mode": "In-process normal WPF actions with explicit synthetic confirmation; not native UI input",
+      "Pid": 39096,
+      "Target": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\work\\desktop-publish\\fresh-demo-functional-candidate-02\\DungeonMarketplace.Desktop.exe",
+      "Runtime": ".NET 9.0.22",
+      "Architecture": "X64",
+      "PidMatches": true,
+      "CleanupBeforeSupervisor": true,
+      "PendingWorkers": 0,
+      "OpenProviderSessions": 0,
+      "DeclaredSourceOutputHashBinding": "Not supplied in reviewed scene evidence; final freeze/replay pending"
+    },
+    {
+      "Scene": "functional02-reopen-sync-attempt01",
+      "Passed": true,
+      "Mode": "In-process normal WPF actions with explicit synthetic confirmation; not native UI input",
+      "Pid": 16828,
+      "Target": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\work\\desktop-publish\\fresh-demo-functional-candidate-02\\DungeonMarketplace.Desktop.exe",
+      "Runtime": ".NET 9.0.22",
+      "Architecture": "X64",
+      "PidMatches": true,
+      "CleanupBeforeSupervisor": true,
+      "PendingWorkers": 0,
+      "OpenProviderSessions": 0,
+      "DeclaredSourceOutputHashBinding": "Not supplied in reviewed scene evidence; final freeze/replay pending"
+    }
+  ],
+  "TransportFrameChecks": [
+    {
+      "Scene": "functional02-business-attempt01",
+      "BoardId": "PCB-A",
+      "Direction": "TX",
+      "Purpose": "Probe",
+      "AttemptId": null,
+      "Utc": "2026-11-25T10:34:54.5554299-03:00",
+      "Bytes": 7,
+      "Ascii": "SYS ID;",
+      "DurationMs": null
+    },
+    {
+      "Scene": "functional02-business-attempt01",
+      "BoardId": "PCB-A",
+      "Direction": "RX",
+      "Purpose": "Probe",
+      "AttemptId": null,
+      "Utc": "2026-11-25T10:34:54.5899481-03:00",
+      "Bytes": 56,
+      "Ascii": "OK PCB-A ASCII/1.1 LIGHTS=16 LCD=20x4x5 PANEL=360x120;\r\n",
+      "DurationMs": null
+    },
+    {
+      "Scene": "functional02-business-attempt01",
+      "BoardId": "PCB-B",
+      "Direction": "TX",
+      "Purpose": "Probe",
+      "AttemptId": null,
+      "Utc": "2026-11-25T10:34:54.6043826-03:00",
+      "Bytes": 7,
+      "LengthMatches": true,
+      "CrcMatches": true,
+      "Sequence": 0,
+      "Command": 18,
+      "DurationMs": null
+    },
+    {
+      "Scene": "functional02-business-attempt01",
+      "BoardId": "PCB-B",
+      "Direction": "RX",
+      "Purpose": "Probe",
+      "AttemptId": null,
+      "Utc": "2026-11-25T10:34:54.6359062-03:00",
+      "Bytes": 15,
+      "LengthMatches": true,
+      "CrcMatches": true,
+      "Sequence": 0,
+      "Command": 146,
+      "DurationMs": null
+    },
+    {
+      "Scene": "functional02-business-attempt01",
+      "BoardId": "PCB-A",
+      "Direction": "TX",
+      "Purpose": "Actuation",
+      "AttemptId": "7aee802b-fac7-47d3-89b4-3856eac9352a",
+      "Utc": "2026-11-25T10:34:57.4590877-03:00",
+      "Bytes": 30,
+      "Ascii": "LIGHT[0] 0xFFB84DFF true 2500;",
+      "DurationMs": 2500
+    },
+    {
+      "Scene": "functional02-business-attempt01",
+      "BoardId": "PCB-A",
+      "Direction": "RX",
+      "Purpose": "Actuation",
+      "AttemptId": "7aee802b-fac7-47d3-89b4-3856eac9352a",
+      "Utc": "2026-11-25T10:34:57.4940818-03:00",
+      "Bytes": 5,
+      "Ascii": "OK;\r\n",
+      "DurationMs": null
+    },
+    {
+      "Scene": "functional02-business-attempt01",
+      "BoardId": "PCB-A",
+      "Direction": "TX",
+      "Purpose": "Actuation",
+      "AttemptId": "81053828-8461-441f-a6d8-75a76f78831a",
+      "Utc": "2026-11-25T10:35:00.0549977-03:00",
+      "Bytes": 30,
+      "Ascii": "LIGHT[0] 0xFFB84DFF true 2500;",
+      "DurationMs": 2500
+    },
+    {
+      "Scene": "functional02-business-attempt01",
+      "BoardId": "PCB-A",
+      "Direction": "RX",
+      "Purpose": "Actuation",
+      "AttemptId": "81053828-8461-441f-a6d8-75a76f78831a",
+      "Utc": "2026-11-25T10:35:00.0860611-03:00",
+      "Bytes": 5,
+      "Ascii": "OK;\r\n",
+      "DurationMs": null
+    },
+    {
+      "Scene": "functional02-business-attempt01",
+      "BoardId": "PCB-A",
+      "Direction": "TX",
+      "Purpose": "Actuation",
+      "AttemptId": "188f4c74-99da-430d-a790-9f70ccd07961",
+      "Utc": "2026-11-25T10:35:02.6270366-03:00",
+      "Bytes": 30,
+      "Ascii": "LIGHT[0] 0xFFB84DFF true 2500;",
+      "DurationMs": 2500
+    },
+    {
+      "Scene": "functional02-business-attempt01",
+      "BoardId": "PCB-A",
+      "Direction": "RX",
+      "Purpose": "Actuation",
+      "AttemptId": "188f4c74-99da-430d-a790-9f70ccd07961",
+      "Utc": "2026-11-25T10:35:02.6543134-03:00",
+      "Bytes": 5,
+      "Ascii": "OK;\r\n",
+      "DurationMs": null
+    },
+    {
+      "Scene": "functional02-business-attempt01",
+      "BoardId": "PCB-B",
+      "Direction": "TX",
+      "Purpose": "Actuation",
+      "AttemptId": "1ddfbda1-4649-424f-aa03-85ed0077320f",
+      "Utc": "2026-11-25T10:35:06.2619253-03:00",
+      "Bytes": 14,
+      "LengthMatches": true,
+      "CrcMatches": true,
+      "Sequence": 1,
+      "Command": 1,
+      "DurationMs": 7500
+    },
+    {
+      "Scene": "functional02-business-attempt01",
+      "BoardId": "PCB-B",
+      "Direction": "RX",
+      "Purpose": "Actuation",
+      "AttemptId": "1ddfbda1-4649-424f-aa03-85ed0077320f",
+      "Utc": "2026-11-25T10:35:06.2931671-03:00",
+      "Bytes": 8,
+      "LengthMatches": true,
+      "CrcMatches": true,
+      "Sequence": 1,
+      "Command": 128,
+      "DurationMs": null
+    },
+    {
+      "Scene": "functional02-offline-attempt01",
+      "BoardId": "PCB-A",
+      "Direction": "TX",
+      "Purpose": "Probe",
+      "AttemptId": null,
+      "Utc": "2026-11-25T10:37:04.5343586-03:00",
+      "Bytes": 7,
+      "Ascii": "SYS ID;",
+      "DurationMs": null
+    },
+    {
+      "Scene": "functional02-offline-attempt01",
+      "BoardId": "PCB-A",
+      "Direction": "RX",
+      "Purpose": "Probe",
+      "AttemptId": null,
+      "Utc": "2026-11-25T10:37:04.5692599-03:00",
+      "Bytes": 56,
+      "Ascii": "OK PCB-A ASCII/1.1 LIGHTS=16 LCD=20x4x5 PANEL=360x120;\r\n",
+      "DurationMs": null
+    },
+    {
+      "Scene": "functional02-offline-attempt01",
+      "BoardId": "PCB-B",
+      "Direction": "TX",
+      "Purpose": "Probe",
+      "AttemptId": null,
+      "Utc": "2026-11-25T10:37:04.5833581-03:00",
+      "Bytes": 7,
+      "LengthMatches": true,
+      "CrcMatches": true,
+      "Sequence": 0,
+      "Command": 18,
+      "DurationMs": null
+    },
+    {
+      "Scene": "functional02-offline-attempt01",
+      "BoardId": "PCB-B",
+      "Direction": "RX",
+      "Purpose": "Probe",
+      "AttemptId": null,
+      "Utc": "2026-11-25T10:37:04.6142421-03:00",
+      "Bytes": 15,
+      "LengthMatches": true,
+      "CrcMatches": true,
+      "Sequence": 0,
+      "Command": 146,
+      "DurationMs": null
+    },
+    {
+      "Scene": "functional02-offline-attempt01",
+      "BoardId": "PCB-A",
+      "Direction": "TX",
+      "Purpose": "Actuation",
+      "AttemptId": "c892d414-351d-4399-af13-a26ee2e2a362",
+      "Utc": "2026-11-25T10:37:06.9779743-03:00",
+      "Bytes": 30,
+      "Ascii": "LIGHT[0] 0xFFB84DFF true 2500;",
+      "DurationMs": 2500
+    },
+    {
+      "Scene": "functional02-offline-attempt01",
+      "BoardId": "PCB-A",
+      "Direction": "RX",
+      "Purpose": "Actuation",
+      "AttemptId": "c892d414-351d-4399-af13-a26ee2e2a362",
+      "Utc": "2026-11-25T10:37:06.9989452-03:00",
+      "Bytes": 5,
+      "Ascii": "OK;\r\n",
+      "DurationMs": null
+    },
+    {
+      "Scene": "functional02-reopen-sync-attempt01",
+      "BoardId": "PCB-A",
+      "Direction": "TX",
+      "Purpose": "Probe",
+      "AttemptId": null,
+      "Utc": "2026-11-25T10:37:26.5892124-03:00",
+      "Bytes": 7,
+      "Ascii": "SYS ID;",
+      "DurationMs": null
+    },
+    {
+      "Scene": "functional02-reopen-sync-attempt01",
+      "BoardId": "PCB-A",
+      "Direction": "RX",
+      "Purpose": "Probe",
+      "AttemptId": null,
+      "Utc": "2026-11-25T10:37:26.6203463-03:00",
+      "Bytes": 56,
+      "Ascii": "OK PCB-A ASCII/1.1 LIGHTS=16 LCD=20x4x5 PANEL=360x120;\r\n",
+      "DurationMs": null
+    },
+    {
+      "Scene": "functional02-reopen-sync-attempt01",
+      "BoardId": "PCB-B",
+      "Direction": "TX",
+      "Purpose": "Probe",
+      "AttemptId": null,
+      "Utc": "2026-11-25T10:37:26.6334442-03:00",
+      "Bytes": 7,
+      "LengthMatches": true,
+      "CrcMatches": true,
+      "Sequence": 0,
+      "Command": 18,
+      "DurationMs": null
+    },
+    {
+      "Scene": "functional02-reopen-sync-attempt01",
+      "BoardId": "PCB-B",
+      "Direction": "RX",
+      "Purpose": "Probe",
+      "AttemptId": null,
+      "Utc": "2026-11-25T10:37:26.6659142-03:00",
+      "Bytes": 15,
+      "LengthMatches": true,
+      "CrcMatches": true,
+      "Sequence": 0,
+      "Command": 146,
+      "DurationMs": null
+    }
+  ],
+  "TransportUnitMappings": [
+    {
+      "Scene": "functional02-business-attempt01",
+      "AttemptId": "7aee802b-fac7-47d3-89b4-3856eac9352a",
+      "AttemptRows": 1,
+      "Outcome": 0,
+      "UnitId": "6f2b7328-2c66-4d21-8393-c6787c329628",
+      "UnitState": 2,
+      "UnitPrice": 10,
+      "ChargeRows": 1,
+      "ChargeAmount": -10.0,
+      "DispenseMovementRows": 1,
+      "DispenseDelta": -1.0
+    },
+    {
+      "Scene": "functional02-business-attempt01",
+      "AttemptId": "81053828-8461-441f-a6d8-75a76f78831a",
+      "AttemptRows": 1,
+      "Outcome": 0,
+      "UnitId": "b1493e63-3906-4047-8f0c-dc5a5ebe04a5",
+      "UnitState": 2,
+      "UnitPrice": 10,
+      "ChargeRows": 1,
+      "ChargeAmount": -10.0,
+      "DispenseMovementRows": 1,
+      "DispenseDelta": -1.0
+    },
+    {
+      "Scene": "functional02-business-attempt01",
+      "AttemptId": "188f4c74-99da-430d-a790-9f70ccd07961",
+      "AttemptRows": 1,
+      "Outcome": 0,
+      "UnitId": "23fe97d4-67eb-493c-a80f-4938fd3c8436",
+      "UnitState": 2,
+      "UnitPrice": 10,
+      "ChargeRows": 1,
+      "ChargeAmount": -10.0,
+      "DispenseMovementRows": 1,
+      "DispenseDelta": -1.0
+    },
+    {
+      "Scene": "functional02-business-attempt01",
+      "AttemptId": "1ddfbda1-4649-424f-aa03-85ed0077320f",
+      "AttemptRows": 1,
+      "Outcome": 0,
+      "UnitId": "7374583c-f8e9-4f53-b377-617d519c927b",
+      "UnitState": 2,
+      "UnitPrice": 25,
+      "ChargeRows": 1,
+      "ChargeAmount": -25.0,
+      "DispenseMovementRows": 1,
+      "DispenseDelta": -1.0
+    },
+    {
+      "Scene": "functional02-offline-attempt01",
+      "AttemptId": "c892d414-351d-4399-af13-a26ee2e2a362",
+      "AttemptRows": 1,
+      "Outcome": 0,
+      "UnitId": "2b28e9e9-55b6-4a96-ae75-40969982e88f",
+      "UnitState": 2,
+      "UnitPrice": 10,
+      "ChargeRows": 1,
+      "ChargeAmount": -10.0,
+      "DispenseMovementRows": 1,
+      "DispenseDelta": -1.0
+    }
+  ],
+  "AckToNextSpringTxUtcMs": [
+    2560.9159,
+    2540.9755
+  ],
+  "RecordedAckIntervalsMs": [
+    2560.9163,
+    2540.9755
+  ],
+  "DeniedWindowRecordedActuationTx": 0,
+  "RemoteReceiptSetChangedWhileOffline": false,
+  "TransportRowsOnDispatcher": 0,
+  "ActuationCountsByScene": [
+    {
+      "Name": "functional02-business-attempt01",
+      "Count": 4
+    },
+    {
+      "Name": "functional02-offline-attempt01",
+      "Count": 1
+    }
+  ],
+  "ReopenActuationTx": 0,
+  "OldFailedAttemptResentInRecordedTraffic": 0,
+  "Inputs": [
+    {
+      "Path": "functional02-business-attempt01\\after-locker.json",
+      "Bytes": 13177,
+      "Sha256": "65A976619C6BE3CB7DFFEEBDE57A988B10664AB729FD7AE7C8B9384688948D02"
+    },
+    {
+      "Path": "functional02-business-attempt01\\after-spring.json",
+      "Bytes": 12496,
+      "Sha256": "C70582D26D3D74670C68DE58942F16AF9C2BAEE920C2A7CBA28501193A55130D"
+    },
+    {
+      "Path": "functional02-business-attempt01\\application-cleanup.json",
+      "Bytes": 180,
+      "Sha256": "CAEF80D0D86FABD66FA979EF7B651B1BBDA33D3BCDA77C2E6087627618205473"
+    },
+    {
+      "Path": "functional02-business-attempt01\\application-smoke.json",
+      "Bytes": 5108,
+      "Sha256": "9ED22E5383643567FC76032E4EA36360D376BAF14F6CF4F55101C39B60190281"
+    },
+    {
+      "Path": "functional02-business-attempt01\\before-locker.json",
+      "Bytes": 12496,
+      "Sha256": "1A08505174665A28A17EF5520A16945C7D9508B1CBE03BDD7672B7978582695A"
+    },
+    {
+      "Path": "functional02-business-attempt01\\before-spring.json",
+      "Bytes": 11314,
+      "Sha256": "B035B57C2BFF95C527470C41AA38CBE0D631F8915F506F3BD920051880DA5222"
+    },
+    {
+      "Path": "functional02-business-attempt01\\both-sessions-cleared.json",
+      "Bytes": 185,
+      "Sha256": "A49C78E2023C31BF3B6ECDB644450B402E1AA56DE9453E115FA2CDD08CCF7B2F"
+    },
+    {
+      "Path": "functional02-business-attempt01\\campaign-traffic.json",
+      "Bytes": 2441,
+      "Sha256": "C1AE47C073ACE1352A8AFC639F868459302E3F08EB52897BA98993EE6DECC27B"
+    },
+    {
+      "Path": "functional02-business-attempt01\\conservative-reuse-deadline-S1.json",
+      "Bytes": 661,
+      "Sha256": "47FA6F41EA50DF1EADDE44EA2C107B0C951A1B98B8FC630C50C510D5DE2EF969"
+    },
+    {
+      "Path": "functional02-business-attempt01\\exact-original-price-effects.json",
+      "Bytes": 2886,
+      "Sha256": "345D22D1D9132C547B5ED6D2037ECE9CEB0F550F1ABB777E4D407731AAE2EC13"
+    },
+    {
+      "Path": "functional02-business-attempt01\\existing-account-welcome-not-repeated.json",
+      "Bytes": 550,
+      "Sha256": "6EFF678030E1C9988AF035721E322BDB8E1F1DD840D5EF74C68949C5BDCF67E4"
+    },
+    {
+      "Path": "functional02-business-attempt01\\final-business-state.json",
+      "Bytes": 13176,
+      "Sha256": "1C778CF10CB26C0E657E43047AA37D83442792A32F25A14E88D0264C5813AE7A"
+    },
+    {
+      "Path": "functional02-business-attempt01\\four-from-three-zero-actuation.json",
+      "Bytes": 1121,
+      "Sha256": "D41D42088027BD5E9691BFB27332FB2966BE7B4A5AA0042A42B7B1CBE7DCFC62"
+    },
+    {
+      "Path": "functional02-business-attempt01\\idle-media-lifecycle.json",
+      "Bytes": 9159,
+      "Sha256": "A7B538A49E10AA1F348722A27DDBB1282DCE36D1DA80748B30BEEB8F3A54CEA1"
+    },
+    {
+      "Path": "functional02-business-attempt01\\insufficient-credit-zero-actuation.json",
+      "Bytes": 1243,
+      "Sha256": "1FB69C02FF4C57977ECC6918B7CD1E78C3EC2558776A5C9B192F749DEC105FBB"
+    },
+    {
+      "Path": "functional02-business-attempt01\\locker-opening-early-fulfilled-busy.json",
+      "Bytes": 1550,
+      "Sha256": "3FE11121FE4589A0AC233B95850D1AE7F47AC468B7F6E972672E34105519B562"
+    },
+    {
+      "Path": "functional02-business-attempt01\\login-functional-adventurer-12.json",
+      "Bytes": 311,
+      "Sha256": "B0EA135B66FFD39069AB214308F79E3E3589732C5A807FBCA7F60B597E742787"
+    },
+    {
+      "Path": "functional02-business-attempt01\\login-functional-adventurer-15.json",
+      "Bytes": 311,
+      "Sha256": "38A8F23FC0F938D54ACE00AD64E7E94D6C4FFF1CFD5764A1E3053398D0D1A1D4"
+    },
+    {
+      "Path": "functional02-business-attempt01\\login-functional-adventurer-5.json",
+      "Bytes": 310,
+      "Sha256": "93438DE3324AE012BB79CBE1045765BD74F261EAB119F306A28877C012356D61"
+    },
+    {
+      "Path": "functional02-business-attempt01\\login-neko-su-11.json",
+      "Bytes": 282,
+      "Sha256": "23A510D909E4AF9FBCCC409322355A0A1902567759A37E47176BAAEE65EB23D6"
+    },
+    {
+      "Path": "functional02-business-attempt01\\login-neko-su-14.json",
+      "Bytes": 283,
+      "Sha256": "770B398B4519FE29DC68CE6B273A2602912E9D8FCA96F8F12C12FF9CF3391ECA"
+    },
+    {
+      "Path": "functional02-business-attempt01\\own-history-isolation.json",
+      "Bytes": 371,
+      "Sha256": "EA027A6A4F9225E38AF33A3E6B9FC5D758DFF723D923729EE5CE9B086B265393"
+    },
+    {
+      "Path": "functional02-business-attempt01\\persisted-common-role-enforced.json",
+      "Bytes": 317,
+      "Sha256": "64CD5A0CFB96CF0DA6F3FBB58DF594CD13C2A18ECBCB7918016B4FCEC0781F2D"
+    },
+    {
+      "Path": "functional02-business-attempt01\\real-sql-convergence.json",
+      "Bytes": 287,
+      "Sha256": "70CDE0B984C759DD86C50DCE043E69ADCE2586AE62674294A2CEC504BB35E595"
+    },
+    {
+      "Path": "functional02-business-attempt01\\repeated-name-account-reopened.json",
+      "Bytes": 369,
+      "Sha256": "4501AD767402E369382CCAEA84EAB190A0DB9751B3A66074C937294A4D7E7E43"
+    },
+    {
+      "Path": "functional02-business-attempt01\\scenario-progress.json",
+      "Bytes": 18079,
+      "Sha256": "6FA3FBC0E914249894C2CB50B1B7AF7979A7A9A790275942DCE1DCCAFD3C664C"
+    },
+    {
+      "Path": "functional02-business-attempt01\\scenario-results.json",
+      "Bytes": 19543,
+      "Sha256": "9FA258F7E0168161C05375DA69A17703288BFF33520140E446740FB0E79F010D"
+    },
+    {
+      "Path": "functional02-business-attempt01\\serial-lifecycle.json",
+      "Bytes": 4626,
+      "Sha256": "840D818AEA388F627DDF220DC715DA97AA90E0711CF971E7A16448CD91D52B2B"
+    },
+    {
+      "Path": "functional02-business-attempt01\\spring-three-real-units.json",
+      "Bytes": 2171,
+      "Sha256": "77AE20075BBA9A83ECC0439B18FB55A0E37F03650E5BD2BB66CF7A1A942ADA5A"
+    },
+    {
+      "Path": "functional02-business-attempt01\\startup-and-serial.json",
+      "Bytes": 5876,
+      "Sha256": "D7F4AA62D701D236F19DBA3349212B7B8E576B144E79CEB242D53CA93FFA01BC"
+    },
+    {
+      "Path": "functional02-business-attempt01\\sync-progress.json",
+      "Bytes": 156,
+      "Sha256": "216E5EECAD982C1B8B041C276DC75D42617B219DDBB40BA52659C03FDCCFD8C7"
+    },
+    {
+      "Path": "functional02-business-attempt01\\typed-startup-readiness.json",
+      "Bytes": 2943,
+      "Sha256": "88F6C787F2E74212852BD4F8A7E68E3E79E39F7F194495B99E6166E189466195"
+    },
+    {
+      "Path": "functional02-business-attempt01\\unique-email.json",
+      "Bytes": 164,
+      "Sha256": "CD2F3DC09F8DF26CA6A342F10E824CA357CBA300358D8F5D668BAE28280A2C5C"
+    },
+    {
+      "Path": "functional02-business-attempt01\\unique-username.json",
+      "Bytes": 166,
+      "Sha256": "36A4298C1BD158569BD5B60DF3F9B7A15BDCDC8667C4A6447C784F79DA276C2C"
+    },
+    {
+      "Path": "functional02-offline-attempt01\\application-cleanup.json",
+      "Bytes": 179,
+      "Sha256": "756036CB7F59B50CACDA66FAE22FC462AC43CFBC9F6C68ED74464D30684A3CFB"
+    },
+    {
+      "Path": "functional02-offline-attempt01\\application-smoke.json",
+      "Bytes": 5104,
+      "Sha256": "C51ABBCADA419C40A265B986B735EA7CB734083DDC5DBCD4355B8FF3DC998ABE"
+    },
+    {
+      "Path": "functional02-offline-attempt01\\before-offline-sale.json",
+      "Bytes": 13205,
+      "Sha256": "E24438D07966467630625BE3DD959C851B91713CB8329014131B1D6C7FEAB786"
+    },
+    {
+      "Path": "functional02-offline-attempt01\\campaign-traffic.json",
+      "Bytes": 2,
+      "Sha256": "4F53CDA18C2BAA0C0354BB5F9A3ECBE5ED12AB4D8E11BA873C2F11161202B945"
+    },
+    {
+      "Path": "functional02-offline-attempt01\\conservative-reuse-deadline-S1.json",
+      "Bytes": 660,
+      "Sha256": "06DC88541B18DF58775930DCA59C9F1005108E89DD150F9E712A1097F76D4C13"
+    },
+    {
+      "Path": "functional02-offline-attempt01\\idle-media-lifecycle.json",
+      "Bytes": 4883,
+      "Sha256": "3A25B61AEFB646A746AE0FBE8A9907AB99FFB14E1E63D4301884985622D6A0FE"
+    },
+    {
+      "Path": "functional02-offline-attempt01\\login-functional-adventurer-0.json",
+      "Bytes": 310,
+      "Sha256": "E51BCD72CD8AF153B85806A20140549B26F97E805CE5C90F3E66B38EA35C1CFC"
+    },
+    {
+      "Path": "functional02-offline-attempt01\\login-functional-adventurer-3.json",
+      "Bytes": 309,
+      "Sha256": "1E2E4F185199BA26A2062D7E5B5EBE0732CDF4B924A68C0686C9458742CB377C"
+    },
+    {
+      "Path": "functional02-offline-attempt01\\login-neko-su-2.json",
+      "Bytes": 282,
+      "Sha256": "67ED4B14A2AD5BEB70B6EB3DCB9EDD87527C3BAAAB01FEF69F3E3E8A50D44B53"
+    },
+    {
+      "Path": "functional02-offline-attempt01\\offline-before-restart.json",
+      "Bytes": 13921,
+      "Sha256": "610885C30D852FAA67731A705425A05DD3C2947270D29914E14ECD32AA45FE58"
+    },
+    {
+      "Path": "functional02-offline-attempt01\\offline-sale-durable-backlog.json",
+      "Bytes": 3961,
+      "Sha256": "44CC9DDB9A55811C468841656E3D7751C59C1BF6874B252DD22ED07DC793303E"
+    },
+    {
+      "Path": "functional02-offline-attempt01\\reopened-wallet-history.json",
+      "Bytes": 2323,
+      "Sha256": "865BA692EA33589E9C4D460C54A7304638C336DD37D0094074A4E64A08D97AE1"
+    },
+    {
+      "Path": "functional02-offline-attempt01\\scenario-progress.json",
+      "Bytes": 8380,
+      "Sha256": "7F8E22AA8DEC9342C3CB634A734C2967CF66A4B1BFA82186B46AD678AED67098"
+    },
+    {
+      "Path": "functional02-offline-attempt01\\scenario-results.json",
+      "Bytes": 9115,
+      "Sha256": "B234B895564CA6869BFDF36730BA6DB98251F47AC058FFE8CD88A2A8D222DE91"
+    },
+    {
+      "Path": "functional02-offline-attempt01\\serial-lifecycle.json",
+      "Bytes": 2264,
+      "Sha256": "AD7BAC24F652316346F0691C96703F3704A3A7E1C7F2AA8B0585A4391130017D"
+    },
+    {
+      "Path": "functional02-offline-attempt01\\startup-and-serial.json",
+      "Bytes": 3345,
+      "Sha256": "5072C474FC8908856BBA6DBABE6A99F667408F38ED95B34C7D5BC399D9F1492B"
+    },
+    {
+      "Path": "functional02-reopen-sync-attempt01\\application-cleanup.json",
+      "Bytes": 180,
+      "Sha256": "9DF2EAF9019319E6043290C336DA501332608C623FD04CCA9E10BF380E14548D"
+    },
+    {
+      "Path": "functional02-reopen-sync-attempt01\\application-smoke.json",
+      "Bytes": 5102,
+      "Sha256": "07A44F6BCAD38BA524E6F23E9F7ACDD3AE73A40916DBE2263FB7456E5DF5C392"
+    },
+    {
+      "Path": "functional02-reopen-sync-attempt01\\backlog-survived-restart.json",
+      "Bytes": 3309,
+      "Sha256": "6F0B5465A33A3F83733BEC6302C7C70EB574C720B1CAF904FD0D2190A2E7D332"
+    },
+    {
+      "Path": "functional02-reopen-sync-attempt01\\campaign-traffic.json",
+      "Bytes": 2,
+      "Sha256": "4F53CDA18C2BAA0C0354BB5F9A3ECBE5ED12AB4D8E11BA873C2F11161202B945"
+    },
+    {
+      "Path": "functional02-reopen-sync-attempt01\\idle-media-lifecycle.json",
+      "Bytes": 3060,
+      "Sha256": "C15A308C59B719C4284AD14C4C4F152BBD9011E9A8A32E4678246C73FFD25A10"
+    },
+    {
+      "Path": "functional02-reopen-sync-attempt01\\login-functional-adventurer-0.json",
+      "Bytes": 310,
+      "Sha256": "93A618ACF12EB97F7740DF2680285DCDE58077B3227F9230A5632B52D2667F8B"
+    },
+    {
+      "Path": "functional02-reopen-sync-attempt01\\real-sql-convergence.json",
+      "Bytes": 287,
+      "Sha256": "AB2F94DE579AC24A8119199810AF3634FC3D0D98E9643403669A34FBD435B799"
+    },
+    {
+      "Path": "functional02-reopen-sync-attempt01\\reopened-converged-state.json",
+      "Bytes": 13888,
+      "Sha256": "99B98A3312C50EAFBC608C85F26B0D9227E897C6C2AA45289AD2E486EB37770E"
+    },
+    {
+      "Path": "functional02-reopen-sync-attempt01\\scenario-progress.json",
+      "Bytes": 5300,
+      "Sha256": "F1C20383BEF3A21901B06CCC5917279998865B6C2E1B87713ABFEFB9DFED80ED"
+    },
+    {
+      "Path": "functional02-reopen-sync-attempt01\\scenario-results.json",
+      "Bytes": 5851,
+      "Sha256": "6FBD3546690BC19519765E15137829DBCFD53C1031D1869F7D0DDEEDAB478AD2"
+    },
+    {
+      "Path": "functional02-reopen-sync-attempt01\\serial-lifecycle.json",
+      "Bytes": 1471,
+      "Sha256": "32F841DEB2EF7C5E8599C7A862E1F7BE2314C43DA74A2295B62A92BF4564690C"
+    },
+    {
+      "Path": "functional02-reopen-sync-attempt01\\startup-and-serial.json",
+      "Bytes": 2495,
+      "Sha256": "1B05853BB3D735A609FA1A38C76C14026A05F51EEBB2983D00D101D2F0AC52AE"
+    },
+    {
+      "Path": "functional02-reopen-sync-attempt01\\sync-no-extra-actuation.json",
+      "Bytes": 1047,
+      "Sha256": "A12A5ACAAC63DC766821838358E331E446F903E491928734FEF2386EFF966AD3"
+    },
+    {
+      "Path": "functional02-reopen-sync-attempt01\\sync-progress.json",
+      "Bytes": 156,
+      "Sha256": "3820EE511B7D08E50A975D3329E3208F8C27F9BCE1DAFBB294812FFEDB51574D"
+    },
+    {
+      "Path": "after-functional02-business-readonly.json",
+      "Bytes": 105821,
+      "Sha256": "F0D13EF31891E3306749C2A4C74F1816DA8F89308F7CCC8A129358F1EE2974DE"
+    },
+    {
+      "Path": "business-independent-counts.json",
+      "Bytes": 200,
+      "Sha256": "E4C37939FD1B6F3853269AA405C8BF516F75D23F4B01961F7262CFC800891F23"
+    },
+    {
+      "Path": "offline-stopped-before-sync-readonly.json",
+      "Bytes": 113416,
+      "Sha256": "3F9FE178149413844314F59E563942B3F858EB66A68D5F54CEA8E1455879DD51"
+    },
+    {
+      "Path": "reopened-after-sync-readonly.json",
+      "Bytes": 120936,
+      "Sha256": "922AB573F5A083DE34A1585790FF25C2A0BDDB85F4866EBD528E6444E2C6C1B7"
+    },
+    {
+      "Path": "offline-reopen-independent-counts.json",
+      "Bytes": 402,
+      "Sha256": "78D796256886FAB6B1B24548EC3FE45C0832AF1B558A1593AD6C721863C52E0C"
+    }
+  ],
+  "Note": "Initial broader slot comparison is retained in functional02-snapshot-derivation.json; columns absent from selected local export are coverage limits, not product discrepancies. Offline OnHand/revision lag is expected before sync."
+}

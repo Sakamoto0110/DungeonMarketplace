@@ -1,0 +1,727 @@
+{
+  "Schema": "DungeonMarketplace.OwnerQualificationSummary/1",
+  "Transcripts": [
+    {
+      "Path": "e313-readonly01/01-last-spring-transcript.json",
+      "Passed": true,
+      "Complete": true,
+      "Calls": 7,
+      "PassedCalls": 7,
+      "FailedCalls": [],
+      "Tools": 22,
+      "Sha256": "9D1AE7C507A9ECC1F31673EA3AE1790F4797028190912D3D71D626D04325928A"
+    },
+    {
+      "Path": "e313-readonly01/02-cancel-close-transcript.json",
+      "Passed": true,
+      "Complete": true,
+      "Calls": 5,
+      "PassedCalls": 5,
+      "FailedCalls": [],
+      "Tools": 22,
+      "Sha256": "6258BFA7F6ECA52DF2F2899A89C9103507809A22346506560BAA11AAB957BF54"
+    },
+    {
+      "Path": "functional01/01-drafts-no-dml-transcript.json",
+      "Passed": true,
+      "Complete": true,
+      "Calls": 49,
+      "PassedCalls": 49,
+      "FailedCalls": [],
+      "Tools": 21,
+      "Sha256": "972E126C278933FF3FA6B18A3E4FCB1788E074A09FE2B0B3ABFA446A527525F1"
+    },
+    {
+      "Path": "functional01/01b-pre-save-convergence-transcript.json",
+      "Passed": true,
+      "Complete": true,
+      "Calls": 3,
+      "PassedCalls": 3,
+      "FailedCalls": [],
+      "Tools": 21,
+      "Sha256": "AA3BEC76A9D9E8C521E6C6072265BDCDAD459F25793432F3453A3BACC9E4FA5C"
+    },
+    {
+      "Path": "functional01/02-one-spring-save-transcript.json",
+      "Passed": true,
+      "Complete": true,
+      "Calls": 1,
+      "PassedCalls": 1,
+      "FailedCalls": [],
+      "Tools": 21,
+      "Sha256": "ADA6F4E41F543D5AA700BBF527698882B7F3EEB5D25772541E6B3B68568733AB"
+    },
+    {
+      "Path": "functional01/03-replay-and-stale-view-transcript.json",
+      "Passed": true,
+      "Complete": true,
+      "Calls": 3,
+      "PassedCalls": 3,
+      "FailedCalls": [],
+      "Tools": 21,
+      "Sha256": "B01D75B597CB6E0BB4FDECB57D26927B869382ACEBAD9A16A39D53012798B9A1"
+    },
+    {
+      "Path": "functional01/04-stale-guard-and-locker-draft-transcript.json",
+      "Passed": true,
+      "Complete": true,
+      "Calls": 10,
+      "PassedCalls": 10,
+      "FailedCalls": [],
+      "Tools": 21,
+      "Sha256": "EB87D399170FBED602236C93882A0B3CADD2644D04029E1AC3F665EB6271EE80"
+    },
+    {
+      "Path": "functional01/05-one-locker-save-transcript.json",
+      "Passed": true,
+      "Complete": true,
+      "Calls": 1,
+      "PassedCalls": 1,
+      "FailedCalls": [],
+      "Tools": 21,
+      "Sha256": "3EB6A4576CF56FEB0D3AFE3CC5E3060880EF638C82DF08705CBDD7044084EC17"
+    },
+    {
+      "Path": "functional01/06-post-save-guards-transcript.json",
+      "Passed": true,
+      "Complete": true,
+      "Calls": 4,
+      "PassedCalls": 4,
+      "FailedCalls": [],
+      "Tools": 21,
+      "Sha256": "B45F6CE29C3C9D595A3835DD6B48507092F7EE00D58377D4DCFD97CC333D510F"
+    },
+    {
+      "Path": "functional01/07-two-entry-convergence-transcript.json",
+      "Passed": true,
+      "Complete": true,
+      "Calls": 2,
+      "PassedCalls": 2,
+      "FailedCalls": [],
+      "Tools": 21,
+      "Sha256": "E0DF8BE2A48337D968622FA60597DD3CB73B5B71BE3DCF893306BAD3D672DDC2"
+    },
+    {
+      "Path": "functional01/08-profiles-modal-invalid-allocation-transcript.json",
+      "Passed": false,
+      "Complete": false,
+      "Calls": 1,
+      "PassedCalls": 0,
+      "FailedCalls": [
+        {
+          "Id": "operator-supervision",
+          "Checks": {
+            "ExpectedProtocolOutcome": true,
+            "ExpectedOutcome": false
+          },
+          "SafeError": null
+        }
+      ],
+      "Tools": 21,
+      "Sha256": "1C97490B45D2DB97C8CCAFF6C8243874C7B61B435BC8878EBADE7A315405B214"
+    },
+    {
+      "Path": "functional01/08b-profiles-after-idle-transcript.json",
+      "Passed": false,
+      "Complete": false,
+      "Calls": 29,
+      "PassedCalls": 28,
+      "FailedCalls": [
+        {
+          "Id": "refresh-preserves-current-product-and-capacity-draft",
+          "Checks": {
+            "ExpectedProtocolOutcome": true,
+            "ExpectedOutcome": true,
+            "data.Stock.ProductId": false,
+            "data.Stock.DraftValues.capacity": false,
+            "data.Stock.ServiceSubmissions": true
+          },
+          "SafeError": null
+        }
+      ],
+      "Tools": 21,
+      "Sha256": "1DA17EDDA8C7FAAA51A8628669838B338DC4F57A59CF41BE88062DEF68E7F4F7"
+    },
+    {
+      "Path": "functional01/09-close-before-fix-transcript.json",
+      "Passed": true,
+      "Complete": true,
+      "Calls": 1,
+      "PassedCalls": 1,
+      "FailedCalls": [],
+      "Tools": 21,
+      "Sha256": "1CADC60A080E9F66262198C3BC78AFF0F2A553A61FA854F6DBEBC3673676DE16"
+    },
+    {
+      "Path": "functional02/01-final-profiles-filter-position-popup-transcript.json",
+      "Passed": true,
+      "Complete": true,
+      "Calls": 37,
+      "PassedCalls": 37,
+      "FailedCalls": [],
+      "Tools": 22,
+      "Sha256": "84B69E895164FD232D0346D567CEE32726B4D8EA92772FFDDA759FFC13D63416"
+    },
+    {
+      "Path": "functional02/01b-foreground-position-popup-transcript.json",
+      "Passed": false,
+      "Complete": false,
+      "Calls": 1,
+      "PassedCalls": 0,
+      "FailedCalls": [
+        {
+          "Id": "reopen-position-popup-on-visible-window",
+          "Checks": {
+            "ExpectedProtocolOutcome": true,
+            "ExpectedOutcome": false,
+            "data.Stock.Allocation.PositionCombo.IsDropDownOpen": false
+          },
+          "SafeError": null
+        }
+      ],
+      "Tools": 22,
+      "Sha256": "AFEB7D5CF7A08D02276506A0C469DAC52EF8F8653F297B0BBDD8B19393A7019D"
+    },
+    {
+      "Path": "functional02/01c-visible-position-popup-transcript.json",
+      "Passed": true,
+      "Complete": true,
+      "Calls": 2,
+      "PassedCalls": 2,
+      "FailedCalls": [],
+      "Tools": 22,
+      "Sha256": "7B14330211F1B8CD6ED291B16BB35C72EA966F5BF341615388B00A3D37F7AC75"
+    },
+    {
+      "Path": "functional02/02-fixed-refresh-product-popup-transcript.json",
+      "Passed": true,
+      "Complete": true,
+      "Calls": 8,
+      "PassedCalls": 8,
+      "FailedCalls": [],
+      "Tools": 22,
+      "Sha256": "6A14A9EFC8A949F16A0000F97F637EE8D0D87F3CEE1438059AA9CFACB5928961"
+    },
+    {
+      "Path": "functional02/05a-close-before-catalog-wrapper-transcript.json",
+      "Passed": true,
+      "Complete": true,
+      "Calls": 4,
+      "PassedCalls": 4,
+      "FailedCalls": [],
+      "Tools": 22,
+      "Sha256": "58165806EDEC425930290A6BFFE21137ACC445D4310475DCDC9C48AC1F98BE7B"
+    },
+    {
+      "Path": "functional03/01-final-context-persistence-profiles-transcript.json",
+      "Passed": true,
+      "Complete": true,
+      "Calls": 22,
+      "PassedCalls": 22,
+      "FailedCalls": [],
+      "Tools": 22,
+      "Sha256": "1B9E396DAAB4458582F79D0C0A562E0A7503BAEEBAB8176FAB6A5973852EC67A"
+    },
+    {
+      "Path": "functional03/02-final-modal-superuser-protocol-transcript.json",
+      "Passed": true,
+      "Complete": true,
+      "Calls": 12,
+      "PassedCalls": 12,
+      "FailedCalls": [],
+      "Tools": 22,
+      "Sha256": "2C722008DDD4191C96BA0B605AF9284F34BCC7E48A88B278A736A1F98A00281D"
+    },
+    {
+      "Path": "functional03/03-readonly-evaluation-snapshot-transcript.json",
+      "Passed": true,
+      "Complete": true,
+      "Calls": 3,
+      "PassedCalls": 3,
+      "FailedCalls": [],
+      "Tools": 22,
+      "Sha256": "ABD6856D29C0B1A58A06DEA6408718417FD285611754C513C0A871BF061930A3"
+    },
+    {
+      "Path": "functional03/04-normal-close-transcript.json",
+      "Passed": true,
+      "Complete": true,
+      "Calls": 3,
+      "PassedCalls": 3,
+      "FailedCalls": [],
+      "Tools": 22,
+      "Sha256": "E956F1F202D380F64593B17FAC40D78AAC0060798858EE3BE27B94E01CEE0EDD"
+    },
+    {
+      "Path": "preview01/01-operator-transcript.json",
+      "Passed": true,
+      "Complete": true,
+      "Calls": 18,
+      "PassedCalls": 18,
+      "FailedCalls": [],
+      "Tools": 21,
+      "Sha256": "0526D286E0D5CDCDE78B89C9615BEF1E00EFD8F41544AEB307ED739B2070DC0E"
+    },
+    {
+      "Path": "preview01/02-admin-stock-transcript.json",
+      "Passed": true,
+      "Complete": true,
+      "Calls": 4,
+      "PassedCalls": 4,
+      "FailedCalls": [],
+      "Tools": 21,
+      "Sha256": "62E278D126B45CC314C9CE737FA5AAF7747EA860B28B3CC37718A9626B8CC4B8"
+    },
+    {
+      "Path": "preview01/03-existing-account-modal-transcript.json",
+      "Passed": true,
+      "Complete": true,
+      "Calls": 3,
+      "PassedCalls": 3,
+      "FailedCalls": [],
+      "Tools": 21,
+      "Sha256": "9181EFC16BD0BD94E78952B4504CF1ABBE9B1D8311C52B449BCDB26118E92098"
+    },
+    {
+      "Path": "preview01/04-supervision-transcript.json",
+      "Passed": true,
+      "Complete": true,
+      "Calls": 3,
+      "PassedCalls": 3,
+      "FailedCalls": [],
+      "Tools": 21,
+      "Sha256": "9E0DE25588F63E9ABAD71F3CA8F294B9EEB54B7B56326B353FB115F7A2BA86D8"
+    },
+    {
+      "Path": "preview01/05-close-transcript.json",
+      "Passed": true,
+      "Complete": true,
+      "Calls": 3,
+      "PassedCalls": 3,
+      "FailedCalls": [],
+      "Tools": 21,
+      "Sha256": "026AF5D2B90F031B41B451267CC4EF8E2D8DDA3C707A5E7A34357E5AFD711C1C"
+    }
+  ],
+  "Totals": {
+    "Transcripts": 27,
+    "CompletePassedTranscripts": 24,
+    "Calls": 239,
+    "PassedCalls": 236,
+    "FailedCalls": 3
+  },
+  "FinalF5Calls": 40,
+  "FinalE313Calls": 12,
+  "SupervisionDimensions": [
+    {
+      "Role": "Operator",
+      "Passed": true,
+      "Count": 4,
+      "Buttons": [
+        {
+          "Label": "Ajuda sobre retiradas e reconciliação",
+          "Width": 708,
+          "Height": 64,
+          "Horizontal": "Center",
+          "Vertical": "Center",
+          "TextCentered": true,
+          "TextHeight": 23,
+          "IsEnabled": true,
+          "IsVisible": true
+        },
+        {
+          "Label": "Verificar supervisão",
+          "Width": 708,
+          "Height": 64,
+          "Horizontal": "Center",
+          "Vertical": "Center",
+          "TextCentered": true,
+          "TextHeight": 23,
+          "IsEnabled": true,
+          "IsVisible": true
+        },
+        {
+          "Label": "Verificar conexão dos controladores",
+          "Width": 708,
+          "Height": 64,
+          "Horizontal": "Center",
+          "Vertical": "Center",
+          "TextCentered": true,
+          "TextHeight": 23,
+          "IsEnabled": true,
+          "IsVisible": true
+        },
+        {
+          "Label": "Abrir posição selecionada no Estoque",
+          "Width": 708,
+          "Height": 64,
+          "Horizontal": "Center",
+          "Vertical": "Center",
+          "TextCentered": true,
+          "TextHeight": 23,
+          "IsEnabled": true,
+          "IsVisible": true
+        }
+      ]
+    },
+    {
+      "Role": "Administrator",
+      "Passed": true,
+      "Count": 5,
+      "Buttons": [
+        {
+          "Label": "Ajuda sobre retiradas e reconciliação",
+          "Width": 708,
+          "Height": 64,
+          "Horizontal": "Center",
+          "Vertical": "Center",
+          "TextCentered": true,
+          "TextHeight": 23,
+          "IsEnabled": true,
+          "IsVisible": true
+        },
+        {
+          "Label": "Verificar supervisão",
+          "Width": 708,
+          "Height": 64,
+          "Horizontal": "Center",
+          "Vertical": "Center",
+          "TextCentered": true,
+          "TextHeight": 23,
+          "IsEnabled": true,
+          "IsVisible": true
+        },
+        {
+          "Label": "Verificar conexão dos controladores",
+          "Width": 708,
+          "Height": 64,
+          "Horizontal": "Center",
+          "Vertical": "Center",
+          "TextCentered": true,
+          "TextHeight": 23,
+          "IsEnabled": true,
+          "IsVisible": true
+        },
+        {
+          "Label": "Abrir posição selecionada no Estoque",
+          "Width": 708,
+          "Height": 64,
+          "Horizontal": "Center",
+          "Vertical": "Center",
+          "TextCentered": true,
+          "TextHeight": 23,
+          "IsEnabled": true,
+          "IsVisible": true
+        },
+        {
+          "Label": "Histórico",
+          "Width": 708,
+          "Height": 64,
+          "Horizontal": "Center",
+          "Vertical": "Center",
+          "TextCentered": true,
+          "TextHeight": 23,
+          "IsEnabled": true,
+          "IsVisible": true
+        }
+      ]
+    },
+    {
+      "Role": "Superuser",
+      "Passed": true,
+      "Count": 8,
+      "Buttons": [
+        {
+          "Label": "Ajuda sobre retiradas e reconciliação",
+          "Width": 708,
+          "Height": 64,
+          "Horizontal": "Center",
+          "Vertical": "Center",
+          "TextCentered": true,
+          "TextHeight": 23,
+          "IsEnabled": true,
+          "IsVisible": true
+        },
+        {
+          "Label": "Verificar supervisão",
+          "Width": 708,
+          "Height": 64,
+          "Horizontal": "Center",
+          "Vertical": "Center",
+          "TextCentered": true,
+          "TextHeight": 23,
+          "IsEnabled": true,
+          "IsVisible": true
+        },
+        {
+          "Label": "Verificar conexão dos controladores",
+          "Width": 708,
+          "Height": 64,
+          "Horizontal": "Center",
+          "Vertical": "Center",
+          "TextCentered": true,
+          "TextHeight": 23,
+          "IsEnabled": true,
+          "IsVisible": true
+        },
+        {
+          "Label": "Abrir posição selecionada no Estoque",
+          "Width": 708,
+          "Height": 64,
+          "Horizontal": "Center",
+          "Vertical": "Center",
+          "TextCentered": true,
+          "TextHeight": 23,
+          "IsEnabled": true,
+          "IsVisible": true
+        },
+        {
+          "Label": "Histórico",
+          "Width": 708,
+          "Height": 64,
+          "Horizontal": "Center",
+          "Vertical": "Center",
+          "TextCentered": true,
+          "TextHeight": 23,
+          "IsEnabled": true,
+          "IsVisible": true
+        },
+        {
+          "Label": "Testes do emulador",
+          "Width": 708,
+          "Height": 64,
+          "Horizontal": "Center",
+          "Vertical": "Center",
+          "TextCentered": true,
+          "TextHeight": 23,
+          "IsEnabled": true,
+          "IsVisible": true
+        },
+        {
+          "Label": "Manutenção de Springs",
+          "Width": 708,
+          "Height": 64,
+          "Horizontal": "Center",
+          "Vertical": "Center",
+          "TextCentered": true,
+          "TextHeight": 23,
+          "IsEnabled": true,
+          "IsVisible": true
+        },
+        {
+          "Label": "Manutenção de Lockers",
+          "Width": 708,
+          "Height": 64,
+          "Horizontal": "Center",
+          "Vertical": "Center",
+          "TextCentered": true,
+          "TextHeight": 23,
+          "IsEnabled": true,
+          "IsVisible": true
+        }
+      ]
+    }
+  ],
+  "FailedAttemptDisposition": [
+    {
+      "Path": "functional01/08-profiles-modal-invalid-allocation-transcript.json",
+      "Disposition": "Unexpected harness precondition: five-minute Idle had actually cleared the session. Preserved RouteDenied on IdlePage; normal reauthentication used in08b, no token/role spoof."
+    },
+    {
+      "Path": "functional01/08b-profiles-after-idle-transcript.json",
+      "Disposition": "Genuine empty-position product/capacity draft loss on RefreshStockAsync; corrected and final08/09 regression passed, with no service submission."
+    },
+    {
+      "Path": "functional02/01b-foreground-position-popup-transcript.json",
+      "Disposition": "Allocation path observed closed/address0 after initial occluded visual/foreground sequence, with same PID/session generation/navigation. Cause unestablished; no native-open pass assigned. Explicit MCP path restore/reopen produced actual related popup screenshots and later product-popup proof."
+    }
+  ],
+  "NativeAttempts": {
+    "Originals": [
+      {
+        "Metadata": "e313-readonly01/native/operator-s16-visible-final16.jpg.json",
+        "Path": "C:/Users/Nekovih/dev/DungeonMarketplace/qualification/desktop/stock-inline-restock-20261128-01/owner16/e313-readonly01/native/operator-s16-visible-final16.jpg",
+        "Sha256": "56BDADB86D8BDDF57CA5760283ECF4801F492D62259E07292318430C22E01E65",
+        "Mime": "image/jpeg",
+        "Width": 1080,
+        "Height": 1872,
+        "OriginX": 2560,
+        "OriginY": -348,
+        "Window": {
+          "app": "process:C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\work\\desktop-publish\\fresh-demo-delivery-20261128-16\\DungeonMarketplace.Desktop.exe",
+          "id": 18223764,
+          "title": "NEKO MARKETPLACE — Demonstração"
+        },
+        "Scope": "Unmodified native final16 screenshot; actual MCP scrolled retained e313 list to S16 with local qty1. No Save/no DB mutation. CU screenshot only."
+      },
+      {
+        "Metadata": "functional01/native/operator-stock-salvar-cancelar.jpg.json",
+        "Path": "C:/Users/Nekovih/dev/DungeonMarketplace/qualification/desktop/stock-inline-restock-20261128-01/owner16/functional01/native/operator-stock-salvar-cancelar.jpg",
+        "Sha256": "96862B5863A1F5B7228CFDCDBDB8ADE3D5CDCC80B118B476DC16A87C55A79331",
+        "Mime": "image/jpeg",
+        "Width": 1080,
+        "Height": 1872,
+        "OriginX": 2560,
+        "OriginY": -348,
+        "Window": {
+          "app": "process:C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\work\\desktop-publish\\fresh-demo-delivery-20261128-16-candidate06\\DungeonMarketplace.Desktop.exe",
+          "id": 9571006,
+          "title": "NEKO MARKETPLACE — Demonstração"
+        },
+        "Scope": "Unmodified original native screenshot; actual MCP prepared per-position draft, no stock service submission before this capture."
+      },
+      {
+        "Metadata": "functional02/native/administrator-position-popup-foreground-0.jpg.json",
+        "Path": "C:/Users/Nekovih/dev/DungeonMarketplace/qualification/desktop/stock-inline-restock-20261128-01/owner16/functional02/native/administrator-position-popup-foreground-0.jpg",
+        "Sha256": "920982D694B4BC6E5D5F811E21CC0A6C8018433DDB4F2C618C6B202FF381DA6B",
+        "Mime": "image/jpeg",
+        "Width": 1080,
+        "Height": 1872,
+        "OriginX": 2560,
+        "OriginY": -348,
+        "ZIndex": 0,
+        "Window": {
+          "app": "process:C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\work\\desktop-publish\\fresh-demo-delivery-20261128-16-candidate08\\DungeonMarketplace.Desktop.exe",
+          "id": 5572966,
+          "title": "NEKO MARKETPLACE — Demonstração"
+        },
+        "Scope": "Original native capture; actual MCP arranged UI and popup. Computer Use screenshot only, no input. No pixel processing."
+      },
+      {
+        "Metadata": "functional02/native/administrator-position-popup-foreground-1.jpg.json",
+        "Path": "C:/Users/Nekovih/dev/DungeonMarketplace/qualification/desktop/stock-inline-restock-20261128-01/owner16/functional02/native/administrator-position-popup-foreground-1.jpg",
+        "Sha256": "E0C67D621FF2559B37C01F2B1711BC871875B3EC16314B648119407B535D74D2",
+        "Mime": "image/jpeg",
+        "Width": 970,
+        "Height": 370,
+        "OriginX": 2615,
+        "OriginY": 814,
+        "ZIndex": 1,
+        "Window": {
+          "app": "process:C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\work\\desktop-publish\\fresh-demo-delivery-20261128-16-candidate08\\DungeonMarketplace.Desktop.exe",
+          "id": 5572966,
+          "title": "NEKO MARKETPLACE — Demonstração"
+        },
+        "Scope": "Original native capture; actual MCP arranged UI and popup. Computer Use screenshot only, no input. No pixel processing."
+      },
+      {
+        "Metadata": "functional02/native/administrator-position-popup-open-0.jpg.json",
+        "Path": "C:/Users/Nekovih/dev/DungeonMarketplace/qualification/desktop/stock-inline-restock-20261128-01/owner16/functional02/native/administrator-position-popup-open-0.jpg",
+        "Sha256": "A2F5D0A5B49EE0724E98F40BFA8D180AD322865C0A2C5A95586DDEBBCC118A5F",
+        "Mime": "image/jpeg",
+        "Width": 1080,
+        "Height": 1872,
+        "OriginX": 2560,
+        "OriginY": -348,
+        "ZIndex": 0,
+        "Window": {
+          "app": "process:C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\work\\desktop-publish\\fresh-demo-delivery-20261128-16-candidate08\\DungeonMarketplace.Desktop.exe",
+          "id": 5572966,
+          "title": "NEKO MARKETPLACE — Demonstração"
+        },
+        "Scope": "Original native capture; actual MCP arranged UI and popup. Computer Use screenshot only, no input. No pixel processing."
+      },
+      {
+        "Metadata": "functional02/native/administrator-product-popup-refresh-fixed-0.jpg.json",
+        "Path": "C:/Users/Nekovih/dev/DungeonMarketplace/qualification/desktop/stock-inline-restock-20261128-01/owner16/functional02/native/administrator-product-popup-refresh-fixed-0.jpg",
+        "Sha256": "BAF62842687D585C8AB0A180FBA03E8C0F00A65CEFBD4085E524F730DFB67BE9",
+        "Mime": "image/jpeg",
+        "Width": 1080,
+        "Height": 1872,
+        "OriginX": 2560,
+        "OriginY": -348,
+        "ZIndex": 0,
+        "Window": {
+          "app": "process:C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\work\\desktop-publish\\fresh-demo-delivery-20261128-16-candidate08\\DungeonMarketplace.Desktop.exe",
+          "id": 5572966,
+          "title": "NEKO MARKETPLACE — Demonstração"
+        },
+        "Scope": "Original native capture; actual MCP arranged UI and popup. Computer Use screenshot only, no input. No pixel processing."
+      },
+      {
+        "Metadata": "functional02/native/administrator-product-popup-refresh-fixed-1.jpg.json",
+        "Path": "C:/Users/Nekovih/dev/DungeonMarketplace/qualification/desktop/stock-inline-restock-20261128-01/owner16/functional02/native/administrator-product-popup-refresh-fixed-1.jpg",
+        "Sha256": "816775E2E5DF87F6FE50A58F51BCBFC480288571B5DE6F686ADDB3CD71F4E920",
+        "Mime": "image/jpeg",
+        "Width": 970,
+        "Height": 55,
+        "OriginX": 2615,
+        "OriginY": 950,
+        "ZIndex": 1,
+        "Window": {
+          "app": "process:C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\work\\desktop-publish\\fresh-demo-delivery-20261128-16-candidate08\\DungeonMarketplace.Desktop.exe",
+          "id": 5572966,
+          "title": "NEKO MARKETPLACE — Demonstração"
+        },
+        "Scope": "Original native capture; actual MCP arranged UI and popup. Computer Use screenshot only, no input. No pixel processing."
+      },
+      {
+        "Metadata": "functional03/native/administrator-supervision-final09.jpg.json",
+        "Path": "C:/Users/Nekovih/dev/DungeonMarketplace/qualification/desktop/stock-inline-restock-20261128-01/owner16/functional03/native/administrator-supervision-final09.jpg",
+        "Sha256": "81AB9B4D49428F3354EE6CE424F03AF9A00E0268C8E5BD0E81C39BD5E0C0BD87",
+        "Mime": "image/jpeg",
+        "Width": 1080,
+        "Height": 1872,
+        "OriginX": 2560,
+        "OriginY": -348,
+        "Window": {
+          "app": "process:C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\work\\desktop-publish\\fresh-demo-delivery-20261128-16-candidate09\\DungeonMarketplace.Desktop.exe",
+          "id": 29954564,
+          "title": "NEKO MARKETPLACE — Demonstração"
+        },
+        "Scope": "Unmodified original native administrator Supervision screenshot on final09 bytes. Functional arrangement via actual MCP; no CU input."
+      },
+      {
+        "Metadata": "preview01/native/administrator-existing-account-modal.jpg.json",
+        "Path": "C:/Users/Nekovih/dev/DungeonMarketplace/qualification/desktop/stock-inline-restock-20261128-01/owner16/preview01/native/administrator-existing-account-modal.jpg",
+        "Sha256": "D4535FB5C867B8E53D6C60F9B3326D01DC8F669B640C6487B9ED7C69E878D681",
+        "Mime": "image/jpeg",
+        "Width": 1080,
+        "Height": 1872,
+        "OriginX": 2560,
+        "OriginY": -348,
+        "Window": {
+          "app": "process:C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\work\\desktop-publish\\fresh-demo-delivery-20261128-16-candidate04\\DungeonMarketplace.Desktop.exe",
+          "id": 29495098,
+          "title": "NEKO MARKETPLACE — Demonstração"
+        },
+        "Scope": "Original native screenshot, no pixel processing. State arranged by actual MCP; Computer Use screenshot only."
+      },
+      {
+        "Metadata": "preview01/native/administrator-stock-before-save-label.jpg.json",
+        "Path": "C:/Users/Nekovih/dev/DungeonMarketplace/qualification/desktop/stock-inline-restock-20261128-01/owner16/preview01/native/administrator-stock-before-save-label.jpg",
+        "Sha256": "FE085AF90545C47BA49BB43E70A8A4FF971033A6F7781607BD8421B5071768C0",
+        "Mime": "image/jpeg",
+        "Width": 1080,
+        "Height": 1872,
+        "OriginX": 2560,
+        "OriginY": -348,
+        "Window": {
+          "app": "process:C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\work\\desktop-publish\\fresh-demo-delivery-20261128-16-candidate04\\DungeonMarketplace.Desktop.exe",
+          "id": 29495098,
+          "title": "NEKO MARKETPLACE — Demonstração"
+        },
+        "Scope": "Original native screenshot, no pixel processing. State arranged by actual MCP; Computer Use screenshot only."
+      },
+      {
+        "Metadata": "preview01/native/administrator-supervision-equal-buttons.jpg.json",
+        "Path": "C:/Users/Nekovih/dev/DungeonMarketplace/qualification/desktop/stock-inline-restock-20261128-01/owner16/preview01/native/administrator-supervision-equal-buttons.jpg",
+        "Sha256": "4A291FE6A6CFD23A071304AA5B481ABAAE328DA03C358CB95B259A2E3C31E89A",
+        "Mime": "image/jpeg",
+        "Width": 1080,
+        "Height": 1872,
+        "OriginX": 2560,
+        "OriginY": -348,
+        "Window": {
+          "app": "process:C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\work\\desktop-publish\\fresh-demo-delivery-20261128-16-candidate04\\DungeonMarketplace.Desktop.exe",
+          "id": 29495098,
+          "title": "NEKO MARKETPLACE — Demonstração"
+        },
+        "Scope": "Original native screenshot, no pixel processing. State arranged by actual MCP; Computer Use screenshot only."
+      }
+    ],
+    "UnqualifiedInitialPopupCapture": "functional02/native/administrator-position-popup-open-0.jpg does not visibly show the list. Only foreground-related popup originals and actual product-popup originals qualify opened appearance.",
+    "Boundary": "All functional actions through actual SDK MCP. Computer Use only screenshots and one foreground visual placement; no CU click/type/scroll functional workflow. Images are unmodified original bytes."
+  },
+  "IndependentAcceptance": "Pending root-controlled judge on frozen16; owner summary is not the independent verdict."
+}

@@ -1,0 +1,51 @@
+{
+  "Utc": "2026-11-25T13:13:57.7897512+00:00",
+  "References": [
+    {
+      "Name": "Screenshot_37.png",
+      "SuppliedSource": "C:\\Users\\Nekovih\\Downloads\\Screenshot_37.png",
+      "SourceExists": true,
+      "Mirror": "C:\\Users\\Nekovih\\.codex\\visualizations\\2026\\11\\24\\01a20f2b-4f8e-73c0-99e8-c6c6c42916ba\\visual-references\\Screenshot_37.png",
+      "SourceSha256": "F43EB2C73681C0A4AF6E35C2219B3A93DC25DE29ED59F831BFAF85AD9567AF65",
+      "MirrorSha256": "F43EB2C73681C0A4AF6E35C2219B3A93DC25DE29ED59F831BFAF85AD9567AF65",
+      "Match": true
+    },
+    {
+      "Name": "Screenshot_38.png",
+      "SuppliedSource": "C:\\Users\\Nekovih\\Downloads\\Screenshot_38.png",
+      "SourceExists": true,
+      "Mirror": "C:\\Users\\Nekovih\\.codex\\visualizations\\2026\\11\\24\\01a20f2b-4f8e-73c0-99e8-c6c6c42916ba\\visual-references\\Screenshot_38.png",
+      "SourceSha256": "13B83377D5EA3346893082E518EF79EE968E91E90213B00F88BD810BB6CBDDF7",
+      "MirrorSha256": "13B83377D5EA3346893082E518EF79EE968E91E90213B00F88BD810BB6CBDDF7",
+      "Match": true
+    },
+    {
+      "Name": "Screenshot_39.png",
+      "SuppliedSource": "C:\\Users\\Nekovih\\Downloads\\Screenshot_39.png",
+      "SourceExists": true,
+      "Mirror": "C:\\Users\\Nekovih\\.codex\\visualizations\\2026\\11\\24\\01a20f2b-4f8e-73c0-99e8-c6c6c42916ba\\visual-references\\Screenshot_39.png",
+      "SourceSha256": "705688181BDCEAA2ADC7934EAE04CBAC66640A5E4930CB6B432645AEC7DA033A",
+      "MirrorSha256": "705688181BDCEAA2ADC7934EAE04CBAC66640A5E4930CB6B432645AEC7DA033A",
+      "Match": true
+    },
+    {
+      "Name": "Screenshot_40.png",
+      "SuppliedSource": "C:\\Users\\Nekovih\\Downloads\\Screenshot_40.png",
+      "SourceExists": true,
+      "Mirror": "C:\\Users\\Nekovih\\.codex\\visualizations\\2026\\11\\24\\01a20f2b-4f8e-73c0-99e8-c6c6c42916ba\\visual-references\\Screenshot_40.png",
+      "SourceSha256": "807AE99A80C069DB169CE8350AA04A4A18EBF2A690CD204695BDAAF183CE9A42",
+      "MirrorSha256": "807AE99A80C069DB169CE8350AA04A4A18EBF2A690CD204695BDAAF183CE9A42",
+      "Match": true
+    },
+    {
+      "Name": "Screenshot_41.png",
+      "SuppliedSource": "C:\\Users\\Nekovih\\Downloads\\Screenshot_41.png",
+      "SourceExists": true,
+      "Mirror": "C:\\Users\\Nekovih\\.codex\\visualizations\\2026\\11\\24\\01a20f2b-4f8e-73c0-99e8-c6c6c42916ba\\visual-references\\Screenshot_41.png",
+      "SourceSha256": "FCB0848DCE0519A458B79A7364261A4DC4A2FF8ED36EF566A50B93DB47E48BC5",
+      "MirrorSha256": "FCB0848DCE0519A458B79A7364261A4DC4A2FF8ED36EF566A50B93DB47E48BC5",
+      "Match": true
+    }
+  ],
+  "Scope": "Read-only exact supplied-reference/mirror hash comparison, no image transformation"
+}

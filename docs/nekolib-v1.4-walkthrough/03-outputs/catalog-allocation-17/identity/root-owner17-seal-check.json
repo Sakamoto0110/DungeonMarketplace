@@ -1,0 +1,10 @@
+{
+  "Utc": "2026-11-28T12:06:41.0715941Z",
+  "Passed": true,
+  "PacketFiles": 244,
+  "EvidenceFiles": 225,
+  "EvidenceRelativeRoot": "final17/evidence",
+  "AnnouncedHashes": 3,
+  "CorrectedUtilityAssumption": "The first root-only verifier incorrectly treated evidence paths as packet-relative; original failure result preserved. No source/provider/product failure.",
+  "Failures": []
+}

@@ -1,0 +1,46 @@
+[
+  {
+    "Name": "_rels/.rels",
+    "Bytes": 494
+  },
+  {
+    "Name": "NekoLib.Diagnostics.Windows.nuspec",
+    "Bytes": 1522
+  },
+  {
+    "Name": "LICENSE.txt",
+    "Bytes": 1093
+  },
+  {
+    "Name": "README.md",
+    "Bytes": 24369
+  },
+  {
+    "Name": "lib/net481/NekoLib.Diagnostics.Windows.dll",
+    "Bytes": 10752
+  },
+  {
+    "Name": "lib/net481/NekoLib.Diagnostics.Windows.xml",
+    "Bytes": 5581
+  },
+  {
+    "Name": "lib/net9.0-windows7.0/NekoLib.Diagnostics.Windows.dll",
+    "Bytes": 10752
+  },
+  {
+    "Name": "lib/net9.0-windows7.0/NekoLib.Diagnostics.Windows.xml",
+    "Bytes": 5581
+  },
+  {
+    "Name": "[Content_Types].xml",
+    "Bytes": 653
+  },
+  {
+    "Name": "package/services/metadata/core-properties/nuget.psmdcp",
+    "Bytes": 766
+  },
+  {
+    "Name": ".signature.p7s",
+    "Bytes": 12981
+  }
+]

@@ -1,0 +1,687 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>NekoLib.Core</name>
+    </assembly>
+    <members>
+        <member name="T:NekoLib.Core.Disposable">
+            <summary>Provides shared helpers for ownership handles.</summary>
+            <remarks>
+            The helpers do not acquire, release, or imply ownership of any external
+            resource beyond the behavior stated by the returned handle.
+            </remarks>
+        </member>
+        <member name="P:NekoLib.Core.Disposable.Empty">
+            <summary>Gets a shared, stateless handle whose disposal has no effect.</summary>
+            <remarks>The handle is safe to dispose repeatedly.</remarks>
+        </member>
+        <member name="T:NekoLib.Core.Inspection.IInspectionRecorder">
+            <summary>Defines the opt-in, module-facing runtime inspection contract.</summary>
+            <remarks>
+            Recording and delegate invocation are in-process. Implementations can run
+            callbacks inline, so producers must supply bounded diagnostic projections
+            rather than UI objects, secrets, or unbounded application graphs. Supplying
+            a recorder does not transfer its disposal ownership to a feature module.
+            </remarks>
+        </member>
+        <member name="P:NekoLib.Core.Inspection.IInspectionRecorder.IsEnabled">
+            <summary>Gets whether the recorder currently accepts optional inspection work.</summary>
+            <remarks>The value can change concurrently; it is an optimization hint, not a lease.</remarks>
+        </member>
+        <member name="M:NekoLib.Core.Inspection.IInspectionRecorder.Record(System.String,System.String,System.Func{System.Object})">
+            <summary>Records one named operation with an optional lazy payload.</summary>
+            <param name="module">Non-null logical module identity.</param>
+            <param name="operation">Non-null operation name.</param>
+            <param name="payload">
+            Optional factory for a bounded diagnostic projection. An implementation
+            must not invoke it when recording is disabled.
+            </param>
+            <remarks>
+            Payload values remain application-owned shallow references unless a
+            concrete implementation documents a stronger capture policy.
+            </remarks>
+        </member>
+        <member name="M:NekoLib.Core.Inspection.IInspectionRecorder.RegisterStateProvider(System.String,System.String,System.Func{System.Object})">
+            <summary>Registers a pull-based state provider.</summary>
+            <param name="module">Non-null logical module identity.</param>
+            <param name="key">Non-null provider key within the module.</param>
+            <param name="snapshot">Delegate that produces one bounded state projection.</param>
+            <returns>
+            A caller-owned, idempotent handle that unregisters this registration;
+            disposing it does not dispose captured application objects.
+            </returns>
+            <remarks>
+            A provider already admitted by a concurrent capture may finish after
+            unregistration. The delegate must tolerate the concrete owner's
+            documented concurrency and completion-budget behavior.
+            </remarks>
+        </member>
+        <member name="M:NekoLib.Core.Inspection.IInspectionRecorder.RegisterAction(System.String,System.String,System.Func{System.Object,System.Object})">
+            <summary>
+            Registers an in-process action with the concrete Inspection owner.
+            Authorization, asynchronous execution, cancellation, timeout, UI
+            marshalling, and module adoption are not stable contracts.
+            </summary>
+            <param name="module">Non-null logical module identity.</param>
+            <param name="name">Non-null action name within the module.</param>
+            <param name="action">Synchronous in-process action delegate.</param>
+            <returns>A caller-owned handle that unregisters this action.</returns>
+            <remarks>
+            The delegate is not an authorization boundary. Do not expose it through
+            IPC, reflection, or remote control as privileged access. Callers that use
+            this member deliberately accept experimental warning <c>NEKOEXP0001</c>.
+            </remarks>
+        </member>
+        <member name="T:NekoLib.Core.Inspection.IInspectionSnapshotSource">
+            <summary>Defines the read-only Inspection snapshot surface.</summary>
+            <remarks>
+            It deliberately exposes no registered actions. Snapshot values can contain
+            sensitive or mutable application data; a consumer that persists or transmits
+            them owns access control, redaction, truncation, and retention.
+            </remarks>
+        </member>
+        <member name="M:NekoLib.Core.Inspection.IInspectionSnapshotSource.CaptureSnapshot(System.Int32,System.TimeSpan)">
+            <summary>Captures a bounded best-effort view of operations and state.</summary>
+            <param name="maxOperations">Maximum number of newest operations requested.</param>
+            <param name="timeout">Shared caller completion budget for state providers.</param>
+            <returns>A non-null snapshot, which may contain partial state.</returns>
+            <remarks>
+            The timeout bounds caller completion; it is not cancellation of
+            third-party provider code. Concrete implementations define validation of
+            negative inputs and their provider ordering and failure markers.
+            </remarks>
+        </member>
+        <member name="T:NekoLib.Core.Inspection.InspectionOperation">
+            <summary>Represents one structurally read-only recorded inspection operation.</summary>
+            <remarks>
+            The payload is retained as a shallow reference. Core does not serialize,
+            deep-clone, redact, truncate, or validate application payloads.
+            </remarks>
+        </member>
+        <member name="M:NekoLib.Core.Inspection.InspectionOperation.#ctor(System.Int64,System.DateTime,System.String,System.String,System.Object)">
+            <summary>Initializes a recorded inspection operation.</summary>
+            <param name="sequence">Caller-supplied ordering sequence.</param>
+            <param name="timestampUtc">
+            Caller-supplied timestamp. The constructor does not validate or rewrite
+            <see cref="P:System.DateTime.Kind"/>.
+            </param>
+            <param name="module">Non-null logical module identity.</param>
+            <param name="operation">Non-null operation name.</param>
+            <param name="payload">Optional shallow payload reference.</param>
+            <exception cref="T:System.ArgumentNullException">
+            <paramref name="module"/> or <paramref name="operation"/> is null.
+            </exception>
+        </member>
+        <member name="P:NekoLib.Core.Inspection.InspectionOperation.Sequence">
+            <summary>Gets the caller-supplied ordering sequence.</summary>
+        </member>
+        <member name="P:NekoLib.Core.Inspection.InspectionOperation.TimestampUtc">
+            <summary>Gets the caller-supplied timestamp.</summary>
+        </member>
+        <member name="P:NekoLib.Core.Inspection.InspectionOperation.Module">
+            <summary>Gets the logical module identity.</summary>
+        </member>
+        <member name="P:NekoLib.Core.Inspection.InspectionOperation.Operation">
+            <summary>Gets the operation name.</summary>
+        </member>
+        <member name="P:NekoLib.Core.Inspection.InspectionOperation.Payload">
+            <summary>Gets the retained optional payload reference.</summary>
+        </member>
+        <member name="M:NekoLib.Core.Inspection.InspectionOperation.ToString">
+            <summary>Formats the timestamp, module, operation, and optional payload.</summary>
+            <returns>
+            A human-readable representation. If payload formatting throws, the text
+            contains only the exception type marker rather than propagating the fault.
+            </returns>
+            <remarks>The returned text can contain sensitive payload data.</remarks>
+        </member>
+        <member name="T:NekoLib.Core.Inspection.InspectionProvider">
+            <summary>Provides the optional process-wide Inspection recorder slot.</summary>
+            <remarks>
+            The slot is scoped to the loaded Core assembly context and is always non-null.
+            It is a composition bridge, not service discovery, authorization, or recorder
+            lifetime ownership.
+            </remarks>
+        </member>
+        <member name="P:NekoLib.Core.Inspection.InspectionProvider.Current">
+            <summary>Gets the installed enabled recorder or <see cref="F:NekoLib.Core.Inspection.NullInspection.Instance"/>.</summary>
+        </member>
+        <member name="M:NekoLib.Core.Inspection.InspectionProvider.Install(NekoLib.Core.Inspection.IInspectionRecorder)">
+            <summary>Installs one enabled recorder into the process-wide slot.</summary>
+            <param name="inspection">Enabled recorder to expose.</param>
+            <returns>
+            An idempotent handle that conditionally restores the null recorder when
+            disposed. The handle does not dispose <paramref name="inspection"/>.
+            </returns>
+            <exception cref="T:System.ArgumentNullException"><paramref name="inspection"/> is null.</exception>
+            <exception cref="T:System.ArgumentException">
+            The recorder is disabled or becomes disabled while installation is being completed.
+            </exception>
+            <exception cref="T:System.InvalidOperationException">
+            Another enabled recorder already owns the slot.
+            </exception>
+        </member>
+        <member name="T:NekoLib.Core.Inspection.InspectionSnapshot">
+            <summary>Represents a structurally read-only inspection snapshot.</summary>
+            <remarks>
+            Operations and state are copied and read-only-wrapped. Operation payloads
+            and state values remain shallow application references.
+            </remarks>
+        </member>
+        <member name="M:NekoLib.Core.Inspection.InspectionSnapshot.#ctor(System.DateTime,System.Collections.Generic.IReadOnlyList{NekoLib.Core.Inspection.InspectionOperation},System.Collections.Generic.IReadOnlyDictionary{System.String,System.Object},System.Int32,System.Int64,System.Int64)">
+            <summary>Initializes an inspection snapshot.</summary>
+            <param name="capturedUtc">
+            Caller-supplied capture timestamp. The constructor does not validate or
+            rewrite <see cref="P:System.DateTime.Kind"/>.
+            </param>
+            <param name="operations">Non-null ordered operation collection to copy.</param>
+            <param name="state">Non-null state dictionary to copy with ordinal keys.</param>
+            <param name="capacity">Caller-supplied retention capacity.</param>
+            <param name="totalRecorded">Caller-supplied lifetime recorded count.</param>
+            <param name="evictedCount">Caller-supplied lifetime eviction count.</param>
+            <exception cref="T:System.ArgumentNullException">
+            <paramref name="operations"/> or <paramref name="state"/> is null.
+            </exception>
+        </member>
+        <member name="P:NekoLib.Core.Inspection.InspectionSnapshot.CapturedUtc">
+            <summary>Gets the caller-supplied capture timestamp.</summary>
+        </member>
+        <member name="P:NekoLib.Core.Inspection.InspectionSnapshot.Operations">
+            <summary>Gets the read-only outer snapshot of operations in supplied order.</summary>
+        </member>
+        <member name="P:NekoLib.Core.Inspection.InspectionSnapshot.State">
+            <summary>Gets the read-only outer snapshot of state values.</summary>
+        </member>
+        <member name="P:NekoLib.Core.Inspection.InspectionSnapshot.Capacity">
+            <summary>Gets the reported operation-retention capacity.</summary>
+        </member>
+        <member name="P:NekoLib.Core.Inspection.InspectionSnapshot.TotalRecorded">
+            <summary>Gets the reported lifetime number of recorded operations.</summary>
+        </member>
+        <member name="P:NekoLib.Core.Inspection.InspectionSnapshot.EvictedCount">
+            <summary>Gets the reported lifetime number of capacity evictions.</summary>
+        </member>
+        <member name="T:NekoLib.Core.Inspection.NullInspection">
+            <summary>
+            Provides a shared disabled Inspection implementation that retains no data.
+            </summary>
+        </member>
+        <member name="F:NekoLib.Core.Inspection.NullInspection.Instance">
+            <summary>Shared stateless null Inspection service.</summary>
+        </member>
+        <member name="P:NekoLib.Core.Inspection.NullInspection.IsEnabled">
+            <summary>Gets <see langword="false"/> because recording is disabled.</summary>
+        </member>
+        <member name="M:NekoLib.Core.Inspection.NullInspection.Record(System.String,System.String,System.Func{System.Object})">
+            <summary>Drops the operation without invoking the payload factory.</summary>
+            <param name="module">Ignored module identity.</param>
+            <param name="operation">Ignored operation name.</param>
+            <param name="payload">Ignored payload factory, which is never invoked.</param>
+        </member>
+        <member name="M:NekoLib.Core.Inspection.NullInspection.RegisterStateProvider(System.String,System.String,System.Func{System.Object})">
+            <summary>Returns a no-op registration without invoking the provider.</summary>
+            <param name="module">Ignored module identity.</param>
+            <param name="key">Ignored provider key.</param>
+            <param name="snapshot">Ignored provider delegate, which is never invoked.</param>
+            <returns><see cref="P:NekoLib.Core.Disposable.Empty"/>.</returns>
+        </member>
+        <member name="M:NekoLib.Core.Inspection.NullInspection.RegisterAction(System.String,System.String,System.Func{System.Object,System.Object})">
+            <summary>Returns a no-op experimental registration without invoking the action.</summary>
+            <param name="module">Ignored module identity.</param>
+            <param name="name">Ignored action name.</param>
+            <param name="action">Ignored action delegate, which is never invoked.</param>
+            <returns><see cref="P:NekoLib.Core.Disposable.Empty"/>.</returns>
+            <remarks>This implementation does not make the experimental action contract stable.</remarks>
+        </member>
+        <member name="M:NekoLib.Core.Inspection.NullInspection.CaptureSnapshot(System.Int32,System.TimeSpan)">
+            <summary>Creates an empty snapshot with the current UTC timestamp.</summary>
+            <param name="maxOperations">Ignored maximum operation count.</param>
+            <param name="timeout">Ignored caller budget.</param>
+            <returns>An empty snapshot whose capacity and counters are zero.</returns>
+        </member>
+        <member name="T:NekoLib.Core.Logging.IFlushableLogSink">
+            <summary>Adds synchronous flush capability to a custom <see cref="T:NekoLib.Core.Logging.ILogSink"/>.</summary>
+            <remarks>
+            The method carries no timeout or cancellation token. A composing pipeline
+            may impose its own completion budget and may allow a timed-out flush to
+            continue concurrently with later writes, so implementations must protect
+            buffered state accordingly.
+            </remarks>
+        </member>
+        <member name="M:NekoLib.Core.Logging.IFlushableLogSink.Flush">
+            <summary>Synchronously requests delivery of work buffered by the sink.</summary>
+            <remarks>
+            Return only after the sink-specific flush attempt completes. Failure is
+            reported by throwing; the composing pipeline decides whether to isolate it.
+            </remarks>
+        </member>
+        <member name="T:NekoLib.Core.Logging.ILogFlusher">
+            <summary>Exposes a pipeline-level bounded logging-completion request.</summary>
+            <remarks>
+            This capability is distinct from <see cref="T:NekoLib.Core.Logging.IFlushableLogSink"/>, whose
+            method carries no budget. A feature that receives only <see cref="T:NekoLib.Core.Logging.ILogger"/>
+            does not implicitly own or discover this capability.
+            </remarks>
+        </member>
+        <member name="M:NekoLib.Core.Logging.ILogFlusher.Flush(System.TimeSpan)">
+            <summary>Requests completion of pending logging work within a caller budget.</summary>
+            <param name="timeout">Maximum time the caller is willing to wait.</param>
+            <returns>
+            <see langword="true"/> when completion was confirmed within the budget;
+            otherwise, <see langword="false"/>.
+            </returns>
+            <remarks>
+            A <see langword="false"/> result does not promise cancellation of work
+            that outlived the budget. Implementations document whether negative
+            budgets are rejected; <see cref="T:NekoLib.Core.Logging.NullLogger"/> ignores the value because
+            it has no pending work.
+            </remarks>
+        </member>
+        <member name="T:NekoLib.Core.Logging.ILogger">
+            <summary>Defines the feature-facing contract for severity-based log emission.</summary>
+            <remarks>
+            The composition root owns the implementation. Supplying an
+            <see cref="T:NekoLib.Core.Logging.ILogger"/> to a feature does not transfer disposal ownership.
+            Implementations decide filtering, retention, dispatch, and persistence;
+            callers must assume that messages and exceptions can contain sensitive data.
+            </remarks>
+        </member>
+        <member name="M:NekoLib.Core.Logging.ILogger.Log(NekoLib.Core.Logging.LogLevel,System.String,System.Exception,System.String)">
+            <summary>Emits one log message to the configured logging implementation.</summary>
+            <param name="level">Severity assigned to the message.</param>
+            <param name="message">Message text. Callers should supply a non-null value.</param>
+            <param name="exception">
+            Optional exception evidence. The reference can contain sensitive messages,
+            stack traces, and application state.
+            </param>
+            <param name="category">Optional application-defined category.</param>
+            <remarks>
+            This is a synchronous call boundary. A custom implementation owns its
+            concurrency, failure-isolation, redaction, and truncation policy.
+            </remarks>
+        </member>
+        <member name="T:NekoLib.Core.Logging.ILogSink">
+            <summary>Receives structured entries accepted by a logging pipeline.</summary>
+            <remarks>
+            This is a consumer implementation seam. The composing pipeline owns call
+            ordering, concurrency, failure isolation, and sink lifetime. A sink that
+            persists or transmits entries owns redaction, truncation, access control,
+            and delivery diagnostics.
+            </remarks>
+        </member>
+        <member name="M:NekoLib.Core.Logging.ILogSink.Write(NekoLib.Core.Logging.LogEntry)">
+            <summary>Writes one accepted structured log entry.</summary>
+            <param name="entry">The non-null entry to consume.</param>
+            <remarks>
+            Implementations should return promptly unless their documented pipeline
+            deliberately uses synchronous backpressure.
+            </remarks>
+        </member>
+        <member name="T:NekoLib.Core.Logging.ILogSnapshotSource">
+            <summary>Provides read-only bounded access to recently accepted log entries.</summary>
+            <remarks>
+            This is an optional read capability, separate from emission. Consumers must
+            not infer that every <see cref="T:NekoLib.Core.Logging.ILogger"/> also implements it.
+            </remarks>
+        </member>
+        <member name="M:NekoLib.Core.Logging.ILogSnapshotSource.GetRecentEntries(System.Int32)">
+            <summary>Gets the newest requested window in chronological order.</summary>
+            <param name="maxEntries">
+            Maximum number of entries to return. A non-positive value requests an
+            empty result.
+            </param>
+            <returns>A non-null read-only view or detached collection of entries.</returns>
+            <remarks>
+            The source owns its retention capacity. Returned entries can still
+            contain sensitive message and exception data.
+            </remarks>
+        </member>
+        <member name="T:NekoLib.Core.Logging.LogEntry">
+            <summary>Represents a structurally read-only entry accepted by logging sinks.</summary>
+            <remarks>
+            The exception reference is retained rather than cloned. Message, category,
+            and exception text can contain sensitive data; a persistence or transport
+            sink owns redaction and truncation.
+            </remarks>
+        </member>
+        <member name="M:NekoLib.Core.Logging.LogEntry.#ctor(System.DateTime,NekoLib.Core.Logging.LogLevel,System.String,System.Exception,System.String)">
+            <summary>Initializes a structured log entry.</summary>
+            <param name="timestampUtc">
+            Caller-supplied timestamp. The constructor does not validate or rewrite
+            <see cref="P:System.DateTime.Kind"/>.
+            </param>
+            <param name="level">Severity assigned to the entry.</param>
+            <param name="message">
+            Message text. A runtime-null value is normalized to an empty string for
+            compatibility despite the non-null annotation.
+            </param>
+            <param name="exception">Optional exception reference retained by the entry.</param>
+            <param name="category">
+            Optional category. Null, empty, and whitespace-only values are normalized
+            to null; non-blank text is preserved verbatim.
+            </param>
+        </member>
+        <member name="P:NekoLib.Core.Logging.LogEntry.TimestampUtc">
+            <summary>Gets the caller-supplied timestamp.</summary>
+        </member>
+        <member name="P:NekoLib.Core.Logging.LogEntry.Level">
+            <summary>Gets the entry severity.</summary>
+        </member>
+        <member name="P:NekoLib.Core.Logging.LogEntry.Category">
+            <summary>Gets the normalized optional category.</summary>
+        </member>
+        <member name="P:NekoLib.Core.Logging.LogEntry.Message">
+            <summary>Gets the non-null message text.</summary>
+        </member>
+        <member name="P:NekoLib.Core.Logging.LogEntry.Exception">
+            <summary>Gets the retained optional exception reference.</summary>
+        </member>
+        <member name="M:NekoLib.Core.Logging.LogEntry.ToString">
+            <summary>Formats the timestamp, severity, optional category, message, and exception.</summary>
+            <returns>A human-readable representation that can contain sensitive data.</returns>
+        </member>
+        <member name="T:NekoLib.Core.Logging.LoggerExtensions">
+            <summary>Provides severity-specific conveniences over <see cref="M:NekoLib.Core.Logging.ILogger.Log(NekoLib.Core.Logging.LogLevel,System.String,System.Exception,System.String)"/>.</summary>
+        </member>
+        <member name="M:NekoLib.Core.Logging.LoggerExtensions.Trace(NekoLib.Core.Logging.ILogger,System.String,System.String)">
+            <summary>Emits a <see cref="F:NekoLib.Core.Logging.LogLevel.Trace"/> message.</summary>
+            <param name="logger">Logger that receives the message.</param>
+            <param name="message">Message text.</param>
+            <param name="category">Optional application-defined category.</param>
+            <exception cref="T:System.ArgumentNullException"><paramref name="logger"/> is null.</exception>
+        </member>
+        <member name="M:NekoLib.Core.Logging.LoggerExtensions.Debug(NekoLib.Core.Logging.ILogger,System.String,System.String)">
+            <summary>Emits a <see cref="F:NekoLib.Core.Logging.LogLevel.Debug"/> message.</summary>
+            <param name="logger">Logger that receives the message.</param>
+            <param name="message">Message text.</param>
+            <param name="category">Optional application-defined category.</param>
+            <exception cref="T:System.ArgumentNullException"><paramref name="logger"/> is null.</exception>
+        </member>
+        <member name="M:NekoLib.Core.Logging.LoggerExtensions.Info(NekoLib.Core.Logging.ILogger,System.String,System.String)">
+            <summary>Emits a <see cref="F:NekoLib.Core.Logging.LogLevel.Info"/> message.</summary>
+            <param name="logger">Logger that receives the message.</param>
+            <param name="message">Message text.</param>
+            <param name="category">Optional application-defined category.</param>
+            <exception cref="T:System.ArgumentNullException"><paramref name="logger"/> is null.</exception>
+        </member>
+        <member name="M:NekoLib.Core.Logging.LoggerExtensions.Warn(NekoLib.Core.Logging.ILogger,System.String,System.String)">
+            <summary>Emits a <see cref="F:NekoLib.Core.Logging.LogLevel.Warn"/> message.</summary>
+            <param name="logger">Logger that receives the message.</param>
+            <param name="message">Message text.</param>
+            <param name="category">Optional application-defined category.</param>
+            <exception cref="T:System.ArgumentNullException"><paramref name="logger"/> is null.</exception>
+        </member>
+        <member name="M:NekoLib.Core.Logging.LoggerExtensions.Error(NekoLib.Core.Logging.ILogger,System.String,System.Exception,System.String)">
+            <summary>Emits a <see cref="F:NekoLib.Core.Logging.LogLevel.Error"/> message.</summary>
+            <param name="logger">Logger that receives the message.</param>
+            <param name="message">Message text.</param>
+            <param name="exception">Optional exception evidence.</param>
+            <param name="category">Optional application-defined category.</param>
+            <exception cref="T:System.ArgumentNullException"><paramref name="logger"/> is null.</exception>
+        </member>
+        <member name="M:NekoLib.Core.Logging.LoggerExtensions.Fatal(NekoLib.Core.Logging.ILogger,System.String,System.Exception,System.String)">
+            <summary>Emits a <see cref="F:NekoLib.Core.Logging.LogLevel.Fatal"/> message.</summary>
+            <param name="logger">Logger that receives the message.</param>
+            <param name="message">Message text.</param>
+            <param name="exception">Optional exception evidence.</param>
+            <param name="category">Optional application-defined category.</param>
+            <exception cref="T:System.ArgumentNullException"><paramref name="logger"/> is null.</exception>
+        </member>
+        <member name="T:NekoLib.Core.Logging.LogLevel">
+            <summary>Identifies the severity of a log entry.</summary>
+        </member>
+        <member name="F:NekoLib.Core.Logging.LogLevel.Trace">
+            <summary>Fine-grained diagnostic detail.</summary>
+        </member>
+        <member name="F:NekoLib.Core.Logging.LogLevel.Debug">
+            <summary>Diagnostic information useful while debugging.</summary>
+        </member>
+        <member name="F:NekoLib.Core.Logging.LogLevel.Info">
+            <summary>Normal informational progress.</summary>
+        </member>
+        <member name="F:NekoLib.Core.Logging.LogLevel.Warn">
+            <summary>A recoverable or potentially harmful condition.</summary>
+        </member>
+        <member name="F:NekoLib.Core.Logging.LogLevel.Error">
+            <summary>A failed operation or significant fault.</summary>
+        </member>
+        <member name="F:NekoLib.Core.Logging.LogLevel.Fatal">
+            <summary>A terminal or process-threatening fault.</summary>
+        </member>
+        <member name="T:NekoLib.Core.Logging.NullLogger">
+            <summary>
+            Provides a shared logging implementation that drops writes and retains no data.
+            </summary>
+        </member>
+        <member name="F:NekoLib.Core.Logging.NullLogger.Instance">
+            <summary>Shared stateless null logger.</summary>
+        </member>
+        <member name="M:NekoLib.Core.Logging.NullLogger.Log(NekoLib.Core.Logging.LogLevel,System.String,System.Exception,System.String)">
+            <summary>Drops the supplied message without inspecting its values.</summary>
+            <param name="level">Ignored severity.</param>
+            <param name="message">Ignored message.</param>
+            <param name="exception">Ignored exception reference.</param>
+            <param name="category">Ignored category.</param>
+        </member>
+        <member name="M:NekoLib.Core.Logging.NullLogger.GetRecentEntries(System.Int32)">
+            <summary>Returns an empty snapshot.</summary>
+            <param name="maxEntries">Ignored maximum entry count.</param>
+            <returns>A non-null empty collection.</returns>
+        </member>
+        <member name="M:NekoLib.Core.Logging.NullLogger.Flush(System.TimeSpan)">
+            <summary>Reports immediate completion because no work is buffered.</summary>
+            <param name="timeout">Ignored caller budget.</param>
+            <returns>Always <see langword="true"/>.</returns>
+        </member>
+        <member name="T:NekoLib.Core.Telemetry.ITelemetry">
+            <summary>Defines the feature-facing factory for correlated operation timing.</summary>
+            <remarks>
+            The composition root owns the implementation. The caller owns every
+            returned operation and must complete it explicitly; this interface does
+            not imply a terminal through disposal.
+            </remarks>
+        </member>
+        <member name="M:NekoLib.Core.Telemetry.ITelemetry.StartOperation(System.String,System.String,System.String,System.String,System.Collections.Generic.IReadOnlyDictionary{System.String,System.Object})">
+            <summary>Starts one application-defined telemetry operation.</summary>
+            <param name="module">Non-null logical module identity.</param>
+            <param name="name">Non-null operation name.</param>
+            <param name="operationId">
+            Optional correlation identity. A concrete implementation documents how
+            a null or blank value is replaced.
+            </param>
+            <param name="parentOperationId">Optional parent correlation identity.</param>
+            <param name="dimensions">
+            Optional initial dimensions. Values are application evidence and can be
+            sensitive or mutable.
+            </param>
+            <returns>A caller-owned operation that requires explicit completion.</returns>
+        </member>
+        <member name="T:NekoLib.Core.Telemetry.ITelemetryOperation">
+            <summary>Represents one caller-owned telemetry operation in progress.</summary>
+            <remarks>
+            The contract is intentionally not disposable. Callers explicitly record
+            checkpoints and one terminal outcome; abandoning an operation does not
+            invent an outcome.
+            </remarks>
+        </member>
+        <member name="P:NekoLib.Core.Telemetry.ITelemetryOperation.OperationId">
+            <summary>Gets the implementation-selected correlation identity.</summary>
+        </member>
+        <member name="P:NekoLib.Core.Telemetry.ITelemetryOperation.IsCompleted">
+            <summary>Gets whether a terminal completion has been accepted.</summary>
+        </member>
+        <member name="M:NekoLib.Core.Telemetry.ITelemetryOperation.Checkpoint(System.String,System.Collections.Generic.IReadOnlyDictionary{System.String,System.Object})">
+            <summary>Records an intermediate checkpoint.</summary>
+            <param name="name">Non-null checkpoint name.</param>
+            <param name="dimensions">Optional checkpoint dimensions.</param>
+            <returns>The implementation's monotonic elapsed time for the checkpoint.</returns>
+            <remarks>
+            A concrete implementation defines duplicate names and calls made after
+            completion. Dimension values remain application-owned evidence.
+            </remarks>
+        </member>
+        <member name="M:NekoLib.Core.Telemetry.ITelemetryOperation.Complete(NekoLib.Core.Telemetry.TelemetryOutcome,System.Collections.Generic.IReadOnlyDictionary{System.String,System.Object},System.Collections.Generic.IReadOnlyDictionary{System.String,System.Double})">
+            <summary>Attempts to record the terminal outcome and terminal evidence.</summary>
+            <param name="outcome">Terminal classification supplied by the caller.</param>
+            <param name="dimensions">Optional terminal dimensions.</param>
+            <param name="measurements">Optional named numeric measurements.</param>
+            <remarks>
+            Callers should invoke this once. The supplied NekoLib telemetry pipeline
+            accepts only the first completion and ignores later attempts. Values are
+            not serialized, cloned deeply, validated numerically, or redacted by Core.
+            </remarks>
+        </member>
+        <member name="T:NekoLib.Core.Telemetry.ITelemetrySink">
+            <summary>Receives structurally read-only completed telemetry operations.</summary>
+            <remarks>
+            This is the usual consumer implementation seam for export or aggregation.
+            The composing telemetry implementation owns dispatch ordering, threading,
+            exception isolation, and lifetime. A sink owns redaction and access control
+            before it persists or transmits dimension values.
+            </remarks>
+        </member>
+        <member name="M:NekoLib.Core.Telemetry.ITelemetrySink.Write(NekoLib.Core.Telemetry.TelemetryOperation)">
+            <summary>Consumes one completed operation.</summary>
+            <param name="operation">Non-null completed operation model.</param>
+            <remarks>
+            Implementations should return promptly when used by an inline pipeline.
+            They must avoid recursively producing telemetry through the same pipeline.
+            </remarks>
+        </member>
+        <member name="T:NekoLib.Core.Telemetry.ITelemetrySnapshotSource">
+            <summary>Provides read-only bounded access to recently completed operations.</summary>
+            <remarks>
+            This capability is separate from <see cref="T:NekoLib.Core.Telemetry.ITelemetry"/> production;
+            consumers must not assume every telemetry implementation also retains data.
+            </remarks>
+        </member>
+        <member name="M:NekoLib.Core.Telemetry.ITelemetrySnapshotSource.GetRecentOperations(System.Int32)">
+            <summary>Gets the newest requested completed-operation window in order.</summary>
+            <param name="maxOperations">
+            Maximum number of operations to return. A non-positive value requests an
+            empty result.
+            </param>
+            <returns>A non-null read-only view or detached collection.</returns>
+        </member>
+        <member name="T:NekoLib.Core.Telemetry.NullTelemetry">
+            <summary>
+            Provides a shared telemetry implementation that records and retains nothing.
+            </summary>
+        </member>
+        <member name="F:NekoLib.Core.Telemetry.NullTelemetry.Instance">
+            <summary>Shared stateless null telemetry service.</summary>
+        </member>
+        <member name="M:NekoLib.Core.Telemetry.NullTelemetry.StartOperation(System.String,System.String,System.String,System.String,System.Collections.Generic.IReadOnlyDictionary{System.String,System.Object})">
+            <summary>Returns one shared, already-completed no-op operation.</summary>
+            <param name="module">Ignored module identity.</param>
+            <param name="name">Ignored operation name.</param>
+            <param name="operationId">Ignored operation identity.</param>
+            <param name="parentOperationId">Ignored parent identity.</param>
+            <param name="dimensions">
+            Ignored dimensions. The dictionary is not enumerated.
+            </param>
+            <returns>A shared operation whose identity is empty and whose elapsed time is zero.</returns>
+        </member>
+        <member name="M:NekoLib.Core.Telemetry.NullTelemetry.GetRecentOperations(System.Int32)">
+            <summary>Returns an empty completed-operation snapshot.</summary>
+            <param name="maxOperations">Ignored maximum operation count.</param>
+            <returns>A non-null empty collection.</returns>
+        </member>
+        <member name="T:NekoLib.Core.Telemetry.TelemetryCheckpoint">
+            <summary>Represents a structurally read-only checkpoint within an operation.</summary>
+            <remarks>
+            The dimensions dictionary is copied and read-only-wrapped with ordinal keys.
+            Contained values remain shallow application references and are not redacted.
+            </remarks>
+        </member>
+        <member name="M:NekoLib.Core.Telemetry.TelemetryCheckpoint.#ctor(System.String,System.TimeSpan,System.Collections.Generic.IReadOnlyDictionary{System.String,System.Object})">
+            <summary>Initializes a telemetry checkpoint.</summary>
+            <param name="name">Non-null checkpoint name. Empty text is preserved.</param>
+            <param name="elapsed">Caller-supplied elapsed duration.</param>
+            <param name="dimensions">Optional dimensions to copy into the checkpoint.</param>
+            <exception cref="T:System.ArgumentNullException"><paramref name="name"/> is null.</exception>
+        </member>
+        <member name="P:NekoLib.Core.Telemetry.TelemetryCheckpoint.Name">
+            <summary>Gets the checkpoint name.</summary>
+        </member>
+        <member name="P:NekoLib.Core.Telemetry.TelemetryCheckpoint.Elapsed">
+            <summary>Gets the caller-supplied elapsed duration.</summary>
+        </member>
+        <member name="P:NekoLib.Core.Telemetry.TelemetryCheckpoint.Dimensions">
+            <summary>Gets the read-only outer snapshot of checkpoint dimensions.</summary>
+        </member>
+        <member name="T:NekoLib.Core.Telemetry.TelemetryOperation">
+            <summary>Represents a structurally read-only completed telemetry operation.</summary>
+            <remarks>
+            Checkpoints, dimensions, and measurements are copied and read-only-wrapped.
+            Dimension values and checkpoint instances remain shallow references. Core
+            does not serialize, deep-clone, validate, or redact application evidence.
+            </remarks>
+        </member>
+        <member name="M:NekoLib.Core.Telemetry.TelemetryOperation.#ctor(System.DateTime,System.String,System.String,System.String,System.String,NekoLib.Core.Telemetry.TelemetryOutcome,System.TimeSpan,System.Collections.Generic.IReadOnlyList{NekoLib.Core.Telemetry.TelemetryCheckpoint},System.Collections.Generic.IReadOnlyDictionary{System.String,System.Object},System.Collections.Generic.IReadOnlyDictionary{System.String,System.Double})">
+            <summary>Initializes a completed telemetry operation model.</summary>
+            <param name="startedUtc">
+            Caller-supplied start timestamp. The constructor does not validate or
+            rewrite <see cref="P:System.DateTime.Kind"/>.
+            </param>
+            <param name="module">Non-null logical module identity.</param>
+            <param name="name">Non-null operation name.</param>
+            <param name="operationId">Non-null operation correlation identity.</param>
+            <param name="parentOperationId">Optional parent correlation identity, retained verbatim.</param>
+            <param name="outcome">Caller-supplied terminal classification.</param>
+            <param name="duration">Caller-supplied duration.</param>
+            <param name="checkpoints">Optional ordered checkpoint collection to copy.</param>
+            <param name="dimensions">Optional dimension dictionary to copy with ordinal keys.</param>
+            <param name="measurements">Optional measurement dictionary to copy with ordinal keys.</param>
+            <exception cref="T:System.ArgumentNullException">
+            <paramref name="module"/>, <paramref name="name"/>, or
+            <paramref name="operationId"/> is null.
+            </exception>
+        </member>
+        <member name="P:NekoLib.Core.Telemetry.TelemetryOperation.StartedUtc">
+            <summary>Gets the caller-supplied operation start timestamp.</summary>
+        </member>
+        <member name="P:NekoLib.Core.Telemetry.TelemetryOperation.Module">
+            <summary>Gets the logical module identity.</summary>
+        </member>
+        <member name="P:NekoLib.Core.Telemetry.TelemetryOperation.Name">
+            <summary>Gets the operation name.</summary>
+        </member>
+        <member name="P:NekoLib.Core.Telemetry.TelemetryOperation.OperationId">
+            <summary>Gets the operation correlation identity.</summary>
+        </member>
+        <member name="P:NekoLib.Core.Telemetry.TelemetryOperation.ParentOperationId">
+            <summary>Gets the optional parent correlation identity.</summary>
+        </member>
+        <member name="P:NekoLib.Core.Telemetry.TelemetryOperation.Outcome">
+            <summary>Gets the terminal outcome.</summary>
+        </member>
+        <member name="P:NekoLib.Core.Telemetry.TelemetryOperation.Duration">
+            <summary>Gets the caller-supplied operation duration.</summary>
+        </member>
+        <member name="P:NekoLib.Core.Telemetry.TelemetryOperation.Checkpoints">
+            <summary>Gets the read-only outer snapshot of checkpoints in supplied order.</summary>
+        </member>
+        <member name="P:NekoLib.Core.Telemetry.TelemetryOperation.Dimensions">
+            <summary>Gets the read-only outer snapshot of dimensions.</summary>
+        </member>
+        <member name="P:NekoLib.Core.Telemetry.TelemetryOperation.Measurements">
+            <summary>Gets the read-only outer snapshot of measurements.</summary>
+        </member>
+        <member name="T:NekoLib.Core.Telemetry.TelemetryOutcome">
+            <summary>Classifies the terminal result of a telemetry operation.</summary>
+        </member>
+        <member name="F:NekoLib.Core.Telemetry.TelemetryOutcome.Unknown">
+            <summary>No more specific terminal result was supplied.</summary>
+        </member>
+        <member name="F:NekoLib.Core.Telemetry.TelemetryOutcome.Succeeded">
+            <summary>The operation completed successfully.</summary>
+        </member>
+        <member name="F:NekoLib.Core.Telemetry.TelemetryOutcome.Failed">
+            <summary>The operation completed with a failure.</summary>
+        </member>
+        <member name="F:NekoLib.Core.Telemetry.TelemetryOutcome.Cancelled">
+            <summary>The operation ended because it was cancelled.</summary>
+        </member>
+    </members>
+</doc>

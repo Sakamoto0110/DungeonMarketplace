@@ -1,0 +1,72 @@
+{
+  "OwnershipEndedUtc": "2026-11-25T16:35:08.2840152Z",
+  "ZeroRuntimeAtEndRecordedIn": "source-freeze.json",
+  "LastOwnedRunPid": 6592,
+  "PrimaryHwnd": 47715736,
+  "LastOwnAppCleanup": {
+    "Utc": "2026-11-25T13:33:30.0883175-03:00",
+    "ConsumerPid": 6592,
+    "CleanupCompletedBeforeWatchdogShutdown": true,
+    "PendingWorkers": 0,
+    "OpenProviderSessions": 0
+  },
+  "OperationsCleanup": {
+    "ProviderCallsBeforePostDisposeProbe": 0,
+    "ProviderCallsAfterProbe": 0,
+    "PostDisposeSnapshot": "ReturnedWithoutRegisteredProvider",
+    "WorkerDrained": true,
+    "WpfHookRemoved": true,
+    "CrashHandlersRemoved": true,
+    "InspectionDisposed": true,
+    "LoggerDisposedOffDispatcher": true,
+    "BundleEvents": []
+  },
+  "LastOwnLauncher": {
+    "Utc": "2026-11-25T13:33:32.7493835-03:00",
+    "InitialPid": 6592,
+    "InitialExitCode": 0,
+    "ObservedTargetPids": [
+      6592
+    ],
+    "ObservedHostPids": [
+      5336
+    ],
+    "EmulatorPid": 33568,
+    "FamilyClosed": true,
+    "EmulatorStoppedAfterFamilyClosed": true,
+    "RemainingExactFamily": [],
+    "RawClrStreamsPersisted": false,
+    "SafeStreams": [
+      {
+        "Pid": 33568,
+        "Stream": "stdout",
+        "Complete": true,
+        "RawContentSuppressed": true,
+        "CharacterCount": 0
+      },
+      {
+        "Pid": 33568,
+        "Stream": "stderr",
+        "Complete": true,
+        "RawContentSuppressed": true,
+        "CharacterCount": 0
+      },
+      {
+        "Pid": 6592,
+        "Stream": "stdout",
+        "Complete": true,
+        "RawContentSuppressed": true,
+        "CharacterCount": 0
+      },
+      {
+        "Pid": 6592,
+        "Stream": "stderr",
+        "Complete": true,
+        "RawContentSuppressed": true,
+        "CharacterCount": 0
+      }
+    ]
+  },
+  "RuntimeLeaseTransferredTo": "Root independent judge after verified freeze; no implementer runtime calls after handoff",
+  "CurrentSharedRuntimeInventory": "Not asserted here: independent judge now owns runtime"
+}

@@ -1,0 +1,324 @@
+{
+  "Utc": "2026-11-28T10:02:39.2261447Z",
+  "Passed": true,
+  "Checks": [
+    {
+      "Name": "Unchanged Local AccountRow",
+      "Passed": true,
+      "Detail": 213
+    },
+    {
+      "Name": "Unchanged Local LedgerRow",
+      "Passed": true,
+      "Detail": 4
+    },
+    {
+      "Name": "Unchanged Local SlotRow",
+      "Passed": true,
+      "Detail": 41
+    },
+    {
+      "Name": "Unchanged Local HoldRow",
+      "Passed": true,
+      "Detail": 0
+    },
+    {
+      "Name": "Unchanged Local PurchaseRow",
+      "Passed": true,
+      "Detail": 0
+    },
+    {
+      "Name": "Unchanged Local UnitRow",
+      "Passed": true,
+      "Detail": 0
+    },
+    {
+      "Name": "Unchanged Local AttemptRow",
+      "Passed": true,
+      "Detail": 0
+    },
+    {
+      "Name": "Unchanged Local OutboxRow",
+      "Passed": true,
+      "Detail": 342
+    },
+    {
+      "Name": "Unchanged Local MovementRow",
+      "Passed": true,
+      "Detail": 16
+    },
+    {
+      "Name": "Unchanged Local ResolutionRow",
+      "Passed": true,
+      "Detail": 0
+    },
+    {
+      "Name": "Unchanged Local AuditRow",
+      "Passed": true,
+      "Detail": 256
+    },
+    {
+      "Name": "Unchanged Local OperationRow",
+      "Passed": true,
+      "Detail": 252
+    },
+    {
+      "Name": "Unchanged Local ProductRow",
+      "Passed": true,
+      "Detail": 1
+    },
+    {
+      "Name": "Unchanged Local ExemplarRow",
+      "Passed": true,
+      "Detail": 0
+    },
+    {
+      "Name": "Unchanged Remote DmpInbox",
+      "Passed": true,
+      "Detail": 342
+    },
+    {
+      "Name": "Unchanged Remote DmpLedgerRow",
+      "Passed": true,
+      "Detail": 4
+    },
+    {
+      "Name": "Unchanged Remote DmpMovementRow",
+      "Passed": true,
+      "Detail": 16
+    },
+    {
+      "Name": "Unchanged Remote DmpPurchaseRow",
+      "Passed": true,
+      "Detail": 0
+    },
+    {
+      "Name": "Unchanged Remote DmpUnitRow",
+      "Passed": true,
+      "Detail": 0
+    },
+    {
+      "Name": "Unchanged Remote DmpHoldRow",
+      "Passed": true,
+      "Detail": 0
+    },
+    {
+      "Name": "Unchanged Remote DmpSlotRow",
+      "Passed": true,
+      "Detail": 41
+    },
+    {
+      "Name": "Unchanged Remote DmpAccountProjectionRow",
+      "Passed": true,
+      "Detail": 213
+    },
+    {
+      "Name": "Unchanged Remote DmpAuditRow",
+      "Passed": true,
+      "Detail": 256
+    },
+    {
+      "Name": "Unchanged Remote DmpProductRow",
+      "Passed": true,
+      "Detail": 1
+    },
+    {
+      "Name": "Unchanged Remote DmpCatalogMaster",
+      "Passed": true,
+      "Detail": 1
+    },
+    {
+      "Name": "Unchanged Remote DmpExemplarRow",
+      "Passed": true,
+      "Detail": 0
+    },
+    {
+      "Name": "Same213 accounts and4 ledger sum3037",
+      "Passed": true,
+      "Detail": null
+    },
+    {
+      "Name": "Same16 movements and342 matched receipts",
+      "Passed": true,
+      "Detail": null
+    },
+    {
+      "Name": "Protected file C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\work\\fresh-demo\\functional-history-20261128-01/fresh-demo.dpapi",
+      "Passed": true,
+      "Detail": null
+    },
+    {
+      "Name": "Protected file C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\work\\fresh-demo\\functional-history-20261128-01/identity.dpapi",
+      "Passed": true,
+      "Detail": null
+    },
+    {
+      "Name": "Protected file C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\work\\fresh-demo\\functional-history-20261128-01/synthetic-account.dpapi",
+      "Passed": true,
+      "Detail": null
+    },
+    {
+      "Name": "Protected file C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\work\\fresh-demo\\functional-popup-accounts-20261128-01/fresh-demo.dpapi",
+      "Passed": true,
+      "Detail": null
+    },
+    {
+      "Name": "Protected file C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\work\\fresh-demo\\functional-popup-accounts-20261128-01/identity.dpapi",
+      "Passed": true,
+      "Detail": null
+    },
+    {
+      "Name": "Protected file C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\work\\fresh-demo\\functional-popup-accounts-20261128-01/synthetic-account.dpapi",
+      "Passed": true,
+      "Detail": null
+    },
+    {
+      "Name": "Exclusive file functional-history-20261128-01/marketplace.accdb",
+      "Passed": true,
+      "Detail": null
+    },
+    {
+      "Name": "Exclusive file functional-history-20261128-01/marketplace.accdb.writer.lock",
+      "Passed": true,
+      "Detail": null
+    },
+    {
+      "Name": "No ACE sidecar functional-history-20261128-01",
+      "Passed": true,
+      "Detail": null
+    },
+    {
+      "Name": "Exclusive file functional-popup-accounts-20261128-01/marketplace.accdb",
+      "Passed": true,
+      "Detail": null
+    },
+    {
+      "Name": "Exclusive file functional-popup-accounts-20261128-01/marketplace.accdb.writer.lock",
+      "Passed": true,
+      "Detail": null
+    },
+    {
+      "Name": "No ACE sidecar functional-popup-accounts-20261128-01",
+      "Passed": true,
+      "Detail": null
+    },
+    {
+      "Name": "Provider/worker/chrome cleanup drained",
+      "Passed": true,
+      "Detail": {
+        "Utc": "2026-11-28T10:00:33.1013825+00:00",
+        "ConsumerPid": 3560,
+        "CleanupCompletedBeforeWatchdogShutdown": true,
+        "PendingWorkers": 0,
+        "OpenProviderSessions": 0,
+        "ScrollChromeRegistrations": 0
+      }
+    },
+    {
+      "Name": "Normal launcher closure",
+      "Passed": true,
+      "Detail": null
+    },
+    {
+      "Name": "Protected lease deleted",
+      "Passed": true,
+      "Detail": null
+    },
+    {
+      "Name": "SQLonline no scoped sessions shared server running",
+      "Passed": true,
+      "Detail": null
+    },
+    {
+      "Name": "Exact artifact before",
+      "Passed": true,
+      "Detail": null
+    },
+    {
+      "Name": "Exact artifact after",
+      "Passed": true,
+      "Detail": null
+    },
+    {
+      "Name": "Only the three authorized source files changed",
+      "Passed": true,
+      "Detail": null
+    },
+    {
+      "Name": "Only Desktop binary changed from original16",
+      "Passed": true,
+      "Detail": null
+    },
+    {
+      "Name": "All125 original16 evidence files unchanged",
+      "Passed": true,
+      "Detail": []
+    },
+    {
+      "Name": "Original16 report/manifest/seal immutable",
+      "Passed": true,
+      "Detail": null
+    },
+    {
+      "Name": "Actual SDK transcript 01-focused-note-open",
+      "Passed": true,
+      "Detail": null
+    },
+    {
+      "Name": "Actual SDK transcript 02-focused-cancel-close",
+      "Passed": true,
+      "Detail": null
+    },
+    {
+      "Name": "Exactly12 focused MCP calls all passed",
+      "Passed": true,
+      "Detail": null
+    },
+    {
+      "Name": "Loaded module DungeonMarketplace.Desktop.dll",
+      "Passed": true,
+      "Detail": null
+    },
+    {
+      "Name": "Loaded module DungeonMarketplace.Core.dll",
+      "Passed": true,
+      "Detail": null
+    },
+    {
+      "Name": "Loaded module DungeonMarketplace.Persistence.dll",
+      "Passed": true,
+      "Detail": null
+    },
+    {
+      "Name": "Loaded module DungeonMarketplace.Integrations.dll",
+      "Passed": true,
+      "Detail": null
+    },
+    {
+      "Name": "Original native geometry on required monitor",
+      "Passed": true,
+      "Detail": {
+        "OriginX": 2560,
+        "Height": 1872,
+        "Width": 1080,
+        "OriginY": -348
+      }
+    },
+    {
+      "Name": "No remaining consumer runtime",
+      "Passed": true,
+      "Detail": []
+    }
+  ],
+  "McpCalls": 12,
+  "NativeFrames": 1,
+  "AdditionalStockCommands": 0,
+  "Accounts": 213,
+  "Ledger": 4,
+  "LedgerSum": 3037,
+  "Movements": 16,
+  "Events": 342,
+  "Receipts": 342,
+  "Runtime": [],
+  "Scope": "One retained e313 focused readonly session; prompt open/read/cancel only with ordinary authentication/selection/scroll and normal close. No Save/allocation/registration/financial/hardware/setup actions. Original16 independent functional evidence remains immutable and explicitly reused."
+}

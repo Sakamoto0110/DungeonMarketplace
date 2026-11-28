@@ -1,0 +1,182 @@
+[
+  {
+    "Path": "home-max\\native.jpg",
+    "Bytes": 99205,
+    "Sha256": "A6DBCC25E0E885A1BF1D744EF1A4F5DCD34F4080D9DE6C2F524FCFA5F9EE2E1D"
+  },
+  {
+    "Path": "home-max\\native.jpg.accessibility.txt",
+    "Bytes": 1715,
+    "Sha256": "650B246F4FBE5311B52A1D3E6200A68E25E491A5BA1682D06B956110F9F354F1"
+  },
+  {
+    "Path": "home-max\\native.jpg.json",
+    "Bytes": 612,
+    "Sha256": "D9DD3BC7D0EA1ABB756B36A20CD6170450AA260BA63427D39036E5A898BA5465"
+  },
+  {
+    "Path": "home-min-recheck\\native.jpg",
+    "Bytes": 59673,
+    "Sha256": "3FEAE042D0879D5E509EFF9F86C3A440388D293CA62362EF78D9E13597E26BBA"
+  },
+  {
+    "Path": "home-min-recheck\\native.jpg.accessibility.txt",
+    "Bytes": 1982,
+    "Sha256": "3E5CE2F6ACB6FFEE795133749F42A767420444D4DD423545C795EC9DB1F82139"
+  },
+  {
+    "Path": "home-min-recheck\\native.jpg.json",
+    "Bytes": 610,
+    "Sha256": "CCA28377EE5C09B90206D57A6988DDD241161CF34706A02E38C737EE0354C034"
+  },
+  {
+    "Path": "locker-max-clean\\native.jpg",
+    "Bytes": 147422,
+    "Sha256": "5CAF2044F06CFF985AE279009EC39C262FE6A532F5B5AD189F1FDE886FBB4727"
+  },
+  {
+    "Path": "locker-max-clean\\native.jpg.accessibility.txt",
+    "Bytes": 4530,
+    "Sha256": "F82DB5C31B6ECAFD7C6AC555E376A2577BBB7FEA02A532C2B57E313DEA3C3C87"
+  },
+  {
+    "Path": "locker-max-clean\\native.jpg.json",
+    "Bytes": 612,
+    "Sha256": "7B0FB171D52B01BAD90F364D1577235AD1E2ECC9AD1AC0F07638972AB1725109"
+  },
+  {
+    "Path": "locker-max\\native.jpg",
+    "Bytes": 147422,
+    "Sha256": "5CAF2044F06CFF985AE279009EC39C262FE6A532F5B5AD189F1FDE886FBB4727"
+  },
+  {
+    "Path": "locker-max\\native.jpg.accessibility.txt",
+    "Bytes": 4530,
+    "Sha256": "F82DB5C31B6ECAFD7C6AC555E376A2577BBB7FEA02A532C2B57E313DEA3C3C87"
+  },
+  {
+    "Path": "locker-max\\native.jpg.json",
+    "Bytes": 611,
+    "Sha256": "9B8A81FBD1B2C0765DE2D9EF623F96250D6974BA215F9A0D47C3C384B2A76629"
+  },
+  {
+    "Path": "locker-min\\native.jpg",
+    "Bytes": 66515,
+    "Sha256": "A937B74667F4348F26453CB1C864C4E5E33E433A4BCA3B55D635DECD95684E2D"
+  },
+  {
+    "Path": "locker-min\\native.jpg.accessibility.txt",
+    "Bytes": 4688,
+    "Sha256": "5BD4D00CCBD7919B0E82B1755F8DD32C5247B296868240ED3DE5F05F3D8DC608"
+  },
+  {
+    "Path": "locker-min\\native.jpg.json",
+    "Bytes": 609,
+    "Sha256": "04956A379058DEBBED142E98B5C3910A59AF53EE4D866CF60CBB48B64CDA28A2"
+  },
+  {
+    "Path": "login-max\\native.jpg",
+    "Bytes": 103731,
+    "Sha256": "C6817A3C1E6E88468838A46C3C45B03DFFBF595755EA59E6E8D1B638DF32719C"
+  },
+  {
+    "Path": "login-max\\native.jpg.accessibility.txt",
+    "Bytes": 3400,
+    "Sha256": "8BEDBAC483F0148D93AE1B0782DC71B7F0BBD9D53AAA4CAEEDC719DEB7CF2DA5"
+  },
+  {
+    "Path": "login-max\\native.jpg.json",
+    "Bytes": 611,
+    "Sha256": "3D4D6452B1460F94C6D506A85855325E951AB0F2B86230501414812ADB7D554F"
+  },
+  {
+    "Path": "login-min\\native.jpg",
+    "Bytes": 53298,
+    "Sha256": "2882859C4C8A645E50B8EF1B6605E0B55FD436148C0D2A9D8753A21459BFACC2"
+  },
+  {
+    "Path": "login-min\\native.jpg.accessibility.txt",
+    "Bytes": 3789,
+    "Sha256": "0A87B04AA88180F515BAA14477F615D4E192826C56BB153DEF8C88D2EC316E86"
+  },
+  {
+    "Path": "login-min\\native.jpg.json",
+    "Bytes": 609,
+    "Sha256": "BF286DC0952AA7C2E2D48AA5533B0E7D86A865FFC8C9CA43501B3ED6B75C30F0"
+  },
+  {
+    "Path": "signup-max\\native.jpg",
+    "Bytes": 115129,
+    "Sha256": "50B2CE4AE3CC67336FA77B1C1282FDB82394FBC8123A967309338DF5975B7B7C"
+  },
+  {
+    "Path": "signup-max\\native.jpg.accessibility.txt",
+    "Bytes": 4371,
+    "Sha256": "BC0C91FFE20C00880DE5FF163E8425F961FD2B3D1A91FBC7428378FC92B068BC"
+  },
+  {
+    "Path": "signup-max\\native.jpg.json",
+    "Bytes": 612,
+    "Sha256": "391FB84D96B9E4D481139DED2032B69034B7A5E0F657E77021837E3E42286071"
+  },
+  {
+    "Path": "signup-min\\native.jpg",
+    "Bytes": 55942,
+    "Sha256": "759F355BF90C1A20D7042120B205F0D8CFFE34EE3ED64DCDFAE7E44A84A061E1"
+  },
+  {
+    "Path": "signup-min\\native.jpg.accessibility.txt",
+    "Bytes": 4963,
+    "Sha256": "EC71B8D0A5FC008C568F89E73B4FCDBF54306976E1E4AD4AF8C5C23A4AA69860"
+  },
+  {
+    "Path": "signup-min\\native.jpg.json",
+    "Bytes": 610,
+    "Sha256": "B31DDC27234AB596D571B0D33679EB23FC3F3EF5F344762A263E11B7F48DE38F"
+  },
+  {
+    "Path": "spring-max\\native.jpg",
+    "Bytes": 115106,
+    "Sha256": "F7EB1947A807E897E5D576AAB7CFA9320CDFB03DB51791179ABA2481236FB770"
+  },
+  {
+    "Path": "spring-max\\native.jpg.accessibility.txt",
+    "Bytes": 2328,
+    "Sha256": "559EEF3B3B94C04CE978713F742E9DA9B9E0C505FD5512A0AEF98559D8341962"
+  },
+  {
+    "Path": "spring-max\\native.jpg.json",
+    "Bytes": 611,
+    "Sha256": "8133F74403C8DBCDB1FD92879602FB1FFC474182EAF8783675E5D53E90A9CCD3"
+  },
+  {
+    "Path": "spring-min\\after-wheel.jpg",
+    "Bytes": 62705,
+    "Sha256": "DC4FF2126022EE47581FFB7C444BD0BE13F036F5238E72842D15C5D1A398E933"
+  },
+  {
+    "Path": "spring-min\\after-wheel.jpg.accessibility.txt",
+    "Bytes": 2519,
+    "Sha256": "926E9BD7D6F982AEBB41CF595A3450FE1250A21CC57F40B7CDD166E71F86A5F2"
+  },
+  {
+    "Path": "spring-min\\after-wheel.jpg.json",
+    "Bytes": 610,
+    "Sha256": "F46D1DB26B857934F82943F0A5E3AD79B127A42CB97E62CB0718A18430E1930B"
+  },
+  {
+    "Path": "spring-min\\before-wheel.jpg",
+    "Bytes": 62944,
+    "Sha256": "5F857F86677D819369B68E1343DE424BE8D7971DB814E01826CAC9645ED6A87E"
+  },
+  {
+    "Path": "spring-min\\before-wheel.jpg.accessibility.txt",
+    "Bytes": 2517,
+    "Sha256": "7B3188398010A3A4A5BCE1406BA63AAB754DDFA858E29D24AB51959A9DAE9C00"
+  },
+  {
+    "Path": "spring-min\\before-wheel.jpg.json",
+    "Bytes": 610,
+    "Sha256": "C8F2F231CF4826600022807D5ECA4F255A0C568325BB41A67DE1EC05B50CEA70"
+  }
+]

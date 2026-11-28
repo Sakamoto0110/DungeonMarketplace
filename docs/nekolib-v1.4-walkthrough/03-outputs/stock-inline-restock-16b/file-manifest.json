@@ -1,0 +1,267 @@
+[
+  {
+    "Path": "GALLERY.md",
+    "Bytes": 5559,
+    "Sha256": "FE4D10C22129E6FAF06E29D956114F56BA0F995F5FBFB03539CB084F9AAF35C0"
+  },
+  {
+    "Path": "identity/16b/judge-acceptance-matrix.json",
+    "Bytes": 1715,
+    "Sha256": "7FD1A80C8BEEA14876F75E476C1AD8862153674E6318FFB48C828448E8DF334C"
+  },
+  {
+    "Path": "identity/16b/judge-evidence-manifest.json",
+    "Bytes": 5597,
+    "Sha256": "F10F24456A2968A64C1E14987DBEC61851879FF3E9828FD9DC4655298A4D8AAF"
+  },
+  {
+    "Path": "identity/16b/judge-own-loaded-module-bindings.json",
+    "Bytes": 1627,
+    "Sha256": "4EC3E9A13D29762785074A50068210E0E458A255D858E2C6C3E5812AE6044D42"
+  },
+  {
+    "Path": "identity/16b/judge-packet-seal.json",
+    "Bytes": 2941,
+    "Sha256": "CA490636FB4B85B0F9A04232555ED2560DE95A620ED7E927B1B79324ED1E639A"
+  },
+  {
+    "Path": "identity/16b/judge-prompt-instruction-diff.json",
+    "Bytes": 625,
+    "Sha256": "7CAAA6F8335281DB1830602574320C82F6F1479120917E55B8C9AA1536C80C1E"
+  },
+  {
+    "Path": "identity/16b/owner-evidence-manifest.json",
+    "Bytes": 5862,
+    "Sha256": "88D9C51BD291ED4CC109A63D910A32E0F446E2FA2C5852904C576703CB219F3A"
+  },
+  {
+    "Path": "identity/16b/owner-freeze.json",
+    "Bytes": 1245,
+    "Sha256": "CBB049D3EB554F44641788AA9FBC5B94EC8DC0F6A5884C2B383F0EAC6D0F04C0"
+  },
+  {
+    "Path": "identity/16b/owner-mcp-tools-manifest.json",
+    "Bytes": 11728,
+    "Sha256": "530885C1FD7DC054FBC022A62BA0E110A95351181A56D67BDCDD2A239D22C6FE"
+  },
+  {
+    "Path": "identity/16b/owner-output-manifest.json",
+    "Bytes": 12708,
+    "Sha256": "33FB11B757FD03E32CD5DB7ECD3156A8B97EC22E641D2E45DEE40846D5B40F0E"
+  },
+  {
+    "Path": "identity/16b/owner-packet-seal.json",
+    "Bytes": 2809,
+    "Sha256": "00ADB3E7BD405760090B574F810DDDEB84DFC0EF43D1BD3193F14C3D0AA3A281"
+  },
+  {
+    "Path": "identity/16b/owner-runtime-handoff.json",
+    "Bytes": 580,
+    "Sha256": "34405D0C93A1E50461E3CA8CD7D392280A5B5E90BA24C713F94739AB17723E3D"
+  },
+  {
+    "Path": "identity/16b/owner-source-delta-from16.json",
+    "Bytes": 423,
+    "Sha256": "6619B794108E7A2235947E072F978C109D7525008EAA2B1CC0977D42A2081111"
+  },
+  {
+    "Path": "identity/16b/owner-source-manifest.json",
+    "Bytes": 42696,
+    "Sha256": "AA5EE75B6B8DF982AE7189C88F5D7182FA1D44DCCC2463EBB713CC428F6F4807"
+  },
+  {
+    "Path": "identity/16b/owner-tested-publication-binding.json",
+    "Bytes": 2228,
+    "Sha256": "149F8DC9AEA6F681CEE1CF3097CAD828F4D6D1E8C0CC2D28603622BA176C349D"
+  },
+  {
+    "Path": "identity/16b/root-final16b-preservation.json",
+    "Bytes": 2357,
+    "Sha256": "8384D71990696C92B3F326F75FA069D91CAA419BE6D3B6C964D252522306F3E2"
+  },
+  {
+    "Path": "identity/16b/root-frozen16b-artifacts.json",
+    "Bytes": 1150,
+    "Sha256": "9BC97F9B113421C63D80547DCF68864DE2839DE204080C259A124F6FA0E51112"
+  },
+  {
+    "Path": "identity/16b/root-independent16b-seal-check.json",
+    "Bytes": 371,
+    "Sha256": "4295BBBD0101D2293BD7AE005619FE898E7D6ED7A76B6A4C5065DF3078574C04"
+  },
+  {
+    "Path": "identity/16b/root-minimal16b-delta.json",
+    "Bytes": 417,
+    "Sha256": "ADBC08B5AA249C05D3A1167E4C3BEE90A9BE26D9DA410E72628413BBD1680724"
+  },
+  {
+    "Path": "identity/16b/root-owner16b-seal-check.json",
+    "Bytes": 281,
+    "Sha256": "D0E9EE75B71E3A120CEB3D31ABE43E691EFB31F81A084A65A81D6F1F9E2E65D2"
+  },
+  {
+    "Path": "identity/original16/judge-acceptance-matrix.json",
+    "Bytes": 3674,
+    "Sha256": "96F67373CF6EB17898F51601EA5CECBAC56C0AAE2E32AFF268FF0019419DE0DF"
+  },
+  {
+    "Path": "identity/original16/judge-evidence-manifest.json",
+    "Bytes": 21139,
+    "Sha256": "FB4B9789647DDB8B608320FAF91D57AAF915A576666C5CED082D8D5B15C2B9FD"
+  },
+  {
+    "Path": "identity/original16/judge-native-frame-index.json",
+    "Bytes": 2088,
+    "Sha256": "54C1E83365C032D854E01E9A6F92BC687DB480646C1154EE5B596A55ABC30A2A"
+  },
+  {
+    "Path": "identity/original16/judge-packet-seal.json",
+    "Bytes": 2359,
+    "Sha256": "837B581A4DA11B3F7FD251FF018C659CDA4C31A172B44C6B1A3AF85E5F218742"
+  },
+  {
+    "Path": "identity/original16/judge-transcript-index.json",
+    "Bytes": 3524,
+    "Sha256": "FE083D5EFBFEA2E493AF03A97AC417FCB1F8E197557F1084F88F998146E569D3"
+  },
+  {
+    "Path": "identity/original16/owner-evidence-manifest.json",
+    "Bytes": 37107,
+    "Sha256": "F34E7619E87CBED8E2B1811DC47E7F40158D5E7D3A65957AFACB48B9E7145985"
+  },
+  {
+    "Path": "identity/original16/owner-packet-seal.json",
+    "Bytes": 2859,
+    "Sha256": "5494AFFE45E8D2DCAFC6B36D4833CC452B54E5CBAE2E65F016D477EE43127FDD"
+  },
+  {
+    "Path": "identity/original16/owner-source-delta-from15b.json",
+    "Bytes": 1868,
+    "Sha256": "E531B8D07648122A69CE42FFB2478AAD0ECE3E61DAE5259E8689E8D42F3E8FA6"
+  },
+  {
+    "Path": "identity/original16/root-independent16-seal-check.json",
+    "Bytes": 348,
+    "Sha256": "7382E1992739016B273E634E2C1BF91CDE2550E43BC20DBAF88840E0CCDFFAB7"
+  },
+  {
+    "Path": "native/administrator-account-modal-default1000.jpg",
+    "Bytes": 122327,
+    "Sha256": "03888FCEF668225D59E6130469B8E8970D2B02214ABD1069FA82D95D7C995BE8"
+  },
+  {
+    "Path": "native/administrator-allocation-position-open.jpg",
+    "Bytes": 156097,
+    "Sha256": "F347A2893EEB0F6493B6ACB8B817FB467DB2C3BB348070E21BDC5608DA7039D4"
+  },
+  {
+    "Path": "native/administrator-allocation-product-open.jpg",
+    "Bytes": 162705,
+    "Sha256": "C879F9E4C41DC5C85A29F63A4388148CF9126532A21EC0CA65D3BFCB07E75640"
+  },
+  {
+    "Path": "native/administrator-locker-A2-entry-save-cancel.jpg",
+    "Bytes": 179007,
+    "Sha256": "0DFA8CD14D388F1EABD25751E2C91C76BE3033CAD6D6D219D417CD4E2F2C8256"
+  },
+  {
+    "Path": "native/administrator-supervision.jpg",
+    "Bytes": 93425,
+    "Sha256": "5775B184FE12555AB92D9C941057FE6D96BBC837457BDD91570D4DAF72738F22"
+  },
+  {
+    "Path": "native/corrected-stock-note-native-1080x1872.jpg",
+    "Bytes": 131671,
+    "Sha256": "88167C292C49A8E1338DAB79EC11D41FE5EEF93F6218234AF4897F2964AE65B1"
+  },
+  {
+    "Path": "native/operator-spring-save-cancel-round-controls.jpg",
+    "Bytes": 123225,
+    "Sha256": "4125F7B058FF7B76DD88BE7710B47B5E341D58CE39898233917020AEE789D498"
+  },
+  {
+    "Path": "native/retained-stock-scroll-S16-draft-preserved.jpg",
+    "Bytes": 192162,
+    "Sha256": "F31DB1ACC83755BE6C339AFC0676C3F0E7DFB702FE8E9A013EECBFC3F756165F"
+  },
+  {
+    "Path": "native/superuser-account-modal-four-roles.jpg",
+    "Bytes": 123912,
+    "Sha256": "84A3BA5842D8FA630AB7AF3AE54BA51FA0D9C102B1DE95D59A1B1873B385C5C9"
+  },
+  {
+    "Path": "origin-notification.json",
+    "Bytes": 579,
+    "Sha256": "549F3E6AD61355153AA463CBFB7AB7D9ED7510DF0B9A3F20E15E574A5BE79F57"
+  },
+  {
+    "Path": "package-verification.json",
+    "Bytes": 3261,
+    "Sha256": "D0D76F9D8F12E262748088943505D18191A9D5FB62CA31CA721848A752F84F25"
+  },
+  {
+    "Path": "README.md",
+    "Bytes": 9369,
+    "Sha256": "A332E8B4B5EDCEE3FE6ABC858D49103AB046C7D117C06431468F33B7BA05AC97"
+  },
+  {
+    "Path": "references/print1.png",
+    "Bytes": 44899,
+    "Sha256": "E0DE42AFE0731516D5183D13A0A2174DCA5EA27350C51CC7DFC4D8C16D3285A5"
+  },
+  {
+    "Path": "references/print2.png",
+    "Bytes": 45999,
+    "Sha256": "533A64878492AB64F6A627B4037635DB2971ABADA7EC16E98A8EDFF6EE43FBD9"
+  },
+  {
+    "Path": "references/print3.png",
+    "Bytes": 5799,
+    "Sha256": "0F992F7F1F0C4C84E36425CFB4DE60D8580331FFC10E3CDBE52456833F7FE8C8"
+  },
+  {
+    "Path": "references/print4.png",
+    "Bytes": 8887,
+    "Sha256": "161D4BFBA6A679C997426CE0D9ECAEB1430FD22327692F9CF052953F0938080D"
+  },
+  {
+    "Path": "references/print5.png",
+    "Bytes": 14178,
+    "Sha256": "9B668A341520A27CAD758343C24663DE07270FB55FA30B935C146A78D2CBBA01"
+  },
+  {
+    "Path": "references/print6.png",
+    "Bytes": 5341,
+    "Sha256": "C06D50989EB717189F4A5823CF2E0657FB20F88E6877E6A40C1736BEB935EA1B"
+  },
+  {
+    "Path": "reports/implementation-16.md",
+    "Bytes": 15353,
+    "Sha256": "986C621B6EEBA27D3C4EFAD9872D20313113A2E492A6560E1718FFB7CA6E3397"
+  },
+  {
+    "Path": "reports/implementation-16b.md",
+    "Bytes": 5283,
+    "Sha256": "C11C519B62607EEA4FEEEE15EC9EBDD122F948CBF5FCE518C498CFE8DEAECB93"
+  },
+  {
+    "Path": "reports/independent-original16.md",
+    "Bytes": 14730,
+    "Sha256": "08E1EDF5D17AB24384944B32E8E2C0C1040C6E035A4890108A74B3AE18B2F397"
+  },
+  {
+    "Path": "reports/independent-review.md",
+    "Bytes": 7386,
+    "Sha256": "4D499B1081984573CB7B4B577C0102F96884043C52611EAC0DCF4AD3F2AB2E24"
+  },
+  {
+    "Path": "reviewed-source.zip",
+    "Bytes": 157670368,
+    "Sha256": "A194D313B6FFA49A00AFB6BD1FA96EBCE056ABF187CB520D573E1A5EFE9B9163"
+  },
+  {
+    "Path": "Start Demo.cmd",
+    "Bytes": 695,
+    "Sha256": "A79978F4020B9D13C177E9FBF7B7B933E4BD749416E9DF484EFD7C58200CDD8F"
+  }
+]

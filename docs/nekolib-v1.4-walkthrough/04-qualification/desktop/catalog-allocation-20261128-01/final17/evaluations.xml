@@ -1,0 +1,43 @@
+<?xml version='1.0' encoding='utf-8'?>
+<evaluations>
+  <evaluation>
+    <question>What is position-customer's posted and held balance?</question>
+    <answer>800 posted; 0 held</answer>
+  </evaluation>
+  <evaluation>
+    <question>How many real Charge ledger rows exist, and what is their combined debit?</question>
+    <answer>4 rows; 200 credits</answer>
+  </evaluation>
+  <evaluation>
+    <question>Which position and quantity belong to the 150-credit purchase?</question>
+    <answer>S2; 3 units</answer>
+  </evaluation>
+  <evaluation>
+    <question>What are the original unit indices and prices of that three-unit purchase?</question>
+    <answer>1,2,3; each 50 credits</answer>
+  </evaluation>
+  <evaluation>
+    <question>Does the withdrawal summary add a second ledger debit?</question>
+    <answer>No; both Withdrawal summary Amount values are 0</answer>
+  </evaluation>
+  <evaluation>
+    <question>What are S2's physical offer price, legacy product price, and current stock?</question>
+    <answer>50; 0; 0</answer>
+  </evaluation>
+  <evaluation>
+    <question>Which product, price and stock are configured on A1?</question>
+    <answer>Ball bearings (bag of 1,000); 80 credits; 1</answer>
+  </evaluation>
+  <evaluation>
+    <question>Which product and price remain on S3 after replacement?</question>
+    <answer>Ball bearings (bag of 1,000); 65 credits</answer>
+  </evaluation>
+  <evaluation>
+    <question>Which registered page names implement Allocation and API, and which guards protect them?</question>
+    <answer>StaffAllocationPage/Allocation and StaffCatalogApiPage/CatalogApi; RequireRoleGuard</answer>
+  </evaluation>
+  <evaluation>
+    <question>Did activated local readiness perform a remote readiness query, and is Idle still 300 seconds?</question>
+    <answer>0 remote readiness queries; Idle 300 seconds</answer>
+  </evaluation>
+</evaluations>

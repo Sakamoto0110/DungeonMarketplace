@@ -1,0 +1,69 @@
+{
+  "Code": 0,
+  "Value": [
+    {
+      "EntryId": "4382e519-bc15-4d7a-ad76-a1611674cd6e",
+      "UserId": "f361cb83-56d9-4309-8576-963a0c1d9287",
+      "Amount": 1000,
+      "Kind": "Welcome",
+      "EffectKey": "welcome:f361cb83-56d9-4309-8576-963a0c1d9287",
+      "OriginalChargeId": null,
+      "PostedUtc": "2026-11-25T14:32:48.6685692+00:00"
+    },
+    {
+      "EntryId": "9d43385a-faa9-4b38-95fc-5fe64eba9aaf",
+      "UserId": "f361cb83-56d9-4309-8576-963a0c1d9287",
+      "Amount": -10,
+      "Kind": "Charge",
+      "EffectKey": "charge:32c24510-1006-4548-906f-df5a77253fef:1",
+      "OriginalChargeId": null,
+      "PostedUtc": "2026-11-25T14:32:49.3370885+00:00"
+    },
+    {
+      "EntryId": "b3bef881-0667-4fc6-82fc-a0a55c13ca56",
+      "UserId": "f361cb83-56d9-4309-8576-963a0c1d9287",
+      "Amount": -10,
+      "Kind": "Charge",
+      "EffectKey": "charge:32c24510-1006-4548-906f-df5a77253fef:2",
+      "OriginalChargeId": null,
+      "PostedUtc": "2026-11-25T14:33:00.4119565+00:00"
+    },
+    {
+      "EntryId": "1b595bff-1220-428e-b131-b1d2e6d791e5",
+      "UserId": "f361cb83-56d9-4309-8576-963a0c1d9287",
+      "Amount": -99,
+      "Kind": "Charge",
+      "EffectKey": "charge:3473f528-0ff1-4dc8-b185-5fe07cfca77e:1",
+      "OriginalChargeId": null,
+      "PostedUtc": "2026-11-25T14:37:57.4043657+00:00"
+    },
+    {
+      "EntryId": "f089dea4-6454-41ce-bef6-f6a08d8dfcf8",
+      "UserId": "f361cb83-56d9-4309-8576-963a0c1d9287",
+      "Amount": -99,
+      "Kind": "Charge",
+      "EffectKey": "charge:7103d54f-8513-4b3a-85f6-f24cf21da173:1",
+      "OriginalChargeId": null,
+      "PostedUtc": "2026-11-25T14:38:43.5831647+00:00"
+    },
+    {
+      "EntryId": "f3f8e9db-6065-49c6-b6d0-16c44f76f912",
+      "UserId": "f361cb83-56d9-4309-8576-963a0c1d9287",
+      "Amount": 17,
+      "Kind": "Adjustment",
+      "EffectKey": "adjust:14fac5bc-b4b4-47f4-a94d-69b891b6b9c6",
+      "OriginalChargeId": null,
+      "PostedUtc": "2026-11-25T14:54:11.6793948+00:00"
+    },
+    {
+      "EntryId": "ae6ff4ec-32a3-49b3-8de8-18c21cb899ef",
+      "UserId": "f361cb83-56d9-4309-8576-963a0c1d9287",
+      "Amount": 17,
+      "Kind": "Adjustment",
+      "EffectKey": "adjust:d7a16b32-faa3-4126-91c9-a49f35cd0988",
+      "OriginalChargeId": null,
+      "PostedUtc": "2026-11-25T14:56:11.4508323+00:00"
+    }
+  ],
+  "SafeMessage": null
+}

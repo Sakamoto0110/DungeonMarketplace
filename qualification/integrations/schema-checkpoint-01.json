@@ -1,0 +1,57 @@
+{
+  "FrozenUtc": "2026-11-25T00:40:32.920618+00:00",
+  "Contract": "dmp-contracts/1.3.0",
+  "Stage": "DTO/DDL/explicit upgrade plan checkpoint before integration adapters/device I/O; upgrade execution not yet qualified",
+  "Files": [
+    {
+      "Path": "contracts/v1.3.0/delta.md",
+      "Bytes": 5479,
+      "Sha256": "5908211EB58DEBD58AA5069517D8D73B1F5A46A58DC0CA285A4FBE64E8B17FF0"
+    },
+    {
+      "Path": "src/DungeonMarketplace.Core/CatalogContracts.cs",
+      "Bytes": 2124,
+      "Sha256": "197D98BB2ECD5BEDDC52120D20003473308A86953C911835BDBB7DA84CE6E559"
+    },
+    {
+      "Path": "src/DungeonMarketplace.Core/Contracts.cs",
+      "Bytes": 10452,
+      "Sha256": "4D7B2D68E1C9E6CF5CEEB726D35A23E006F96D5748A58D162945CBCED5EF52A3"
+    },
+    {
+      "Path": "src/DungeonMarketplace.Persistence/Schema/CatalogSchemaRows.cs",
+      "Bytes": 1213,
+      "Sha256": "8FF2DA681AAA98011CEEAB9C6ABBD5BF636ABE7B552854C70094451DFB350C8F"
+    },
+    {
+      "Path": "src/DungeonMarketplace.Persistence/Schema/AccessV1.sql",
+      "Bytes": 8455,
+      "Sha256": "A04FF049D8899074F019617E251C2AAA7836A616F66262B676F9535F6B87BC5F"
+    },
+    {
+      "Path": "src/DungeonMarketplace.Persistence/Schema/SqlV1.sql",
+      "Bytes": 8017,
+      "Sha256": "BC9F8A6D03F920F282BB7CA625A124F429BD54E695DF444260B1D924C6810100"
+    },
+    {
+      "Path": "src/DungeonMarketplace.Persistence/Schema/AccessV2.sql",
+      "Bytes": 9691,
+      "Sha256": "ACF8B4F7A36A62E26CB39B4520B13EFFDC2CC87C81EC240740B263E0FB86408C"
+    },
+    {
+      "Path": "src/DungeonMarketplace.Persistence/Schema/SqlV2.sql",
+      "Bytes": 9339,
+      "Sha256": "03DD8A702A9C564C2A6684A9A0FC2598377C86611755F0B46F7C7B3738554DB8"
+    },
+    {
+      "Path": "src/DungeonMarketplace.Persistence/Schema/AccessUpgradeV2.sql",
+      "Bytes": 1236,
+      "Sha256": "D879B6131198F1C0B32E3B6A7A9EFBCB2963F1C93B6264320D42D1005699EEF8"
+    },
+    {
+      "Path": "src/DungeonMarketplace.Persistence/Schema/SqlUpgradeV2.sql",
+      "Bytes": 1322,
+      "Sha256": "DE41380002AEB4F91D449F8BB2DAB3EC8E367951F68C3CDB23C1242FBF074D5A"
+    }
+  ]
+}

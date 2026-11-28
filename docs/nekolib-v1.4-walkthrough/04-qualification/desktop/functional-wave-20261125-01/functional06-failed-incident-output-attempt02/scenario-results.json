@@ -1,0 +1,43 @@
+{
+  "Passed": true,
+  "Scenario": "functional-report-failure",
+  "Pid": 21152,
+  "ElapsedMs": 234,
+  "Steps": [
+    {
+      "Id": "login-neko-su-0",
+      "Passed": true,
+      "Utc": "2026-11-25T14:50:25.6393808+00:00",
+      "Evidence": {
+        "LastAuthenticationResult": 0,
+        "User": {
+          "UserId": "08534f75-1d37-417b-a446-2b1cf52eceed",
+          "Username": "neko-su",
+          "Role": 3
+        }
+      }
+    },
+    {
+      "Id": "failed-incident-output-observed-safely",
+      "Passed": true,
+      "Utc": "2026-11-25T14:50:25.7379268+00:00",
+      "Evidence": {
+        "Pid": 21152,
+        "OperationId": "bf14ff33-a06d-4b91-85a9-57a0557aefbf",
+        "ElapsedMs": 53,
+        "BundlesFailed": 1,
+        "BundlesWritten": 0,
+        "Events": [
+          {
+            "Kind": "Failed",
+            "Utc": "2026-11-25T14:50:25.737527+00:00",
+            "Pid": 21152,
+            "SafeReason": "IOException: Cannot create \u0027C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\qualification\\desktop\\functional-wave-20261125-01\\functional06-failed-incident-output-attempt02\\blocked-incident-output\u0027 because a file or directory with the same name already exists."
+          }
+        ],
+        "Scope": "Existing single configured CrashHandler; explicit nonterminating HandleCrash report with root occupied by a file. Actual fatal-worker incident is separately qualified."
+      }
+    }
+  ],
+  "Mode": "In-process normal WPF actions with explicit synthetic confirmation; not native UI input"
+}

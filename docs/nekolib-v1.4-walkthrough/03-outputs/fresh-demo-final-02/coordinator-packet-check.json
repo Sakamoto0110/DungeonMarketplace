@@ -1,0 +1,15 @@
+{
+  "utc": "2026-11-25T16:40:32.061245+00:00",
+  "evidenceFiles": 1731,
+  "evidenceMismatches": [],
+  "dispositionRows": 49,
+  "uniqueDispositionRows": 49,
+  "missing": [],
+  "unexpected": [],
+  "packetIdentityMatches": {
+    "evidenceManifest": true,
+    "deliveryReport": true,
+    "disposition": true
+  },
+  "passed": true
+}

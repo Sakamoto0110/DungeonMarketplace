@@ -1,0 +1,138 @@
+[
+  {
+    "Publication": "fresh-demo-functional-candidate-05",
+    "ConfigurationMethod": [
+      {
+        "Type": "DungeonMarketplace.Desktop.App+<>c",
+        "Method": "<OnStartup>b__33_0",
+        "BodySha256": "C760DB190FE4E6EDF241BB24583A2C1560AF006C1242DF319BB794FAB12B2A58",
+        "ConfigurationInstructions": [
+          "0:ldarg.1:",
+          "1:ldc.i4:10000",
+          "6:callvirt:NekoLib.Watchdog.WatchdogAutoBootstrapOptions::set_HandshakeTimeoutMs:32:g0:Void(Int32):required=1",
+          "11:ldarg.1:",
+          "12:callvirt:NekoLib.Watchdog.WatchdogAutoBootstrapOptions::get_RuntimeOptions:32:g0:NekoLib.Watchdog.WatchdogOptions():required=0",
+          "17:ldc.i4.0:",
+          "18:callvirt:NekoLib.Watchdog.WatchdogOptions::set_EnableHotkeys:32:g0:Void(Boolean):required=1",
+          "23:ldarg.1:",
+          "24:callvirt:NekoLib.Watchdog.WatchdogAutoBootstrapOptions::get_RuntimeOptions:32:g0:NekoLib.Watchdog.WatchdogOptions():required=0",
+          "29:ldc.i4.1:",
+          "30:callvirt:NekoLib.Watchdog.WatchdogOptions::set_EnableUiHangDetection:32:g0:Void(Boolean):required=1",
+          "35:ldarg.1:",
+          "36:callvirt:NekoLib.Watchdog.WatchdogAutoBootstrapOptions::get_RuntimeOptions:32:g0:NekoLib.Watchdog.WatchdogOptions():required=0",
+          "41:ldc.i4:15000",
+          "46:callvirt:NekoLib.Watchdog.WatchdogOptions::set_UiHangTimeoutMs:32:g0:Void(Int32):required=1",
+          "51:ldarg.1:",
+          "52:callvirt:NekoLib.Watchdog.WatchdogAutoBootstrapOptions::get_RuntimeOptions:32:g0:NekoLib.Watchdog.WatchdogOptions():required=0",
+          "57:ldc.i4:30000",
+          "62:callvirt:NekoLib.Watchdog.WatchdogOptions::set_UiHangStartupGraceMs:32:g0:Void(Int32):required=1",
+          "67:ret:"
+        ]
+      }
+    ],
+    "MatchesFinalAny": true,
+    "DevelopmentFaultsAllMethodsMatch": true
+  },
+  {
+    "Publication": "fresh-demo-functional-candidate-06",
+    "ConfigurationMethod": [
+      {
+        "Type": "DungeonMarketplace.Desktop.App+<>c",
+        "Method": "<OnStartup>b__33_0",
+        "BodySha256": "C760DB190FE4E6EDF241BB24583A2C1560AF006C1242DF319BB794FAB12B2A58",
+        "ConfigurationInstructions": [
+          "0:ldarg.1:",
+          "1:ldc.i4:10000",
+          "6:callvirt:NekoLib.Watchdog.WatchdogAutoBootstrapOptions::set_HandshakeTimeoutMs:32:g0:Void(Int32):required=1",
+          "11:ldarg.1:",
+          "12:callvirt:NekoLib.Watchdog.WatchdogAutoBootstrapOptions::get_RuntimeOptions:32:g0:NekoLib.Watchdog.WatchdogOptions():required=0",
+          "17:ldc.i4.0:",
+          "18:callvirt:NekoLib.Watchdog.WatchdogOptions::set_EnableHotkeys:32:g0:Void(Boolean):required=1",
+          "23:ldarg.1:",
+          "24:callvirt:NekoLib.Watchdog.WatchdogAutoBootstrapOptions::get_RuntimeOptions:32:g0:NekoLib.Watchdog.WatchdogOptions():required=0",
+          "29:ldc.i4.1:",
+          "30:callvirt:NekoLib.Watchdog.WatchdogOptions::set_EnableUiHangDetection:32:g0:Void(Boolean):required=1",
+          "35:ldarg.1:",
+          "36:callvirt:NekoLib.Watchdog.WatchdogAutoBootstrapOptions::get_RuntimeOptions:32:g0:NekoLib.Watchdog.WatchdogOptions():required=0",
+          "41:ldc.i4:15000",
+          "46:callvirt:NekoLib.Watchdog.WatchdogOptions::set_UiHangTimeoutMs:32:g0:Void(Int32):required=1",
+          "51:ldarg.1:",
+          "52:callvirt:NekoLib.Watchdog.WatchdogAutoBootstrapOptions::get_RuntimeOptions:32:g0:NekoLib.Watchdog.WatchdogOptions():required=0",
+          "57:ldc.i4:30000",
+          "62:callvirt:NekoLib.Watchdog.WatchdogOptions::set_UiHangStartupGraceMs:32:g0:Void(Int32):required=1",
+          "67:ret:"
+        ]
+      }
+    ],
+    "MatchesFinalAny": true,
+    "DevelopmentFaultsAllMethodsMatch": true
+  },
+  {
+    "Publication": "fresh-demo-functional-candidate-08",
+    "ConfigurationMethod": [
+      {
+        "Type": "DungeonMarketplace.Desktop.App+<>c",
+        "Method": "<OnStartup>b__33_0",
+        "BodySha256": "C760DB190FE4E6EDF241BB24583A2C1560AF006C1242DF319BB794FAB12B2A58",
+        "ConfigurationInstructions": [
+          "0:ldarg.1:",
+          "1:ldc.i4:10000",
+          "6:callvirt:NekoLib.Watchdog.WatchdogAutoBootstrapOptions::set_HandshakeTimeoutMs:32:g0:Void(Int32):required=1",
+          "11:ldarg.1:",
+          "12:callvirt:NekoLib.Watchdog.WatchdogAutoBootstrapOptions::get_RuntimeOptions:32:g0:NekoLib.Watchdog.WatchdogOptions():required=0",
+          "17:ldc.i4.0:",
+          "18:callvirt:NekoLib.Watchdog.WatchdogOptions::set_EnableHotkeys:32:g0:Void(Boolean):required=1",
+          "23:ldarg.1:",
+          "24:callvirt:NekoLib.Watchdog.WatchdogAutoBootstrapOptions::get_RuntimeOptions:32:g0:NekoLib.Watchdog.WatchdogOptions():required=0",
+          "29:ldc.i4.1:",
+          "30:callvirt:NekoLib.Watchdog.WatchdogOptions::set_EnableUiHangDetection:32:g0:Void(Boolean):required=1",
+          "35:ldarg.1:",
+          "36:callvirt:NekoLib.Watchdog.WatchdogAutoBootstrapOptions::get_RuntimeOptions:32:g0:NekoLib.Watchdog.WatchdogOptions():required=0",
+          "41:ldc.i4:15000",
+          "46:callvirt:NekoLib.Watchdog.WatchdogOptions::set_UiHangTimeoutMs:32:g0:Void(Int32):required=1",
+          "51:ldarg.1:",
+          "52:callvirt:NekoLib.Watchdog.WatchdogAutoBootstrapOptions::get_RuntimeOptions:32:g0:NekoLib.Watchdog.WatchdogOptions():required=0",
+          "57:ldc.i4:30000",
+          "62:callvirt:NekoLib.Watchdog.WatchdogOptions::set_UiHangStartupGraceMs:32:g0:Void(Int32):required=1",
+          "67:ret:"
+        ]
+      }
+    ],
+    "MatchesFinalAny": true,
+    "DevelopmentFaultsAllMethodsMatch": true
+  },
+  {
+    "Publication": "fresh-demo-functional-candidate-09",
+    "ConfigurationMethod": [
+      {
+        "Type": "DungeonMarketplace.Desktop.App+<>c",
+        "Method": "<OnStartup>b__37_0",
+        "BodySha256": "C760DB190FE4E6EDF241BB24583A2C1560AF006C1242DF319BB794FAB12B2A58",
+        "ConfigurationInstructions": [
+          "0:ldarg.1:",
+          "1:ldc.i4:10000",
+          "6:callvirt:NekoLib.Watchdog.WatchdogAutoBootstrapOptions::set_HandshakeTimeoutMs:32:g0:Void(Int32):required=1",
+          "11:ldarg.1:",
+          "12:callvirt:NekoLib.Watchdog.WatchdogAutoBootstrapOptions::get_RuntimeOptions:32:g0:NekoLib.Watchdog.WatchdogOptions():required=0",
+          "17:ldc.i4.0:",
+          "18:callvirt:NekoLib.Watchdog.WatchdogOptions::set_EnableHotkeys:32:g0:Void(Boolean):required=1",
+          "23:ldarg.1:",
+          "24:callvirt:NekoLib.Watchdog.WatchdogAutoBootstrapOptions::get_RuntimeOptions:32:g0:NekoLib.Watchdog.WatchdogOptions():required=0",
+          "29:ldc.i4.1:",
+          "30:callvirt:NekoLib.Watchdog.WatchdogOptions::set_EnableUiHangDetection:32:g0:Void(Boolean):required=1",
+          "35:ldarg.1:",
+          "36:callvirt:NekoLib.Watchdog.WatchdogAutoBootstrapOptions::get_RuntimeOptions:32:g0:NekoLib.Watchdog.WatchdogOptions():required=0",
+          "41:ldc.i4:15000",
+          "46:callvirt:NekoLib.Watchdog.WatchdogOptions::set_UiHangTimeoutMs:32:g0:Void(Int32):required=1",
+          "51:ldarg.1:",
+          "52:callvirt:NekoLib.Watchdog.WatchdogAutoBootstrapOptions::get_RuntimeOptions:32:g0:NekoLib.Watchdog.WatchdogOptions():required=0",
+          "57:ldc.i4:30000",
+          "62:callvirt:NekoLib.Watchdog.WatchdogOptions::set_UiHangStartupGraceMs:32:g0:Void(Int32):required=1",
+          "67:ret:"
+        ]
+      }
+    ],
+    "MatchesFinalAny": true,
+    "DevelopmentFaultsAllMethodsMatch": true
+  }
+]

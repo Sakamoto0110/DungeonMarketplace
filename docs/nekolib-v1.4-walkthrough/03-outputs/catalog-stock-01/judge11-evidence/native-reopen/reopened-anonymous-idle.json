@@ -1,0 +1,12 @@
+{
+  "Utc": "2026-11-25T22:17:21.948Z",
+  "Window": {
+    "app": "process:C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\work\\desktop-publish\\fresh-demo-delivery-20261125-11\\DungeonMarketplace.Desktop.exe",
+    "id": 40506992,
+    "title": "NEKO MARKETPLACE — Demonstração"
+  },
+  "Width": 1080,
+  "Height": 1872,
+  "Sha256": "EE8E745E68787E576BEA83C1C9282B471A73A44A43018BF8F1ADD16472E860F5",
+  "Tree": "Window: \"NEKO MARKETPLACE — Demonstração\", App: DungeonMarketplace.Desktop.exe.\n\t0 window NEKO MARKETPLACE — Demonstração Secondary Actions: Raise\n\t\t1 title bar (settable, string) Value: NEKO MARKETPLACE — Demonstração\n\t\t\t2 menu bar System ID: MenuBar\n\t\t\t\t3 menu item System\n\t\t\t4 button Minimize\n\t\t\t5 button Restore\n\t\t\t6 button Close\n\t\t7 text N\n\t\t8 text NEKO\n\t\t9 text MARKETPLACE\n\t\t10 button ♙ Entrar ID: AccountButton\n\t\t\t11 text ♙ Entrar\n\t\t12 text POSTO DA GUILDA · TERMINAL 01\n\t\t13 text DEMONSTRAÇÃO\n\t\t14 custom ID: IdlePage\n\t\t\t15 custom\n\t\t\t16 button Começar • abrir o Marketplace Description: Toque no vídeo ou pressione Enter para abrir o Marketplace.\n\t\t17 button ⌂ Início\n\t\t\t18 text ⌂ Início\n\t\t19 button ♙ Minha conta\n\t\t\t20 text ♙ Minha conta\n\t\t21 text AMBIENTE DE DEMONSTRAÇÃO\n\t\t22 button ↓\n\t\t\t23 text ↓\n\t\t24 button (disabled) ⌁ Sistema ID: StaffButton\n\t\t\t25 text (disabled) ⌁ Sistema\n\nDocument text: ```\nSua próxima aventura espera por você\nPoções, equipamentos e companheiros para o seu próximo capítulo.\nToque para explorar o Marketplace.\nToque para começar\n```"
+}

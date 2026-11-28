@@ -1,0 +1,32 @@
+{
+  "Utc": "2026-11-26T06:46:44.9804008+00:00",
+  "InitialPid": 32952,
+  "InitialExitCode": 0,
+  "ObservedTargetPids": [
+    32952
+  ],
+  "ObservedHostPids": [
+    11388
+  ],
+  "EmulatorPid": null,
+  "FamilyClosed": true,
+  "EmulatorStoppedAfterFamilyClosed": false,
+  "RemainingExactFamily": [],
+  "RawClrStreamsPersisted": false,
+  "SafeStreams": [
+    {
+      "Pid": 32952,
+      "Stream": "stdout",
+      "Complete": true,
+      "RawContentSuppressed": true,
+      "CharacterCount": 0
+    },
+    {
+      "Pid": 32952,
+      "Stream": "stderr",
+      "Complete": true,
+      "RawContentSuppressed": true,
+      "CharacterCount": 0
+    }
+  ]
+}

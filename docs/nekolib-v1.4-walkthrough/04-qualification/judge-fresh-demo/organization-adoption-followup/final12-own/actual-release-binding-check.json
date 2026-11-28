@@ -1,0 +1,82 @@
+[
+  {
+    "Mode": "regressions",
+    "Assembly": "DungeonMarketplace.Core, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null",
+    "Match": true
+  },
+  {
+    "Mode": "regressions",
+    "Assembly": "DungeonMarketplace.Persistence, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null",
+    "Match": true
+  },
+  {
+    "Mode": "regressions",
+    "Assembly": "DungeonMarketplace.Integrations, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null",
+    "Match": true
+  },
+  {
+    "Mode": "regressions",
+    "Assembly": "DungeonMarketplace.Desktop, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null",
+    "Match": true
+  },
+  {
+    "Mode": "query",
+    "Assembly": "DungeonMarketplace.Core, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null",
+    "Match": true
+  },
+  {
+    "Mode": "query",
+    "Assembly": "DungeonMarketplace.Persistence, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null",
+    "Match": true
+  },
+  {
+    "Mode": "query",
+    "Assembly": "DungeonMarketplace.Integrations, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null",
+    "Match": true
+  },
+  {
+    "Mode": "query",
+    "Assembly": "DungeonMarketplace.Desktop, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null",
+    "Match": true
+  },
+  {
+    "Mode": "identity",
+    "Assembly": "DungeonMarketplace.Core, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null",
+    "Match": true
+  },
+  {
+    "Mode": "identity",
+    "Assembly": "DungeonMarketplace.Persistence, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null",
+    "Match": true
+  },
+  {
+    "Mode": "identity",
+    "Assembly": "DungeonMarketplace.Integrations, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null",
+    "Match": true
+  },
+  {
+    "Mode": "identity",
+    "Assembly": "DungeonMarketplace.Desktop, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null",
+    "Match": true
+  },
+  {
+    "Mode": "resources",
+    "Assembly": "DungeonMarketplace.Core, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null",
+    "Match": true
+  },
+  {
+    "Mode": "resources",
+    "Assembly": "DungeonMarketplace.Persistence, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null",
+    "Match": true
+  },
+  {
+    "Mode": "resources",
+    "Assembly": "DungeonMarketplace.Integrations, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null",
+    "Match": true
+  },
+  {
+    "Mode": "resources",
+    "Assembly": "DungeonMarketplace.Desktop, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null",
+    "Match": true
+  }
+]

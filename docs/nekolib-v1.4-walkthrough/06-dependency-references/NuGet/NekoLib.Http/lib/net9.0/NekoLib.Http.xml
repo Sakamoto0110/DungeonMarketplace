@@ -1,0 +1,437 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>NekoLib.Http</name>
+    </assembly>
+    <members>
+        <member name="T:NekoLib.Http.HttpApiCatalog">
+            <summary>
+            Immutable, instance-scoped collection of endpoints available to one API
+            client. It stores metadata only and owns no transport or credentials.
+            </summary>
+        </member>
+        <member name="P:NekoLib.Http.HttpApiCatalog.Endpoints">
+            <summary>
+            Gets the immutable endpoint metadata collection in registration order.
+            The non-generic elements are for introspection and cannot be sent directly.
+            </summary>
+        </member>
+        <member name="M:NekoLib.Http.HttpApiCatalog.Create(System.Action{NekoLib.Http.HttpApiCatalogBuilder})">
+            <summary>Builds an immutable catalog through a single-use registration callback.</summary>
+            <param name="configure">Callback that registers all endpoint instances.</param>
+            <returns>An immutable, instance-scoped catalog.</returns>
+            <exception cref="T:System.ArgumentNullException"><paramref name="configure"/> is <c>null</c>.</exception>
+        </member>
+        <member name="M:NekoLib.Http.HttpApiCatalog.Get(System.String)">
+            <summary>Looks up endpoint metadata by its case-insensitive registered name.</summary>
+            <param name="name">Non-blank endpoint name.</param>
+            <returns>The exact endpoint instance registered under <paramref name="name"/>.</returns>
+            <exception cref="T:System.ArgumentException"><paramref name="name"/> is blank.</exception>
+            <exception cref="T:System.Collections.Generic.KeyNotFoundException">No endpoint is registered under that name.</exception>
+        </member>
+        <member name="T:NekoLib.Http.HttpApiCatalogBuilder">
+            <summary>
+            Single-use endpoint registrar supplied by <see cref="M:NekoLib.Http.HttpApiCatalog.Create(System.Action{NekoLib.Http.HttpApiCatalogBuilder})"/>.
+            Names are unique under ordinal case-insensitive comparison.
+            </summary>
+        </member>
+        <member name="M:NekoLib.Http.HttpApiCatalogBuilder.Register(NekoLib.Http.HttpEndpoint)">
+            <summary>Registers one endpoint instance and returns this builder for chaining.</summary>
+            <param name="endpoint">Immutable endpoint metadata to register.</param>
+            <returns>This builder.</returns>
+            <exception cref="T:System.ArgumentNullException"><paramref name="endpoint"/> is <c>null</c>.</exception>
+            <exception cref="T:System.InvalidOperationException">The builder was already built or the endpoint name is already registered.</exception>
+        </member>
+        <member name="T:NekoLib.Http.HttpApiClient">
+            <summary>
+            Sends registered typed endpoints through a consumer-owned
+            <see cref="T:System.Net.Http.HttpClient"/>. This type does not dispose the
+            client and does not add authentication, retries, logging or global state.
+            </summary>
+        </member>
+        <member name="M:NekoLib.Http.HttpApiClient.#ctor(System.Net.Http.HttpClient,NekoLib.Http.HttpApiCatalog,NekoLib.Http.HttpApiClientOptions)">
+            <summary>
+            Creates a typed client over a caller-owned <see cref="T:System.Net.Http.HttpClient"/>,
+            immutable catalog, and captured option values. The supplied HTTP client
+            and serializer remain caller-owned and are never disposed here.
+            </summary>
+            <param name="httpClient">Client with an absolute base address ending in <c>/</c>.</param>
+            <param name="catalog">Immutable endpoint catalog.</param>
+            <param name="options">Options to capture, or <c>null</c> for defaults.</param>
+            <exception cref="T:System.ArgumentNullException"><paramref name="httpClient"/> or <paramref name="catalog"/> is <c>null</c>.</exception>
+            <exception cref="T:System.ArgumentException">The base address or options are invalid.</exception>
+        </member>
+        <member name="M:NekoLib.Http.HttpApiClient.SendAsync``1(NekoLib.Http.HttpEndpoint{``0},System.Threading.CancellationToken)">
+            <summary>Sends a registered fixed endpoint and materializes its bounded response.</summary>
+            <typeparam name="TResponse">Successful response type declared by the endpoint.</typeparam>
+            <param name="endpoint">The exact endpoint instance registered in this client's catalog.</param>
+            <param name="cancellationToken">Token governing request construction checks, transport, and response reading.</param>
+            <returns>The asynchronous materialized HTTP outcome.</returns>
+            <exception cref="T:System.ArgumentNullException"><paramref name="endpoint"/> is <c>null</c>.</exception>
+            <exception cref="T:System.InvalidOperationException">The supplied endpoint instance is not registered in this catalog.</exception>
+            <exception cref="T:NekoLib.Http.HttpResponseContentTooLargeException">The response body exceeds the configured byte bound.</exception>
+            <exception cref="T:NekoLib.Http.HttpResponseDeserializationException">A successful body cannot be converted to <typeparamref name="TResponse"/>.</exception>
+            <exception cref="T:System.OperationCanceledException">The caller or consumer-owned HTTP client cancels the operation.</exception>
+        </member>
+        <member name="M:NekoLib.Http.HttpApiClient.SendAsync``2(NekoLib.Http.HttpEndpoint{``0,``1},``0,System.Threading.CancellationToken)">
+            <summary>
+            Sends a registered typed endpoint, deriving its URI, optional body,
+            and request customization from <paramref name="request"/>.
+            </summary>
+            <typeparam name="TRequest">Endpoint request type.</typeparam>
+            <typeparam name="TResponse">Successful response type.</typeparam>
+            <param name="endpoint">The exact endpoint instance registered in this client's catalog.</param>
+            <param name="request">Non-null caller-owned request value.</param>
+            <param name="cancellationToken">Token governing request construction checks, transport, and response reading.</param>
+            <returns>The asynchronous materialized HTTP outcome.</returns>
+            <exception cref="T:System.ArgumentNullException"><paramref name="endpoint"/> or <paramref name="request"/> is <c>null</c>.</exception>
+            <exception cref="T:System.InvalidOperationException">The endpoint is unregistered or an endpoint callback produces no required URI or body.</exception>
+            <exception cref="T:NekoLib.Http.HttpResponseContentTooLargeException">The response body exceeds the configured byte bound.</exception>
+            <exception cref="T:NekoLib.Http.HttpResponseDeserializationException">A successful body cannot be converted to <typeparamref name="TResponse"/>.</exception>
+            <exception cref="T:System.OperationCanceledException">The caller or consumer-owned HTTP client cancels the operation.</exception>
+        </member>
+        <member name="T:NekoLib.Http.HttpApiClientOptions">
+            <summary>
+            Configures body serialization and the inclusive response-content byte
+            bound for an <see cref="T:NekoLib.Http.HttpApiClient"/>. Values are captured at construction.
+            </summary>
+        </member>
+        <member name="F:NekoLib.Http.HttpApiClientOptions.DefaultMaxResponseContentBytes">
+            <summary>Default maximum buffered response body size: 1 MiB.</summary>
+        </member>
+        <member name="P:NekoLib.Http.HttpApiClientOptions.BodySerializer">
+            <summary>Gets or sets the non-null body codec. The default is <see cref="T:NekoLib.Http.Serialization.JsonHttpBodySerializer"/>.</summary>
+        </member>
+        <member name="P:NekoLib.Http.HttpApiClientOptions.MaxResponseContentBytes">
+            <summary>Gets or sets the positive maximum buffered response body size in bytes.</summary>
+        </member>
+        <member name="T:NekoLib.Http.HttpResponseContentTooLargeException">
+            <summary>
+            Reports that a response body exceeded the configured byte bound while
+            preserving status and headers captured before body disposal.
+            </summary>
+        </member>
+        <member name="P:NekoLib.Http.HttpResponseContentTooLargeException.EndpointName">
+            <summary>Gets the registered endpoint name.</summary>
+        </member>
+        <member name="P:NekoLib.Http.HttpResponseContentTooLargeException.MaximumBytes">
+            <summary>Gets the inclusive configured response-body byte limit.</summary>
+        </member>
+        <member name="P:NekoLib.Http.HttpResponseContentTooLargeException.StatusCode">
+            <summary>Status of the response whose body exceeded the bound.</summary>
+        </member>
+        <member name="P:NekoLib.Http.HttpResponseContentTooLargeException.ReasonPhrase">
+            <summary>Reason phrase of that response, when the server supplied one.</summary>
+        </member>
+        <member name="P:NekoLib.Http.HttpResponseContentTooLargeException.Headers">
+            <summary>
+            Response and content headers captured before the body was read, so
+            protocol evidence such as <c>Retry-After</c> survives the failure.
+            </summary>
+        </member>
+        <member name="T:NekoLib.Http.HttpResponseDeserializationException">
+            <summary>
+            Wraps a non-cancellation failure while converting a successful bounded
+            response body to the endpoint response type. The raw body is deliberately
+            excluded from the exception message.
+            </summary>
+        </member>
+        <member name="P:NekoLib.Http.HttpResponseDeserializationException.EndpointName">
+            <summary>Gets the registered endpoint name.</summary>
+        </member>
+        <member name="P:NekoLib.Http.HttpResponseDeserializationException.StatusCode">
+            <summary>Gets the successful HTTP status whose body could not be converted.</summary>
+        </member>
+        <member name="P:NekoLib.Http.HttpResponseDeserializationException.ResponseType">
+            <summary>Gets the endpoint response type requested from the body serializer.</summary>
+        </member>
+        <member name="T:NekoLib.Http.HttpApiResponse`1">
+            <summary>
+            Materialized HTTP outcome. Non-success statuses are returned rather than
+            converted into exceptions so callers retain protocol evidence.
+            </summary>
+            <typeparam name="TResponse">Typed value produced only for successful responses.</typeparam>
+        </member>
+        <member name="P:NekoLib.Http.HttpApiResponse`1.StatusCode">
+            <summary>Gets the HTTP status code.</summary>
+        </member>
+        <member name="P:NekoLib.Http.HttpApiResponse`1.ReasonPhrase">
+            <summary>Gets the server-supplied reason phrase, when present.</summary>
+        </member>
+        <member name="P:NekoLib.Http.HttpApiResponse`1.HttpVersion">
+            <summary>Gets the response HTTP version.</summary>
+        </member>
+        <member name="P:NekoLib.Http.HttpApiResponse`1.Headers">
+            <summary>Gets merged response and content headers in a case-insensitive read-only dictionary.</summary>
+        </member>
+        <member name="P:NekoLib.Http.HttpApiResponse`1.Body">
+            <summary>Gets the bounded raw response body after charset decoding and optional BOM removal.</summary>
+        </member>
+        <member name="P:NekoLib.Http.HttpApiResponse`1.IsSuccessStatusCode">
+            <summary>Gets whether <see cref="P:NekoLib.Http.HttpApiResponse`1.StatusCode"/> is in the 2xx range.</summary>
+        </member>
+        <member name="P:NekoLib.Http.HttpApiResponse`1.HasValue">
+            <summary>Gets whether <see cref="P:NekoLib.Http.HttpApiResponse`1.Value"/> contains a typed success value.</summary>
+        </member>
+        <member name="P:NekoLib.Http.HttpApiResponse`1.Value">
+            <summary>Gets the typed success value when <see cref="P:NekoLib.Http.HttpApiResponse`1.HasValue"/> is true; otherwise the default value.</summary>
+        </member>
+        <member name="M:NekoLib.Http.HttpApiResponse`1.RequireValue">
+            <summary>Returns the typed success value after checking <see cref="P:NekoLib.Http.HttpApiResponse`1.HasValue"/>.</summary>
+            <returns>The materialized success value.</returns>
+            <exception cref="T:System.InvalidOperationException">The response has no typed success value.</exception>
+        </member>
+        <member name="T:NekoLib.Http.HttpEndpoint">
+            <summary>
+            Base metadata for an immutable typed HTTP endpoint. The hierarchy is
+            deliberately closed: request construction is an internal contract, so an
+            external assembly cannot supply a working endpoint type. Extend behaviour
+            through the endpoint factories, the body selector, the request
+            configuration callback, and <see cref="T:NekoLib.Http.Serialization.IHttpBodySerializer"/>.
+            </summary>
+        </member>
+        <member name="P:NekoLib.Http.HttpEndpoint.Name">
+            <summary>Gets the non-blank catalog identity, compared case-insensitively during registration.</summary>
+        </member>
+        <member name="P:NekoLib.Http.HttpEndpoint.Method">
+            <summary>Gets the HTTP method used to construct requests.</summary>
+        </member>
+        <member name="P:NekoLib.Http.HttpEndpoint.RequestType">
+            <summary>Gets the declared request type, or <see cref="T:NekoLib.Http.HttpNoRequest"/> for a fixed endpoint.</summary>
+        </member>
+        <member name="P:NekoLib.Http.HttpEndpoint.ResponseType">
+            <summary>Gets the declared typed-success response type.</summary>
+        </member>
+        <member name="M:NekoLib.Http.HttpEndpoint.Get``1(System.String,NekoLib.Http.RelativeUri,System.Action{System.Net.Http.HttpRequestMessage})">
+            <summary>Creates a fixed relative GET endpoint with no request value or body.</summary>
+            <typeparam name="TResponse">Successful response type.</typeparam>
+            <param name="name">Non-blank catalog identity.</param>
+            <param name="uri">Fixed relative URI.</param>
+            <param name="configureRequest">Optional callback invoked after message construction; it may override headers or the URI.</param>
+            <returns>An immutable endpoint instance that must be registered and sent by instance identity.</returns>
+            <exception cref="T:System.ArgumentException"><paramref name="name"/> is blank.</exception>
+            <exception cref="T:System.ArgumentNullException"><paramref name="uri"/> is <c>null</c>.</exception>
+        </member>
+        <member name="M:NekoLib.Http.HttpEndpoint.Get``2(System.String,System.Func{``0,NekoLib.Http.RelativeUri},System.Action{System.Net.Http.HttpRequestMessage,``0})">
+            <summary>Creates a typed GET endpoint whose relative URI is derived per request and which sends no body.</summary>
+            <typeparam name="TRequest">Request value type.</typeparam>
+            <typeparam name="TResponse">Successful response type.</typeparam>
+            <param name="name">Non-blank catalog identity.</param>
+            <param name="createUri">Required per-request relative URI factory.</param>
+            <param name="configureRequest">Optional callback invoked after message construction.</param>
+            <returns>An immutable typed endpoint.</returns>
+            <exception cref="T:System.ArgumentException"><paramref name="name"/> is blank.</exception>
+            <exception cref="T:System.ArgumentNullException"><paramref name="createUri"/> is <c>null</c>.</exception>
+        </member>
+        <member name="M:NekoLib.Http.HttpEndpoint.Post``2(System.String,System.Func{``0,NekoLib.Http.RelativeUri},System.Func{``0,System.Object},System.Action{System.Net.Http.HttpRequestMessage,``0})">
+            <summary>Creates a typed POST endpoint whose request, or selected projection, is serialized as the body.</summary>
+            <typeparam name="TRequest">Request value type.</typeparam>
+            <typeparam name="TResponse">Successful response type.</typeparam>
+            <param name="name">Non-blank catalog identity.</param>
+            <param name="createUri">Required per-request relative URI factory.</param>
+            <param name="selectBody">Optional body projection; when omitted, the request itself is serialized.</param>
+            <param name="configureRequest">Optional callback invoked after body assignment.</param>
+            <returns>An immutable typed endpoint.</returns>
+            <exception cref="T:System.ArgumentException"><paramref name="name"/> is blank.</exception>
+            <exception cref="T:System.ArgumentNullException"><paramref name="createUri"/> is <c>null</c>.</exception>
+        </member>
+        <member name="M:NekoLib.Http.HttpEndpoint.Put``2(System.String,System.Func{``0,NekoLib.Http.RelativeUri},System.Func{``0,System.Object},System.Action{System.Net.Http.HttpRequestMessage,``0})">
+            <summary>Creates a typed PUT endpoint whose request, or selected projection, is serialized as the body.</summary>
+            <typeparam name="TRequest">Request value type.</typeparam>
+            <typeparam name="TResponse">Successful response type.</typeparam>
+            <param name="name">Non-blank catalog identity.</param>
+            <param name="createUri">Required per-request relative URI factory.</param>
+            <param name="selectBody">Optional body projection; when omitted, the request itself is serialized.</param>
+            <param name="configureRequest">Optional callback invoked after body assignment.</param>
+            <returns>An immutable typed endpoint.</returns>
+            <exception cref="T:System.ArgumentException"><paramref name="name"/> is blank.</exception>
+            <exception cref="T:System.ArgumentNullException"><paramref name="createUri"/> is <c>null</c>.</exception>
+        </member>
+        <member name="M:NekoLib.Http.HttpEndpoint.Patch``2(System.String,System.Func{``0,NekoLib.Http.RelativeUri},System.Func{``0,System.Object},System.Action{System.Net.Http.HttpRequestMessage,``0})">
+            <summary>Creates a typed PATCH endpoint whose request, or selected projection, is serialized as the body.</summary>
+            <typeparam name="TRequest">Request value type.</typeparam>
+            <typeparam name="TResponse">Successful response type.</typeparam>
+            <param name="name">Non-blank catalog identity.</param>
+            <param name="createUri">Required per-request relative URI factory.</param>
+            <param name="selectBody">Optional body projection; when omitted, the request itself is serialized.</param>
+            <param name="configureRequest">Optional callback invoked after body assignment.</param>
+            <returns>An immutable typed endpoint.</returns>
+            <exception cref="T:System.ArgumentException"><paramref name="name"/> is blank.</exception>
+            <exception cref="T:System.ArgumentNullException"><paramref name="createUri"/> is <c>null</c>.</exception>
+        </member>
+        <member name="M:NekoLib.Http.HttpEndpoint.Delete``2(System.String,System.Func{``0,NekoLib.Http.RelativeUri},System.Action{System.Net.Http.HttpRequestMessage,``0})">
+            <summary>Creates a typed DELETE endpoint with a typed success response and no request body.</summary>
+            <typeparam name="TRequest">Request value type.</typeparam>
+            <typeparam name="TResponse">Successful response type.</typeparam>
+            <param name="name">Non-blank catalog identity.</param>
+            <param name="createUri">Required per-request relative URI factory.</param>
+            <param name="configureRequest">Optional callback invoked after message construction.</param>
+            <returns>An immutable typed endpoint.</returns>
+            <exception cref="T:System.ArgumentException"><paramref name="name"/> is blank.</exception>
+            <exception cref="T:System.ArgumentNullException"><paramref name="createUri"/> is <c>null</c>.</exception>
+        </member>
+        <member name="M:NekoLib.Http.HttpEndpoint.Delete``1(System.String,System.Func{``0,NekoLib.Http.RelativeUri},System.Action{System.Net.Http.HttpRequestMessage,``0})">
+            <summary>Creates a typed DELETE endpoint whose success value is <see cref="P:NekoLib.Http.HttpNoContent.Value"/>.</summary>
+            <typeparam name="TRequest">Request value type.</typeparam>
+            <param name="name">Non-blank catalog identity.</param>
+            <param name="createUri">Required per-request relative URI factory.</param>
+            <param name="configureRequest">Optional callback invoked after message construction.</param>
+            <returns>An immutable endpoint with <see cref="T:NekoLib.Http.HttpNoContent"/> as its response type.</returns>
+            <exception cref="T:System.ArgumentException"><paramref name="name"/> is blank.</exception>
+            <exception cref="T:System.ArgumentNullException"><paramref name="createUri"/> is <c>null</c>.</exception>
+        </member>
+        <member name="M:NekoLib.Http.HttpEndpoint.Create``2(System.String,System.Net.Http.HttpMethod,System.Func{``0,NekoLib.Http.RelativeUri},System.Func{``0,System.Object},System.Action{System.Net.Http.HttpRequestMessage,``0})">
+            <summary>
+            Creates a typed endpoint for an explicit method and optional body
+            projection. Unlike the dedicated body factories, a null
+            <paramref name="selectBody"/> sends no body.
+            </summary>
+            <typeparam name="TRequest">Request value type.</typeparam>
+            <typeparam name="TResponse">Successful response type.</typeparam>
+            <param name="name">Non-blank catalog identity.</param>
+            <param name="method">HTTP method.</param>
+            <param name="createUri">Required per-request relative URI factory.</param>
+            <param name="selectBody">Optional body projection; null means no body.</param>
+            <param name="configureRequest">Optional callback invoked after any body assignment.</param>
+            <returns>An immutable typed endpoint.</returns>
+            <exception cref="T:System.ArgumentException"><paramref name="name"/> is blank.</exception>
+            <exception cref="T:System.ArgumentNullException"><paramref name="method"/> or <paramref name="createUri"/> is <c>null</c>.</exception>
+        </member>
+        <member name="T:NekoLib.Http.HttpEndpoint`1">
+            <summary>An endpoint with a fixed relative URI and no request value.</summary>
+            <typeparam name="TResponse">Successful response type.</typeparam>
+        </member>
+        <member name="T:NekoLib.Http.HttpEndpoint`2">
+            <summary>An endpoint whose URI and optional body are derived from a typed request.</summary>
+            <typeparam name="TRequest">Request value type.</typeparam>
+            <typeparam name="TResponse">Successful response type.</typeparam>
+        </member>
+        <member name="T:NekoLib.Http.HttpNoRequest">
+            <summary>Marker used by fixed endpoints that accept no request value.</summary>
+        </member>
+        <member name="T:NekoLib.Http.HttpNoContent">
+            <summary>Typed success value for endpoints whose response has no content.</summary>
+        </member>
+        <member name="P:NekoLib.Http.HttpNoContent.Value">
+            <summary>Gets the shared typed marker returned for every successful no-content endpoint.</summary>
+        </member>
+        <member name="T:NekoLib.Http.RelativeUri">
+            <summary>
+            A relative URI that cannot replace the scheme or authority configured on
+            the consumer-owned <see cref="T:System.Net.Http.HttpClient"/>.
+            </summary>
+        </member>
+        <member name="P:NekoLib.Http.RelativeUri.Value">
+            <summary>Gets the escaped relative URI text; an empty value targets the client base address.</summary>
+        </member>
+        <member name="M:NekoLib.Http.RelativeUri.FromPathSegments(System.String[])">
+            <summary>Creates a relative URI from independently escaped path segments.</summary>
+            <param name="pathSegments">Ordered path segments; an empty array creates an empty relative URI.</param>
+            <returns>An immutable relative URI.</returns>
+            <exception cref="T:System.ArgumentNullException"><paramref name="pathSegments"/> is <c>null</c>.</exception>
+            <exception cref="T:System.ArgumentException">A segment is blank.</exception>
+        </member>
+        <member name="M:NekoLib.Http.RelativeUri.ToString">
+            <summary>Returns <see cref="P:NekoLib.Http.RelativeUri.Value"/>.</summary>
+            <returns>The escaped relative URI text.</returns>
+        </member>
+        <member name="T:NekoLib.Http.RelativeUriBuilder">
+            <summary>
+            Builds relative request URIs by escaping each path segment and query value.
+            Static route and parameter names still belong to the endpoint declaration.
+            </summary>
+        </member>
+        <member name="M:NekoLib.Http.RelativeUriBuilder.Create(System.String[])">
+            <summary>Creates a builder and appends each supplied path segment in order.</summary>
+            <param name="pathSegments">Initial path segments; an empty array is valid.</param>
+            <returns>A mutable builder.</returns>
+            <exception cref="T:System.ArgumentNullException"><paramref name="pathSegments"/> is <c>null</c>.</exception>
+            <exception cref="T:System.ArgumentException">A segment is blank.</exception>
+        </member>
+        <member name="M:NekoLib.Http.RelativeUriBuilder.AppendPathSegment(System.String)">
+            <summary>Escapes and appends one non-blank path segment.</summary>
+            <param name="segment">Literal segment value; slashes are escaped rather than treated as separators.</param>
+            <returns>This builder.</returns>
+            <exception cref="T:System.ArgumentException"><paramref name="segment"/> is blank.</exception>
+        </member>
+        <member name="M:NekoLib.Http.RelativeUriBuilder.AddQuery(System.String,System.String)">
+            <summary>Adds one escaped query pair, or omits it when <paramref name="value"/> is <c>null</c>.</summary>
+            <param name="name">Non-blank query name.</param>
+            <param name="value">Optional query value.</param>
+            <returns>This builder. Repeated names are retained in insertion order.</returns>
+            <exception cref="T:System.ArgumentException"><paramref name="name"/> is blank.</exception>
+        </member>
+        <member name="M:NekoLib.Http.RelativeUriBuilder.AddQuery(System.String,System.Int32)">
+            <summary>Adds an invariant-culture integer query value.</summary>
+            <param name="name">Non-blank query name.</param>
+            <param name="value">Integer value.</param>
+            <returns>This builder.</returns>
+        </member>
+        <member name="M:NekoLib.Http.RelativeUriBuilder.AddQuery(System.String,System.Int64)">
+            <summary>Adds an invariant-culture long-integer query value.</summary>
+            <param name="name">Non-blank query name.</param>
+            <param name="value">Long-integer value.</param>
+            <returns>This builder.</returns>
+        </member>
+        <member name="M:NekoLib.Http.RelativeUriBuilder.AddQuery(System.String,System.Boolean)">
+            <summary>Adds a lowercase <c>true</c> or <c>false</c> query value.</summary>
+            <param name="name">Non-blank query name.</param>
+            <param name="value">Boolean value.</param>
+            <returns>This builder.</returns>
+        </member>
+        <member name="M:NekoLib.Http.RelativeUriBuilder.Build">
+            <summary>Materializes the current path and query sequence.</summary>
+            <returns>An immutable relative URI.</returns>
+        </member>
+        <member name="T:NekoLib.Http.Serialization.IHttpBodySerializer">
+            <summary>
+            Serializes request bodies and deserializes successful response bodies.
+            Authentication, transport policy and error interpretation remain outside
+            this contract.
+            </summary>
+        </member>
+        <member name="P:NekoLib.Http.Serialization.IHttpBodySerializer.MediaType">
+            <summary>
+            Gets the media type placed on serialized request content, without a
+            charset parameter.
+            </summary>
+        </member>
+        <member name="M:NekoLib.Http.Serialization.IHttpBodySerializer.Serialize(System.Object,System.Type)">
+            <summary>Serializes one non-null request body.</summary>
+            <param name="value">The request value.</param>
+            <param name="declaredType">
+            The runtime type selected for request serialization.
+            </param>
+            <returns>The textual request body.</returns>
+        </member>
+        <member name="M:NekoLib.Http.Serialization.IHttpBodySerializer.Deserialize(System.String,System.Type)">
+            <summary>Deserializes one successful, bounded response body.</summary>
+            <param name="content">The decoded response text.</param>
+            <param name="declaredType">The endpoint response type.</param>
+            <returns>A non-null value assignable to <paramref name="declaredType"/>.</returns>
+        </member>
+        <member name="T:NekoLib.Http.Serialization.JsonHttpBodySerializer">
+            <summary>
+            JSON body serializer with consistent behavior on both supported targets.
+            Consumers may supply a different <see cref="T:NekoLib.Http.Serialization.IHttpBodySerializer"/>.
+            </summary>
+        </member>
+        <member name="M:NekoLib.Http.Serialization.JsonHttpBodySerializer.#ctor">
+            <summary>Creates a serializer with new default Newtonsoft.Json settings.</summary>
+        </member>
+        <member name="M:NekoLib.Http.Serialization.JsonHttpBodySerializer.#ctor(Newtonsoft.Json.JsonSerializerSettings)">
+            <summary>Creates a serializer that retains the supplied Newtonsoft.Json settings instance.</summary>
+            <param name="settings">Settings used for every serialization and deserialization call.</param>
+            <exception cref="T:System.ArgumentNullException"><paramref name="settings"/> is <c>null</c>.</exception>
+        </member>
+        <member name="P:NekoLib.Http.Serialization.JsonHttpBodySerializer.MediaType">
+            <inheritdoc />
+        </member>
+        <member name="M:NekoLib.Http.Serialization.JsonHttpBodySerializer.Serialize(System.Object,System.Type)">
+            <inheritdoc />
+        </member>
+        <member name="M:NekoLib.Http.Serialization.JsonHttpBodySerializer.Deserialize(System.String,System.Type)">
+            <inheritdoc />
+        </member>
+    </members>
+</doc>

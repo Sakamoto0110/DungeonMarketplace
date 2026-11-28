@@ -1,0 +1,85 @@
+{
+  "RunId": "wave-core-attempt-03",
+  "GeneratedUtc": "2026-11-24T22:40:43.2003772+00:00",
+  "SqlDatabase": "DungeonMarketplace_CoreData_19d194a3f03d",
+  "LoginName": "dmp_core_19d194a3f03d",
+  "Passed": true,
+  "Cases": [
+    {
+      "Id": "B02-WELCOME",
+      "Name": "Durable signup and one welcome effect",
+      "Passed": true,
+      "ElapsedMs": 1814,
+      "Dependencies": {
+        "Access": "Real ACE 16 x64",
+        "Sql": "Real dedicated SQL Server",
+        "Board": "Substitute when exercised; no serial",
+        "Catalog": "Substitute source / real SQL master when exercised",
+        "Clock": "Accelerated substitute for cycle/lease time"
+      },
+      "Evidence": {
+        "FirstUser": "66659eff-35b8-4584-b0ae-83121b26e38e",
+        "SecondUser": "73ef9ff0-52ad-4fe2-be47-3d49a74ed58a",
+        "PostedPerUser": 1000,
+        "WelcomeEffects": 2,
+        "SqlReceipts": 7,
+        "DistinctSaltAndVerifier": true,
+        "NoSecretInEvents": true,
+        "Counts": {
+          "Terminal": "DMP-17f76a9942d41aaac4a7370b",
+          "Ledger": 2,
+          "Holds": 0,
+          "OnHand": 0,
+          "OutboxPending": 0,
+          "OutboxConflicts": 0,
+          "ActuationCommands": 0,
+          "ReadOnlyProbes": 0
+        }
+      }
+    },
+    {
+      "Id": "X17-PARTIAL",
+      "Name": "Real-store partial Spring and original-hold D10",
+      "Passed": true,
+      "ElapsedMs": 2796,
+      "Dependencies": {
+        "Access": "Real ACE 16 x64",
+        "Sql": "Real dedicated SQL Server",
+        "Board": "Substitute when exercised; no serial",
+        "Catalog": "Substitute source / real SQL master when exercised",
+        "Clock": "Accelerated substitute for cycle/lease time"
+      },
+      "Evidence": {
+        "Purchase": "c8580f35-dfb7-4f3e-8a54-22a55a631d2e",
+        "UnknownAttempt": "8d926378-d32c-43a7-92dd-d7aff36d9a4f",
+        "Before": {
+          "UserId": "584daa79-acba-42c4-9684-bd9d185b94d7",
+          "PostedCredits": 990,
+          "HeldCredits": 10,
+          "AvailableCredits": 980
+        },
+        "After": {
+          "UserId": "584daa79-acba-42c4-9684-bd9d185b94d7",
+          "PostedCredits": 980,
+          "HeldCredits": 0,
+          "AvailableCredits": 980
+        },
+        "OnHand": 1,
+        "Resolution": "955f370f-b466-4448-87a6-fe430c731012",
+        "ActuationCommands": 2,
+        "ReadOnlyProbes": 0,
+        "SqlLedgerRows": 3,
+        "Counts": {
+          "Terminal": "DMP-a67c122d8565e2f38353321e",
+          "Ledger": 3,
+          "Holds": 0,
+          "OnHand": 1,
+          "OutboxPending": 0,
+          "OutboxConflicts": 0,
+          "ActuationCommands": 2,
+          "ReadOnlyProbes": 0
+        }
+      }
+    }
+  ]
+}

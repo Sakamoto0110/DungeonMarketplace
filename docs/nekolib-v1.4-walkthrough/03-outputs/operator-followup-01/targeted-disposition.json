@@ -1,0 +1,116 @@
+[
+  {
+    "Id": "O01",
+    "Disposition": "Scoped PASS; exact-final independent replay pending",
+    "Evidence": "logoff03 actual native Sair; final05 actual300 complete cleanup; account/System/footer final05 native captures",
+    "Limit": "Late-purchase UI completion gate required DevON in marked fixture; no successful postclick native frame claimed"
+  },
+  {
+    "Id": "O02",
+    "Disposition": "Scoped PASS with substitute board",
+    "Evidence": "Final S02 logout/cancel/ACK drain/finite phase tests; UI page disposal cancellation",
+    "Limit": "Final real-COM logoff-during-batch is independent judge scope"
+  },
+  {
+    "Id": "O03",
+    "Disposition": "Scoped PASS",
+    "Evidence": "Actual normal-ui01 OperatorS1+2/AdminS16+4; final05 native physical grids/facts/preview/optional note",
+    "Limit": "Actual stock effects retain earlier Desktop/backend artifact hashes"
+  },
+  {
+    "Id": "O04",
+    "Disposition": "Scoped PASS",
+    "Evidence": "RealACE/SQL role tests, actual A2Vink numericUI, final05 Operator vsAdmin conditional fields, validation05",
+    "Limit": "Optional-fields-blank valid replenishment can be independently replayed; implementer did not add an unnecessary extra unit"
+  },
+  {
+    "Id": "O05",
+    "Disposition": "Scoped PASS",
+    "Evidence": "normal-ui01 actualCOM41, final05 native41BUTTONS DevOFF",
+    "Limit": "No physicalPCB or virtualWPF lamp claim"
+  },
+  {
+    "Id": "O06",
+    "Disposition": "Scoped PASS",
+    "Evidence": "Final exact backend S02 persisted roles/false capability/unready/hold/Unknown negatives; actualDevOFF SU",
+    "Limit": "Native old wholebackend mismatch classified; no unverified physical-device action"
+  },
+  {
+    "Id": "O07",
+    "Disposition": "Scoped PASS",
+    "Evidence": "S02 exactfinal shared lease admission/quote/empty/status interlocks plus actual adapter gate guards",
+    "Limit": "Substituteboard races labeled; independent finalCOM replay pending"
+  },
+  {
+    "Id": "O08",
+    "Disposition": "Scoped PASS",
+    "Evidence": "Actual41 before/after stock/wallet/business columns unchanged, diagnostic41/withdrawal0/status0; final S02 invariants",
+    "Limit": "BusyUntil/revision/audit/lease intentionally change"
+  },
+  {
+    "Id": "O09",
+    "Disposition": "Partial actual; independent individual finalCOM proof pending",
+    "Evidence": "Actual batch includes stockedS1/A1; native on/off and documented5s/7.5s frames",
+    "Limit": "No separate current-final individualnative lamp replay by implementer; A lacksreadback and A laterframe onlyfinal3on"
+  },
+  {
+    "Id": "O10",
+    "Disposition": "Scoped PASS",
+    "Evidence": "normal-ui01 actual16A+25B once with purpose-tagged traces/counters and nofinancialeffects",
+    "Limit": "Old wholebackend explicitly not equivalent; final currentbackend S02 supplement and independent actualreplay required"
+  },
+  {
+    "Id": "O11",
+    "Disposition": "Scoped PASS with substitute board",
+    "Evidence": "Final S02 sameop replay/reopen/sync/parameterbinding and boardclaims",
+    "Limit": "Final actualCOM replay independent"
+  },
+  {
+    "Id": "O12",
+    "Disposition": "Scoped PASS with substitute board",
+    "Evidence": "Final S02 cancelafterfirst/afterPulseStarted/underwiregate/expiry, heldACK then teardown finitephase",
+    "Limit": "ActualCOM partialcancel remains independent judge scope"
+  },
+  {
+    "Id": "O13",
+    "Disposition": "Scoped PASS with substitute board",
+    "Evidence": "Final S02 refusedbeforewrite vsuncertain/lostACK, stop/quarantine/noD10/no financialholds",
+    "Limit": "No induced physicalPCB fault or retry"
+  },
+  {
+    "Id": "O14",
+    "Disposition": "Scoped PASS",
+    "Evidence": "Six unretouched final05 native views, final300 native prompts/chrome cleanup, readable actual maximized client",
+    "Limit": "Locker lowerfields programmatic scroll placement; no nativewheel/touch inference"
+  },
+  {
+    "Id": "O15",
+    "Disposition": "Scoped PASS",
+    "Evidence": "Exactfinal samefixture reopen+SQL176/176 eventmapping; finalfocused3backendhashesmatch; no diagnosticreplay incapture/reopen",
+    "Limit": "Old32/49 notrerun or globallypromoted"
+  },
+  {
+    "Id": "O16",
+    "Disposition": "PASS at runtime transfer",
+    "Evidence": "runtime-handoff.json source151/output76 zero mismatches;0ownedruntime; allfamilies/provider0; partialattemptspreserved",
+    "Limit": "Later judge runtime belongs to independent reviewer"
+  },
+  {
+    "Id": "O17",
+    "Disposition": "Scoped PASS",
+    "Evidence": "B04 realACE/SQL sparse3Spring role/cap/address/concurrentidempotency; actualnormalUI S16only+4; protected3+25readonly",
+    "Limit": "No startup expansion/DDL/oldinstallation work"
+  },
+  {
+    "Id": "O18",
+    "Disposition": "Scoped PASS",
+    "Evidence": "validation05 actualnormalDevOFF invalid0commands/effects, allmissingfields, optionalnote/name-not-forallocation;50StockPanelmethodbodiesexactfinalmatch; persistedA3autoauditedreason",
+    "Limit": "Independent judge owns finaloptionalblank-success replay"
+  },
+  {
+    "Id": "O19",
+    "Disposition": "PASS exact-final actualnative",
+    "Evidence": "idle300-final05-02 actual300198.8853ms; late290820.6869ms nonIdle;195backgroundreads;bothsessions/history/forms cleared",
+    "Limit": "Unsent forms filled programmatically; native Shift/Cancel baseline documented; old120 doesnotcount"
+  }
+]

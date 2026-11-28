@@ -1,0 +1,71 @@
+{
+  "Passed": false,
+  "Scenario": "functional-operator-popup-setup",
+  "Pid": 30676,
+  "ElapsedMs": 18404,
+  "SafeError": "CheckFailure",
+  "Assertion": "Service result Unauthenticated",
+  "ConsumerFrames": [
+    "\u003CSystemPopupSetupAsync\u003Ed__58.MoveNext",
+    "\u003CRunAsync\u003Ed__29.MoveNext"
+  ],
+  "Steps": [
+    {
+      "Id": "popup-setup-normal-real-providers",
+      "Passed": true,
+      "Utc": "2026-11-28T03:21:51.1204984+00:00",
+      "Evidence": {
+        "DevelopmentToolsEnabled": false,
+        "Scope": "Explicit NEW fixture setup only. Real ACE/dedicatedSQL/public catalog adapter; no emulator or serial."
+      }
+    },
+    {
+      "Id": "login-neko-su-1",
+      "Passed": true,
+      "Utc": "2026-11-28T03:21:51.2673385+00:00",
+      "Evidence": {
+        "LastAuthenticationResult": 0,
+        "User": {
+          "UserId": "34dc0513-1abb-4bbb-b58f-721a8da36079",
+          "Username": "neko-su",
+          "Role": 3
+        }
+      }
+    },
+    {
+      "Id": "popup-setup-new-account-fixture",
+      "Passed": true,
+      "Utc": "2026-11-28T03:21:51.3048715+00:00",
+      "Evidence": {
+        "TotalCount": 3
+      }
+    },
+    {
+      "Id": "popup-setup-public-customer-welcome",
+      "Passed": true,
+      "Utc": "2026-11-28T03:21:51.5301311+00:00",
+      "Evidence": {
+        "Registered": true,
+        "Wallet": {
+          "UserId": "722c7606-4170-45e4-80f7-9d2820f44fe1",
+          "PostedCredits": 1000,
+          "HeldCredits": 0,
+          "AvailableCredits": 1000
+        }
+      }
+    },
+    {
+      "Id": "login-neko-su-4",
+      "Passed": true,
+      "Utc": "2026-11-28T03:21:51.6442251+00:00",
+      "Evidence": {
+        "LastAuthenticationResult": 0,
+        "User": {
+          "UserId": "34dc0513-1abb-4bbb-b58f-721a8da36079",
+          "Username": "neko-su",
+          "Role": 3
+        }
+      }
+    }
+  ]
+}

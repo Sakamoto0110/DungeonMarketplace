@@ -1,0 +1,43 @@
+<?xml version='1.0' encoding='utf-8'?>
+<evaluation>
+  <qa_pair>
+    <question>Use only frozen snapshot delivery15-f5b8-history-closed-setup, verified through actual market_accounts/market_history/market_inventory MCP reads. Reconcile the public signup customer's ledger movements, excluding the second person with the same personal name and all Withdrawal summaries. Which posted credit balance matches that account's wallet? Reply with the integer only.</question>
+    <answer>929</answer>
+  </qa_pair>
+  <qa_pair>
+    <question>Use only frozen snapshot delivery15-f5b8-history-closed-setup, verified through actual market_accounts/market_history/market_inventory MCP reads. For the public signup customer, combine the net posted ledger balance with unresolved original-unit holds. How many credits remain available? Verify against the account wallet, and reply with the integer only.</question>
+    <answer>919</answer>
+  </qa_pair>
+  <qa_pair>
+    <question>Use only frozen snapshot delivery15-f5b8-history-closed-setup, verified through actual market_accounts/market_history/market_inventory MCP reads. The currently stocked product has a price of29, but one Spring withdrawal still needs physical reconciliation. Join that physical slot to the original withdrawal units. What original credit amount remains reserved? Reply with the integer only.</question>
+    <answer>10</answer>
+  </qa_pair>
+  <qa_pair>
+    <question>Use only frozen snapshot delivery15-f5b8-history-closed-setup, verified through actual market_accounts/market_history/market_inventory MCP reads. Follow the partial refund to its original unit of the two-unit Spring withdrawal, then resolve the persisted actor against registered accounts. Which username authorized it? Reply with the username only.</question>
+    <answer>neko-adm</answer>
+  </qa_pair>
+  <qa_pair>
+    <question>Use only frozen snapshot delivery15-f5b8-history-closed-setup, verified through actual market_accounts/market_history/market_inventory MCP reads. One Locker door is currently empty after an80-credit fulfilled unit. Join current physical position and the historical purchase/exemplar IDs. What exemplar was withdrawn? Reply with its exact stored name only.</question>
+    <answer>Grik • histórico</answer>
+  </qa_pair>
+  <qa_pair>
+    <question>Use only frozen snapshot delivery15-f5b8-history-closed-setup, verified through actual market_accounts/market_history/market_inventory MCP reads. Find the failed Spring position that still retains its one stocked item. Reconcile that attempt with its holds and all actual charge rows. What credit debit did that failed withdrawal cause? Reply with the integer only.</question>
+    <answer>0</answer>
+  </qa_pair>
+  <qa_pair>
+    <question>Use only frozen snapshot delivery15-f5b8-history-closed-setup, verified through actual market_accounts/market_history/market_inventory MCP reads. Combine the two fulfilled Spring units at S1 with their linked partial refund. Exclude the separate manual adjustment and the withdrawal summary amount. What net ledger cost remains for those two units? Reply with the integer only.</question>
+    <answer>16</answer>
+  </qa_pair>
+  <qa_pair>
+    <question>Use only frozen snapshot delivery15-f5b8-history-closed-setup, verified through actual market_accounts/market_history/market_inventory MCP reads. Reconcile every registered account's posted wallet with the full credit ledger. Include the separate initial-credit recipient, and count no Withdrawal summary as another debit. What is the total posted credit balance? Reply with the integer only.</question>
+    <answer>966</answer>
+  </qa_pair>
+  <qa_pair>
+    <question>Use only frozen snapshot delivery15-f5b8-history-closed-setup, verified through actual market_accounts/market_history/market_inventory MCP reads. Two accounts share the same personal name. The one without withdrawals received a separate37-credit InitialCredit rather than the public Welcome. Resolve the ledger target to its unique login name. Which username is it? Reply with the username only.</question>
+    <answer>history-initial</answer>
+  </qa_pair>
+  <qa_pair>
+    <question>Use only frozen snapshot delivery15-f5b8-history-closed-setup, verified through actual market_accounts/market_history/market_inventory MCP reads. Inspect registered accounts at the highest role, then cross-check their wallets and the complete ledger, including zero-credit staff registration semantics. How many have posted balance0 and no credit entry at all? Reply with the integer only.</question>
+    <answer>2</answer>
+  </qa_pair>
+</evaluation>

@@ -1,0 +1,118 @@
+{
+  "Utc": "2026-11-25T12:32:56.9331761+00:00",
+  "Native": {
+    "Stage": "LockerSelectedBeforeNativeScreenshot",
+    "Utc": "2026-11-25T09:31:47.8442114-03:00",
+    "Pid": 36276,
+    "Hwnd": 660306,
+    "Left": 2552,
+    "Top": -356,
+    "Right": 3648,
+    "Bottom": 1532,
+    "ClientWidth": 1080,
+    "ClientHeight": 1849,
+    "Dpi": 96,
+    "Visible": true,
+    "IsZoomed": true,
+    "Monitor": {
+      "Left": 2560,
+      "Top": -348,
+      "Right": 3640,
+      "Bottom": 1572
+    },
+    "WorkArea": {
+      "Left": 2560,
+      "Top": -348,
+      "Right": 3640,
+      "Bottom": 1524
+    },
+    "RestoreLeft": 2700,
+    "RestoreTop": -200
+  },
+  "Selection": {
+    "Slot": {
+      "SlotId": "671aadd0-6a40-49e1-b449-ad774b5abf90",
+      "Kind": 1,
+      "BoardId": "PCB-B",
+      "Address": 0,
+      "Label": "A1",
+      "ProductId": "79f84243-481c-4061-9633-4f96391b5a1b",
+      "ExemplarId": "fd4a92aa-5d28-4f56-a08c-e4cd53a13e90",
+      "Capacity": 1,
+      "OnHand": 1,
+      "Held": 0,
+      "Enabled": true,
+      "Busy": false,
+      "HasUnknown": false,
+      "Revision": 3
+    },
+    "Product": {
+      "ProductId": "79f84243-481c-4061-9633-4f96391b5a1b",
+      "Name": "Goblin",
+      "PriceCredits": 25,
+      "Source": {
+        "Provider": "dnd5eapi",
+        "Ruleset": "2014",
+        "Collection": "monsters",
+        "Index": "goblin"
+      }
+    },
+    "Exemplar": {
+      "ExemplarId": "fd4a92aa-5d28-4f56-a08c-e4cd53a13e90",
+      "ProductId": "79f84243-481c-4061-9633-4f96391b5a1b",
+      "Name": "Grik",
+      "Category": "Goblin",
+      "HitPoints": 7,
+      "AttributesJson": "{\"charisma\":8,\"constitution\":10,\"dexterity\":14,\"intelligence\":10,\"strength\":8,\"wisdom\":8}",
+      "Trait": "Exemplar sintético de demonstração"
+    },
+    "Image": {
+      "SourceUrl": "https://www.dnd5eapi.co/api/images/monsters/goblin.png",
+      "Sha256": "c30d9df8ba2e78ea0196090caba73f91cf54bc6e10f41923823239bbe6334b31",
+      "CacheKey": "c30d9df8ba2e78ea0196090caba73f91cf54bc6e10f41923823239bbe6334b31.png",
+      "MediaType": "image/png",
+      "Width": 512,
+      "Height": 512,
+      "Status": 0
+    },
+    "ImageRendered": true,
+    "Layout": "Responsive WPF Grid/Auto/star rows and real-DIP controls; no global Viewbox or zoom",
+    "PageWidth": 1080,
+    "PageHeight": 1533,
+    "Grid": {
+      "Left": 24,
+      "Top": 286,
+      "Width": 1032,
+      "Height": 516,
+      "FullyInPage": true
+    },
+    "Sheet": {
+      "Left": 28,
+      "Top": 861,
+      "Width": 1024,
+      "Height": 330,
+      "FullyInPage": true
+    },
+    "Action": {
+      "Left": 852,
+      "Top": 1247,
+      "Width": 200,
+      "Height": 57,
+      "FullyInPage": true
+    },
+    "LowerGap": 229,
+    "LocalSpacing": {
+      "Intro": 130.58756129032255,
+      "TitleGrid": 68.01435483870966,
+      "GridSheet": 24,
+      "SheetAction": 40
+    },
+    "ScrollOffset": 0,
+    "ScrollableHeight": 0
+  },
+  "AllButtonLabelsFit": true,
+  "GridAspect": 2,
+  "SheetAspect": 3.103030303030303,
+  "GapFractionOfClient": 0.12385073012439156,
+  "CaptureSha256": "3F55641F3DB6FD28CBCF9ED7F2E53E1483341D8528D00D78DF95CA1F22DA537D"
+}

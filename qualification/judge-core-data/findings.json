@@ -1,0 +1,106 @@
+{
+  "Utc": "2026-11-24T23:57:21.2312794+00:00",
+  "Reviewer": "/root/independent_judge",
+  "Verdict": "T06_NOT_ACCEPTED",
+  "ReleaseRealTransport": false,
+  "ExistingCampaign": {
+    "Passed": true,
+    "Evidence": "qualification/core-data/judge-core-replay-20261124-01/results.json",
+    "Cases": 26,
+    "SqlLogin": "dmp_core_39e4da3596b3",
+    "SqlDatabase": "DungeonMarketplace_CoreData_39e4da3596b3",
+    "RunId": "judge-core-replay-20261124-01"
+  },
+  "Findings": [
+    {
+      "ControlIndependentStates": [
+        2
+      ],
+      "ObservedActiveTransactions": 1,
+      "Id": "CORE-SYNC-001",
+      "DelayedReadElapsedMs": 16976,
+      "ControlRemoteCalls": 1,
+      "EndLine": 44,
+      "BlockedPendingCounts": [
+        4097,
+        4097
+      ],
+      "RequiredCorrection": "Bound local candidate/dependency work and preserve fair scan progress across blocked groups/ticks; keep full groups and original identities/bytes; regression beyond4096 blocked children plus concurrent read/admission bound.",
+      "Priority": 2,
+      "ControlTickElapsedMs": [
+        39381
+      ],
+      "ReproductionDependencies": {
+        "Sender": "Exact canonical SyncService",
+        "Hardware": "None",
+        "Remote": "Substitute receipt sink",
+        "Access": "Real ACE16 x64",
+        "Gui": "None"
+      },
+      "Evidence": [
+        "backlog-repro-02.json",
+        "backlog-preconditions-02.json",
+        "backlog-gate-01.json"
+      ],
+      "BlockedTickElapsedMs": [
+        19632,
+        19190
+      ],
+      "File": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\src\\DungeonMarketplace.Persistence\\SyncService.cs",
+      "BlockedIndependentStates": [
+        0,
+        0
+      ],
+      "ExitLine": 55,
+      "DelayedReadTickElapsedMs": 18099,
+      "StartLine": 35,
+      "Title": "Fixed pending window starves independent groups and holds local transaction",
+      "BlockedRemoteCalls": 0,
+      "RequirementIds": [
+        "D02R",
+        "SY08",
+        "SY10",
+        "T06"
+      ],
+      "Confirmed": true
+    }
+  ],
+  "OtherObservations": [
+    {
+      "Status": "Unresolved observation retained",
+      "Id": "JUDGE-FIXTURE-01",
+      "Description": "Initial single-stream fixture did not reproduce; direct ACE/literal/gateway queries showed an unexplained version2502 predicate observation. No vendor cause inferred.",
+      "Evidence": [
+        "backlog-repro-01.json",
+        "backlog-inspect-05.json"
+      ],
+      "ProductDefectAttributed": false
+    }
+  ],
+  "Classifications": {
+    "CycleLeaseClock": "Accelerated substitute",
+    "LocalStore": "Implemented and independently validated with real ACE for existing26 cases",
+    "Board": "Substitute",
+    "PasswordProfile": "Real unaccelerated600000; legacy120000 retained",
+    "WatchdogFaultCampaign": "Open",
+    "LiveApiImages": "Open",
+    "ExternalCatalog": "Substitute source with real SQL master/cache where exercised",
+    "RemoteStore": "Implemented and independently validated with real SQL for existing cases; T06 broader acceptance held by CORE-SYNC-001",
+    "NativeUi": "Open",
+    "RealComEmulator": "Open",
+    "FullApplicationAcceptance": "Open"
+  },
+  "ClosedPacketManifestCounts": {
+    "Artifacts": 54,
+    "Published": 47,
+    "Source": 44,
+    "FinalSchema": 11
+  },
+  "FrozenProductFilesUnchanged": true,
+  "ProductRebuilt": false,
+  "SeparateJudgeHarnessBuilt": true,
+  "NoProcessesOrLocks": true,
+  "PreventiveIsolation": "NOT ESTABLISHED",
+  "CompleteIndependentReadAudit": "UNKNOWN",
+  "NoBackgroundWriter": true
+}

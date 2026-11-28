@@ -1,0 +1,23 @@
+{
+  "Passed": false,
+  "Scenario": "functional-pcb-visual",
+  "Pid": 36408,
+  "ElapsedMs": 60287,
+  "SafeError": "CheckFailure",
+  "Assertion": "Native board capture gate not released",
+  "Steps": [
+    {
+      "Id": "login-neko-su-0",
+      "Passed": true,
+      "Utc": "2026-11-25T15:11:48.0685387+00:00",
+      "Evidence": {
+        "LastAuthenticationResult": 0,
+        "User": {
+          "UserId": "08534f75-1d37-417b-a446-2b1cf52eceed",
+          "Username": "neko-su",
+          "Role": 3
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "Schema": "DungeonMarketplace.OwnerPacketSeal/1",
+  "Utc": "2026-11-28T09:23:54.135745+00:00",
+  "Status": "OWNER_PACKET_SEALED_FOR_INDEPENDENT_REVIEW",
+  "SourceFiles": 220,
+  "PublicationFiles": 76,
+  "McpToolsFiles": 66,
+  "EvidenceFiles": 207,
+  "McpCalls": {
+    "Transcripts": 27,
+    "CompletePassedTranscripts": 24,
+    "Calls": 239,
+    "PassedCalls": 236,
+    "FailedCalls": 3
+  },
+  "FinalF5CallsPassed": 40,
+  "FinalE313CallsPassed": 12,
+  "Scope": "Source/app/tools frozen and root-controlled runtime transferred earlier; owner report/evaluation/evidence work only afterward. Independent acceptance pending. Older accepted/rejected/intermediate references and all failed attempts retained.",
+  "Bindings": [
+    {
+      "Path": "REPORT.md",
+      "Bytes": 15353,
+      "Sha256": "986C621B6EEBA27D3C4EFAD9872D20313113A2E492A6560E1718FFB7CA6E3397"
+    },
+    {
+      "Path": "source-manifest.json",
+      "Bytes": 42696,
+      "Sha256": "09A6F3E7E8EF8F21D2EDDFB2A58C43B155AD30A19E24134E3007C2C982325D2D"
+    },
+    {
+      "Path": "source-delta-from15b.json",
+      "Bytes": 1868,
+      "Sha256": "E531B8D07648122A69CE42FFB2478AAD0ECE3E61DAE5259E8689E8D42F3E8FA6"
+    },
+    {
+      "Path": "output-manifest.json",
+      "Bytes": 12708,
+      "Sha256": "95A2A860FF7037C7F3210B5969E5A1586116B72C42C1D01126978EEA41D6BB94"
+    },
+    {
+      "Path": "output-delta-from15b.json",
+      "Bytes": 114,
+      "Sha256": "F08B1A4835A34CB0DF21896F756C31D528F928C04D99647596129672FACC3C45"
+    },
+    {
+      "Path": "mcp-tools-manifest.json",
+      "Bytes": 11728,
+      "Sha256": "530885C1FD7DC054FBC022A62BA0E110A95351181A56D67BDCDD2A239D22C6FE"
+    },
+    {
+      "Path": "reviewed-source.zip",
+      "Bytes": 157670343,
+      "Sha256": "A37DC6CD37D23884C9E3D9EDD1414B73FD4F2AC5F81B36B2625EF93C784CBAEA"
+    },
+    {
+      "Path": "freeze.json",
+      "Bytes": 2602,
+      "Sha256": "046320480D59C0F0B49101BE44886A599F3AD1293210F22C9FB6A8FAE54DA2AB"
+    },
+    {
+      "Path": "runtime-handoff.json",
+      "Bytes": 4812,
+      "Sha256": "D28DC914A23D46DCF6EB51159DFD3830E5729BB11701ABAB53161AA9094E6EED"
+    },
+    {
+      "Path": "tested-publication-binding.json",
+      "Bytes": 2287,
+      "Sha256": "408D16E4B0602B3E3E920F5AB9A50B92871B5F36CFD60C504F107CA1F7232526"
+    },
+    {
+      "Path": "provider-final-binding.json",
+      "Bytes": 1278,
+      "Sha256": "D0608FD1C289DCF68C441E329B2E65BAFB8A70A9A920D6A006DC350CCDC3C576"
+    },
+    {
+      "Path": "qualification-summary.json",
+      "Bytes": 27611,
+      "Sha256": "87D7ED6E21639AFDEC759849934A4431DE76C303F2ECB9C89F29E658272FDBC5"
+    },
+    {
+      "Path": "evidence-manifest.json",
+      "Bytes": 37107,
+      "Sha256": "F34E7619E87CBED8E2B1811DC47E7F40158D5E7D3A65957AFACB48B9E7145985"
+    }
+  ]
+}

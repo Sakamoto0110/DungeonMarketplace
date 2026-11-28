@@ -1,0 +1,26 @@
+{
+  "Published": "fresh-demo-delivery-20261128-18",
+  "Build": "dotnet publish -c Release -r win-x64 --self-contained false --no-restore",
+  "Modules": [
+    {
+      "Name": "DungeonMarketplace.Desktop.dll",
+      "Sha256": "01530771F05499612D35074ED4D0575D4B839303C34C43BBAA6DDC990760455E"
+    },
+    {
+      "Name": "DungeonMarketplace.Core.dll",
+      "Sha256": "6C77CD9248384348C71116DC156FC1855B0B05F2D6D2B5C16AAB835146F60DE1"
+    },
+    {
+      "Name": "DungeonMarketplace.Persistence.dll",
+      "Sha256": "A306E86FB85EF1CF244ADAE9480F32376D1FB7094C76895D143C82A34FC30FD5"
+    },
+    {
+      "Name": "DungeonMarketplace.Integrations.dll",
+      "Sha256": "6FCE02057C404454409E894E36100B06EE3EB0DDFE1A684B9BD2CD4EA61B9DB4"
+    }
+  ],
+  "FocusedChecks": 15,
+  "FullBackendCampaign": false,
+  "NewIndependentJudge": false,
+  "ComputerUseInput": false
+}

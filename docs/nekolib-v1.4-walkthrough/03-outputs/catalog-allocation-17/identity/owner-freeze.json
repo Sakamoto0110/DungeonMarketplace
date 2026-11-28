@@ -1,0 +1,17 @@
+{
+  "Utc": "2026-11-28T12:02:20.251782+00:00",
+  "Schema": "DungeonMarketplace.ArtifactFreeze/1",
+  "State": "Source/app/tools frozen; provider/runtime closed; independent acceptance pending",
+  "SourceCount": 241,
+  "SourceZipSha256": "4A69F35E781CE3D96128717EFD2AA41520EEE77E77D030D34A8AC5A18E90A438",
+  "Application": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\work\\desktop-publish\\fresh-demo-delivery-20261128-17",
+  "ApplicationCount": 76,
+  "McpTools": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\work\\desktop-publish\\fresh-demo-tools-20261128-17-final",
+  "McpToolsCount": 66,
+  "FeatureTools": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\work\\desktop-publish\\fresh-demo-feature-tools-20261128-17-final",
+  "FeatureToolsCount": 191,
+  "Fixture": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\work\\fresh-demo\\functional-position-offer17-20261128-01",
+  "SelectedFinalEventsAndReceipts": 72,
+  "KeysUnchanged": true,
+  "PreparedNormalActivation": "Not performed; separate post-judge coordinator handoff"
+}

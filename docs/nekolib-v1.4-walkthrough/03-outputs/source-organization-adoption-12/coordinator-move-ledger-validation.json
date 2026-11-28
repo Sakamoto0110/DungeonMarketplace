@@ -1,0 +1,36 @@
+{
+  "Utc": "2026-11-26T00:23:47.2891448+00:00",
+  "BaselineAuthored": 98,
+  "CoveredOldPaths": 98,
+  "LedgerRows": 108,
+  "MappedNew": 108,
+  "PhysicalAuthored": 113,
+  "Classification": [
+    {
+      "Name": "MechanicalSplit",
+      "Count": 13
+    },
+    {
+      "Name": "MoveAndSemanticEdit",
+      "Count": 4
+    },
+    {
+      "Name": "PureMove",
+      "Count": 83
+    },
+    {
+      "Name": "UnmovedIdentity",
+      "Count": 8
+    }
+  ],
+  "Added": [
+    "tools/DungeonMarketplace.AdoptionProbe/Regressions/ReleaseRegressions.cs",
+    "tools/DungeonMarketplace.AdoptionProbe/Program.cs",
+    "tools/DungeonMarketplace.AdoptionProbe/Devices/IdentityExperiment.cs",
+    "tools/DungeonMarketplace.AdoptionProbe/Data/QueryExperiment.cs",
+    "src/DungeonMarketplace.Desktop/Qualification/Campaigns/Navigation/LockerCommandReview.cs"
+  ],
+  "MissingOld": [],
+  "HashFailures": [],
+  "Passed": true
+}

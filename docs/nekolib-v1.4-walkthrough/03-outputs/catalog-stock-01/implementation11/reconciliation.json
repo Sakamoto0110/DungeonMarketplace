@@ -1,0 +1,109 @@
+{
+  "Utc": "2026-11-25T22:02:19.3440994+00:00",
+  "TerminalId": "DMP-FRESH-5b726092ef854519",
+  "LocalEvents": 16,
+  "RemoteEvents": 16,
+  "DistinctRemoteEvents": 16,
+  "EventMismatches": [],
+  "BusinessTables": [
+    {
+      "Table": "AccountRow",
+      "Before": 3,
+      "After": 3,
+      "ExactRowsEqual": true
+    },
+    {
+      "Table": "ProductRow",
+      "Before": 3,
+      "After": 3,
+      "ExactRowsEqual": true
+    },
+    {
+      "Table": "ExemplarRow",
+      "Before": 1,
+      "After": 1,
+      "ExactRowsEqual": true
+    },
+    {
+      "Table": "SlotRow",
+      "Before": 41,
+      "After": 41,
+      "ExactRowsEqual": true
+    },
+    {
+      "Table": "LedgerRow",
+      "Before": 0,
+      "After": 0,
+      "ExactRowsEqual": true
+    },
+    {
+      "Table": "MovementRow",
+      "Before": 2,
+      "After": 2,
+      "ExactRowsEqual": true
+    },
+    {
+      "Table": "PurchaseRow",
+      "Before": 0,
+      "After": 0,
+      "ExactRowsEqual": true
+    },
+    {
+      "Table": "UnitRow",
+      "Before": 0,
+      "After": 0,
+      "ExactRowsEqual": true
+    },
+    {
+      "Table": "HoldRow",
+      "Before": 0,
+      "After": 0,
+      "ExactRowsEqual": true
+    },
+    {
+      "Table": "AttemptRow",
+      "Before": 0,
+      "After": 0,
+      "ExactRowsEqual": true
+    },
+    {
+      "Table": "ResolutionRow",
+      "Before": 0,
+      "After": 0,
+      "ExactRowsEqual": true
+    }
+  ],
+  "Identities": [
+    {
+      "ProductId": "d94c66b1-bd5d-48f8-b635-21ea217e56a2",
+      "SourceKey": "dnd5eapi|2014|magic-items|oil-of-etherealness",
+      "Approved": 1,
+      "Price": 19,
+      "MasterIdentityMatch": true,
+      "ReplicaIdentityMatch": true,
+      "ReplicaPriceMatch": true,
+      "ReplicaApprovalMatch": true
+    },
+    {
+      "ProductId": "752aecf7-21a9-4292-9f32-cec66beecccf",
+      "SourceKey": "dnd5eapi|2014|equipment|rope-hempen-50-feet",
+      "Approved": 1,
+      "Price": 37,
+      "MasterIdentityMatch": true,
+      "ReplicaIdentityMatch": true,
+      "ReplicaPriceMatch": true,
+      "ReplicaApprovalMatch": true
+    },
+    {
+      "ProductId": "049a5fe2-d0dd-4769-b453-28abc56d24dc",
+      "SourceKey": "dnd5eapi|2014|monsters|giant-rat",
+      "Approved": 1,
+      "Price": 23,
+      "MasterIdentityMatch": true,
+      "ReplicaIdentityMatch": true,
+      "ReplicaPriceMatch": true,
+      "ReplicaApprovalMatch": true
+    }
+  ],
+  "Scope": "Frozen-file comparison of postclosure SELECT-only snapshots before/after two existing-identity imports. No provider/runtime opened by this reconciliation."
+}

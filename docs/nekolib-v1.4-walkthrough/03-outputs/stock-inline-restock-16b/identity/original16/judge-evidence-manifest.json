@@ -1,0 +1,627 @@
+[
+  {
+    "Path": "01-admin-supervision-transcript.json",
+    "Bytes": 287424,
+    "SHA256": "0B3F8787DEAB7FA66FB57F402903CE94055104E798B0274EDDEA15397B8E0499"
+  },
+  {
+    "Path": "02-admin-modal-transcript.json",
+    "Bytes": 148768,
+    "SHA256": "AE134A3FF240597A3D807ED2CFF0B865C7BB44BF4F85E403D691CE4FDD79DAFB"
+  },
+  {
+    "Path": "03-stock-draft-checks-transcript.json",
+    "Bytes": 216521,
+    "SHA256": "5CAABC420EB5D06AD3F30B095F83B588434FA0AB3BA24C228CEA3F18A64C9B7D"
+  },
+  {
+    "Path": "04-stock-guard-state-corrected-transcript.json",
+    "Bytes": 37369,
+    "SHA256": "DB55257BA0C502CEFEEB63932B7A2B24B8DF71DE2E70E53981A03D446519EB73"
+  },
+  {
+    "Path": "05-normal-close-session1-transcript.json",
+    "Bytes": 37163,
+    "SHA256": "16A2EDDDBDB99B93B2F9E24BB084316591788AAF17F4B6DF81BF982F16EB1E49"
+  },
+  {
+    "Path": "06-spring-prep-transcript.json",
+    "Bytes": 608760,
+    "SHA256": "D97B51D4EB71B735D3287C6D8A547CE09846A4CA8554CC0E1BE2E1E67F9EFC9A"
+  },
+  {
+    "Path": "07-note-limit-open-transcript.json",
+    "Bytes": 136497,
+    "SHA256": "F829AA21DE0D31563612F9C858B16B50EB8F3C170D86868197364A3AAE069389"
+  },
+  {
+    "Path": "08-note-cancel-and-reprepare-transcript.json",
+    "Bytes": 391199,
+    "SHA256": "3143B532BE0DCCF6B1B2E30E395538B37B0FCC4FB805172E22038383C2731056"
+  },
+  {
+    "Path": "09-S1-single-save-transcript.json",
+    "Bytes": 68449,
+    "SHA256": "B7D40D37149F05C09046CB3778451D04BDF1284C3DD4B64D82389B0E813C61DE"
+  },
+  {
+    "Path": "10-S1-replay-and-stale-transcript.json",
+    "Bytes": 233474,
+    "SHA256": "55602183D469081E0F6400600791C2491B3A8AAA2BA347BFD6AF99B642F28E41"
+  },
+  {
+    "Path": "11-normal-close-session2-transcript.json",
+    "Bytes": 37163,
+    "SHA256": "B80E78A766BEECACC8B3EB3192C7C57049DFC22BA8C52854F80CEC734F18F4E9"
+  },
+  {
+    "Path": "12-S16-allocation-draft-and-popup-transcript.json",
+    "Bytes": 483601,
+    "SHA256": "93A6336B94DEBB2000D60AD093A477DA5AED3D4790C74E19F6C252441E563D17"
+  },
+  {
+    "Path": "13-S16-product-popup-transcript.json",
+    "Bytes": 169342,
+    "SHA256": "32FC69728431A3EA92F63BB61FA561A9FD9C5635E086FDEB84AFC6DD1F8BC914"
+  },
+  {
+    "Path": "14-S16-allocation-capacity5-transcript.json",
+    "Bytes": 125115,
+    "SHA256": "50E9C5BFF16F8624745A8160ABFCE6A164DAA93945F5A7EBA2685277F842E76B"
+  },
+  {
+    "Path": "15-S16-single-allocation-transcript.json",
+    "Bytes": 82027,
+    "SHA256": "E4A4988C818F00E87428907891FE8C517EABF27CE97CB9A4238D2345394B48CF"
+  },
+  {
+    "Path": "16-A2-allocation-prep-transcript.json",
+    "Bytes": 118759,
+    "SHA256": "2EBEDF1C3513001355F43B7DA91D3AE1CB4AE70E097B2D30886A8EEBDF13874B"
+  },
+  {
+    "Path": "17-A2-single-allocation-transcript.json",
+    "Bytes": 70825,
+    "SHA256": "BA756CF8C854E0CC929F59E3A4DE948294BCCA09C0D27B3699685B257B370C4A"
+  },
+  {
+    "Path": "18-A2-draft-cancel-and-prepare-transcript.json",
+    "Bytes": 529226,
+    "SHA256": "FE9CF7274125ACA5F50ABD60E256A40E94144F7254CC056CB2834044FD690D26"
+  },
+  {
+    "Path": "19-A2-single-entry-transcript.json",
+    "Bytes": 62406,
+    "SHA256": "7808C97D9840AC84CD8BAD758E3CE775D973AB4B419E8C123B0AC8B2A55CE294"
+  },
+  {
+    "Path": "20-occupied-zero-and-super-modal-transcript.json",
+    "Bytes": 393651,
+    "SHA256": "85D9FEF80738657CD04795F84DA90B73A15E30E084C05BDF6CEDE50128645B5C"
+  },
+  {
+    "Path": "21-super-cancel-sync-close-transcript.json",
+    "Bytes": 137605,
+    "SHA256": "FB3459D8763D147F0AFEE8A48B60E5DF8F7EC6BE769440E27E38CBA9BAFBA653"
+  },
+  {
+    "Path": "22-retained-16rows-scroll-transcript.json",
+    "Bytes": 545701,
+    "SHA256": "F3FC1D87A60E6D186CC5EA71A35ECAD294D3B0FA22C025B81BE62B4EE6132262"
+  },
+  {
+    "Path": "23-retained-context-and-back-transcript.json",
+    "Bytes": 138738,
+    "SHA256": "76B6FB7F86C904D2ED905961E798BD96E3DF99989E0007201F632825B0A8FC75"
+  },
+  {
+    "Path": "24-retained-explicit-catalog-selection-transcript.json",
+    "Bytes": 461962,
+    "SHA256": "9F72F60EB077F33679B09494452790E16889DEE68FD51E5AF0215D0E616EC062"
+  },
+  {
+    "Path": "acceptance-matrix.json",
+    "Bytes": 3674,
+    "SHA256": "96F67373CF6EB17898F51601EA5CECBAC56C0AAE2E32AFF268FF0019419DE0DF"
+  },
+  {
+    "Path": "administrator-supervision-geometry.invalid-property-check.json",
+    "Bytes": 1545,
+    "SHA256": "CC21537BD76564B09E79D0DF668C9F451F74AB70198A57059E30566EA564A7BD"
+  },
+  {
+    "Path": "administrator-supervision-geometry.json",
+    "Bytes": 1827,
+    "SHA256": "8C48BAEFDA9A0DEC184CE3E9C1A39A176790836A64B2018EFCCCBEE5DF475DDB"
+  },
+  {
+    "Path": "after-artifact.json",
+    "Bytes": 321,
+    "SHA256": "260D60FAE667C683D9430CAC7D9CE5A17F64ECF1049DC4583546C7F4C6208C8D"
+  },
+  {
+    "Path": "after-history-external.json",
+    "Bytes": 236451,
+    "SHA256": "AF39F60C6C3CE60335DC3C175FCD379B32CFBE527FB3DB21B233149DB73A1C32"
+  },
+  {
+    "Path": "after-retained-closed-external.json",
+    "Bytes": 807022,
+    "SHA256": "963CD026579B001B38394A932F367E70248732C65CD9C6C95883D96546E90B2E"
+  },
+  {
+    "Path": "after-retained-external.json",
+    "Bytes": 807021,
+    "SHA256": "5D5FC68821835290149C77E3257D6AAADE2863E870D14D0608DAB40AB3FC5CB6"
+  },
+  {
+    "Path": "after-S1-external.json",
+    "Bytes": 220653,
+    "SHA256": "812B37B67DDDCD34E9725A5C612DF94C8E51FFBF648D7526B51053C27356F0E4"
+  },
+  {
+    "Path": "before-artifact.json",
+    "Bytes": 322,
+    "SHA256": "8AA61914C89731937AF334215B3BE0212383DBA3F2FAAD1B6909EEBE386A333D"
+  },
+  {
+    "Path": "before-business-summary.json",
+    "Bytes": 3172,
+    "SHA256": "B87BC81CADB556B193DB6BA01981A69B7ABC733218A47688DDFF7C07DF1BD712"
+  },
+  {
+    "Path": "before-history-external.json",
+    "Bytes": 214508,
+    "SHA256": "F8AE514E1E45DA75FAAC3E0F99FF328859EF86ECD2D8B9CC830DBB14824A4E91"
+  },
+  {
+    "Path": "before-protected-files.json",
+    "Bytes": 1470,
+    "SHA256": "DD6FABED82B20F49A781CE5E8790C21202A776356DA5290ED137F829542C9CC4"
+  },
+  {
+    "Path": "before-retained-external.json",
+    "Bytes": 807022,
+    "SHA256": "ECFA74556AAAF45DA0DEEB42B7025ABD90ECB12A61138648D2F21738BF7BD574"
+  },
+  {
+    "Path": "before-runtime.json",
+    "Bytes": 4,
+    "SHA256": "A5338D955B09046EC0B16F3A9625B7955C763AAE07DC722E474E6078745F932F"
+  },
+  {
+    "Path": "calls/01-admin-supervision.calls.json",
+    "Bytes": 3559,
+    "SHA256": "7EEBFD177691E1FE1C41D032998C6131D70CC4CF8DAAA7E3E83699E0D870D56E"
+  },
+  {
+    "Path": "calls/02-admin-modal.calls.json",
+    "Bytes": 2341,
+    "SHA256": "B2E27DF29C8763D56EAC25A6AC77F75DDCAAF47C0A284021F9D68CDB85C884DF"
+  },
+  {
+    "Path": "calls/03-stock-draft-checks.calls.json",
+    "Bytes": 5573,
+    "SHA256": "541EB10B224EE3F35AB71B3F5092C49CE105ED39157240C751AD3643AA188AA6"
+  },
+  {
+    "Path": "calls/04-stock-guard-state-corrected.calls.json",
+    "Bytes": 3323,
+    "SHA256": "808B422B9ABE11B1446082BE475A98B51C0EF82777E84AD7521CC18FC6E472D5"
+  },
+  {
+    "Path": "calls/05-normal-close-session1.calls.json",
+    "Bytes": 277,
+    "SHA256": "951186B42E18AA0597247104A8E05375705860FD5308E6158A84FACB1D061444"
+  },
+  {
+    "Path": "calls/06-spring-prep.calls.json",
+    "Bytes": 7031,
+    "SHA256": "F3951B7A6A04067F090BA64767B6F9F47EDBCA6352A7180790264B1045FA5463"
+  },
+  {
+    "Path": "calls/07-note-limit-open.calls.json",
+    "Bytes": 2057,
+    "SHA256": "DDCACD0DE7FCCC069AE079F47CC99E5BD3A58430ECA7DF46FFC867403209239D"
+  },
+  {
+    "Path": "calls/08-note-cancel-and-reprepare.calls.json",
+    "Bytes": 4997,
+    "SHA256": "D0FB650E1923A3A699DE7F7221DD56C5CC10230A7A1DF39A402A534B0C8D42A2"
+  },
+  {
+    "Path": "calls/09-S1-single-save.calls.json",
+    "Bytes": 500,
+    "SHA256": "20533DD7732EA04E77F18D4C79EF17E17801FF0FFA6340DCFBA56B66459D6549"
+  },
+  {
+    "Path": "calls/10-S1-replay-and-stale.calls.json",
+    "Bytes": 2989,
+    "SHA256": "15D4C9232FAE97D6E6785EAB62C2A20F8BB36F1FBD9838D6B221E30F797D2151"
+  },
+  {
+    "Path": "calls/11-normal-close-session2.calls.json",
+    "Bytes": 277,
+    "SHA256": "1AF88499E4598305BE2B8BAD3D20C119AD9A7C40DC2E599ADC52665D189CC958"
+  },
+  {
+    "Path": "calls/12-S16-allocation-draft-and-popup.calls.json",
+    "Bytes": 4199,
+    "SHA256": "87F62634F7ACE772AB0DE09EFAD42911D06A6A64992C64CFAB2D7FFEF0246CDD"
+  },
+  {
+    "Path": "calls/13-S16-product-popup.calls.json",
+    "Bytes": 902,
+    "SHA256": "3CB94858A56A2C496333BDC5883EEEFC9961731F1B8C292C2DF7EA2D69617145"
+  },
+  {
+    "Path": "calls/14-S16-allocation-capacity5.calls.json",
+    "Bytes": 775,
+    "SHA256": "95A24318C8CF2D2A1918880C74FC7A84F8486F8A3632F69B9859DC457A45D967"
+  },
+  {
+    "Path": "calls/15-S16-single-allocation.calls.json",
+    "Bytes": 600,
+    "SHA256": "4BE5EBE7AFB8C520322A44E0748AE9D1F4A71A655E6475DC910FF9FEBC363348"
+  },
+  {
+    "Path": "calls/16-A2-allocation-prep.calls.json",
+    "Bytes": 1022,
+    "SHA256": "F0E31A59229A8EFD097484D0EF363B96699DEC5BE97E81E5366D3C47D0D08778"
+  },
+  {
+    "Path": "calls/17-A2-single-allocation.calls.json",
+    "Bytes": 607,
+    "SHA256": "64C3D1341287F445EE6348D215918883CD05030D36BA54B56BC2D57326397A61"
+  },
+  {
+    "Path": "calls/18-A2-draft-cancel-and-prepare.calls.json",
+    "Bytes": 5113,
+    "SHA256": "982BE995383D49B6046E6B0ABC9FEF16FE04D61E464A045FA08E24F4AC3206B0"
+  },
+  {
+    "Path": "calls/19-A2-single-entry.calls.json",
+    "Bytes": 470,
+    "SHA256": "BAD7D9C618E21C513A4261B938AAC481A67632B6303E241EF8B5BE0A2793C4AD"
+  },
+  {
+    "Path": "calls/20-occupied-zero-and-super-modal.calls.json",
+    "Bytes": 5958,
+    "SHA256": "693542E2BF38F39B3D7E64495F61093D5A01BDE745D289EB27EED1B0D9DEA535"
+  },
+  {
+    "Path": "calls/21-super-cancel-sync-close.calls.json",
+    "Bytes": 1561,
+    "SHA256": "3E887F6F96584820464000CEC6815C223BC97E36753213C6215B9CCA74B96A10"
+  },
+  {
+    "Path": "calls/22-retained-16rows-scroll.calls.json",
+    "Bytes": 3935,
+    "SHA256": "9DE70AE4D2D242997DB43B8E9390868501C5B6BE8611E46E7907F9DA8F953BC6"
+  },
+  {
+    "Path": "calls/23-retained-context-and-back.calls.json",
+    "Bytes": 4847,
+    "SHA256": "510D2E50F5954BD226E7DC219C912FC79F2FF00F024657DFBA46FFA3E7026870"
+  },
+  {
+    "Path": "calls/24-retained-explicit-catalog-selection.calls.json",
+    "Bytes": 5068,
+    "SHA256": "7FE98418F0D7A8AF459EE02A51567F23FBC64523C3907C617744E91C25A2EF96"
+  },
+  {
+    "Path": "Check-SecretRedaction.ps1",
+    "Bytes": 2686,
+    "SHA256": "62169A14369C4EC670EB4D5E2F3A44FC2C5C674BF1F6C75B1A19A0A0BF21E98E"
+  },
+  {
+    "Path": "final-closure.json",
+    "Bytes": 16744,
+    "SHA256": "23151D3B8014EAE4C728ABC34CEF5D349A9E958EA090ABEA33AA8BC13B8B2BBB"
+  },
+  {
+    "Path": "independent-review.md",
+    "Bytes": 14730,
+    "SHA256": "08E1EDF5D17AB24384944B32E8E2C0C1040C6E035A4890108A74B3AE18B2F397"
+  },
+  {
+    "Path": "Invoke-McpScript.ps1",
+    "Bytes": 1203,
+    "SHA256": "4C4CDBEBBF4C8D4CCE6508CC676C2B4AB7CE74BAB47BC8B607D9C8B66FF0751B"
+  },
+  {
+    "Path": "native-frame-index.json",
+    "Bytes": 2088,
+    "SHA256": "54C1E83365C032D854E01E9A6F92BC687DB480646C1154EE5B596A55ABC30A2A"
+  },
+  {
+    "Path": "native/administrator-account-modal-default1000.geometry.json",
+    "Bytes": 417,
+    "SHA256": "4D40E8A1B62E7C5B3E010197D064C4ACE09C23DDA2DA0292954A66FC78FEBF06"
+  },
+  {
+    "Path": "native/administrator-account-modal-default1000.jpg",
+    "Bytes": 122327,
+    "SHA256": "03888FCEF668225D59E6130469B8E8970D2B02214ABD1069FA82D95D7C995BE8"
+  },
+  {
+    "Path": "native/administrator-allocation-position-open--popup1.jpg",
+    "Bytes": 31553,
+    "SHA256": "D0B6BC76D985D09D822677BDBE77A9B2A439CE6F058528B2C20522B29CAC044D"
+  },
+  {
+    "Path": "native/administrator-allocation-position-open.geometry.json",
+    "Bytes": 562,
+    "SHA256": "169EF4A28671C1E7F906C51176143362D820A1AC82B855C028F5C4385C97277D"
+  },
+  {
+    "Path": "native/administrator-allocation-position-open.jpg",
+    "Bytes": 156097,
+    "SHA256": "F347A2893EEB0F6493B6ACB8B817FB467DB2C3BB348070E21BDC5608DA7039D4"
+  },
+  {
+    "Path": "native/administrator-allocation-product-open--popup1.jpg",
+    "Bytes": 9123,
+    "SHA256": "816775E2E5DF87F6FE50A58F51BCBFC480288571B5DE6F686ADDB3CD71F4E920"
+  },
+  {
+    "Path": "native/administrator-allocation-product-open.geometry.json",
+    "Bytes": 561,
+    "SHA256": "E6940FDCDC2253CDE1FDF08B79874131E0E637BB2730FBBCB8C2C42F919CCE91"
+  },
+  {
+    "Path": "native/administrator-allocation-product-open.jpg",
+    "Bytes": 162705,
+    "SHA256": "C879F9E4C41DC5C85A29F63A4388148CF9126532A21EC0CA65D3BFCB07E75640"
+  },
+  {
+    "Path": "native/administrator-locker-A2-entry-save-cancel.geometry.json",
+    "Bytes": 417,
+    "SHA256": "61C62E9D2C2A6AB54897BACA2DEAD571AE182733D0025A60155B12EC8FB07FF1"
+  },
+  {
+    "Path": "native/administrator-locker-A2-entry-save-cancel.jpg",
+    "Bytes": 179007,
+    "SHA256": "0DFA8CD14D388F1EABD25751E2C91C76BE3033CAD6D6D219D417CD4E2F2C8256"
+  },
+  {
+    "Path": "native/administrator-supervision.geometry.json",
+    "Bytes": 536,
+    "SHA256": "4C842CE6DF49E162EFA481C4693F2569A456217EC47B36FD897B645949FEA63D"
+  },
+  {
+    "Path": "native/administrator-supervision.jpg",
+    "Bytes": 93425,
+    "SHA256": "5775B184FE12555AB92D9C941057FE6D96BBC837457BDD91570D4DAF72738F22"
+  },
+  {
+    "Path": "native/operator-spring-save-cancel-round-controls.geometry.json",
+    "Bytes": 417,
+    "SHA256": "4F7122DC73C3D423E4AE87EA09C3385BB5CEEED5B8BC409B6D74DC226B4B3FE8"
+  },
+  {
+    "Path": "native/operator-spring-save-cancel-round-controls.jpg",
+    "Bytes": 123225,
+    "SHA256": "4125F7B058FF7B76DD88BE7710B47B5E341D58CE39898233917020AEE789D498"
+  },
+  {
+    "Path": "native/operator-stock-note-128-multiline.geometry.json",
+    "Bytes": 417,
+    "SHA256": "4F7122DC73C3D423E4AE87EA09C3385BB5CEEED5B8BC409B6D74DC226B4B3FE8"
+  },
+  {
+    "Path": "native/operator-stock-note-128-multiline.jpg",
+    "Bytes": 101272,
+    "SHA256": "2E649D1A9F9DA672F5543150A1EBEB88E752CD73B9B5CE4C42EAFC39E36A779F"
+  },
+  {
+    "Path": "native/retained-stock-scroll-S16-draft-preserved.geometry.json",
+    "Bytes": 417,
+    "SHA256": "A4CE66F2522B3523DE6ADA6FFA25784144565F02EE5BFA24729279B93AEFCE73"
+  },
+  {
+    "Path": "native/retained-stock-scroll-S16-draft-preserved.jpg",
+    "Bytes": 192162,
+    "SHA256": "F31DB1ACC83755BE6C339AFC0676C3F0E7DFB702FE8E9A013EECBFC3F756165F"
+  },
+  {
+    "Path": "native/session01-observed-input-only-idle.jpg",
+    "Bytes": 114715,
+    "SHA256": "EEF25CBE9221C080F980C5236313929B21659EC423DDE2996C1FBEFBC52F6F5A"
+  },
+  {
+    "Path": "native/superuser-account-modal-four-roles.geometry.json",
+    "Bytes": 417,
+    "SHA256": "61C62E9D2C2A6AB54897BACA2DEAD571AE182733D0025A60155B12EC8FB07FF1"
+  },
+  {
+    "Path": "native/superuser-account-modal-four-roles.jpg",
+    "Bytes": 123912,
+    "SHA256": "84A3BA5842D8FA630AB7AF3AE54BA51FA0D9C102B1DE95D59A1B1873B385C5C9"
+  },
+  {
+    "Path": "own-loaded-module-bindings.json",
+    "Bytes": 1707,
+    "SHA256": "0668B71B3B341A3FFF4A669219F381CF06350E06B23094FCDA8338683D671CD0"
+  },
+  {
+    "Path": "probe-binding-current.json",
+    "Bytes": 460,
+    "SHA256": "F249BFC9E0BDF669B1BBF4CCEBB7A19B304C6BFD49581E1DB9115884FAC8975F"
+  },
+  {
+    "Path": "probe-binding.json",
+    "Bytes": 460,
+    "SHA256": "00AF03A29B55906CDC739D4477E21E15D1586B1AA78B7FADA0BB9187B6627601"
+  },
+  {
+    "Path": "redaction-check.json",
+    "Bytes": 455,
+    "SHA256": "82A87F11799E1C0BD8E01449A9F3F290117D9DED87D6D6A88C51118577F18565"
+  },
+  {
+    "Path": "runtime-session1/application-cleanup.json",
+    "Bytes": 215,
+    "SHA256": "96B7E39AD5471C1181AADF84D2CF755844FF847FC37F94014CEB3FEBC571C44B"
+  },
+  {
+    "Path": "runtime-session1/application-smoke.json",
+    "Bytes": 5097,
+    "SHA256": "3D5CB83D9A7833EA1623DCEC2089611155C45EDEC41020062F0AA24FA519AD0A"
+  },
+  {
+    "Path": "runtime-session1/idle-media-lifecycle.json",
+    "Bytes": 23830,
+    "SHA256": "5ADF850E59FF237B9145FFBDA18F6A4F91830A2E9F1FBC7BE14251B673678D53"
+  },
+  {
+    "Path": "runtime-session1/launcher-ownership.json",
+    "Bytes": 678,
+    "SHA256": "75EBE1FDDBF44E0DD7AD6E40B09B8D79748C6056967C1877975A11517B16CEBB"
+  },
+  {
+    "Path": "runtime-session1/operations-cleanup.json",
+    "Bytes": 324,
+    "SHA256": "023475F517B5D7F3FD5BE7262E586FAF40402660CE95C79BF43968CAE948DFD8"
+  },
+  {
+    "Path": "runtime-session1/serial-lifecycle.json",
+    "Bytes": 2,
+    "SHA256": "4F53CDA18C2BAA0C0354BB5F9A3ECBE5ED12AB4D8E11BA873C2F11161202B945"
+  },
+  {
+    "Path": "runtime-session1/ui-completions.json",
+    "Bytes": 2,
+    "SHA256": "4F53CDA18C2BAA0C0354BB5F9A3ECBE5ED12AB4D8E11BA873C2F11161202B945"
+  },
+  {
+    "Path": "runtime-session2/application-cleanup.json",
+    "Bytes": 215,
+    "SHA256": "20EE820790373AC3019771CD6E2E99D67E68E90A391F902C557696A5CEB77E8A"
+  },
+  {
+    "Path": "runtime-session2/application-smoke.json",
+    "Bytes": 5095,
+    "SHA256": "41659120C9E7EC03D6C27C2FA7CCCC29C5BE8FF2C7CBA883973D49C1BCBD3F67"
+  },
+  {
+    "Path": "runtime-session2/idle-media-lifecycle.json",
+    "Bytes": 5340,
+    "SHA256": "A7223E3AFDEB0CB601D18392F45BB38751A4ACC25F3F7FFFD5793C63C61E6BFF"
+  },
+  {
+    "Path": "runtime-session2/launcher-ownership.json",
+    "Bytes": 677,
+    "SHA256": "5D8A4986A32F6B7CC59817BB197AE2152A58FBF4F97C759645D1BBF2B5AE175C"
+  },
+  {
+    "Path": "runtime-session2/operations-cleanup.json",
+    "Bytes": 324,
+    "SHA256": "023475F517B5D7F3FD5BE7262E586FAF40402660CE95C79BF43968CAE948DFD8"
+  },
+  {
+    "Path": "runtime-session2/serial-lifecycle.json",
+    "Bytes": 2,
+    "SHA256": "4F53CDA18C2BAA0C0354BB5F9A3ECBE5ED12AB4D8E11BA873C2F11161202B945"
+  },
+  {
+    "Path": "runtime-session2/ui-completions.json",
+    "Bytes": 2,
+    "SHA256": "4F53CDA18C2BAA0C0354BB5F9A3ECBE5ED12AB4D8E11BA873C2F11161202B945"
+  },
+  {
+    "Path": "runtime-session3/application-cleanup.json",
+    "Bytes": 215,
+    "SHA256": "F7D1868F8D90D18C2C6E3846B9704458F39E30DEC89D5A17CBB7DD16475A4EB0"
+  },
+  {
+    "Path": "runtime-session3/application-smoke.json",
+    "Bytes": 5099,
+    "SHA256": "6B34848E48714356571E29B68118C30BE94822A648F8523CD5666878F24F81D8"
+  },
+  {
+    "Path": "runtime-session3/idle-media-lifecycle.json",
+    "Bytes": 7782,
+    "SHA256": "57FCCDD067587B9AEC51F22EA86E01334BAA99D106EA1349E5DA6F0ACB7CE5F3"
+  },
+  {
+    "Path": "runtime-session3/launcher-ownership.json",
+    "Bytes": 678,
+    "SHA256": "71A165399D3EE7A066FD00C4531F5327971F112E59106CCF60F03DFAC497A34D"
+  },
+  {
+    "Path": "runtime-session3/operations-cleanup.json",
+    "Bytes": 324,
+    "SHA256": "023475F517B5D7F3FD5BE7262E586FAF40402660CE95C79BF43968CAE948DFD8"
+  },
+  {
+    "Path": "runtime-session3/serial-lifecycle.json",
+    "Bytes": 2,
+    "SHA256": "4F53CDA18C2BAA0C0354BB5F9A3ECBE5ED12AB4D8E11BA873C2F11161202B945"
+  },
+  {
+    "Path": "runtime-session3/ui-completions.json",
+    "Bytes": 2,
+    "SHA256": "4F53CDA18C2BAA0C0354BB5F9A3ECBE5ED12AB4D8E11BA873C2F11161202B945"
+  },
+  {
+    "Path": "runtime-session4/application-cleanup.json",
+    "Bytes": 215,
+    "SHA256": "A509DBD278602070829A3B89812CDF1BBCFD199500ACFC31CF250AE5225D7B2B"
+  },
+  {
+    "Path": "runtime-session4/application-smoke.json",
+    "Bytes": 5095,
+    "SHA256": "54A1D873BB9603BD469C7267B881233719EAD216213FD5EFEF7D885DCB8C43A4"
+  },
+  {
+    "Path": "runtime-session4/idle-media-lifecycle.json",
+    "Bytes": 6242,
+    "SHA256": "33681153EF4720DD957F756A5485E092D676279DD152CE96120A12D49FCE387B"
+  },
+  {
+    "Path": "runtime-session4/launcher-ownership.json",
+    "Bytes": 678,
+    "SHA256": "D43268795577F9E112E44BC4C57CC257DB4C14DD608929875EB53E43140FDF06"
+  },
+  {
+    "Path": "runtime-session4/operations-cleanup.json",
+    "Bytes": 324,
+    "SHA256": "023475F517B5D7F3FD5BE7262E586FAF40402660CE95C79BF43968CAE948DFD8"
+  },
+  {
+    "Path": "runtime-session4/serial-lifecycle.json",
+    "Bytes": 2,
+    "SHA256": "4F53CDA18C2BAA0C0354BB5F9A3ECBE5ED12AB4D8E11BA873C2F11161202B945"
+  },
+  {
+    "Path": "runtime-session4/ui-completions.json",
+    "Bytes": 2,
+    "SHA256": "4F53CDA18C2BAA0C0354BB5F9A3ECBE5ED12AB4D8E11BA873C2F11161202B945"
+  },
+  {
+    "Path": "sql-history-closure.json",
+    "Bytes": 570,
+    "SHA256": "19494DB945A63A67987390F32E26D65948BF72EBAE8B762673ECC0031F172F69"
+  },
+  {
+    "Path": "sql-retained-closure.json",
+    "Bytes": 570,
+    "SHA256": "59936B29082B80171944343B4C30CFC3E5C1E6FC16EB12E1A3F931D1524740E3"
+  },
+  {
+    "Path": "transcript-index.json",
+    "Bytes": 3524,
+    "SHA256": "FE083D5EFBFEA2E493AF03A97AC417FCB1F8E197557F1084F88F998146E569D3"
+  },
+  {
+    "Path": "Verify-Artifact.ps1",
+    "Bytes": 3052,
+    "SHA256": "B2B098E4D51DB5DEBC7AB8D1BCC6165ACE433893F8B169761D4ED8587ED892A8"
+  },
+  {
+    "Path": "Verify-Closure.ps1",
+    "Bytes": 10335,
+    "SHA256": "93839AE86C207AA278FC0B1D8334A5E2E709B0D64891BD16256CD8E896F0522A"
+  }
+]

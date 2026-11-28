@@ -1,0 +1,54 @@
+{
+  "Utc": "2026-11-28T12:59:03.9599216+00:00",
+  "Passed": true,
+  "ObserverExitCode": 0,
+  "NormalBeforePhaseClosed": true,
+  "ActivationPerformed": false,
+  "ApplicationRecoveryPerformed": false,
+  "AllSixCurrentAndPairedBackupFilesUnchanged": [
+    {
+      "Path": "installation.json",
+      "Sha256": "882C12D0B870FE7EEC5777F312C2D0D69E2E78A3FD1BE6EF676CD1763A09EA3E",
+      "MatchesBeforeAndBackup": true
+    },
+    {
+      "Path": "marketplace.accdb",
+      "Sha256": "7A18172544915A93C177130DD4F825D4DBF22656F02AAE75DF05474666A8DD44",
+      "MatchesBeforeAndBackup": true
+    },
+    {
+      "Path": "pcb-a-journal.json",
+      "Sha256": "1EA36033B0CF6644AFE86957B8DA248D6C10398B68413AAD606AAE13A5C2DC7E",
+      "MatchesBeforeAndBackup": true
+    },
+    {
+      "Path": "pcb-b-journal.json",
+      "Sha256": "9CA3D605BBFD34331FC9F6C486F17059E903B275EB520734204656F307FB673F",
+      "MatchesBeforeAndBackup": true
+    },
+    {
+      "Path": "fresh-demo.dpapi",
+      "Sha256": "33A99035A8CF84C7E32E4EEBC94BE808327684EC0C3EF38EAFB7EE2D0A2BF9A4",
+      "MatchesBeforeAndBackup": true
+    },
+    {
+      "Path": "identity.dpapi",
+      "Sha256": "2776AB41A9AE1418CA7162A69852314FFB00E13327F0DE5BEB2358C46A54294E",
+      "MatchesBeforeAndBackup": true
+    }
+  ],
+  "ExclusiveFiles": [
+    {
+      "File": "marketplace.accdb",
+      "ExclusiveRead": true
+    },
+    {
+      "File": "marketplace.accdb.writer.lock",
+      "ExclusiveRead": true
+    }
+  ],
+  "RemainingProcesses": [],
+  "AccessLockFileCount": 0,
+  "NoProviderReuse": "All observer connections disposed, process exited, app SQL connection pooling disabled; no open provider task retained. SQL DMV not queried by this bounded observer.",
+  "State": "WAITING explicit root ACTIVATION GO; no provider/app/DDL/business actions admitted next"
+}

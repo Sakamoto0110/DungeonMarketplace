@@ -1,0 +1,91 @@
+{
+  "UserId": "94688d22-1be4-44ca-a936-6554274a4fe7",
+  "PurchaseId": "6e3532a6-0a88-488f-b54e-8745eb771287",
+  "PostedCredits": 1000.0,
+  "ActiveHolds": 0,
+  "HoldRows": [
+    {
+      "UnitId": "d7624e23-5d24-420a-b47d-3d1529deec30",
+      "UserId": "94688d22-1be4-44ca-a936-6554274a4fe7",
+      "SlotId": "cac6ac36-eb15-4119-882d-857561a83bd6",
+      "Credits": 10,
+      "Quantity": 1,
+      "Status": 2
+    },
+    {
+      "UnitId": "36240e4e-2479-4aa6-9f67-57f4e9224b3d",
+      "UserId": "94688d22-1be4-44ca-a936-6554274a4fe7",
+      "SlotId": "cac6ac36-eb15-4119-882d-857561a83bd6",
+      "Credits": 10,
+      "Quantity": 1,
+      "Status": 2
+    },
+    {
+      "UnitId": "b54348ea-cb6d-43d5-9966-f3cb5f9a6935",
+      "UserId": "94688d22-1be4-44ca-a936-6554274a4fe7",
+      "SlotId": "cac6ac36-eb15-4119-882d-857561a83bd6",
+      "Credits": 10,
+      "Quantity": 1,
+      "Status": 2
+    }
+  ],
+  "Purchase": {
+    "PurchaseId": "6e3532a6-0a88-488f-b54e-8745eb771287",
+    "UserId": "94688d22-1be4-44ca-a936-6554274a4fe7",
+    "SlotId": "cac6ac36-eb15-4119-882d-857561a83bd6",
+    "OperationId": "e09913a7-8fc6-44d5-8833-683580e97230",
+    "RequestedQuantity": 3,
+    "UnitPrice": 10,
+    "State": 3,
+    "CreatedUtc": "2026-11-25T10:23:41.8912792-03:00",
+    "UpdatedUtc": "2026-11-25T10:23:42.0612819-03:00"
+  },
+  "Units": [
+    {
+      "UnitId": "d7624e23-5d24-420a-b47d-3d1529deec30",
+      "PurchaseId": "6e3532a6-0a88-488f-b54e-8745eb771287",
+      "UnitIndex": 1,
+      "AttemptId": "af71c9f9-950d-4c8d-ac39-6c2feb44b613",
+      "State": 3,
+      "UnitPrice": 10
+    },
+    {
+      "UnitId": "36240e4e-2479-4aa6-9f67-57f4e9224b3d",
+      "PurchaseId": "6e3532a6-0a88-488f-b54e-8745eb771287",
+      "UnitIndex": 2,
+      "AttemptId": "",
+      "State": 4,
+      "UnitPrice": 10
+    },
+    {
+      "UnitId": "b54348ea-cb6d-43d5-9966-f3cb5f9a6935",
+      "PurchaseId": "6e3532a6-0a88-488f-b54e-8745eb771287",
+      "UnitIndex": 3,
+      "AttemptId": "",
+      "State": 4,
+      "UnitPrice": 10
+    }
+  ],
+  "Attempt": [
+    {
+      "AttemptId": "af71c9f9-950d-4c8d-ac39-6c2feb44b613",
+      "UnitId": "d7624e23-5d24-420a-b47d-3d1529deec30",
+      "BoardId": "PCB-A",
+      "Address": 0,
+      "DurationMs": 2500,
+      "StartedUtc": "2026-11-25T10:23:41.964535-03:00",
+      "Outcome": 1,
+      "ReasonCode": "RejectedBeforeTransport",
+      "ObservedUtc": "2026-11-25T10:23:42.000697-03:00"
+    }
+  ],
+  "SpringOnHand": 6,
+  "DebitRows": 0,
+  "DispenseMovements": 0,
+  "TotalOutboxEvents": 34,
+  "PurchaseOutboxEvents": 12,
+  "RemoteReceipts": 0,
+  "ObservedBeforeSnapshot": false,
+  "BeforeInterpretation": "No pre-purchase independent snapshot exists; initial1000 grant and unchangedstock6 reconstructed from immutable welcome/replenishment facts and observed post-state",
+  "TransportEvidence": "No serial journal or transport TX/RX observation; adapter persisted RejectedBeforeTransport/NoEffect; emulator independent counter not yet captured"
+}

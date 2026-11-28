@@ -1,0 +1,65 @@
+{
+  "Artifact": "frozen16b",
+  "Disposition": "ACCEPTED_SCOPED",
+  "CorrectionResolved": true,
+  "CurrentArtifact": {
+    "McpCalls": 12,
+    "Passed": 12,
+    "Tools": 22,
+    "ClosureChecks": 59,
+    "NativeFrames": 1,
+    "SelectedLocalAndRemoteSetsUnchanged": 26,
+    "AdditionalStockCommands": 0
+  },
+  "ReusedOriginal16": {
+    "EvidenceFiles": 125,
+    "OriginalMcpCalls": 161,
+    "ExpectedAssertionsPassed": 158,
+    "PreservedFailedPreconditions": 3,
+    "ClosureChecks": 103,
+    "OriginalImageFiles": 12,
+    "AuthorizedStockCommands": 4,
+    "AdditionalMovements": 2,
+    "RelabeledAs16bExecution": false,
+    "OriginalSealSHA256": "837B581A4DA11B3F7FD251FF018C659CDA4C31A172B44C6B1A3AF85E5F218742"
+  },
+  "Native": {
+    "Path": "native/corrected-stock-note-native-1080x1872.jpg",
+    "Width": 1080,
+    "Height": 1872,
+    "OriginX": 2560,
+    "OriginY": -348,
+    "CorrectInstruction": true,
+    "PositiveButton": "Usar observação",
+    "CancelButton": "Cancelar",
+    "OnlyReadOnlyComputerUse": true
+  },
+  "Preservation": {
+    "Accounts": 213,
+    "Ledger": 4,
+    "LedgerSum": 3037,
+    "Movements": 16,
+    "Events": 342,
+    "Receipts": 342,
+    "ProtectedFilesUnchanged": 6,
+    "PendingWorkers": 0,
+    "OpenProviders": 0,
+    "ScrollWatchers": 0,
+    "Runtime": 0,
+    "ScopedSqlSessions": 0,
+    "SharedSqlRunning": true
+  },
+  "FailedFocusedChecks": [],
+  "PendingUnqualified": [
+    "Physical touch",
+    "Unobserved transient visual states",
+    "Standalone Busy/disabled or held-only fixtures",
+    "Uninjected stock refresh-failure path"
+  ],
+  "Deferred": [
+    "Catalog/help redesign",
+    "Previous-installation migration",
+    "Physical PCB work",
+    "Unrelated runtime"
+  ]
+}

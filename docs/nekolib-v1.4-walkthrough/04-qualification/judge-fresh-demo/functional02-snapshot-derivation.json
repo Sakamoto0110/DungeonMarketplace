@@ -1,0 +1,447 @@
+{
+  "Utc": "2026-11-25T13:45:11.8179468+00:00",
+  "Scope": "Independent calculation over saved external SELECT-only snapshots; no provider connection",
+  "Snapshots": [
+    {
+      "Phase": "AfterBusiness",
+      "File": "after-functional02-business-readonly.json",
+      "Utc": "2026-11-25T10:37:02.2297232-03:00",
+      "TerminalId": "DMP-FRESH-b20791f32c034ba7",
+      "DatabaseName": "DungeonMarketplace_FreshDemo_b20791f32c034ba7",
+      "UserPosted": 945.0,
+      "UserWelcomeRows": 1,
+      "UserChargeRows": 4,
+      "UserChargeSum": -55.0,
+      "UserPurchaseCount": 2,
+      "ActiveUserHolds": 0,
+      "Slots": [
+        {
+          "Label": "S1",
+          "SlotId": "cac6ac36-eb15-4119-882d-857561a83bd6",
+          "OnHand": 3,
+          "ExemplarId": null
+        },
+        {
+          "Label": "A1",
+          "SlotId": "5bc6665a-69f5-4c36-b2b6-83af111dfb7d",
+          "OnHand": 0,
+          "ExemplarId": null
+        }
+      ],
+      "LocalEventCount": 74,
+      "RemoteReceiptCount": 74,
+      "DistinctRemoteReceipts": 74,
+      "RemoteReceiptMismatchCount": 0,
+      "RemoteReceiptMismatches": [],
+      "MissingRemoteEventIds": [],
+      "LocalStateCounts": [
+        {
+          "Name": "2",
+          "Count": 74
+        }
+      ],
+      "LocalLedgerRows": 8,
+      "RemoteLedgerRows": 8,
+      "DistinctRemoteLedgerEffects": 8,
+      "ProjectionChecks": [
+        {
+          "LocalTable": "LedgerRow",
+          "RemoteTable": "DmpLedgerRow",
+          "ComparedRemoteRows": 8,
+          "MismatchCount": 0,
+          "Mismatches": []
+        },
+        {
+          "LocalTable": "MovementRow",
+          "RemoteTable": "DmpMovementRow",
+          "ComparedRemoteRows": 6,
+          "MismatchCount": 0,
+          "Mismatches": []
+        },
+        {
+          "LocalTable": "PurchaseRow",
+          "RemoteTable": "DmpPurchaseRow",
+          "ComparedRemoteRows": 3,
+          "MismatchCount": 0,
+          "Mismatches": []
+        },
+        {
+          "LocalTable": "UnitRow",
+          "RemoteTable": "DmpUnitRow",
+          "ComparedRemoteRows": 7,
+          "MismatchCount": 0,
+          "Mismatches": []
+        },
+        {
+          "LocalTable": "HoldRow",
+          "RemoteTable": "DmpHoldRow",
+          "ComparedRemoteRows": 7,
+          "MismatchCount": 0,
+          "Mismatches": []
+        },
+        {
+          "LocalTable": "SlotRow",
+          "RemoteTable": "DmpSlotRow",
+          "ComparedRemoteRows": 2,
+          "MismatchCount": 12,
+          "Mismatches": [
+            {
+              "Key": "5bc6665a-69f5-4c36-b2b6-83af111dfb7d",
+              "Field": "MissingColumn:Kind"
+            },
+            {
+              "Key": "5bc6665a-69f5-4c36-b2b6-83af111dfb7d",
+              "Field": "MissingColumn:BoardId"
+            },
+            {
+              "Key": "5bc6665a-69f5-4c36-b2b6-83af111dfb7d",
+              "Field": "MissingColumn:Address"
+            },
+            {
+              "Key": "5bc6665a-69f5-4c36-b2b6-83af111dfb7d",
+              "Field": "MissingColumn:ProductId"
+            },
+            {
+              "Key": "5bc6665a-69f5-4c36-b2b6-83af111dfb7d",
+              "Field": "MissingColumn:ExemplarId"
+            },
+            {
+              "Key": "5bc6665a-69f5-4c36-b2b6-83af111dfb7d",
+              "Field": "MissingColumn:Capacity"
+            },
+            {
+              "Key": "cac6ac36-eb15-4119-882d-857561a83bd6",
+              "Field": "MissingColumn:Kind"
+            },
+            {
+              "Key": "cac6ac36-eb15-4119-882d-857561a83bd6",
+              "Field": "MissingColumn:BoardId"
+            },
+            {
+              "Key": "cac6ac36-eb15-4119-882d-857561a83bd6",
+              "Field": "MissingColumn:Address"
+            },
+            {
+              "Key": "cac6ac36-eb15-4119-882d-857561a83bd6",
+              "Field": "MissingColumn:ProductId"
+            },
+            {
+              "Key": "cac6ac36-eb15-4119-882d-857561a83bd6",
+              "Field": "MissingColumn:ExemplarId"
+            },
+            {
+              "Key": "cac6ac36-eb15-4119-882d-857561a83bd6",
+              "Field": "MissingColumn:Capacity"
+            }
+          ]
+        }
+      ],
+      "OldFailedPurchaseCount": 1,
+      "OldFailedPurchaseState": 3,
+      "OldFailedAttemptCount": 1,
+      "OldFailedAttemptReason": "RejectedBeforeTransport"
+    },
+    {
+      "Phase": "OfflineStopped",
+      "File": "offline-stopped-before-sync-readonly.json",
+      "Utc": "2026-11-25T10:37:24.4884772-03:00",
+      "TerminalId": "DMP-FRESH-b20791f32c034ba7",
+      "DatabaseName": "DungeonMarketplace_FreshDemo_b20791f32c034ba7",
+      "UserPosted": 935.0,
+      "UserWelcomeRows": 1,
+      "UserChargeRows": 5,
+      "UserChargeSum": -65.0,
+      "UserPurchaseCount": 3,
+      "ActiveUserHolds": 0,
+      "Slots": [
+        {
+          "Label": "S1",
+          "SlotId": "cac6ac36-eb15-4119-882d-857561a83bd6",
+          "OnHand": 2,
+          "ExemplarId": null
+        },
+        {
+          "Label": "A1",
+          "SlotId": "5bc6665a-69f5-4c36-b2b6-83af111dfb7d",
+          "OnHand": 0,
+          "ExemplarId": null
+        }
+      ],
+      "LocalEventCount": 85,
+      "RemoteReceiptCount": 74,
+      "DistinctRemoteReceipts": 74,
+      "RemoteReceiptMismatchCount": 0,
+      "RemoteReceiptMismatches": [],
+      "MissingRemoteEventIds": [
+        "dccbfa94-a44c-41ed-978a-a9ccbdb089ef",
+        "9c5153ff-d3f3-44f0-a5ce-fc3091642368",
+        "13fc7f62-c0d9-476e-a17f-e9f9c4234749",
+        "34d34d49-e024-423a-bbbd-2246ed160e3c",
+        "5ae09e5c-2f72-427c-a161-a843a5ad5efe",
+        "778c404e-0ec4-4693-b3fb-564829f3ba79",
+        "4488de06-e859-45ac-8cff-00c18187005d",
+        "7eb1f0a0-e396-4df9-ba61-62349bf60475",
+        "4fac5134-b847-4b43-b3cf-9c9b231d52ba",
+        "66f7feeb-dc2b-4057-aae9-642f8e1550ec",
+        "f885c34f-a153-4a2e-9890-cfc3714db985"
+      ],
+      "LocalStateCounts": [
+        {
+          "Name": "0",
+          "Count": 11
+        },
+        {
+          "Name": "2",
+          "Count": 74
+        }
+      ],
+      "LocalLedgerRows": 9,
+      "RemoteLedgerRows": 8,
+      "DistinctRemoteLedgerEffects": 8,
+      "ProjectionChecks": [
+        {
+          "LocalTable": "LedgerRow",
+          "RemoteTable": "DmpLedgerRow",
+          "ComparedRemoteRows": 8,
+          "MismatchCount": 0,
+          "Mismatches": []
+        },
+        {
+          "LocalTable": "MovementRow",
+          "RemoteTable": "DmpMovementRow",
+          "ComparedRemoteRows": 6,
+          "MismatchCount": 0,
+          "Mismatches": []
+        },
+        {
+          "LocalTable": "PurchaseRow",
+          "RemoteTable": "DmpPurchaseRow",
+          "ComparedRemoteRows": 3,
+          "MismatchCount": 0,
+          "Mismatches": []
+        },
+        {
+          "LocalTable": "UnitRow",
+          "RemoteTable": "DmpUnitRow",
+          "ComparedRemoteRows": 7,
+          "MismatchCount": 0,
+          "Mismatches": []
+        },
+        {
+          "LocalTable": "HoldRow",
+          "RemoteTable": "DmpHoldRow",
+          "ComparedRemoteRows": 7,
+          "MismatchCount": 0,
+          "Mismatches": []
+        },
+        {
+          "LocalTable": "SlotRow",
+          "RemoteTable": "DmpSlotRow",
+          "ComparedRemoteRows": 2,
+          "MismatchCount": 14,
+          "Mismatches": [
+            {
+              "Key": "5bc6665a-69f5-4c36-b2b6-83af111dfb7d",
+              "Field": "MissingColumn:Kind"
+            },
+            {
+              "Key": "5bc6665a-69f5-4c36-b2b6-83af111dfb7d",
+              "Field": "MissingColumn:BoardId"
+            },
+            {
+              "Key": "5bc6665a-69f5-4c36-b2b6-83af111dfb7d",
+              "Field": "MissingColumn:Address"
+            },
+            {
+              "Key": "5bc6665a-69f5-4c36-b2b6-83af111dfb7d",
+              "Field": "MissingColumn:ProductId"
+            },
+            {
+              "Key": "5bc6665a-69f5-4c36-b2b6-83af111dfb7d",
+              "Field": "MissingColumn:ExemplarId"
+            },
+            {
+              "Key": "5bc6665a-69f5-4c36-b2b6-83af111dfb7d",
+              "Field": "MissingColumn:Capacity"
+            },
+            {
+              "Key": "cac6ac36-eb15-4119-882d-857561a83bd6",
+              "Field": "MissingColumn:Kind"
+            },
+            {
+              "Key": "cac6ac36-eb15-4119-882d-857561a83bd6",
+              "Field": "MissingColumn:BoardId"
+            },
+            {
+              "Key": "cac6ac36-eb15-4119-882d-857561a83bd6",
+              "Field": "MissingColumn:Address"
+            },
+            {
+              "Key": "cac6ac36-eb15-4119-882d-857561a83bd6",
+              "Field": "MissingColumn:ProductId"
+            },
+            {
+              "Key": "cac6ac36-eb15-4119-882d-857561a83bd6",
+              "Field": "MissingColumn:ExemplarId"
+            },
+            {
+              "Key": "cac6ac36-eb15-4119-882d-857561a83bd6",
+              "Field": "MissingColumn:Capacity"
+            },
+            {
+              "Key": "cac6ac36-eb15-4119-882d-857561a83bd6",
+              "Field": "OnHand"
+            },
+            {
+              "Key": "cac6ac36-eb15-4119-882d-857561a83bd6",
+              "Field": "Revision"
+            }
+          ]
+        }
+      ],
+      "OldFailedPurchaseCount": 1,
+      "OldFailedPurchaseState": 3,
+      "OldFailedAttemptCount": 1,
+      "OldFailedAttemptReason": "RejectedBeforeTransport"
+    },
+    {
+      "Phase": "AfterReopenSync",
+      "File": "reopened-after-sync-readonly.json",
+      "Utc": "2026-11-25T10:37:45.2875857-03:00",
+      "TerminalId": "DMP-FRESH-b20791f32c034ba7",
+      "DatabaseName": "DungeonMarketplace_FreshDemo_b20791f32c034ba7",
+      "UserPosted": 935.0,
+      "UserWelcomeRows": 1,
+      "UserChargeRows": 5,
+      "UserChargeSum": -65.0,
+      "UserPurchaseCount": 3,
+      "ActiveUserHolds": 0,
+      "Slots": [
+        {
+          "Label": "S1",
+          "SlotId": "cac6ac36-eb15-4119-882d-857561a83bd6",
+          "OnHand": 2,
+          "ExemplarId": null
+        },
+        {
+          "Label": "A1",
+          "SlotId": "5bc6665a-69f5-4c36-b2b6-83af111dfb7d",
+          "OnHand": 0,
+          "ExemplarId": null
+        }
+      ],
+      "LocalEventCount": 85,
+      "RemoteReceiptCount": 85,
+      "DistinctRemoteReceipts": 85,
+      "RemoteReceiptMismatchCount": 0,
+      "RemoteReceiptMismatches": [],
+      "MissingRemoteEventIds": [],
+      "LocalStateCounts": [
+        {
+          "Name": "2",
+          "Count": 85
+        }
+      ],
+      "LocalLedgerRows": 9,
+      "RemoteLedgerRows": 9,
+      "DistinctRemoteLedgerEffects": 9,
+      "ProjectionChecks": [
+        {
+          "LocalTable": "LedgerRow",
+          "RemoteTable": "DmpLedgerRow",
+          "ComparedRemoteRows": 9,
+          "MismatchCount": 0,
+          "Mismatches": []
+        },
+        {
+          "LocalTable": "MovementRow",
+          "RemoteTable": "DmpMovementRow",
+          "ComparedRemoteRows": 7,
+          "MismatchCount": 0,
+          "Mismatches": []
+        },
+        {
+          "LocalTable": "PurchaseRow",
+          "RemoteTable": "DmpPurchaseRow",
+          "ComparedRemoteRows": 4,
+          "MismatchCount": 0,
+          "Mismatches": []
+        },
+        {
+          "LocalTable": "UnitRow",
+          "RemoteTable": "DmpUnitRow",
+          "ComparedRemoteRows": 8,
+          "MismatchCount": 0,
+          "Mismatches": []
+        },
+        {
+          "LocalTable": "HoldRow",
+          "RemoteTable": "DmpHoldRow",
+          "ComparedRemoteRows": 8,
+          "MismatchCount": 0,
+          "Mismatches": []
+        },
+        {
+          "LocalTable": "SlotRow",
+          "RemoteTable": "DmpSlotRow",
+          "ComparedRemoteRows": 2,
+          "MismatchCount": 12,
+          "Mismatches": [
+            {
+              "Key": "5bc6665a-69f5-4c36-b2b6-83af111dfb7d",
+              "Field": "MissingColumn:Kind"
+            },
+            {
+              "Key": "5bc6665a-69f5-4c36-b2b6-83af111dfb7d",
+              "Field": "MissingColumn:BoardId"
+            },
+            {
+              "Key": "5bc6665a-69f5-4c36-b2b6-83af111dfb7d",
+              "Field": "MissingColumn:Address"
+            },
+            {
+              "Key": "5bc6665a-69f5-4c36-b2b6-83af111dfb7d",
+              "Field": "MissingColumn:ProductId"
+            },
+            {
+              "Key": "5bc6665a-69f5-4c36-b2b6-83af111dfb7d",
+              "Field": "MissingColumn:ExemplarId"
+            },
+            {
+              "Key": "5bc6665a-69f5-4c36-b2b6-83af111dfb7d",
+              "Field": "MissingColumn:Capacity"
+            },
+            {
+              "Key": "cac6ac36-eb15-4119-882d-857561a83bd6",
+              "Field": "MissingColumn:Kind"
+            },
+            {
+              "Key": "cac6ac36-eb15-4119-882d-857561a83bd6",
+              "Field": "MissingColumn:BoardId"
+            },
+            {
+              "Key": "cac6ac36-eb15-4119-882d-857561a83bd6",
+              "Field": "MissingColumn:Address"
+            },
+            {
+              "Key": "cac6ac36-eb15-4119-882d-857561a83bd6",
+              "Field": "MissingColumn:ProductId"
+            },
+            {
+              "Key": "cac6ac36-eb15-4119-882d-857561a83bd6",
+              "Field": "MissingColumn:ExemplarId"
+            },
+            {
+              "Key": "cac6ac36-eb15-4119-882d-857561a83bd6",
+              "Field": "MissingColumn:Capacity"
+            }
+          ]
+        }
+      ],
+      "OldFailedPurchaseCount": 1,
+      "OldFailedPurchaseState": 3,
+      "OldFailedAttemptCount": 1,
+      "OldFailedAttemptReason": "RejectedBeforeTransport"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "Scenario": "populate",
+  "Passed": true,
+  "Utc": "2026-11-25T14:32:13.6089374+00:00",
+  "ElapsedMs": 6691,
+  "Pid": 30072,
+  "TerminalId": "DMP-FRESH-891478ae322d4a6e",
+  "DatabaseName": "DungeonMarketplace_FreshDemo_891478ae322d4a6e",
+  "Cases": [
+    {
+      "Id": "WPF-IMPORT",
+      "Passed": true,
+      "RealHttp": true,
+      "RealSqlMaster": true,
+      "RealAccessCache": true
+    },
+    {
+      "Id": "WPF-SCREENS",
+      "Passed": true,
+      "SyntheticStock": true,
+      "ThreeScreensRendered": true
+    }
+  ]
+}

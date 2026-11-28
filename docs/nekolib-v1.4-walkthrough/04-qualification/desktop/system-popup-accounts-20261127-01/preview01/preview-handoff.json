@@ -1,0 +1,15 @@
+{
+  "Utc": "2026-11-28T02:50:22.0107666+00:00",
+  "Status": "PREVIEW_ONLY_FROZEN",
+  "Publication": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\work\\desktop-publish\\fresh-demo-delivery-20261127-14-preview01",
+  "SourceFiles": 191,
+  "OutputFiles": 76,
+  "SourceManifestSha256": "6372CF193BBC1276C5A2F25A867410C34E937BB1010B57C41D36A1E9437A948C",
+  "OutputManifestSha256": "24E6C966D0FD561B2398D2071107119CA6035AAF9F13EF3CA6E9A7F339D14BF9",
+  "SourceArchiveSha256": "9AE9033BF391701C489F16AF0284A9290143CA3B1FA61D8CA1022D8AB0D2A0FC",
+  "DesktopDllSha256": "793AB73837CCB599913E003152C8180D80E15C0F9B274B7D455632A4D100EF63",
+  "Purpose": "Native composition preview: upward anchored dropdown, initial Accounts browse, registration modal. Not final acceptance; service mutation tests not yet run. Native preview must not submit creation/financial/stock actions.",
+  "Fixture": "work/fresh-demo/functional-system-navigation-20261127-01",
+  "InitialWindow": "Normal retained-data launch; no Initialize or development tools. Login through normal UI. Root controls runtime transfer.",
+  "Runtime": []
+}

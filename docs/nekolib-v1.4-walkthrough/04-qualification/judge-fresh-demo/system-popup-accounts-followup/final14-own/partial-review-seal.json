@@ -1,0 +1,11 @@
+{
+  "Utc": "2026-11-28T04:51:49.8883984Z",
+  "Disposition": "UNACCEPTED_SUPERSEDED_NATIVE_PARTIAL",
+  "ReportSha256": "16542B19CA1435C0B0D909BA165AA6D00DC8AC0AFCE02BD2B01FF5CA37912C09",
+  "IdentitySha256": "E2BB16885C635A9B7E6E7E52D7D6B7B44C12BCC150F6F16B3C7902B1C9F14BF2",
+  "EvidenceManifestSha256": "5CC82C4FBA640A8B6C0DF3654E16CA4D73B9FF20B077C521DE44160837566B2D",
+  "EvidenceFiles": 101,
+  "EvidenceMismatches": [],
+  "Passed": true,
+  "Scope": "Independent partial14 evidence, not overall acceptance. Manifest excludes only itself and this seal. Exact product post-check preceded release to new implementation."
+}

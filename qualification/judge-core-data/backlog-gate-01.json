@@ -1,0 +1,12 @@
+{
+  "Utc": "2026-11-24T23:53:29.7254713+00:00",
+  "ActiveTransactionsWhenReadQueued": 1,
+  "ReadQueuedAfterMs": 1000,
+  "QueuedStatusReadElapsedMs": 16976,
+  "TickElapsedMs": 18099,
+  "PendingCount": 4097,
+  "ConflictCount": 4096,
+  "RemoteCalls": 0,
+  "Scope": "One further tick on the existing blocked-4096 judge fixture; no new business event or remote mutation",
+  "SlowTransactionConfirmed": true
+}

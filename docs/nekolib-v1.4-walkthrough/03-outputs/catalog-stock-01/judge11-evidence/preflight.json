@@ -1,0 +1,11 @@
+{
+  "Utc": "2026-11-25T22:02:02.7631716+00:00",
+  "SourceEntries": 154,
+  "OutputEntries": 76,
+  "Mismatches": 0,
+  "Initialize": false,
+  "Data": "functional-judge-catalog-20261125-01",
+  "ExpectedTerminalSuffix": "87a8be0b82e2421d",
+  "NoEmulator": true,
+  "DevelopmentTools": false
+}

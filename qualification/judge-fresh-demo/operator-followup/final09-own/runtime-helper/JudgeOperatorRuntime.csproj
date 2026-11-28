@@ -1,0 +1,13 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType><TargetFramework>net9.0-windows</TargetFramework><UseWPF>true</UseWPF><PlatformTarget>x64</PlatformTarget><ImplicitUsings>enable</ImplicitUsings><Nullable>enable</Nullable>
+    <FrozenPublication>C:\Users\Nekovih\dev\DungeonMarketplace\work\desktop-publish\fresh-demo-delivery-20261125-09</FrozenPublication>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="FrozenDesktop" HintPath="$(FrozenPublication)\DungeonMarketplace.Desktop.dll" />
+    <Reference Include="FrozenCore" HintPath="$(FrozenPublication)\DungeonMarketplace.Core.dll" />
+    <Reference Include="FrozenPersistence" HintPath="$(FrozenPublication)\DungeonMarketplace.Persistence.dll" />
+    <Reference Include="FrozenIntegrations" HintPath="$(FrozenPublication)\DungeonMarketplace.Integrations.dll" />
+    <Content Include="$(FrozenPublication)\*.dll" Link="%(Filename)%(Extension)" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+</Project>

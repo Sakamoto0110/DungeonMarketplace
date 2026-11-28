@@ -1,0 +1,7 @@
+{
+  "CreatedUtc": "2026-11-24T23:53:11.3147735Z",
+  "Candidate": "core-data-final-20261124-02",
+  "Status": "Historical candidate; 26 baseline cases passed; independent T06 backlog finding pending correction",
+  "SourceFiles": 44,
+  "Scope": "Compilation inputs only; published output remains in its original immutable directory"
+}

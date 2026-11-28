@@ -1,0 +1,244 @@
+{
+  "Passed": true,
+  "Checks": [
+    {
+      "Id": "same-terminal-and-database",
+      "Passed": true,
+      "Actual": null
+    },
+    {
+      "Id": "readonly-preserves-AccountRow",
+      "Passed": true,
+      "Actual": 4
+    },
+    {
+      "Id": "readonly-preserves-LedgerRow",
+      "Passed": true,
+      "Actual": 5
+    },
+    {
+      "Id": "readonly-preserves-HoldRow",
+      "Passed": true,
+      "Actual": 4
+    },
+    {
+      "Id": "readonly-preserves-PurchaseRow",
+      "Passed": true,
+      "Actual": 2
+    },
+    {
+      "Id": "readonly-preserves-UnitRow",
+      "Passed": true,
+      "Actual": 4
+    },
+    {
+      "Id": "readonly-preserves-AttemptRow",
+      "Passed": true,
+      "Actual": 4
+    },
+    {
+      "Id": "readonly-preserves-MovementRow",
+      "Passed": true,
+      "Actual": 7
+    },
+    {
+      "Id": "readonly-preserves-ResolutionRow",
+      "Passed": true,
+      "Actual": 1
+    },
+    {
+      "Id": "readonly-preserves-ProductRow",
+      "Passed": true,
+      "Actual": 3
+    },
+    {
+      "Id": "readonly-preserves-ExemplarRow",
+      "Passed": true,
+      "Actual": 1
+    },
+    {
+      "Id": "readonly-preserves-PriceRow",
+      "Passed": true,
+      "Actual": 2
+    },
+    {
+      "Id": "readonly-preserves-EvidenceRow",
+      "Passed": true,
+      "Actual": 1
+    },
+    {
+      "Id": "readonly-preserves-SlotOfferRow",
+      "Passed": true,
+      "Actual": 4
+    },
+    {
+      "Id": "readonly-preserves-CurrentFreshFeatureRow",
+      "Passed": true,
+      "Actual": 1
+    },
+    {
+      "Id": "readonly-preserves-SchemaRow",
+      "Passed": true,
+      "Actual": 1
+    },
+    {
+      "Id": "readonly-preserves-DmpLedgerRow",
+      "Passed": true,
+      "Actual": 5
+    },
+    {
+      "Id": "readonly-preserves-DmpMovementRow",
+      "Passed": true,
+      "Actual": 7
+    },
+    {
+      "Id": "readonly-preserves-DmpPurchaseRow",
+      "Passed": true,
+      "Actual": 2
+    },
+    {
+      "Id": "readonly-preserves-DmpUnitRow",
+      "Passed": true,
+      "Actual": 4
+    },
+    {
+      "Id": "readonly-preserves-DmpHoldRow",
+      "Passed": true,
+      "Actual": 4
+    },
+    {
+      "Id": "readonly-preserves-DmpAccountProjectionRow",
+      "Passed": true,
+      "Actual": 4
+    },
+    {
+      "Id": "readonly-preserves-DmpProductRow",
+      "Passed": true,
+      "Actual": 3
+    },
+    {
+      "Id": "readonly-preserves-DmpCatalogMaster",
+      "Passed": true,
+      "Actual": 3
+    },
+    {
+      "Id": "readonly-preserves-DmpExemplarRow",
+      "Passed": true,
+      "Actual": 1
+    },
+    {
+      "Id": "readonly-preserves-DmpSchema",
+      "Passed": true,
+      "Actual": 1
+    },
+    {
+      "Id": "readonly-preserves-DmpSlotOfferRow",
+      "Passed": true,
+      "Actual": 4
+    },
+    {
+      "Id": "readonly-preserves-DmpCurrentFreshFeature",
+      "Passed": true,
+      "Actual": 1
+    },
+    {
+      "Id": "only-one-normal-recovery-event",
+      "Passed": true,
+      "Actual": [
+        {
+          "EventId": "f0e05b20-7271-4e9f-8a35-c66d5152967b",
+          "EventType": "ConservativeReuseDeadline",
+          "StreamId": "slot:faa799c0-62be-4512-a91c-896c00e843fd",
+          "StreamVersion": 15
+        }
+      ]
+    },
+    {
+      "Id": "all72-exact-receipts",
+      "Passed": true,
+      "Actual": null
+    },
+    {
+      "Id": "ledger5-sum800-purchases2-movements7",
+      "Passed": true,
+      "Actual": null
+    },
+    {
+      "Id": "protected-fresh-demo.dpapi",
+      "Passed": true,
+      "Actual": null
+    },
+    {
+      "Id": "protected-identity.dpapi",
+      "Passed": true,
+      "Actual": null
+    },
+    {
+      "Id": "protected-synthetic-account.dpapi",
+      "Passed": true,
+      "Actual": null
+    },
+    {
+      "Id": "actual-final-readonly-sdk32-complete",
+      "Passed": true,
+      "Actual": null
+    },
+    {
+      "Id": "loaded-DungeonMarketplace.Desktop.dll",
+      "Passed": true,
+      "Actual": null
+    },
+    {
+      "Id": "loaded-DungeonMarketplace.Core.dll",
+      "Passed": true,
+      "Actual": null
+    },
+    {
+      "Id": "loaded-DungeonMarketplace.Persistence.dll",
+      "Passed": true,
+      "Actual": null
+    },
+    {
+      "Id": "loaded-DungeonMarketplace.Integrations.dll",
+      "Passed": true,
+      "Actual": null
+    },
+    {
+      "Id": "cleanup-zero-workers-providers-scroll-registrations",
+      "Passed": true,
+      "Actual": null
+    },
+    {
+      "Id": "normal-close0-no-family",
+      "Passed": true,
+      "Actual": null
+    },
+    {
+      "Id": "lease-removed",
+      "Passed": true,
+      "Actual": null
+    },
+    {
+      "Id": "offline3-unique-release-tx-ack5000",
+      "Passed": true,
+      "Actual": {
+        "GapsSeconds": [
+          5.088654,
+          5.077204
+        ],
+        "AttemptIds": [
+          "74b1e863-d0c3-4eea-8bf5-a30a6c0ce522",
+          "88700251-7939-4e6c-8fe8-edfd7dab5915",
+          "ca29c422-2d4a-4746-a2b5-6f32c3e7afc8"
+        ],
+        "NativeLedObservation": false
+      }
+    },
+    {
+      "Id": "verified-release-emulator",
+      "Passed": true,
+      "Actual": null
+    }
+  ],
+  "Scope": "Read-only export/artifact analysis. Final session permitted no business writes; one declared normal recovery event."
+}

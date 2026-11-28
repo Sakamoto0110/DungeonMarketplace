@@ -1,0 +1,253 @@
+Window: "NEKO MARKETPLACE — Demonstração", App: DungeonMarketplace.Desktop.exe.
+	0 window NEKO MARKETPLACE — Demonstração Secondary Actions: Raise
+		1 title bar (settable, string) Value: NEKO MARKETPLACE — Demonstração
+			2 menu bar System ID: MenuBar
+				26 menu item System
+			4 button Minimize
+			5 button Restore
+			6 button Close
+		7 text N
+		8 text NEKO
+		9 text MARKETPLACE
+		10 button neko-su ID: AccountButton
+			11 text neko-su
+		12 text POSTO DA GUILDA · TERMINAL 01
+		13 text DEMONSTRAÇÃO
+		53 button ID: SpringModeButton
+			54 text ♧
+			55 text Spring
+			56 text Suprimentos
+		57 button ID: LockerModeButton
+			58 text ▦
+			59 text Locker
+			60 text Exemplares
+		61 custom ID: StaffPage
+			62 pane
+				65 text Sistema
+				66 button Sair da conta
+					67 text Sair da conta
+				68 button Estoque
+					69 text Estoque
+				70 button Testes do emulador
+					71 text Testes do emulador
+				72 button Catálogo
+					73 text Catálogo
+				74 button Sincronização
+					75 text Sincronização
+				76 button Retiradas incertas
+					77 text Retiradas incertas
+				78 button Supervisão
+					79 text Supervisão
+				80 button Contas e créditos
+					81 text Contas e créditos
+				82 button Ajuda sobre retiradas e reconciliação
+					83 text Ajuda sobre retiradas e reconciliação
+				84 text Estoque e preços são configurados pela equipe. As ações disponíveis dependem do perfil da sua conta.
+				135 custom
+					136 text Testes do emulador
+					137 text Somente emulador verificado • sem compra, sem alterar estoque ou saldo. Spring: 5 segundos. Locker: 7,5 segundos. Os indicadores acendem no emulador.
+					138 button Testar todos • 41 posições
+						139 text Testar todos • 41 posições
+					140 text Spring • 16 canais
+					141 button S1
+						142 text S1
+					143 button S2
+						144 text S2
+					145 button S3
+						146 text S3
+					147 button S4
+						148 text S4
+					149 button S5
+						150 text S5
+					151 button S6
+						152 text S6
+					153 button S7
+						154 text S7
+					155 button S8
+						156 text S8
+					157 button S9
+						158 text S9
+					159 button S10
+						160 text S10
+					161 button S11
+						162 text S11
+					163 button S12
+						164 text S12
+					165 button S13
+						166 text S13
+					167 button S14
+						168 text S14
+					169 button S15
+						170 text S15
+					171 button S16
+						172 text S16
+					173 button Testar todas as Springs
+						174 text Testar todas as Springs
+					175 text Locker • 25 portas
+					176 button A1
+						177 text A1
+					178 button A2
+						179 text A2
+					180 button A3
+						181 text A3
+					182 button A4
+						183 text A4
+					184 button A5
+						185 text A5
+					186 button B1
+						187 text B1
+					188 button B2
+						189 text B2
+					190 button B3
+						191 text B3
+					192 button B4
+						193 text B4
+					194 button B5
+						195 text B5
+					196 button C1
+						197 text C1
+					198 button C2
+						199 text C2
+					200 button C3
+						201 text C3
+					202 button C4
+						203 text C4
+					204 button C5
+						205 text C5
+					206 button D1
+						207 text D1
+					208 button D2
+						209 text D2
+					210 button D3
+						211 text D3
+					212 button D4
+						213 text D4
+					214 button D5
+						215 text D5
+					216 button E1
+						217 text E1
+					218 button E2
+						219 text E2
+					220 button E3
+						221 text E3
+					222 button E4
+						223 text E4
+					224 button E5
+						225 text E5
+					226 button Testar todas as portas Locker
+						227 text Testar todas as portas Locker
+					228 text Teste concluído • 41 de 41 pulsos aceitos. Nenhum saldo ou estoque alterado. S1: pulso aceito • S2: pulso aceito • S3: pulso aceito • S4: pulso aceito • S5: pulso aceito • S6: pulso aceito • S7: pulso aceito • S8: pulso aceito • S9: pulso aceito • S10: pulso aceito • S11: pulso aceito • S12: pulso aceito • S13: pulso aceito • S14: pulso aceito • S15: pulso aceito • S16: pulso aceito • A1: pulso aceito • A2: pulso aceito • A3: pulso aceito • A4: pulso aceito • A5: pulso aceito • B1: pulso aceito • B2: pulso aceito • B3: pulso aceito • B4: pulso aceito • B5: pulso aceito • C1: pulso aceito • C2: pulso aceito • C3: pulso aceito • C4: pulso aceito • C5: pulso aceito • D1: pulso aceito • D2: pulso aceito • D3: pulso aceito • D4: pulso aceito • D5: pulso aceito • E1: pulso aceito • E2: pulso aceito • E3: pulso aceito • E4: pulso aceito • E5: pulso aceito
+					229 button (disabled) Cancelar próximos testes
+						230 text (disabled) Cancelar próximos testes
+					231 text Uma falha interrompe o restante. Não há repetição automática. Aguarde o fim dos pulsos antes de iniciar outra operação. Posições sem cadastro de estoque também podem ser diagnosticadas no emulador.
+				232 scroll bar (settable, float) Value: 0 ID: VerticalScrollBar
+					233 button (disabled) ID: PART_LineUpButton
+					234 button (disabled) ID: PageUp
+					235 button (disabled) ID: PageDown
+					236 thumb (disabled)
+					237 button (disabled) ID: PART_LineDownButton
+		63 button ← Voltar ID: BackButton
+			64 text ← Voltar
+		17 button ⌂ Início
+			18 text ⌂ Início
+		19 button ♙ Minha conta
+			20 text ♙ Minha conta
+		21 text AMBIENTE DE DEMONSTRAÇÃO
+		22 button ↓
+			23 text ↓
+		51 button Sair da conta ID: SignOutButton
+			52 text Sair da conta
+		24 button ⌁ Sistema ID: StaffButton
+			25 text ⌁ Sistema
+
+Document text: ```
+Sistema
+Sair da conta
+Estoque
+Testes do emulador
+Catálogo
+Sincronização
+Retiradas incertas
+Supervisão
+Contas e créditos
+Ajuda sobre retiradas e reconciliação
+Supervisão • consulte o estado do processo.
+Estoque e preços são configurados pela equipe. As ações disponíveis dependem do perfil da sua conta.
+Pendentes: 0 • conflitos: 0
+Último envio: 25/11/2026 17:22
+ID da transação em conflito
+Motivo da nova tentativa
+Controladores
+Emulador de release • controladores prontos
+1. Catálogo: atualize ou importe, aprove e defina o preço.
+2. Estoque: toque em um canal ou porta e aloque o produto se estiver vazio.
+3. Adicione as unidades realmente colocadas no terminal. Importar ou alocar não adiciona unidades.
+Spring
+Locker
+S1
+S2
+S3
+S4
+S5
+S6
+S7
+S8
+S9
+S10
+S11
+S12
+S13
+S14
+S15
+S16
+S1 • Oil of Etherealness
+Em estoque: 6 • Reservados: 0 • Disponíveis: 6
+Capacidade: 10 • Espaço livre: 4
+Ativo • Sem retirada em andamento
+Unidades que você está adicionando
+1
+6 de 10 → 7 de 10
+Identidade da unidade que será colocada no Locker
+Nome do exemplar
+Categoria (opcional)
+Oil of Etherealness
+Pontos de vida (opcional)
+Força (opcional)
+Destreza (opcional)
+Constituição (opcional)
+Inteligência (opcional)
+Sabedoria (opcional)
+Carisma (opcional)
+Observação individual (opcional)
+Observação (opcional)
+Adicionar unidades ao estoque
+Operador repõe apenas o produto já alocado. Administrador/Superuser prepara Catálogo e alocação. Retirada pendente, reserva ou posição ocupada bloqueiam alterações. A remoção de conteúdo continua fora desta operação.
+Somente emulador verificado • sem compra, sem alterar estoque ou saldo. Spring: 5 segundos. Locker: 7,5 segundos. Os indicadores acendem no emulador.
+Testar todos • 41 posições
+Spring • 16 canais
+Testar todas as Springs
+Locker • 25 portas
+A1
+A2
+A3
+A4
+A5
+B1
+B2
+B3
+B4
+B5
+C1
+C2
+C3
+C4
+C5
+D1
+D2
+D3
+D4
+D5
+E1
+E2
+E3
+```

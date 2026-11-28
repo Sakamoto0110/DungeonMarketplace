@@ -1,0 +1,3712 @@
+{
+  "Utc": "2026-11-25T17:05:35.6208725+00:00",
+  "TerminalId": "DMP-FRESH-903d40056cd74f18",
+  "DatabaseName": "DungeonMarketplace_FreshDemo_903d40056cd74f18",
+  "Local": {
+    "AccountRow": [
+      {
+        "UserId": "2bba5d85-80bb-44a2-9561-76980a362d4d",
+        "PersonalName": "Demo staff",
+        "Username": "neko-op",
+        "Role": 1,
+        "Enabled": 1,
+        "CreatedUtc": "2026-11-25T16:37:48.0035932\u002B00:00"
+      },
+      {
+        "UserId": "4373dd19-c351-4519-808b-8d63aa4e44ac",
+        "PersonalName": "Demo staff",
+        "Username": "neko-adm",
+        "Role": 2,
+        "Enabled": 1,
+        "CreatedUtc": "2026-11-25T16:37:48.1001225\u002B00:00"
+      },
+      {
+        "UserId": "bec987d5-639c-43b5-a525-caa8c8e0fb49",
+        "PersonalName": "Demo staff",
+        "Username": "neko-su",
+        "Role": 3,
+        "Enabled": 1,
+        "CreatedUtc": "2026-11-25T16:37:48.1779787\u002B00:00"
+      },
+      {
+        "UserId": "8941bdb0-fa5e-4b2b-9b65-883e577054a5",
+        "PersonalName": "Ana",
+        "Username": "functional-adventurer",
+        "Role": 0,
+        "Enabled": 1,
+        "CreatedUtc": "2026-11-25T16:39:42.4659489\u002B00:00"
+      },
+      {
+        "UserId": "85b8d55a-d81a-4600-add5-1ea6fd766851",
+        "PersonalName": "Ana",
+        "Username": "functional-adventurer-two",
+        "Role": 0,
+        "Enabled": 1,
+        "CreatedUtc": "2026-11-25T16:39:42.6584434\u002B00:00"
+      },
+      {
+        "UserId": "0bb9b32e-0eea-4b0f-9f9f-04a2a4585ac1",
+        "PersonalName": "Ana",
+        "Username": "adverse-adventurer",
+        "Role": 0,
+        "Enabled": 1,
+        "CreatedUtc": "2026-11-25T16:49:17.9460360\u002B00:00"
+      }
+    ],
+    "LedgerRow": [
+      {
+        "EntryId": "286901a1-b544-4d03-9152-479324281b91",
+        "UserId": "8941bdb0-fa5e-4b2b-9b65-883e577054a5",
+        "Amount": 1000,
+        "Kind": "Welcome",
+        "EffectKey": "welcome:8941bdb0-fa5e-4b2b-9b65-883e577054a5",
+        "OriginalChargeId": "",
+        "OperationId": "39aeb3da-5755-427a-aa45-de0f16e7d151",
+        "UnitId": "",
+        "PostedUtc": "2026-11-25T16:39:42.4659489\u002B00:00"
+      },
+      {
+        "EntryId": "929effc1-a407-409c-b4b5-b2b75bcab0e4",
+        "UserId": "85b8d55a-d81a-4600-add5-1ea6fd766851",
+        "Amount": 1000,
+        "Kind": "Welcome",
+        "EffectKey": "welcome:85b8d55a-d81a-4600-add5-1ea6fd766851",
+        "OriginalChargeId": "",
+        "OperationId": "51ce186e-6358-4de1-98f9-6bc246629cf3",
+        "UnitId": "",
+        "PostedUtc": "2026-11-25T16:39:42.6584434\u002B00:00"
+      },
+      {
+        "EntryId": "0af91520-5e85-47ad-bbe0-714d75733643",
+        "UserId": "8941bdb0-fa5e-4b2b-9b65-883e577054a5",
+        "Amount": -10,
+        "Kind": "Charge",
+        "EffectKey": "charge:a8950210-a24b-4af3-a886-24235e113f4e:1",
+        "OriginalChargeId": "",
+        "OperationId": "41777f68-917e-4365-9512-d29803b55bcb",
+        "UnitId": "3781ad28-c0ff-4c87-b506-b2c284f406eb",
+        "PostedUtc": "2026-11-25T16:39:43.5600409\u002B00:00"
+      },
+      {
+        "EntryId": "23d21247-756a-48db-99cd-87fbf935c4ed",
+        "UserId": "8941bdb0-fa5e-4b2b-9b65-883e577054a5",
+        "Amount": -10,
+        "Kind": "Charge",
+        "EffectKey": "charge:a8950210-a24b-4af3-a886-24235e113f4e:2",
+        "OriginalChargeId": "",
+        "OperationId": "41777f68-917e-4365-9512-d29803b55bcb",
+        "UnitId": "bed971a2-a439-40d0-984c-3e52e6729fb6",
+        "PostedUtc": "2026-11-25T16:39:48.6322736\u002B00:00"
+      },
+      {
+        "EntryId": "b9b02f20-7afe-4b0d-b220-1431761f362b",
+        "UserId": "8941bdb0-fa5e-4b2b-9b65-883e577054a5",
+        "Amount": -10,
+        "Kind": "Charge",
+        "EffectKey": "charge:a8950210-a24b-4af3-a886-24235e113f4e:3",
+        "OriginalChargeId": "",
+        "OperationId": "41777f68-917e-4365-9512-d29803b55bcb",
+        "UnitId": "343410e5-2465-4b3e-b2ea-937bf1b2e449",
+        "PostedUtc": "2026-11-25T16:39:53.7008843\u002B00:00"
+      },
+      {
+        "EntryId": "66159183-4493-4b12-b228-64b3edfaa44e",
+        "UserId": "8941bdb0-fa5e-4b2b-9b65-883e577054a5",
+        "Amount": -25,
+        "Kind": "Charge",
+        "EffectKey": "charge:87dd8db2-d185-4816-a676-922c51feb7e0:1",
+        "OriginalChargeId": "",
+        "OperationId": "20920095-2552-4b78-a598-f8c188911f5a",
+        "UnitId": "fb1343fa-7002-4792-b611-5c6ab7a4b075",
+        "PostedUtc": "2026-11-25T16:39:59.9218932\u002B00:00"
+      },
+      {
+        "EntryId": "90f2c69b-b356-44f6-86ce-7e1f27ae747f",
+        "UserId": "8941bdb0-fa5e-4b2b-9b65-883e577054a5",
+        "Amount": -10,
+        "Kind": "Charge",
+        "EffectKey": "charge:a98918b1-77f9-4374-8a46-cae29d396df2:1",
+        "OriginalChargeId": "",
+        "OperationId": "17da5690-fb4a-455c-ae8c-338a6676259b",
+        "UnitId": "248598dc-d50f-4eda-920c-fa9fcfb99753",
+        "PostedUtc": "2026-11-25T16:41:05.6688306\u002B00:00"
+      },
+      {
+        "EntryId": "5f638d82-19da-44fd-b064-e2f4b44efd13",
+        "UserId": "0bb9b32e-0eea-4b0f-9f9f-04a2a4585ac1",
+        "Amount": 1000,
+        "Kind": "Welcome",
+        "EffectKey": "welcome:0bb9b32e-0eea-4b0f-9f9f-04a2a4585ac1",
+        "OriginalChargeId": "",
+        "OperationId": "641c45b5-6f64-49cd-a97c-44743fa701d6",
+        "UnitId": "",
+        "PostedUtc": "2026-11-25T16:49:17.9460360\u002B00:00"
+      },
+      {
+        "EntryId": "9bfd06d5-4cad-4e05-966a-6dc92df8b039",
+        "UserId": "0bb9b32e-0eea-4b0f-9f9f-04a2a4585ac1",
+        "Amount": -10,
+        "Kind": "Charge",
+        "EffectKey": "charge:199dedef-326d-4bd5-a269-2bee1ba097cc:1",
+        "OriginalChargeId": "",
+        "OperationId": "3fef20c3-9346-42eb-bb0e-4d1dfc722726",
+        "UnitId": "d396c683-b11e-4363-b9df-d655479dd36a",
+        "PostedUtc": "2026-11-25T16:52:48.7734147\u002B00:00"
+      }
+    ],
+    "SlotRow": [
+      {
+        "SlotId": "e2ca880d-eb14-4273-b479-0bd93c0b60ef",
+        "Label": "S1",
+        "OnHand": 1,
+        "Enabled": 1,
+        "Revision": 24,
+        "BusyUntilUtc": "2026-11-25T17:05:28.1828171\u002B00:00"
+      },
+      {
+        "SlotId": "3123fa49-f78d-4d08-8eb7-3f4ffb198dff",
+        "Label": "S2",
+        "OnHand": 0,
+        "Enabled": 1,
+        "Revision": 1,
+        "BusyUntilUtc": ""
+      },
+      {
+        "SlotId": "d8d6ff0a-7525-4778-a924-b60dbde61b65",
+        "Label": "S3",
+        "OnHand": 0,
+        "Enabled": 1,
+        "Revision": 1,
+        "BusyUntilUtc": ""
+      },
+      {
+        "SlotId": "5784bd43-9bea-47d4-9f11-98e855a69495",
+        "Label": "S4",
+        "OnHand": 0,
+        "Enabled": 1,
+        "Revision": 1,
+        "BusyUntilUtc": ""
+      },
+      {
+        "SlotId": "0bb85ca9-de30-4925-8369-644258266ea8",
+        "Label": "S5",
+        "OnHand": 0,
+        "Enabled": 1,
+        "Revision": 1,
+        "BusyUntilUtc": ""
+      },
+      {
+        "SlotId": "811548cd-a767-4f84-84bb-351c2ec263c2",
+        "Label": "S6",
+        "OnHand": 0,
+        "Enabled": 1,
+        "Revision": 1,
+        "BusyUntilUtc": ""
+      },
+      {
+        "SlotId": "995febaa-b933-4539-98b8-2b2ef5349c33",
+        "Label": "S7",
+        "OnHand": 0,
+        "Enabled": 1,
+        "Revision": 1,
+        "BusyUntilUtc": ""
+      },
+      {
+        "SlotId": "72414aca-1fc8-4bdf-af7a-6fce1089a1d5",
+        "Label": "S8",
+        "OnHand": 0,
+        "Enabled": 1,
+        "Revision": 1,
+        "BusyUntilUtc": ""
+      },
+      {
+        "SlotId": "03f7abaa-8e03-43f8-b6dc-5fc7bfb4dfd6",
+        "Label": "S9",
+        "OnHand": 0,
+        "Enabled": 1,
+        "Revision": 1,
+        "BusyUntilUtc": ""
+      },
+      {
+        "SlotId": "b95322c1-a97b-4c51-b0f2-2a08ff0847ea",
+        "Label": "S10",
+        "OnHand": 0,
+        "Enabled": 1,
+        "Revision": 1,
+        "BusyUntilUtc": ""
+      },
+      {
+        "SlotId": "d133d20c-fac3-4a92-acde-9e8967451d87",
+        "Label": "S11",
+        "OnHand": 0,
+        "Enabled": 1,
+        "Revision": 1,
+        "BusyUntilUtc": ""
+      },
+      {
+        "SlotId": "30409a20-7a6a-43d9-b836-7d06507ab606",
+        "Label": "S12",
+        "OnHand": 0,
+        "Enabled": 1,
+        "Revision": 1,
+        "BusyUntilUtc": ""
+      },
+      {
+        "SlotId": "f847075e-baba-434b-ae20-5bcfcd95d736",
+        "Label": "S13",
+        "OnHand": 0,
+        "Enabled": 1,
+        "Revision": 1,
+        "BusyUntilUtc": ""
+      },
+      {
+        "SlotId": "99661535-02de-40ec-accd-9ba34b02da72",
+        "Label": "S14",
+        "OnHand": 0,
+        "Enabled": 1,
+        "Revision": 1,
+        "BusyUntilUtc": ""
+      },
+      {
+        "SlotId": "be132a4d-9e7e-486d-b716-c34d34b1248a",
+        "Label": "S15",
+        "OnHand": 0,
+        "Enabled": 1,
+        "Revision": 1,
+        "BusyUntilUtc": ""
+      },
+      {
+        "SlotId": "1e77e917-fc79-4f3b-ba92-335ba5e19a05",
+        "Label": "S16",
+        "OnHand": 0,
+        "Enabled": 1,
+        "Revision": 1,
+        "BusyUntilUtc": ""
+      },
+      {
+        "SlotId": "0ac8b09d-cad4-4e09-bcc1-c20951d2dc57",
+        "Label": "A1",
+        "OnHand": 0,
+        "Enabled": 1,
+        "Revision": 7,
+        "BusyUntilUtc": ""
+      },
+      {
+        "SlotId": "de470b43-41ee-458e-ab2e-d4352973bd9a",
+        "Label": "A2",
+        "OnHand": 0,
+        "Enabled": 1,
+        "Revision": 1,
+        "BusyUntilUtc": ""
+      },
+      {
+        "SlotId": "bcd1743b-2451-4c1a-a790-ccbc45dca286",
+        "Label": "A3",
+        "OnHand": 0,
+        "Enabled": 1,
+        "Revision": 1,
+        "BusyUntilUtc": ""
+      },
+      {
+        "SlotId": "047ed57a-b408-4ca5-89fd-e72bb282232e",
+        "Label": "A4",
+        "OnHand": 0,
+        "Enabled": 1,
+        "Revision": 1,
+        "BusyUntilUtc": ""
+      },
+      {
+        "SlotId": "12915db4-f17e-469a-b924-a3bdcadffc84",
+        "Label": "A5",
+        "OnHand": 0,
+        "Enabled": 1,
+        "Revision": 1,
+        "BusyUntilUtc": ""
+      },
+      {
+        "SlotId": "a35a70aa-6547-4636-a235-eedfd8a544b3",
+        "Label": "B1",
+        "OnHand": 0,
+        "Enabled": 1,
+        "Revision": 1,
+        "BusyUntilUtc": ""
+      },
+      {
+        "SlotId": "5bcefc00-095b-4ac7-ac73-7cf0018ef0ce",
+        "Label": "B2",
+        "OnHand": 0,
+        "Enabled": 1,
+        "Revision": 1,
+        "BusyUntilUtc": ""
+      },
+      {
+        "SlotId": "15ab088b-9e2a-4c14-bb62-61c6eac368b2",
+        "Label": "B3",
+        "OnHand": 0,
+        "Enabled": 1,
+        "Revision": 1,
+        "BusyUntilUtc": ""
+      },
+      {
+        "SlotId": "2df1a236-bae5-4640-a2b1-16a7a7ec3d70",
+        "Label": "B4",
+        "OnHand": 0,
+        "Enabled": 1,
+        "Revision": 1,
+        "BusyUntilUtc": ""
+      },
+      {
+        "SlotId": "c4883d78-d65c-4880-bc81-d29b761036b5",
+        "Label": "B5",
+        "OnHand": 0,
+        "Enabled": 1,
+        "Revision": 1,
+        "BusyUntilUtc": ""
+      },
+      {
+        "SlotId": "770938f0-126e-4842-b7d4-a9c883d0403b",
+        "Label": "C1",
+        "OnHand": 0,
+        "Enabled": 1,
+        "Revision": 1,
+        "BusyUntilUtc": ""
+      },
+      {
+        "SlotId": "cc96aabd-675a-4c02-b37e-8c9a9357a1db",
+        "Label": "C2",
+        "OnHand": 0,
+        "Enabled": 1,
+        "Revision": 1,
+        "BusyUntilUtc": ""
+      },
+      {
+        "SlotId": "33d31555-e312-4b05-845f-4816ff77f340",
+        "Label": "C3",
+        "OnHand": 0,
+        "Enabled": 1,
+        "Revision": 1,
+        "BusyUntilUtc": ""
+      },
+      {
+        "SlotId": "ffcfeb2a-421d-4366-955e-3ca3e056443e",
+        "Label": "C4",
+        "OnHand": 0,
+        "Enabled": 1,
+        "Revision": 1,
+        "BusyUntilUtc": ""
+      },
+      {
+        "SlotId": "608e1bab-e30d-4803-83ea-9596ef305504",
+        "Label": "C5",
+        "OnHand": 0,
+        "Enabled": 1,
+        "Revision": 1,
+        "BusyUntilUtc": ""
+      },
+      {
+        "SlotId": "86a9e6c2-8b8d-46f4-a825-4ad158cd7a85",
+        "Label": "D1",
+        "OnHand": 0,
+        "Enabled": 1,
+        "Revision": 1,
+        "BusyUntilUtc": ""
+      },
+      {
+        "SlotId": "47449b08-195a-490a-8bab-7eb30e9471f9",
+        "Label": "D2",
+        "OnHand": 0,
+        "Enabled": 1,
+        "Revision": 1,
+        "BusyUntilUtc": ""
+      },
+      {
+        "SlotId": "cd57773e-a612-41c3-a29e-a68f29da5fee",
+        "Label": "D3",
+        "OnHand": 0,
+        "Enabled": 1,
+        "Revision": 1,
+        "BusyUntilUtc": ""
+      },
+      {
+        "SlotId": "a6029623-349f-4244-b044-1cdb075c1851",
+        "Label": "D4",
+        "OnHand": 0,
+        "Enabled": 1,
+        "Revision": 1,
+        "BusyUntilUtc": ""
+      },
+      {
+        "SlotId": "daf9afc6-5247-4090-8d76-225202076c5c",
+        "Label": "D5",
+        "OnHand": 0,
+        "Enabled": 1,
+        "Revision": 1,
+        "BusyUntilUtc": ""
+      },
+      {
+        "SlotId": "ebc9991f-cf6c-47cf-b5c6-8dbced71506d",
+        "Label": "E1",
+        "OnHand": 0,
+        "Enabled": 1,
+        "Revision": 1,
+        "BusyUntilUtc": ""
+      },
+      {
+        "SlotId": "577066ae-afcd-4133-90a4-80035e6751e2",
+        "Label": "E2",
+        "OnHand": 0,
+        "Enabled": 1,
+        "Revision": 1,
+        "BusyUntilUtc": ""
+      },
+      {
+        "SlotId": "aa6eb831-b0f8-4f45-885b-0b4901f4be2c",
+        "Label": "E3",
+        "OnHand": 0,
+        "Enabled": 1,
+        "Revision": 1,
+        "BusyUntilUtc": ""
+      },
+      {
+        "SlotId": "8f618b40-98fc-4088-ba23-26c5cf35b651",
+        "Label": "E4",
+        "OnHand": 0,
+        "Enabled": 1,
+        "Revision": 1,
+        "BusyUntilUtc": ""
+      },
+      {
+        "SlotId": "1777096c-f2fe-4eff-8e3f-dfe7b8b65c02",
+        "Label": "E5",
+        "OnHand": 0,
+        "Enabled": 1,
+        "Revision": 1,
+        "BusyUntilUtc": ""
+      }
+    ],
+    "HoldRow": [
+      {
+        "UnitId": "3781ad28-c0ff-4c87-b506-b2c284f406eb",
+        "UserId": "8941bdb0-fa5e-4b2b-9b65-883e577054a5",
+        "SlotId": "e2ca880d-eb14-4273-b479-0bd93c0b60ef",
+        "Credits": 10,
+        "Quantity": 1,
+        "Status": 1
+      },
+      {
+        "UnitId": "bed971a2-a439-40d0-984c-3e52e6729fb6",
+        "UserId": "8941bdb0-fa5e-4b2b-9b65-883e577054a5",
+        "SlotId": "e2ca880d-eb14-4273-b479-0bd93c0b60ef",
+        "Credits": 10,
+        "Quantity": 1,
+        "Status": 1
+      },
+      {
+        "UnitId": "343410e5-2465-4b3e-b2ea-937bf1b2e449",
+        "UserId": "8941bdb0-fa5e-4b2b-9b65-883e577054a5",
+        "SlotId": "e2ca880d-eb14-4273-b479-0bd93c0b60ef",
+        "Credits": 10,
+        "Quantity": 1,
+        "Status": 1
+      },
+      {
+        "UnitId": "fb1343fa-7002-4792-b611-5c6ab7a4b075",
+        "UserId": "8941bdb0-fa5e-4b2b-9b65-883e577054a5",
+        "SlotId": "0ac8b09d-cad4-4e09-bcc1-c20951d2dc57",
+        "Credits": 25,
+        "Quantity": 1,
+        "Status": 1
+      },
+      {
+        "UnitId": "248598dc-d50f-4eda-920c-fa9fcfb99753",
+        "UserId": "8941bdb0-fa5e-4b2b-9b65-883e577054a5",
+        "SlotId": "e2ca880d-eb14-4273-b479-0bd93c0b60ef",
+        "Credits": 10,
+        "Quantity": 1,
+        "Status": 1
+      },
+      {
+        "UnitId": "d396c683-b11e-4363-b9df-d655479dd36a",
+        "UserId": "0bb9b32e-0eea-4b0f-9f9f-04a2a4585ac1",
+        "SlotId": "e2ca880d-eb14-4273-b479-0bd93c0b60ef",
+        "Credits": 10,
+        "Quantity": 1,
+        "Status": 1
+      }
+    ],
+    "PurchaseRow": [
+      {
+        "PurchaseId": "a8950210-a24b-4af3-a886-24235e113f4e",
+        "UserId": "8941bdb0-fa5e-4b2b-9b65-883e577054a5",
+        "SlotId": "e2ca880d-eb14-4273-b479-0bd93c0b60ef",
+        "OperationId": "41777f68-917e-4365-9512-d29803b55bcb",
+        "RequestedQuantity": 3,
+        "UnitPrice": 10,
+        "State": 2,
+        "CreatedUtc": "2026-11-25T16:39:43.4089601\u002B00:00",
+        "UpdatedUtc": "2026-11-25T16:39:53.7086010\u002B00:00"
+      },
+      {
+        "PurchaseId": "87dd8db2-d185-4816-a676-922c51feb7e0",
+        "UserId": "8941bdb0-fa5e-4b2b-9b65-883e577054a5",
+        "SlotId": "0ac8b09d-cad4-4e09-bcc1-c20951d2dc57",
+        "OperationId": "20920095-2552-4b78-a598-f8c188911f5a",
+        "RequestedQuantity": 1,
+        "UnitPrice": 25,
+        "State": 2,
+        "CreatedUtc": "2026-11-25T16:39:59.7171067\u002B00:00",
+        "UpdatedUtc": "2026-11-25T16:39:59.9295890\u002B00:00"
+      },
+      {
+        "PurchaseId": "a98918b1-77f9-4374-8a46-cae29d396df2",
+        "UserId": "8941bdb0-fa5e-4b2b-9b65-883e577054a5",
+        "SlotId": "e2ca880d-eb14-4273-b479-0bd93c0b60ef",
+        "OperationId": "17da5690-fb4a-455c-ae8c-338a6676259b",
+        "RequestedQuantity": 1,
+        "UnitPrice": 10,
+        "State": 2,
+        "CreatedUtc": "2026-11-25T16:41:01.9822320\u002B00:00",
+        "UpdatedUtc": "2026-11-25T16:41:05.6763361\u002B00:00"
+      },
+      {
+        "PurchaseId": "199dedef-326d-4bd5-a269-2bee1ba097cc",
+        "UserId": "0bb9b32e-0eea-4b0f-9f9f-04a2a4585ac1",
+        "SlotId": "e2ca880d-eb14-4273-b479-0bd93c0b60ef",
+        "OperationId": "3fef20c3-9346-42eb-bb0e-4d1dfc722726",
+        "RequestedQuantity": 1,
+        "UnitPrice": 10,
+        "State": 2,
+        "CreatedUtc": "2026-11-25T16:49:37.1165888\u002B00:00",
+        "UpdatedUtc": "2026-11-25T16:52:48.7822777\u002B00:00"
+      }
+    ],
+    "UnitRow": [
+      {
+        "UnitId": "3781ad28-c0ff-4c87-b506-b2c284f406eb",
+        "PurchaseId": "a8950210-a24b-4af3-a886-24235e113f4e",
+        "UnitIndex": 1,
+        "AttemptId": "c2c95945-2338-45c0-86d2-5c92dc134b8b",
+        "State": 2,
+        "UnitPrice": 10
+      },
+      {
+        "UnitId": "bed971a2-a439-40d0-984c-3e52e6729fb6",
+        "PurchaseId": "a8950210-a24b-4af3-a886-24235e113f4e",
+        "UnitIndex": 2,
+        "AttemptId": "95cff5d1-ba91-472c-9f3b-1534acf30fd2",
+        "State": 2,
+        "UnitPrice": 10
+      },
+      {
+        "UnitId": "343410e5-2465-4b3e-b2ea-937bf1b2e449",
+        "PurchaseId": "a8950210-a24b-4af3-a886-24235e113f4e",
+        "UnitIndex": 3,
+        "AttemptId": "ba24eccb-59cd-487d-a872-934dcfcb322a",
+        "State": 2,
+        "UnitPrice": 10
+      },
+      {
+        "UnitId": "fb1343fa-7002-4792-b611-5c6ab7a4b075",
+        "PurchaseId": "87dd8db2-d185-4816-a676-922c51feb7e0",
+        "UnitIndex": 1,
+        "AttemptId": "31e521bb-dce7-46dd-94ab-93ff59134c71",
+        "State": 2,
+        "UnitPrice": 25
+      },
+      {
+        "UnitId": "248598dc-d50f-4eda-920c-fa9fcfb99753",
+        "PurchaseId": "a98918b1-77f9-4374-8a46-cae29d396df2",
+        "UnitIndex": 1,
+        "AttemptId": "78c1dc24-c382-4973-8d30-308f12a65a24",
+        "State": 2,
+        "UnitPrice": 10
+      },
+      {
+        "UnitId": "d396c683-b11e-4363-b9df-d655479dd36a",
+        "PurchaseId": "199dedef-326d-4bd5-a269-2bee1ba097cc",
+        "UnitIndex": 1,
+        "AttemptId": "87381062-a82b-4fc0-b19b-391aa7f11f2e",
+        "State": 2,
+        "UnitPrice": 10
+      }
+    ],
+    "AttemptRow": [
+      {
+        "AttemptId": "c2c95945-2338-45c0-86d2-5c92dc134b8b",
+        "UnitId": "3781ad28-c0ff-4c87-b506-b2c284f406eb",
+        "BoardId": "PCB-A",
+        "Address": 0,
+        "DurationMs": 5000,
+        "StartedUtc": "2026-11-25T16:39:43.4716948\u002B00:00",
+        "Outcome": 0,
+        "ReasonCode": "ContractAck",
+        "ObservedUtc": "2026-11-25T16:39:43.5458450\u002B00:00"
+      },
+      {
+        "AttemptId": "95cff5d1-ba91-472c-9f3b-1534acf30fd2",
+        "UnitId": "bed971a2-a439-40d0-984c-3e52e6729fb6",
+        "BoardId": "PCB-A",
+        "Address": 0,
+        "DurationMs": 5000,
+        "StartedUtc": "2026-11-25T16:39:48.5618687\u002B00:00",
+        "Outcome": 0,
+        "ReasonCode": "ContractAck",
+        "ObservedUtc": "2026-11-25T16:39:48.6236097\u002B00:00"
+      },
+      {
+        "AttemptId": "ba24eccb-59cd-487d-a872-934dcfcb322a",
+        "UnitId": "343410e5-2465-4b3e-b2ea-937bf1b2e449",
+        "BoardId": "PCB-A",
+        "Address": 0,
+        "DurationMs": 5000,
+        "StartedUtc": "2026-11-25T16:39:53.6300235\u002B00:00",
+        "Outcome": 0,
+        "ReasonCode": "ContractAck",
+        "ObservedUtc": "2026-11-25T16:39:53.6925986\u002B00:00"
+      },
+      {
+        "AttemptId": "31e521bb-dce7-46dd-94ab-93ff59134c71",
+        "UnitId": "fb1343fa-7002-4792-b611-5c6ab7a4b075",
+        "BoardId": "PCB-B",
+        "Address": 0,
+        "DurationMs": 7500,
+        "StartedUtc": "2026-11-25T16:39:59.8237123\u002B00:00",
+        "Outcome": 0,
+        "ReasonCode": "ContractAck",
+        "ObservedUtc": "2026-11-25T16:39:59.8786618\u002B00:00"
+      },
+      {
+        "AttemptId": "78c1dc24-c382-4973-8d30-308f12a65a24",
+        "UnitId": "248598dc-d50f-4eda-920c-fa9fcfb99753",
+        "BoardId": "PCB-A",
+        "Address": 0,
+        "DurationMs": 5000,
+        "StartedUtc": "2026-11-25T16:41:02.0449964\u002B00:00",
+        "Outcome": 0,
+        "ReasonCode": "ContractAck",
+        "ObservedUtc": "2026-11-25T16:41:05.6542818\u002B00:00"
+      },
+      {
+        "AttemptId": "87381062-a82b-4fc0-b19b-391aa7f11f2e",
+        "UnitId": "d396c683-b11e-4363-b9df-d655479dd36a",
+        "BoardId": "PCB-A",
+        "Address": 0,
+        "DurationMs": 5000,
+        "StartedUtc": "2026-11-25T16:49:37.1748671\u002B00:00",
+        "Outcome": 2,
+        "ReasonCode": "NoReplyTimeout",
+        "ObservedUtc": "2026-11-25T16:49:42.0093766\u002B00:00"
+      }
+    ],
+    "OutboxRow": [
+      {
+        "EventId": "1728d026-bf21-4a99-ad65-b1d8b6b76361",
+        "TransactionId": "ef8b4338-34fc-4309-b3f0-13338dcaabfd",
+        "StreamId": "account:2bba5d85-80bb-44a2-9561-76980a362d4d",
+        "StreamVersion": 1,
+        "EventType": "AccountRegistered",
+        "OperationId": "9ae7bebb-8617-4e34-95c6-cf473911a617",
+        "PayloadHash": "1d90b07cebf619cdcbdc900bc3b942fcd6f85c91aa8e6a8e7ae8e61af44cea2e",
+        "State": 2,
+        "Attempts": 1
+      },
+      {
+        "EventId": "50f07f6a-1d5c-46cf-a7eb-425e3d0c6faf",
+        "TransactionId": "6c52ac99-6f62-4eaa-b377-ac5633344b9b",
+        "StreamId": "account:4373dd19-c351-4519-808b-8d63aa4e44ac",
+        "StreamVersion": 1,
+        "EventType": "AccountRegistered",
+        "OperationId": "46a5f07f-b037-444b-a414-0cc64b4b0e22",
+        "PayloadHash": "836766bb8a537cf0705d2033ac2be937317a49cdf9b5031bccd12ca358eaeeb2",
+        "State": 2,
+        "Attempts": 1
+      },
+      {
+        "EventId": "553a3bc0-f1dc-4473-82a8-9bd704cfe28c",
+        "TransactionId": "9d0096ae-b830-402f-87e8-0fe2d79454ee",
+        "StreamId": "account:bec987d5-639c-43b5-a525-caa8c8e0fb49",
+        "StreamVersion": 1,
+        "EventType": "AccountRegistered",
+        "OperationId": "19ec6af9-dc46-46af-838a-20013abfef63",
+        "PayloadHash": "d7ebc7f12083f4d0ad7c43c89b0e0bdd2bc96f45dc6fac81d6aeacf884a67858",
+        "State": 2,
+        "Attempts": 1
+      },
+      {
+        "EventId": "9dd63059-d95b-4288-a9ee-cc13958360ee",
+        "TransactionId": "a7299d7b-105e-483f-903f-73f6c864ed00",
+        "StreamId": "product:ed04d803-c495-41eb-bb9e-15e853acdcd5",
+        "StreamVersion": 1,
+        "EventType": "CatalogCached",
+        "OperationId": "cf416869-fdcf-4a69-8602-39d0cbeefb15",
+        "PayloadHash": "9d41b8fec3278c68956d2ffa18ad134253edafe251f3ac312e3dd4120c970779",
+        "State": 2,
+        "Attempts": 1
+      },
+      {
+        "EventId": "ae0b84b2-c74b-4ad5-9068-8820e1b9b052",
+        "TransactionId": "ad3b1ab7-c34d-4c10-b860-061dd353a3a7",
+        "StreamId": "product:ed04d803-c495-41eb-bb9e-15e853acdcd5",
+        "StreamVersion": 2,
+        "EventType": "CatalogCached",
+        "OperationId": "ad6b4204-eeea-4103-8ade-13e99efbe2b1",
+        "PayloadHash": "27da7b26c772073afd6f72235b25b9395cc660eb6687c1c80598cb90e2126c53",
+        "State": 2,
+        "Attempts": 1
+      },
+      {
+        "EventId": "08054201-422d-46f0-bd54-4345d2132d1b",
+        "TransactionId": "92b8f822-5ded-445d-8b70-5ac1232c7fce",
+        "StreamId": "product:64fe0ce1-b4d6-4975-bd90-a6697cf9f7e2",
+        "StreamVersion": 1,
+        "EventType": "CatalogCached",
+        "OperationId": "5d306c82-4ed3-4bdd-893a-0a754bd6c162",
+        "PayloadHash": "1b9bd1551114c7e629d7d85f9e7ea94fc363c235e8755e9d985807df11f7f520",
+        "State": 2,
+        "Attempts": 1
+      },
+      {
+        "EventId": "ac4a5d3e-96f4-4950-a60f-b5191f1eea29",
+        "TransactionId": "8f8182f9-317e-4370-869b-04c0272eeb37",
+        "StreamId": "product:27809d49-f252-428d-b81a-7dd22f57c70d",
+        "StreamVersion": 1,
+        "EventType": "CatalogCached",
+        "OperationId": "a3392ce3-60aa-4e1c-8469-0d34b35978af",
+        "PayloadHash": "8a2dd5e5889fc32251d4b4f47561a63bf258b7ddfd2316d7334fbd1a2e3673ba",
+        "State": 2,
+        "Attempts": 1
+      },
+      {
+        "EventId": "bff8b6db-8034-477a-a9c6-d9161bab1cdb",
+        "TransactionId": "2243b67b-acde-4b3a-b8d5-7a15a4f0248f",
+        "StreamId": "product:27809d49-f252-428d-b81a-7dd22f57c70d",
+        "StreamVersion": 2,
+        "EventType": "CatalogCached",
+        "OperationId": "863993ae-e2f2-428d-97a8-b63158d807e2",
+        "PayloadHash": "ab68b21e570be8b8bfb918f97135442fd3355cfd5e071b97670fa1f08f5b17ba",
+        "State": 2,
+        "Attempts": 1
+      },
+      {
+        "EventId": "1fdf6bf0-8200-4fc9-93bf-1b749ea7bd1a",
+        "TransactionId": "acdee121-4d4a-4ba5-b103-f515db16b45d",
+        "StreamId": "product:ed04d803-c495-41eb-bb9e-15e853acdcd5",
+        "StreamVersion": 3,
+        "EventType": "ProductApproved",
+        "OperationId": "5e12c6ce-8df9-4b14-b35c-28505461ddf8",
+        "PayloadHash": "f1505e242b682664f3d8bb67c8cefaa2eab8888c40e5dece82a124cfe0b417b5",
+        "State": 2,
+        "Attempts": 1
+      },
+      {
+        "EventId": "242b46c9-2604-436e-8287-f36ffb3b1fa1",
+        "TransactionId": "75a25e64-174b-4664-a2a0-1f38c82b4c7f",
+        "StreamId": "product:ed04d803-c495-41eb-bb9e-15e853acdcd5",
+        "StreamVersion": 4,
+        "EventType": "PriceChanged",
+        "OperationId": "3382595f-bbc9-45fe-8412-63546d41eb78",
+        "PayloadHash": "3e926b8a3150ee57d2458b1b295f6717198572c08372e39cc684de80acb37a35",
+        "State": 2,
+        "Attempts": 1
+      },
+      {
+        "EventId": "9bd9aafe-2fbe-4dac-ba07-c5d5310ba591",
+        "TransactionId": "ddb56ce8-cfa2-4061-a20b-384d70d1dcc9",
+        "StreamId": "product:27809d49-f252-428d-b81a-7dd22f57c70d",
+        "StreamVersion": 3,
+        "EventType": "ProductApproved",
+        "OperationId": "9395c45b-c297-4247-9110-eec9a7da14e5",
+        "PayloadHash": "cbf98dcf8148849564a3ed0c8fffc1db7b7a0534a505ef0107be5784b74de713",
+        "State": 2,
+        "Attempts": 1
+      },
+      {
+        "EventId": "72d2e590-49ae-4780-a702-f4ec1332d190",
+        "TransactionId": "361da45c-cc8c-4500-8d69-9957c2f39335",
+        "StreamId": "product:27809d49-f252-428d-b81a-7dd22f57c70d",
+        "StreamVersion": 4,
+        "EventType": "PriceChanged",
+        "OperationId": "f433241b-e081-4097-99dc-695b2f2bb87a",
+        "PayloadHash": "2b62bf83ad192c9b885b3b2518dd201484f4d5eb47da5491a7456c4f3d06afad",
+        "State": 2,
+        "Attempts": 1
+      },
+      {
+        "EventId": "69b3bc97-f76f-4663-b8fc-524d6bad3036",
+        "TransactionId": "2637f145-5e9d-4b7b-9a5c-b5adb9fd962d",
+        "StreamId": "product:64fe0ce1-b4d6-4975-bd90-a6697cf9f7e2",
+        "StreamVersion": 2,
+        "EventType": "ProductApproved",
+        "OperationId": "02b181a9-f63b-4ac1-b20e-5dc4c3134d8c",
+        "PayloadHash": "850a65d63b4941c92d1c916ff4f23570f57b780dfae2933772cb1fde10e9449a",
+        "State": 2,
+        "Attempts": 1
+      },
+      {
+        "EventId": "2837f212-d130-48f2-9362-9f32938b2878",
+        "TransactionId": "be709176-f55c-48b2-8486-8c104d7a2f24",
+        "StreamId": "product:64fe0ce1-b4d6-4975-bd90-a6697cf9f7e2",
+        "StreamVersion": 3,
+        "EventType": "PriceChanged",
+        "OperationId": "422e1f1d-d65a-4247-9c34-e016a7ad5a8b",
+        "PayloadHash": "a354c47c265e123ad69815d819885a86c37999dda6271bb706bc91d47cbdcaba",
+        "State": 2,
+        "Attempts": 1
+      },
+      {
+        "EventId": "3dbeaad6-9689-43f9-b641-5ff0f4560ddb",
+        "TransactionId": "3ea4f84f-e484-4275-b4c2-3badff023763",
+        "StreamId": "slot:e2ca880d-eb14-4273-b479-0bd93c0b60ef",
+        "StreamVersion": 1,
+        "EventType": "AllocationChanged",
+        "OperationId": "1685a311-0b57-46ef-9406-8764f0236847",
+        "PayloadHash": "1cbd9c2a8a7216a48ad5c02a3ac4f47140aeb39c4c844f93f2c9f14ab798c3b0",
+        "State": 2,
+        "Attempts": 1
+      },
+      {
+        "EventId": "20d3bea4-75cb-485e-a8c6-ea27c3057032",
+        "TransactionId": "ce55b430-5378-4db0-b54d-2d81ae426a5e",
+        "StreamId": "slot:e2ca880d-eb14-4273-b479-0bd93c0b60ef",
+        "StreamVersion": 2,
+        "EventType": "StockReplenished",
+        "OperationId": "b7c87c1e-f313-429d-8120-324065f29429",
+        "PayloadHash": "a3d5144b93ac348e22522692bb3c43f73cf9f136905802e222b3c6cf4b0fdf6e",
+        "State": 2,
+        "Attempts": 1
+      },
+      {
+        "EventId": "a36a4528-6323-49eb-b7ae-dae3a6203275",
+        "TransactionId": "c341f664-b20a-4f61-9461-f2b4e338b731",
+        "StreamId": "slot:0ac8b09d-cad4-4e09-bcc1-c20951d2dc57",
+        "StreamVersion": 1,
+        "EventType": "AllocationChanged",
+        "OperationId": "8d0df3f4-8646-453e-bed5-e0498f5cca4a",
+        "PayloadHash": "8afe2fafa0af851d79c967f01cc575ad059b3a76e439d692064d29b62603770e",
+        "State": 2,
+        "Attempts": 1
+      },
+      {
+        "EventId": "7cb7bac0-a298-43b5-9373-34e1488b7a2c",
+        "TransactionId": "810fee1e-d5b0-4d60-848b-62683e9e8628",
+        "StreamId": "slot:0ac8b09d-cad4-4e09-bcc1-c20951d2dc57",
+        "StreamVersion": 2,
+        "EventType": "StockReplenished",
+        "OperationId": "79610f8e-a465-482f-85f9-a1ee8a60f11c",
+        "PayloadHash": "7761500801a8ff11f37fffab917f49d1b538e43cf163af011c343ea9980fae96",
+        "State": 2,
+        "Attempts": 1
+      },
+      {
+        "EventId": "61e1a2a2-e7d9-48cb-960f-8c4995bbabf0",
+        "TransactionId": "8c8ac245-d78b-48b2-b68c-4541e556c00e",
+        "StreamId": "account:8941bdb0-fa5e-4b2b-9b65-883e577054a5",
+        "StreamVersion": 1,
+        "EventType": "AccountRegistered",
+        "OperationId": "39aeb3da-5755-427a-aa45-de0f16e7d151",
+        "PayloadHash": "284bb525bd8e4a1bba050d38bd59058c4267bf66fd96314a59e6f78d630f634f",
+        "State": 2,
+        "Attempts": 1
+      },
+      {
+        "EventId": "eb3e4a76-2260-4629-b01e-e64f0f4595ef",
+        "TransactionId": "8c8ac245-d78b-48b2-b68c-4541e556c00e",
+        "StreamId": "wallet:8941bdb0-fa5e-4b2b-9b65-883e577054a5",
+        "StreamVersion": 1,
+        "EventType": "WelcomeCreditGranted",
+        "OperationId": "39aeb3da-5755-427a-aa45-de0f16e7d151",
+        "PayloadHash": "a3f788d2261645255211099caa0dfffdf0f06c6aa4007b357e6e559f6308433f",
+        "State": 2,
+        "Attempts": 1
+      },
+      {
+        "EventId": "85855edd-9e47-49b8-adf3-3b225c631684",
+        "TransactionId": "7ce69cef-7bc8-491d-b3c2-09957027faeb",
+        "StreamId": "account:85b8d55a-d81a-4600-add5-1ea6fd766851",
+        "StreamVersion": 1,
+        "EventType": "AccountRegistered",
+        "OperationId": "51ce186e-6358-4de1-98f9-6bc246629cf3",
+        "PayloadHash": "5c9962dbb35b9c28f4192c637ec3c89efd30bb0513a3d0eaa37424ff37ceda8f",
+        "State": 2,
+        "Attempts": 1
+      },
+      {
+        "EventId": "560eb470-c417-4982-b854-cecb98facda4",
+        "TransactionId": "7ce69cef-7bc8-491d-b3c2-09957027faeb",
+        "StreamId": "wallet:85b8d55a-d81a-4600-add5-1ea6fd766851",
+        "StreamVersion": 1,
+        "EventType": "WelcomeCreditGranted",
+        "OperationId": "51ce186e-6358-4de1-98f9-6bc246629cf3",
+        "PayloadHash": "71a201671a94334fa8a7c28908feeca95e89280a2973d02f586d8f02dbecce42",
+        "State": 2,
+        "Attempts": 1
+      },
+      {
+        "EventId": "1787436e-7d32-447d-9179-43e16bed80ee",
+        "TransactionId": "bc3b6e04-a27c-4ffc-99e5-64702392d42d",
+        "StreamId": "purchase:a8950210-a24b-4af3-a886-24235e113f4e",
+        "StreamVersion": 1,
+        "EventType": "PurchaseReserved",
+        "OperationId": "41777f68-917e-4365-9512-d29803b55bcb",
+        "PayloadHash": "5e205762b7f363cd05d50cb10198183c9d31969e24cb8549728ef96d6820259f",
+        "State": 2,
+        "Attempts": 1
+      },
+      {
+        "EventId": "61b7ba9d-2b1a-429d-803c-eca1eed38e46",
+        "TransactionId": "bc3b6e04-a27c-4ffc-99e5-64702392d42d",
+        "StreamId": "slot:e2ca880d-eb14-4273-b479-0bd93c0b60ef",
+        "StreamVersion": 3,
+        "EventType": "PurchaseReserved",
+        "OperationId": "41777f68-917e-4365-9512-d29803b55bcb",
+        "PayloadHash": "f0e25119b45d84334d8d7e18fd634a7658659c8297ef659eaea27eac4f1581f5",
+        "State": 2,
+        "Attempts": 1
+      },
+      {
+        "EventId": "db0cd953-59a0-411d-acf8-2f22ad9eb10d",
+        "TransactionId": "bc3b6e04-a27c-4ffc-99e5-64702392d42d",
+        "StreamId": "wallet:8941bdb0-fa5e-4b2b-9b65-883e577054a5",
+        "StreamVersion": 2,
+        "EventType": "PurchaseReserved",
+        "OperationId": "41777f68-917e-4365-9512-d29803b55bcb",
+        "PayloadHash": "09fab889b297e9c380b2ed2f3b14a6a01cedb5e026aff0b432ddfa04e0d5cd21",
+        "State": 2,
+        "Attempts": 1
+      },
+      {
+        "EventId": "4c75d001-91a7-451c-bace-e56050759b4d",
+        "TransactionId": "509144c1-b825-4db4-b303-1c052eb3ab20",
+        "StreamId": "purchase:a8950210-a24b-4af3-a886-24235e113f4e",
+        "StreamVersion": 2,
+        "EventType": "UnitDispatchStarted",
+        "OperationId": "41777f68-917e-4365-9512-d29803b55bcb",
+        "PayloadHash": "11f6990be8aaad1459dc881ab2a5695faf8119bf5448a93f97df3942c286704f",
+        "State": 2,
+        "Attempts": 1
+      },
+      {
+        "EventId": "a6ab9428-e2d2-439f-9f44-23b0ed983398",
+        "TransactionId": "509144c1-b825-4db4-b303-1c052eb3ab20",
+        "StreamId": "slot:e2ca880d-eb14-4273-b479-0bd93c0b60ef",
+        "StreamVersion": 4,
+        "EventType": "UnitDispatchStarted",
+        "OperationId": "41777f68-917e-4365-9512-d29803b55bcb",
+        "PayloadHash": "56da85aea03e0c93427ee1d98b320e21b8bdbf654ae03547dea7744d5e664ff8",
+        "State": 2,
+        "Attempts": 1
+      },
+      {
+        "EventId": "8be715bf-629d-48dc-b9e6-d8bdd2f3b590",
+        "TransactionId": "509144c1-b825-4db4-b303-1c052eb3ab20",
+        "StreamId": "wallet:8941bdb0-fa5e-4b2b-9b65-883e577054a5",
+        "StreamVersion": 3,
+        "EventType": "UnitDispatchStarted",
+        "OperationId": "41777f68-917e-4365-9512-d29803b55bcb",
+        "PayloadHash": "cb47ee0f9215e7ab0cce175618da7237b5e5538b022b26db9cbfdae56427a358",
+        "State": 2,
+        "Attempts": 1
+      },
+      {
+        "EventId": "2275db8d-16a3-4e1c-91d4-d4b6959a383d",
+        "TransactionId": "0277ed3b-2787-4c63-8e77-dd798c074ce7",
+        "StreamId": "purchase:a8950210-a24b-4af3-a886-24235e113f4e",
+        "StreamVersion": 3,
+        "EventType": "UnitFulfilled",
+        "OperationId": "41777f68-917e-4365-9512-d29803b55bcb",
+        "PayloadHash": "9ddb176d776a1c919a0ee848c7862269dda15749d0b9fb5bdfe4838d23eb4469",
+        "State": 2,
+        "Attempts": 1
+      },
+      {
+        "EventId": "8ad933ad-4e70-4234-aa6c-27527d5aba73",
+        "TransactionId": "0277ed3b-2787-4c63-8e77-dd798c074ce7",
+        "StreamId": "slot:e2ca880d-eb14-4273-b479-0bd93c0b60ef",
+        "StreamVersion": 5,
+        "EventType": "UnitFulfilled",
+        "OperationId": "41777f68-917e-4365-9512-d29803b55bcb",
+        "PayloadHash": "af55d3e3cfba6b2738871b50d95d740fa08e39c86eb32cf1c4d9147934ca47d6",
+        "State": 2,
+        "Attempts": 1
+      },
+      {
+        "EventId": "e67ee7d5-a123-4ae7-b6d0-28890acf777b",
+        "TransactionId": "0277ed3b-2787-4c63-8e77-dd798c074ce7",
+        "StreamId": "wallet:8941bdb0-fa5e-4b2b-9b65-883e577054a5",
+        "StreamVersion": 4,
+        "EventType": "UnitFulfilled",
+        "OperationId": "41777f68-917e-4365-9512-d29803b55bcb",
+        "PayloadHash": "b702789dfdef6d809acfc6e21f2b08d18166e1aa5c35203210d479b63faa5e45",
+        "State": 2,
+        "Attempts": 1
+      },
+      {
+        "EventId": "217087a3-d341-4b26-831b-b9c99a3bbc1c",
+        "TransactionId": "4a8109e0-9a15-4edd-8eea-e0f64b94f8e6",
+        "StreamId": "purchase:a8950210-a24b-4af3-a886-24235e113f4e",
+        "StreamVersion": 4,
+        "EventType": "UnitDispatchStarted",
+        "OperationId": "41777f68-917e-4365-9512-d29803b55bcb",
+        "PayloadHash": "2860d75d91bf6cdb72c6231af8775d645ec3cf5105ab88b57bf1952052b4e594",
+        "State": 2,
+        "Attempts": 1
+      },
+      {
+        "EventId": "69299ec8-2581-482f-988c-6fb7ddee7a79",
+        "TransactionId": "4a8109e0-9a15-4edd-8eea-e0f64b94f8e6",
+        "StreamId": "slot:e2ca880d-eb14-4273-b479-0bd93c0b60ef",
+        "StreamVersion": 6,
+        "EventType": "UnitDispatchStarted",
+        "OperationId": "41777f68-917e-4365-9512-d29803b55bcb",
+        "PayloadHash": "f3a8dc10a1cfc52d2d05c5d9c70763f0c22ef4b55bf12d0b065e19ac4bc1e702",
+        "State": 2,
+        "Attempts": 1
+      },
+      {
+        "EventId": "4ae421e3-b539-41d1-820a-ef1c18d09561",
+        "TransactionId": "4a8109e0-9a15-4edd-8eea-e0f64b94f8e6",
+        "StreamId": "wallet:8941bdb0-fa5e-4b2b-9b65-883e577054a5",
+        "StreamVersion": 5,
+        "EventType": "UnitDispatchStarted",
+        "OperationId": "41777f68-917e-4365-9512-d29803b55bcb",
+        "PayloadHash": "9f35e9497695c05bb72f80fb36eb6ce3fa0d21ad95135b4664b4e1ba2c5b15a8",
+        "State": 2,
+        "Attempts": 1
+      },
+      {
+        "EventId": "307c0aec-b1c6-40f1-a3bc-1a414d246f5d",
+        "TransactionId": "6589ce8b-1c09-48a0-ba92-724fe6fb4004",
+        "StreamId": "purchase:a8950210-a24b-4af3-a886-24235e113f4e",
+        "StreamVersion": 5,
+        "EventType": "UnitFulfilled",
+        "OperationId": "41777f68-917e-4365-9512-d29803b55bcb",
+        "PayloadHash": "83e7de69ef4dbca34c142d081a9ce1ac6d0bf497663efa794510dcbe0608b8fb",
+        "State": 2,
+        "Attempts": 1
+      },
+      {
+        "EventId": "39b024df-3dfa-4c0b-931c-4993f50615ef",
+        "TransactionId": "6589ce8b-1c09-48a0-ba92-724fe6fb4004",
+        "StreamId": "slot:e2ca880d-eb14-4273-b479-0bd93c0b60ef",
+        "StreamVersion": 7,
+        "EventType": "UnitFulfilled",
+        "OperationId": "41777f68-917e-4365-9512-d29803b55bcb",
+        "PayloadHash": "7554074240d2aecb129d7aa1d7848e47d4a94f54616da3b9c72b1b3e0030397e",
+        "State": 2,
+        "Attempts": 1
+      },
+      {
+        "EventId": "c7b1c13e-9429-47fe-b363-cd24561b9eba",
+        "TransactionId": "e4c5c931-d6b6-40d1-ac42-406489f5cf19",
+        "StreamId": "audit:18f91fc0-60f3-40b5-8f6c-399c9fca6230",
+        "StreamVersion": 1,
+        "EventType": "DevelopmentFaultConsumed",
+        "OperationId": "18f91fc0-60f3-40b5-8f6c-399c9fca6230",
+        "PayloadHash": "85dcfae43f973a8973eee46a326e63a50524736809c3d77100826ccd797bb978",
+        "State": 2,
+        "Attempts": 2
+      },
+      {
+        "EventId": "cfcc42d9-2db0-491b-8f96-728262cdaab4",
+        "TransactionId": "280f3dee-669a-4723-a343-c85e69b0cbbd",
+        "StreamId": "purchase:a98918b1-77f9-4374-8a46-cae29d396df2",
+        "StreamVersion": 1,
+        "EventType": "PurchaseReserved",
+        "OperationId": "17da5690-fb4a-455c-ae8c-338a6676259b",
+        "PayloadHash": "2a4b2205eb002287532591cab13cb38a1bcdfa53d317c34434bde1aef08683b8",
+        "State": 2,
+        "Attempts": 2
+      },
+      {
+        "EventId": "c5525ec2-4bdc-455f-a9a2-4d76f10dbf83",
+        "TransactionId": "280f3dee-669a-4723-a343-c85e69b0cbbd",
+        "StreamId": "slot:e2ca880d-eb14-4273-b479-0bd93c0b60ef",
+        "StreamVersion": 11,
+        "EventType": "PurchaseReserved",
+        "OperationId": "17da5690-fb4a-455c-ae8c-338a6676259b",
+        "PayloadHash": "da12c69a81bd5db444820349df68cbc3b0197a9667c89edc2bb1939b0d00e74a",
+        "State": 2,
+        "Attempts": 2
+      },
+      {
+        "EventId": "8839eb75-9283-4398-aeba-18195fbd557c",
+        "TransactionId": "280f3dee-669a-4723-a343-c85e69b0cbbd",
+        "StreamId": "wallet:8941bdb0-fa5e-4b2b-9b65-883e577054a5",
+        "StreamVersion": 12,
+        "EventType": "PurchaseReserved",
+        "OperationId": "17da5690-fb4a-455c-ae8c-338a6676259b",
+        "PayloadHash": "91e0626eaab0660b78e98cb7fa41c8df7759d850f1922f7292977040fe9c12b5",
+        "State": 2,
+        "Attempts": 2
+      },
+      {
+        "EventId": "ec401d05-dcd0-4def-bfe4-fdc08d9ab0a9",
+        "TransactionId": "6589ce8b-1c09-48a0-ba92-724fe6fb4004",
+        "StreamId": "wallet:8941bdb0-fa5e-4b2b-9b65-883e577054a5",
+        "StreamVersion": 6,
+        "EventType": "UnitFulfilled",
+        "OperationId": "41777f68-917e-4365-9512-d29803b55bcb",
+        "PayloadHash": "78306fc1489e5da0cb85dec3204af571222fd7e8d6b9cd99a9394ac713abccef",
+        "State": 2,
+        "Attempts": 1
+      },
+      {
+        "EventId": "e1f4d364-41dc-4808-9953-01337cf07e52",
+        "TransactionId": "40336716-2f15-4845-9692-46cb6542626c",
+        "StreamId": "purchase:a8950210-a24b-4af3-a886-24235e113f4e",
+        "StreamVersion": 6,
+        "EventType": "UnitDispatchStarted",
+        "OperationId": "41777f68-917e-4365-9512-d29803b55bcb",
+        "PayloadHash": "0876a72009e5e50e15ff40cc70b4729612f3a97f958448a338323551b278b91b",
+        "State": 2,
+        "Attempts": 1
+      },
+      {
+        "EventId": "6be9a3cc-e8a1-461b-bc67-4bb8a55648d4",
+        "TransactionId": "40336716-2f15-4845-9692-46cb6542626c",
+        "StreamId": "slot:e2ca880d-eb14-4273-b479-0bd93c0b60ef",
+        "StreamVersion": 8,
+        "EventType": "UnitDispatchStarted",
+        "OperationId": "41777f68-917e-4365-9512-d29803b55bcb",
+        "PayloadHash": "803f8fe5b073c787b2948a270f519df7204769a7ffe804f415502cabd552336e",
+        "State": 2,
+        "Attempts": 1
+      },
+      {
+        "EventId": "c8470c55-05d1-466b-8b6d-58fb7018655f",
+        "TransactionId": "40336716-2f15-4845-9692-46cb6542626c",
+        "StreamId": "wallet:8941bdb0-fa5e-4b2b-9b65-883e577054a5",
+        "StreamVersion": 7,
+        "EventType": "UnitDispatchStarted",
+        "OperationId": "41777f68-917e-4365-9512-d29803b55bcb",
+        "PayloadHash": "c8b3994dd23979f5f96417887bbd89db948a66cdf5a03db2e3af0e8c5ef55cff",
+        "State": 2,
+        "Attempts": 1
+      },
+      {
+        "EventId": "3ebd13ab-55aa-442f-bc37-3182d4c87cf8",
+        "TransactionId": "1c81099a-d6e6-46e9-9441-988c3fe6d607",
+        "StreamId": "purchase:a8950210-a24b-4af3-a886-24235e113f4e",
+        "StreamVersion": 7,
+        "EventType": "UnitFulfilled",
+        "OperationId": "41777f68-917e-4365-9512-d29803b55bcb",
+        "PayloadHash": "53fcffbc83dfa5e0acf5794990f20f58a4c9c534ee20125e97069197e43fb761",
+        "State": 2,
+        "Attempts": 1
+      },
+      {
+        "EventId": "12cbe7ea-807b-4fb1-80c9-6328cb3321ab",
+        "TransactionId": "1c81099a-d6e6-46e9-9441-988c3fe6d607",
+        "StreamId": "slot:e2ca880d-eb14-4273-b479-0bd93c0b60ef",
+        "StreamVersion": 9,
+        "EventType": "UnitFulfilled",
+        "OperationId": "41777f68-917e-4365-9512-d29803b55bcb",
+        "PayloadHash": "cdd4265bc58e3a8a0b2f25a7826beaf8c44152f8519fbcde4c1c476773831f7a",
+        "State": 2,
+        "Attempts": 1
+      },
+      {
+        "EventId": "5eef2e2b-6c7d-477e-8ed8-e7ba65cf2e7c",
+        "TransactionId": "1c81099a-d6e6-46e9-9441-988c3fe6d607",
+        "StreamId": "wallet:8941bdb0-fa5e-4b2b-9b65-883e577054a5",
+        "StreamVersion": 8,
+        "EventType": "UnitFulfilled",
+        "OperationId": "41777f68-917e-4365-9512-d29803b55bcb",
+        "PayloadHash": "4b71c505f6c1a9eeaefa9fff524089060e0fa66eff895c766fa450bd6b725384",
+        "State": 2,
+        "Attempts": 1
+      },
+      {
+        "EventId": "84e36e13-d4a7-400b-b5a0-02fd594b9d71",
+        "TransactionId": "f17298c1-e658-49c7-8ef8-ab2ad4109449",
+        "StreamId": "slot:e2ca880d-eb14-4273-b479-0bd93c0b60ef",
+        "StreamVersion": 10,
+        "EventType": "CycleCompleted",
+        "OperationId": "41777f68-917e-4365-9512-d29803b55bcb",
+        "PayloadHash": "48e3df571220920ee2bd97d7ba3c8d1e24b224960e6f48c4a8f130f0c68bc17f",
+        "State": 2,
+        "Attempts": 1
+      },
+      {
+        "EventId": "01c9029b-4da4-4c88-b862-1be1586a6914",
+        "TransactionId": "dab9a0bd-76bb-49a1-8ff0-4b6d4a79928d",
+        "StreamId": "product:ed04d803-c495-41eb-bb9e-15e853acdcd5",
+        "StreamVersion": 5,
+        "EventType": "PriceChanged",
+        "OperationId": "67f10b0c-5a43-4e76-9c4f-feed99b2b129",
+        "PayloadHash": "9f927139d4f8fbde4281c6a07168f302d07b23cf5962f4bec52d1a8031ba6f79",
+        "State": 2,
+        "Attempts": 1
+      },
+      {
+        "EventId": "f62e1bcd-ad5e-4e6b-ac5c-de08629435c7",
+        "TransactionId": "7924e5b6-384b-4036-822c-5bbf443ba7dc",
+        "StreamId": "product:ed04d803-c495-41eb-bb9e-15e853acdcd5",
+        "StreamVersion": 6,
+        "EventType": "PriceChanged",
+        "OperationId": "5933ab3b-9bdf-4530-a60c-bbbb0fcb7bf9",
+        "PayloadHash": "72ec7f271d4103ef444b4bb00980a06c6edfafbc1142e69d4475047146f4a874",
+        "State": 2,
+        "Attempts": 1
+      },
+      {
+        "EventId": "4a6da6f0-978d-44f0-8a6b-126e1f803101",
+        "TransactionId": "78769d56-2fd2-4ff6-a05d-3ba938e682d8",
+        "StreamId": "purchase:87dd8db2-d185-4816-a676-922c51feb7e0",
+        "StreamVersion": 1,
+        "EventType": "PurchaseReserved",
+        "OperationId": "20920095-2552-4b78-a598-f8c188911f5a",
+        "PayloadHash": "6f3f992fcf82cfefb288ebe4327d53c5ea5fd6011d9f2a74eec8befbc0e7ec54",
+        "State": 2,
+        "Attempts": 1
+      },
+      {
+        "EventId": "b78bf348-7d44-4b1d-8d20-60a5623af295",
+        "TransactionId": "78769d56-2fd2-4ff6-a05d-3ba938e682d8",
+        "StreamId": "slot:0ac8b09d-cad4-4e09-bcc1-c20951d2dc57",
+        "StreamVersion": 3,
+        "EventType": "PurchaseReserved",
+        "OperationId": "20920095-2552-4b78-a598-f8c188911f5a",
+        "PayloadHash": "7a4c64113927f67c691693fb72af751055bfbd754537fef3c532663cfcf2d24e",
+        "State": 2,
+        "Attempts": 1
+      },
+      {
+        "EventId": "26dc1bf0-0c80-4983-b07d-aaf2ad7340e5",
+        "TransactionId": "78769d56-2fd2-4ff6-a05d-3ba938e682d8",
+        "StreamId": "wallet:8941bdb0-fa5e-4b2b-9b65-883e577054a5",
+        "StreamVersion": 9,
+        "EventType": "PurchaseReserved",
+        "OperationId": "20920095-2552-4b78-a598-f8c188911f5a",
+        "PayloadHash": "bbdc091530596b42ac1624ba4cf198775ae0a989618b5040f1fb8518fe49bb43",
+        "State": 2,
+        "Attempts": 1
+      },
+      {
+        "EventId": "e639438c-5089-423c-93ea-b9016eb76f1e",
+        "TransactionId": "19294f32-1bbc-445b-91c1-ed2fd328e284",
+        "StreamId": "purchase:87dd8db2-d185-4816-a676-922c51feb7e0",
+        "StreamVersion": 2,
+        "EventType": "UnitDispatchStarted",
+        "OperationId": "20920095-2552-4b78-a598-f8c188911f5a",
+        "PayloadHash": "e88475351fb5166bf5b4521f13bd7127aa1600c425864f7adc535c1976fae1f0",
+        "State": 2,
+        "Attempts": 1
+      },
+      {
+        "EventId": "7dc2df1e-9714-41f7-8ceb-48da65550a35",
+        "TransactionId": "19294f32-1bbc-445b-91c1-ed2fd328e284",
+        "StreamId": "slot:0ac8b09d-cad4-4e09-bcc1-c20951d2dc57",
+        "StreamVersion": 4,
+        "EventType": "UnitDispatchStarted",
+        "OperationId": "20920095-2552-4b78-a598-f8c188911f5a",
+        "PayloadHash": "cccdf311d6b363e51aed8f900554f10cc16574e2c0487a729c5311e1ab72d24c",
+        "State": 2,
+        "Attempts": 1
+      },
+      {
+        "EventId": "c4e8b23e-d335-42c1-bfae-58b9184ed50d",
+        "TransactionId": "19294f32-1bbc-445b-91c1-ed2fd328e284",
+        "StreamId": "wallet:8941bdb0-fa5e-4b2b-9b65-883e577054a5",
+        "StreamVersion": 10,
+        "EventType": "UnitDispatchStarted",
+        "OperationId": "20920095-2552-4b78-a598-f8c188911f5a",
+        "PayloadHash": "ae153cd1694278011f412f80d99ec9fe80afb013ba9a6d30f3a0f4f521d4fe92",
+        "State": 2,
+        "Attempts": 1
+      },
+      {
+        "EventId": "0d8c5165-fea8-41a8-98f6-a87834d52137",
+        "TransactionId": "d05c4557-704a-4c69-9b85-99adfb714d0f",
+        "StreamId": "purchase:87dd8db2-d185-4816-a676-922c51feb7e0",
+        "StreamVersion": 3,
+        "EventType": "UnitFulfilled",
+        "OperationId": "20920095-2552-4b78-a598-f8c188911f5a",
+        "PayloadHash": "337d49f8a73c04d05638eed714f79223ea5f7dc4653065a451063ee58e6effa0",
+        "State": 2,
+        "Attempts": 1
+      },
+      {
+        "EventId": "c6748617-c15c-4d85-a955-87bfdf9c52a4",
+        "TransactionId": "d05c4557-704a-4c69-9b85-99adfb714d0f",
+        "StreamId": "slot:0ac8b09d-cad4-4e09-bcc1-c20951d2dc57",
+        "StreamVersion": 5,
+        "EventType": "UnitFulfilled",
+        "OperationId": "20920095-2552-4b78-a598-f8c188911f5a",
+        "PayloadHash": "35c4b423c065e3f314d66d321099df0aebef24830788f6613198e1644d8751b2",
+        "State": 2,
+        "Attempts": 1
+      },
+      {
+        "EventId": "88b61369-442e-4373-a266-613287e26551",
+        "TransactionId": "d05c4557-704a-4c69-9b85-99adfb714d0f",
+        "StreamId": "wallet:8941bdb0-fa5e-4b2b-9b65-883e577054a5",
+        "StreamVersion": 11,
+        "EventType": "UnitFulfilled",
+        "OperationId": "20920095-2552-4b78-a598-f8c188911f5a",
+        "PayloadHash": "8f55aa29fce943e8012e6c9034ee905bfc62fdafc49edf02b6b9f50e974f7375",
+        "State": 2,
+        "Attempts": 1
+      },
+      {
+        "EventId": "67eba3c5-fa12-43f6-b7d2-51081f4ffa2e",
+        "TransactionId": "acf7951f-0785-4997-8675-69112f52e7af",
+        "StreamId": "slot:0ac8b09d-cad4-4e09-bcc1-c20951d2dc57",
+        "StreamVersion": 6,
+        "EventType": "CycleCompleted",
+        "OperationId": "20920095-2552-4b78-a598-f8c188911f5a",
+        "PayloadHash": "4d35ab5e6bfa11b2ecc36d2131fb0ce3ce75e418084abd6244448fcfb8524f15",
+        "State": 2,
+        "Attempts": 1
+      },
+      {
+        "EventId": "41c37d30-eab6-4633-8423-b8dfc41f2cd7",
+        "TransactionId": "5578e5dd-84bd-472b-b249-6dd27f714107",
+        "StreamId": "purchase:a98918b1-77f9-4374-8a46-cae29d396df2",
+        "StreamVersion": 2,
+        "EventType": "UnitDispatchStarted",
+        "OperationId": "17da5690-fb4a-455c-ae8c-338a6676259b",
+        "PayloadHash": "70ae539878f7ed2bbfb9e6deb0cebe7f1f95ea5fa1536089a49be4ed614ee5b4",
+        "State": 2,
+        "Attempts": 1
+      },
+      {
+        "EventId": "996f14b7-a8bf-4950-b399-13264329a80b",
+        "TransactionId": "5578e5dd-84bd-472b-b249-6dd27f714107",
+        "StreamId": "slot:e2ca880d-eb14-4273-b479-0bd93c0b60ef",
+        "StreamVersion": 12,
+        "EventType": "UnitDispatchStarted",
+        "OperationId": "17da5690-fb4a-455c-ae8c-338a6676259b",
+        "PayloadHash": "0c94855359f7bd6c3f5c92ec2a6633b2bea242f4da985bf344f64784d52dfa8b",
+        "State": 2,
+        "Attempts": 1
+      },
+      {
+        "EventId": "88d3f618-dbd8-4327-8e02-9fb1e192e39c",
+        "TransactionId": "5578e5dd-84bd-472b-b249-6dd27f714107",
+        "StreamId": "wallet:8941bdb0-fa5e-4b2b-9b65-883e577054a5",
+        "StreamVersion": 13,
+        "EventType": "UnitDispatchStarted",
+        "OperationId": "17da5690-fb4a-455c-ae8c-338a6676259b",
+        "PayloadHash": "8f4cb1b008fecc2d06a06a19f9fed758f68fa0a1dc790f0a387cc74530185046",
+        "State": 2,
+        "Attempts": 1
+      },
+      {
+        "EventId": "2acf505f-1a1e-4124-8d40-7379baced047",
+        "TransactionId": "d9723feb-b8f5-4712-a1ee-543c23afaa1b",
+        "StreamId": "purchase:a98918b1-77f9-4374-8a46-cae29d396df2",
+        "StreamVersion": 3,
+        "EventType": "UnitFulfilled",
+        "OperationId": "17da5690-fb4a-455c-ae8c-338a6676259b",
+        "PayloadHash": "f637df9a8655bf24e42204a442506027b7a1a1bf9ecb03f3a71411fabce446ac",
+        "State": 2,
+        "Attempts": 1
+      },
+      {
+        "EventId": "dd22bcf8-c454-442f-ae9c-312c48b31990",
+        "TransactionId": "d9723feb-b8f5-4712-a1ee-543c23afaa1b",
+        "StreamId": "slot:e2ca880d-eb14-4273-b479-0bd93c0b60ef",
+        "StreamVersion": 13,
+        "EventType": "UnitFulfilled",
+        "OperationId": "17da5690-fb4a-455c-ae8c-338a6676259b",
+        "PayloadHash": "fa17a11dfe4c9fa7022894f05d1103caa3ff818dc2eaa882f5ad434ed95b20cf",
+        "State": 2,
+        "Attempts": 1
+      },
+      {
+        "EventId": "11ba29ba-2d1a-4dfe-b52a-090b63020700",
+        "TransactionId": "d9723feb-b8f5-4712-a1ee-543c23afaa1b",
+        "StreamId": "wallet:8941bdb0-fa5e-4b2b-9b65-883e577054a5",
+        "StreamVersion": 14,
+        "EventType": "UnitFulfilled",
+        "OperationId": "17da5690-fb4a-455c-ae8c-338a6676259b",
+        "PayloadHash": "d10e67bd81934555b00239a8a493898c89b1fe18e31c53bcde0e182c62936489",
+        "State": 2,
+        "Attempts": 1
+      },
+      {
+        "EventId": "39d64921-4607-4b6f-8127-651d4029f398",
+        "TransactionId": "9667a239-029e-42ec-8e5f-67d4cdd287ce",
+        "StreamId": "slot:e2ca880d-eb14-4273-b479-0bd93c0b60ef",
+        "StreamVersion": 14,
+        "EventType": "CycleCompleted",
+        "OperationId": "17da5690-fb4a-455c-ae8c-338a6676259b",
+        "PayloadHash": "a871bc04226f1a1754eab0248d3711b0dc37bad22a965d6723386131de4259cd",
+        "State": 2,
+        "Attempts": 1
+      },
+      {
+        "EventId": "c6f3f865-b0c7-42be-9879-e63f92b3396b",
+        "TransactionId": "8787bb9b-682f-4c51-afb6-a84dc9f72daa",
+        "StreamId": "account:0bb9b32e-0eea-4b0f-9f9f-04a2a4585ac1",
+        "StreamVersion": 1,
+        "EventType": "AccountRegistered",
+        "OperationId": "641c45b5-6f64-49cd-a97c-44743fa701d6",
+        "PayloadHash": "344ddf0b58cc36d0cf6428b1679aff598ca5256418fbbfaeed1ce8c0a72a00fb",
+        "State": 2,
+        "Attempts": 6
+      },
+      {
+        "EventId": "33c43946-55c4-43ee-8559-b3c65b8c0c00",
+        "TransactionId": "8787bb9b-682f-4c51-afb6-a84dc9f72daa",
+        "StreamId": "wallet:0bb9b32e-0eea-4b0f-9f9f-04a2a4585ac1",
+        "StreamVersion": 1,
+        "EventType": "WelcomeCreditGranted",
+        "OperationId": "641c45b5-6f64-49cd-a97c-44743fa701d6",
+        "PayloadHash": "b8557eef4f6b28ef587ee5a1b7463715be2c0f99de6552ae96fbcdf18bca340e",
+        "State": 2,
+        "Attempts": 6
+      },
+      {
+        "EventId": "47ccc515-91df-47f5-bbb9-2f3fdc5f6cc1",
+        "TransactionId": "c0701413-3e5a-48c8-97c8-7d95d9311fa2",
+        "StreamId": "audit:f7fbc0b6-b317-4845-9a9e-b107735c4d99",
+        "StreamVersion": 1,
+        "EventType": "DevelopmentFaultConsumed",
+        "OperationId": "f7fbc0b6-b317-4845-9a9e-b107735c4d99",
+        "PayloadHash": "3538d876b5bb902e207307af95f8cdaf79c4cd1c8bf2783d49222506bd6bb0d7",
+        "State": 2,
+        "Attempts": 6
+      },
+      {
+        "EventId": "a30efc2c-f694-4bba-bf10-208759dcb6cf",
+        "TransactionId": "cb8ee543-fd00-498e-8a8f-b5c2f50731a3",
+        "StreamId": "purchase:199dedef-326d-4bd5-a269-2bee1ba097cc",
+        "StreamVersion": 1,
+        "EventType": "PurchaseReserved",
+        "OperationId": "3fef20c3-9346-42eb-bb0e-4d1dfc722726",
+        "PayloadHash": "09f2a06bccddb0fea58e14e57ed3a935da85fda36e520431c21e82faa45cd383",
+        "State": 2,
+        "Attempts": 1
+      },
+      {
+        "EventId": "84eb20aa-5b26-4a5b-bcf5-686ddea7b7b1",
+        "TransactionId": "cb8ee543-fd00-498e-8a8f-b5c2f50731a3",
+        "StreamId": "slot:e2ca880d-eb14-4273-b479-0bd93c0b60ef",
+        "StreamVersion": 15,
+        "EventType": "PurchaseReserved",
+        "OperationId": "3fef20c3-9346-42eb-bb0e-4d1dfc722726",
+        "PayloadHash": "20906f77713c34ec0dadd09041dbb23fe23157b2888ac914f96c95282123c1a4",
+        "State": 2,
+        "Attempts": 1
+      },
+      {
+        "EventId": "9539c173-8fa8-4373-ba6f-9e591e2e5595",
+        "TransactionId": "cb8ee543-fd00-498e-8a8f-b5c2f50731a3",
+        "StreamId": "wallet:0bb9b32e-0eea-4b0f-9f9f-04a2a4585ac1",
+        "StreamVersion": 2,
+        "EventType": "PurchaseReserved",
+        "OperationId": "3fef20c3-9346-42eb-bb0e-4d1dfc722726",
+        "PayloadHash": "a2902e009cd57f8a2eee58083fa6bdb337589c7a2acad551d709bbacc6f0f9fa",
+        "State": 2,
+        "Attempts": 1
+      },
+      {
+        "EventId": "6f7d7ef2-da73-4067-a7dc-ccb974ea4a56",
+        "TransactionId": "d006e4f3-0792-4938-a941-f07dab4e05a8",
+        "StreamId": "purchase:199dedef-326d-4bd5-a269-2bee1ba097cc",
+        "StreamVersion": 2,
+        "EventType": "UnitDispatchStarted",
+        "OperationId": "3fef20c3-9346-42eb-bb0e-4d1dfc722726",
+        "PayloadHash": "7f5ec5a5d602c025eeffd3b761edf907116a1c1374d17fbf58251ae636c9ed81",
+        "State": 2,
+        "Attempts": 1
+      },
+      {
+        "EventId": "07e9a0cf-7a37-4f2b-a620-4c9ae858a4a1",
+        "TransactionId": "d006e4f3-0792-4938-a941-f07dab4e05a8",
+        "StreamId": "slot:e2ca880d-eb14-4273-b479-0bd93c0b60ef",
+        "StreamVersion": 16,
+        "EventType": "UnitDispatchStarted",
+        "OperationId": "3fef20c3-9346-42eb-bb0e-4d1dfc722726",
+        "PayloadHash": "06392483a3d0d5eeaf0a0a462f8d13f25d979e5c0e5c3cabc5f29a4b58af10bd",
+        "State": 2,
+        "Attempts": 1
+      },
+      {
+        "EventId": "336205c3-72a8-4139-b607-a4ed57e0c81d",
+        "TransactionId": "d006e4f3-0792-4938-a941-f07dab4e05a8",
+        "StreamId": "wallet:0bb9b32e-0eea-4b0f-9f9f-04a2a4585ac1",
+        "StreamVersion": 3,
+        "EventType": "UnitDispatchStarted",
+        "OperationId": "3fef20c3-9346-42eb-bb0e-4d1dfc722726",
+        "PayloadHash": "02496a38a4204ac2358238c10d04cfca84dc5c43c70730ba83537222c202bf2a",
+        "State": 2,
+        "Attempts": 1
+      },
+      {
+        "EventId": "5293a166-c1a1-464b-98f1-892fa6824cad",
+        "TransactionId": "ccdcbd2b-f991-4eec-891b-2a56a4e6f574",
+        "StreamId": "slot:e2ca880d-eb14-4273-b479-0bd93c0b60ef",
+        "StreamVersion": 21,
+        "EventType": "ConservativeReuseDeadline",
+        "OperationId": "74e7bb58-0ac2-4e4f-a10b-18762ec09dad",
+        "PayloadHash": "0206c6c3d088f9d1ec92df8013bbd7e87f4582eca0af0b483c6c800b481020de",
+        "State": 2,
+        "Attempts": 1
+      },
+      {
+        "EventId": "0c46e8db-600d-4af3-b2ec-f2743f3e8642",
+        "TransactionId": "5d0aa5d1-c183-4ca0-9560-61be46e5efc8",
+        "StreamId": "audit:1ee0e93c-288f-4ff4-b14e-97db1a7169fb",
+        "StreamVersion": 1,
+        "EventType": "DevelopmentFaultConsumed",
+        "OperationId": "1ee0e93c-288f-4ff4-b14e-97db1a7169fb",
+        "PayloadHash": "0724f5d3c66b22b9205709132e23f9302957b72c7ae03952b2a9385a1d979fa9",
+        "State": 2,
+        "Attempts": 1
+      },
+      {
+        "EventId": "c9144509-bdb7-4af8-b36f-2203a0673f9d",
+        "TransactionId": "f2853b31-ad35-43be-ad94-73df4e0d007e",
+        "StreamId": "slot:e2ca880d-eb14-4273-b479-0bd93c0b60ef",
+        "StreamVersion": 22,
+        "EventType": "ConservativeReuseDeadline",
+        "OperationId": "a91c343b-47f3-4aa4-b355-2b6ea1cb7352",
+        "PayloadHash": "ca19a6de6a8597760c80735a3f9613bd92a8b5117576413d3151d9108b5873de",
+        "State": 2,
+        "Attempts": 1
+      },
+      {
+        "EventId": "857ec339-cc91-4ad9-9d6d-0ac0229ffb27",
+        "TransactionId": "df7d5024-c644-427b-a2c7-5dc8a2ca7af9",
+        "StreamId": "slot:e2ca880d-eb14-4273-b479-0bd93c0b60ef",
+        "StreamVersion": 23,
+        "EventType": "ConservativeReuseDeadline",
+        "OperationId": "e53f8469-ef45-4298-8929-8df83bdd703e",
+        "PayloadHash": "7bea4e07fe1861b531350173c998b02394e6c0f3ee6cdaa2fb842c6c6eab9e2f",
+        "State": 2,
+        "Attempts": 1
+      },
+      {
+        "EventId": "cd89086b-9c46-44d5-9a64-c40791c28fd3",
+        "TransactionId": "9a1a7e4d-f8f5-4fe2-9b30-203d1ce7459d",
+        "StreamId": "purchase:199dedef-326d-4bd5-a269-2bee1ba097cc",
+        "StreamVersion": 3,
+        "EventType": "UnitUnknown",
+        "OperationId": "3fef20c3-9346-42eb-bb0e-4d1dfc722726",
+        "PayloadHash": "2fc5494a6fcfcb694a16ed73faa147d367a4cf9f87c600ea94a88aa8e0a5b9ba",
+        "State": 2,
+        "Attempts": 1
+      },
+      {
+        "EventId": "60b95a82-9bc1-4d1d-8b4d-4f4616669c4c",
+        "TransactionId": "9a1a7e4d-f8f5-4fe2-9b30-203d1ce7459d",
+        "StreamId": "slot:e2ca880d-eb14-4273-b479-0bd93c0b60ef",
+        "StreamVersion": 17,
+        "EventType": "UnitUnknown",
+        "OperationId": "3fef20c3-9346-42eb-bb0e-4d1dfc722726",
+        "PayloadHash": "a6b60a37f7db0867aa7e52fdc846a7115cbe85f65ac5a29b6eabba6cb7138945",
+        "State": 2,
+        "Attempts": 1
+      },
+      {
+        "EventId": "d5db1801-c63a-479f-bcf3-ab5fe1ac10f6",
+        "TransactionId": "9a1a7e4d-f8f5-4fe2-9b30-203d1ce7459d",
+        "StreamId": "wallet:0bb9b32e-0eea-4b0f-9f9f-04a2a4585ac1",
+        "StreamVersion": 4,
+        "EventType": "UnitUnknown",
+        "OperationId": "3fef20c3-9346-42eb-bb0e-4d1dfc722726",
+        "PayloadHash": "52d626cce16d59c288ac6025141148dd3f5e0bca41ad8d2faf4e3b2f532994c4",
+        "State": 2,
+        "Attempts": 1
+      },
+      {
+        "EventId": "0e8385e3-e0e8-4f6e-b5af-03b3a89d625f",
+        "TransactionId": "c4688d2d-277d-42ed-833e-4f4690e67cc7",
+        "StreamId": "slot:e2ca880d-eb14-4273-b479-0bd93c0b60ef",
+        "StreamVersion": 18,
+        "EventType": "ConservativeReuseDeadline",
+        "OperationId": "1c2abc7a-c18b-41ef-9275-97ca2921f5d4",
+        "PayloadHash": "5ae4605743331de6628a3e4bb55fdf96f8d0d9d2751f308d2731b86cb9024764",
+        "State": 2,
+        "Attempts": 1
+      },
+      {
+        "EventId": "2f64d9a3-dd2c-446e-8636-d035023903fe",
+        "TransactionId": "c44cadff-93cf-48c8-94b1-6e79c12885f0",
+        "StreamId": "audit:a40a5f53-c6f2-4e9d-89c4-4cdc1e458a63",
+        "StreamVersion": 1,
+        "EventType": "EvidenceRecorded",
+        "OperationId": "06a186a1-1c1a-4df3-bf03-70290aa6b191",
+        "PayloadHash": "c70d35ff9eaf2cdb558d8cf4675487c4ec76eced2f61e68adb28f25a071a7e09",
+        "State": 2,
+        "Attempts": 6
+      },
+      {
+        "EventId": "a08d1622-40b4-40bf-aa81-5fe58521776e",
+        "TransactionId": "f2a35ea3-ef40-4df0-8a3c-bb5fab39c3a4",
+        "StreamId": "purchase:199dedef-326d-4bd5-a269-2bee1ba097cc",
+        "StreamVersion": 4,
+        "EventType": "UnitResolved",
+        "OperationId": "210e517f-280e-4254-bb40-4a7ed8657dcf",
+        "PayloadHash": "8072d1b53a4cee8076422ac7bb46099898a523e44054665d3c42456556f1a867",
+        "State": 2,
+        "Attempts": 1
+      },
+      {
+        "EventId": "f58cfc39-81f0-40f1-b252-d8e2e0bdd043",
+        "TransactionId": "f2a35ea3-ef40-4df0-8a3c-bb5fab39c3a4",
+        "StreamId": "slot:e2ca880d-eb14-4273-b479-0bd93c0b60ef",
+        "StreamVersion": 19,
+        "EventType": "UnitResolved",
+        "OperationId": "210e517f-280e-4254-bb40-4a7ed8657dcf",
+        "PayloadHash": "16f2d658f9fbfffb17007990929e9752e8dfb288812c4ee14a3395a34ce35546",
+        "State": 2,
+        "Attempts": 1
+      },
+      {
+        "EventId": "d1befa92-443c-4e56-95bf-791140d75183",
+        "TransactionId": "f2a35ea3-ef40-4df0-8a3c-bb5fab39c3a4",
+        "StreamId": "wallet:0bb9b32e-0eea-4b0f-9f9f-04a2a4585ac1",
+        "StreamVersion": 5,
+        "EventType": "UnitResolved",
+        "OperationId": "210e517f-280e-4254-bb40-4a7ed8657dcf",
+        "PayloadHash": "6687341e9d18a3c8b3767612f5bedb3ade11de7050113714ea0e3bc023d99d52",
+        "State": 2,
+        "Attempts": 1
+      },
+      {
+        "EventId": "800a9316-daf5-4d88-bf8d-c4b1e5ccb75c",
+        "TransactionId": "1186f8b2-9ddc-4c2b-bb3f-47a0315f23ad",
+        "StreamId": "slot:e2ca880d-eb14-4273-b479-0bd93c0b60ef",
+        "StreamVersion": 20,
+        "EventType": "ConservativeReuseDeadline",
+        "OperationId": "6c06d0da-3566-4f2e-8b15-25e119ff197d",
+        "PayloadHash": "0ed9e93b339ac372ebde78fbfa9b53ef1254cfce59bb1bfeb58682f1aa3bbb3a",
+        "State": 2,
+        "Attempts": 1
+      }
+    ],
+    "MovementRow": [
+      {
+        "MovementId": "7a743a52-c153-472b-bc03-bc71433d700e",
+        "SlotId": "e2ca880d-eb14-4273-b479-0bd93c0b60ef",
+        "Delta": 6,
+        "EffectKey": "replenish:b7c87c1e-f313-429d-8120-324065f29429",
+        "UnitId": "",
+        "OperationId": "b7c87c1e-f313-429d-8120-324065f29429"
+      },
+      {
+        "MovementId": "3912fa94-2495-4b47-bbf2-d81b3cf7b581",
+        "SlotId": "0ac8b09d-cad4-4e09-bcc1-c20951d2dc57",
+        "Delta": 1,
+        "EffectKey": "replenish:79610f8e-a465-482f-85f9-a1ee8a60f11c",
+        "UnitId": "",
+        "OperationId": "79610f8e-a465-482f-85f9-a1ee8a60f11c"
+      },
+      {
+        "MovementId": "a15a4594-eee2-41ea-85c7-8e71adf0d24d",
+        "SlotId": "e2ca880d-eb14-4273-b479-0bd93c0b60ef",
+        "Delta": -1,
+        "EffectKey": "dispense:a8950210-a24b-4af3-a886-24235e113f4e:1",
+        "UnitId": "3781ad28-c0ff-4c87-b506-b2c284f406eb",
+        "OperationId": "41777f68-917e-4365-9512-d29803b55bcb"
+      },
+      {
+        "MovementId": "a71fa08c-86ea-4f78-8b43-8e92fc70f16d",
+        "SlotId": "e2ca880d-eb14-4273-b479-0bd93c0b60ef",
+        "Delta": -1,
+        "EffectKey": "dispense:a8950210-a24b-4af3-a886-24235e113f4e:2",
+        "UnitId": "bed971a2-a439-40d0-984c-3e52e6729fb6",
+        "OperationId": "41777f68-917e-4365-9512-d29803b55bcb"
+      },
+      {
+        "MovementId": "bf30a791-b2bb-4696-8ea0-e1ef492687ad",
+        "SlotId": "e2ca880d-eb14-4273-b479-0bd93c0b60ef",
+        "Delta": -1,
+        "EffectKey": "dispense:a8950210-a24b-4af3-a886-24235e113f4e:3",
+        "UnitId": "343410e5-2465-4b3e-b2ea-937bf1b2e449",
+        "OperationId": "41777f68-917e-4365-9512-d29803b55bcb"
+      },
+      {
+        "MovementId": "41331b16-7d6e-42af-98c8-1b950bb72cbf",
+        "SlotId": "0ac8b09d-cad4-4e09-bcc1-c20951d2dc57",
+        "Delta": -1,
+        "EffectKey": "dispense:87dd8db2-d185-4816-a676-922c51feb7e0:1",
+        "UnitId": "fb1343fa-7002-4792-b611-5c6ab7a4b075",
+        "OperationId": "20920095-2552-4b78-a598-f8c188911f5a"
+      },
+      {
+        "MovementId": "44738190-2471-4b0b-af3e-4f9e4baf9f4f",
+        "SlotId": "e2ca880d-eb14-4273-b479-0bd93c0b60ef",
+        "Delta": -1,
+        "EffectKey": "dispense:a98918b1-77f9-4374-8a46-cae29d396df2:1",
+        "UnitId": "248598dc-d50f-4eda-920c-fa9fcfb99753",
+        "OperationId": "17da5690-fb4a-455c-ae8c-338a6676259b"
+      },
+      {
+        "MovementId": "ab0fc853-2882-4c64-a9b0-b73bb99445a7",
+        "SlotId": "e2ca880d-eb14-4273-b479-0bd93c0b60ef",
+        "Delta": -1,
+        "EffectKey": "dispense:199dedef-326d-4bd5-a269-2bee1ba097cc:1",
+        "UnitId": "d396c683-b11e-4363-b9df-d655479dd36a",
+        "OperationId": "3fef20c3-9346-42eb-bb0e-4d1dfc722726"
+      }
+    ],
+    "ResolutionRow": [
+      {
+        "ResolutionId": "4f9c3e48-d92e-4abe-b4a6-2f8c79ba2465",
+        "AttemptId": "87381062-a82b-4fc0-b19b-391aa7f11f2e",
+        "Outcome": 0,
+        "ActorId": "2bba5d85-80bb-44a2-9561-76980a362d4d",
+        "ResolvedUtc": "2026-11-25T16:52:48.7678665\u002B00:00"
+      }
+    ],
+    "AuditRow": [
+      {
+        "AuditId": "dc424bdd-05e4-46cf-bb6a-f047581ced6a",
+        "Kind": "ProvisionStaff",
+        "ActorId": "",
+        "ActorRole": -1,
+        "OperationId": "9ae7bebb-8617-4e34-95c6-cf473911a617",
+        "Reason": "Account registration",
+        "SubjectId": "2bba5d85-80bb-44a2-9561-76980a362d4d",
+        "OccurredUtc": "2026-11-25T16:37:47.9964232\u002B00:00"
+      },
+      {
+        "AuditId": "8a1e905b-e378-46b0-9461-36d5a8a14dde",
+        "Kind": "ProvisionStaff",
+        "ActorId": "",
+        "ActorRole": -1,
+        "OperationId": "46a5f07f-b037-444b-a414-0cc64b4b0e22",
+        "Reason": "Account registration",
+        "SubjectId": "4373dd19-c351-4519-808b-8d63aa4e44ac",
+        "OccurredUtc": "2026-11-25T16:37:48.0950117\u002B00:00"
+      },
+      {
+        "AuditId": "35411305-a2a3-4aad-a523-ebde654e2198",
+        "Kind": "ProvisionStaff",
+        "ActorId": "",
+        "ActorRole": -1,
+        "OperationId": "19ec6af9-dc46-46af-838a-20013abfef63",
+        "Reason": "Account registration",
+        "SubjectId": "bec987d5-639c-43b5-a525-caa8c8e0fb49",
+        "OccurredUtc": "2026-11-25T16:37:48.1735013\u002B00:00"
+      },
+      {
+        "AuditId": "48e46f68-5023-4113-a1f9-f1974715ac8c",
+        "Kind": "Import",
+        "ActorId": "bec987d5-639c-43b5-a525-caa8c8e0fb49",
+        "ActorRole": 3,
+        "OperationId": "cf416869-fdcf-4a69-8602-39d0cbeefb15",
+        "Reason": "Admin imported live SRD resource through WPF",
+        "SubjectId": "ed04d803-c495-41eb-bb9e-15e853acdcd5",
+        "OccurredUtc": "2026-11-25T16:38:43.8080624\u002B00:00"
+      },
+      {
+        "AuditId": "008d2fea-e3cb-4645-90d9-3258635446f1",
+        "Kind": "Import",
+        "ActorId": "bec987d5-639c-43b5-a525-caa8c8e0fb49",
+        "ActorRole": 3,
+        "OperationId": "ad6b4204-eeea-4103-8ade-13e99efbe2b1",
+        "Reason": "Admin imported live SRD resource through WPF",
+        "SubjectId": "ed04d803-c495-41eb-bb9e-15e853acdcd5",
+        "OccurredUtc": "2026-11-25T16:38:44.1108671\u002B00:00"
+      },
+      {
+        "AuditId": "35530eca-d855-40ed-99ce-521b05748dc9",
+        "Kind": "Import",
+        "ActorId": "bec987d5-639c-43b5-a525-caa8c8e0fb49",
+        "ActorRole": 3,
+        "OperationId": "5d306c82-4ed3-4bdd-893a-0a754bd6c162",
+        "Reason": "Admin imported live SRD resource through WPF",
+        "SubjectId": "64fe0ce1-b4d6-4975-bd90-a6697cf9f7e2",
+        "OccurredUtc": "2026-11-25T16:38:44.5747272\u002B00:00"
+      },
+      {
+        "AuditId": "e66cdb55-f400-4888-aa26-211a76385641",
+        "Kind": "Import",
+        "ActorId": "bec987d5-639c-43b5-a525-caa8c8e0fb49",
+        "ActorRole": 3,
+        "OperationId": "a3392ce3-60aa-4e1c-8469-0d34b35978af",
+        "Reason": "Admin imported live SRD resource through WPF",
+        "SubjectId": "27809d49-f252-428d-b81a-7dd22f57c70d",
+        "OccurredUtc": "2026-11-25T16:38:46.1288093\u002B00:00"
+      },
+      {
+        "AuditId": "88c89203-1183-4f2b-8eef-7d42b071be8e",
+        "Kind": "Import",
+        "ActorId": "bec987d5-639c-43b5-a525-caa8c8e0fb49",
+        "ActorRole": 3,
+        "OperationId": "863993ae-e2f2-428d-97a8-b63158d807e2",
+        "Reason": "Admin imported live SRD resource through WPF",
+        "SubjectId": "27809d49-f252-428d-b81a-7dd22f57c70d",
+        "OccurredUtc": "2026-11-25T16:38:46.8046469\u002B00:00"
+      },
+      {
+        "AuditId": "5df24bd5-16c9-475f-9458-5613559872b7",
+        "Kind": "Approve",
+        "ActorId": "bec987d5-639c-43b5-a525-caa8c8e0fb49",
+        "ActorRole": 3,
+        "OperationId": "5e12c6ce-8df9-4b14-b35c-28505461ddf8",
+        "Reason": "Synthetic admin approval",
+        "SubjectId": "ed04d803-c495-41eb-bb9e-15e853acdcd5",
+        "OccurredUtc": "2026-11-25T16:38:47.1165426\u002B00:00"
+      },
+      {
+        "AuditId": "7445afea-1c43-4f1c-85b6-924f83991c11",
+        "Kind": "SetPrice",
+        "ActorId": "bec987d5-639c-43b5-a525-caa8c8e0fb49",
+        "ActorRole": 3,
+        "OperationId": "3382595f-bbc9-45fe-8412-63546d41eb78",
+        "Reason": "Synthetic retail price",
+        "SubjectId": "ed04d803-c495-41eb-bb9e-15e853acdcd5",
+        "OccurredUtc": "2026-11-25T16:38:47.1426984\u002B00:00"
+      },
+      {
+        "AuditId": "2a8a85ba-84be-4aa2-a155-080ef6b96dff",
+        "Kind": "Approve",
+        "ActorId": "bec987d5-639c-43b5-a525-caa8c8e0fb49",
+        "ActorRole": 3,
+        "OperationId": "9395c45b-c297-4247-9110-eec9a7da14e5",
+        "Reason": "Synthetic admin approval",
+        "SubjectId": "27809d49-f252-428d-b81a-7dd22f57c70d",
+        "OccurredUtc": "2026-11-25T16:38:47.1646168\u002B00:00"
+      },
+      {
+        "AuditId": "957c9c4b-ce93-4951-92ef-42353592cc77",
+        "Kind": "SetPrice",
+        "ActorId": "bec987d5-639c-43b5-a525-caa8c8e0fb49",
+        "ActorRole": 3,
+        "OperationId": "f433241b-e081-4097-99dc-695b2f2bb87a",
+        "Reason": "Synthetic retail price",
+        "SubjectId": "27809d49-f252-428d-b81a-7dd22f57c70d",
+        "OccurredUtc": "2026-11-25T16:38:47.1846280\u002B00:00"
+      },
+      {
+        "AuditId": "d1536d1f-110a-45b6-aea5-20672e97a6af",
+        "Kind": "Approve",
+        "ActorId": "bec987d5-639c-43b5-a525-caa8c8e0fb49",
+        "ActorRole": 3,
+        "OperationId": "02b181a9-f63b-4ac1-b20e-5dc4c3134d8c",
+        "Reason": "Synthetic admin approval",
+        "SubjectId": "64fe0ce1-b4d6-4975-bd90-a6697cf9f7e2",
+        "OccurredUtc": "2026-11-25T16:38:47.2094993\u002B00:00"
+      },
+      {
+        "AuditId": "f3108cc2-733e-49ff-b384-b105d38063b5",
+        "Kind": "SetPrice",
+        "ActorId": "bec987d5-639c-43b5-a525-caa8c8e0fb49",
+        "ActorRole": 3,
+        "OperationId": "422e1f1d-d65a-4247-9c34-e016a7ad5a8b",
+        "Reason": "Synthetic retail price",
+        "SubjectId": "64fe0ce1-b4d6-4975-bd90-a6697cf9f7e2",
+        "OccurredUtc": "2026-11-25T16:38:47.2310704\u002B00:00"
+      },
+      {
+        "AuditId": "9a61c9a7-ea34-4290-85d5-8a49614aa9e4",
+        "Kind": "Allocate",
+        "ActorId": "bec987d5-639c-43b5-a525-caa8c8e0fb49",
+        "ActorRole": 3,
+        "OperationId": "1685a311-0b57-46ef-9406-8764f0236847",
+        "Reason": "Synthetic demo allocation",
+        "SubjectId": "e2ca880d-eb14-4273-b479-0bd93c0b60ef",
+        "OccurredUtc": "2026-11-25T16:38:47.2686930\u002B00:00"
+      },
+      {
+        "AuditId": "a1789d5e-1f5d-433a-a091-8daaa5865fce",
+        "Kind": "Replenish",
+        "ActorId": "bec987d5-639c-43b5-a525-caa8c8e0fb49",
+        "ActorRole": 3,
+        "OperationId": "b7c87c1e-f313-429d-8120-324065f29429",
+        "Reason": "Synthetic demo stock6",
+        "SubjectId": "e2ca880d-eb14-4273-b479-0bd93c0b60ef",
+        "OccurredUtc": "2026-11-25T16:38:47.2918866\u002B00:00"
+      },
+      {
+        "AuditId": "d0418b0a-afef-404b-8874-cb892c8ec05a",
+        "Kind": "Allocate",
+        "ActorId": "bec987d5-639c-43b5-a525-caa8c8e0fb49",
+        "ActorRole": 3,
+        "OperationId": "8d0df3f4-8646-453e-bed5-e0498f5cca4a",
+        "Reason": "Synthetic demo allocation",
+        "SubjectId": "0ac8b09d-cad4-4e09-bcc1-c20951d2dc57",
+        "OccurredUtc": "2026-11-25T16:38:47.3166883\u002B00:00"
+      },
+      {
+        "AuditId": "3f617f41-85a3-4823-8500-4e95a0c519eb",
+        "Kind": "Replenish",
+        "ActorId": "bec987d5-639c-43b5-a525-caa8c8e0fb49",
+        "ActorRole": 3,
+        "OperationId": "79610f8e-a465-482f-85f9-a1ee8a60f11c",
+        "Reason": "Synthetic demo exemplar",
+        "SubjectId": "0ac8b09d-cad4-4e09-bcc1-c20951d2dc57",
+        "OccurredUtc": "2026-11-25T16:38:47.3558066\u002B00:00"
+      },
+      {
+        "AuditId": "d50982c4-a38f-43ce-a9af-58a700bd2a13",
+        "Kind": "Register",
+        "ActorId": "8941bdb0-fa5e-4b2b-9b65-883e577054a5",
+        "ActorRole": 0,
+        "OperationId": "39aeb3da-5755-427a-aa45-de0f16e7d151",
+        "Reason": "Account registration",
+        "SubjectId": "8941bdb0-fa5e-4b2b-9b65-883e577054a5",
+        "OccurredUtc": "2026-11-25T16:39:42.4463278\u002B00:00"
+      },
+      {
+        "AuditId": "d42010fe-3d4c-4b1b-9cdc-0dd958dcdb9f",
+        "Kind": "Register",
+        "ActorId": "85b8d55a-d81a-4600-add5-1ea6fd766851",
+        "ActorRole": 0,
+        "OperationId": "51ce186e-6358-4de1-98f9-6bc246629cf3",
+        "Reason": "Account registration",
+        "SubjectId": "85b8d55a-d81a-4600-add5-1ea6fd766851",
+        "OccurredUtc": "2026-11-25T16:39:42.6505779\u002B00:00"
+      },
+      {
+        "AuditId": "595bbf6c-074a-4ef7-b011-e8bb7a02a0f3",
+        "Kind": "Admit",
+        "ActorId": "8941bdb0-fa5e-4b2b-9b65-883e577054a5",
+        "ActorRole": 0,
+        "OperationId": "41777f68-917e-4365-9512-d29803b55bcb",
+        "Reason": "Customer confirmed Spring quantity quote",
+        "SubjectId": "a8950210-a24b-4af3-a886-24235e113f4e",
+        "OccurredUtc": "2026-11-25T16:39:43.4002099\u002B00:00"
+      },
+      {
+        "AuditId": "c431d3ff-5c7b-45b1-8fc5-9c437246f39e",
+        "Kind": "MarkDispatch",
+        "ActorId": "",
+        "ActorRole": -1,
+        "OperationId": "41777f68-917e-4365-9512-d29803b55bcb",
+        "Reason": "System transaction",
+        "SubjectId": "a8950210-a24b-4af3-a886-24235e113f4e",
+        "OccurredUtc": "2026-11-25T16:39:43.4666974\u002B00:00"
+      },
+      {
+        "AuditId": "f5e1a20f-d372-4470-baea-03cfc12fef83",
+        "Kind": "Disposition",
+        "ActorId": "",
+        "ActorRole": -1,
+        "OperationId": "41777f68-917e-4365-9512-d29803b55bcb",
+        "Reason": "System transaction",
+        "SubjectId": "a8950210-a24b-4af3-a886-24235e113f4e",
+        "OccurredUtc": "2026-11-25T16:39:43.5468782\u002B00:00"
+      },
+      {
+        "AuditId": "e947be9e-c85c-4d39-b5e4-299c98de5d6a",
+        "Kind": "MarkDispatch",
+        "ActorId": "",
+        "ActorRole": -1,
+        "OperationId": "41777f68-917e-4365-9512-d29803b55bcb",
+        "Reason": "System transaction",
+        "SubjectId": "a8950210-a24b-4af3-a886-24235e113f4e",
+        "OccurredUtc": "2026-11-25T16:39:48.5570945\u002B00:00"
+      },
+      {
+        "AuditId": "f440d6ba-c48e-4373-b780-cc8f51b731bf",
+        "Kind": "Disposition",
+        "ActorId": "",
+        "ActorRole": -1,
+        "OperationId": "41777f68-917e-4365-9512-d29803b55bcb",
+        "Reason": "System transaction",
+        "SubjectId": "a8950210-a24b-4af3-a886-24235e113f4e",
+        "OccurredUtc": "2026-11-25T16:39:48.6237039\u002B00:00"
+      },
+      {
+        "AuditId": "691b5f08-b7f1-4d4b-92db-683aab979afd",
+        "Kind": "MarkDispatch",
+        "ActorId": "",
+        "ActorRole": -1,
+        "OperationId": "41777f68-917e-4365-9512-d29803b55bcb",
+        "Reason": "System transaction",
+        "SubjectId": "a8950210-a24b-4af3-a886-24235e113f4e",
+        "OccurredUtc": "2026-11-25T16:39:53.6248451\u002B00:00"
+      },
+      {
+        "AuditId": "8775b63f-a02a-4444-8b0f-7167ae762918",
+        "Kind": "Disposition",
+        "ActorId": "",
+        "ActorRole": -1,
+        "OperationId": "41777f68-917e-4365-9512-d29803b55bcb",
+        "Reason": "System transaction",
+        "SubjectId": "a8950210-a24b-4af3-a886-24235e113f4e",
+        "OccurredUtc": "2026-11-25T16:39:53.6926329\u002B00:00"
+      },
+      {
+        "AuditId": "24deb046-4fc8-4ed0-a7e7-d8e33d1c72fb",
+        "Kind": "FinishCycle",
+        "ActorId": "",
+        "ActorRole": -1,
+        "OperationId": "41777f68-917e-4365-9512-d29803b55bcb",
+        "Reason": "System transaction",
+        "SubjectId": "e2ca880d-eb14-4273-b479-0bd93c0b60ef",
+        "OccurredUtc": "2026-11-25T16:39:58.6982629\u002B00:00"
+      },
+      {
+        "AuditId": "617f5533-15a1-4fe1-a502-771bf28697f5",
+        "Kind": "SetPrice",
+        "ActorId": "bec987d5-639c-43b5-a525-caa8c8e0fb49",
+        "ActorRole": 3,
+        "OperationId": "67f10b0c-5a43-4e76-9c4f-feed99b2b129",
+        "Reason": "Synthetic insufficient-credit setup",
+        "SubjectId": "ed04d803-c495-41eb-bb9e-15e853acdcd5",
+        "OccurredUtc": "2026-11-25T16:39:59.0264752\u002B00:00"
+      },
+      {
+        "AuditId": "9d53e35e-5745-454e-8361-8809271afa9c",
+        "Kind": "SetPrice",
+        "ActorId": "bec987d5-639c-43b5-a525-caa8c8e0fb49",
+        "ActorRole": 3,
+        "OperationId": "5933ab3b-9bdf-4530-a60c-bbbb0fcb7bf9",
+        "Reason": "Restore functional fixture price",
+        "SubjectId": "ed04d803-c495-41eb-bb9e-15e853acdcd5",
+        "OccurredUtc": "2026-11-25T16:39:59.2932346\u002B00:00"
+      },
+      {
+        "AuditId": "8338cae9-b2fb-40d6-97be-8cad8e6d6e4e",
+        "Kind": "Admit",
+        "ActorId": "8941bdb0-fa5e-4b2b-9b65-883e577054a5",
+        "ActorRole": 0,
+        "OperationId": "20920095-2552-4b78-a598-f8c188911f5a",
+        "Reason": "Customer confirmed Locker quote",
+        "SubjectId": "87dd8db2-d185-4816-a676-922c51feb7e0",
+        "OccurredUtc": "2026-11-25T16:39:59.7124163\u002B00:00"
+      },
+      {
+        "AuditId": "83f33ca9-7acc-466e-93f8-d6a74cf94738",
+        "Kind": "MarkDispatch",
+        "ActorId": "",
+        "ActorRole": -1,
+        "OperationId": "20920095-2552-4b78-a598-f8c188911f5a",
+        "Reason": "System transaction",
+        "SubjectId": "87dd8db2-d185-4816-a676-922c51feb7e0",
+        "OccurredUtc": "2026-11-25T16:39:59.8196314\u002B00:00"
+      },
+      {
+        "AuditId": "0d1c8ce6-eff2-409f-aef6-f1dd6ef123b2",
+        "Kind": "Disposition",
+        "ActorId": "",
+        "ActorRole": -1,
+        "OperationId": "20920095-2552-4b78-a598-f8c188911f5a",
+        "Reason": "System transaction",
+        "SubjectId": "87dd8db2-d185-4816-a676-922c51feb7e0",
+        "OccurredUtc": "2026-11-25T16:39:59.8786946\u002B00:00"
+      },
+      {
+        "AuditId": "271dfaa3-5de7-4737-b890-781c877c6d62",
+        "Kind": "FinishCycle",
+        "ActorId": "",
+        "ActorRole": -1,
+        "OperationId": "20920095-2552-4b78-a598-f8c188911f5a",
+        "Reason": "System transaction",
+        "SubjectId": "0ac8b09d-cad4-4e09-bcc1-c20951d2dc57",
+        "OccurredUtc": "2026-11-25T16:40:07.3865944\u002B00:00"
+      },
+      {
+        "AuditId": "addd241d-786c-4144-af60-cda2e91c3253",
+        "Kind": "DevelopmentFault",
+        "ActorId": "bec987d5-639c-43b5-a525-caa8c8e0fb49",
+        "ActorRole": 3,
+        "OperationId": "18f91fc0-60f3-40b5-8f6c-399c9fca6230",
+        "Reason": "Explicit marked fixture client SQL outage",
+        "SubjectId": "18f91fc0-60f3-40b5-8f6c-399c9fca6230",
+        "OccurredUtc": "2026-11-25T16:41:01.4530113\u002B00:00"
+      },
+      {
+        "AuditId": "1503bb39-4c20-4853-8660-ada9aa90ca8a",
+        "Kind": "Admit",
+        "ActorId": "8941bdb0-fa5e-4b2b-9b65-883e577054a5",
+        "ActorRole": 0,
+        "OperationId": "17da5690-fb4a-455c-ae8c-338a6676259b",
+        "Reason": "Customer confirmed Spring quantity quote",
+        "SubjectId": "a98918b1-77f9-4374-8a46-cae29d396df2",
+        "OccurredUtc": "2026-11-25T16:41:01.9732577\u002B00:00"
+      },
+      {
+        "AuditId": "d8fc8f0f-fc5f-4260-808a-6847e3d3f854",
+        "Kind": "MarkDispatch",
+        "ActorId": "",
+        "ActorRole": -1,
+        "OperationId": "17da5690-fb4a-455c-ae8c-338a6676259b",
+        "Reason": "System transaction",
+        "SubjectId": "a98918b1-77f9-4374-8a46-cae29d396df2",
+        "OccurredUtc": "2026-11-25T16:41:02.0384886\u002B00:00"
+      },
+      {
+        "AuditId": "7dafd986-8fdc-4548-8ca9-e5451f3efe9d",
+        "Kind": "Disposition",
+        "ActorId": "",
+        "ActorRole": -1,
+        "OperationId": "17da5690-fb4a-455c-ae8c-338a6676259b",
+        "Reason": "System transaction",
+        "SubjectId": "a98918b1-77f9-4374-8a46-cae29d396df2",
+        "OccurredUtc": "2026-11-25T16:41:05.6554401\u002B00:00"
+      },
+      {
+        "AuditId": "14c68533-624f-45fa-9d51-29966ac481dd",
+        "Kind": "FinishCycle",
+        "ActorId": "",
+        "ActorRole": -1,
+        "OperationId": "17da5690-fb4a-455c-ae8c-338a6676259b",
+        "Reason": "System transaction",
+        "SubjectId": "e2ca880d-eb14-4273-b479-0bd93c0b60ef",
+        "OccurredUtc": "2026-11-25T16:41:10.6588768\u002B00:00"
+      },
+      {
+        "AuditId": "2a670705-c6c4-4165-8f8f-b4970771468f",
+        "Kind": "Register",
+        "ActorId": "0bb9b32e-0eea-4b0f-9f9f-04a2a4585ac1",
+        "ActorRole": 0,
+        "OperationId": "641c45b5-6f64-49cd-a97c-44743fa701d6",
+        "Reason": "Account registration",
+        "SubjectId": "0bb9b32e-0eea-4b0f-9f9f-04a2a4585ac1",
+        "OccurredUtc": "2026-11-25T16:49:17.9355397\u002B00:00"
+      },
+      {
+        "AuditId": "cb0e7c4f-8da0-425a-8e05-eac5feca6b17",
+        "Kind": "DevelopmentFault",
+        "ActorId": "bec987d5-639c-43b5-a525-caa8c8e0fb49",
+        "ActorRole": 3,
+        "OperationId": "f7fbc0b6-b317-4845-9a9e-b107735c4d99",
+        "Reason": "Explicit single-use consumer receive boundary lost confirmation",
+        "SubjectId": "f7fbc0b6-b317-4845-9a9e-b107735c4d99",
+        "OccurredUtc": "2026-11-25T16:49:36.5855285\u002B00:00"
+      },
+      {
+        "AuditId": "1e94c6cc-7bf0-460c-888a-fa8f08e901b7",
+        "Kind": "Admit",
+        "ActorId": "0bb9b32e-0eea-4b0f-9f9f-04a2a4585ac1",
+        "ActorRole": 0,
+        "OperationId": "3fef20c3-9346-42eb-bb0e-4d1dfc722726",
+        "Reason": "Customer confirmed Spring quantity quote",
+        "SubjectId": "199dedef-326d-4bd5-a269-2bee1ba097cc",
+        "OccurredUtc": "2026-11-25T16:49:37.1084590\u002B00:00"
+      },
+      {
+        "AuditId": "33659f89-29db-4907-8fa1-725f66e1d1a6",
+        "Kind": "MarkDispatch",
+        "ActorId": "",
+        "ActorRole": -1,
+        "OperationId": "3fef20c3-9346-42eb-bb0e-4d1dfc722726",
+        "Reason": "System transaction",
+        "SubjectId": "199dedef-326d-4bd5-a269-2bee1ba097cc",
+        "OccurredUtc": "2026-11-25T16:49:37.1695919\u002B00:00"
+      },
+      {
+        "AuditId": "f1787dfb-6723-4e04-9c9d-7f3c59f132be",
+        "Kind": "Disposition",
+        "ActorId": "",
+        "ActorRole": -1,
+        "OperationId": "3fef20c3-9346-42eb-bb0e-4d1dfc722726",
+        "Reason": "System transaction",
+        "SubjectId": "199dedef-326d-4bd5-a269-2bee1ba097cc",
+        "OccurredUtc": "2026-11-25T16:49:42.0099338\u002B00:00"
+      },
+      {
+        "AuditId": "8a423b68-ea53-4e8f-9159-9419eb48a0cc",
+        "Kind": "Recover",
+        "ActorId": "",
+        "ActorRole": -1,
+        "OperationId": "1c2abc7a-c18b-41ef-9275-97ca2921f5d4",
+        "Reason": "System transaction",
+        "SubjectId": "e2ca880d-eb14-4273-b479-0bd93c0b60ef",
+        "OccurredUtc": "2026-11-25T16:52:48.3773779\u002B00:00"
+      },
+      {
+        "AuditId": "cc8a951c-52c8-495e-a63d-6038839fd3f1",
+        "Kind": "RecordWitness",
+        "ActorId": "2bba5d85-80bb-44a2-9561-76980a362d4d",
+        "ActorRole": 1,
+        "OperationId": "06a186a1-1c1a-4df3-bf03-70290aa6b191",
+        "Reason": "Independent judge retained attempt-specific contract ACK witness",
+        "SubjectId": "a40a5f53-c6f2-4e9d-89c4-4cdc1e458a63",
+        "OccurredUtc": "2026-11-25T16:52:48.7367674\u002B00:00"
+      },
+      {
+        "AuditId": "b5af477d-c8e6-407b-bf79-8ec99fe77362",
+        "Kind": "Resolve",
+        "ActorId": "2bba5d85-80bb-44a2-9561-76980a362d4d",
+        "ActorRole": 1,
+        "OperationId": "210e517f-280e-4254-bb40-4a7ed8657dcf",
+        "Reason": "Independent judge resolve original10 hold from retained ACK, never colour or resend",
+        "SubjectId": "199dedef-326d-4bd5-a269-2bee1ba097cc",
+        "OccurredUtc": "2026-11-25T16:52:48.7532512\u002B00:00"
+      },
+      {
+        "AuditId": "cc45fe4d-c8e5-4217-9312-aabce1811c56",
+        "Kind": "Recover",
+        "ActorId": "",
+        "ActorRole": -1,
+        "OperationId": "6c06d0da-3566-4f2e-8b15-25e119ff197d",
+        "Reason": "System transaction",
+        "SubjectId": "e2ca880d-eb14-4273-b479-0bd93c0b60ef",
+        "OccurredUtc": "2026-11-25T16:54:56.7250287\u002B00:00"
+      },
+      {
+        "AuditId": "6866f056-2284-40a6-828e-bc7a1b1baf1d",
+        "Kind": "Recover",
+        "ActorId": "",
+        "ActorRole": -1,
+        "OperationId": "74e7bb58-0ac2-4e4f-a10b-18762ec09dad",
+        "Reason": "System transaction",
+        "SubjectId": "e2ca880d-eb14-4273-b479-0bd93c0b60ef",
+        "OccurredUtc": "2026-11-25T17:04:16.5877700\u002B00:00"
+      },
+      {
+        "AuditId": "e9c9ad2c-9b3e-4179-83fe-7e5b584f61b3",
+        "Kind": "DevelopmentFault",
+        "ActorId": "bec987d5-639c-43b5-a525-caa8c8e0fb49",
+        "ActorRole": 3,
+        "OperationId": "1ee0e93c-288f-4ff4-b14e-97db1a7169fb",
+        "Reason": "Explicit synthetic fault campaign fault-DispatcherFatal",
+        "SubjectId": "1ee0e93c-288f-4ff4-b14e-97db1a7169fb",
+        "OccurredUtc": "2026-11-25T17:04:17.3661353\u002B00:00"
+      },
+      {
+        "AuditId": "49c1f2d2-56a7-47f6-9581-3cef8fd9d131",
+        "Kind": "Recover",
+        "ActorId": "",
+        "ActorRole": -1,
+        "OperationId": "a91c343b-47f3-4aa4-b355-2b6ea1cb7352",
+        "Reason": "System transaction",
+        "SubjectId": "e2ca880d-eb14-4273-b479-0bd93c0b60ef",
+        "OccurredUtc": "2026-11-25T17:04:23.8905831\u002B00:00"
+      },
+      {
+        "AuditId": "b28929b3-ecdd-419a-8625-e05937111db1",
+        "Kind": "Recover",
+        "ActorId": "",
+        "ActorRole": -1,
+        "OperationId": "e53f8469-ef45-4298-8929-8df83bdd703e",
+        "Reason": "System transaction",
+        "SubjectId": "e2ca880d-eb14-4273-b479-0bd93c0b60ef",
+        "OccurredUtc": "2026-11-25T17:05:23.1241477\u002B00:00"
+      }
+    ],
+    "OperationRow": [
+      {
+        "OperationKey": "register:f2069348-a448-45e9-a88a-3935a7625ab5",
+        "ResultId": "2bba5d85-80bb-44a2-9561-76980a362d4d",
+        "Kind": "Register"
+      },
+      {
+        "OperationKey": "register:2d7bd14a-2998-48fc-ada6-b289360c0982",
+        "ResultId": "4373dd19-c351-4519-808b-8d63aa4e44ac",
+        "Kind": "Register"
+      },
+      {
+        "OperationKey": "register:f268c9ef-64f6-45a9-b1b8-d9d3de363a5e",
+        "ResultId": "bec987d5-639c-43b5-a525-caa8c8e0fb49",
+        "Kind": "Register"
+      },
+      {
+        "OperationKey": "import:cf416869-fdcf-4a69-8602-39d0cbeefb15",
+        "ResultId": "ed04d803-c495-41eb-bb9e-15e853acdcd5",
+        "Kind": "Import"
+      },
+      {
+        "OperationKey": "import:ad6b4204-eeea-4103-8ade-13e99efbe2b1",
+        "ResultId": "ed04d803-c495-41eb-bb9e-15e853acdcd5",
+        "Kind": "Import"
+      },
+      {
+        "OperationKey": "import:5d306c82-4ed3-4bdd-893a-0a754bd6c162",
+        "ResultId": "64fe0ce1-b4d6-4975-bd90-a6697cf9f7e2",
+        "Kind": "Import"
+      },
+      {
+        "OperationKey": "import:a3392ce3-60aa-4e1c-8469-0d34b35978af",
+        "ResultId": "27809d49-f252-428d-b81a-7dd22f57c70d",
+        "Kind": "Import"
+      },
+      {
+        "OperationKey": "import:863993ae-e2f2-428d-97a8-b63158d807e2",
+        "ResultId": "27809d49-f252-428d-b81a-7dd22f57c70d",
+        "Kind": "Import"
+      },
+      {
+        "OperationKey": "catalog:5e12c6ce-8df9-4b14-b35c-28505461ddf8",
+        "ResultId": "ed04d803-c495-41eb-bb9e-15e853acdcd5",
+        "Kind": "Catalog"
+      },
+      {
+        "OperationKey": "catalog:3382595f-bbc9-45fe-8412-63546d41eb78",
+        "ResultId": "ed04d803-c495-41eb-bb9e-15e853acdcd5",
+        "Kind": "Catalog"
+      },
+      {
+        "OperationKey": "catalog:9395c45b-c297-4247-9110-eec9a7da14e5",
+        "ResultId": "27809d49-f252-428d-b81a-7dd22f57c70d",
+        "Kind": "Catalog"
+      },
+      {
+        "OperationKey": "catalog:f433241b-e081-4097-99dc-695b2f2bb87a",
+        "ResultId": "27809d49-f252-428d-b81a-7dd22f57c70d",
+        "Kind": "Catalog"
+      },
+      {
+        "OperationKey": "catalog:02b181a9-f63b-4ac1-b20e-5dc4c3134d8c",
+        "ResultId": "64fe0ce1-b4d6-4975-bd90-a6697cf9f7e2",
+        "Kind": "Catalog"
+      },
+      {
+        "OperationKey": "catalog:422e1f1d-d65a-4247-9c34-e016a7ad5a8b",
+        "ResultId": "64fe0ce1-b4d6-4975-bd90-a6697cf9f7e2",
+        "Kind": "Catalog"
+      },
+      {
+        "OperationKey": "stock:1685a311-0b57-46ef-9406-8764f0236847",
+        "ResultId": "e2ca880d-eb14-4273-b479-0bd93c0b60ef",
+        "Kind": "Allocate"
+      },
+      {
+        "OperationKey": "stock:b7c87c1e-f313-429d-8120-324065f29429",
+        "ResultId": "e2ca880d-eb14-4273-b479-0bd93c0b60ef",
+        "Kind": "Replenish"
+      },
+      {
+        "OperationKey": "stock:8d0df3f4-8646-453e-bed5-e0498f5cca4a",
+        "ResultId": "0ac8b09d-cad4-4e09-bcc1-c20951d2dc57",
+        "Kind": "Allocate"
+      },
+      {
+        "OperationKey": "stock:79610f8e-a465-482f-85f9-a1ee8a60f11c",
+        "ResultId": "0ac8b09d-cad4-4e09-bcc1-c20951d2dc57",
+        "Kind": "Replenish"
+      },
+      {
+        "OperationKey": "register:39aeb3da-5755-427a-aa45-de0f16e7d151",
+        "ResultId": "8941bdb0-fa5e-4b2b-9b65-883e577054a5",
+        "Kind": "Register"
+      },
+      {
+        "OperationKey": "register:51ce186e-6358-4de1-98f9-6bc246629cf3",
+        "ResultId": "85b8d55a-d81a-4600-add5-1ea6fd766851",
+        "Kind": "Register"
+      },
+      {
+        "OperationKey": "purchase:41777f68-917e-4365-9512-d29803b55bcb",
+        "ResultId": "a8950210-a24b-4af3-a886-24235e113f4e",
+        "Kind": "Purchase"
+      },
+      {
+        "OperationKey": "catalog:67f10b0c-5a43-4e76-9c4f-feed99b2b129",
+        "ResultId": "ed04d803-c495-41eb-bb9e-15e853acdcd5",
+        "Kind": "Catalog"
+      },
+      {
+        "OperationKey": "catalog:5933ab3b-9bdf-4530-a60c-bbbb0fcb7bf9",
+        "ResultId": "ed04d803-c495-41eb-bb9e-15e853acdcd5",
+        "Kind": "Catalog"
+      },
+      {
+        "OperationKey": "purchase:20920095-2552-4b78-a598-f8c188911f5a",
+        "ResultId": "87dd8db2-d185-4816-a676-922c51feb7e0",
+        "Kind": "Purchase"
+      },
+      {
+        "OperationKey": "dev-fault:18f91fc0-60f3-40b5-8f6c-399c9fca6230",
+        "ResultId": "18f91fc0-60f3-40b5-8f6c-399c9fca6230",
+        "Kind": "ClientOffline"
+      },
+      {
+        "OperationKey": "purchase:17da5690-fb4a-455c-ae8c-338a6676259b",
+        "ResultId": "a98918b1-77f9-4374-8a46-cae29d396df2",
+        "Kind": "Purchase"
+      },
+      {
+        "OperationKey": "register:641c45b5-6f64-49cd-a97c-44743fa701d6",
+        "ResultId": "0bb9b32e-0eea-4b0f-9f9f-04a2a4585ac1",
+        "Kind": "Register"
+      },
+      {
+        "OperationKey": "dev-fault:f7fbc0b6-b317-4845-9a9e-b107735c4d99",
+        "ResultId": "f7fbc0b6-b317-4845-9a9e-b107735c4d99",
+        "Kind": "ReceiveNoReply"
+      },
+      {
+        "OperationKey": "purchase:3fef20c3-9346-42eb-bb0e-4d1dfc722726",
+        "ResultId": "199dedef-326d-4bd5-a269-2bee1ba097cc",
+        "Kind": "Purchase"
+      },
+      {
+        "OperationKey": "evidence:06a186a1-1c1a-4df3-bf03-70290aa6b191",
+        "ResultId": "a40a5f53-c6f2-4e9d-89c4-4cdc1e458a63",
+        "Kind": "Evidence"
+      },
+      {
+        "OperationKey": "resolve:210e517f-280e-4254-bb40-4a7ed8657dcf",
+        "ResultId": "4f9c3e48-d92e-4abe-b4a6-2f8c79ba2465",
+        "Kind": "Resolve"
+      },
+      {
+        "OperationKey": "dev-fault:1ee0e93c-288f-4ff4-b14e-97db1a7169fb",
+        "ResultId": "1ee0e93c-288f-4ff4-b14e-97db1a7169fb",
+        "Kind": "DispatcherFatal"
+      }
+    ]
+  },
+  "Remote": {
+    "DmpInbox": [
+      {
+        "TerminalId": "DMP-FRESH-903d40056cd74f18",
+        "EventId": "01c9029b-4da4-4c88-b862-1be1586a6914",
+        "TransactionId": "dab9a0bd-76bb-49a1-8ff0-4b6d4a79928d",
+        "StreamId": "product:ed04d803-c495-41eb-bb9e-15e853acdcd5",
+        "StreamVersion": 5,
+        "PayloadHash": "9f927139d4f8fbde4281c6a07168f302d07b23cf5962f4bec52d1a8031ba6f79",
+        "EventType": "PriceChanged"
+      },
+      {
+        "TerminalId": "DMP-FRESH-903d40056cd74f18",
+        "EventId": "07e9a0cf-7a37-4f2b-a620-4c9ae858a4a1",
+        "TransactionId": "d006e4f3-0792-4938-a941-f07dab4e05a8",
+        "StreamId": "slot:e2ca880d-eb14-4273-b479-0bd93c0b60ef",
+        "StreamVersion": 16,
+        "PayloadHash": "06392483a3d0d5eeaf0a0a462f8d13f25d979e5c0e5c3cabc5f29a4b58af10bd",
+        "EventType": "UnitDispatchStarted"
+      },
+      {
+        "TerminalId": "DMP-FRESH-903d40056cd74f18",
+        "EventId": "08054201-422d-46f0-bd54-4345d2132d1b",
+        "TransactionId": "92b8f822-5ded-445d-8b70-5ac1232c7fce",
+        "StreamId": "product:64fe0ce1-b4d6-4975-bd90-a6697cf9f7e2",
+        "StreamVersion": 1,
+        "PayloadHash": "1b9bd1551114c7e629d7d85f9e7ea94fc363c235e8755e9d985807df11f7f520",
+        "EventType": "CatalogCached"
+      },
+      {
+        "TerminalId": "DMP-FRESH-903d40056cd74f18",
+        "EventId": "0c46e8db-600d-4af3-b2ec-f2743f3e8642",
+        "TransactionId": "5d0aa5d1-c183-4ca0-9560-61be46e5efc8",
+        "StreamId": "audit:1ee0e93c-288f-4ff4-b14e-97db1a7169fb",
+        "StreamVersion": 1,
+        "PayloadHash": "0724f5d3c66b22b9205709132e23f9302957b72c7ae03952b2a9385a1d979fa9",
+        "EventType": "DevelopmentFaultConsumed"
+      },
+      {
+        "TerminalId": "DMP-FRESH-903d40056cd74f18",
+        "EventId": "0d8c5165-fea8-41a8-98f6-a87834d52137",
+        "TransactionId": "d05c4557-704a-4c69-9b85-99adfb714d0f",
+        "StreamId": "purchase:87dd8db2-d185-4816-a676-922c51feb7e0",
+        "StreamVersion": 3,
+        "PayloadHash": "337d49f8a73c04d05638eed714f79223ea5f7dc4653065a451063ee58e6effa0",
+        "EventType": "UnitFulfilled"
+      },
+      {
+        "TerminalId": "DMP-FRESH-903d40056cd74f18",
+        "EventId": "0e8385e3-e0e8-4f6e-b5af-03b3a89d625f",
+        "TransactionId": "c4688d2d-277d-42ed-833e-4f4690e67cc7",
+        "StreamId": "slot:e2ca880d-eb14-4273-b479-0bd93c0b60ef",
+        "StreamVersion": 18,
+        "PayloadHash": "5ae4605743331de6628a3e4bb55fdf96f8d0d9d2751f308d2731b86cb9024764",
+        "EventType": "ConservativeReuseDeadline"
+      },
+      {
+        "TerminalId": "DMP-FRESH-903d40056cd74f18",
+        "EventId": "11ba29ba-2d1a-4dfe-b52a-090b63020700",
+        "TransactionId": "d9723feb-b8f5-4712-a1ee-543c23afaa1b",
+        "StreamId": "wallet:8941bdb0-fa5e-4b2b-9b65-883e577054a5",
+        "StreamVersion": 14,
+        "PayloadHash": "d10e67bd81934555b00239a8a493898c89b1fe18e31c53bcde0e182c62936489",
+        "EventType": "UnitFulfilled"
+      },
+      {
+        "TerminalId": "DMP-FRESH-903d40056cd74f18",
+        "EventId": "12cbe7ea-807b-4fb1-80c9-6328cb3321ab",
+        "TransactionId": "1c81099a-d6e6-46e9-9441-988c3fe6d607",
+        "StreamId": "slot:e2ca880d-eb14-4273-b479-0bd93c0b60ef",
+        "StreamVersion": 9,
+        "PayloadHash": "cdd4265bc58e3a8a0b2f25a7826beaf8c44152f8519fbcde4c1c476773831f7a",
+        "EventType": "UnitFulfilled"
+      },
+      {
+        "TerminalId": "DMP-FRESH-903d40056cd74f18",
+        "EventId": "1728d026-bf21-4a99-ad65-b1d8b6b76361",
+        "TransactionId": "ef8b4338-34fc-4309-b3f0-13338dcaabfd",
+        "StreamId": "account:2bba5d85-80bb-44a2-9561-76980a362d4d",
+        "StreamVersion": 1,
+        "PayloadHash": "1d90b07cebf619cdcbdc900bc3b942fcd6f85c91aa8e6a8e7ae8e61af44cea2e",
+        "EventType": "AccountRegistered"
+      },
+      {
+        "TerminalId": "DMP-FRESH-903d40056cd74f18",
+        "EventId": "1787436e-7d32-447d-9179-43e16bed80ee",
+        "TransactionId": "bc3b6e04-a27c-4ffc-99e5-64702392d42d",
+        "StreamId": "purchase:a8950210-a24b-4af3-a886-24235e113f4e",
+        "StreamVersion": 1,
+        "PayloadHash": "5e205762b7f363cd05d50cb10198183c9d31969e24cb8549728ef96d6820259f",
+        "EventType": "PurchaseReserved"
+      },
+      {
+        "TerminalId": "DMP-FRESH-903d40056cd74f18",
+        "EventId": "1fdf6bf0-8200-4fc9-93bf-1b749ea7bd1a",
+        "TransactionId": "acdee121-4d4a-4ba5-b103-f515db16b45d",
+        "StreamId": "product:ed04d803-c495-41eb-bb9e-15e853acdcd5",
+        "StreamVersion": 3,
+        "PayloadHash": "f1505e242b682664f3d8bb67c8cefaa2eab8888c40e5dece82a124cfe0b417b5",
+        "EventType": "ProductApproved"
+      },
+      {
+        "TerminalId": "DMP-FRESH-903d40056cd74f18",
+        "EventId": "20d3bea4-75cb-485e-a8c6-ea27c3057032",
+        "TransactionId": "ce55b430-5378-4db0-b54d-2d81ae426a5e",
+        "StreamId": "slot:e2ca880d-eb14-4273-b479-0bd93c0b60ef",
+        "StreamVersion": 2,
+        "PayloadHash": "a3d5144b93ac348e22522692bb3c43f73cf9f136905802e222b3c6cf4b0fdf6e",
+        "EventType": "StockReplenished"
+      },
+      {
+        "TerminalId": "DMP-FRESH-903d40056cd74f18",
+        "EventId": "217087a3-d341-4b26-831b-b9c99a3bbc1c",
+        "TransactionId": "4a8109e0-9a15-4edd-8eea-e0f64b94f8e6",
+        "StreamId": "purchase:a8950210-a24b-4af3-a886-24235e113f4e",
+        "StreamVersion": 4,
+        "PayloadHash": "2860d75d91bf6cdb72c6231af8775d645ec3cf5105ab88b57bf1952052b4e594",
+        "EventType": "UnitDispatchStarted"
+      },
+      {
+        "TerminalId": "DMP-FRESH-903d40056cd74f18",
+        "EventId": "2275db8d-16a3-4e1c-91d4-d4b6959a383d",
+        "TransactionId": "0277ed3b-2787-4c63-8e77-dd798c074ce7",
+        "StreamId": "purchase:a8950210-a24b-4af3-a886-24235e113f4e",
+        "StreamVersion": 3,
+        "PayloadHash": "9ddb176d776a1c919a0ee848c7862269dda15749d0b9fb5bdfe4838d23eb4469",
+        "EventType": "UnitFulfilled"
+      },
+      {
+        "TerminalId": "DMP-FRESH-903d40056cd74f18",
+        "EventId": "242b46c9-2604-436e-8287-f36ffb3b1fa1",
+        "TransactionId": "75a25e64-174b-4664-a2a0-1f38c82b4c7f",
+        "StreamId": "product:ed04d803-c495-41eb-bb9e-15e853acdcd5",
+        "StreamVersion": 4,
+        "PayloadHash": "3e926b8a3150ee57d2458b1b295f6717198572c08372e39cc684de80acb37a35",
+        "EventType": "PriceChanged"
+      },
+      {
+        "TerminalId": "DMP-FRESH-903d40056cd74f18",
+        "EventId": "26dc1bf0-0c80-4983-b07d-aaf2ad7340e5",
+        "TransactionId": "78769d56-2fd2-4ff6-a05d-3ba938e682d8",
+        "StreamId": "wallet:8941bdb0-fa5e-4b2b-9b65-883e577054a5",
+        "StreamVersion": 9,
+        "PayloadHash": "bbdc091530596b42ac1624ba4cf198775ae0a989618b5040f1fb8518fe49bb43",
+        "EventType": "PurchaseReserved"
+      },
+      {
+        "TerminalId": "DMP-FRESH-903d40056cd74f18",
+        "EventId": "2837f212-d130-48f2-9362-9f32938b2878",
+        "TransactionId": "be709176-f55c-48b2-8486-8c104d7a2f24",
+        "StreamId": "product:64fe0ce1-b4d6-4975-bd90-a6697cf9f7e2",
+        "StreamVersion": 3,
+        "PayloadHash": "a354c47c265e123ad69815d819885a86c37999dda6271bb706bc91d47cbdcaba",
+        "EventType": "PriceChanged"
+      },
+      {
+        "TerminalId": "DMP-FRESH-903d40056cd74f18",
+        "EventId": "2acf505f-1a1e-4124-8d40-7379baced047",
+        "TransactionId": "d9723feb-b8f5-4712-a1ee-543c23afaa1b",
+        "StreamId": "purchase:a98918b1-77f9-4374-8a46-cae29d396df2",
+        "StreamVersion": 3,
+        "PayloadHash": "f637df9a8655bf24e42204a442506027b7a1a1bf9ecb03f3a71411fabce446ac",
+        "EventType": "UnitFulfilled"
+      },
+      {
+        "TerminalId": "DMP-FRESH-903d40056cd74f18",
+        "EventId": "2f64d9a3-dd2c-446e-8636-d035023903fe",
+        "TransactionId": "c44cadff-93cf-48c8-94b1-6e79c12885f0",
+        "StreamId": "audit:a40a5f53-c6f2-4e9d-89c4-4cdc1e458a63",
+        "StreamVersion": 1,
+        "PayloadHash": "c70d35ff9eaf2cdb558d8cf4675487c4ec76eced2f61e68adb28f25a071a7e09",
+        "EventType": "EvidenceRecorded"
+      },
+      {
+        "TerminalId": "DMP-FRESH-903d40056cd74f18",
+        "EventId": "307c0aec-b1c6-40f1-a3bc-1a414d246f5d",
+        "TransactionId": "6589ce8b-1c09-48a0-ba92-724fe6fb4004",
+        "StreamId": "purchase:a8950210-a24b-4af3-a886-24235e113f4e",
+        "StreamVersion": 5,
+        "PayloadHash": "83e7de69ef4dbca34c142d081a9ce1ac6d0bf497663efa794510dcbe0608b8fb",
+        "EventType": "UnitFulfilled"
+      },
+      {
+        "TerminalId": "DMP-FRESH-903d40056cd74f18",
+        "EventId": "336205c3-72a8-4139-b607-a4ed57e0c81d",
+        "TransactionId": "d006e4f3-0792-4938-a941-f07dab4e05a8",
+        "StreamId": "wallet:0bb9b32e-0eea-4b0f-9f9f-04a2a4585ac1",
+        "StreamVersion": 3,
+        "PayloadHash": "02496a38a4204ac2358238c10d04cfca84dc5c43c70730ba83537222c202bf2a",
+        "EventType": "UnitDispatchStarted"
+      },
+      {
+        "TerminalId": "DMP-FRESH-903d40056cd74f18",
+        "EventId": "33c43946-55c4-43ee-8559-b3c65b8c0c00",
+        "TransactionId": "8787bb9b-682f-4c51-afb6-a84dc9f72daa",
+        "StreamId": "wallet:0bb9b32e-0eea-4b0f-9f9f-04a2a4585ac1",
+        "StreamVersion": 1,
+        "PayloadHash": "b8557eef4f6b28ef587ee5a1b7463715be2c0f99de6552ae96fbcdf18bca340e",
+        "EventType": "WelcomeCreditGranted"
+      },
+      {
+        "TerminalId": "DMP-FRESH-903d40056cd74f18",
+        "EventId": "39b024df-3dfa-4c0b-931c-4993f50615ef",
+        "TransactionId": "6589ce8b-1c09-48a0-ba92-724fe6fb4004",
+        "StreamId": "slot:e2ca880d-eb14-4273-b479-0bd93c0b60ef",
+        "StreamVersion": 7,
+        "PayloadHash": "7554074240d2aecb129d7aa1d7848e47d4a94f54616da3b9c72b1b3e0030397e",
+        "EventType": "UnitFulfilled"
+      },
+      {
+        "TerminalId": "DMP-FRESH-903d40056cd74f18",
+        "EventId": "39d64921-4607-4b6f-8127-651d4029f398",
+        "TransactionId": "9667a239-029e-42ec-8e5f-67d4cdd287ce",
+        "StreamId": "slot:e2ca880d-eb14-4273-b479-0bd93c0b60ef",
+        "StreamVersion": 14,
+        "PayloadHash": "a871bc04226f1a1754eab0248d3711b0dc37bad22a965d6723386131de4259cd",
+        "EventType": "CycleCompleted"
+      },
+      {
+        "TerminalId": "DMP-FRESH-903d40056cd74f18",
+        "EventId": "3dbeaad6-9689-43f9-b641-5ff0f4560ddb",
+        "TransactionId": "3ea4f84f-e484-4275-b4c2-3badff023763",
+        "StreamId": "slot:e2ca880d-eb14-4273-b479-0bd93c0b60ef",
+        "StreamVersion": 1,
+        "PayloadHash": "1cbd9c2a8a7216a48ad5c02a3ac4f47140aeb39c4c844f93f2c9f14ab798c3b0",
+        "EventType": "AllocationChanged"
+      },
+      {
+        "TerminalId": "DMP-FRESH-903d40056cd74f18",
+        "EventId": "3ebd13ab-55aa-442f-bc37-3182d4c87cf8",
+        "TransactionId": "1c81099a-d6e6-46e9-9441-988c3fe6d607",
+        "StreamId": "purchase:a8950210-a24b-4af3-a886-24235e113f4e",
+        "StreamVersion": 7,
+        "PayloadHash": "53fcffbc83dfa5e0acf5794990f20f58a4c9c534ee20125e97069197e43fb761",
+        "EventType": "UnitFulfilled"
+      },
+      {
+        "TerminalId": "DMP-FRESH-903d40056cd74f18",
+        "EventId": "41c37d30-eab6-4633-8423-b8dfc41f2cd7",
+        "TransactionId": "5578e5dd-84bd-472b-b249-6dd27f714107",
+        "StreamId": "purchase:a98918b1-77f9-4374-8a46-cae29d396df2",
+        "StreamVersion": 2,
+        "PayloadHash": "70ae539878f7ed2bbfb9e6deb0cebe7f1f95ea5fa1536089a49be4ed614ee5b4",
+        "EventType": "UnitDispatchStarted"
+      },
+      {
+        "TerminalId": "DMP-FRESH-903d40056cd74f18",
+        "EventId": "47ccc515-91df-47f5-bbb9-2f3fdc5f6cc1",
+        "TransactionId": "c0701413-3e5a-48c8-97c8-7d95d9311fa2",
+        "StreamId": "audit:f7fbc0b6-b317-4845-9a9e-b107735c4d99",
+        "StreamVersion": 1,
+        "PayloadHash": "3538d876b5bb902e207307af95f8cdaf79c4cd1c8bf2783d49222506bd6bb0d7",
+        "EventType": "DevelopmentFaultConsumed"
+      },
+      {
+        "TerminalId": "DMP-FRESH-903d40056cd74f18",
+        "EventId": "4a6da6f0-978d-44f0-8a6b-126e1f803101",
+        "TransactionId": "78769d56-2fd2-4ff6-a05d-3ba938e682d8",
+        "StreamId": "purchase:87dd8db2-d185-4816-a676-922c51feb7e0",
+        "StreamVersion": 1,
+        "PayloadHash": "6f3f992fcf82cfefb288ebe4327d53c5ea5fd6011d9f2a74eec8befbc0e7ec54",
+        "EventType": "PurchaseReserved"
+      },
+      {
+        "TerminalId": "DMP-FRESH-903d40056cd74f18",
+        "EventId": "4ae421e3-b539-41d1-820a-ef1c18d09561",
+        "TransactionId": "4a8109e0-9a15-4edd-8eea-e0f64b94f8e6",
+        "StreamId": "wallet:8941bdb0-fa5e-4b2b-9b65-883e577054a5",
+        "StreamVersion": 5,
+        "PayloadHash": "9f35e9497695c05bb72f80fb36eb6ce3fa0d21ad95135b4664b4e1ba2c5b15a8",
+        "EventType": "UnitDispatchStarted"
+      },
+      {
+        "TerminalId": "DMP-FRESH-903d40056cd74f18",
+        "EventId": "4c75d001-91a7-451c-bace-e56050759b4d",
+        "TransactionId": "509144c1-b825-4db4-b303-1c052eb3ab20",
+        "StreamId": "purchase:a8950210-a24b-4af3-a886-24235e113f4e",
+        "StreamVersion": 2,
+        "PayloadHash": "11f6990be8aaad1459dc881ab2a5695faf8119bf5448a93f97df3942c286704f",
+        "EventType": "UnitDispatchStarted"
+      },
+      {
+        "TerminalId": "DMP-FRESH-903d40056cd74f18",
+        "EventId": "50f07f6a-1d5c-46cf-a7eb-425e3d0c6faf",
+        "TransactionId": "6c52ac99-6f62-4eaa-b377-ac5633344b9b",
+        "StreamId": "account:4373dd19-c351-4519-808b-8d63aa4e44ac",
+        "StreamVersion": 1,
+        "PayloadHash": "836766bb8a537cf0705d2033ac2be937317a49cdf9b5031bccd12ca358eaeeb2",
+        "EventType": "AccountRegistered"
+      },
+      {
+        "TerminalId": "DMP-FRESH-903d40056cd74f18",
+        "EventId": "5293a166-c1a1-464b-98f1-892fa6824cad",
+        "TransactionId": "ccdcbd2b-f991-4eec-891b-2a56a4e6f574",
+        "StreamId": "slot:e2ca880d-eb14-4273-b479-0bd93c0b60ef",
+        "StreamVersion": 21,
+        "PayloadHash": "0206c6c3d088f9d1ec92df8013bbd7e87f4582eca0af0b483c6c800b481020de",
+        "EventType": "ConservativeReuseDeadline"
+      },
+      {
+        "TerminalId": "DMP-FRESH-903d40056cd74f18",
+        "EventId": "553a3bc0-f1dc-4473-82a8-9bd704cfe28c",
+        "TransactionId": "9d0096ae-b830-402f-87e8-0fe2d79454ee",
+        "StreamId": "account:bec987d5-639c-43b5-a525-caa8c8e0fb49",
+        "StreamVersion": 1,
+        "PayloadHash": "d7ebc7f12083f4d0ad7c43c89b0e0bdd2bc96f45dc6fac81d6aeacf884a67858",
+        "EventType": "AccountRegistered"
+      },
+      {
+        "TerminalId": "DMP-FRESH-903d40056cd74f18",
+        "EventId": "560eb470-c417-4982-b854-cecb98facda4",
+        "TransactionId": "7ce69cef-7bc8-491d-b3c2-09957027faeb",
+        "StreamId": "wallet:85b8d55a-d81a-4600-add5-1ea6fd766851",
+        "StreamVersion": 1,
+        "PayloadHash": "71a201671a94334fa8a7c28908feeca95e89280a2973d02f586d8f02dbecce42",
+        "EventType": "WelcomeCreditGranted"
+      },
+      {
+        "TerminalId": "DMP-FRESH-903d40056cd74f18",
+        "EventId": "5eef2e2b-6c7d-477e-8ed8-e7ba65cf2e7c",
+        "TransactionId": "1c81099a-d6e6-46e9-9441-988c3fe6d607",
+        "StreamId": "wallet:8941bdb0-fa5e-4b2b-9b65-883e577054a5",
+        "StreamVersion": 8,
+        "PayloadHash": "4b71c505f6c1a9eeaefa9fff524089060e0fa66eff895c766fa450bd6b725384",
+        "EventType": "UnitFulfilled"
+      },
+      {
+        "TerminalId": "DMP-FRESH-903d40056cd74f18",
+        "EventId": "60b95a82-9bc1-4d1d-8b4d-4f4616669c4c",
+        "TransactionId": "9a1a7e4d-f8f5-4fe2-9b30-203d1ce7459d",
+        "StreamId": "slot:e2ca880d-eb14-4273-b479-0bd93c0b60ef",
+        "StreamVersion": 17,
+        "PayloadHash": "a6b60a37f7db0867aa7e52fdc846a7115cbe85f65ac5a29b6eabba6cb7138945",
+        "EventType": "UnitUnknown"
+      },
+      {
+        "TerminalId": "DMP-FRESH-903d40056cd74f18",
+        "EventId": "61b7ba9d-2b1a-429d-803c-eca1eed38e46",
+        "TransactionId": "bc3b6e04-a27c-4ffc-99e5-64702392d42d",
+        "StreamId": "slot:e2ca880d-eb14-4273-b479-0bd93c0b60ef",
+        "StreamVersion": 3,
+        "PayloadHash": "f0e25119b45d84334d8d7e18fd634a7658659c8297ef659eaea27eac4f1581f5",
+        "EventType": "PurchaseReserved"
+      },
+      {
+        "TerminalId": "DMP-FRESH-903d40056cd74f18",
+        "EventId": "61e1a2a2-e7d9-48cb-960f-8c4995bbabf0",
+        "TransactionId": "8c8ac245-d78b-48b2-b68c-4541e556c00e",
+        "StreamId": "account:8941bdb0-fa5e-4b2b-9b65-883e577054a5",
+        "StreamVersion": 1,
+        "PayloadHash": "284bb525bd8e4a1bba050d38bd59058c4267bf66fd96314a59e6f78d630f634f",
+        "EventType": "AccountRegistered"
+      },
+      {
+        "TerminalId": "DMP-FRESH-903d40056cd74f18",
+        "EventId": "67eba3c5-fa12-43f6-b7d2-51081f4ffa2e",
+        "TransactionId": "acf7951f-0785-4997-8675-69112f52e7af",
+        "StreamId": "slot:0ac8b09d-cad4-4e09-bcc1-c20951d2dc57",
+        "StreamVersion": 6,
+        "PayloadHash": "4d35ab5e6bfa11b2ecc36d2131fb0ce3ce75e418084abd6244448fcfb8524f15",
+        "EventType": "CycleCompleted"
+      },
+      {
+        "TerminalId": "DMP-FRESH-903d40056cd74f18",
+        "EventId": "69299ec8-2581-482f-988c-6fb7ddee7a79",
+        "TransactionId": "4a8109e0-9a15-4edd-8eea-e0f64b94f8e6",
+        "StreamId": "slot:e2ca880d-eb14-4273-b479-0bd93c0b60ef",
+        "StreamVersion": 6,
+        "PayloadHash": "f3a8dc10a1cfc52d2d05c5d9c70763f0c22ef4b55bf12d0b065e19ac4bc1e702",
+        "EventType": "UnitDispatchStarted"
+      },
+      {
+        "TerminalId": "DMP-FRESH-903d40056cd74f18",
+        "EventId": "69b3bc97-f76f-4663-b8fc-524d6bad3036",
+        "TransactionId": "2637f145-5e9d-4b7b-9a5c-b5adb9fd962d",
+        "StreamId": "product:64fe0ce1-b4d6-4975-bd90-a6697cf9f7e2",
+        "StreamVersion": 2,
+        "PayloadHash": "850a65d63b4941c92d1c916ff4f23570f57b780dfae2933772cb1fde10e9449a",
+        "EventType": "ProductApproved"
+      },
+      {
+        "TerminalId": "DMP-FRESH-903d40056cd74f18",
+        "EventId": "6be9a3cc-e8a1-461b-bc67-4bb8a55648d4",
+        "TransactionId": "40336716-2f15-4845-9692-46cb6542626c",
+        "StreamId": "slot:e2ca880d-eb14-4273-b479-0bd93c0b60ef",
+        "StreamVersion": 8,
+        "PayloadHash": "803f8fe5b073c787b2948a270f519df7204769a7ffe804f415502cabd552336e",
+        "EventType": "UnitDispatchStarted"
+      },
+      {
+        "TerminalId": "DMP-FRESH-903d40056cd74f18",
+        "EventId": "6f7d7ef2-da73-4067-a7dc-ccb974ea4a56",
+        "TransactionId": "d006e4f3-0792-4938-a941-f07dab4e05a8",
+        "StreamId": "purchase:199dedef-326d-4bd5-a269-2bee1ba097cc",
+        "StreamVersion": 2,
+        "PayloadHash": "7f5ec5a5d602c025eeffd3b761edf907116a1c1374d17fbf58251ae636c9ed81",
+        "EventType": "UnitDispatchStarted"
+      },
+      {
+        "TerminalId": "DMP-FRESH-903d40056cd74f18",
+        "EventId": "72d2e590-49ae-4780-a702-f4ec1332d190",
+        "TransactionId": "361da45c-cc8c-4500-8d69-9957c2f39335",
+        "StreamId": "product:27809d49-f252-428d-b81a-7dd22f57c70d",
+        "StreamVersion": 4,
+        "PayloadHash": "2b62bf83ad192c9b885b3b2518dd201484f4d5eb47da5491a7456c4f3d06afad",
+        "EventType": "PriceChanged"
+      },
+      {
+        "TerminalId": "DMP-FRESH-903d40056cd74f18",
+        "EventId": "7cb7bac0-a298-43b5-9373-34e1488b7a2c",
+        "TransactionId": "810fee1e-d5b0-4d60-848b-62683e9e8628",
+        "StreamId": "slot:0ac8b09d-cad4-4e09-bcc1-c20951d2dc57",
+        "StreamVersion": 2,
+        "PayloadHash": "7761500801a8ff11f37fffab917f49d1b538e43cf163af011c343ea9980fae96",
+        "EventType": "StockReplenished"
+      },
+      {
+        "TerminalId": "DMP-FRESH-903d40056cd74f18",
+        "EventId": "7dc2df1e-9714-41f7-8ceb-48da65550a35",
+        "TransactionId": "19294f32-1bbc-445b-91c1-ed2fd328e284",
+        "StreamId": "slot:0ac8b09d-cad4-4e09-bcc1-c20951d2dc57",
+        "StreamVersion": 4,
+        "PayloadHash": "cccdf311d6b363e51aed8f900554f10cc16574e2c0487a729c5311e1ab72d24c",
+        "EventType": "UnitDispatchStarted"
+      },
+      {
+        "TerminalId": "DMP-FRESH-903d40056cd74f18",
+        "EventId": "800a9316-daf5-4d88-bf8d-c4b1e5ccb75c",
+        "TransactionId": "1186f8b2-9ddc-4c2b-bb3f-47a0315f23ad",
+        "StreamId": "slot:e2ca880d-eb14-4273-b479-0bd93c0b60ef",
+        "StreamVersion": 20,
+        "PayloadHash": "0ed9e93b339ac372ebde78fbfa9b53ef1254cfce59bb1bfeb58682f1aa3bbb3a",
+        "EventType": "ConservativeReuseDeadline"
+      },
+      {
+        "TerminalId": "DMP-FRESH-903d40056cd74f18",
+        "EventId": "84e36e13-d4a7-400b-b5a0-02fd594b9d71",
+        "TransactionId": "f17298c1-e658-49c7-8ef8-ab2ad4109449",
+        "StreamId": "slot:e2ca880d-eb14-4273-b479-0bd93c0b60ef",
+        "StreamVersion": 10,
+        "PayloadHash": "48e3df571220920ee2bd97d7ba3c8d1e24b224960e6f48c4a8f130f0c68bc17f",
+        "EventType": "CycleCompleted"
+      },
+      {
+        "TerminalId": "DMP-FRESH-903d40056cd74f18",
+        "EventId": "84eb20aa-5b26-4a5b-bcf5-686ddea7b7b1",
+        "TransactionId": "cb8ee543-fd00-498e-8a8f-b5c2f50731a3",
+        "StreamId": "slot:e2ca880d-eb14-4273-b479-0bd93c0b60ef",
+        "StreamVersion": 15,
+        "PayloadHash": "20906f77713c34ec0dadd09041dbb23fe23157b2888ac914f96c95282123c1a4",
+        "EventType": "PurchaseReserved"
+      },
+      {
+        "TerminalId": "DMP-FRESH-903d40056cd74f18",
+        "EventId": "857ec339-cc91-4ad9-9d6d-0ac0229ffb27",
+        "TransactionId": "df7d5024-c644-427b-a2c7-5dc8a2ca7af9",
+        "StreamId": "slot:e2ca880d-eb14-4273-b479-0bd93c0b60ef",
+        "StreamVersion": 23,
+        "PayloadHash": "7bea4e07fe1861b531350173c998b02394e6c0f3ee6cdaa2fb842c6c6eab9e2f",
+        "EventType": "ConservativeReuseDeadline"
+      },
+      {
+        "TerminalId": "DMP-FRESH-903d40056cd74f18",
+        "EventId": "85855edd-9e47-49b8-adf3-3b225c631684",
+        "TransactionId": "7ce69cef-7bc8-491d-b3c2-09957027faeb",
+        "StreamId": "account:85b8d55a-d81a-4600-add5-1ea6fd766851",
+        "StreamVersion": 1,
+        "PayloadHash": "5c9962dbb35b9c28f4192c637ec3c89efd30bb0513a3d0eaa37424ff37ceda8f",
+        "EventType": "AccountRegistered"
+      },
+      {
+        "TerminalId": "DMP-FRESH-903d40056cd74f18",
+        "EventId": "8839eb75-9283-4398-aeba-18195fbd557c",
+        "TransactionId": "280f3dee-669a-4723-a343-c85e69b0cbbd",
+        "StreamId": "wallet:8941bdb0-fa5e-4b2b-9b65-883e577054a5",
+        "StreamVersion": 12,
+        "PayloadHash": "91e0626eaab0660b78e98cb7fa41c8df7759d850f1922f7292977040fe9c12b5",
+        "EventType": "PurchaseReserved"
+      },
+      {
+        "TerminalId": "DMP-FRESH-903d40056cd74f18",
+        "EventId": "88b61369-442e-4373-a266-613287e26551",
+        "TransactionId": "d05c4557-704a-4c69-9b85-99adfb714d0f",
+        "StreamId": "wallet:8941bdb0-fa5e-4b2b-9b65-883e577054a5",
+        "StreamVersion": 11,
+        "PayloadHash": "8f55aa29fce943e8012e6c9034ee905bfc62fdafc49edf02b6b9f50e974f7375",
+        "EventType": "UnitFulfilled"
+      },
+      {
+        "TerminalId": "DMP-FRESH-903d40056cd74f18",
+        "EventId": "88d3f618-dbd8-4327-8e02-9fb1e192e39c",
+        "TransactionId": "5578e5dd-84bd-472b-b249-6dd27f714107",
+        "StreamId": "wallet:8941bdb0-fa5e-4b2b-9b65-883e577054a5",
+        "StreamVersion": 13,
+        "PayloadHash": "8f4cb1b008fecc2d06a06a19f9fed758f68fa0a1dc790f0a387cc74530185046",
+        "EventType": "UnitDispatchStarted"
+      },
+      {
+        "TerminalId": "DMP-FRESH-903d40056cd74f18",
+        "EventId": "8ad933ad-4e70-4234-aa6c-27527d5aba73",
+        "TransactionId": "0277ed3b-2787-4c63-8e77-dd798c074ce7",
+        "StreamId": "slot:e2ca880d-eb14-4273-b479-0bd93c0b60ef",
+        "StreamVersion": 5,
+        "PayloadHash": "af55d3e3cfba6b2738871b50d95d740fa08e39c86eb32cf1c4d9147934ca47d6",
+        "EventType": "UnitFulfilled"
+      },
+      {
+        "TerminalId": "DMP-FRESH-903d40056cd74f18",
+        "EventId": "8be715bf-629d-48dc-b9e6-d8bdd2f3b590",
+        "TransactionId": "509144c1-b825-4db4-b303-1c052eb3ab20",
+        "StreamId": "wallet:8941bdb0-fa5e-4b2b-9b65-883e577054a5",
+        "StreamVersion": 3,
+        "PayloadHash": "cb47ee0f9215e7ab0cce175618da7237b5e5538b022b26db9cbfdae56427a358",
+        "EventType": "UnitDispatchStarted"
+      },
+      {
+        "TerminalId": "DMP-FRESH-903d40056cd74f18",
+        "EventId": "9539c173-8fa8-4373-ba6f-9e591e2e5595",
+        "TransactionId": "cb8ee543-fd00-498e-8a8f-b5c2f50731a3",
+        "StreamId": "wallet:0bb9b32e-0eea-4b0f-9f9f-04a2a4585ac1",
+        "StreamVersion": 2,
+        "PayloadHash": "a2902e009cd57f8a2eee58083fa6bdb337589c7a2acad551d709bbacc6f0f9fa",
+        "EventType": "PurchaseReserved"
+      },
+      {
+        "TerminalId": "DMP-FRESH-903d40056cd74f18",
+        "EventId": "996f14b7-a8bf-4950-b399-13264329a80b",
+        "TransactionId": "5578e5dd-84bd-472b-b249-6dd27f714107",
+        "StreamId": "slot:e2ca880d-eb14-4273-b479-0bd93c0b60ef",
+        "StreamVersion": 12,
+        "PayloadHash": "0c94855359f7bd6c3f5c92ec2a6633b2bea242f4da985bf344f64784d52dfa8b",
+        "EventType": "UnitDispatchStarted"
+      },
+      {
+        "TerminalId": "DMP-FRESH-903d40056cd74f18",
+        "EventId": "9bd9aafe-2fbe-4dac-ba07-c5d5310ba591",
+        "TransactionId": "ddb56ce8-cfa2-4061-a20b-384d70d1dcc9",
+        "StreamId": "product:27809d49-f252-428d-b81a-7dd22f57c70d",
+        "StreamVersion": 3,
+        "PayloadHash": "cbf98dcf8148849564a3ed0c8fffc1db7b7a0534a505ef0107be5784b74de713",
+        "EventType": "ProductApproved"
+      },
+      {
+        "TerminalId": "DMP-FRESH-903d40056cd74f18",
+        "EventId": "9dd63059-d95b-4288-a9ee-cc13958360ee",
+        "TransactionId": "a7299d7b-105e-483f-903f-73f6c864ed00",
+        "StreamId": "product:ed04d803-c495-41eb-bb9e-15e853acdcd5",
+        "StreamVersion": 1,
+        "PayloadHash": "9d41b8fec3278c68956d2ffa18ad134253edafe251f3ac312e3dd4120c970779",
+        "EventType": "CatalogCached"
+      },
+      {
+        "TerminalId": "DMP-FRESH-903d40056cd74f18",
+        "EventId": "a08d1622-40b4-40bf-aa81-5fe58521776e",
+        "TransactionId": "f2a35ea3-ef40-4df0-8a3c-bb5fab39c3a4",
+        "StreamId": "purchase:199dedef-326d-4bd5-a269-2bee1ba097cc",
+        "StreamVersion": 4,
+        "PayloadHash": "8072d1b53a4cee8076422ac7bb46099898a523e44054665d3c42456556f1a867",
+        "EventType": "UnitResolved"
+      },
+      {
+        "TerminalId": "DMP-FRESH-903d40056cd74f18",
+        "EventId": "a30efc2c-f694-4bba-bf10-208759dcb6cf",
+        "TransactionId": "cb8ee543-fd00-498e-8a8f-b5c2f50731a3",
+        "StreamId": "purchase:199dedef-326d-4bd5-a269-2bee1ba097cc",
+        "StreamVersion": 1,
+        "PayloadHash": "09f2a06bccddb0fea58e14e57ed3a935da85fda36e520431c21e82faa45cd383",
+        "EventType": "PurchaseReserved"
+      },
+      {
+        "TerminalId": "DMP-FRESH-903d40056cd74f18",
+        "EventId": "a36a4528-6323-49eb-b7ae-dae3a6203275",
+        "TransactionId": "c341f664-b20a-4f61-9461-f2b4e338b731",
+        "StreamId": "slot:0ac8b09d-cad4-4e09-bcc1-c20951d2dc57",
+        "StreamVersion": 1,
+        "PayloadHash": "8afe2fafa0af851d79c967f01cc575ad059b3a76e439d692064d29b62603770e",
+        "EventType": "AllocationChanged"
+      },
+      {
+        "TerminalId": "DMP-FRESH-903d40056cd74f18",
+        "EventId": "a6ab9428-e2d2-439f-9f44-23b0ed983398",
+        "TransactionId": "509144c1-b825-4db4-b303-1c052eb3ab20",
+        "StreamId": "slot:e2ca880d-eb14-4273-b479-0bd93c0b60ef",
+        "StreamVersion": 4,
+        "PayloadHash": "56da85aea03e0c93427ee1d98b320e21b8bdbf654ae03547dea7744d5e664ff8",
+        "EventType": "UnitDispatchStarted"
+      },
+      {
+        "TerminalId": "DMP-FRESH-903d40056cd74f18",
+        "EventId": "ac4a5d3e-96f4-4950-a60f-b5191f1eea29",
+        "TransactionId": "8f8182f9-317e-4370-869b-04c0272eeb37",
+        "StreamId": "product:27809d49-f252-428d-b81a-7dd22f57c70d",
+        "StreamVersion": 1,
+        "PayloadHash": "8a2dd5e5889fc32251d4b4f47561a63bf258b7ddfd2316d7334fbd1a2e3673ba",
+        "EventType": "CatalogCached"
+      },
+      {
+        "TerminalId": "DMP-FRESH-903d40056cd74f18",
+        "EventId": "ae0b84b2-c74b-4ad5-9068-8820e1b9b052",
+        "TransactionId": "ad3b1ab7-c34d-4c10-b860-061dd353a3a7",
+        "StreamId": "product:ed04d803-c495-41eb-bb9e-15e853acdcd5",
+        "StreamVersion": 2,
+        "PayloadHash": "27da7b26c772073afd6f72235b25b9395cc660eb6687c1c80598cb90e2126c53",
+        "EventType": "CatalogCached"
+      },
+      {
+        "TerminalId": "DMP-FRESH-903d40056cd74f18",
+        "EventId": "b78bf348-7d44-4b1d-8d20-60a5623af295",
+        "TransactionId": "78769d56-2fd2-4ff6-a05d-3ba938e682d8",
+        "StreamId": "slot:0ac8b09d-cad4-4e09-bcc1-c20951d2dc57",
+        "StreamVersion": 3,
+        "PayloadHash": "7a4c64113927f67c691693fb72af751055bfbd754537fef3c532663cfcf2d24e",
+        "EventType": "PurchaseReserved"
+      },
+      {
+        "TerminalId": "DMP-FRESH-903d40056cd74f18",
+        "EventId": "bff8b6db-8034-477a-a9c6-d9161bab1cdb",
+        "TransactionId": "2243b67b-acde-4b3a-b8d5-7a15a4f0248f",
+        "StreamId": "product:27809d49-f252-428d-b81a-7dd22f57c70d",
+        "StreamVersion": 2,
+        "PayloadHash": "ab68b21e570be8b8bfb918f97135442fd3355cfd5e071b97670fa1f08f5b17ba",
+        "EventType": "CatalogCached"
+      },
+      {
+        "TerminalId": "DMP-FRESH-903d40056cd74f18",
+        "EventId": "c4e8b23e-d335-42c1-bfae-58b9184ed50d",
+        "TransactionId": "19294f32-1bbc-445b-91c1-ed2fd328e284",
+        "StreamId": "wallet:8941bdb0-fa5e-4b2b-9b65-883e577054a5",
+        "StreamVersion": 10,
+        "PayloadHash": "ae153cd1694278011f412f80d99ec9fe80afb013ba9a6d30f3a0f4f521d4fe92",
+        "EventType": "UnitDispatchStarted"
+      },
+      {
+        "TerminalId": "DMP-FRESH-903d40056cd74f18",
+        "EventId": "c5525ec2-4bdc-455f-a9a2-4d76f10dbf83",
+        "TransactionId": "280f3dee-669a-4723-a343-c85e69b0cbbd",
+        "StreamId": "slot:e2ca880d-eb14-4273-b479-0bd93c0b60ef",
+        "StreamVersion": 11,
+        "PayloadHash": "da12c69a81bd5db444820349df68cbc3b0197a9667c89edc2bb1939b0d00e74a",
+        "EventType": "PurchaseReserved"
+      },
+      {
+        "TerminalId": "DMP-FRESH-903d40056cd74f18",
+        "EventId": "c6748617-c15c-4d85-a955-87bfdf9c52a4",
+        "TransactionId": "d05c4557-704a-4c69-9b85-99adfb714d0f",
+        "StreamId": "slot:0ac8b09d-cad4-4e09-bcc1-c20951d2dc57",
+        "StreamVersion": 5,
+        "PayloadHash": "35c4b423c065e3f314d66d321099df0aebef24830788f6613198e1644d8751b2",
+        "EventType": "UnitFulfilled"
+      },
+      {
+        "TerminalId": "DMP-FRESH-903d40056cd74f18",
+        "EventId": "c6f3f865-b0c7-42be-9879-e63f92b3396b",
+        "TransactionId": "8787bb9b-682f-4c51-afb6-a84dc9f72daa",
+        "StreamId": "account:0bb9b32e-0eea-4b0f-9f9f-04a2a4585ac1",
+        "StreamVersion": 1,
+        "PayloadHash": "344ddf0b58cc36d0cf6428b1679aff598ca5256418fbbfaeed1ce8c0a72a00fb",
+        "EventType": "AccountRegistered"
+      },
+      {
+        "TerminalId": "DMP-FRESH-903d40056cd74f18",
+        "EventId": "c7b1c13e-9429-47fe-b363-cd24561b9eba",
+        "TransactionId": "e4c5c931-d6b6-40d1-ac42-406489f5cf19",
+        "StreamId": "audit:18f91fc0-60f3-40b5-8f6c-399c9fca6230",
+        "StreamVersion": 1,
+        "PayloadHash": "85dcfae43f973a8973eee46a326e63a50524736809c3d77100826ccd797bb978",
+        "EventType": "DevelopmentFaultConsumed"
+      },
+      {
+        "TerminalId": "DMP-FRESH-903d40056cd74f18",
+        "EventId": "c8470c55-05d1-466b-8b6d-58fb7018655f",
+        "TransactionId": "40336716-2f15-4845-9692-46cb6542626c",
+        "StreamId": "wallet:8941bdb0-fa5e-4b2b-9b65-883e577054a5",
+        "StreamVersion": 7,
+        "PayloadHash": "c8b3994dd23979f5f96417887bbd89db948a66cdf5a03db2e3af0e8c5ef55cff",
+        "EventType": "UnitDispatchStarted"
+      },
+      {
+        "TerminalId": "DMP-FRESH-903d40056cd74f18",
+        "EventId": "c9144509-bdb7-4af8-b36f-2203a0673f9d",
+        "TransactionId": "f2853b31-ad35-43be-ad94-73df4e0d007e",
+        "StreamId": "slot:e2ca880d-eb14-4273-b479-0bd93c0b60ef",
+        "StreamVersion": 22,
+        "PayloadHash": "ca19a6de6a8597760c80735a3f9613bd92a8b5117576413d3151d9108b5873de",
+        "EventType": "ConservativeReuseDeadline"
+      },
+      {
+        "TerminalId": "DMP-FRESH-903d40056cd74f18",
+        "EventId": "cd89086b-9c46-44d5-9a64-c40791c28fd3",
+        "TransactionId": "9a1a7e4d-f8f5-4fe2-9b30-203d1ce7459d",
+        "StreamId": "purchase:199dedef-326d-4bd5-a269-2bee1ba097cc",
+        "StreamVersion": 3,
+        "PayloadHash": "2fc5494a6fcfcb694a16ed73faa147d367a4cf9f87c600ea94a88aa8e0a5b9ba",
+        "EventType": "UnitUnknown"
+      },
+      {
+        "TerminalId": "DMP-FRESH-903d40056cd74f18",
+        "EventId": "cfcc42d9-2db0-491b-8f96-728262cdaab4",
+        "TransactionId": "280f3dee-669a-4723-a343-c85e69b0cbbd",
+        "StreamId": "purchase:a98918b1-77f9-4374-8a46-cae29d396df2",
+        "StreamVersion": 1,
+        "PayloadHash": "2a4b2205eb002287532591cab13cb38a1bcdfa53d317c34434bde1aef08683b8",
+        "EventType": "PurchaseReserved"
+      },
+      {
+        "TerminalId": "DMP-FRESH-903d40056cd74f18",
+        "EventId": "d1befa92-443c-4e56-95bf-791140d75183",
+        "TransactionId": "f2a35ea3-ef40-4df0-8a3c-bb5fab39c3a4",
+        "StreamId": "wallet:0bb9b32e-0eea-4b0f-9f9f-04a2a4585ac1",
+        "StreamVersion": 5,
+        "PayloadHash": "6687341e9d18a3c8b3767612f5bedb3ade11de7050113714ea0e3bc023d99d52",
+        "EventType": "UnitResolved"
+      },
+      {
+        "TerminalId": "DMP-FRESH-903d40056cd74f18",
+        "EventId": "d5db1801-c63a-479f-bcf3-ab5fe1ac10f6",
+        "TransactionId": "9a1a7e4d-f8f5-4fe2-9b30-203d1ce7459d",
+        "StreamId": "wallet:0bb9b32e-0eea-4b0f-9f9f-04a2a4585ac1",
+        "StreamVersion": 4,
+        "PayloadHash": "52d626cce16d59c288ac6025141148dd3f5e0bca41ad8d2faf4e3b2f532994c4",
+        "EventType": "UnitUnknown"
+      },
+      {
+        "TerminalId": "DMP-FRESH-903d40056cd74f18",
+        "EventId": "db0cd953-59a0-411d-acf8-2f22ad9eb10d",
+        "TransactionId": "bc3b6e04-a27c-4ffc-99e5-64702392d42d",
+        "StreamId": "wallet:8941bdb0-fa5e-4b2b-9b65-883e577054a5",
+        "StreamVersion": 2,
+        "PayloadHash": "09fab889b297e9c380b2ed2f3b14a6a01cedb5e026aff0b432ddfa04e0d5cd21",
+        "EventType": "PurchaseReserved"
+      },
+      {
+        "TerminalId": "DMP-FRESH-903d40056cd74f18",
+        "EventId": "dd22bcf8-c454-442f-ae9c-312c48b31990",
+        "TransactionId": "d9723feb-b8f5-4712-a1ee-543c23afaa1b",
+        "StreamId": "slot:e2ca880d-eb14-4273-b479-0bd93c0b60ef",
+        "StreamVersion": 13,
+        "PayloadHash": "fa17a11dfe4c9fa7022894f05d1103caa3ff818dc2eaa882f5ad434ed95b20cf",
+        "EventType": "UnitFulfilled"
+      },
+      {
+        "TerminalId": "DMP-FRESH-903d40056cd74f18",
+        "EventId": "e1f4d364-41dc-4808-9953-01337cf07e52",
+        "TransactionId": "40336716-2f15-4845-9692-46cb6542626c",
+        "StreamId": "purchase:a8950210-a24b-4af3-a886-24235e113f4e",
+        "StreamVersion": 6,
+        "PayloadHash": "0876a72009e5e50e15ff40cc70b4729612f3a97f958448a338323551b278b91b",
+        "EventType": "UnitDispatchStarted"
+      },
+      {
+        "TerminalId": "DMP-FRESH-903d40056cd74f18",
+        "EventId": "e639438c-5089-423c-93ea-b9016eb76f1e",
+        "TransactionId": "19294f32-1bbc-445b-91c1-ed2fd328e284",
+        "StreamId": "purchase:87dd8db2-d185-4816-a676-922c51feb7e0",
+        "StreamVersion": 2,
+        "PayloadHash": "e88475351fb5166bf5b4521f13bd7127aa1600c425864f7adc535c1976fae1f0",
+        "EventType": "UnitDispatchStarted"
+      },
+      {
+        "TerminalId": "DMP-FRESH-903d40056cd74f18",
+        "EventId": "e67ee7d5-a123-4ae7-b6d0-28890acf777b",
+        "TransactionId": "0277ed3b-2787-4c63-8e77-dd798c074ce7",
+        "StreamId": "wallet:8941bdb0-fa5e-4b2b-9b65-883e577054a5",
+        "StreamVersion": 4,
+        "PayloadHash": "b702789dfdef6d809acfc6e21f2b08d18166e1aa5c35203210d479b63faa5e45",
+        "EventType": "UnitFulfilled"
+      },
+      {
+        "TerminalId": "DMP-FRESH-903d40056cd74f18",
+        "EventId": "eb3e4a76-2260-4629-b01e-e64f0f4595ef",
+        "TransactionId": "8c8ac245-d78b-48b2-b68c-4541e556c00e",
+        "StreamId": "wallet:8941bdb0-fa5e-4b2b-9b65-883e577054a5",
+        "StreamVersion": 1,
+        "PayloadHash": "a3f788d2261645255211099caa0dfffdf0f06c6aa4007b357e6e559f6308433f",
+        "EventType": "WelcomeCreditGranted"
+      },
+      {
+        "TerminalId": "DMP-FRESH-903d40056cd74f18",
+        "EventId": "ec401d05-dcd0-4def-bfe4-fdc08d9ab0a9",
+        "TransactionId": "6589ce8b-1c09-48a0-ba92-724fe6fb4004",
+        "StreamId": "wallet:8941bdb0-fa5e-4b2b-9b65-883e577054a5",
+        "StreamVersion": 6,
+        "PayloadHash": "78306fc1489e5da0cb85dec3204af571222fd7e8d6b9cd99a9394ac713abccef",
+        "EventType": "UnitFulfilled"
+      },
+      {
+        "TerminalId": "DMP-FRESH-903d40056cd74f18",
+        "EventId": "f58cfc39-81f0-40f1-b252-d8e2e0bdd043",
+        "TransactionId": "f2a35ea3-ef40-4df0-8a3c-bb5fab39c3a4",
+        "StreamId": "slot:e2ca880d-eb14-4273-b479-0bd93c0b60ef",
+        "StreamVersion": 19,
+        "PayloadHash": "16f2d658f9fbfffb17007990929e9752e8dfb288812c4ee14a3395a34ce35546",
+        "EventType": "UnitResolved"
+      },
+      {
+        "TerminalId": "DMP-FRESH-903d40056cd74f18",
+        "EventId": "f62e1bcd-ad5e-4e6b-ac5c-de08629435c7",
+        "TransactionId": "7924e5b6-384b-4036-822c-5bbf443ba7dc",
+        "StreamId": "product:ed04d803-c495-41eb-bb9e-15e853acdcd5",
+        "StreamVersion": 6,
+        "PayloadHash": "72ec7f271d4103ef444b4bb00980a06c6edfafbc1142e69d4475047146f4a874",
+        "EventType": "PriceChanged"
+      }
+    ],
+    "DmpLedgerRow": [
+      {
+        "TerminalId": "DMP-FRESH-903d40056cd74f18",
+        "EntryId": "0af91520-5e85-47ad-bbe0-714d75733643",
+        "UserId": "8941bdb0-fa5e-4b2b-9b65-883e577054a5",
+        "Amount": -10,
+        "Kind": "Charge",
+        "EffectKey": "charge:a8950210-a24b-4af3-a886-24235e113f4e:1",
+        "OriginalChargeId": "",
+        "ActorId": "8941bdb0-fa5e-4b2b-9b65-883e577054a5",
+        "Reason": "Established simulated fulfillment",
+        "OperationId": "41777f68-917e-4365-9512-d29803b55bcb",
+        "UnitId": "3781ad28-c0ff-4c87-b506-b2c284f406eb",
+        "PostedUtc": "2026-11-25T16:39:43.5600409\u002B00:00"
+      },
+      {
+        "TerminalId": "DMP-FRESH-903d40056cd74f18",
+        "EntryId": "23d21247-756a-48db-99cd-87fbf935c4ed",
+        "UserId": "8941bdb0-fa5e-4b2b-9b65-883e577054a5",
+        "Amount": -10,
+        "Kind": "Charge",
+        "EffectKey": "charge:a8950210-a24b-4af3-a886-24235e113f4e:2",
+        "OriginalChargeId": "",
+        "ActorId": "8941bdb0-fa5e-4b2b-9b65-883e577054a5",
+        "Reason": "Established simulated fulfillment",
+        "OperationId": "41777f68-917e-4365-9512-d29803b55bcb",
+        "UnitId": "bed971a2-a439-40d0-984c-3e52e6729fb6",
+        "PostedUtc": "2026-11-25T16:39:48.6322736\u002B00:00"
+      },
+      {
+        "TerminalId": "DMP-FRESH-903d40056cd74f18",
+        "EntryId": "286901a1-b544-4d03-9152-479324281b91",
+        "UserId": "8941bdb0-fa5e-4b2b-9b65-883e577054a5",
+        "Amount": 1000,
+        "Kind": "Welcome",
+        "EffectKey": "welcome:8941bdb0-fa5e-4b2b-9b65-883e577054a5",
+        "OriginalChargeId": "",
+        "ActorId": "8941bdb0-fa5e-4b2b-9b65-883e577054a5",
+        "Reason": "Public registration welcome grant",
+        "OperationId": "39aeb3da-5755-427a-aa45-de0f16e7d151",
+        "UnitId": "",
+        "PostedUtc": "2026-11-25T16:39:42.4659489\u002B00:00"
+      },
+      {
+        "TerminalId": "DMP-FRESH-903d40056cd74f18",
+        "EntryId": "5f638d82-19da-44fd-b064-e2f4b44efd13",
+        "UserId": "0bb9b32e-0eea-4b0f-9f9f-04a2a4585ac1",
+        "Amount": 1000,
+        "Kind": "Welcome",
+        "EffectKey": "welcome:0bb9b32e-0eea-4b0f-9f9f-04a2a4585ac1",
+        "OriginalChargeId": "",
+        "ActorId": "0bb9b32e-0eea-4b0f-9f9f-04a2a4585ac1",
+        "Reason": "Public registration welcome grant",
+        "OperationId": "641c45b5-6f64-49cd-a97c-44743fa701d6",
+        "UnitId": "",
+        "PostedUtc": "2026-11-25T16:49:17.9460360\u002B00:00"
+      },
+      {
+        "TerminalId": "DMP-FRESH-903d40056cd74f18",
+        "EntryId": "66159183-4493-4b12-b228-64b3edfaa44e",
+        "UserId": "8941bdb0-fa5e-4b2b-9b65-883e577054a5",
+        "Amount": -25,
+        "Kind": "Charge",
+        "EffectKey": "charge:87dd8db2-d185-4816-a676-922c51feb7e0:1",
+        "OriginalChargeId": "",
+        "ActorId": "8941bdb0-fa5e-4b2b-9b65-883e577054a5",
+        "Reason": "Established simulated fulfillment",
+        "OperationId": "20920095-2552-4b78-a598-f8c188911f5a",
+        "UnitId": "fb1343fa-7002-4792-b611-5c6ab7a4b075",
+        "PostedUtc": "2026-11-25T16:39:59.9218932\u002B00:00"
+      },
+      {
+        "TerminalId": "DMP-FRESH-903d40056cd74f18",
+        "EntryId": "90f2c69b-b356-44f6-86ce-7e1f27ae747f",
+        "UserId": "8941bdb0-fa5e-4b2b-9b65-883e577054a5",
+        "Amount": -10,
+        "Kind": "Charge",
+        "EffectKey": "charge:a98918b1-77f9-4374-8a46-cae29d396df2:1",
+        "OriginalChargeId": "",
+        "ActorId": "8941bdb0-fa5e-4b2b-9b65-883e577054a5",
+        "Reason": "Established simulated fulfillment",
+        "OperationId": "17da5690-fb4a-455c-ae8c-338a6676259b",
+        "UnitId": "248598dc-d50f-4eda-920c-fa9fcfb99753",
+        "PostedUtc": "2026-11-25T16:41:05.6688306\u002B00:00"
+      },
+      {
+        "TerminalId": "DMP-FRESH-903d40056cd74f18",
+        "EntryId": "929effc1-a407-409c-b4b5-b2b75bcab0e4",
+        "UserId": "85b8d55a-d81a-4600-add5-1ea6fd766851",
+        "Amount": 1000,
+        "Kind": "Welcome",
+        "EffectKey": "welcome:85b8d55a-d81a-4600-add5-1ea6fd766851",
+        "OriginalChargeId": "",
+        "ActorId": "85b8d55a-d81a-4600-add5-1ea6fd766851",
+        "Reason": "Public registration welcome grant",
+        "OperationId": "51ce186e-6358-4de1-98f9-6bc246629cf3",
+        "UnitId": "",
+        "PostedUtc": "2026-11-25T16:39:42.6584434\u002B00:00"
+      },
+      {
+        "TerminalId": "DMP-FRESH-903d40056cd74f18",
+        "EntryId": "9bfd06d5-4cad-4e05-966a-6dc92df8b039",
+        "UserId": "0bb9b32e-0eea-4b0f-9f9f-04a2a4585ac1",
+        "Amount": -10,
+        "Kind": "Charge",
+        "EffectKey": "charge:199dedef-326d-4bd5-a269-2bee1ba097cc:1",
+        "OriginalChargeId": "",
+        "ActorId": "2bba5d85-80bb-44a2-9561-76980a362d4d",
+        "Reason": "Independent judge resolve original10 hold from retained ACK, never colour or resend",
+        "OperationId": "3fef20c3-9346-42eb-bb0e-4d1dfc722726",
+        "UnitId": "d396c683-b11e-4363-b9df-d655479dd36a",
+        "PostedUtc": "2026-11-25T16:52:48.7734147\u002B00:00"
+      },
+      {
+        "TerminalId": "DMP-FRESH-903d40056cd74f18",
+        "EntryId": "b9b02f20-7afe-4b0d-b220-1431761f362b",
+        "UserId": "8941bdb0-fa5e-4b2b-9b65-883e577054a5",
+        "Amount": -10,
+        "Kind": "Charge",
+        "EffectKey": "charge:a8950210-a24b-4af3-a886-24235e113f4e:3",
+        "OriginalChargeId": "",
+        "ActorId": "8941bdb0-fa5e-4b2b-9b65-883e577054a5",
+        "Reason": "Established simulated fulfillment",
+        "OperationId": "41777f68-917e-4365-9512-d29803b55bcb",
+        "UnitId": "343410e5-2465-4b3e-b2ea-937bf1b2e449",
+        "PostedUtc": "2026-11-25T16:39:53.7008843\u002B00:00"
+      }
+    ],
+    "DmpMovementRow": [
+      {
+        "TerminalId": "DMP-FRESH-903d40056cd74f18",
+        "MovementId": "3912fa94-2495-4b47-bbf2-d81b3cf7b581",
+        "SlotId": "0ac8b09d-cad4-4e09-bcc1-c20951d2dc57",
+        "ProductId": "27809d49-f252-428d-b81a-7dd22f57c70d",
+        "ExemplarId": "3da4dedb-dd06-46f0-b67d-3c4885801892",
+        "Delta": 1,
+        "EffectKey": "replenish:79610f8e-a465-482f-85f9-a1ee8a60f11c",
+        "ActorId": "bec987d5-639c-43b5-a525-caa8c8e0fb49",
+        "Reason": "Synthetic demo exemplar",
+        "OperationId": "79610f8e-a465-482f-85f9-a1ee8a60f11c",
+        "UnitId": "",
+        "OccurredUtc": "2026-11-25T16:38:47.3704043\u002B00:00"
+      },
+      {
+        "TerminalId": "DMP-FRESH-903d40056cd74f18",
+        "MovementId": "41331b16-7d6e-42af-98c8-1b950bb72cbf",
+        "SlotId": "0ac8b09d-cad4-4e09-bcc1-c20951d2dc57",
+        "ProductId": "27809d49-f252-428d-b81a-7dd22f57c70d",
+        "ExemplarId": "3da4dedb-dd06-46f0-b67d-3c4885801892",
+        "Delta": -1,
+        "EffectKey": "dispense:87dd8db2-d185-4816-a676-922c51feb7e0:1",
+        "ActorId": "8941bdb0-fa5e-4b2b-9b65-883e577054a5",
+        "Reason": "Established simulated fulfillment",
+        "OperationId": "20920095-2552-4b78-a598-f8c188911f5a",
+        "UnitId": "fb1343fa-7002-4792-b611-5c6ab7a4b075",
+        "OccurredUtc": "2026-11-25T16:39:59.9229343\u002B00:00"
+      },
+      {
+        "TerminalId": "DMP-FRESH-903d40056cd74f18",
+        "MovementId": "44738190-2471-4b0b-af3e-4f9e4baf9f4f",
+        "SlotId": "e2ca880d-eb14-4273-b479-0bd93c0b60ef",
+        "ProductId": "ed04d803-c495-41eb-bb9e-15e853acdcd5",
+        "ExemplarId": "",
+        "Delta": -1,
+        "EffectKey": "dispense:a98918b1-77f9-4374-8a46-cae29d396df2:1",
+        "ActorId": "8941bdb0-fa5e-4b2b-9b65-883e577054a5",
+        "Reason": "Established simulated fulfillment",
+        "OperationId": "17da5690-fb4a-455c-ae8c-338a6676259b",
+        "UnitId": "248598dc-d50f-4eda-920c-fa9fcfb99753",
+        "OccurredUtc": "2026-11-25T16:41:05.6700655\u002B00:00"
+      },
+      {
+        "TerminalId": "DMP-FRESH-903d40056cd74f18",
+        "MovementId": "7a743a52-c153-472b-bc03-bc71433d700e",
+        "SlotId": "e2ca880d-eb14-4273-b479-0bd93c0b60ef",
+        "ProductId": "ed04d803-c495-41eb-bb9e-15e853acdcd5",
+        "ExemplarId": "",
+        "Delta": 6,
+        "EffectKey": "replenish:b7c87c1e-f313-429d-8120-324065f29429",
+        "ActorId": "bec987d5-639c-43b5-a525-caa8c8e0fb49",
+        "Reason": "Synthetic demo stock6",
+        "OperationId": "b7c87c1e-f313-429d-8120-324065f29429",
+        "UnitId": "",
+        "OccurredUtc": "2026-11-25T16:38:47.3019550\u002B00:00"
+      },
+      {
+        "TerminalId": "DMP-FRESH-903d40056cd74f18",
+        "MovementId": "a15a4594-eee2-41ea-85c7-8e71adf0d24d",
+        "SlotId": "e2ca880d-eb14-4273-b479-0bd93c0b60ef",
+        "ProductId": "ed04d803-c495-41eb-bb9e-15e853acdcd5",
+        "ExemplarId": "",
+        "Delta": -1,
+        "EffectKey": "dispense:a8950210-a24b-4af3-a886-24235e113f4e:1",
+        "ActorId": "8941bdb0-fa5e-4b2b-9b65-883e577054a5",
+        "Reason": "Established simulated fulfillment",
+        "OperationId": "41777f68-917e-4365-9512-d29803b55bcb",
+        "UnitId": "3781ad28-c0ff-4c87-b506-b2c284f406eb",
+        "OccurredUtc": "2026-11-25T16:39:43.5610173\u002B00:00"
+      },
+      {
+        "TerminalId": "DMP-FRESH-903d40056cd74f18",
+        "MovementId": "a71fa08c-86ea-4f78-8b43-8e92fc70f16d",
+        "SlotId": "e2ca880d-eb14-4273-b479-0bd93c0b60ef",
+        "ProductId": "ed04d803-c495-41eb-bb9e-15e853acdcd5",
+        "ExemplarId": "",
+        "Delta": -1,
+        "EffectKey": "dispense:a8950210-a24b-4af3-a886-24235e113f4e:2",
+        "ActorId": "8941bdb0-fa5e-4b2b-9b65-883e577054a5",
+        "Reason": "Established simulated fulfillment",
+        "OperationId": "41777f68-917e-4365-9512-d29803b55bcb",
+        "UnitId": "bed971a2-a439-40d0-984c-3e52e6729fb6",
+        "OccurredUtc": "2026-11-25T16:39:48.6333303\u002B00:00"
+      },
+      {
+        "TerminalId": "DMP-FRESH-903d40056cd74f18",
+        "MovementId": "ab0fc853-2882-4c64-a9b0-b73bb99445a7",
+        "SlotId": "e2ca880d-eb14-4273-b479-0bd93c0b60ef",
+        "ProductId": "ed04d803-c495-41eb-bb9e-15e853acdcd5",
+        "ExemplarId": "",
+        "Delta": -1,
+        "EffectKey": "dispense:199dedef-326d-4bd5-a269-2bee1ba097cc:1",
+        "ActorId": "2bba5d85-80bb-44a2-9561-76980a362d4d",
+        "Reason": "Independent judge resolve original10 hold from retained ACK, never colour or resend",
+        "OperationId": "3fef20c3-9346-42eb-bb0e-4d1dfc722726",
+        "UnitId": "d396c683-b11e-4363-b9df-d655479dd36a",
+        "OccurredUtc": "2026-11-25T16:52:48.7747289\u002B00:00"
+      },
+      {
+        "TerminalId": "DMP-FRESH-903d40056cd74f18",
+        "MovementId": "bf30a791-b2bb-4696-8ea0-e1ef492687ad",
+        "SlotId": "e2ca880d-eb14-4273-b479-0bd93c0b60ef",
+        "ProductId": "ed04d803-c495-41eb-bb9e-15e853acdcd5",
+        "ExemplarId": "",
+        "Delta": -1,
+        "EffectKey": "dispense:a8950210-a24b-4af3-a886-24235e113f4e:3",
+        "ActorId": "8941bdb0-fa5e-4b2b-9b65-883e577054a5",
+        "Reason": "Established simulated fulfillment",
+        "OperationId": "41777f68-917e-4365-9512-d29803b55bcb",
+        "UnitId": "343410e5-2465-4b3e-b2ea-937bf1b2e449",
+        "OccurredUtc": "2026-11-25T16:39:53.7019258\u002B00:00"
+      }
+    ],
+    "DmpPurchaseRow": [
+      {
+        "TerminalId": "DMP-FRESH-903d40056cd74f18",
+        "PurchaseId": "199dedef-326d-4bd5-a269-2bee1ba097cc",
+        "UserId": "0bb9b32e-0eea-4b0f-9f9f-04a2a4585ac1",
+        "SlotId": "e2ca880d-eb14-4273-b479-0bd93c0b60ef",
+        "OperationId": "3fef20c3-9346-42eb-bb0e-4d1dfc722726",
+        "RequestHash": "ad64d78e5e4279ba641deaac48f4ba314b597b4a1ddafffdaad64d84da0e5730",
+        "RequestedQuantity": 1,
+        "UnitPrice": 10,
+        "ProductId": "ed04d803-c495-41eb-bb9e-15e853acdcd5",
+        "ExemplarId": "",
+        "QuoteId": "419019c8-d02f-48b7-aa66-3a4002089735",
+        "SlotRevision": 15,
+        "ProductRevision": 6,
+        "CreatedUtc": "2026-11-25T16:49:37.1165888\u002B00:00",
+        "UpdatedUtc": "2026-11-25T16:52:48.7822777\u002B00:00",
+        "State": 2
+      },
+      {
+        "TerminalId": "DMP-FRESH-903d40056cd74f18",
+        "PurchaseId": "87dd8db2-d185-4816-a676-922c51feb7e0",
+        "UserId": "8941bdb0-fa5e-4b2b-9b65-883e577054a5",
+        "SlotId": "0ac8b09d-cad4-4e09-bcc1-c20951d2dc57",
+        "OperationId": "20920095-2552-4b78-a598-f8c188911f5a",
+        "RequestHash": "aec38d044522be9128c6764e20ca1e3609ef67acce238afec973508dc88941ec",
+        "RequestedQuantity": 1,
+        "UnitPrice": 25,
+        "ProductId": "27809d49-f252-428d-b81a-7dd22f57c70d",
+        "ExemplarId": "3da4dedb-dd06-46f0-b67d-3c4885801892",
+        "QuoteId": "7ef8b7b0-b863-4c94-b0a3-88de30de496f",
+        "SlotRevision": 3,
+        "ProductRevision": 4,
+        "CreatedUtc": "2026-11-25T16:39:59.7171067\u002B00:00",
+        "UpdatedUtc": "2026-11-25T16:39:59.9295890\u002B00:00",
+        "State": 2
+      },
+      {
+        "TerminalId": "DMP-FRESH-903d40056cd74f18",
+        "PurchaseId": "a8950210-a24b-4af3-a886-24235e113f4e",
+        "UserId": "8941bdb0-fa5e-4b2b-9b65-883e577054a5",
+        "SlotId": "e2ca880d-eb14-4273-b479-0bd93c0b60ef",
+        "OperationId": "41777f68-917e-4365-9512-d29803b55bcb",
+        "RequestHash": "38503546e644d028aa32f7bda3513623554070f96c16e8817a7e76709ec44186",
+        "RequestedQuantity": 3,
+        "UnitPrice": 10,
+        "ProductId": "ed04d803-c495-41eb-bb9e-15e853acdcd5",
+        "ExemplarId": "",
+        "QuoteId": "250a069b-3533-4d18-bcc0-dc7a8087b89a",
+        "SlotRevision": 3,
+        "ProductRevision": 4,
+        "CreatedUtc": "2026-11-25T16:39:43.4089601\u002B00:00",
+        "UpdatedUtc": "2026-11-25T16:39:53.7086010\u002B00:00",
+        "State": 2
+      },
+      {
+        "TerminalId": "DMP-FRESH-903d40056cd74f18",
+        "PurchaseId": "a98918b1-77f9-4374-8a46-cae29d396df2",
+        "UserId": "8941bdb0-fa5e-4b2b-9b65-883e577054a5",
+        "SlotId": "e2ca880d-eb14-4273-b479-0bd93c0b60ef",
+        "OperationId": "17da5690-fb4a-455c-ae8c-338a6676259b",
+        "RequestHash": "b11fbdf09ee6e128e3d7b196cd74ef1d41a5c6048300d07d70df9fa9145973fc",
+        "RequestedQuantity": 1,
+        "UnitPrice": 10,
+        "ProductId": "ed04d803-c495-41eb-bb9e-15e853acdcd5",
+        "ExemplarId": "",
+        "QuoteId": "19b73042-ac34-4dd0-a904-657c05e658c2",
+        "SlotRevision": 11,
+        "ProductRevision": 6,
+        "CreatedUtc": "2026-11-25T16:41:01.9822320\u002B00:00",
+        "UpdatedUtc": "2026-11-25T16:41:05.6763361\u002B00:00",
+        "State": 2
+      }
+    ],
+    "DmpUnitRow": [
+      {
+        "TerminalId": "DMP-FRESH-903d40056cd74f18",
+        "UnitId": "248598dc-d50f-4eda-920c-fa9fcfb99753",
+        "PurchaseId": "a98918b1-77f9-4374-8a46-cae29d396df2",
+        "UnitIndex": 1,
+        "AttemptId": "78c1dc24-c382-4973-8d30-308f12a65a24",
+        "State": 2,
+        "UnitPrice": 10
+      },
+      {
+        "TerminalId": "DMP-FRESH-903d40056cd74f18",
+        "UnitId": "343410e5-2465-4b3e-b2ea-937bf1b2e449",
+        "PurchaseId": "a8950210-a24b-4af3-a886-24235e113f4e",
+        "UnitIndex": 3,
+        "AttemptId": "ba24eccb-59cd-487d-a872-934dcfcb322a",
+        "State": 2,
+        "UnitPrice": 10
+      },
+      {
+        "TerminalId": "DMP-FRESH-903d40056cd74f18",
+        "UnitId": "3781ad28-c0ff-4c87-b506-b2c284f406eb",
+        "PurchaseId": "a8950210-a24b-4af3-a886-24235e113f4e",
+        "UnitIndex": 1,
+        "AttemptId": "c2c95945-2338-45c0-86d2-5c92dc134b8b",
+        "State": 2,
+        "UnitPrice": 10
+      },
+      {
+        "TerminalId": "DMP-FRESH-903d40056cd74f18",
+        "UnitId": "bed971a2-a439-40d0-984c-3e52e6729fb6",
+        "PurchaseId": "a8950210-a24b-4af3-a886-24235e113f4e",
+        "UnitIndex": 2,
+        "AttemptId": "95cff5d1-ba91-472c-9f3b-1534acf30fd2",
+        "State": 2,
+        "UnitPrice": 10
+      },
+      {
+        "TerminalId": "DMP-FRESH-903d40056cd74f18",
+        "UnitId": "d396c683-b11e-4363-b9df-d655479dd36a",
+        "PurchaseId": "199dedef-326d-4bd5-a269-2bee1ba097cc",
+        "UnitIndex": 1,
+        "AttemptId": "87381062-a82b-4fc0-b19b-391aa7f11f2e",
+        "State": 2,
+        "UnitPrice": 10
+      },
+      {
+        "TerminalId": "DMP-FRESH-903d40056cd74f18",
+        "UnitId": "fb1343fa-7002-4792-b611-5c6ab7a4b075",
+        "PurchaseId": "87dd8db2-d185-4816-a676-922c51feb7e0",
+        "UnitIndex": 1,
+        "AttemptId": "31e521bb-dce7-46dd-94ab-93ff59134c71",
+        "State": 2,
+        "UnitPrice": 25
+      }
+    ],
+    "DmpHoldRow": [
+      {
+        "TerminalId": "DMP-FRESH-903d40056cd74f18",
+        "UnitId": "248598dc-d50f-4eda-920c-fa9fcfb99753",
+        "UserId": "8941bdb0-fa5e-4b2b-9b65-883e577054a5",
+        "SlotId": "e2ca880d-eb14-4273-b479-0bd93c0b60ef",
+        "Credits": 10,
+        "Quantity": 1,
+        "Status": 1
+      },
+      {
+        "TerminalId": "DMP-FRESH-903d40056cd74f18",
+        "UnitId": "343410e5-2465-4b3e-b2ea-937bf1b2e449",
+        "UserId": "8941bdb0-fa5e-4b2b-9b65-883e577054a5",
+        "SlotId": "e2ca880d-eb14-4273-b479-0bd93c0b60ef",
+        "Credits": 10,
+        "Quantity": 1,
+        "Status": 1
+      },
+      {
+        "TerminalId": "DMP-FRESH-903d40056cd74f18",
+        "UnitId": "3781ad28-c0ff-4c87-b506-b2c284f406eb",
+        "UserId": "8941bdb0-fa5e-4b2b-9b65-883e577054a5",
+        "SlotId": "e2ca880d-eb14-4273-b479-0bd93c0b60ef",
+        "Credits": 10,
+        "Quantity": 1,
+        "Status": 1
+      },
+      {
+        "TerminalId": "DMP-FRESH-903d40056cd74f18",
+        "UnitId": "bed971a2-a439-40d0-984c-3e52e6729fb6",
+        "UserId": "8941bdb0-fa5e-4b2b-9b65-883e577054a5",
+        "SlotId": "e2ca880d-eb14-4273-b479-0bd93c0b60ef",
+        "Credits": 10,
+        "Quantity": 1,
+        "Status": 1
+      },
+      {
+        "TerminalId": "DMP-FRESH-903d40056cd74f18",
+        "UnitId": "d396c683-b11e-4363-b9df-d655479dd36a",
+        "UserId": "0bb9b32e-0eea-4b0f-9f9f-04a2a4585ac1",
+        "SlotId": "e2ca880d-eb14-4273-b479-0bd93c0b60ef",
+        "Credits": 10,
+        "Quantity": 1,
+        "Status": 1
+      },
+      {
+        "TerminalId": "DMP-FRESH-903d40056cd74f18",
+        "UnitId": "fb1343fa-7002-4792-b611-5c6ab7a4b075",
+        "UserId": "8941bdb0-fa5e-4b2b-9b65-883e577054a5",
+        "SlotId": "0ac8b09d-cad4-4e09-bcc1-c20951d2dc57",
+        "Credits": 25,
+        "Quantity": 1,
+        "Status": 1
+      }
+    ],
+    "DmpSlotRow": [
+      {
+        "TerminalId": "DMP-FRESH-903d40056cd74f18",
+        "SlotId": "0ac8b09d-cad4-4e09-bcc1-c20951d2dc57",
+        "Kind": 1,
+        "BoardId": "PCB-B",
+        "Address": 0,
+        "Label": "A1",
+        "ProductId": "27809d49-f252-428d-b81a-7dd22f57c70d",
+        "ExemplarId": "",
+        "Capacity": 1,
+        "OnHand": 0,
+        "Enabled": 1,
+        "PendingDisable": 0,
+        "Revision": 7,
+        "BusyUntilUtc": "",
+        "LastDurationMs": 7500
+      },
+      {
+        "TerminalId": "DMP-FRESH-903d40056cd74f18",
+        "SlotId": "e2ca880d-eb14-4273-b479-0bd93c0b60ef",
+        "Kind": 0,
+        "BoardId": "PCB-A",
+        "Address": 0,
+        "Label": "S1",
+        "ProductId": "ed04d803-c495-41eb-bb9e-15e853acdcd5",
+        "ExemplarId": "",
+        "Capacity": 10,
+        "OnHand": 1,
+        "Enabled": 1,
+        "PendingDisable": 0,
+        "Revision": 24,
+        "BusyUntilUtc": "2026-11-25T17:05:28.1828171\u002B00:00",
+        "LastDurationMs": 5000
+      }
+    ]
+  },
+  "Scope": "External SELECT-only actual ACE/SQL snapshot; no AccessStore open, recovery, commands or credentials/email/verifiers selected"
+}

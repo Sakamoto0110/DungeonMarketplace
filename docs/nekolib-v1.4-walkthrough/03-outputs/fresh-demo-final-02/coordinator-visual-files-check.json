@@ -1,0 +1,49 @@
+{
+  "utc": "2026-11-25T16:43:05.457030+00:00",
+  "pages": [
+    {
+      "page": "C:\\Users\\Nekovih\\Documents\\Codex\\2026-11-25\\dungeonmarketplace-demo-coordination\\outputs\\fresh-demo-final-02\\comparison.html",
+      "references": 27,
+      "missing": []
+    },
+    {
+      "page": "C:\\Users\\Nekovih\\Documents\\Codex\\2026-11-25\\dungeonmarketplace-demo-coordination\\outputs\\pcb-light-review-02\\gallery.html",
+      "references": 23,
+      "missing": []
+    }
+  ],
+  "nativeImages": [
+    {
+      "file": "home-native.jpg",
+      "width": 1080,
+      "height": 1872
+    },
+    {
+      "file": "idle-native.jpg",
+      "width": 1080,
+      "height": 1872
+    },
+    {
+      "file": "locker-native.jpg",
+      "width": 1080,
+      "height": 1872
+    },
+    {
+      "file": "login-native.jpg",
+      "width": 1080,
+      "height": 1872
+    },
+    {
+      "file": "signup-native.jpg",
+      "width": 1080,
+      "height": 1872
+    },
+    {
+      "file": "spring-native.jpg",
+      "width": 1080,
+      "height": 1872
+    }
+  ],
+  "copyMismatches": [],
+  "passed": true
+}

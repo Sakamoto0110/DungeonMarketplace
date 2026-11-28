@@ -1,0 +1,594 @@
+{
+  "Utc": "2026-11-28T07:04:50.0085654Z",
+  "Passed": true,
+  "Checks": [
+    {
+      "Name": "History retained local AccountRow",
+      "Passed": true,
+      "Detail": 6
+    },
+    {
+      "Name": "History retained local LedgerRow",
+      "Passed": true,
+      "Detail": 7
+    },
+    {
+      "Name": "History retained local HoldRow",
+      "Passed": true,
+      "Detail": 6
+    },
+    {
+      "Name": "History retained local PurchaseRow",
+      "Passed": true,
+      "Detail": 4
+    },
+    {
+      "Name": "History retained local UnitRow",
+      "Passed": true,
+      "Detail": 6
+    },
+    {
+      "Name": "History retained local AttemptRow",
+      "Passed": true,
+      "Detail": 5
+    },
+    {
+      "Name": "History retained local MovementRow",
+      "Passed": true,
+      "Detail": 7
+    },
+    {
+      "Name": "History retained local ResolutionRow",
+      "Passed": true,
+      "Detail": 0
+    },
+    {
+      "Name": "History retained local ProductRow",
+      "Passed": true,
+      "Detail": 2
+    },
+    {
+      "Name": "History retained local ExemplarRow",
+      "Passed": true,
+      "Detail": 1
+    },
+    {
+      "Name": "History retained local OperationRow",
+      "Passed": true,
+      "Detail": 33
+    },
+    {
+      "Name": "History retained remote DmpLedgerRow",
+      "Passed": true,
+      "Detail": 7
+    },
+    {
+      "Name": "History retained remote DmpMovementRow",
+      "Passed": true,
+      "Detail": 7
+    },
+    {
+      "Name": "History retained remote DmpPurchaseRow",
+      "Passed": true,
+      "Detail": 4
+    },
+    {
+      "Name": "History retained remote DmpUnitRow",
+      "Passed": true,
+      "Detail": 6
+    },
+    {
+      "Name": "History retained remote DmpHoldRow",
+      "Passed": true,
+      "Detail": 6
+    },
+    {
+      "Name": "History retained remote DmpAccountProjectionRow",
+      "Passed": true,
+      "Detail": 6
+    },
+    {
+      "Name": "History retained remote DmpProductRow",
+      "Passed": true,
+      "Detail": 2
+    },
+    {
+      "Name": "History retained remote DmpCatalogMaster",
+      "Passed": true,
+      "Detail": 2
+    },
+    {
+      "Name": "History retained remote DmpExemplarRow",
+      "Passed": true,
+      "Detail": 1
+    },
+    {
+      "Name": "Physical business columns S1",
+      "Passed": true,
+      "Detail": null
+    },
+    {
+      "Name": "Physical business columns S2",
+      "Passed": true,
+      "Detail": null
+    },
+    {
+      "Name": "Normal lease revision S2",
+      "Passed": true,
+      "Detail": {
+        "SlotId": "0aa4dcd4-21bc-4338-a349-4a7ba4ed78cd",
+        "Label": "S2",
+        "OnHand": 1,
+        "Enabled": 1,
+        "Revision": 14,
+        "BusyUntilUtc": "2026-11-28T06:59:30.9941804+00:00"
+      }
+    },
+    {
+      "Name": "Physical business columns S3",
+      "Passed": true,
+      "Detail": null
+    },
+    {
+      "Name": "Normal lease revision S3",
+      "Passed": true,
+      "Detail": {
+        "SlotId": "a0712b0c-ab3f-4e55-bea8-310c4085aaea",
+        "Label": "S3",
+        "OnHand": 2,
+        "Enabled": 1,
+        "Revision": 14,
+        "BusyUntilUtc": "2026-11-28T06:59:31.0013426+00:00"
+      }
+    },
+    {
+      "Name": "Physical business columns S4",
+      "Passed": true,
+      "Detail": null
+    },
+    {
+      "Name": "Physical business columns S5",
+      "Passed": true,
+      "Detail": null
+    },
+    {
+      "Name": "Physical business columns S6",
+      "Passed": true,
+      "Detail": null
+    },
+    {
+      "Name": "Physical business columns S7",
+      "Passed": true,
+      "Detail": null
+    },
+    {
+      "Name": "Physical business columns S8",
+      "Passed": true,
+      "Detail": null
+    },
+    {
+      "Name": "Physical business columns S9",
+      "Passed": true,
+      "Detail": null
+    },
+    {
+      "Name": "Physical business columns S10",
+      "Passed": true,
+      "Detail": null
+    },
+    {
+      "Name": "Physical business columns S11",
+      "Passed": true,
+      "Detail": null
+    },
+    {
+      "Name": "Physical business columns S12",
+      "Passed": true,
+      "Detail": null
+    },
+    {
+      "Name": "Physical business columns S13",
+      "Passed": true,
+      "Detail": null
+    },
+    {
+      "Name": "Physical business columns S14",
+      "Passed": true,
+      "Detail": null
+    },
+    {
+      "Name": "Physical business columns S15",
+      "Passed": true,
+      "Detail": null
+    },
+    {
+      "Name": "Physical business columns S16",
+      "Passed": true,
+      "Detail": null
+    },
+    {
+      "Name": "Physical business columns A1",
+      "Passed": true,
+      "Detail": null
+    },
+    {
+      "Name": "Physical business columns A2",
+      "Passed": true,
+      "Detail": null
+    },
+    {
+      "Name": "Physical business columns A3",
+      "Passed": true,
+      "Detail": null
+    },
+    {
+      "Name": "Physical business columns A4",
+      "Passed": true,
+      "Detail": null
+    },
+    {
+      "Name": "Physical business columns A5",
+      "Passed": true,
+      "Detail": null
+    },
+    {
+      "Name": "Physical business columns B1",
+      "Passed": true,
+      "Detail": null
+    },
+    {
+      "Name": "Physical business columns B2",
+      "Passed": true,
+      "Detail": null
+    },
+    {
+      "Name": "Physical business columns B3",
+      "Passed": true,
+      "Detail": null
+    },
+    {
+      "Name": "Physical business columns B4",
+      "Passed": true,
+      "Detail": null
+    },
+    {
+      "Name": "Physical business columns B5",
+      "Passed": true,
+      "Detail": null
+    },
+    {
+      "Name": "Physical business columns C1",
+      "Passed": true,
+      "Detail": null
+    },
+    {
+      "Name": "Physical business columns C2",
+      "Passed": true,
+      "Detail": null
+    },
+    {
+      "Name": "Physical business columns C3",
+      "Passed": true,
+      "Detail": null
+    },
+    {
+      "Name": "Physical business columns C4",
+      "Passed": true,
+      "Detail": null
+    },
+    {
+      "Name": "Physical business columns C5",
+      "Passed": true,
+      "Detail": null
+    },
+    {
+      "Name": "Physical business columns D1",
+      "Passed": true,
+      "Detail": null
+    },
+    {
+      "Name": "Physical business columns D2",
+      "Passed": true,
+      "Detail": null
+    },
+    {
+      "Name": "Physical business columns D3",
+      "Passed": true,
+      "Detail": null
+    },
+    {
+      "Name": "Physical business columns D4",
+      "Passed": true,
+      "Detail": null
+    },
+    {
+      "Name": "Physical business columns D5",
+      "Passed": true,
+      "Detail": null
+    },
+    {
+      "Name": "Physical business columns E1",
+      "Passed": true,
+      "Detail": null
+    },
+    {
+      "Name": "Physical business columns E2",
+      "Passed": true,
+      "Detail": null
+    },
+    {
+      "Name": "Physical business columns E3",
+      "Passed": true,
+      "Detail": null
+    },
+    {
+      "Name": "Physical business columns E4",
+      "Passed": true,
+      "Detail": null
+    },
+    {
+      "Name": "Physical business columns E5",
+      "Passed": true,
+      "Detail": null
+    },
+    {
+      "Name": "Exactly S2/S3 transient deadlines changed across two normal reopens",
+      "Passed": true,
+      "Detail": [
+        {
+          "SlotId": "0aa4dcd4-21bc-4338-a349-4a7ba4ed78cd",
+          "Label": "S2",
+          "OnHand": 1,
+          "Enabled": 1,
+          "Revision": 14,
+          "BusyUntilUtc": "2026-11-28T06:59:30.9941804+00:00"
+        },
+        {
+          "SlotId": "a0712b0c-ab3f-4e55-bea8-310c4085aaea",
+          "Label": "S3",
+          "OnHand": 2,
+          "Enabled": 1,
+          "Revision": 14,
+          "BusyUntilUtc": "2026-11-28T06:59:31.0013426+00:00"
+        }
+      ]
+    },
+    {
+      "Name": "Exactly four declared normal deadline events",
+      "Passed": true,
+      "Detail": [
+        {
+          "EventId": "4731518f-693e-48fc-a2e9-443f4e71485a",
+          "TransactionId": "f28a1592-9d8c-4b6b-b655-db26e5bf9989",
+          "StreamId": "slot:0aa4dcd4-21bc-4338-a349-4a7ba4ed78cd",
+          "StreamVersion": 12,
+          "EventType": "ConservativeReuseDeadline",
+          "OperationId": "dc538f09-c277-4f18-9792-39fa9902a43d",
+          "PayloadHash": "1d54ae15f2cf4e3d26628cd82755558ba3a053c75f8e728f40248680d8e8111a",
+          "State": 2,
+          "Attempts": 1
+        },
+        {
+          "EventId": "4f30ed4e-249d-46bc-97e6-17228396fa01",
+          "TransactionId": "f28a1592-9d8c-4b6b-b655-db26e5bf9989",
+          "StreamId": "slot:a0712b0c-ab3f-4e55-bea8-310c4085aaea",
+          "StreamVersion": 13,
+          "EventType": "ConservativeReuseDeadline",
+          "OperationId": "dc538f09-c277-4f18-9792-39fa9902a43d",
+          "PayloadHash": "171476a739fac44f0dabc1c2f2625bee765efcc06cc5d196fe88da56436818ac",
+          "State": 2,
+          "Attempts": 1
+        },
+        {
+          "EventId": "a81c3125-8e95-4712-ab65-dc7802e7708a",
+          "TransactionId": "2d771c1c-89f6-46c0-90d8-12d0cdeb0049",
+          "StreamId": "slot:0aa4dcd4-21bc-4338-a349-4a7ba4ed78cd",
+          "StreamVersion": 13,
+          "EventType": "ConservativeReuseDeadline",
+          "OperationId": "9336ea75-1cb1-4686-862c-00ac5d41b219",
+          "PayloadHash": "376dd55b73aca6e202e02746114f95816b4dc62dfb781930a29700c8d8a43445",
+          "State": 2,
+          "Attempts": 1
+        },
+        {
+          "EventId": "94319448-f8b4-4940-8645-21115627d0c9",
+          "TransactionId": "2d771c1c-89f6-46c0-90d8-12d0cdeb0049",
+          "StreamId": "slot:a0712b0c-ab3f-4e55-bea8-310c4085aaea",
+          "StreamVersion": 14,
+          "EventType": "ConservativeReuseDeadline",
+          "OperationId": "9336ea75-1cb1-4686-862c-00ac5d41b219",
+          "PayloadHash": "ea336260bc522479877d7641f0a354980db0096f4fbc963a9fbbb3965a5c482f",
+          "State": 2,
+          "Attempts": 1
+        }
+      ]
+    },
+    {
+      "Name": "Exactly two system Recover audits",
+      "Passed": true,
+      "Detail": [
+        {
+          "AuditId": "b5ed9d7b-a9f9-41ae-a6dd-35844dcf1c10",
+          "Kind": "Recover",
+          "ActorId": "",
+          "ActorRole": -1,
+          "OperationId": "dc538f09-c277-4f18-9792-39fa9902a43d",
+          "Reason": "System transaction",
+          "SubjectId": "0aa4dcd4-21bc-4338-a349-4a7ba4ed78cd",
+          "OccurredUtc": "2026-11-28T06:47:03.0478677+00:00"
+        },
+        {
+          "AuditId": "a9682d9e-376b-4387-8d4c-9107179095e7",
+          "Kind": "Recover",
+          "ActorId": "",
+          "ActorRole": -1,
+          "OperationId": "9336ea75-1cb1-4686-862c-00ac5d41b219",
+          "Reason": "System transaction",
+          "SubjectId": "0aa4dcd4-21bc-4338-a349-4a7ba4ed78cd",
+          "OccurredUtc": "2026-11-28T06:59:25.9389937+00:00"
+        }
+      ]
+    },
+    {
+      "Name": "Existing outbox rows unchanged",
+      "Passed": true,
+      "Detail": null
+    },
+    {
+      "Name": "Existing audit rows unchanged",
+      "Passed": true,
+      "Detail": null
+    },
+    {
+      "Name": "92 unique delivered events exactly match92 SQL receipts",
+      "Passed": true,
+      "Detail": []
+    },
+    {
+      "Name": "Separate213-account fixture selected sets entirely unchanged",
+      "Passed": true,
+      "Detail": 342
+    },
+    {
+      "Name": "Protected file functional-history-20261128-01/fresh-demo.dpapi",
+      "Passed": true,
+      "Detail": "5D1AC15D444427818EB8ACFD9FFEC1A24A9C325E997D646DBC930948328D168B"
+    },
+    {
+      "Name": "Protected file functional-history-20261128-01/identity.dpapi",
+      "Passed": true,
+      "Detail": "44C4DB896791C25493C6C72667B1D5DA14CF43EDE50C664098043A45C83A5C82"
+    },
+    {
+      "Name": "Protected file functional-history-20261128-01/synthetic-account.dpapi",
+      "Passed": true,
+      "Detail": "7E21F960A5AF8B1BA50FACDDAEA126A8619B1E5FD6569D5660774445CE02D5BA"
+    },
+    {
+      "Name": "Exclusive file functional-history-20261128-01/marketplace.accdb",
+      "Passed": true,
+      "Detail": null
+    },
+    {
+      "Name": "Exclusive file functional-history-20261128-01/marketplace.accdb.writer.lock",
+      "Passed": true,
+      "Detail": null
+    },
+    {
+      "Name": "No Access sidecar functional-history-20261128-01",
+      "Passed": true,
+      "Detail": null
+    },
+    {
+      "Name": "Protected file functional-popup-accounts-20261128-01/fresh-demo.dpapi",
+      "Passed": true,
+      "Detail": "6A0E9969B20DA5AF0005CC924FA59EB573D220AB4052DF378C989897FFE3A5B3"
+    },
+    {
+      "Name": "Protected file functional-popup-accounts-20261128-01/identity.dpapi",
+      "Passed": true,
+      "Detail": "7ED695C4BD68450B6FDEB28ED4AFDADDE0CA21EC8BACFF0654F3F54016E4B357"
+    },
+    {
+      "Name": "Protected file functional-popup-accounts-20261128-01/synthetic-account.dpapi",
+      "Passed": true,
+      "Detail": "3B7E415E4198568FB394CD6FCD0D6C6F8DEB015B5ED1C12799F7B3A6031132B0"
+    },
+    {
+      "Name": "Exclusive file functional-popup-accounts-20261128-01/marketplace.accdb",
+      "Passed": true,
+      "Detail": null
+    },
+    {
+      "Name": "Exclusive file functional-popup-accounts-20261128-01/marketplace.accdb.writer.lock",
+      "Passed": true,
+      "Detail": null
+    },
+    {
+      "Name": "No Access sidecar functional-popup-accounts-20261128-01",
+      "Passed": true,
+      "Detail": null
+    },
+    {
+      "Name": "Session1 cleanup drained",
+      "Passed": true,
+      "Detail": {
+        "Utc": "2026-11-28T03:58:16.5933342-03:00",
+        "ConsumerPid": 33432,
+        "CleanupCompletedBeforeWatchdogShutdown": true,
+        "PendingWorkers": 0,
+        "OpenProviderSessions": 0,
+        "ScrollChromeRegistrations": 0
+      }
+    },
+    {
+      "Name": "Session1 normal launcher exit",
+      "Passed": true,
+      "Detail": [
+        33432
+      ]
+    },
+    {
+      "Name": "Session1 protected lease deleted",
+      "Passed": true,
+      "Detail": null
+    },
+    {
+      "Name": "Session2 cleanup drained",
+      "Passed": true,
+      "Detail": {
+        "Utc": "2026-11-28T04:01:06.9514346-03:00",
+        "ConsumerPid": 38944,
+        "CleanupCompletedBeforeWatchdogShutdown": true,
+        "PendingWorkers": 0,
+        "OpenProviderSessions": 0,
+        "ScrollChromeRegistrations": 0
+      }
+    },
+    {
+      "Name": "Session2 normal launcher exit",
+      "Passed": true,
+      "Detail": [
+        38944
+      ]
+    },
+    {
+      "Name": "Session2 protected lease deleted",
+      "Passed": true,
+      "Detail": null
+    },
+    {
+      "Name": "sql-history-closure.json",
+      "Passed": true,
+      "Detail": {
+        "DatabaseName": "DungeonMarketplace_FreshDemo_f5b8eebb3d8a4fe7",
+        "DatabaseState": "ONLINE",
+        "ScopedSessions": 0
+      }
+    },
+    {
+      "Name": "sql-retained-closure.json",
+      "Passed": true,
+      "Detail": {
+        "DatabaseName": "DungeonMarketplace_FreshDemo_e31343fff38a4271",
+        "DatabaseState": "ONLINE",
+        "ScopedSessions": 0
+      }
+    },
+    {
+      "Name": "No project app/provider/client/server/emulator runtime",
+      "Passed": true,
+      "Detail": []
+    }
+  ],
+  "HistoryAccounts": 6,
+  "HistoryLedger": 7,
+  "HistoryLedgerSum": 966,
+  "HistoryEventsBefore": 88,
+  "HistoryEventsAfter": 92,
+  "HistoryExactReceipts": 92,
+  "RetainedAccounts": 213,
+  "RetainedEvents": 342,
+  "RetainedLedgerSum": 3037,
+  "Scope": "Own final15b retained data and exact normal lifecycle delta after two app sessions. No new financial/stock/physical commands, no initialization/setup. Whole-database byte identity is not claimed. Runtime outside the consumer repository is excluded and uncontrolled."
+}

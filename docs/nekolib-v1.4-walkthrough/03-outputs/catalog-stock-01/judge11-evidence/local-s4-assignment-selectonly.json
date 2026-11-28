@@ -1,0 +1,27 @@
+{
+  "Utc": "2026-11-25T22:21:52.9714496+00:00",
+  "Scope": "Independent SELECT-only actual local ACE SlotRow supplement; no AccessStore open/recovery/command; connection and reader closed before evidence write",
+  "DataDirectory": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\work\\fresh-demo\\functional-judge-catalog-20261125-01",
+  "Sql": "SELECT SlotId,Kind,BoardId,Address,Label,ProductId,ExemplarId,Capacity,OnHand,Enabled,PendingDisable,Revision,BusyUntilUtc FROM [SlotRow] WHERE [Label]=?",
+  "Parameter": "S4",
+  "Rows": [
+    {
+      "SlotId": "aa331d25-468f-46cd-a81c-8f30888407b2",
+      "Kind": 0,
+      "BoardId": "PCB-A",
+      "Address": 3,
+      "Label": "S4",
+      "ProductId": "dabd95b9-5bf8-4a4c-ae0e-98a49e4c2121",
+      "ExemplarId": "",
+      "Capacity": 10,
+      "OnHand": 2,
+      "Enabled": 1,
+      "PendingDisable": 0,
+      "Revision": 3,
+      "BusyUntilUtc": ""
+    }
+  ],
+  "ConnectionClosed": true,
+  "OleDbAssembly": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\qualification\\judge-fresh-demo\\catalog-followup\\final11-own\\local-select-helper\\bin\\Release\\net9.0-windows\\win-x64\\System.Data.OleDb.dll",
+  "OleDbAssemblySha256": "2A7E12AC713CC673EBA7D5DCB55D383BC0E096595BE81AB4B7641C39E6C255BB"
+}

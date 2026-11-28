@@ -1,0 +1,277 @@
+{
+  "Utc": "2026-11-28T07:18:19.4191070+00:00",
+  "Scope": "Published local reports/source/native images and normal retained-data launcher; no raw provider/credential exports",
+  "Passed": true,
+  "Copies": [
+    {
+      "Path": "GALLERY.md",
+      "Passed": true
+    },
+    {
+      "Path": "README.md",
+      "Passed": true
+    },
+    {
+      "Path": "reviewed-source.zip",
+      "Passed": true
+    },
+    {
+      "Path": "Start Demo.cmd",
+      "Passed": true
+    },
+    {
+      "Path": "identity\\app-manifest.json",
+      "Passed": true
+    },
+    {
+      "Path": "identity\\independent-evidence-manifest.json",
+      "Passed": true
+    },
+    {
+      "Path": "identity\\independent-report-identity.json",
+      "Passed": true
+    },
+    {
+      "Path": "identity\\independent-review-seal.json",
+      "Passed": true
+    },
+    {
+      "Path": "identity\\owner-evidence-manifest.json",
+      "Passed": true
+    },
+    {
+      "Path": "identity\\owner-seal.json",
+      "Passed": true
+    },
+    {
+      "Path": "identity\\root-final15b-independent-seal-check.json",
+      "Passed": true
+    },
+    {
+      "Path": "identity\\root-final15b-preservation.json",
+      "Passed": true
+    },
+    {
+      "Path": "identity\\root-final15b-runtime.json",
+      "Passed": true
+    },
+    {
+      "Path": "identity\\root-frozen15b-artifacts.json",
+      "Passed": true
+    },
+    {
+      "Path": "identity\\root-owner-seal15b-check.json",
+      "Passed": true
+    },
+    {
+      "Path": "identity\\source-manifest.json",
+      "Passed": true
+    },
+    {
+      "Path": "identity\\tools-manifest.json",
+      "Passed": true
+    },
+    {
+      "Path": "native\\accounts-six-role-browse.jpg",
+      "Passed": true
+    },
+    {
+      "Path": "native\\accounts-six-role-browse.json",
+      "Passed": true
+    },
+    {
+      "Path": "native\\customer-home-system-disabled.jpg",
+      "Passed": true
+    },
+    {
+      "Path": "native\\customer-home-system-disabled.json",
+      "Passed": true
+    },
+    {
+      "Path": "native\\emulator-page-single-title.jpg",
+      "Passed": true
+    },
+    {
+      "Path": "native\\emulator-page-single-title.json",
+      "Passed": true
+    },
+    {
+      "Path": "native\\history-locker-unit1-corrected.jpg",
+      "Passed": true
+    },
+    {
+      "Path": "native\\history-locker-unit1-corrected.json",
+      "Passed": true
+    },
+    {
+      "Path": "native\\history-spring-units1-2-corrected.jpg",
+      "Passed": true
+    },
+    {
+      "Path": "native\\history-spring-units1-2-corrected.json",
+      "Passed": true
+    },
+    {
+      "Path": "native\\history-system-menu-corrected.jpg",
+      "Passed": true
+    },
+    {
+      "Path": "native\\history-system-menu-corrected.json",
+      "Passed": true
+    },
+    {
+      "Path": "native\\idle-after-input-only-timeout.jpg",
+      "Passed": true
+    },
+    {
+      "Path": "native\\idle-after-input-only-timeout.json",
+      "Passed": true
+    },
+    {
+      "Path": "native\\locker-maintenance-e5.jpg",
+      "Passed": true
+    },
+    {
+      "Path": "native\\locker-maintenance-e5.json",
+      "Passed": true
+    },
+    {
+      "Path": "native\\rejected15-history-system-dropdown.jpg",
+      "Passed": true
+    },
+    {
+      "Path": "native\\spring-maintenance-s16.jpg",
+      "Passed": true
+    },
+    {
+      "Path": "native\\spring-maintenance-s16.json",
+      "Passed": true
+    },
+    {
+      "Path": "native\\supervision-page.jpg",
+      "Passed": true
+    },
+    {
+      "Path": "native\\supervision-page.json",
+      "Passed": true
+    },
+    {
+      "Path": "references\\user-emulator-before.png",
+      "Passed": true
+    },
+    {
+      "Path": "references\\user-maintenance-before.png",
+      "Passed": true
+    },
+    {
+      "Path": "references\\user-supervision-before.png",
+      "Passed": true
+    },
+    {
+      "Path": "reports\\implementation-15-original.md",
+      "Passed": true
+    },
+    {
+      "Path": "reports\\implementation-15b.md",
+      "Passed": true
+    },
+    {
+      "Path": "reports\\independent-review.md",
+      "Passed": true
+    },
+    {
+      "Path": "reports\\rejected-15-review.md",
+      "Passed": true
+    }
+  ],
+  "MarkdownLinks": [
+    {
+      "Document": "README.md",
+      "Path": "C:/Users/Nekovih/Documents/Codex/2026-11-25/dungeonmarketplace-demo-coordination/outputs/mcp-navigation-history-15b/reports/independent-review.md",
+      "Passed": true
+    },
+    {
+      "Document": "README.md",
+      "Path": "C:/Users/Nekovih/Documents/Codex/2026-11-25/dungeonmarketplace-demo-coordination/outputs/mcp-navigation-history-15b/reports/implementation-15b.md",
+      "Passed": true
+    },
+    {
+      "Document": "README.md",
+      "Path": "C:/Users/Nekovih/Documents/Codex/2026-11-25/dungeonmarketplace-demo-coordination/outputs/mcp-navigation-history-15b/GALLERY.md",
+      "Passed": true
+    },
+    {
+      "Document": "README.md",
+      "Path": "C:/Users/Nekovih/Documents/Codex/2026-11-25/dungeonmarketplace-demo-coordination/outputs/mcp-navigation-history-15b/Start Demo.cmd",
+      "Passed": true
+    },
+    {
+      "Document": "README.md",
+      "Path": "C:/Users/Nekovih/Documents/Codex/2026-11-25/dungeonmarketplace-demo-coordination/outputs/mcp-navigation-history-15b/reviewed-source.zip",
+      "Passed": true
+    },
+    {
+      "Document": "GALLERY.md",
+      "Path": "C:/Users/Nekovih/Documents/Codex/2026-11-25/dungeonmarketplace-demo-coordination/outputs/mcp-navigation-history-15b/references/user-supervision-before.png",
+      "Passed": true
+    },
+    {
+      "Document": "GALLERY.md",
+      "Path": "C:/Users/Nekovih/Documents/Codex/2026-11-25/dungeonmarketplace-demo-coordination/outputs/mcp-navigation-history-15b/native/supervision-page.jpg",
+      "Passed": true
+    },
+    {
+      "Document": "GALLERY.md",
+      "Path": "C:/Users/Nekovih/Documents/Codex/2026-11-25/dungeonmarketplace-demo-coordination/outputs/mcp-navigation-history-15b/native/rejected15-history-system-dropdown.jpg",
+      "Passed": true
+    },
+    {
+      "Document": "GALLERY.md",
+      "Path": "C:/Users/Nekovih/Documents/Codex/2026-11-25/dungeonmarketplace-demo-coordination/outputs/mcp-navigation-history-15b/native/history-system-menu-corrected.jpg",
+      "Passed": true
+    },
+    {
+      "Document": "GALLERY.md",
+      "Path": "C:/Users/Nekovih/Documents/Codex/2026-11-25/dungeonmarketplace-demo-coordination/outputs/mcp-navigation-history-15b/native/history-locker-unit1-corrected.jpg",
+      "Passed": true
+    },
+    {
+      "Document": "GALLERY.md",
+      "Path": "C:/Users/Nekovih/Documents/Codex/2026-11-25/dungeonmarketplace-demo-coordination/outputs/mcp-navigation-history-15b/native/history-spring-units1-2-corrected.jpg",
+      "Passed": true
+    },
+    {
+      "Document": "GALLERY.md",
+      "Path": "C:/Users/Nekovih/Documents/Codex/2026-11-25/dungeonmarketplace-demo-coordination/outputs/mcp-navigation-history-15b/native/spring-maintenance-s16.jpg",
+      "Passed": true
+    },
+    {
+      "Document": "GALLERY.md",
+      "Path": "C:/Users/Nekovih/Documents/Codex/2026-11-25/dungeonmarketplace-demo-coordination/outputs/mcp-navigation-history-15b/native/locker-maintenance-e5.jpg",
+      "Passed": true
+    },
+    {
+      "Document": "GALLERY.md",
+      "Path": "C:/Users/Nekovih/Documents/Codex/2026-11-25/dungeonmarketplace-demo-coordination/outputs/mcp-navigation-history-15b/native/emulator-page-single-title.jpg",
+      "Passed": true
+    },
+    {
+      "Document": "GALLERY.md",
+      "Path": "C:/Users/Nekovih/Documents/Codex/2026-11-25/dungeonmarketplace-demo-coordination/outputs/mcp-navigation-history-15b/native/accounts-six-role-browse.jpg",
+      "Passed": true
+    },
+    {
+      "Document": "GALLERY.md",
+      "Path": "C:/Users/Nekovih/Documents/Codex/2026-11-25/dungeonmarketplace-demo-coordination/outputs/mcp-navigation-history-15b/native/customer-home-system-disabled.jpg",
+      "Passed": true
+    },
+    {
+      "Document": "GALLERY.md",
+      "Path": "C:/Users/Nekovih/Documents/Codex/2026-11-25/dungeonmarketplace-demo-coordination/outputs/mcp-navigation-history-15b/native/idle-after-input-only-timeout.jpg",
+      "Passed": true
+    }
+  ],
+  "SourceZipSha256": "323C558F0A757E2B882FFECC5585D7E5265E97F28E1888418C648BA80136BCC6",
+  "PrivateDataFiles": null,
+  "LauncherExecutedAfterAcceptance": false
+}

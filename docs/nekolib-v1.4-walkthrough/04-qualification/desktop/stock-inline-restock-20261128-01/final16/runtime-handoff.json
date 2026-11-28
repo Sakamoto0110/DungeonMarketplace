@@ -1,0 +1,121 @@
+{
+  "Utc": "2026-11-28T09:13:17.0145413+00:00",
+  "Runtime": [],
+  "Publication": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\work\\desktop-publish\\fresh-demo-delivery-20261128-16",
+  "McpTools": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\work\\desktop-publish\\fresh-demo-tools-20261128-16-final",
+  "Fixtures": [
+    {
+      "Path": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\work\\fresh-demo\\functional-history-20261128-01",
+      "ExclusiveReadable": [
+        "marketplace.accdb",
+        "marketplace.accdb.writer.lock"
+      ],
+      "AccessSidecarAbsent": true,
+      "ProtectedFiles": [
+        {
+          "Path": "fresh-demo.dpapi",
+          "Bytes": 790,
+          "Sha256": "5D1AC15D444427818EB8ACFD9FFEC1A24A9C325E997D646DBC930948328D168B",
+          "Matches15b": true
+        },
+        {
+          "Path": "identity.dpapi",
+          "Bytes": 422,
+          "Sha256": "44C4DB896791C25493C6C72667B1D5DA14CF43EDE50C664098043A45C83A5C82",
+          "Matches15b": true
+        },
+        {
+          "Path": "synthetic-account.dpapi",
+          "Bytes": 278,
+          "Sha256": "7E21F960A5AF8B1BA50FACDDAEA126A8619B1E5FD6569D5660774445CE02D5BA",
+          "Matches15b": true
+        }
+      ],
+      "Setup": "Retained only. NEVER initialize/replay setup/grants or the two owner Save effects."
+    },
+    {
+      "Path": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\work\\fresh-demo\\functional-popup-accounts-20261128-01",
+      "ExclusiveReadable": [
+        "marketplace.accdb",
+        "marketplace.accdb.writer.lock"
+      ],
+      "AccessSidecarAbsent": true,
+      "ProtectedFiles": [
+        {
+          "Path": "fresh-demo.dpapi",
+          "Bytes": 790,
+          "Sha256": "6A0E9969B20DA5AF0005CC924FA59EB573D220AB4052DF378C989897FFE3A5B3",
+          "Matches15b": true
+        },
+        {
+          "Path": "identity.dpapi",
+          "Bytes": 422,
+          "Sha256": "7ED695C4BD68450B6FDEB28ED4AFDADDE0CA21EC8BACFF0654F3F54016E4B357",
+          "Matches15b": true
+        },
+        {
+          "Path": "synthetic-account.dpapi",
+          "Bytes": 278,
+          "Sha256": "3B7E415E4198568FB394CD6FCD0D6C6F8DEB015B5ED1C12799F7B3A6031132B0",
+          "Matches15b": true
+        }
+      ],
+      "Setup": "Retained only. NEVER initialize/replay setup/grants or the two owner Save effects."
+    }
+  ],
+  "TemporaryLeasesRemaining": 0,
+  "Cleanups": [
+    {
+      "Run": "functional03",
+      "EvidencePath": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\qualification\\desktop\\stock-inline-restock-20261128-01\\owner16\\functional03\\application-cleanup.json",
+      "Sha256": "01312AF5D7DB89D707F0B7BCE6545A0726C92E5C3BD5CF9B6ABFD6A656E6D3BA",
+      "Cleanup": {
+        "Utc": "2026-11-28T06:04:57.76575-03:00",
+        "ConsumerPid": 31316,
+        "CleanupCompletedBeforeWatchdogShutdown": true,
+        "PendingWorkers": 0,
+        "OpenProviderSessions": 0,
+        "ScrollChromeRegistrations": 0
+      }
+    },
+    {
+      "Run": "e313-readonly01",
+      "EvidencePath": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\qualification\\desktop\\stock-inline-restock-20261128-01\\owner16\\e313-readonly01\\application-cleanup.json",
+      "Sha256": "A2768DFDD8CEAAB9AA49C26F51E4CB01286A9DD2C26D936F4A4DE97FB8000978",
+      "Cleanup": {
+        "Utc": "2026-11-28T06:09:22.0327489-03:00",
+        "ConsumerPid": 31836,
+        "CleanupCompletedBeforeWatchdogShutdown": true,
+        "PendingWorkers": 0,
+        "OpenProviderSessions": 0,
+        "ScrollChromeRegistrations": 0
+      }
+    }
+  ],
+  "ClosedBaselines": {
+    "History": {
+      "Accounts": 6,
+      "Ledger": 7,
+      "LedgerSum": 966,
+      "Movements": 9,
+      "LocalEvents": 102,
+      "ExactSqlReceipts": 102,
+      "DeclaredOwnerStockMovements": 2,
+      "SpringS1OnHand": 2,
+      "LockerA1OnHand": 1
+    },
+    "Accounts": {
+      "Accounts": 213,
+      "Ledger": 4,
+      "LedgerSum": 3037,
+      "Movements": 16,
+      "LocalEvents": 342,
+      "ExactSqlReceipts": 342,
+      "OwnerBusinessMutations": 0
+    }
+  },
+  "Ownership": "Owner releases all product/source/build/provider/app/Host/MCP client/server/emulator runtime. Root controls transfer. Owner evidence/report/seal only after freeze.",
+  "Bridge": "Normal demo off by default; judge uses explicit flags and a new run-owned DPAPI lease under the allowed task root. No global configuration/network endpoint.",
+  "VisualBoundary": "Actual functional states via frozen MCP only; Computer Use visual capture/placement only. Physical restore anchor2700,-200, maximize normally.",
+  "PriorEvidence": "All old accepted/rejected/intermediate publications and failed attempts preserved. No old-installation maintenance."
+}

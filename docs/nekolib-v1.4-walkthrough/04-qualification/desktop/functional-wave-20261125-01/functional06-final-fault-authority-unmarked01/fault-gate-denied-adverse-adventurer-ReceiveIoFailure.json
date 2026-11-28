@@ -1,0 +1,16 @@
+{
+  "Id": "fault-gate-denied-adverse-adventurer-ReceiveIoFailure",
+  "Passed": true,
+  "Utc": "2026-11-25T16:26:30.9581324+00:00",
+  "Evidence": {
+    "Code": 4,
+    "Wallet": {
+      "UserId": "f361cb83-56d9-4309-8576-963a0c1d9287",
+      "PostedCredits": 821,
+      "HeldCredits": 0,
+      "AvailableCredits": 821
+    },
+    "DevelopmentToolsEnabled": false,
+    "Scope": "Admission only; no trigger or unauthorized durable consumption"
+  }
+}

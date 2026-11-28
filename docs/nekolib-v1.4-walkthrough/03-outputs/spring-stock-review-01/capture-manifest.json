@@ -1,0 +1,16 @@
+[
+  {
+    "File": "spring-stocked-native.jpg",
+    "Original": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\qualification\\desktop\\functional-wave-20261125-01\\functional03-stocked-ui-attempt01\\mixed-stocked-native.jpg",
+    "SHA256": "E3B2499425A2E3AEAEE6FD886D7E907E052B52A764F8B96F62BF59FA4D1C58B8",
+    "PixelsAltered": false,
+    "Scope": "Actual native screenshot from explicitly synthetic separate functional UI fixture; not owner-prepared stock"
+  },
+  {
+    "File": "spring-empty-native.jpg",
+    "Original": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\qualification\\desktop\\functional-wave-20261125-01\\functional03-stocked-ui-attempt01\\all-empty-native.jpg",
+    "SHA256": "677AEEC775B9B341EE76D8CF76209EA73E5A36C8705254FE0A650906D1EBD530",
+    "PixelsAltered": false,
+    "Scope": "Actual native screenshot from explicitly synthetic separate functional UI fixture; not owner-prepared stock"
+  }
+]

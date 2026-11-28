@@ -1,0 +1,2 @@
+ab2bfb0521bcc481636dbcf574fbddbb66999ec8ac20a87c042e9e3dca14f63d  NekoPcbEmulator-1.2.1-win-x64-framework-dependent.zip
+0a50e2f11c5014aa49d5859f8e6ff0023796bd9191ba8dfcf4cc7e6ba39cdb39  NekoPcbEmulator-1.2.1-win-x64-self-contained.zip

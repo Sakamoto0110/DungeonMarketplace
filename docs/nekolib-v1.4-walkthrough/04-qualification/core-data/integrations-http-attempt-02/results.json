@@ -1,0 +1,217 @@
+{
+  "RunId": "integrations-http-attempt-02",
+  "GeneratedUtc": "2026-11-25T01:07:31.9350255+00:00",
+  "SqlDatabase": "DungeonMarketplace_CoreData_789e8d82314d",
+  "LoginName": "dmp_core_789e8d82314d",
+  "RunComplete": true,
+  "ExpectedCases": 1,
+  "Passed": true,
+  "Cases": [
+    {
+      "Id": "I-HTTP-FIXTURES",
+      "Name": "NekoLib.Http faults, verified media repair and real-store cache preservation",
+      "Passed": true,
+      "ElapsedMs": 2253,
+      "Dependencies": {
+        "Access": "Real ACE 16 x64",
+        "Sql": "Real dedicated SQL Server",
+        "Board": "Substitute when exercised; no serial",
+        "Catalog": "NekoLib.Http injected handlers and synthetic image / real SQL master",
+        "Clock": "Accelerated substitute for cycle/lease time; HTTP/media deadlines use real wall time"
+      },
+      "Evidence": {
+        "ProductId": "85430650-61ce-4229-9448-0cd29e6d4df7",
+        "ApiCalls": 10,
+        "MediaCalls": 4,
+        "Faults": [
+          {
+            "Fault": "404",
+            "Result": "RemoteUnavailable",
+            "LastCachePreserved": true
+          },
+          {
+            "Fault": "malformed",
+            "Result": "RemoteUnavailable",
+            "LastCachePreserved": true
+          },
+          {
+            "Fault": "oversized",
+            "Result": "RemoteUnavailable",
+            "LastCachePreserved": true
+          },
+          {
+            "Fault": "timeout",
+            "Result": "RemoteUnavailable",
+            "LastCachePreserved": true
+          }
+        ],
+        "Observations": [
+          {
+            "Utc": "2026-11-25T01:07:29.7371041+00:00",
+            "Endpoint": "monsters/goblin",
+            "Status": 200,
+            "RequestedLanguage": "pt-BR",
+            "ServedLanguage": "en",
+            "BodyUtf8Bytes": 308,
+            "BodySha256": "2bb4d710c6faf4f4dede874796c1db66f9dda948746896a6a51005b327fbfeab",
+            "Outcome": "Received",
+            "Attempt": 1
+          },
+          {
+            "Utc": "2026-11-25T01:07:29.7371041+00:00",
+            "Endpoint": "monsters/goblin",
+            "Status": 404,
+            "RequestedLanguage": "pt-BR",
+            "ServedLanguage": null,
+            "BodyUtf8Bytes": 2,
+            "BodySha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+            "Outcome": "HttpFailure",
+            "Attempt": 1
+          },
+          {
+            "Utc": "2026-11-25T01:07:29.7371041+00:00",
+            "Endpoint": "monsters/goblin",
+            "Status": null,
+            "RequestedLanguage": "pt-BR",
+            "ServedLanguage": null,
+            "BodyUtf8Bytes": 0,
+            "BodySha256": null,
+            "Outcome": "HttpResponseDeserializationException",
+            "Attempt": 1
+          },
+          {
+            "Utc": "2026-11-25T01:07:29.7371041+00:00",
+            "Endpoint": "monsters/goblin",
+            "Status": null,
+            "RequestedLanguage": "pt-BR",
+            "ServedLanguage": null,
+            "BodyUtf8Bytes": 0,
+            "BodySha256": null,
+            "Outcome": "HttpResponseContentTooLargeException",
+            "Attempt": 1
+          },
+          {
+            "Utc": "2026-11-25T01:07:29.7371041+00:00",
+            "Endpoint": "monsters/goblin",
+            "Status": null,
+            "RequestedLanguage": "pt-BR",
+            "ServedLanguage": null,
+            "BodyUtf8Bytes": 0,
+            "BodySha256": null,
+            "Outcome": "Deadline",
+            "Attempt": 1
+          },
+          {
+            "Utc": "2026-11-25T01:07:29.7371041+00:00",
+            "Endpoint": "monsters/goblin",
+            "Status": 429,
+            "RequestedLanguage": "pt-BR",
+            "ServedLanguage": null,
+            "BodyUtf8Bytes": 2,
+            "BodySha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+            "Outcome": "HttpFailure",
+            "Attempt": 1
+          },
+          {
+            "Utc": "2026-11-25T01:07:29.7371041+00:00",
+            "Endpoint": "monsters/goblin",
+            "Status": 200,
+            "RequestedLanguage": "pt-BR",
+            "ServedLanguage": "en",
+            "BodyUtf8Bytes": 308,
+            "BodySha256": "2bb4d710c6faf4f4dede874796c1db66f9dda948746896a6a51005b327fbfeab",
+            "Outcome": "Received",
+            "Attempt": 2
+          },
+          {
+            "Utc": "2026-11-25T01:07:29.7371041+00:00",
+            "Endpoint": "monsters/goblin",
+            "Status": 429,
+            "RequestedLanguage": "pt-BR",
+            "ServedLanguage": null,
+            "BodyUtf8Bytes": 2,
+            "BodySha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+            "Outcome": "HttpFailure",
+            "Attempt": 1
+          },
+          {
+            "Utc": "2026-11-25T01:07:29.7371041+00:00",
+            "Endpoint": "monsters/goblin",
+            "Status": 429,
+            "RequestedLanguage": "pt-BR",
+            "ServedLanguage": null,
+            "BodyUtf8Bytes": 0,
+            "BodySha256": null,
+            "Outcome": "RetryAfterDeferred",
+            "Attempt": 1
+          },
+          {
+            "Utc": "2026-11-25T01:07:29.7371041+00:00",
+            "Endpoint": "monsters/goblin",
+            "Status": 429,
+            "RequestedLanguage": "pt-BR",
+            "ServedLanguage": null,
+            "BodyUtf8Bytes": 0,
+            "BodySha256": null,
+            "Outcome": "ProviderNotBefore",
+            "Attempt": 0
+          },
+          {
+            "Utc": "2026-11-25T01:08:30.7371041+00:00",
+            "Endpoint": "monsters/goblin",
+            "Status": 200,
+            "RequestedLanguage": "en",
+            "ServedLanguage": "en",
+            "BodyUtf8Bytes": 308,
+            "BodySha256": "2bb4d710c6faf4f4dede874796c1db66f9dda948746896a6a51005b327fbfeab",
+            "Outcome": "Received",
+            "Attempt": 1
+          },
+          {
+            "Utc": "2026-11-25T01:08:30.7371041+00:00",
+            "Endpoint": "monsters/goblin",
+            "Status": 429,
+            "RequestedLanguage": "pt-BR",
+            "ServedLanguage": null,
+            "BodyUtf8Bytes": 2,
+            "BodySha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+            "Outcome": "HttpFailure",
+            "Attempt": 1
+          },
+          {
+            "Utc": "2026-11-25T01:08:30.7371041+00:00",
+            "Endpoint": "monsters/goblin",
+            "Status": 429,
+            "RequestedLanguage": "pt-BR",
+            "ServedLanguage": null,
+            "BodyUtf8Bytes": 0,
+            "BodySha256": null,
+            "Outcome": "RetryAfterDeferred",
+            "Attempt": 1
+          },
+          {
+            "Utc": "2026-11-25T01:08:30.7371041+00:00",
+            "Endpoint": "monsters/goblin",
+            "Status": 429,
+            "RequestedLanguage": "pt-BR",
+            "ServedLanguage": null,
+            "BodyUtf8Bytes": 0,
+            "BodySha256": null,
+            "Outcome": "ProviderNotBefore",
+            "Attempt": 0
+          }
+        ],
+        "ImageHash": "3a19b2e78698876577847b8881a1d84cb2ee6f90f9f9fa9ca5d588f6a52bf58d",
+        "ImageWidth": 1,
+        "ImageHeight": 1,
+        "SameRevisionRepair": true,
+        "PathTraversalRejected": true,
+        "IdentityMismatchRejected": true,
+        "OfflineReopen": true,
+        "LongRetryAfterDeferred": true,
+        "EndlessMediaBodyDeadlineMs": 63,
+        "Classification": "Real NekoLib.Http via injected handlers; real ACE/SQL; synthetic one-pixel PNG; no live provider"
+      }
+    }
+  ]
+}

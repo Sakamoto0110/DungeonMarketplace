@@ -1,0 +1,45 @@
+[
+  {
+    "Expected": {
+      "data.Allocation.SelectedSlot.OnHand": 3,
+      "data.Allocation.Stale": false
+    },
+    "Tool": "market_invoke",
+    "Id": "explicit-review-after-own-stock-change",
+    "Arguments": {
+      "correlation": "3298015c-25f8-4e2a-b91b-63835197fa18",
+      "command": "allocation.review"
+    }
+  },
+  {
+    "Expected": {
+      "data.Allocation.ServiceSubmissions": 1,
+      "data.Allocation.SelectedSlot.OnHand": 3,
+      "data.Allocation.SelectedSlot.UnitPriceCredits": 50
+    },
+    "Tool": "market_invoke",
+    "Id": "reviewed-stocked-removal-service-refusal",
+    "Arguments": {
+      "correlation": "c093f520-ad64-41cf-8e81-93556173415e",
+      "command": "allocation.save"
+    }
+  },
+  {
+    "Expected": {
+      "data.Allocation.Draft.Price": "50",
+      "data.Allocation.Draft.Dirty": false,
+      "data.Allocation.SelectedSlot.OnHand": 3
+    },
+    "Tool": "market_invoke",
+    "Id": "cancel-only-refused-local-draft",
+    "Arguments": {
+      "correlation": "7f372705-21d3-440c-9134-7b1e1eaa577e",
+      "command": "allocation.cancel"
+    }
+  },
+  {
+    "Tool": "market_snapshot",
+    "Id": "current-s2-priced",
+    "Arguments": {}
+  }
+]

@@ -1,0 +1,198 @@
+{
+  "Schema": "DungeonMarketplace.IndependentAcceptance/1",
+  "Delivery": "17",
+  "Disposition": "ACCEPTED_SCOPED_WITH_DECLARED_LIMITS",
+  "NormalPreparedActivation": "PENDING_COORDINATOR_AFTER_REPORT_VALIDATION",
+  "OwnMcp": {
+    "Transcripts": 13,
+    "Calls": 89,
+    "PassedExpectations": 88,
+    "PreservedHarnessExpectationFailures": 1,
+    "PreparedCalls": 69,
+    "PreparedCases": 21
+  },
+  "OwnClosureAssertions": 153,
+  "ReviewedOwnerSupplementAssertions": 73,
+  "OwnBusinessAdmissions": 0,
+  "Cases": [
+    {
+      "Id": "A01",
+      "Subject": "Frozen identities and exclusive ownership",
+      "Disposition": "PASS",
+      "Scope": "OWN",
+      "Evidence": "before-artifact.json;after-artifact.json;own-loaded-module-bindings.json",
+      "ResultAndLimits": "241 source/241 ZIP/76 app/66 SDK; actual25 tools; sole runtime ownership."
+    },
+    {
+      "Id": "A02",
+      "Subject": "Explicit current-fresh activation",
+      "Disposition": "REVIEWED_PASS",
+      "Scope": "OWNER_REVIEWED",
+      "Evidence": "owner-evidence-review.json;owner final17 REPORT/activation evidence",
+      "ResultAndLimits": "New-fixture activation, markers/layout and backfill reviewed; judge did not initialize or activate."
+    },
+    {
+      "Id": "A03",
+      "Subject": "Partial initialization and idempotency",
+      "Disposition": "PARTIAL",
+      "Scope": "OWNER_AND_SOURCE_REVIEWED",
+      "Evidence": "owner activation01/02;owner-evidence-review.json",
+      "ResultAndLimits": "Exact empty partial resume and repeated ready checks covered. Malformed populated layouts and concurrency fault injection unexecuted."
+    },
+    {
+      "Id": "A04",
+      "Subject": "Narrow frozen16b public boundary fence",
+      "Disposition": "REVIEWED_PASS",
+      "Scope": "OWNER_REVIEWED",
+      "Evidence": "owner fence02 evidence and REPORT",
+      "ResultAndLimits": "Public16b Open/sink reject extended NEW fixture. No old application or migration campaign."
+    },
+    {
+      "Id": "A05",
+      "Subject": "Activated offline reopen and drain",
+      "Disposition": "REVIEWED_PASS",
+      "Scope": "OWNER_REVIEWED_PLUS_OWN_REOPEN_SYNC",
+      "Evidence": "11-sync-normal-close-transcript.json;final-closure.json;owner REPORT",
+      "ResultAndLimits": "Owner one offline3x50 sale/reopen/drain; own two retained opens and exact74 receipts. Client-unavailability substitution; SQL stayed running."
+    },
+    {
+      "Id": "P01",
+      "Subject": "Canonical physical-position price",
+      "Disposition": "PASS",
+      "Scope": "OWN_READONLY_PLUS_OWNER_REVIEWED",
+      "Evidence": "02b-admin-physical-price-prefill-transcript.json;03-admin-locker-readonly-transcript.json;owner REPORT",
+      "ResultAndLimits": "Own S1=75/S2=50/A1=80 and product-price0 facts; owner earlier same-product S2=50/S3=65 then S3 replacement. No own config Save."
+    },
+    {
+      "Id": "P02",
+      "Subject": "Per-unit arithmetic and door quote",
+      "Disposition": "PASS_WITH_LIMIT",
+      "Scope": "OWN_QUOTE_CANCEL_PLUS_OWNER_REVIEWED",
+      "Evidence": "07-customer-door-price-readonly-transcript.json;08a-cancel-quote-only-transcript.json;owner-evidence-review.json",
+      "ResultAndLimits": "Own real A1 quote80 open/cancel; owner actual3x50=150 and persisted unit prices. No own confirmation; exhaustive integer overflow injection not repeated."
+    },
+    {
+      "Id": "P03",
+      "Subject": "Stocked price edit and stale quote guard",
+      "Disposition": "REVIEWED_PASS",
+      "Scope": "OWNER_REVIEWED",
+      "Evidence": "owner-evidence-review.json",
+      "ResultAndLimits": "Exact21 assertions: stocked50->55, stale150 refused before admission/send, fresh165, restore50; wallet/stock unchanged."
+    },
+    {
+      "Id": "P04",
+      "Subject": "Physical price retained after removal",
+      "Disposition": "PASS",
+      "Scope": "OWN_DRAFT_PLUS_OWNER_REVIEWED",
+      "Evidence": "02-admin-local-drafts-combo-transcript.json;02b-admin-physical-price-prefill-transcript.json;owner REPORT",
+      "ResultAndLimits": "Own product-null correctly prefills persisted50; original123 harness expectation failure preserved. Owner empty removal/replacement retains65. Contradictory direct removal-price guard source-reviewed only."
+    },
+    {
+      "Id": "P05",
+      "Subject": "Save/Cancel and missing fields",
+      "Disposition": "PASS",
+      "Scope": "OWN_DRAFTS_PLUS_OWNER_REVIEWED",
+      "Evidence": "02b-admin-physical-price-prefill-transcript.json;09-S16-native-readonly-transcript.json;final-closure.json",
+      "ResultAndLimits": "Own product/price/position drafts, refresh/cancel no business writes; owner missing/stale guards and successful atomic Saves reviewed; no positive Save replay by judge."
+    },
+    {
+      "Id": "P06",
+      "Subject": "Retired allocation/global-price bypasses",
+      "Disposition": "REVIEWED_PASS",
+      "Scope": "OWNER_REVIEWED_PLUS_OWN_ROUTE",
+      "Evidence": "owner-evidence-review.json;06-authorized-readonly-facts-and-replay-transcript.json",
+      "ResultAndLimits": "Owner retired allocation/global-price commands reject; own Allocation-to-Stock exact context and guards."
+    },
+    {
+      "Id": "P07",
+      "Subject": "Pre-feature Unknown/D10 original terms",
+      "Disposition": "REVIEWED_PASS",
+      "Scope": "OWNER_REVIEWED",
+      "Evidence": "owner-evidence-review.json",
+      "ResultAndLimits": "36 module/data-bound checks: pre-feature hold50/currentoffer75/ONE original D10Fulfilled charge50/idempotent resolution. No judge admission/D10 replay."
+    },
+    {
+      "Id": "S01",
+      "Subject": "Atomic offer/slot projection and receipts",
+      "Disposition": "PASS_WITH_LIMIT",
+      "Scope": "OWN_SELECT_PLUS_OWNER_REVIEWED",
+      "Evidence": "before-app-bound.json;after-app-bound.json;final-closure.json",
+      "ResultAndLimits": "Own74 exact six-field receipts and selected local/SQL business parity. Conflicting/out-of-order payload injection not independently exercised."
+    },
+    {
+      "Id": "S02",
+      "Subject": "Pre-feature pending payload compatibility",
+      "Disposition": "PARTIAL",
+      "Scope": "SOURCE_AND_OWNER_HISTORY_REVIEWED",
+      "Evidence": "owner current-fresh feature contract/REPORT",
+      "ResultAndLimits": "Immutable payload compatibility reviewed; no new pending-base-payload injection/broad historical replay."
+    },
+    {
+      "Id": "R01",
+      "Subject": "API persisted role/route/privacy boundary",
+      "Disposition": "PASS",
+      "Scope": "OWN_MCP_PLUS_OWNER_SERVICE_REVIEW",
+      "Evidence": "01-role-routes-admin-transcript.json;06-authorized-readonly-facts-and-replay-transcript.json;owner-evidence-review.json",
+      "ResultAndLimits": "Visitor/Common/Op/Admin denied API; Su allowed. Logout/same-correlation result redacted; owner service denials0outbound/0commit."
+    },
+    {
+      "Id": "R02",
+      "Subject": "Multiple API import plus approval",
+      "Disposition": "REVIEWED_PASS_WITH_LIMIT",
+      "Scope": "OWN_SELECTION_PLUS_OWNER_IMPORT_REVIEW",
+      "Evidence": "04-superuser-API-search-transcript.json;05-API-selection-and-real-Back-transcript.json;owner REPORT",
+      "ResultAndLimits": "Own live237 rows/multiselect, no import; owner2imports+2approvals/zero initial stock reviewed. Partial failure/occupied reimport not fault-injected."
+    },
+    {
+      "Id": "R03",
+      "Subject": "Search/language/lifetime fences",
+      "Disposition": "PASS_WITH_LIMIT",
+      "Scope": "OWN_MCP_PLUS_SOURCE_REVIEW",
+      "Evidence": "04-superuser-API-search-transcript.json;05-API-selection-and-real-Back-transcript.json;06-authorized-readonly-facts-and-replay-transcript.json",
+      "ResultAndLimits": "Own pt-BR/category query clears foreign selection, real Back/logout fences and actual300s Idle. Headers unchanged/source-reviewed; no own new wire-header capture/forced late-response injection."
+    },
+    {
+      "Id": "U01",
+      "Subject": "Real attributes, routes and history Back",
+      "Disposition": "PASS",
+      "Scope": "OWN_MCP_AND_SOURCE_REVIEW",
+      "Evidence": "01-role-routes-admin-transcript.json;05-API-selection-and-real-Back-transcript.json",
+      "ResultAndLimits": "Distinct Allocation/Admin and CatalogApi/Su transient PageViews. Actual IsBackNavigation; selected position/local123 preserved, Cancel restores50. Effective existing policies preserved."
+    },
+    {
+      "Id": "U02",
+      "Subject": "Native staff composition",
+      "Disposition": "PASS",
+      "Scope": "OWN_NATIVE_VISUAL_ONLY",
+      "Evidence": "native-frame-index.json;09-S16-native-readonly-transcript.json",
+      "ResultAndLimits": "Admin no API block; Su child/action;16 Spring/S16 scroll; Locker5x5; dark OPEN combo; no quantity mutators in Allocation. Nine1080x1872 mainframes contain2700,-200; one is honestly Idle; one extra popup region."
+    },
+    {
+      "Id": "U03",
+      "Subject": "Native customer price/ficha",
+      "Disposition": "PASS_WITH_LIMIT",
+      "Scope": "OWN_NATIVE_AND_QUOTE_PLUS_OWNER_SPRING_REVIEW",
+      "Evidence": "native/customer-Locker-A1-price80-no-modal-original.jpg;native/customer-A1-quote80-open-NOT-confirmed-original.jpg;owner-evidence-review.json",
+      "ResultAndLimits": "Own A1 product/image/80 quote. Synthetic exemplar clearly identified. Owner Spring150/offline reused; no own purchase. Touch/native Spring LED unqualified."
+    },
+    {
+      "Id": "C01",
+      "Subject": "Normal close and data/key/runtime preservation",
+      "Disposition": "PASS",
+      "Scope": "OWN",
+      "Evidence": "final-closure.json;sql-closure.json;runtime-session1;runtime-session2",
+      "ResultAndLimits": "153/153;3protected hashes;72->74 only2normal S1deadline events+2Recover audits;0ownbusiness;0workers/providers/leases/runtime;exclusive files/sharedSQLrunning. RELEASE accepted before report work."
+    }
+  ],
+  "Deferred": [
+    "Old-installation migration maintenance",
+    "Catalog artwork/help redesign"
+  ],
+  "PendingOrUnqualified": [
+    "Normal prepared activation/coordinator publication",
+    "Physical touch and real PCB/native Spring LED state",
+    "Malformed/populated metadata/concurrent initialization fault injection",
+    "Partial live API failure/late-network fault injection",
+    "Pending-base-payload conflict/out-of-order injection"
+  ]
+}

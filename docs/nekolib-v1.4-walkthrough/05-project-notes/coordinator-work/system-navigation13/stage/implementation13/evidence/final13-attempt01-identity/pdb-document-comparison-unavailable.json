@@ -1,0 +1,6 @@
+{
+  "Passed": false,
+  "Status": "UNAVAILABLE",
+  "Scope": "Historical helper only; no acceptance inference.",
+  "Reason": "Release Directory.Build.props uses DebugType none. External and embedded consumer PDB document comparison is unavailable. Initial empty counts were not a pass."
+}

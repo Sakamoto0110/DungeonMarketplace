@@ -1,0 +1,844 @@
+{
+  "RunId": "fresh-green-serial-focused-20261125",
+  "GeneratedUtc": "2026-11-25T15:30:29.8722922+00:00",
+  "SqlDatabase": "DungeonMarketplace_CoreData_9ae29e2b43e1",
+  "LoginName": "dmp_core_9ae29e2b43e1",
+  "RunComplete": true,
+  "ExpectedCases": 4,
+  "Passed": true,
+  "Cases": [
+    {
+      "Id": "I-SERIAL-PEERS",
+      "Name": "Real paired COM with explicit substitute peers and persisted quarantine",
+      "Passed": true,
+      "ElapsedMs": 4617,
+      "Dependencies": {
+        "Access": "Not exercised; fixture infrastructure only",
+        "Sql": "Provisioned only; not an adapter assertion",
+        "Board": "Real paired COM / explicit substitute peer",
+        "Catalog": "Substitute source / real SQL master when exercised",
+        "Clock": "Actual monotonic ACK pacing and wall clock"
+      },
+      "Evidence": {
+        "Cases": [
+          {
+            "Board": "PCB-A",
+            "Mode": "accepted",
+            "Outcome": "Accepted",
+            "Commands": 1,
+            "Probes": 1,
+            "PeerCommands": 1,
+            "PeerAccepted": 1,
+            "Classification": "Real paired COM / substitute scripted peer; no corrected emulator claim"
+          },
+          {
+            "Board": "PCB-A",
+            "Mode": "rejected",
+            "Outcome": "NoEffectProven",
+            "Commands": 1,
+            "Probes": 1,
+            "PeerCommands": 1,
+            "PeerAccepted": 0,
+            "Classification": "Real paired COM / substitute scripted peer; no corrected emulator claim"
+          },
+          {
+            "Board": "PCB-A",
+            "Mode": "late",
+            "Outcome": "Unknown",
+            "Commands": 1,
+            "Probes": 1,
+            "PeerCommands": 1,
+            "PeerAccepted": 1,
+            "Classification": "Real paired COM / substitute scripted peer; no corrected emulator claim"
+          },
+          {
+            "Board": "PCB-A",
+            "Mode": "extra",
+            "Outcome": "Unknown",
+            "Commands": 1,
+            "Probes": 1,
+            "PeerCommands": 1,
+            "PeerAccepted": 1,
+            "Classification": "Real paired COM / substitute scripted peer; no corrected emulator claim"
+          },
+          {
+            "Board": "PCB-B",
+            "Mode": "accepted",
+            "Outcome": "Accepted",
+            "Commands": 1,
+            "Probes": 1,
+            "PeerCommands": 1,
+            "PeerAccepted": 1,
+            "Classification": "Real paired COM / substitute scripted peer; no corrected emulator claim"
+          },
+          {
+            "Board": "PCB-B",
+            "Mode": "rejected",
+            "Outcome": "NoEffectProven",
+            "Commands": 1,
+            "Probes": 1,
+            "PeerCommands": 1,
+            "PeerAccepted": 0,
+            "Classification": "Real paired COM / substitute scripted peer; no corrected emulator claim"
+          },
+          {
+            "Board": "PCB-B",
+            "Mode": "late",
+            "Outcome": "Unknown",
+            "Commands": 1,
+            "Probes": 1,
+            "PeerCommands": 1,
+            "PeerAccepted": 1,
+            "Classification": "Real paired COM / substitute scripted peer; no corrected emulator claim"
+          },
+          {
+            "Board": "PCB-B",
+            "Mode": "wrong-sequence",
+            "Outcome": "Unknown",
+            "Commands": 1,
+            "Probes": 1,
+            "PeerCommands": 1,
+            "PeerAccepted": 1,
+            "Classification": "Real paired COM / substitute scripted peer; no corrected emulator claim"
+          },
+          {
+            "Board": "PCB-B",
+            "Mode": "wrong-opcode",
+            "Outcome": "Unknown",
+            "Commands": 1,
+            "Probes": 1,
+            "PeerCommands": 1,
+            "PeerAccepted": 1,
+            "Classification": "Real paired COM / substitute scripted peer; no corrected emulator claim"
+          },
+          {
+            "Board": "PCB-B",
+            "Mode": "crc",
+            "Outcome": "Unknown",
+            "Commands": 1,
+            "Probes": 1,
+            "PeerCommands": 1,
+            "PeerAccepted": 1,
+            "Classification": "Real paired COM / substitute scripted peer; no corrected emulator claim"
+          },
+          {
+            "Board": "PCB-B",
+            "Mode": "extra",
+            "Outcome": "Unknown",
+            "Commands": 1,
+            "Probes": 1,
+            "PeerCommands": 1,
+            "PeerAccepted": 1,
+            "Classification": "Real paired COM / substitute scripted peer; no corrected emulator claim"
+          }
+        ],
+        "StrictProbe": true,
+        "MalformedJournalRejected": true,
+        "DuplicateConfigurationRejected": true,
+        "TrafficFile": "serial-substitute-traffic.json",
+        "Sql": "Provisioned but not used by these adapter cases",
+        "Gui": "None"
+      }
+    },
+    {
+      "Id": "I-SERIAL-PARTIAL",
+      "Name": "Real COM peer partial Spring through durable holds/recovery/D10",
+      "Passed": true,
+      "ElapsedMs": 6628,
+      "Dependencies": {
+        "Access": "Real ACE 16 x64",
+        "Sql": "Real dedicated SQL Server",
+        "Board": "Real paired COM / explicit substitute peer",
+        "Catalog": "Substitute source / real SQL master when exercised",
+        "Clock": "Actual monotonic ACK pacing and wall clock"
+      },
+      "Evidence": {
+        "Purchase": "db0200c1-9028-4d55-9d65-49d8c839b051",
+        "UnknownAttempt": "5c3db354-6635-4af5-8efe-688b52301803",
+        "Before": {
+          "UserId": "6b90c616-366e-4afc-ba56-67bb07ba6bc0",
+          "PostedCredits": 990,
+          "HeldCredits": 10,
+          "AvailableCredits": 980
+        },
+        "After": {
+          "UserId": "6b90c616-366e-4afc-ba56-67bb07ba6bc0",
+          "PostedCredits": 980,
+          "HeldCredits": 0,
+          "AvailableCredits": 980
+        },
+        "OnHand": 1,
+        "OriginalPrice": 10,
+        "LaterPrice": 99,
+        "Resolution": "d469291b-9d27-4189-a7eb-16326d147536",
+        "Commands": [
+          {
+            "BoardId": "PCB-A",
+            "ActuationCommands": 2,
+            "ReadOnlyProbes": 1,
+            "ActuationTxBytes": 60,
+            "ProbeTxBytes": 7,
+            "ResynchronizationTxBytes": 0,
+            "RxBytes": 61,
+            "Quarantined": true
+          }
+        ],
+        "PeerConsumed": 2,
+        "Projection": {
+          "Receipts": 34,
+          "LedgerEntries": 3,
+          "ActiveHeldCredits": 0,
+          "PostedCredits": 980,
+          "OnHand": 1,
+          "Attempts": 2,
+          "Resolutions": 1,
+          "Audits": 19,
+          "ExactEventBytesAndHashes": true,
+          "StreamVersions": {
+            "account:1828e57a-7523-4cc5-b3a6-0568e9a2ddcb": 1,
+            "account:6b90c616-366e-4afc-ba56-67bb07ba6bc0": 1,
+            "account:b1a24c53-643e-47ba-b63b-f4d319fcaf74": 1,
+            "account:d577e4ae-b166-41bc-abbc-963b141cd492": 1,
+            "audit:fed19ced-f1c3-4d7a-beb0-f2757db9afe2": 1,
+            "product:a69e6d35-d74c-41a6-9398-c97e130df1cb": 4,
+            "purchase:db0200c1-9028-4d55-9d65-49d8c839b051": 7,
+            "slot:ffb67387-2c4c-4d81-9dd4-a47f3dfd2fd2": 10,
+            "wallet:6b90c616-366e-4afc-ba56-67bb07ba6bc0": 8
+          },
+          "ActuationCommands": 2,
+          "ReadOnlyProbes": 1
+        },
+        "Classification": "Real ACE/SQL and paired COM / explicit consuming-but-silent substitute peer; source catalog substituted; no emulator claim"
+      }
+    },
+    {
+      "Id": "I-SERIAL-ACK-GAP",
+      "Name": "Real COM ACK followed by local commit failure preserves marker/evidence",
+      "Passed": true,
+      "ElapsedMs": 2556,
+      "Dependencies": {
+        "Access": "Real ACE 16 x64",
+        "Sql": "Real dedicated SQL Server",
+        "Board": "Real paired COM / explicit substitute peer",
+        "Catalog": "Substitute source / real SQL master when exercised",
+        "Clock": "Actual monotonic ACK pacing and wall clock"
+      },
+      "Evidence": {
+        "Attempt": "31baf2c2-487e-489e-93f4-dfd32821eb3e",
+        "ActualAckHex": "4F4B3B0D0A",
+        "Commands": [
+          {
+            "BoardId": "PCB-A",
+            "ActuationCommands": 1,
+            "ReadOnlyProbes": 1,
+            "ActuationTxBytes": 30,
+            "ProbeTxBytes": 7,
+            "ResynchronizationTxBytes": 0,
+            "RxBytes": 61,
+            "Quarantined": false
+          }
+        ],
+        "HeldCredits": 10,
+        "PostedCredits": 1000,
+        "Projection": {
+          "Receipts": 19,
+          "LedgerEntries": 1,
+          "ActiveHeldCredits": 10,
+          "PostedCredits": 1000,
+          "OnHand": 3,
+          "Attempts": 1,
+          "Resolutions": 0,
+          "Audits": 12,
+          "ExactEventBytesAndHashes": true,
+          "StreamVersions": {
+            "account:0b7880ff-802e-4014-91f1-e232a4f7ef5a": 1,
+            "account:7628c866-8849-48f3-bf7b-b2c002469847": 1,
+            "account:9d4462e7-b112-4263-9752-39659ee57af8": 1,
+            "account:d58f795e-8f0d-462d-8310-f91e51af59e5": 1,
+            "product:a69e6d35-d74c-41a6-9398-c97e130df1cb": 3,
+            "purchase:355734b2-6885-4ac6-9153-42e8bb7406ab": 3,
+            "slot:d321116d-f2bd-45bc-baed-c304c30349e9": 5,
+            "wallet:0b7880ff-802e-4014-91f1-e232a4f7ef5a": 4
+          },
+          "ActuationCommands": 1,
+          "ReadOnlyProbes": 1
+        },
+        "Classification": "Real ACE/SQL and paired COM / substitute ACK peer; injected local precommit failure, not native process crash"
+      }
+    },
+    {
+      "Id": "I-SERIAL-STATE",
+      "Name": "Read-only PCB-B state validates correlation and cannot rearm quarantine",
+      "Passed": true,
+      "ElapsedMs": 1292,
+      "Dependencies": {
+        "Access": "Real ACE 16 x64",
+        "Sql": "Real dedicated SQL Server",
+        "Board": "Real paired COM / explicit substitute peer",
+        "Catalog": "Substitute source / real SQL master when exercised",
+        "Clock": "Actual monotonic ACK pacing and wall clock"
+      },
+      "Evidence": {
+        "Cases": [
+          {
+            "Mode": "valid",
+            "State": {
+              "Address": 0,
+              "On": true,
+              "Rgba": 16711935,
+              "RemainingMs": 1200,
+              "ObservedUtc": "2026-11-25T15:30:28.6967436+00:00"
+            },
+            "Counters": [
+              {
+                "BoardId": "PCB-B",
+                "ActuationCommands": 0,
+                "ReadOnlyProbes": 2,
+                "ActuationTxBytes": 0,
+                "ProbeTxBytes": 14,
+                "ResynchronizationTxBytes": 0,
+                "RxBytes": 197,
+                "Quarantined": false
+              }
+            ],
+            "StateQueries": 1,
+            "PeerActuations": 0,
+            "Traffic": [
+              {
+                "Utc": "2026-11-25T15:30:28.5887973+00:00",
+                "MonotonicTimestamp": 746644900113,
+                "BoardId": "PCB-B",
+                "Port": "COM3",
+                "Direction": "TX",
+                "Purpose": "Probe",
+                "AttemptId": null,
+                "Hex": "A55A020012908F"
+              },
+              {
+                "Utc": "2026-11-25T15:30:28.6501396+00:00",
+                "MonotonicTimestamp": 746645513536,
+                "BoardId": "PCB-B",
+                "Port": "COM3",
+                "Direction": "RX",
+                "Purpose": "Probe",
+                "AttemptId": null,
+                "Hex": "A55A0A00920105055043422D420AEF"
+              },
+              {
+                "Utc": "2026-11-25T15:30:28.6608363+00:00",
+                "MonotonicTimestamp": 746645620501,
+                "BoardId": "PCB-B",
+                "Port": "COM3",
+                "Direction": "TX",
+                "Purpose": "StateProbe",
+                "AttemptId": null,
+                "Hex": "A55A02011193DD"
+              },
+              {
+                "Utc": "2026-11-25T15:30:28.6963864+00:00",
+                "MonotonicTimestamp": 746645976003,
+                "BoardId": "PCB-B",
+                "Port": "COM3",
+                "Direction": "RX",
+                "Purpose": "StateProbe",
+                "AttemptId": null,
+                "Hex": "A55AB101910100FF00FF04B0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000292D"
+              }
+            ],
+            "Classification": "Actual paired COM3/COM4 and explicit scripted state peer; no emulator or physical LED assertion"
+          },
+          {
+            "Mode": "sequence",
+            "State": null,
+            "Counters": [
+              {
+                "BoardId": "PCB-B",
+                "ActuationCommands": 0,
+                "ReadOnlyProbes": 2,
+                "ActuationTxBytes": 0,
+                "ProbeTxBytes": 14,
+                "ResynchronizationTxBytes": 0,
+                "RxBytes": 197,
+                "Quarantined": true
+              }
+            ],
+            "StateQueries": 1,
+            "PeerActuations": 0,
+            "Traffic": [
+              {
+                "Utc": "2026-11-25T15:30:28.7179321+00:00",
+                "MonotonicTimestamp": 746646191460,
+                "BoardId": "PCB-B",
+                "Port": "COM3",
+                "Direction": "TX",
+                "Purpose": "Probe",
+                "AttemptId": null,
+                "Hex": "A55A020012908F"
+              },
+              {
+                "Utc": "2026-11-25T15:30:28.757448+00:00",
+                "MonotonicTimestamp": 746646586622,
+                "BoardId": "PCB-B",
+                "Port": "COM3",
+                "Direction": "RX",
+                "Purpose": "Probe",
+                "AttemptId": null,
+                "Hex": "A55A0A00920105055043422D420AEF"
+              },
+              {
+                "Utc": "2026-11-25T15:30:28.7679069+00:00",
+                "MonotonicTimestamp": 746646691208,
+                "BoardId": "PCB-B",
+                "Port": "COM3",
+                "Direction": "TX",
+                "Purpose": "StateProbe",
+                "AttemptId": null,
+                "Hex": "A55A02011193DD"
+              },
+              {
+                "Utc": "2026-11-25T15:30:28.8191554+00:00",
+                "MonotonicTimestamp": 746647203695,
+                "BoardId": "PCB-B",
+                "Port": "COM3",
+                "Direction": "RX",
+                "Purpose": "StateProbe",
+                "AttemptId": null,
+                "Hex": "A55AB102910100FF00FF04B00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000008498"
+              }
+            ],
+            "Classification": "Actual paired COM3/COM4 and explicit scripted state peer; no emulator or physical LED assertion"
+          },
+          {
+            "Mode": "opcode",
+            "State": null,
+            "Counters": [
+              {
+                "BoardId": "PCB-B",
+                "ActuationCommands": 0,
+                "ReadOnlyProbes": 2,
+                "ActuationTxBytes": 0,
+                "ProbeTxBytes": 14,
+                "ResynchronizationTxBytes": 0,
+                "RxBytes": 197,
+                "Quarantined": true
+              }
+            ],
+            "StateQueries": 1,
+            "PeerActuations": 0,
+            "Traffic": [
+              {
+                "Utc": "2026-11-25T15:30:28.8408145+00:00",
+                "MonotonicTimestamp": 746647420284,
+                "BoardId": "PCB-B",
+                "Port": "COM3",
+                "Direction": "TX",
+                "Purpose": "Probe",
+                "AttemptId": null,
+                "Hex": "A55A020012908F"
+              },
+              {
+                "Utc": "2026-11-25T15:30:28.8973161+00:00",
+                "MonotonicTimestamp": 746647985300,
+                "BoardId": "PCB-B",
+                "Port": "COM3",
+                "Direction": "RX",
+                "Purpose": "Probe",
+                "AttemptId": null,
+                "Hex": "A55A0A00920105055043422D420AEF"
+              },
+              {
+                "Utc": "2026-11-25T15:30:28.907853+00:00",
+                "MonotonicTimestamp": 746648090679,
+                "BoardId": "PCB-B",
+                "Port": "COM3",
+                "Direction": "TX",
+                "Purpose": "StateProbe",
+                "AttemptId": null,
+                "Hex": "A55A02011193DD"
+              },
+              {
+                "Utc": "2026-11-25T15:30:28.9601717+00:00",
+                "MonotonicTimestamp": 746648613855,
+                "BoardId": "PCB-B",
+                "Port": "COM3",
+                "Direction": "RX",
+                "Purpose": "StateProbe",
+                "AttemptId": null,
+                "Hex": "A55AB101900100FF00FF04B0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000D567"
+              }
+            ],
+            "Classification": "Actual paired COM3/COM4 and explicit scripted state peer; no emulator or physical LED assertion"
+          },
+          {
+            "Mode": "length",
+            "State": null,
+            "Counters": [
+              {
+                "BoardId": "PCB-B",
+                "ActuationCommands": 0,
+                "ReadOnlyProbes": 2,
+                "ActuationTxBytes": 0,
+                "ProbeTxBytes": 14,
+                "ResynchronizationTxBytes": 0,
+                "RxBytes": 196,
+                "Quarantined": true
+              }
+            ],
+            "StateQueries": 1,
+            "PeerActuations": 0,
+            "Traffic": [
+              {
+                "Utc": "2026-11-25T15:30:28.9829283+00:00",
+                "MonotonicTimestamp": 746648841420,
+                "BoardId": "PCB-B",
+                "Port": "COM3",
+                "Direction": "TX",
+                "Purpose": "Probe",
+                "AttemptId": null,
+                "Hex": "A55A020012908F"
+              },
+              {
+                "Utc": "2026-11-25T15:30:29.0376977+00:00",
+                "MonotonicTimestamp": 746649389119,
+                "BoardId": "PCB-B",
+                "Port": "COM3",
+                "Direction": "RX",
+                "Purpose": "Probe",
+                "AttemptId": null,
+                "Hex": "A55A0A00920105055043422D420AEF"
+              },
+              {
+                "Utc": "2026-11-25T15:30:29.0468868+00:00",
+                "MonotonicTimestamp": 746649481007,
+                "BoardId": "PCB-B",
+                "Port": "COM3",
+                "Direction": "TX",
+                "Purpose": "StateProbe",
+                "AttemptId": null,
+                "Hex": "A55A02011193DD"
+              },
+              {
+                "Utc": "2026-11-25T15:30:29.0981198+00:00",
+                "MonotonicTimestamp": 746649993341,
+                "BoardId": "PCB-B",
+                "Port": "COM3",
+                "Direction": "RX",
+                "Purpose": "StateProbe",
+                "AttemptId": null,
+                "Hex": "A55AB001910100FF00FF04B00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000E17B"
+              }
+            ],
+            "Classification": "Actual paired COM3/COM4 and explicit scripted state peer; no emulator or physical LED assertion"
+          },
+          {
+            "Mode": "crc",
+            "State": null,
+            "Counters": [
+              {
+                "BoardId": "PCB-B",
+                "ActuationCommands": 0,
+                "ReadOnlyProbes": 2,
+                "ActuationTxBytes": 0,
+                "ProbeTxBytes": 14,
+                "ResynchronizationTxBytes": 0,
+                "RxBytes": 197,
+                "Quarantined": true
+              }
+            ],
+            "StateQueries": 1,
+            "PeerActuations": 0,
+            "Traffic": [
+              {
+                "Utc": "2026-11-25T15:30:29.1189668+00:00",
+                "MonotonicTimestamp": 746650201810,
+                "BoardId": "PCB-B",
+                "Port": "COM3",
+                "Direction": "TX",
+                "Purpose": "Probe",
+                "AttemptId": null,
+                "Hex": "A55A020012908F"
+              },
+              {
+                "Utc": "2026-11-25T15:30:29.1749253+00:00",
+                "MonotonicTimestamp": 746650761395,
+                "BoardId": "PCB-B",
+                "Port": "COM3",
+                "Direction": "RX",
+                "Purpose": "Probe",
+                "AttemptId": null,
+                "Hex": "A55A0A00920105055043422D420AEF"
+              },
+              {
+                "Utc": "2026-11-25T15:30:29.1861104+00:00",
+                "MonotonicTimestamp": 746650873248,
+                "BoardId": "PCB-B",
+                "Port": "COM3",
+                "Direction": "TX",
+                "Purpose": "StateProbe",
+                "AttemptId": null,
+                "Hex": "A55A02011193DD"
+              },
+              {
+                "Utc": "2026-11-25T15:30:29.235476+00:00",
+                "MonotonicTimestamp": 746651366912,
+                "BoardId": "PCB-B",
+                "Port": "COM3",
+                "Direction": "RX",
+                "Purpose": "StateProbe",
+                "AttemptId": null,
+                "Hex": "A55AB101910100FF00FF04B0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000292C"
+              }
+            ],
+            "Classification": "Actual paired COM3/COM4 and explicit scripted state peer; no emulator or physical LED assertion"
+          },
+          {
+            "Mode": "noise",
+            "State": null,
+            "Counters": [
+              {
+                "BoardId": "PCB-B",
+                "ActuationCommands": 0,
+                "ReadOnlyProbes": 2,
+                "ActuationTxBytes": 0,
+                "ProbeTxBytes": 14,
+                "ResynchronizationTxBytes": 0,
+                "RxBytes": 198,
+                "Quarantined": true
+              }
+            ],
+            "StateQueries": 1,
+            "PeerActuations": 0,
+            "Traffic": [
+              {
+                "Utc": "2026-11-25T15:30:29.3348132+00:00",
+                "MonotonicTimestamp": 746652360274,
+                "BoardId": "PCB-B",
+                "Port": "COM3",
+                "Direction": "TX",
+                "Purpose": "Probe",
+                "AttemptId": null,
+                "Hex": "A55A020012908F"
+              },
+              {
+                "Utc": "2026-11-25T15:30:29.3918401+00:00",
+                "MonotonicTimestamp": 746652930549,
+                "BoardId": "PCB-B",
+                "Port": "COM3",
+                "Direction": "RX",
+                "Purpose": "Probe",
+                "AttemptId": null,
+                "Hex": "A55A0A00920105055043422D420AEF"
+              },
+              {
+                "Utc": "2026-11-25T15:30:29.4019189+00:00",
+                "MonotonicTimestamp": 746653031329,
+                "BoardId": "PCB-B",
+                "Port": "COM3",
+                "Direction": "TX",
+                "Purpose": "StateProbe",
+                "AttemptId": null,
+                "Hex": "A55A02011193DD"
+              },
+              {
+                "Utc": "2026-11-25T15:30:29.4537249+00:00",
+                "MonotonicTimestamp": 746653549394,
+                "BoardId": "PCB-B",
+                "Port": "COM3",
+                "Direction": "RX",
+                "Purpose": "StateProbe",
+                "AttemptId": null,
+                "Hex": "00A55AB101910100FF00FF04B0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000292D"
+              }
+            ],
+            "Classification": "Actual paired COM3/COM4 and explicit scripted state peer; no emulator or physical LED assertion"
+          },
+          {
+            "Mode": "extra",
+            "State": null,
+            "Counters": [
+              {
+                "BoardId": "PCB-B",
+                "ActuationCommands": 0,
+                "ReadOnlyProbes": 2,
+                "ActuationTxBytes": 0,
+                "ProbeTxBytes": 14,
+                "ResynchronizationTxBytes": 0,
+                "RxBytes": 379,
+                "Quarantined": true
+              }
+            ],
+            "StateQueries": 1,
+            "PeerActuations": 0,
+            "Traffic": [
+              {
+                "Utc": "2026-11-25T15:30:29.4748377+00:00",
+                "MonotonicTimestamp": 746653760516,
+                "BoardId": "PCB-B",
+                "Port": "COM3",
+                "Direction": "TX",
+                "Purpose": "Probe",
+                "AttemptId": null,
+                "Hex": "A55A020012908F"
+              },
+              {
+                "Utc": "2026-11-25T15:30:29.5298728+00:00",
+                "MonotonicTimestamp": 746654310873,
+                "BoardId": "PCB-B",
+                "Port": "COM3",
+                "Direction": "RX",
+                "Purpose": "Probe",
+                "AttemptId": null,
+                "Hex": "A55A0A00920105055043422D420AEF"
+              },
+              {
+                "Utc": "2026-11-25T15:30:29.5409086+00:00",
+                "MonotonicTimestamp": 746654421227,
+                "BoardId": "PCB-B",
+                "Port": "COM3",
+                "Direction": "TX",
+                "Purpose": "StateProbe",
+                "AttemptId": null,
+                "Hex": "A55A02011193DD"
+              },
+              {
+                "Utc": "2026-11-25T15:30:29.5919874+00:00",
+                "MonotonicTimestamp": 746654932021,
+                "BoardId": "PCB-B",
+                "Port": "COM3",
+                "Direction": "RX",
+                "Purpose": "StateProbe",
+                "AttemptId": null,
+                "Hex": "A55AB101910100FF00FF04B0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000292DA55AB101910100FF00FF04B0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000292D"
+              }
+            ],
+            "Classification": "Actual paired COM3/COM4 and explicit scripted state peer; no emulator or physical LED assertion"
+          },
+          {
+            "Mode": "partial-tail",
+            "State": null,
+            "Counters": [
+              {
+                "BoardId": "PCB-B",
+                "ActuationCommands": 0,
+                "ReadOnlyProbes": 2,
+                "ActuationTxBytes": 0,
+                "ProbeTxBytes": 14,
+                "ResynchronizationTxBytes": 0,
+                "RxBytes": 198,
+                "Quarantined": true
+              }
+            ],
+            "StateQueries": 1,
+            "PeerActuations": 0,
+            "Traffic": [
+              {
+                "Utc": "2026-11-25T15:30:29.6138321+00:00",
+                "MonotonicTimestamp": 746655150462,
+                "BoardId": "PCB-B",
+                "Port": "COM3",
+                "Direction": "TX",
+                "Purpose": "Probe",
+                "AttemptId": null,
+                "Hex": "A55A020012908F"
+              },
+              {
+                "Utc": "2026-11-25T15:30:29.6686003+00:00",
+                "MonotonicTimestamp": 746655698154,
+                "BoardId": "PCB-B",
+                "Port": "COM3",
+                "Direction": "RX",
+                "Purpose": "Probe",
+                "AttemptId": null,
+                "Hex": "A55A0A00920105055043422D420AEF"
+              },
+              {
+                "Utc": "2026-11-25T15:30:29.6789207+00:00",
+                "MonotonicTimestamp": 746655801350,
+                "BoardId": "PCB-B",
+                "Port": "COM3",
+                "Direction": "TX",
+                "Purpose": "StateProbe",
+                "AttemptId": null,
+                "Hex": "A55A02011193DD"
+              },
+              {
+                "Utc": "2026-11-25T15:30:29.7309597+00:00",
+                "MonotonicTimestamp": 746656321810,
+                "BoardId": "PCB-B",
+                "Port": "COM3",
+                "Direction": "RX",
+                "Purpose": "StateProbe",
+                "AttemptId": null,
+                "Hex": "A55AB101910100FF00FF04B0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000292DA5"
+              }
+            ],
+            "Classification": "Actual paired COM3/COM4 and explicit scripted state peer; no emulator or physical LED assertion"
+          },
+          {
+            "Mode": "invalid-on",
+            "State": null,
+            "Counters": [
+              {
+                "BoardId": "PCB-B",
+                "ActuationCommands": 0,
+                "ReadOnlyProbes": 2,
+                "ActuationTxBytes": 0,
+                "ProbeTxBytes": 14,
+                "ResynchronizationTxBytes": 0,
+                "RxBytes": 197,
+                "Quarantined": true
+              }
+            ],
+            "StateQueries": 1,
+            "PeerActuations": 0,
+            "Traffic": [
+              {
+                "Utc": "2026-11-25T15:30:29.7527689+00:00",
+                "MonotonicTimestamp": 746656539830,
+                "BoardId": "PCB-B",
+                "Port": "COM3",
+                "Direction": "TX",
+                "Purpose": "Probe",
+                "AttemptId": null,
+                "Hex": "A55A020012908F"
+              },
+              {
+                "Utc": "2026-11-25T15:30:29.8097434+00:00",
+                "MonotonicTimestamp": 746657109587,
+                "BoardId": "PCB-B",
+                "Port": "COM3",
+                "Direction": "RX",
+                "Purpose": "Probe",
+                "AttemptId": null,
+                "Hex": "A55A0A00920105055043422D420AEF"
+              },
+              {
+                "Utc": "2026-11-25T15:30:29.8201608+00:00",
+                "MonotonicTimestamp": 746657213750,
+                "BoardId": "PCB-B",
+                "Port": "COM3",
+                "Direction": "TX",
+                "Purpose": "StateProbe",
+                "AttemptId": null,
+                "Hex": "A55A02011193DD"
+              },
+              {
+                "Utc": "2026-11-25T15:30:29.856409+00:00",
+                "MonotonicTimestamp": 746657576237,
+                "BoardId": "PCB-B",
+                "Port": "COM3",
+                "Direction": "RX",
+                "Purpose": "StateProbe",
+                "AttemptId": null,
+                "Hex": "A55AB101910200FF00FF04B000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000037CA"
+              }
+            ],
+            "Classification": "Actual paired COM3/COM4 and explicit scripted state peer; no emulator or physical LED assertion"
+          }
+        ],
+        "Sql": "Dedicated SQL fixture provisioned but not used for these transport-only cases",
+        "Gui": "None"
+      }
+    }
+  ]
+}

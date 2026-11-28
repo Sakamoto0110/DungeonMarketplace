@@ -1,0 +1,58 @@
+Window: "NEKO MARKETPLACE — Demonstração", App: DungeonMarketplace.Desktop.exe.
+	0 window NEKO MARKETPLACE — Demonstração Secondary Actions: Raise
+		1 title bar (settable, string) Value: NEKO MARKETPLACE — Demonstração
+			2 menu bar System ID: MenuBar
+				3 menu item System
+			4 button Minimize
+			5 button Restore
+			6 button Close
+		7 text N
+		8 text NEKO
+		9 text MARKETPLACE
+		10 button ♙ Entrar ID: AccountButton
+			11 text ♙ Entrar
+		12 text POSTO DA GUILDA · TERMINAL 01
+		13 text DEMONSTRAÇÃO
+		14 custom ID: HomePage
+			15 pane
+				16 text BEM-VINDO AO POSTO DA GUILDA
+				17 text Toda jornada começa com uma escolha.
+				18 text Suprimentos para seguir. Exemplares para descobrir.
+				19 button
+					20 text ♧
+					21 text SPRING
+					22 text Abasteça a mochila.
+					23 text Poções, munição e provisões nos canais disponíveis.
+				24 button
+					25 text ▦
+					26 text LOCKER
+					27 text Escolha seu exemplar.
+					28 text Criaturas e equipamentos com identidade própria.
+				29 text Uma loja. Duas formas de encontrar o que acompanha você.
+		30 button ⌂ Início
+			31 text ⌂ Início
+		32 button ♙ Minha conta
+			33 text ♙ Minha conta
+		34 text AMBIENTE DE DEMONSTRAÇÃO
+		35 button ↓
+			36 text ↓
+		37 button (disabled) ⌁ Sistema ID: StaffButton
+			38 text (disabled) ⌁ Sistema
+
+Document text: ```
+BEM-VINDO AO POSTO DA GUILDA
+Toda jornada
+começa com uma
+escolha.
+Suprimentos para seguir. Exemplares para descobrir.
+♧
+SPRING
+Abasteça a mochila.
+Poções, munição e provisões nos canais disponíveis.
+▦
+LOCKER
+Escolha seu exemplar.
+Criaturas e equipamentos com identidade própria.
+Uma loja. Duas formas de encontrar
+o que acompanha você.
+```

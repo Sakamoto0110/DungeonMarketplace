@@ -1,0 +1,290 @@
+{
+  "RunId": "integrations-serial-sub-attempt-02",
+  "GeneratedUtc": "2026-11-25T01:24:40.3560383+00:00",
+  "SqlDatabase": "DungeonMarketplace_CoreData_5e0934f8aadb",
+  "LoginName": "dmp_core_5e0934f8aadb",
+  "RunComplete": true,
+  "ExpectedCases": 4,
+  "Passed": true,
+  "Cases": [
+    {
+      "Id": "I-SERIAL-PEERS",
+      "Name": "Real paired COM with explicit substitute peers and persisted quarantine",
+      "Passed": true,
+      "ElapsedMs": 4660,
+      "Dependencies": {
+        "Access": "Not exercised; fixture infrastructure only",
+        "Sql": "Provisioned only; not an adapter assertion",
+        "Board": "Real paired COM / explicit substitute peer",
+        "Catalog": "Substitute source / real SQL master when exercised",
+        "Clock": "Actual monotonic ACK pacing and wall clock"
+      },
+      "Evidence": {
+        "Cases": [
+          {
+            "Board": "PCB-A",
+            "Mode": "accepted",
+            "Outcome": "Accepted",
+            "Commands": 1,
+            "Probes": 1,
+            "PeerCommands": 1,
+            "PeerAccepted": 1,
+            "Classification": "Real paired COM / substitute scripted peer; no corrected emulator claim"
+          },
+          {
+            "Board": "PCB-A",
+            "Mode": "rejected",
+            "Outcome": "NoEffectProven",
+            "Commands": 1,
+            "Probes": 1,
+            "PeerCommands": 1,
+            "PeerAccepted": 0,
+            "Classification": "Real paired COM / substitute scripted peer; no corrected emulator claim"
+          },
+          {
+            "Board": "PCB-A",
+            "Mode": "late",
+            "Outcome": "Unknown",
+            "Commands": 1,
+            "Probes": 1,
+            "PeerCommands": 1,
+            "PeerAccepted": 1,
+            "Classification": "Real paired COM / substitute scripted peer; no corrected emulator claim"
+          },
+          {
+            "Board": "PCB-A",
+            "Mode": "extra",
+            "Outcome": "Unknown",
+            "Commands": 1,
+            "Probes": 1,
+            "PeerCommands": 1,
+            "PeerAccepted": 1,
+            "Classification": "Real paired COM / substitute scripted peer; no corrected emulator claim"
+          },
+          {
+            "Board": "PCB-B",
+            "Mode": "accepted",
+            "Outcome": "Accepted",
+            "Commands": 1,
+            "Probes": 1,
+            "PeerCommands": 1,
+            "PeerAccepted": 1,
+            "Classification": "Real paired COM / substitute scripted peer; no corrected emulator claim"
+          },
+          {
+            "Board": "PCB-B",
+            "Mode": "rejected",
+            "Outcome": "NoEffectProven",
+            "Commands": 1,
+            "Probes": 1,
+            "PeerCommands": 1,
+            "PeerAccepted": 0,
+            "Classification": "Real paired COM / substitute scripted peer; no corrected emulator claim"
+          },
+          {
+            "Board": "PCB-B",
+            "Mode": "late",
+            "Outcome": "Unknown",
+            "Commands": 1,
+            "Probes": 1,
+            "PeerCommands": 1,
+            "PeerAccepted": 1,
+            "Classification": "Real paired COM / substitute scripted peer; no corrected emulator claim"
+          },
+          {
+            "Board": "PCB-B",
+            "Mode": "wrong-sequence",
+            "Outcome": "Unknown",
+            "Commands": 1,
+            "Probes": 1,
+            "PeerCommands": 1,
+            "PeerAccepted": 1,
+            "Classification": "Real paired COM / substitute scripted peer; no corrected emulator claim"
+          },
+          {
+            "Board": "PCB-B",
+            "Mode": "wrong-opcode",
+            "Outcome": "Unknown",
+            "Commands": 1,
+            "Probes": 1,
+            "PeerCommands": 1,
+            "PeerAccepted": 1,
+            "Classification": "Real paired COM / substitute scripted peer; no corrected emulator claim"
+          },
+          {
+            "Board": "PCB-B",
+            "Mode": "crc",
+            "Outcome": "Unknown",
+            "Commands": 1,
+            "Probes": 1,
+            "PeerCommands": 1,
+            "PeerAccepted": 1,
+            "Classification": "Real paired COM / substitute scripted peer; no corrected emulator claim"
+          },
+          {
+            "Board": "PCB-B",
+            "Mode": "extra",
+            "Outcome": "Unknown",
+            "Commands": 1,
+            "Probes": 1,
+            "PeerCommands": 1,
+            "PeerAccepted": 1,
+            "Classification": "Real paired COM / substitute scripted peer; no corrected emulator claim"
+          }
+        ],
+        "StrictProbe": true,
+        "MalformedJournalRejected": true,
+        "DuplicateConfigurationRejected": true,
+        "TrafficFile": "serial-substitute-traffic.json",
+        "Sql": "Provisioned but not used by these adapter cases",
+        "Gui": "None"
+      }
+    },
+    {
+      "Id": "I-SERIAL-PARTIAL",
+      "Name": "Real COM peer partial Spring through durable holds/recovery/D10",
+      "Passed": true,
+      "ElapsedMs": 6553,
+      "Dependencies": {
+        "Access": "Real ACE 16 x64",
+        "Sql": "Real dedicated SQL Server",
+        "Board": "Real paired COM / explicit substitute peer",
+        "Catalog": "Substitute source / real SQL master when exercised",
+        "Clock": "Actual monotonic ACK pacing and wall clock"
+      },
+      "Evidence": {
+        "Purchase": "631cde28-1d59-4098-abd0-d58fcde7935b",
+        "UnknownAttempt": "a5c71828-5c92-474d-8338-586cf5d2acdc",
+        "Before": {
+          "UserId": "a4c8f9c3-2549-476a-9a09-97a22f0d7845",
+          "PostedCredits": 990,
+          "HeldCredits": 10,
+          "AvailableCredits": 980
+        },
+        "After": {
+          "UserId": "a4c8f9c3-2549-476a-9a09-97a22f0d7845",
+          "PostedCredits": 980,
+          "HeldCredits": 0,
+          "AvailableCredits": 980
+        },
+        "OnHand": 1,
+        "OriginalPrice": 10,
+        "LaterPrice": 99,
+        "Resolution": "295ccd37-40a9-427b-9505-44488e96a3e8",
+        "Commands": [
+          {
+            "BoardId": "PCB-A",
+            "ActuationCommands": 2,
+            "ReadOnlyProbes": 1,
+            "ActuationTxBytes": 60,
+            "ProbeTxBytes": 7,
+            "ResynchronizationTxBytes": 0,
+            "RxBytes": 61,
+            "Quarantined": true
+          }
+        ],
+        "PeerConsumed": 2,
+        "Projection": {
+          "Receipts": 34,
+          "LedgerEntries": 3,
+          "ActiveHeldCredits": 0,
+          "PostedCredits": 980,
+          "OnHand": 1,
+          "Attempts": 2,
+          "Resolutions": 1,
+          "Audits": 19,
+          "ExactEventBytesAndHashes": true,
+          "StreamVersions": {
+            "account:2c3009cb-edc2-4438-b17a-14a62330b800": 1,
+            "account:4d866385-e4cc-497a-88c7-7247e1cfd0e9": 1,
+            "account:575078be-53bc-4e06-8e36-3594019a2d94": 1,
+            "account:a4c8f9c3-2549-476a-9a09-97a22f0d7845": 1,
+            "audit:480ecb3f-0601-40eb-b825-20dbd22b18c3": 1,
+            "product:6f25e5c5-251b-46ce-8d1d-d3da9273c303": 4,
+            "purchase:631cde28-1d59-4098-abd0-d58fcde7935b": 7,
+            "slot:42225543-54ad-4039-8b55-4bf595deade2": 10,
+            "wallet:a4c8f9c3-2549-476a-9a09-97a22f0d7845": 8
+          },
+          "ActuationCommands": 2,
+          "ReadOnlyProbes": 1
+        },
+        "Classification": "Real ACE/SQL and paired COM / explicit consuming-but-silent substitute peer; source catalog substituted; no emulator claim"
+      }
+    },
+    {
+      "Id": "I-SERIAL-ACK-GAP",
+      "Name": "Real COM ACK followed by local commit failure preserves marker/evidence",
+      "Passed": true,
+      "ElapsedMs": 2540,
+      "Dependencies": {
+        "Access": "Real ACE 16 x64",
+        "Sql": "Real dedicated SQL Server",
+        "Board": "Real paired COM / explicit substitute peer",
+        "Catalog": "Substitute source / real SQL master when exercised",
+        "Clock": "Actual monotonic ACK pacing and wall clock"
+      },
+      "Evidence": {
+        "Attempt": "30bca6a6-331a-4f7c-95e9-9493692c9723",
+        "ActualAckHex": "4F4B3B0D0A",
+        "Commands": [
+          {
+            "BoardId": "PCB-A",
+            "ActuationCommands": 1,
+            "ReadOnlyProbes": 1,
+            "ActuationTxBytes": 30,
+            "ProbeTxBytes": 7,
+            "ResynchronizationTxBytes": 0,
+            "RxBytes": 61,
+            "Quarantined": false
+          }
+        ],
+        "HeldCredits": 10,
+        "PostedCredits": 1000,
+        "Projection": {
+          "Receipts": 19,
+          "LedgerEntries": 1,
+          "ActiveHeldCredits": 10,
+          "PostedCredits": 1000,
+          "OnHand": 3,
+          "Attempts": 1,
+          "Resolutions": 0,
+          "Audits": 12,
+          "ExactEventBytesAndHashes": true,
+          "StreamVersions": {
+            "account:208a0328-9be4-4853-8cdb-6ae85679e986": 1,
+            "account:3890994e-886b-4d76-a8ea-09fdfc55898b": 1,
+            "account:9b670ff8-9119-4330-97f4-c71467b2d110": 1,
+            "account:dd7e2d84-9dea-4d99-aad9-bf5808c0ed82": 1,
+            "product:6f25e5c5-251b-46ce-8d1d-d3da9273c303": 3,
+            "purchase:64fe242e-dd6e-45b0-a74a-5e5d811d5f06": 3,
+            "slot:846a63e7-ea40-4d36-a1ca-69e45db4f644": 5,
+            "wallet:208a0328-9be4-4853-8cdb-6ae85679e986": 4
+          },
+          "ActuationCommands": 1,
+          "ReadOnlyProbes": 1
+        },
+        "Classification": "Real ACE/SQL and paired COM / substitute ACK peer; injected local precommit failure, not native process crash"
+      }
+    },
+    {
+      "Id": "I-CORE-DEADLINE",
+      "Name": "Core timeout cancels adapter before deferred transport handoff",
+      "Passed": true,
+      "ElapsedMs": 1739,
+      "Dependencies": {
+        "Access": "Real ACE 16 x64",
+        "Sql": "Real dedicated SQL Server",
+        "Board": "Substitute when exercised; no serial",
+        "Catalog": "Substitute source / real SQL master when exercised",
+        "Clock": "Accelerated substitute for cycle/lease time where used; real deadlines"
+      },
+      "Evidence": {
+        "ReceivedDeadlineTokenCanceled": true,
+        "DeferredWrites": 0,
+        "HeldCredits": 10,
+        "Outcome": "Unknown",
+        "Classification": "Real ACE/SQL setup; deferred pre-write board substitute, no serial/API/GUI"
+      }
+    }
+  ]
+}

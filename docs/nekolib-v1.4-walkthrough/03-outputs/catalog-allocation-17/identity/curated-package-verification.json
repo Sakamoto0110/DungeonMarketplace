@@ -1,0 +1,14 @@
+{
+  "Schema": "DungeonMarketplace.CuratedPackageVerification/1",
+  "Utc": "2026-11-28T13:34:40.3255512Z",
+  "Passed": true,
+  "ExpectedIdentityChecks": 5,
+  "OriginalNativeImages": 14,
+  "LocalGuideGalleryLinks": 20,
+  "ReviewedSourceArchiveEntries": 241,
+  "PrivateDatabaseOrKeyFiles": 0,
+  "PrivateArchiveEntries": 0,
+  "LauncherScope": "Exact17 retained normal data, WithEmulator, no Initialize/MCP/DevelopmentTools",
+  "RuntimeExecutedByPackageCheck": false,
+  "Failures": []
+}

@@ -1,0 +1,50 @@
+{
+  "Passed": true,
+  "Checks": {
+    "ContextLedgerEqual": true,
+    "ContextLedgerFourSum3037": true,
+    "ContextPhysicalBusinessColumnsEqual": true,
+    "ContextFullInventoryEqual": true,
+    "EmulatorLedgerEqual": true,
+    "EmulatorLedgerFourSum3037": true,
+    "EmulatorPhysicalBusinessColumnsEqual": true,
+    "Complete213DistinctAccounts": true,
+    "AllFourRoles": true,
+    "ExactlyTwoAcceptedDiagnostics": true,
+    "OneDiagnosticEachNoWithdrawalCommands": true,
+    "LockerActualGreenThenOff": true,
+    "DiagnosticSyncConverged": true
+  },
+  "Scope": "Selected actual MCP service projections. Ledger4/sum3037 and41 physical business columns preserved. Emulator diagnostic revisions, BusyUntil and audited/outbox lease effects are expected and excluded from business-column equality; not whole-database byte identity.",
+  "Emulator": {
+    "Release": "work/integrations/emulator-v1.2.1/NekoPcbEmulator.App.exe",
+    "Sha256": "6B84A438463833AD76438AC0F63C675B8F6F2945AD9DA16C8B64E922638C5477",
+    "Spring": "Actual green5000ms TX plus correlated ACK/counter; no Spring On/Off state readback or native visible-light observation in delivery15.",
+    "Locker": {
+      "LiveReadback": {
+        "Address": 0,
+        "On": true,
+        "Rgba": 16711935,
+        "RemainingMs": 7219,
+        "ObservedUtc": "2026-11-28T05:56:47.4483837+00:00"
+      },
+      "OffReadback": {
+        "Address": 0,
+        "On": false,
+        "Rgba": 0,
+        "RemainingMs": 0,
+        "ObservedUtc": "2026-11-28T05:56:54.7752012+00:00"
+      }
+    }
+  },
+  "Inputs": [
+    {
+      "Path": "context01/mcp-transcript.json",
+      "Sha256": "6BB3F7B8932947F3CAE22999BFFFC248A6C225AEE45315515410FCF99A6EDAC3"
+    },
+    {
+      "Path": "emulator01/mcp-transcript.json",
+      "Sha256": "175B241D86DF72217B43A4684053FEFF861BE56725D585B78F20636C6A1E8384"
+    }
+  ]
+}

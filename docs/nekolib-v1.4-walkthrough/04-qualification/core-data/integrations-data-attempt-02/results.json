@@ -1,0 +1,312 @@
+{
+  "RunId": "integrations-data-attempt-02",
+  "GeneratedUtc": "2026-11-25T00:54:06.8894333+00:00",
+  "SqlDatabase": "DungeonMarketplace_CoreData_1b7be8517b00",
+  "LoginName": "dmp_core_1b7be8517b00",
+  "RunComplete": true,
+  "ExpectedCases": 6,
+  "Passed": false,
+  "Cases": [
+    {
+      "Id": "I-V2-UPGRADE",
+      "Name": "Populated real ACE v1 upgrade, failure retention, SQL additive transaction",
+      "Passed": true,
+      "ElapsedMs": 3317,
+      "Dependencies": {
+        "Access": "Real ACE 16 x64",
+        "Sql": "Real dedicated SQL Server",
+        "Board": "Substitute when exercised; no serial",
+        "Catalog": "Substitute source / real SQL master when exercised",
+        "Clock": "Accelerated substitute for cycle/lease time"
+      },
+      "Evidence": {
+        "Local": [
+          {
+            "Cut": "BeforeReplace",
+            "FailureRetained": true,
+            "LedgerEntries": 2,
+            "ActiveHolds": 1,
+            "OriginalEvents": 29,
+            "BackupRetained": true,
+            "CredentialsAndUnknownFieldsPreserved": true,
+            "ExclusiveAcrossReplacement": true
+          },
+          {
+            "Cut": "Replaced",
+            "FailureRetained": true,
+            "LedgerEntries": 2,
+            "ActiveHolds": 1,
+            "OriginalEvents": 29,
+            "BackupRetained": true,
+            "CredentialsAndUnknownFieldsPreserved": true,
+            "ExclusiveAcrossReplacement": true
+          },
+          {
+            "Cut": "Success",
+            "FailureRetained": false,
+            "LedgerEntries": 2,
+            "ActiveHolds": 1,
+            "OriginalEvents": 29,
+            "BackupRetained": true,
+            "CredentialsAndUnknownFieldsPreserved": true,
+            "ExclusiveAcrossReplacement": true
+          }
+        ],
+        "HistoricalSourceSha256": "45b59ec4e7e69228d74de35c491e34debba5d5b6325c09ebe87afdfdf5879548",
+        "HistoricalSourceUnchanged": true,
+        "SqlRollback": true,
+        "SqlUpgrade": true,
+        "Fixture": "Copy of accepted real v1 Unknown fixture; delivery metadata explicitly staged pending before baseline; no source mutation"
+      }
+    },
+    {
+      "Id": "I-CATALOG-ROWS",
+      "Name": "Real SQL/local locale variants, source attributes and local authority",
+      "Passed": true,
+      "ElapsedMs": 1811,
+      "Dependencies": {
+        "Access": "Real ACE 16 x64",
+        "Sql": "Real dedicated SQL Server",
+        "Board": "Substitute when exercised; no serial",
+        "Catalog": "Substitute source / real SQL master when exercised",
+        "Clock": "Accelerated substitute for cycle/lease time"
+      },
+      "Evidence": {
+        "ProductId": "a90285fe-d2ae-4ce3-9321-2246206ee0f6",
+        "LocaleVariants": 2,
+        "ImportedHitPoints": 7,
+        "ApprovalPreserved": true,
+        "PricePreserved": 10,
+        "StockPreserved": 3,
+        "WalletPreserved": true,
+        "Source": "Substitute fields; real ACE\u002BSQL, no HTTP or media claim"
+      }
+    },
+    {
+      "Id": "I-HTTP-FIXTURES",
+      "Name": "NekoLib.Http faults, verified media repair and real-store cache preservation",
+      "Passed": true,
+      "ElapsedMs": 2127,
+      "Dependencies": {
+        "Access": "Real ACE 16 x64",
+        "Sql": "Real dedicated SQL Server",
+        "Board": "Substitute when exercised; no serial",
+        "Catalog": "Substitute source / real SQL master when exercised",
+        "Clock": "Accelerated substitute for cycle/lease time"
+      },
+      "Evidence": {
+        "ProductId": "513fedf3-3245-499d-8747-2caecafd4dd1",
+        "ApiCalls": 8,
+        "MediaCalls": 4,
+        "Faults": [
+          {
+            "Fault": "404",
+            "Result": "RemoteUnavailable",
+            "LastCachePreserved": true
+          },
+          {
+            "Fault": "malformed",
+            "Result": "RemoteUnavailable",
+            "LastCachePreserved": true
+          },
+          {
+            "Fault": "oversized",
+            "Result": "RemoteUnavailable",
+            "LastCachePreserved": true
+          },
+          {
+            "Fault": "timeout",
+            "Result": "RemoteUnavailable",
+            "LastCachePreserved": true
+          }
+        ],
+        "Observations": [
+          {
+            "Utc": "2026-11-25T00:53:55.2566335+00:00",
+            "Endpoint": "monsters/goblin",
+            "Status": 200,
+            "RequestedLanguage": "pt-BR",
+            "ServedLanguage": "en",
+            "BodyUtf8Bytes": 308,
+            "BodySha256": "2bb4d710c6faf4f4dede874796c1db66f9dda948746896a6a51005b327fbfeab",
+            "Outcome": "Received",
+            "Attempt": 1
+          },
+          {
+            "Utc": "2026-11-25T00:53:55.5090196+00:00",
+            "Endpoint": "monsters/goblin",
+            "Status": 404,
+            "RequestedLanguage": "pt-BR",
+            "ServedLanguage": null,
+            "BodyUtf8Bytes": 2,
+            "BodySha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+            "Outcome": "HttpFailure",
+            "Attempt": 1
+          },
+          {
+            "Utc": "2026-11-25T00:53:55.5292879+00:00",
+            "Endpoint": "monsters/goblin",
+            "Status": null,
+            "RequestedLanguage": "pt-BR",
+            "ServedLanguage": null,
+            "BodyUtf8Bytes": 0,
+            "BodySha256": null,
+            "Outcome": "HttpResponseDeserializationException",
+            "Attempt": 1
+          },
+          {
+            "Utc": "2026-11-25T00:53:55.5539071+00:00",
+            "Endpoint": "monsters/goblin",
+            "Status": null,
+            "RequestedLanguage": "pt-BR",
+            "ServedLanguage": null,
+            "BodyUtf8Bytes": 0,
+            "BodySha256": null,
+            "Outcome": "HttpResponseContentTooLargeException",
+            "Attempt": 1
+          },
+          {
+            "Utc": "2026-11-25T00:53:55.6801498+00:00",
+            "Endpoint": "monsters/goblin",
+            "Status": null,
+            "RequestedLanguage": "pt-BR",
+            "ServedLanguage": null,
+            "BodyUtf8Bytes": 0,
+            "BodySha256": null,
+            "Outcome": "Deadline",
+            "Attempt": 1
+          },
+          {
+            "Utc": "2026-11-25T00:53:55.6986786+00:00",
+            "Endpoint": "monsters/goblin",
+            "Status": 429,
+            "RequestedLanguage": "pt-BR",
+            "ServedLanguage": null,
+            "BodyUtf8Bytes": 2,
+            "BodySha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+            "Outcome": "HttpFailure",
+            "Attempt": 1
+          },
+          {
+            "Utc": "2026-11-25T00:53:55.7015054+00:00",
+            "Endpoint": "monsters/goblin",
+            "Status": 200,
+            "RequestedLanguage": "pt-BR",
+            "ServedLanguage": "en",
+            "BodyUtf8Bytes": 308,
+            "BodySha256": "2bb4d710c6faf4f4dede874796c1db66f9dda948746896a6a51005b327fbfeab",
+            "Outcome": "Received",
+            "Attempt": 2
+          },
+          {
+            "Utc": "2026-11-25T00:53:55.7753473+00:00",
+            "Endpoint": "monsters/goblin",
+            "Status": 200,
+            "RequestedLanguage": "en",
+            "ServedLanguage": "en",
+            "BodyUtf8Bytes": 308,
+            "BodySha256": "2bb4d710c6faf4f4dede874796c1db66f9dda948746896a6a51005b327fbfeab",
+            "Outcome": "Received",
+            "Attempt": 1
+          }
+        ],
+        "ImageHash": "3a19b2e78698876577847b8881a1d84cb2ee6f90f9f9fa9ca5d588f6a52bf58d",
+        "ImageWidth": 1,
+        "ImageHeight": 1,
+        "SameRevisionRepair": true,
+        "PathTraversalRejected": true,
+        "IdentityMismatchRejected": true,
+        "OfflineReopen": true,
+        "Classification": "Real NekoLib.Http via injected handlers; real ACE/SQL; synthetic one-pixel PNG; no live provider"
+      }
+    },
+    {
+      "Id": "I-HTTP-LIVE",
+      "Name": "Actual D\u0026D category/member, spell and goblin through real SQL/ACE",
+      "Passed": false,
+      "ElapsedMs": 4304,
+      "SafeError": "AssertionFailure",
+      "HResult": -2146233088,
+      "Assertion": "Imported spell remains physically unconfigured: expected UnsupportedConfiguration, observed Validation",
+      "Stage": null,
+      "StoreError": null,
+      "SqlNumber": null
+    },
+    {
+      "Id": "B02-WELCOME",
+      "Name": "Durable signup and one welcome effect on v2",
+      "Passed": true,
+      "ElapsedMs": 2776,
+      "Dependencies": {
+        "Access": "Real ACE 16 x64",
+        "Sql": "Real dedicated SQL Server",
+        "Board": "Substitute when exercised; no serial",
+        "Catalog": "Substitute source / real SQL master when exercised",
+        "Clock": "Accelerated substitute for cycle/lease time"
+      },
+      "Evidence": {
+        "FirstUser": "c9b9427a-1acd-43e5-bf6b-e3804727dbc2",
+        "SecondUser": "04e11031-fe69-4415-9601-41681d8504a8",
+        "PostedPerUser": 1000,
+        "WelcomeEffects": 2,
+        "SqlReceipts": 7,
+        "DistinctSaltAndVerifier": true,
+        "NoSecretInEvents": true,
+        "Counts": {
+          "Terminal": "DMP-1b5ec05ef63c30d56f0352a9",
+          "Ledger": 2,
+          "Holds": 0,
+          "OnHand": 0,
+          "OutboxPending": 0,
+          "OutboxConflicts": 0,
+          "ActuationCommands": 0,
+          "ReadOnlyProbes": 0
+        }
+      }
+    },
+    {
+      "Id": "X17-PARTIAL",
+      "Name": "Original-price Unknown and D10 on v2",
+      "Passed": true,
+      "ElapsedMs": 3600,
+      "Dependencies": {
+        "Access": "Real ACE 16 x64",
+        "Sql": "Real dedicated SQL Server",
+        "Board": "Substitute when exercised; no serial",
+        "Catalog": "Substitute source / real SQL master when exercised",
+        "Clock": "Accelerated substitute for cycle/lease time"
+      },
+      "Evidence": {
+        "Purchase": "7b3bfa3b-031b-4ed6-b107-e3567ba29fdd",
+        "UnknownAttempt": "8cf003b3-b2f2-4122-9727-1a14f804de80",
+        "Before": {
+          "UserId": "288f3435-9957-4f62-9477-8b1e1414fbd9",
+          "PostedCredits": 990,
+          "HeldCredits": 10,
+          "AvailableCredits": 980
+        },
+        "After": {
+          "UserId": "288f3435-9957-4f62-9477-8b1e1414fbd9",
+          "PostedCredits": 980,
+          "HeldCredits": 0,
+          "AvailableCredits": 980
+        },
+        "OnHand": 1,
+        "Resolution": "f4e598d4-5101-498c-adfe-3c1b26a90548",
+        "ActuationCommands": 2,
+        "ReadOnlyProbes": 0,
+        "SqlLedgerRows": 3,
+        "Counts": {
+          "Terminal": "DMP-96a4edb72392f5f58d0d3054",
+          "Ledger": 3,
+          "Holds": 0,
+          "OnHand": 1,
+          "OutboxPending": 0,
+          "OutboxConflicts": 0,
+          "ActuationCommands": 2,
+          "ReadOnlyProbes": 0
+        }
+      }
+    }
+  ]
+}

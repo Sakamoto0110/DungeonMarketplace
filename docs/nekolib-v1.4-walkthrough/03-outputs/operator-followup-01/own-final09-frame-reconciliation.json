@@ -1,0 +1,77 @@
+[
+  {
+    "Utc": "2026-11-25T17:43:02.9876638-03:00",
+    "Board": "PCB-A",
+    "Address": 0,
+    "DurationMs": 5000,
+    "SignalId": "dc545458-57f9-4c94-942a-a55da062718a",
+    "Hex": "4C494748545B305D2030783030464630304646207472756520353030303B",
+    "ResponseCount": 1,
+    "ResponseHex": [
+      "4F4B3B0D0A"
+    ],
+    "ResponseUtc": [
+      "2026-11-25T17:43:03.0166126-03:00"
+    ]
+  },
+  {
+    "Utc": "2026-11-25T17:43:34.9027619-03:00",
+    "Board": "PCB-A",
+    "Address": 0,
+    "DurationMs": 5000,
+    "SignalId": "31d67a5f-ad91-47a1-8d0c-8bd215514068",
+    "Hex": "4C494748545B305D2030783030464630304646207472756520353030303B",
+    "ResponseCount": 1,
+    "ResponseHex": [
+      "4F4B3B0D0A"
+    ],
+    "ResponseUtc": [
+      "2026-11-25T17:43:34.9271849-03:00"
+    ]
+  },
+  {
+    "Utc": "2026-11-25T17:43:45.6498343-03:00",
+    "Board": "PCB-A",
+    "Address": 0,
+    "DurationMs": 5000,
+    "SignalId": "55691067-58f3-4ac2-b2bc-ffaa685b96be",
+    "Hex": "4C494748545B305D2030783030464630304646207472756520353030303B",
+    "ResponseCount": 1,
+    "ResponseHex": [
+      "4F4B3B0D0A"
+    ],
+    "ResponseUtc": [
+      "2026-11-25T17:43:45.6798392-03:00"
+    ]
+  },
+  {
+    "Utc": "2026-11-25T17:49:57.1748654-03:00",
+    "Board": "PCB-B",
+    "Address": 0,
+    "DurationMs": 7500,
+    "SignalId": "67935c58-ba3c-4343-a94e-2022bd158a71",
+    "Hex": "A55A0901010000FF00FF1D4C016C",
+    "ResponseCount": 1,
+    "ResponseHex": [
+      "A55A030180012395"
+    ],
+    "ResponseUtc": [
+      "2026-11-25T17:49:57.2022447-03:00"
+    ]
+  },
+  {
+    "Utc": "2026-11-25T17:54:29.7187469-03:00",
+    "Board": "PCB-A",
+    "Address": 0,
+    "DurationMs": 5000,
+    "SignalId": "2fd805ea-895a-495c-910e-ecfe4f7e17d8",
+    "Hex": "4C494748545B305D2030783030464630304646207472756520353030303B",
+    "ResponseCount": 1,
+    "ResponseHex": [
+      "4F4B3B0D0A"
+    ],
+    "ResponseUtc": [
+      "2026-11-25T17:54:29.7519392-03:00"
+    ]
+  }
+]

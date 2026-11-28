@@ -1,0 +1,237 @@
+{
+  "Passed": true,
+  "Scenario": "functional-idle-staff-unknown",
+  "Pid": 31608,
+  "ElapsedMs": 167154,
+  "Steps": [
+    {
+      "Id": "login-neko-su-0",
+      "Passed": true,
+      "Utc": "2026-11-25T14:59:06.1566376+00:00",
+      "Evidence": {
+        "LastAuthenticationResult": 0,
+        "User": {
+          "UserId": "08534f75-1d37-417b-a446-2b1cf52eceed",
+          "Username": "neko-su",
+          "Role": 3
+        }
+      }
+    },
+    {
+      "Id": "conservative-reuse-deadline-S1",
+      "Passed": true,
+      "Utc": "2026-11-25T14:59:07.9688434+00:00",
+      "Evidence": {
+        "Slot": {
+          "SlotId": "01701f81-2ebc-470f-916f-10feb5cf2606",
+          "Kind": 0,
+          "BoardId": "PCB-A",
+          "Address": 0,
+          "Label": "S1",
+          "ProductId": "44dcd709-049d-4b16-9277-1db48a97ca52",
+          "ExemplarId": null,
+          "Capacity": 10,
+          "OnHand": 2,
+          "Held": 0,
+          "Enabled": true,
+          "Busy": false,
+          "HasUnknown": false,
+          "Revision": 41
+        },
+        "ElapsedMs": 1661,
+        "Scope": "Actual persisted recovery deadline honored; no clock acceleration or reset"
+      }
+    },
+    {
+      "Id": "login-neko-adm-2",
+      "Passed": true,
+      "Utc": "2026-11-25T14:59:08.4556733+00:00",
+      "Evidence": {
+        "LastAuthenticationResult": 0,
+        "User": {
+          "UserId": "029f12ad-3087-4325-bdd6-de81a37ef791",
+          "Username": "neko-adm",
+          "Role": 2
+        }
+      }
+    },
+    {
+      "Id": "staff-unknown-modal-input-observed",
+      "Passed": true,
+      "Utc": "2026-11-25T14:59:54.6409241+00:00",
+      "Evidence": {
+        "ExpectedRegion": "Modal",
+        "Input": [
+          {
+            "Utc": "2026-11-25T14:59:52.504906+00:00",
+            "Timestamp": 728284061205,
+            "Kind": "Key",
+            "Region": "Modal",
+            "ModalDepth": 1
+          },
+          {
+            "Utc": "2026-11-25T14:59:52.7357091+00:00",
+            "Timestamp": 728286369233,
+            "Kind": "Mouse",
+            "Region": "Modal",
+            "ModalDepth": 1
+          }
+        ],
+        "Native": {
+          "Stage": "staff-unknown-modal-inputAfterInput",
+          "Utc": "2026-11-25T14:59:54.6408617+00:00",
+          "Pid": 31608,
+          "Hwnd": 8000372,
+          "Left": 2700,
+          "Top": -200,
+          "Right": 3800,
+          "Bottom": 700,
+          "ClientWidth": 1084,
+          "ClientHeight": 861,
+          "Dpi": 96,
+          "Visible": true,
+          "IsZoomed": false,
+          "Monitor": {
+            "Left": 2560,
+            "Top": -348,
+            "Right": 3640,
+            "Bottom": 1572
+          },
+          "WorkArea": {
+            "Left": 2560,
+            "Top": -348,
+            "Right": 3640,
+            "Bottom": 1524
+          },
+          "RestoreLeft": 2700,
+          "RestoreTop": -200
+        },
+        "Mode": "Input source must be documented external native tool; consumer never raises a synthetic routed input event"
+      }
+    },
+    {
+      "Id": "actual-120-staff-unknown-late-load-cleanup",
+      "Passed": true,
+      "Utc": "2026-11-25T15:01:52.7629889+00:00",
+      "Evidence": {
+        "ElapsedSinceNativeInputMs": 120027.1478,
+        "CoreAnonymous": true,
+        "NavigationAnonymous": true,
+        "Current": "IdlePage",
+        "HistoryCleared": true,
+        "StaffDisposed": true,
+        "SpringDisposed": true,
+        "Chrome": {
+          "Depth": 0,
+          "ChromeBlocked": false,
+          "HeaderEnabled": true,
+          "ModesEnabled": true,
+          "NavigationEnabled": true,
+          "FooterEnabled": true,
+          "ScrimZ": 1002,
+          "Surfaces": []
+        },
+        "BackgroundUpdates": 76,
+        "Generation": 10,
+        "Counters": [
+          {
+            "BoardId": "PCB-A",
+            "ActuationCommands": 0,
+            "ReadOnlyProbes": 1,
+            "ActuationTxBytes": 0,
+            "ProbeTxBytes": 7,
+            "ResynchronizationTxBytes": 0,
+            "RxBytes": 56,
+            "Quarantined": false
+          },
+          {
+            "BoardId": "PCB-B",
+            "ActuationCommands": 0,
+            "ReadOnlyProbes": 1,
+            "ActuationTxBytes": 0,
+            "ProbeTxBytes": 7,
+            "ResynchronizationTxBytes": 0,
+            "RxBytes": 15,
+            "Quarantined": false
+          }
+        ]
+      }
+    },
+    {
+      "Id": "login-neko-op-5",
+      "Passed": true,
+      "Utc": "2026-11-25T15:01:52.8805863+00:00",
+      "Evidence": {
+        "LastAuthenticationResult": 0,
+        "User": {
+          "UserId": "661cb739-51e9-46f2-80a2-33daabfe9160",
+          "Username": "neko-op",
+          "Role": 1
+        }
+      }
+    },
+    {
+      "Id": "idle-does-not-release-unknown-hold-or-resend",
+      "Passed": true,
+      "Utc": "2026-11-25T15:01:52.891456+00:00",
+      "Evidence": {
+        "Unknown": {
+          "PurchaseId": "8e0ab513-b481-4672-a639-464280efadd7",
+          "UserId": "f361cb83-56d9-4309-8576-963a0c1d9287",
+          "SlotId": "01701f81-2ebc-470f-916f-10feb5cf2606",
+          "RequestedQuantity": 1,
+          "State": 6,
+          "Units": [
+            {
+              "UnitId": "20c7a147-eff2-4334-b22a-a8c4bb1b93d6",
+              "UnitIndex": 1,
+              "AttemptId": "604ffec1-14e0-4787-a2fd-9cd913ab40cc",
+              "State": 5,
+              "UnitPriceCredits": 99
+            }
+          ],
+          "CreatedUtc": "2026-11-25T14:59:08.2498826+00:00",
+          "UpdatedUtc": "2026-11-25T14:59:13.3755745+00:00",
+          "AuthorizedTotalCredits": 99,
+          "PostedTotalCredits": 0,
+          "HeldTotalCredits": 99
+        },
+        "Counters": [
+          {
+            "BoardId": "PCB-A",
+            "ActuationCommands": 0,
+            "ReadOnlyProbes": 1,
+            "ActuationTxBytes": 0,
+            "ProbeTxBytes": 7,
+            "ResynchronizationTxBytes": 0,
+            "RxBytes": 56,
+            "Quarantined": false
+          },
+          {
+            "BoardId": "PCB-B",
+            "ActuationCommands": 0,
+            "ReadOnlyProbes": 1,
+            "ActuationTxBytes": 0,
+            "ProbeTxBytes": 7,
+            "ResynchronizationTxBytes": 0,
+            "RxBytes": 15,
+            "Quarantined": false
+          }
+        ]
+      }
+    },
+    {
+      "Id": "real-sql-convergence",
+      "Passed": true,
+      "Utc": "2026-11-25T15:01:53.198946+00:00",
+      "Evidence": {
+        "PendingCount": 0,
+        "ConflictCount": 0,
+        "OldestPendingUtc": null,
+        "LastSuccessUtc": "2026-11-25T15:01:53.1566922+00:00",
+        "Running": false
+      }
+    }
+  ],
+  "Mode": "In-process normal WPF actions with explicit synthetic confirmation; not native UI input"
+}

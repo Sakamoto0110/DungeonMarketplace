@@ -1,0 +1,22 @@
+{
+  "Utc": "2026-11-25T14:48:46.2562276+00:00",
+  "Passed": true,
+  "FlushMs": 1,
+  "LogCount": 512,
+  "TelemetryCount": 6,
+  "Files": [
+    {
+      "Name": "marketplace.log",
+      "Bytes": 190176
+    },
+    {
+      "Name": "marketplace.log.1",
+      "Bytes": 1048320
+    },
+    {
+      "Name": "marketplace.log.2",
+      "Bytes": 1048477
+    }
+  ],
+  "Scope": "Actual6500 logging writes, rolling files <=1MiB, retention3, recent512; derived assertions from preserved raw in-process snapshot"
+}

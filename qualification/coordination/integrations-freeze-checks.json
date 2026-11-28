@@ -1,0 +1,20 @@
+{
+  "CheckedUtc": "2026-11-25T01:28:49.9038231Z",
+  "Checks": [
+    {
+      "Manifest": "source-manifest.json",
+      "Files": 67,
+      "Failures": [],
+      "Passed": true
+    },
+    {
+      "Manifest": "published-output-manifest.json",
+      "Files": 50,
+      "Failures": [],
+      "Passed": true
+    }
+  ],
+  "FreezeHash": "1B033C27F793E00C9EC8A08C4E97FE580E72DC43EEBA35B0A5F2E48FF7B55C01",
+  "FreezeHashMatches": true,
+  "Disposition": "Independent static review released; canonical full36 owner campaign active; integration not accepted"
+}

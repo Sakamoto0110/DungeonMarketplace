@@ -1,0 +1,464 @@
+{
+  "RunId": "operator-diagnostics-focused-20261125-01",
+  "GeneratedUtc": "2026-11-25T19:30:16.0933345+00:00",
+  "SqlDatabase": "DungeonMarketplace_CoreData_8488aac0e69d",
+  "LoginName": "dmp_core_8488aac0e69d",
+  "RunComplete": true,
+  "ExpectedCases": 4,
+  "Passed": false,
+  "Cases": [
+    {
+      "Id": "B04-INVENTORY",
+      "Name": "Import/approval zero stock, roles, capacity, placement and frozen service reads",
+      "Passed": true,
+      "ElapsedMs": 3596,
+      "Dependencies": {
+        "Access": "Real ACE 16 x64",
+        "Sql": "Real dedicated SQL Server",
+        "Board": "Substitute when exercised; no serial",
+        "Catalog": "Substitute source / real SQL master when exercised",
+        "Clock": "Accelerated substitute for cycle/lease time where used; real deadlines"
+      },
+      "Evidence": {
+        "ImportedProduct": "1457801b-020c-4058-b00d-56a9e6806a51",
+        "Exemplar": "ecd4abd0-eb59-4a37-bfe2-ac5716ec9c02",
+        "InitialStockAfterImport": 0,
+        "PlacedLocker": "9dd61d46-1800-4ba4-b5e9-056930b9a8f5",
+        "ReplenishedOnHand": 5,
+        "Counts": {
+          "Terminal": "DMP-04f76b0c97b9ffd342f5868c",
+          "Ledger": 1,
+          "Holds": 0,
+          "OnHand": 6,
+          "OutboxPending": 0,
+          "OutboxConflicts": 0,
+          "ActuationCommands": 0,
+          "ReadOnlyProbes": 0
+        }
+      }
+    },
+    {
+      "Id": "B05-CONCURRENT",
+      "Name": "Wallet/slot races, quote revalidation, replay and overflow rejection",
+      "Passed": true,
+      "ElapsedMs": 4507,
+      "Dependencies": {
+        "Access": "Real ACE 16 x64",
+        "Sql": "Real dedicated SQL Server",
+        "Board": "Substitute when exercised; no serial",
+        "Catalog": "Substitute source / real SQL master when exercised",
+        "Clock": "Accelerated substitute for cycle/lease time where used; real deadlines"
+      },
+      "Evidence": {
+        "WalletRaceCodes": [
+          "Succeeded",
+          "InsufficientCredit"
+        ],
+        "SlotRaceCodes": [
+          "Succeeded",
+          "InsufficientStock"
+        ],
+        "ReplayPurchase": "71459653-fe99-40d2-9419-79fad5e26be5",
+        "ActuationCommands": 3,
+        "BeforeInvalidRequests": {
+          "Terminal": "DMP-2f67e4699fd00fa800109e2c",
+          "Ledger": 2,
+          "Holds": 0,
+          "OnHand": 1,
+          "OutboxPending": 24,
+          "OutboxConflicts": 0,
+          "ActuationCommands": 1,
+          "ReadOnlyProbes": 0
+        },
+        "HealthyAfterInvalidRequests": true
+      }
+    },
+    {
+      "Id": "S01-INDICATOR",
+      "Name": "Separate status authority, expiry, queueing and observer-independent automatic path",
+      "Passed": true,
+      "ElapsedMs": 12849,
+      "Dependencies": {
+        "Access": "Real ACE 16 x64",
+        "Sql": "Real dedicated SQL Server",
+        "Board": "Substitute when exercised; no serial",
+        "Catalog": "Substitute source / real SQL master when exercised",
+        "Clock": "Accelerated substitute for cycle/lease time where used; real deadlines"
+      },
+      "Evidence": {
+        "Cases": [
+          {
+            "Name": "normal-auto-observers-False",
+            "Before": {
+              "UserId": "364fdff7-7a4b-464e-93bc-0def57dc319f",
+              "PostedCredits": 1000,
+              "HeldCredits": 0,
+              "AvailableCredits": 1000
+            },
+            "After": {
+              "UserId": "364fdff7-7a4b-464e-93bc-0def57dc319f",
+              "PostedCredits": 1000,
+              "HeldCredits": 0,
+              "AvailableCredits": 1000
+            },
+            "Purchase": {
+              "PurchaseId": "5b57884f-8c38-4099-a66e-8d92f87b2801",
+              "UserId": "364fdff7-7a4b-464e-93bc-0def57dc319f",
+              "SlotId": "7c26f80d-0b67-41e8-9536-ed3ee8d0d92a",
+              "RequestedQuantity": 3,
+              "State": 3,
+              "Units": [
+                {
+                  "UnitId": "4634ae43-296e-40be-b82e-5ddf43ea4f07",
+                  "UnitIndex": 1,
+                  "AttemptId": "3c9d7c3d-d7d7-42e6-ab11-81d0c2fda6ef",
+                  "State": 3,
+                  "UnitPriceCredits": 10,
+                  "HardwareReasonCode": "RejectedBeforeSend"
+                },
+                {
+                  "UnitId": "0d5fb32f-2bb1-4ca4-b1f8-cafc0633890e",
+                  "UnitIndex": 2,
+                  "AttemptId": null,
+                  "State": 4,
+                  "UnitPriceCredits": 10,
+                  "HardwareReasonCode": null
+                },
+                {
+                  "UnitId": "89bcd2f9-52ae-4203-9355-d77a2b38ca1a",
+                  "UnitIndex": 3,
+                  "AttemptId": null,
+                  "State": 4,
+                  "UnitPriceCredits": 10,
+                  "HardwareReasonCode": null
+                }
+              ],
+              "CreatedUtc": "2026-11-25T19:29:55.053339+00:00",
+              "UpdatedUtc": "2026-11-25T19:29:55.053339+00:00",
+              "AuthorizedTotalCredits": 30,
+              "PostedTotalCredits": 0,
+              "HeldTotalCredits": 0
+            },
+            "WithdrawalTx": 0,
+            "StatusTx": 1,
+            "TotalLedTx": 1,
+            "Signal": {
+              "SignalId": "d343a6eb-0def-357a-34e7-cafa928d57d4",
+              "OriginalAttemptId": "3c9d7c3d-d7d7-42e6-ab11-81d0c2fda6ef",
+              "BoardId": "PCB-A",
+              "Address": 0,
+              "Kind": 1,
+              "DurationMs": 5000,
+              "RequestedUtc": "2026-11-25T19:29:55.053339+00:00",
+              "NotAfterUtc": "2026-11-25T19:30:00.053339+00:00"
+            },
+            "ObserverCallbacks": 0,
+            "DevelopmentTools": false
+          },
+          {
+            "Name": "normal-auto-observers-True",
+            "Before": {
+              "UserId": "989f75bf-4f08-4c58-896c-f2031321ce7e",
+              "PostedCredits": 1000,
+              "HeldCredits": 0,
+              "AvailableCredits": 1000
+            },
+            "After": {
+              "UserId": "989f75bf-4f08-4c58-896c-f2031321ce7e",
+              "PostedCredits": 1000,
+              "HeldCredits": 0,
+              "AvailableCredits": 1000
+            },
+            "Purchase": {
+              "PurchaseId": "993808f5-0564-4203-b059-b0d8f02562ed",
+              "UserId": "989f75bf-4f08-4c58-896c-f2031321ce7e",
+              "SlotId": "a40e5951-7e5f-4a75-91eb-16113c049f42",
+              "RequestedQuantity": 3,
+              "State": 3,
+              "Units": [
+                {
+                  "UnitId": "1ff75ea4-1f8f-426c-a8d1-321c7cc54de0",
+                  "UnitIndex": 1,
+                  "AttemptId": "2cd101f8-e021-4aee-8f63-c8c9e0657b4d",
+                  "State": 3,
+                  "UnitPriceCredits": 10,
+                  "HardwareReasonCode": "RejectedBeforeSend"
+                },
+                {
+                  "UnitId": "d477206f-aa8a-4613-a83d-2e8a2f1da60c",
+                  "UnitIndex": 2,
+                  "AttemptId": null,
+                  "State": 4,
+                  "UnitPriceCredits": 10,
+                  "HardwareReasonCode": null
+                },
+                {
+                  "UnitId": "bf267ac6-8fcf-47fe-a734-3b253eedc784",
+                  "UnitIndex": 3,
+                  "AttemptId": null,
+                  "State": 4,
+                  "UnitPriceCredits": 10,
+                  "HardwareReasonCode": null
+                }
+              ],
+              "CreatedUtc": "2026-11-25T19:29:56.5194378+00:00",
+              "UpdatedUtc": "2026-11-25T19:29:56.5194378+00:00",
+              "AuthorizedTotalCredits": 30,
+              "PostedTotalCredits": 0,
+              "HeldTotalCredits": 0
+            },
+            "WithdrawalTx": 0,
+            "StatusTx": 1,
+            "TotalLedTx": 1,
+            "Signal": {
+              "SignalId": "2fcae9fe-fa07-03a0-f4f5-e383ec680986",
+              "OriginalAttemptId": "2cd101f8-e021-4aee-8f63-c8c9e0657b4d",
+              "BoardId": "PCB-A",
+              "Address": 0,
+              "Kind": 1,
+              "DurationMs": 5000,
+              "RequestedUtc": "2026-11-25T19:29:56.5194378+00:00",
+              "NotAfterUtc": "2026-11-25T19:30:01.5194378+00:00"
+            },
+            "ObserverCallbacks": 12,
+            "DevelopmentTools": false
+          },
+          {
+            "Name": "NoReplyTimeout",
+            "Severity": "CommunicationWarning",
+            "Wallet": {
+              "UserId": "00280b35-c478-4318-b3bb-3dde2a569c2c",
+              "PostedCredits": 1000,
+              "HeldCredits": 10,
+              "AvailableCredits": 990
+            },
+            "Purchase": {
+              "PurchaseId": "d230edbb-6afd-4903-bab0-57bf7a657f78",
+              "UserId": "00280b35-c478-4318-b3bb-3dde2a569c2c",
+              "SlotId": "15b9f565-c51a-476d-86b8-affa8e880456",
+              "RequestedQuantity": 1,
+              "State": 6,
+              "Units": [
+                {
+                  "UnitId": "b0c34bc1-dfd7-4dc1-9c01-23d260122692",
+                  "UnitIndex": 1,
+                  "AttemptId": "a5c90a67-2e79-427e-8ab8-28fa0c70a70d",
+                  "State": 5,
+                  "UnitPriceCredits": 10,
+                  "HardwareReasonCode": "NoReplyTimeout"
+                }
+              ],
+              "CreatedUtc": "2026-11-25T19:29:57.9858326+00:00",
+              "UpdatedUtc": "2026-11-25T19:29:57.9858326+00:00",
+              "AuthorizedTotalCredits": 10,
+              "PostedTotalCredits": 0,
+              "HeldTotalCredits": 10
+            },
+            "WithdrawalTx": 1,
+            "StatusTx": 0,
+            "TotalLedTx": 1
+          },
+          {
+            "Name": "ResponseDeadlineElapsed",
+            "Severity": "CommunicationWarning",
+            "Wallet": {
+              "UserId": "ad3839b0-69f3-4239-8b74-6dbf48d846d7",
+              "PostedCredits": 1000,
+              "HeldCredits": 10,
+              "AvailableCredits": 990
+            },
+            "Purchase": {
+              "PurchaseId": "bd5ee0e3-bcaf-460c-9271-2e7f42373bf9",
+              "UserId": "ad3839b0-69f3-4239-8b74-6dbf48d846d7",
+              "SlotId": "bb6cc0e6-764a-4db0-a4e0-eeb8cc2dc18c",
+              "RequestedQuantity": 1,
+              "State": 6,
+              "Units": [
+                {
+                  "UnitId": "a2ff1cae-642d-418f-a3c7-e8196ce82204",
+                  "UnitIndex": 1,
+                  "AttemptId": "59700abb-6c6a-4212-adec-4ca8eb652bc4",
+                  "State": 5,
+                  "UnitPriceCredits": 10,
+                  "HardwareReasonCode": "ResponseDeadlineElapsed"
+                }
+              ],
+              "CreatedUtc": "2026-11-25T19:29:59.3269485+00:00",
+              "UpdatedUtc": "2026-11-25T19:29:59.3269485+00:00",
+              "AuthorizedTotalCredits": 10,
+              "PostedTotalCredits": 0,
+              "HeldTotalCredits": 10
+            },
+            "WithdrawalTx": 1,
+            "StatusTx": 0,
+            "TotalLedTx": 1
+          },
+          {
+            "Name": "TransportIoFailure",
+            "Severity": "ConfirmedError",
+            "Wallet": {
+              "UserId": "91fc617d-66af-4731-b4c7-5534dd47d583",
+              "PostedCredits": 1000,
+              "HeldCredits": 10,
+              "AvailableCredits": 990
+            },
+            "Purchase": {
+              "PurchaseId": "6556d1ae-65fe-443f-844e-8ff69722ee1c",
+              "UserId": "91fc617d-66af-4731-b4c7-5534dd47d583",
+              "SlotId": "887696e2-d60f-49eb-a854-5fe01ba78394",
+              "RequestedQuantity": 1,
+              "State": 6,
+              "Units": [
+                {
+                  "UnitId": "48be2cdb-3ace-43a6-850f-3d28954303a2",
+                  "UnitIndex": 1,
+                  "AttemptId": "ec4d0381-35f5-4244-a551-beed00f6509b",
+                  "State": 5,
+                  "UnitPriceCredits": 10,
+                  "HardwareReasonCode": "TransportIoFailure"
+                }
+              ],
+              "CreatedUtc": "2026-11-25T19:30:00.7071917+00:00",
+              "UpdatedUtc": "2026-11-25T19:30:00.7071917+00:00",
+              "AuthorizedTotalCredits": 10,
+              "PostedTotalCredits": 0,
+              "HeldTotalCredits": 10
+            },
+            "WithdrawalTx": 1,
+            "StatusTx": 0,
+            "TotalLedTx": 1
+          },
+          {
+            "Name": "UncorrelatedBinaryBatch",
+            "Severity": "ConfirmedError",
+            "Wallet": {
+              "UserId": "f467ba99-33f3-4b84-af38-e3bc670e7209",
+              "PostedCredits": 1000,
+              "HeldCredits": 10,
+              "AvailableCredits": 990
+            },
+            "Purchase": {
+              "PurchaseId": "969e5c90-42b5-4804-9773-e10f93e54f37",
+              "UserId": "f467ba99-33f3-4b84-af38-e3bc670e7209",
+              "SlotId": "2d63a6a8-902e-4fb9-acc0-ad8753d29263",
+              "RequestedQuantity": 1,
+              "State": 6,
+              "Units": [
+                {
+                  "UnitId": "14ec6d61-4801-41ec-9042-dc016d9ad405",
+                  "UnitIndex": 1,
+                  "AttemptId": "4270f2e1-57a8-4bf5-8613-35ddfa0ac875",
+                  "State": 5,
+                  "UnitPriceCredits": 10,
+                  "HardwareReasonCode": "UncorrelatedBinaryBatch"
+                }
+              ],
+              "CreatedUtc": "2026-11-25T19:30:02.1240984+00:00",
+              "UpdatedUtc": "2026-11-25T19:30:02.1240984+00:00",
+              "AuthorizedTotalCredits": 10,
+              "PostedTotalCredits": 0,
+              "HeldTotalCredits": 10
+            },
+            "WithdrawalTx": 1,
+            "StatusTx": 0,
+            "TotalLedTx": 1
+          },
+          {
+            "Name": "ProtocolFormatFailure",
+            "Severity": "ConfirmedError",
+            "Wallet": {
+              "UserId": "d01a12f2-83d5-4790-afcb-782d64824db5",
+              "PostedCredits": 1000,
+              "HeldCredits": 10,
+              "AvailableCredits": 990
+            },
+            "Purchase": {
+              "PurchaseId": "b3b78de7-de81-4ce8-b89a-ee34b6c917af",
+              "UserId": "d01a12f2-83d5-4790-afcb-782d64824db5",
+              "SlotId": "51c96454-567c-45dd-8c12-1e7c83156142",
+              "RequestedQuantity": 1,
+              "State": 6,
+              "Units": [
+                {
+                  "UnitId": "935c4fab-7380-45f1-840e-44c06399b985",
+                  "UnitIndex": 1,
+                  "AttemptId": "2e8da360-4884-4e3e-a8f4-2535a2486768",
+                  "State": 5,
+                  "UnitPriceCredits": 10,
+                  "HardwareReasonCode": "ProtocolFormatFailure"
+                }
+              ],
+              "CreatedUtc": "2026-11-25T19:30:03.567204+00:00",
+              "UpdatedUtc": "2026-11-25T19:30:03.567204+00:00",
+              "AuthorizedTotalCredits": 10,
+              "PostedTotalCredits": 0,
+              "HeldTotalCredits": 10
+            },
+            "WithdrawalTx": 1,
+            "StatusTx": 0,
+            "TotalLedTx": 1
+          },
+          {
+            "Name": "authority-idempotency-expired",
+            "First": {
+              "SignalId": "4c9161c6-282f-47b5-acf7-de2bd6a8b05c",
+              "SlotId": "99ca5c5f-30fc-4822-8d52-f6fade06b227",
+              "Kind": 1,
+              "Delivery": 0,
+              "ObservedUtc": "2026-11-25T19:30:04.9986103+00:00",
+              "ExpiresUtc": "2026-11-25T19:30:09.9986103+00:00",
+              "ReasonCode": "SignalContractAck",
+              "OriginalAttemptId": null,
+              "RequestedUtc": "2026-11-25T19:30:04.9986103+00:00",
+              "NotAfterUtc": "2026-11-25T19:30:09.9986103+00:00"
+            },
+            "ExpiredAfterAdmission": {
+              "SignalId": "af2e0d83-44ff-4206-ac0c-282fb33d38ce",
+              "SlotId": "99ca5c5f-30fc-4822-8d52-f6fade06b227",
+              "Kind": 1,
+              "Delivery": 1,
+              "ObservedUtc": "2026-11-25T19:30:16.9986103+00:00",
+              "ExpiresUtc": "2026-11-25T19:30:16.9986103+00:00",
+              "ReasonCode": "SignalExpired",
+              "OriginalAttemptId": null,
+              "RequestedUtc": "2026-11-25T19:30:10.9986103+00:00",
+              "NotAfterUtc": "2026-11-25T19:30:15.9986103+00:00"
+            },
+            "StatusTx": 1,
+            "Wallet": {
+              "UserId": "4d177dc1-8bf3-4a10-8533-5758cbe19b16",
+              "PostedCredits": 1000,
+              "HeldCredits": 0,
+              "AvailableCredits": 1000
+            }
+          },
+          {
+            "Name": "queued-and-newer-unit",
+            "Queued": 23,
+            "StatusTx": 0,
+            "WithdrawalTx": 1,
+            "Wallet": {
+              "UserId": "68744713-4ad9-440d-9d74-f71448ab9ad2",
+              "PostedCredits": 990,
+              "HeldCredits": 0,
+              "AvailableCredits": 990
+            }
+          }
+        ],
+        "Classification": "Real ACE/scoped SQL fixtures; explicit substitute indicator capability and accelerated clock, no COM/emulator/native LED claim. Normal constructor/dev-off automatic path and passive-observer equivalence are exercised."
+      }
+    },
+    {
+      "Id": "S02-EMULATOR-DIAGNOSTICS",
+      "Name": "Emulator-only batch authority, durable interlock, stop and financial invariants",
+      "Passed": false,
+      "ElapsedMs": 8169,
+      "SafeError": "AssertionFailure",
+      "HResult": -2146233088,
+      "Assertion": "Actual SQL convergence for diagnostic audits and busy metadata: expected 0, observed 111",
+      "Stage": null,
+      "StoreError": null,
+      "SqlNumber": null
+    }
+  ]
+}

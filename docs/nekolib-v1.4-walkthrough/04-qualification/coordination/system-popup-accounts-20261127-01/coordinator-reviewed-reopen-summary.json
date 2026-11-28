@@ -1,0 +1,16 @@
+{
+  "Scope": "Root reviewed exact-final read-only reopen report; no root/native execution.",
+  "Passed": true,
+  "Steps": 7,
+  "Failed": [],
+  "Sha256": "F66E07F91C7A39667ADBA86895FA8E44EFEA5B932CCC4BC666BE82D2113D283E",
+  "StepIds": [
+    "popup-new-account-reopen-popup-created-default",
+    "popup-new-account-reopen-popup-created-zero",
+    "popup-new-account-reopen-popup-created-super",
+    "login-neko-adm-3",
+    "popup-all-account-count-reopens",
+    "popup-reopen-no-hardware",
+    "real-sql-convergence"
+  ]
+}

@@ -1,0 +1,85 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>NekoLib.Diagnostics.Windows</name>
+    </assembly>
+    <members>
+        <member name="T:NekoLib.Diagnostics.Windows.CrashSuppressor">
+            <summary>
+            Best-effort suppression of Windows error UI (WER dialogs / critical error popups).
+            Call as early as possible in Main().
+            </summary>
+        </member>
+        <member name="M:NekoLib.Diagnostics.Windows.CrashSuppressor.Enable">
+            <summary>
+            Suppresses the interactive Windows error UI for the rest of the process
+            lifetime. The effect is process-wide, is not nestable, and cannot be
+            restored. It hides the error UI only; it does not stop WER from generating
+            or queueing a report.
+            </summary>
+        </member>
+        <member name="M:NekoLib.Diagnostics.Windows.MiniDumpWriter.MiniDumpWriteDumpWithoutException(System.IntPtr,System.UInt32,System.IntPtr,NekoLib.Diagnostics.Windows.MiniDumpWriter.MiniDumpType,System.IntPtr,System.IntPtr,System.IntPtr)">
+            <summary>
+            Same export, called with a NULL exception parameter. Used when no native
+            exception is in flight on the calling thread, so the dump does not claim
+            an exception context that does not exist.
+            </summary>
+        </member>
+        <member name="T:NekoLib.Diagnostics.Windows.WindowsCrash">
+             <summary>
+             Wires the Windows-only crash facilities (dbghelp.dll minidump writer and the
+             WinForms and WPF exception hooks) into the cross-platform
+             <see cref="T:NekoLib.Diagnostics.CrashHandler"/>. Keeping these here lets
+             NekoLib.Diagnostics stay net9.0 (no -windows) while OS-specific behaviour
+             is opt-in via this package.
+            
+             WER suppression is exposed separately by <see cref="T:NekoLib.Diagnostics.Windows.CrashSuppressor"/>.
+             </summary>
+        </member>
+        <member name="M:NekoLib.Diagnostics.Windows.WindowsCrash.HookWpf(System.Windows.Threading.Dispatcher,System.Boolean)">
+            <summary>
+            Observes one WPF dispatcher's unhandled exceptions. By default reports a
+            terminating incident and leaves native exception propagation unchanged.
+            Reporting does not itself terminate the process.
+            </summary>
+            <param name="dispatcher">Dispatcher to observe, called on its owning thread.</param>
+            <param name="markHandled">Explicit recovery policy: report a nonterminating incident and mark it handled. Use only when continuing is safe.</param>
+            <returns>A reference-counted subscription. Dispose on the owning thread to uninstall the last subscription.</returns>
+            <exception cref="T:System.ArgumentNullException"><paramref name="dispatcher"/> is null.</exception>
+            <exception cref="T:System.InvalidOperationException">Called off the owning thread, after shutdown, or with a policy conflicting with an existing subscription.</exception>
+            <remarks>
+            Install a CrashHandler separately. Repeated subscriptions with the same
+            policy forward once per dispatcher event. A terminating report latches
+            each installed handler, preventing a second AppDomain report of the
+            same fatal incident. Prehandled events are ignored. Native termination,
+            explicit exit codes and Watchdog notification remain application policy.
+            Other subscribers must not reverse the chosen handling policy afterwards.
+            </remarks>
+        </member>
+        <member name="M:NekoLib.Diagnostics.Windows.WindowsCrash.UseMiniDump(NekoLib.Diagnostics.CrashHandlerOptions)">
+            <summary>
+            Routes crash dumps through the dbghelp.dll minidump writer. Call before
+            <b>constructing</b> the handler: <see cref="T:NekoLib.Diagnostics.CrashHandlerOptions"/> values are
+            captured by the <see cref="T:NekoLib.Diagnostics.CrashHandler"/> constructor, so
+            applying this afterwards has no effect on that handler. Replaces any
+            previously configured dump writer. Returns the same options for chaining.
+            </summary>
+            <param name="options">Options instance to mutate before handler construction.</param>
+            <returns>The same <paramref name="options"/> instance for chaining.</returns>
+            <exception cref="T:System.ArgumentNullException"><paramref name="options"/> is <c>null</c>.</exception>
+        </member>
+        <member name="M:NekoLib.Diagnostics.Windows.WindowsCrash.HookWinForms">
+             <summary>
+             Installs the WinForms <c>Application.ThreadException</c> hook, forwarding to
+             <see cref="M:NekoLib.Diagnostics.CrashHandler.ReportExternalCrash(System.String,System.Exception,System.Boolean)"/>. Mirrors the
+             legacy auto-hook that used to live inside CrashHandler. The hook is installed
+             at most once for the process lifetime. Never throws.
+            
+             Call it at startup, <b>before creating any window</b>: setting the
+             application-wide unhandled-exception mode throws once a window exists on the
+             thread. That part is best effort, and the forwarding subscription is installed
+             either way, so the hook still works when the mode could not be set.
+             </summary>
+        </member>
+    </members>
+</doc>

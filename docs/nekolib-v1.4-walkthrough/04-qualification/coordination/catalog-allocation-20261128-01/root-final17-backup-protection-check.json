@@ -1,0 +1,68 @@
+{
+  "Utc": "2026-11-28T13:33:48.6484069Z",
+  "Passed": true,
+  "Scope": "Hash-only final original backup and retained protected files, no provider/decryption/runtime",
+  "Checks": [
+    {
+      "Scope": "Original coherent backup",
+      "Name": "installation.json",
+      "Passed": true
+    },
+    {
+      "Scope": "Original coherent backup",
+      "Name": "marketplace.accdb",
+      "Passed": true
+    },
+    {
+      "Scope": "Original coherent backup",
+      "Name": "pcb-a-journal.json",
+      "Passed": true
+    },
+    {
+      "Scope": "Original coherent backup",
+      "Name": "pcb-b-journal.json",
+      "Passed": true
+    },
+    {
+      "Scope": "Original coherent backup",
+      "Name": "fresh-demo.dpapi",
+      "Passed": true
+    },
+    {
+      "Scope": "Original coherent backup",
+      "Name": "identity.dpapi",
+      "Passed": true
+    },
+    {
+      "Scope": "functional-history-20261128-01",
+      "Name": "fresh-demo.dpapi",
+      "Passed": true
+    },
+    {
+      "Scope": "functional-history-20261128-01",
+      "Name": "identity.dpapi",
+      "Passed": true
+    },
+    {
+      "Scope": "functional-history-20261128-01",
+      "Name": "synthetic-account.dpapi",
+      "Passed": true
+    },
+    {
+      "Scope": "functional-popup-accounts-20261128-01",
+      "Name": "fresh-demo.dpapi",
+      "Passed": true
+    },
+    {
+      "Scope": "functional-popup-accounts-20261128-01",
+      "Name": "identity.dpapi",
+      "Passed": true
+    },
+    {
+      "Scope": "functional-popup-accounts-20261128-01",
+      "Name": "synthetic-account.dpapi",
+      "Passed": true
+    }
+  ],
+  "PriorUtilityAttempt": "Preserved attempt01 resolved fixture-relative filenames at the repository root, found no files and failed. Corrected using explicit Fixture+Path. No data mutation or product failure."
+}

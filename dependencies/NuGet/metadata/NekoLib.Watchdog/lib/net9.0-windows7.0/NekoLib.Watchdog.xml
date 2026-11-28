@@ -1,0 +1,552 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>NekoLib.Watchdog</name>
+    </assembly>
+    <members>
+        <member name="T:NekoLib.Watchdog.WatchdogAutoBootstrap">
+            <summary>
+            Optional control for package-generated automatic desktop startup. The
+            package prepares this facade before application entry code and activates
+            it at the first supported native-loop callback. No Main call is required.
+            </summary>
+        </member>
+        <member name="E:NekoLib.Watchdog.WatchdogAutoBootstrap.Warning">
+            <summary>Receives fail-soft activation/cleanup diagnostics on the calling thread. Subscriber failures are isolated.</summary>
+        </member>
+        <member name="P:NekoLib.Watchdog.WatchdogAutoBootstrap.IsActive">
+            <summary>Gets whether this facade has confirmed supervision of the current application PID.</summary>
+        </member>
+        <member name="M:NekoLib.Watchdog.WatchdogAutoBootstrap.Configure(System.Action{NekoLib.Watchdog.WatchdogAutoBootstrapOptions})">
+            <summary>
+            Changes a private configuration copy before activation. Retaining the
+            callback's options does not allow later mutation of captured policy.
+            Configuration is also allowed after Disable, before a later Enable.
+            Target identity and process-local sinks are not configurable here.
+            </summary>
+            <exception cref="T:System.InvalidOperationException">Bootstrap was not prepared, is activating or active.</exception>
+        </member>
+        <member name="M:NekoLib.Watchdog.WatchdogAutoBootstrap.Disable">
+            <summary>
+            Prevents automatic activation, or detaches active supervision while
+            leaving the application running. May be called from optional startup
+            code; it does not invoke the target-terminating Stop command.
+            </summary>
+            <exception cref="T:System.InvalidOperationException">Bootstrap is currently activating or the supervisor rejects detachment.</exception>
+            <exception cref="T:System.TimeoutException">Detachment is not confirmed within the configured budget.</exception>
+        </member>
+        <member name="M:NekoLib.Watchdog.WatchdogAutoBootstrap.Prepare(NekoLib.Watchdog.WatchdogAutoBootstrapOptions)">
+            <summary>Infrastructure entry used by the generated application entry point. It snapshots defaults once.</summary>
+        </member>
+        <member name="M:NekoLib.Watchdog.WatchdogAutoBootstrap.Activate">
+            <summary>
+            Activates prepared supervision. Generated UI callbacks call this
+            automatically; failures emit Warning and leave the application running.
+            Repeated calls and calls after Disable do not start another supervisor.
+            </summary>
+        </member>
+        <member name="M:NekoLib.Watchdog.WatchdogAutoBootstrap.Enable">
+            <summary>
+            Explicitly enables prepared automatic supervision, including after
+            Disable. Starts a fresh supervisor session using the current copied
+            configuration. Returns false and emits Warning if activation fails.
+            </summary>
+        </member>
+        <member name="M:NekoLib.Watchdog.WatchdogAutoBootstrap.Shutdown(System.Int32)">
+            <summary>
+            Confirms that supervision is disabled, then terminates the current
+            application with Environment.Exit. Callable from any thread. Complete
+            application-owned cleanup before calling; this is process exit, not a
+            framework window-close notification. If detachment fails, the method
+            throws and does not exit into an unconfirmed restart race.
+            </summary>
+        </member>
+        <member name="M:NekoLib.Watchdog.WatchdogAutoBootstrap.CompleteApplication">
+            <summary>Infrastructure normal-return cleanup. Fatal/abrupt exits must not call this method.</summary>
+        </member>
+        <member name="M:NekoLib.Watchdog.WatchdogAutoBootstrap.TryRunSupervisor(System.String[],System.Int32@)">
+            <summary>
+            Handles the reserved headless supervisor invocation before application
+            code or UI initialization. Returns false for ordinary application args.
+            A recognized invalid invocation returns true with exit code 1.
+            </summary>
+        </member>
+        <member name="T:NekoLib.Watchdog.WatchdogHostingMode">
+            <summary>Selects the executable that hosts automatic supervision.</summary>
+        </member>
+        <member name="F:NekoLib.Watchdog.WatchdogHostingMode.SameExecutable">
+            <summary>Start the application executable in its generated headless supervisor mode.</summary>
+        </member>
+        <member name="F:NekoLib.Watchdog.WatchdogHostingMode.Sidecar">
+            <summary>Start the directly deployed, same-version NekoLib.Watchdog.Host executable.</summary>
+        </member>
+        <member name="T:NekoLib.Watchdog.WatchdogAutoBootstrapOptions">
+            <summary>
+            Startup policy for package-enabled automatic desktop supervision. Values
+            are captured at activation; optional configuration must precede activation.
+            </summary>
+        </member>
+        <member name="P:NekoLib.Watchdog.WatchdogAutoBootstrapOptions.HostingMode">
+            <summary>Gets or sets supervisor hosting. The default needs no separate Host executable.</summary>
+        </member>
+        <member name="P:NekoLib.Watchdog.WatchdogAutoBootstrapOptions.HandshakeTimeoutMs">
+            <summary>Gets or sets the positive total startup/attachment budget, in milliseconds.</summary>
+        </member>
+        <member name="P:NekoLib.Watchdog.WatchdogAutoBootstrapOptions.RuntimeOptions">
+            <summary>
+            Gets or sets portable runtime policy. TargetPath, TargetArguments,
+            InitialProcessId and AttachToken are bootstrap-owned. Caller-owned
+            LogSinks and Telemetry cannot cross the process boundary. Hotkeys
+            default to disabled and UI-hang detection defaults to enabled for
+            automatic application supervision.
+            </summary>
+        </member>
+        <member name="T:NekoLib.Watchdog.WatchdogBootstrap">
+            <summary>
+            Application-side bootstrap that starts the deployed Watchdog Host and
+            hands the already-running application process to it.
+            </summary>
+        </member>
+        <member name="F:NekoLib.Watchdog.WatchdogBootstrap.UnderWatchdogEnvironmentVariable">
+            <summary>Environment flag set on supervised replacements to prevent recursive Host bootstrap.</summary>
+        </member>
+        <member name="F:NekoLib.Watchdog.WatchdogBootstrap.HostDirectoryName">
+            <summary>Deployment subdirectory expected below the application base directory.</summary>
+        </member>
+        <member name="F:NekoLib.Watchdog.WatchdogBootstrap.HostExecutableName">
+            <summary>Watchdog Host executable expected inside <see cref="F:NekoLib.Watchdog.WatchdogBootstrap.HostDirectoryName"/>.</summary>
+        </member>
+        <member name="M:NekoLib.Watchdog.WatchdogBootstrap.EnsureStarted">
+            <summary>
+            Starts supervision using the current process command-line arguments.
+            Call this near the beginning of <c>Main</c>.
+            </summary>
+            <exception cref="T:System.IO.FileNotFoundException">The deployed Host executable cannot be found.</exception>
+            <exception cref="T:System.TimeoutException">The Host does not confirm the expected attachment within the default budget.</exception>
+            <exception cref="T:System.InvalidOperationException">Process identity cannot be resolved or a running Host reports a different target PID.</exception>
+        </member>
+        <member name="M:NekoLib.Watchdog.WatchdogBootstrap.EnsureStarted(System.String[])">
+            <summary>
+            Starts supervision while preserving the supplied original application
+            arguments for every later restart.
+            </summary>
+            <param name="arguments">Original application arguments, excluding the executable path.</param>
+            <exception cref="T:System.ArgumentNullException"><paramref name="arguments"/> is <c>null</c>.</exception>
+        </member>
+        <member name="M:NekoLib.Watchdog.WatchdogBootstrap.EnsureStarted(System.String[],System.Int32)">
+            <summary>
+            Starts supervision and waits at most <paramref name="handshakeTimeoutMs"/>
+            for the Host to confirm the expected PID and one-time attach token.
+            </summary>
+            <param name="arguments">Original application arguments, excluding the executable path.</param>
+            <param name="handshakeTimeoutMs">Positive total budget for duplicate detection, Host startup, and attach confirmation.</param>
+            <exception cref="T:System.ArgumentNullException"><paramref name="arguments"/> is <c>null</c>.</exception>
+            <exception cref="T:System.ArgumentOutOfRangeException"><paramref name="handshakeTimeoutMs"/> is less than 1.</exception>
+            <exception cref="T:System.IO.FileNotFoundException">The deployed Host executable cannot be found.</exception>
+            <exception cref="T:System.TimeoutException">The Host does not confirm the expected attachment within the budget.</exception>
+            <exception cref="T:System.InvalidOperationException">Process identity cannot be resolved, a running Host reports a different target PID, the Host uses an incompatible protocol version, or a launched Host exited before confirming the attachment.</exception>
+        </member>
+        <member name="T:NekoLib.Watchdog.WatchdogCommands">
+            <summary>
+            Canonical RPC command names exchanged over the watchdog control pipe.
+            Shared by the server (<c>WatchdogRuntime</c> handler map) and the client
+            (<c>WatchdogController</c>) so the two can never drift on a literal string.
+            </summary>
+        </member>
+        <member name="F:NekoLib.Watchdog.WatchdogCommands.Ping">
+            <summary>Health-check command; the accepted response is <c>pong</c>.</summary>
+        </member>
+        <member name="F:NekoLib.Watchdog.WatchdogCommands.Status">
+            <summary>Status-snapshot command.</summary>
+        </member>
+        <member name="F:NekoLib.Watchdog.WatchdogCommands.Pause">
+            <summary>Command that pauses restart supervision without terminating the current target.</summary>
+        </member>
+        <member name="F:NekoLib.Watchdog.WatchdogCommands.Resume">
+            <summary>Command that resumes restart supervision.</summary>
+        </member>
+        <member name="F:NekoLib.Watchdog.WatchdogCommands.Restart">
+            <summary>Command that terminates the current target and launches its replacement.</summary>
+        </member>
+        <member name="F:NekoLib.Watchdog.WatchdogCommands.Stop">
+            <summary>Command that stops the runtime and its supervised target.</summary>
+        </member>
+        <member name="T:NekoLib.Watchdog.WatchdogController">
+            <summary>
+            Synchronous application-side facade for the Watchdog Host associated with
+            the current executable. It is not a controller for arbitrary processes.
+            </summary>
+        </member>
+        <member name="T:NekoLib.Watchdog.WatchdogController.LogEvent">
+            <summary>Mutable transport DTO delivered by replay and live log subscriptions.</summary>
+        </member>
+        <member name="P:NekoLib.Watchdog.WatchdogController.LogEvent.TsUnixMs">
+            <summary>Gets or sets the UTC Unix timestamp in milliseconds, or zero when absent.</summary>
+        </member>
+        <member name="P:NekoLib.Watchdog.WatchdogController.LogEvent.Level">
+            <summary>Gets or sets the optional serialized severity name.</summary>
+        </member>
+        <member name="P:NekoLib.Watchdog.WatchdogController.LogEvent.Msg">
+            <summary>Gets or sets the optional structured message.</summary>
+        </member>
+        <member name="P:NekoLib.Watchdog.WatchdogController.LogEvent.MetaJson">
+            <summary>Gets or sets compact raw JSON metadata, or <c>null</c> when metadata is absent or JSON null.</summary>
+        </member>
+        <member name="P:NekoLib.Watchdog.WatchdogController.LogEvent.Line">
+            <summary>Gets or sets the optional preformatted display line.</summary>
+        </member>
+        <member name="M:NekoLib.Watchdog.WatchdogController.ResolvePipeNameForTarget(System.String)">
+            <summary>
+            Derives the deterministic control-pipe identity from the lowercase
+            absolute target path. The result is stable target identity, not a secret.
+            </summary>
+            <param name="targetPath">Target executable path.</param>
+            <returns>The <c>NekoLib.Watchdog.</c>-prefixed SHA-1-derived pipe name.</returns>
+            <exception cref="T:System.ArgumentNullException"><paramref name="targetPath"/> is <c>null</c>.</exception>
+        </member>
+        <member name="M:NekoLib.Watchdog.WatchdogController.NotifyException(System.String,System.String,System.String)">
+            <summary>Best-effort forwards exception metadata to the Host for the current executable.</summary>
+            <param name="type">Optional exception type name.</param>
+            <param name="message">Optional exception message.</param>
+            <param name="source">Optional application source.</param>
+        </member>
+        <member name="M:NekoLib.Watchdog.WatchdogController.NotifyExceptionForTarget(System.String,System.String,System.String,System.String)">
+            <summary>
+            Best-effort forwards exception metadata to the Host identity derived
+            from a target path. Pipe and protocol failures are swallowed.
+            </summary>
+            <param name="targetPath">Target executable path used only for pipe identity.</param>
+            <param name="type">Optional exception type name.</param>
+            <param name="message">Optional exception message.</param>
+            <param name="source">Optional application source.</param>
+            <exception cref="T:System.ArgumentNullException"><paramref name="targetPath"/> is <c>null</c>.</exception>
+        </member>
+        <member name="M:NekoLib.Watchdog.WatchdogController.Ping">
+            <summary>Checks whether the current Host returns the expected health acknowledgement.</summary>
+            <returns><c>true</c> only for <c>pong</c>; timeout, transport, protocol, and other responses return <c>false</c>.</returns>
+        </member>
+        <member name="M:NekoLib.Watchdog.WatchdogController.Enable">
+            <summary>Globally enables package-prepared supervision, including after Disable; emits a warning and returns false on failure.</summary>
+        </member>
+        <member name="M:NekoLib.Watchdog.WatchdogController.Disable">
+            <summary>Globally disables supervision without closing the application. It may later be re-enabled with Enable.</summary>
+        </member>
+        <member name="M:NekoLib.Watchdog.WatchdogController.Shutdown(System.Int32)">
+            <summary>
+            Globally disables supervision and exits the application with the given
+            code. Uses Environment.Exit after confirmed detach; caller-owned
+            cleanup must complete first. A failed detach throws without exiting.
+            </summary>
+        </member>
+        <member name="M:NekoLib.Watchdog.WatchdogController.Status">
+            <summary>Requests the current Host status synchronously.</summary>
+            <returns>Serialized status evidence, or an <c>error=...</c> value for unavailable, transport, or protocol failure.</returns>
+        </member>
+        <member name="M:NekoLib.Watchdog.WatchdogController.Pause">
+            <summary>Requests that the current Host pause restart supervision.</summary>
+            <returns><c>true</c> only when the Host returns <c>paused</c>.</returns>
+        </member>
+        <member name="M:NekoLib.Watchdog.WatchdogController.Resume">
+            <summary>Requests that the current Host resume restart supervision.</summary>
+            <returns><c>true</c> only when the Host returns <c>running</c>.</returns>
+        </member>
+        <member name="M:NekoLib.Watchdog.WatchdogController.Stop">
+            <summary>Requests that the current Host stop supervision and the target.</summary>
+            <returns><c>true</c> only when the Host returns <c>stopped</c>.</returns>
+        </member>
+        <member name="M:NekoLib.Watchdog.WatchdogController.Restart">
+            <summary>Requests that the current Host replace the supervised target.</summary>
+            <returns><c>true</c> only when the Host returns <c>restarting</c>.</returns>
+        </member>
+        <member name="M:NekoLib.Watchdog.WatchdogController.NotifyLog(NekoLib.Core.Logging.LogEntry)">
+            <summary>
+            Best-effort forwards one Core log entry to the current Host. Null
+            entries and all pipe or protocol failures are ignored.
+            </summary>
+            <param name="entry">Caller-owned log entry, or <c>null</c>.</param>
+            <remarks>
+            The Host records the forwarded entry at info severity and carries the
+            original level and category in its metadata. Exception text is sent but
+            is not retained by the Host.
+            </remarks>
+        </member>
+        <member name="M:NekoLib.Watchdog.WatchdogController.NotifyLogBatch(System.Collections.Generic.IReadOnlyList{NekoLib.Core.Logging.LogEntry})">
+            <summary>
+            Forwards a batch of log entries to the watchdog over a single pipe
+            connection (one connect amortized over the whole batch). Used by the
+            buffered <see cref="T:NekoLib.Watchdog.WatchdogPipeLogSink"/>.
+            </summary>
+        </member>
+        <member name="M:NekoLib.Watchdog.WatchdogController.SubscribeLogs(System.Action{NekoLib.Watchdog.WatchdogController.LogEvent})">
+            <summary>
+            Replays retained structured logs synchronously, then starts a live
+            listener. Replay/live handoff is not gapless; ordering is guaranteed
+            only within each phase, and callback exceptions are isolated.
+            </summary>
+            <param name="onLog">Application callback invoked on the subscribing thread during replay and on the event-client thread for live events.</param>
+            <returns>A caller-owned handle that stops the live subscription when disposed.</returns>
+            <exception cref="T:System.ArgumentNullException"><paramref name="onLog"/> is <c>null</c>.</exception>
+        </member>
+        <member name="M:NekoLib.Watchdog.WatchdogController.SubscribeLogLines(System.Action{System.String})">
+            <summary>
+            Subscribes to formatted log lines, falling back to the structured
+            message when no line is present. It retains the replay, ordering,
+            threading, and gap behavior of <see cref="M:NekoLib.Watchdog.WatchdogController.SubscribeLogs(System.Action{NekoLib.Watchdog.WatchdogController.LogEvent})"/>.
+            </summary>
+            <param name="onLine">Application callback for non-blank line or message text.</param>
+            <returns>A caller-owned handle that stops the live subscription when disposed.</returns>
+            <exception cref="T:System.ArgumentNullException"><paramref name="onLine"/> is <c>null</c>.</exception>
+        </member>
+        <member name="T:NekoLib.Watchdog.WatchdogLogFile">
+             <summary>
+             Bounded append-only text log with single-backup rotation.
+            
+             <para>
+             The watchdog's file log previously grew without limit — <c>WatchdogOptions.MaxLogBytes</c>
+             was defined but never honored. This helper enforces that cap: when an append would
+             push the active file past the configured <c>maxBytes</c>, the current file is rolled to
+             "<c>&lt;path&gt;.1</c>" (replacing any previous backup) and a fresh active file is started.
+             Total on-disk usage is therefore bounded to roughly twice <c>maxBytes</c>.
+             </para>
+            
+             <para>
+             Callers are responsible for serializing concurrent writes to the same path; the
+             watchdog runtime does this under its own log lock. A single oversized line is still
+             written in full (lines are never split) after rotation.
+             </para>
+             </summary>
+        </member>
+        <member name="M:NekoLib.Watchdog.WatchdogLogFile.Append(System.String,System.String,System.Int64)">
+            <summary>
+            Appends <paramref name="line"/> (with a trailing newline) to <paramref name="path"/>,
+            rotating first if the file would exceed <paramref name="maxBytes"/>.
+            A <paramref name="maxBytes"/> of 0 or less disables rotation (unbounded growth).
+            </summary>
+            <returns><c>true</c> if a rotation occurred during this call.</returns>
+        </member>
+        <member name="T:NekoLib.Watchdog.WatchdogOptions">
+            <summary>
+            Configuration supplied when constructing a <see cref="T:NekoLib.Watchdog.WatchdogRuntime"/>.
+            The runtime validates, normalizes, and snapshots these values without
+            mutating this object. Later changes do not affect a constructed runtime.
+            Supplied sinks and telemetry instances remain owned by the caller.
+            </summary>
+        </member>
+        <member name="P:NekoLib.Watchdog.WatchdogOptions.TargetPath">
+            <summary>Gets or sets the required target executable path. It is normalized and must exist at runtime construction.</summary>
+        </member>
+        <member name="P:NekoLib.Watchdog.WatchdogOptions.WorkingDirectory">
+            <summary>Gets or sets the target working directory, or <c>null</c>/blank to use the target directory.</summary>
+        </member>
+        <member name="P:NekoLib.Watchdog.WatchdogOptions.TargetArguments">
+            <summary>Gets or sets the command-line text supplied to each launched target instance.</summary>
+        </member>
+        <member name="P:NekoLib.Watchdog.WatchdogOptions.InitialProcessId">
+            <summary>
+            Optional PID of an already-running first instance. The runtime attaches
+            to it instead of launching a second process.
+            </summary>
+        </member>
+        <member name="P:NekoLib.Watchdog.WatchdogOptions.AttachToken">
+            <summary>
+            One-time identity echoed by the attach handshake. Required whenever
+            <see cref="P:NekoLib.Watchdog.WatchdogOptions.InitialProcessId"/> is set. This is a correlation value, not
+            an authentication secret.
+            </summary>
+        </member>
+        <member name="P:NekoLib.Watchdog.WatchdogOptions.EnableFileLogging">
+            <summary>Gets or sets whether the runtime writes its own rolling log file. The default is <c>true</c>.</summary>
+        </member>
+        <member name="P:NekoLib.Watchdog.WatchdogOptions.LogPath">
+            <summary>
+            Gets or sets the runtime log path. When <see cref="P:NekoLib.Watchdog.WatchdogOptions.EnableFileLogging"/>
+            is <c>true</c>, a <c>null</c>/blank value defaults to <c>watchdog.log</c>
+            in the working directory; with file logging disabled a blank value stays
+            unset.
+            </summary>
+        </member>
+        <member name="P:NekoLib.Watchdog.WatchdogOptions.MaxLogBytes">
+            <summary>Gets or sets the rolling live-file size. Values below 64 KiB are normalized to 64 KiB.</summary>
+        </member>
+        <member name="P:NekoLib.Watchdog.WatchdogOptions.LogSinks">
+            <summary>
+            Gets or sets additional caller-owned synchronous sinks. The outer array
+            is copied; sink instances are not disposed. A <see cref="T:NekoLib.Watchdog.WatchdogPipeLogSink"/>
+            placed here is skipped, because forwarding the runtime's own entries onto
+            its control pipe would feed them straight back into this runtime.
+            </summary>
+        </member>
+        <member name="P:NekoLib.Watchdog.WatchdogOptions.Telemetry">
+            <summary>Gets or sets optional caller-owned telemetry used for Watchdog operations.</summary>
+        </member>
+        <member name="P:NekoLib.Watchdog.WatchdogOptions.MonitorPollMs">
+            <summary>Gets or sets the monitor polling interval in milliseconds. Values below 50 are normalized to 50.</summary>
+        </member>
+        <member name="P:NekoLib.Watchdog.WatchdogOptions.RestartDelayMs">
+            <summary>Gets or sets the replacement-process delay in milliseconds. Values below 200 are normalized to 200.</summary>
+        </member>
+        <member name="P:NekoLib.Watchdog.WatchdogOptions.GracefulKillTimeoutMs">
+            <summary>Gets or sets the graceful close budget in milliseconds. Negative values are normalized to zero.</summary>
+        </member>
+        <member name="P:NekoLib.Watchdog.WatchdogOptions.ForceKillTimeoutMs">
+            <summary>Gets or sets the forced-termination helper budget in milliseconds. Values below 100 are normalized to 100.</summary>
+        </member>
+        <member name="P:NekoLib.Watchdog.WatchdogOptions.HeartbeatIntervalMs">
+            <summary>
+            Gets or sets the interval between heartbeat log entries and telemetry
+            publications while a target is alive. A non-positive value disables the
+            heartbeat. The value is not clamped, and the beat is observed on a
+            <see cref="P:NekoLib.Watchdog.WatchdogOptions.MonitorPollMs"/> boundary rather than on an exact timer.
+            </summary>
+        </member>
+        <member name="P:NekoLib.Watchdog.WatchdogOptions.EnableUiHangDetection">
+            <summary>
+            Gets or sets whether the external supervisor probes a target UI window
+            and restarts sustained message-loop hangs. Defaults to false for manual
+            runtimes; automatic desktop bootstrap enables it by default. Processes
+            without an observable UI window are not classified as hung.
+            </summary>
+        </member>
+        <member name="P:NekoLib.Watchdog.WatchdogOptions.UiHangTimeoutMs">
+            <summary>
+            Gets or sets the required consecutive UI probe failure duration, in
+            milliseconds. Values below 1,000 are normalized to 1,000. Successful
+            probes, window changes and pauses clear the failure interval.
+            </summary>
+        </member>
+        <member name="P:NekoLib.Watchdog.WatchdogOptions.UiHangStartupGraceMs">
+            <summary>
+            Gets or sets the UI initialization grace for each target instance and
+            resume, in milliseconds. Negative values are normalized to zero. Window
+            discovery continues during grace but does not trigger recovery.
+            </summary>
+        </member>
+        <member name="P:NekoLib.Watchdog.WatchdogOptions.BringToFrontOnStartIfRunning">
+            <summary>Gets or sets whether a failed duplicate start best-effort activates the existing target window.</summary>
+        </member>
+        <member name="P:NekoLib.Watchdog.WatchdogOptions.EnableHotkeys">
+            <summary>
+            Registers the compatibility-default Ctrl+Alt+P/R/Q global controls.
+            Headless and custom supervisors can opt out before constructing the
+            runtime.
+            </summary>
+        </member>
+        <member name="P:NekoLib.Watchdog.WatchdogOptions.EnableCrashBundling">
+            <summary>Gets or sets whether pending application crash evidence is finalized into Watchdog bundles.</summary>
+        </member>
+        <member name="P:NekoLib.Watchdog.WatchdogOptions.PendingCrashRoot">
+            <summary>Gets or sets the pending crash root, or <c>null</c>/blank for <c>crash/pending</c> below the working directory.</summary>
+        </member>
+        <member name="P:NekoLib.Watchdog.WatchdogOptions.BundleRoot">
+            <summary>Gets or sets the finalized bundle root, or <c>null</c>/blank for <c>crash/bundles</c> below the working directory.</summary>
+        </member>
+        <member name="P:NekoLib.Watchdog.WatchdogOptions.MaxBundles">
+            <summary>Gets or sets the retained finalized-bundle count. A non-positive value disables retention deletion.</summary>
+        </member>
+        <member name="P:NekoLib.Watchdog.WatchdogOptions.EnableBundleChecksums">
+            <summary>Gets or sets whether finalized bundle manifests include per-file checksums.</summary>
+        </member>
+        <member name="P:NekoLib.Watchdog.WatchdogOptions.EnableBundleManifests">
+            <summary>Gets or sets whether finalization writes <c>manifest.json</c>.</summary>
+        </member>
+        <member name="T:NekoLib.Watchdog.WatchdogPipeLogSink">
+             <summary>
+             Forwards diagnostics <see cref="T:NekoLib.Core.Logging.LogEntry"/> values to the watchdog over its
+             control pipe.
+            
+             Entries are queued and flushed in batches on a background thread, so the
+             calling application never pays a pipe round-trip per log call. One pipe
+             connection is amortized over a whole batch instead of one per entry.
+            
+             The target pipe name is resolved from the current process path by
+             <see cref="T:NekoLib.Watchdog.WatchdogController"/>; there is no pipe-name parameter.
+             </summary>
+        </member>
+        <member name="M:NekoLib.Watchdog.WatchdogPipeLogSink.#ctor">
+            <summary>Creates a sink with a 1,000-entry queue, 250 ms coalescing window, and 64-entry batches.</summary>
+        </member>
+        <member name="M:NekoLib.Watchdog.WatchdogPipeLogSink.#ctor(System.Int32,System.Int32,System.Int32)">
+            <summary>
+            Creates a best-effort asynchronous forwarding sink. Invalid bounds are
+            normalized to their minimums rather than rejected.
+            </summary>
+            <param name="maxQueued">Bounded in-memory queue size; values below 1 become 1 and entries are dropped when full.</param>
+            <param name="flushIntervalMs">Coalescing window between batches so bursts amortize into one connect.</param>
+            <param name="maxBatch">Maximum entries sent per pipe round-trip; values below 1 become 1.</param>
+        </member>
+        <member name="P:NekoLib.Watchdog.WatchdogPipeLogSink.DroppedCount">
+            <summary>Total entries dropped because the queue was full.</summary>
+        </member>
+        <member name="M:NekoLib.Watchdog.WatchdogPipeLogSink.Write(NekoLib.Core.Logging.LogEntry)">
+            <summary>
+            Attempts to enqueue one entry without waiting for pipe I/O. Null entries
+            and calls after disposal are ignored; a full queue increments
+            <see cref="P:NekoLib.Watchdog.WatchdogPipeLogSink.DroppedCount"/>.
+            </summary>
+            <param name="entry">Entry to forward.</param>
+        </member>
+        <member name="M:NekoLib.Watchdog.WatchdogPipeLogSink.Dispose">
+            <summary>
+            Stops accepting entries and waits at most three seconds for the current
+            background flush thread. Disposal is idempotent and does not guarantee
+            delivery of queued entries.
+            </summary>
+        </member>
+        <member name="T:NekoLib.Watchdog.WatchdogRuntime">
+            <summary>
+            Advanced one-shot Windows process supervisor. It owns the current target
+            process handle, local IPC endpoints, instance semaphore, and runtime
+            threads, but never disposes caller-supplied sinks or telemetry.
+            </summary>
+        </member>
+        <member name="M:NekoLib.Watchdog.WatchdogRuntime.#ctor(NekoLib.Watchdog.WatchdogOptions)">
+            <summary>
+            Validates, normalizes, and captures configuration without starting
+            supervision or mutating the caller's options object.
+            </summary>
+            <param name="options">Required runtime configuration.</param>
+            <exception cref="T:System.ArgumentNullException"><paramref name="options"/> is <c>null</c>.</exception>
+            <exception cref="T:System.InvalidOperationException">Required target or attach configuration is missing or invalid.</exception>
+            <exception cref="T:System.IO.FileNotFoundException">The target executable does not exist.</exception>
+        </member>
+        <member name="P:NekoLib.Watchdog.WatchdogRuntime.PipeName">
+            <summary>
+            The effective control-pipe identity for this runtime, derived from the
+            captured target path. It names the RPC endpoint; the event endpoint is
+            its <c>.events</c> sibling.
+            </summary>
+        </member>
+        <member name="M:NekoLib.Watchdog.WatchdogRuntime.Start">
+            <summary>
+            Starts the one-shot runtime, claims the per-target instance slot,
+            attaches or launches the initial process, and starts current-user IPC
+            and owned worker threads. A failed start performs terminal cleanup.
+            </summary>
+            <exception cref="T:System.InvalidOperationException">The runtime is not in its created state or another runtime owns the target.</exception>
+        </member>
+        <member name="M:NekoLib.Watchdog.WatchdogRuntime.WaitForExit">
+            <summary>Blocks until successful supervision reaches complete terminal cleanup.</summary>
+            <exception cref="T:System.InvalidOperationException"><see cref="M:NekoLib.Watchdog.WatchdogRuntime.Start"/> has not completed successfully.</exception>
+        </member>
+        <member name="M:NekoLib.Watchdog.WatchdogRuntime.Stop">
+            <summary>
+            Requests terminal shutdown, stops supervision, terminates the current
+            target through the configured graceful/forced bounds, joins owned
+            threads, and releases IPC and the instance slot. Concurrent and repeated
+            callers join or observe the same terminal state; stopping before start
+            makes the instance permanently stopped.
+            </summary>
+        </member>
+        <member name="M:NekoLib.Watchdog.WatchdogRuntime.Detach">
+            <summary>
+            Stops supervision and releases owned threads, IPC and handles while
+            leaving the supervised application and its descendants running.
+            Terminal and idempotent; concurrent Stop/Detach calls share the first
+            terminal policy. Dispose after Detach does not terminate the target.
+            </summary>
+        </member>
+        <member name="M:NekoLib.Watchdog.WatchdogRuntime.Dispose">
+            <summary>Performs the same terminal, idempotent cleanup as <see cref="M:NekoLib.Watchdog.WatchdogRuntime.Stop"/>.</summary>
+        </member>
+    </members>
+</doc>

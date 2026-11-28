@@ -1,0 +1,798 @@
+[
+  {
+    "Id": "Microsoft.Data.SqlClient",
+    "Version": "7.1.2",
+    "RepositoryCommit": "b1dd9db72cd9e6eb9fc83ca308558e73b57dd449",
+    "DependencyGroups": [
+      {
+        "TargetFramework": ".NETFramework4.6.2",
+        "Dependencies": [
+          {
+            "Id": "Microsoft.Bcl.Cryptography",
+            "Version": "8.0.0",
+            "Exclude": null
+          },
+          {
+            "Id": "Microsoft.Bcl.TimeProvider",
+            "Version": "8.0.1",
+            "Exclude": null
+          },
+          {
+            "Id": "Microsoft.Data.SqlClient.Extensions.Abstractions",
+            "Version": "[7.1.2, 8.0.0)",
+            "Exclude": null
+          },
+          {
+            "Id": "Microsoft.Data.SqlClient.Internal.Logging",
+            "Version": "[7.1.2, 8.0.0)",
+            "Exclude": null
+          },
+          {
+            "Id": "Microsoft.Data.SqlClient.SNI",
+            "Version": "[7.1.2, 8.0.0)",
+            "Exclude": null
+          },
+          {
+            "Id": "Microsoft.Extensions.Caching.Memory",
+            "Version": "8.0.1",
+            "Exclude": "Compile"
+          },
+          {
+            "Id": "Microsoft.IdentityModel.JsonWebTokens",
+            "Version": "8.16.0",
+            "Exclude": null
+          },
+          {
+            "Id": "Microsoft.IdentityModel.Protocols.OpenIdConnect",
+            "Version": "8.16.0",
+            "Exclude": null
+          },
+          {
+            "Id": "System.Buffers",
+            "Version": "4.6.1",
+            "Exclude": null
+          },
+          {
+            "Id": "System.Data.Common",
+            "Version": "4.3.0",
+            "Exclude": null
+          },
+          {
+            "Id": "System.Diagnostics.DiagnosticSource",
+            "Version": "10.0.3",
+            "Exclude": null
+          },
+          {
+            "Id": "System.Memory",
+            "Version": "4.6.3",
+            "Exclude": null
+          },
+          {
+            "Id": "System.Runtime.InteropServices.RuntimeInformation",
+            "Version": "4.3.0",
+            "Exclude": null
+          },
+          {
+            "Id": "System.Security.Cryptography.Pkcs",
+            "Version": "8.0.2",
+            "Exclude": null
+          },
+          {
+            "Id": "System.Text.Json",
+            "Version": "10.0.3",
+            "Exclude": null
+          },
+          {
+            "Id": "System.Threading.Channels",
+            "Version": "10.0.3",
+            "Exclude": null
+          },
+          {
+            "Id": "System.Threading.RateLimiting",
+            "Version": "8.0.0",
+            "Exclude": null
+          },
+          {
+            "Id": "System.ValueTuple",
+            "Version": "4.6.2",
+            "Exclude": null
+          }
+        ]
+      },
+      {
+        "TargetFramework": "net8.0",
+        "Dependencies": [
+          {
+            "Id": "Microsoft.Bcl.Cryptography",
+            "Version": "8.0.0",
+            "Exclude": null
+          },
+          {
+            "Id": "Microsoft.Data.SqlClient.Extensions.Abstractions",
+            "Version": "[7.1.2, 8.0.0)",
+            "Exclude": null
+          },
+          {
+            "Id": "Microsoft.Data.SqlClient.Internal.Logging",
+            "Version": "[7.1.2, 8.0.0)",
+            "Exclude": null
+          },
+          {
+            "Id": "Microsoft.Data.SqlClient.SNI.runtime",
+            "Version": "[7.1.2, 8.0.0)",
+            "Exclude": "Compile"
+          },
+          {
+            "Id": "Microsoft.Extensions.Caching.Memory",
+            "Version": "8.0.1",
+            "Exclude": "Compile"
+          },
+          {
+            "Id": "Microsoft.IdentityModel.JsonWebTokens",
+            "Version": "8.16.0",
+            "Exclude": null
+          },
+          {
+            "Id": "Microsoft.IdentityModel.Protocols.OpenIdConnect",
+            "Version": "8.16.0",
+            "Exclude": null
+          },
+          {
+            "Id": "Microsoft.SqlServer.Server",
+            "Version": "[1.0.0, 2.0.0)",
+            "Exclude": null
+          },
+          {
+            "Id": "System.Configuration.ConfigurationManager",
+            "Version": "8.0.1",
+            "Exclude": "Compile"
+          },
+          {
+            "Id": "System.Security.Cryptography.Pkcs",
+            "Version": "8.0.2",
+            "Exclude": null
+          },
+          {
+            "Id": "System.Threading.RateLimiting",
+            "Version": "8.0.0",
+            "Exclude": null
+          }
+        ]
+      },
+      {
+        "TargetFramework": "net9.0",
+        "Dependencies": [
+          {
+            "Id": "Microsoft.Bcl.Cryptography",
+            "Version": "9.0.21",
+            "Exclude": null
+          },
+          {
+            "Id": "Microsoft.Data.SqlClient.Extensions.Abstractions",
+            "Version": "[7.1.2, 8.0.0)",
+            "Exclude": null
+          },
+          {
+            "Id": "Microsoft.Data.SqlClient.Internal.Logging",
+            "Version": "[7.1.2, 8.0.0)",
+            "Exclude": null
+          },
+          {
+            "Id": "Microsoft.Data.SqlClient.SNI.runtime",
+            "Version": "[7.1.2, 8.0.0)",
+            "Exclude": "Compile"
+          },
+          {
+            "Id": "Microsoft.Extensions.Caching.Memory",
+            "Version": "9.0.21",
+            "Exclude": "Compile"
+          },
+          {
+            "Id": "Microsoft.IdentityModel.JsonWebTokens",
+            "Version": "8.16.0",
+            "Exclude": null
+          },
+          {
+            "Id": "Microsoft.IdentityModel.Protocols.OpenIdConnect",
+            "Version": "8.16.0",
+            "Exclude": null
+          },
+          {
+            "Id": "Microsoft.SqlServer.Server",
+            "Version": "[1.0.0, 2.0.0)",
+            "Exclude": null
+          },
+          {
+            "Id": "System.Configuration.ConfigurationManager",
+            "Version": "9.0.21",
+            "Exclude": "Compile"
+          },
+          {
+            "Id": "System.Security.Cryptography.Pkcs",
+            "Version": "9.0.21",
+            "Exclude": null
+          },
+          {
+            "Id": "System.Threading.RateLimiting",
+            "Version": "9.0.21",
+            "Exclude": null
+          }
+        ]
+      },
+      {
+        "TargetFramework": ".NETStandard2.0",
+        "Dependencies": [
+          {
+            "Id": "Microsoft.Bcl.Cryptography",
+            "Version": "8.0.0",
+            "Exclude": null
+          },
+          {
+            "Id": "Microsoft.Bcl.TimeProvider",
+            "Version": "8.0.1",
+            "Exclude": null
+          },
+          {
+            "Id": "Microsoft.Data.SqlClient.Extensions.Abstractions",
+            "Version": "[7.1.2, 8.0.0)",
+            "Exclude": null
+          },
+          {
+            "Id": "Microsoft.Data.SqlClient.Internal.Logging",
+            "Version": "[7.1.2, 8.0.0)",
+            "Exclude": null
+          },
+          {
+            "Id": "Microsoft.Data.SqlClient.SNI.runtime",
+            "Version": "[7.1.2, 8.0.0)",
+            "Exclude": "Compile"
+          },
+          {
+            "Id": "Microsoft.Extensions.Caching.Memory",
+            "Version": "8.0.1",
+            "Exclude": "Compile"
+          },
+          {
+            "Id": "Microsoft.IdentityModel.JsonWebTokens",
+            "Version": "8.16.0",
+            "Exclude": null
+          },
+          {
+            "Id": "Microsoft.IdentityModel.Protocols.OpenIdConnect",
+            "Version": "8.16.0",
+            "Exclude": null
+          },
+          {
+            "Id": "Microsoft.SqlServer.Server",
+            "Version": "[1.0.0, 2.0.0)",
+            "Exclude": null
+          },
+          {
+            "Id": "System.Configuration.ConfigurationManager",
+            "Version": "8.0.1",
+            "Exclude": "Compile"
+          },
+          {
+            "Id": "System.Security.Cryptography.Pkcs",
+            "Version": "8.0.2",
+            "Exclude": null
+          },
+          {
+            "Id": "System.Text.Json",
+            "Version": "10.0.3",
+            "Exclude": null
+          },
+          {
+            "Id": "System.Threading.Channels",
+            "Version": "10.0.3",
+            "Exclude": null
+          },
+          {
+            "Id": "System.Threading.RateLimiting",
+            "Version": "8.0.0",
+            "Exclude": null
+          }
+        ]
+      }
+    ],
+    "Evidence": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\dependencies\\NuGet\\metadata\\Microsoft.Data.SqlClient\\Microsoft.Data.SqlClient.7.1.2.nuspec"
+  },
+  {
+    "Id": "NekoLib.Core",
+    "Version": "1.4.0",
+    "RepositoryCommit": "86340ab27ade1322225a3ae2005b6a32c59ab005",
+    "DependencyGroups": [
+      {
+        "TargetFramework": ".NETFramework4.8.1",
+        "Dependencies": [
+          {
+            "Id": null,
+            "Version": null,
+            "Exclude": null
+          }
+        ]
+      },
+      {
+        "TargetFramework": "net9.0",
+        "Dependencies": [
+          {
+            "Id": null,
+            "Version": null,
+            "Exclude": null
+          }
+        ]
+      }
+    ],
+    "Evidence": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\dependencies\\NuGet\\metadata\\NekoLib.Core\\NekoLib.Core.nuspec"
+  },
+  {
+    "Id": "NekoLib.Data",
+    "Version": "1.4.0",
+    "RepositoryCommit": "86340ab27ade1322225a3ae2005b6a32c59ab005",
+    "DependencyGroups": [
+      {
+        "TargetFramework": ".NETFramework4.8.1",
+        "Dependencies": [
+          {
+            "Id": null,
+            "Version": null,
+            "Exclude": null
+          }
+        ]
+      },
+      {
+        "TargetFramework": "net9.0",
+        "Dependencies": [
+          {
+            "Id": null,
+            "Version": null,
+            "Exclude": null
+          }
+        ]
+      }
+    ],
+    "Evidence": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\dependencies\\NuGet\\metadata\\NekoLib.Data\\NekoLib.Data.nuspec"
+  },
+  {
+    "Id": "NekoLib.Devices",
+    "Version": "1.4.0",
+    "RepositoryCommit": "86340ab27ade1322225a3ae2005b6a32c59ab005",
+    "DependencyGroups": [
+      {
+        "TargetFramework": ".NETFramework4.8.1",
+        "Dependencies": [
+          {
+            "Id": "Microsoft.Bcl.AsyncInterfaces",
+            "Version": "10.0.1",
+            "Exclude": "Build,Analyzers"
+          }
+        ]
+      },
+      {
+        "TargetFramework": "net9.0",
+        "Dependencies": [
+          {
+            "Id": "System.IO.Ports",
+            "Version": "9.0.0",
+            "Exclude": "Build,Analyzers"
+          }
+        ]
+      }
+    ],
+    "Evidence": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\dependencies\\NuGet\\metadata\\NekoLib.Devices\\NekoLib.Devices.nuspec"
+  },
+  {
+    "Id": "NekoLib.Diagnostics",
+    "Version": "1.4.0",
+    "RepositoryCommit": "86340ab27ade1322225a3ae2005b6a32c59ab005",
+    "DependencyGroups": [
+      {
+        "TargetFramework": ".NETFramework4.8.1",
+        "Dependencies": [
+          {
+            "Id": "NekoLib.Core",
+            "Version": "1.4.0",
+            "Exclude": "Build,Analyzers"
+          }
+        ]
+      },
+      {
+        "TargetFramework": "net9.0",
+        "Dependencies": [
+          {
+            "Id": "NekoLib.Core",
+            "Version": "1.4.0",
+            "Exclude": "Build,Analyzers"
+          }
+        ]
+      }
+    ],
+    "Evidence": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\dependencies\\NuGet\\metadata\\NekoLib.Diagnostics\\NekoLib.Diagnostics.nuspec"
+  },
+  {
+    "Id": "NekoLib.Diagnostics.Windows",
+    "Version": "1.4.0",
+    "RepositoryCommit": "86340ab27ade1322225a3ae2005b6a32c59ab005",
+    "DependencyGroups": [
+      {
+        "TargetFramework": ".NETFramework4.8.1",
+        "Dependencies": [
+          {
+            "Id": "NekoLib.Diagnostics",
+            "Version": "1.4.0",
+            "Exclude": "Build,Analyzers"
+          }
+        ]
+      },
+      {
+        "TargetFramework": "net9.0-windows7.0",
+        "Dependencies": [
+          {
+            "Id": "NekoLib.Diagnostics",
+            "Version": "1.4.0",
+            "Exclude": "Build,Analyzers"
+          }
+        ]
+      }
+    ],
+    "Evidence": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\dependencies\\NuGet\\metadata\\NekoLib.Diagnostics.Windows\\NekoLib.Diagnostics.Windows.nuspec"
+  },
+  {
+    "Id": "NekoLib.Http",
+    "Version": "1.4.0",
+    "RepositoryCommit": "86340ab27ade1322225a3ae2005b6a32c59ab005",
+    "DependencyGroups": [
+      {
+        "TargetFramework": ".NETFramework4.8.1",
+        "Dependencies": [
+          {
+            "Id": "Newtonsoft.Json",
+            "Version": "13.0.3",
+            "Exclude": "Build,Analyzers"
+          }
+        ]
+      },
+      {
+        "TargetFramework": "net9.0",
+        "Dependencies": [
+          {
+            "Id": "Newtonsoft.Json",
+            "Version": "13.0.3",
+            "Exclude": "Build,Analyzers"
+          }
+        ]
+      }
+    ],
+    "Evidence": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\dependencies\\NuGet\\metadata\\NekoLib.Http\\NekoLib.Http.nuspec"
+  },
+  {
+    "Id": "NekoLib.Inspection",
+    "Version": "1.4.0",
+    "RepositoryCommit": "86340ab27ade1322225a3ae2005b6a32c59ab005",
+    "DependencyGroups": [
+      {
+        "TargetFramework": ".NETFramework4.8.1",
+        "Dependencies": [
+          {
+            "Id": "NekoLib.Core",
+            "Version": "1.4.0",
+            "Exclude": "Build,Analyzers"
+          }
+        ]
+      },
+      {
+        "TargetFramework": "net9.0",
+        "Dependencies": [
+          {
+            "Id": "NekoLib.Core",
+            "Version": "1.4.0",
+            "Exclude": "Build,Analyzers"
+          }
+        ]
+      }
+    ],
+    "Evidence": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\dependencies\\NuGet\\metadata\\NekoLib.Inspection\\NekoLib.Inspection.nuspec"
+  },
+  {
+    "Id": "NekoLib.Logging",
+    "Version": "1.4.0",
+    "RepositoryCommit": "86340ab27ade1322225a3ae2005b6a32c59ab005",
+    "DependencyGroups": [
+      {
+        "TargetFramework": ".NETFramework4.8.1",
+        "Dependencies": [
+          {
+            "Id": "NekoLib.Core",
+            "Version": "1.4.0",
+            "Exclude": "Build,Analyzers"
+          }
+        ]
+      },
+      {
+        "TargetFramework": "net9.0",
+        "Dependencies": [
+          {
+            "Id": "NekoLib.Core",
+            "Version": "1.4.0",
+            "Exclude": "Build,Analyzers"
+          }
+        ]
+      }
+    ],
+    "Evidence": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\dependencies\\NuGet\\metadata\\NekoLib.Logging\\NekoLib.Logging.nuspec"
+  },
+  {
+    "Id": "NekoLib.Mvvm",
+    "Version": "1.4.0",
+    "RepositoryCommit": "86340ab27ade1322225a3ae2005b6a32c59ab005",
+    "DependencyGroups": [
+      {
+        "TargetFramework": ".NETFramework4.8.1",
+        "Dependencies": [
+          {
+            "Id": null,
+            "Version": null,
+            "Exclude": null
+          }
+        ]
+      },
+      {
+        "TargetFramework": "net9.0",
+        "Dependencies": [
+          {
+            "Id": null,
+            "Version": null,
+            "Exclude": null
+          }
+        ]
+      }
+    ],
+    "Evidence": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\dependencies\\NuGet\\metadata\\NekoLib.Mvvm\\NekoLib.Mvvm.nuspec"
+  },
+  {
+    "Id": "NekoLib.Navigation",
+    "Version": "1.4.0",
+    "RepositoryCommit": "86340ab27ade1322225a3ae2005b6a32c59ab005",
+    "DependencyGroups": [
+      {
+        "TargetFramework": ".NETFramework4.8.1",
+        "Dependencies": [
+          {
+            "Id": "NekoLib.Core",
+            "Version": "1.4.0",
+            "Exclude": "Build,Analyzers"
+          },
+          {
+            "Id": "Microsoft.Bcl.AsyncInterfaces",
+            "Version": "10.0.1",
+            "Exclude": "Build,Analyzers"
+          }
+        ]
+      },
+      {
+        "TargetFramework": "net9.0",
+        "Dependencies": [
+          {
+            "Id": "NekoLib.Core",
+            "Version": "1.4.0",
+            "Exclude": "Build,Analyzers"
+          }
+        ]
+      }
+    ],
+    "Evidence": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\dependencies\\NuGet\\metadata\\NekoLib.Navigation\\NekoLib.Navigation.nuspec"
+  },
+  {
+    "Id": "NekoLib.Navigation.Wpf",
+    "Version": "1.4.0",
+    "RepositoryCommit": "86340ab27ade1322225a3ae2005b6a32c59ab005",
+    "DependencyGroups": [
+      {
+        "TargetFramework": ".NETFramework4.8.1",
+        "Dependencies": [
+          {
+            "Id": "NekoLib.Navigation",
+            "Version": "1.4.0",
+            "Exclude": "Build,Analyzers"
+          }
+        ]
+      },
+      {
+        "TargetFramework": "net9.0-windows7.0",
+        "Dependencies": [
+          {
+            "Id": "NekoLib.Navigation",
+            "Version": "1.4.0",
+            "Exclude": "Build,Analyzers"
+          }
+        ]
+      }
+    ],
+    "Evidence": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\dependencies\\NuGet\\metadata\\NekoLib.Navigation.Wpf\\NekoLib.Navigation.Wpf.nuspec"
+  },
+  {
+    "Id": "NekoLib.Pipes",
+    "Version": "1.4.0",
+    "RepositoryCommit": "86340ab27ade1322225a3ae2005b6a32c59ab005",
+    "DependencyGroups": [
+      {
+        "TargetFramework": ".NETFramework4.8.1",
+        "Dependencies": [
+          {
+            "Id": "Newtonsoft.Json",
+            "Version": "13.0.3",
+            "Exclude": "Build,Analyzers"
+          }
+        ]
+      },
+      {
+        "TargetFramework": "net9.0",
+        "Dependencies": [
+          {
+            "Id": null,
+            "Version": null,
+            "Exclude": null
+          }
+        ]
+      }
+    ],
+    "Evidence": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\dependencies\\NuGet\\metadata\\NekoLib.Pipes\\NekoLib.Pipes.nuspec"
+  },
+  {
+    "Id": "NekoLib.Telemetry",
+    "Version": "1.4.0",
+    "RepositoryCommit": "86340ab27ade1322225a3ae2005b6a32c59ab005",
+    "DependencyGroups": [
+      {
+        "TargetFramework": ".NETFramework4.8.1",
+        "Dependencies": [
+          {
+            "Id": "NekoLib.Core",
+            "Version": "1.4.0",
+            "Exclude": "Build,Analyzers"
+          }
+        ]
+      },
+      {
+        "TargetFramework": "net9.0",
+        "Dependencies": [
+          {
+            "Id": "NekoLib.Core",
+            "Version": "1.4.0",
+            "Exclude": "Build,Analyzers"
+          }
+        ]
+      }
+    ],
+    "Evidence": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\dependencies\\NuGet\\metadata\\NekoLib.Telemetry\\NekoLib.Telemetry.nuspec"
+  },
+  {
+    "Id": "NekoLib.Watchdog",
+    "Version": "1.4.0",
+    "RepositoryCommit": "86340ab27ade1322225a3ae2005b6a32c59ab005",
+    "DependencyGroups": [
+      {
+        "TargetFramework": ".NETFramework4.8.1",
+        "Dependencies": [
+          {
+            "Id": "NekoLib.Core",
+            "Version": "1.4.0",
+            "Exclude": "Build,Analyzers"
+          },
+          {
+            "Id": "NekoLib.Pipes",
+            "Version": "1.4.0",
+            "Exclude": "Build,Analyzers"
+          },
+          {
+            "Id": "Newtonsoft.Json",
+            "Version": "13.0.3",
+            "Exclude": "Build,Analyzers"
+          }
+        ]
+      },
+      {
+        "TargetFramework": "net9.0-windows7.0",
+        "Dependencies": [
+          {
+            "Id": "NekoLib.Core",
+            "Version": "1.4.0",
+            "Exclude": "Build,Analyzers"
+          },
+          {
+            "Id": "NekoLib.Pipes",
+            "Version": "1.4.0",
+            "Exclude": "Build,Analyzers"
+          }
+        ]
+      }
+    ],
+    "Evidence": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\dependencies\\NuGet\\metadata\\NekoLib.Watchdog\\NekoLib.Watchdog.nuspec"
+  },
+  {
+    "Id": "NekoLib.Watchdog.Host",
+    "Version": "1.4.0",
+    "RepositoryCommit": "86340ab27ade1322225a3ae2005b6a32c59ab005",
+    "DependencyGroups": [
+      {
+        "TargetFramework": ".NETFramework4.8.1",
+        "Dependencies": [
+          {
+            "Id": "NekoLib.Watchdog",
+            "Version": "1.4.0",
+            "Exclude": "Build,Analyzers"
+          }
+        ]
+      },
+      {
+        "TargetFramework": "net9.0-windows7.0",
+        "Dependencies": [
+          {
+            "Id": "NekoLib.Watchdog",
+            "Version": "1.4.0",
+            "Exclude": "Build,Analyzers"
+          }
+        ]
+      }
+    ],
+    "Evidence": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\dependencies\\NuGet\\metadata\\NekoLib.Watchdog.Host\\NekoLib.Watchdog.Host.nuspec"
+  },
+  {
+    "Id": "System.Data.OleDb",
+    "Version": "9.0.23",
+    "RepositoryCommit": "9d2830390d962a3d36a049497d764036c6786837",
+    "DependencyGroups": [
+      {
+        "TargetFramework": ".NETFramework4.6.2",
+        "Dependencies": [
+          {
+            "Id": null,
+            "Version": null,
+            "Exclude": null
+          }
+        ]
+      },
+      {
+        "TargetFramework": "net8.0",
+        "Dependencies": [
+          {
+            "Id": "System.Configuration.ConfigurationManager",
+            "Version": "9.0.23",
+            "Exclude": "Build,Analyzers"
+          },
+          {
+            "Id": "System.Diagnostics.PerformanceCounter",
+            "Version": "9.0.23",
+            "Exclude": "Build,Analyzers"
+          }
+        ]
+      },
+      {
+        "TargetFramework": "net9.0",
+        "Dependencies": [
+          {
+            "Id": "System.Configuration.ConfigurationManager",
+            "Version": "9.0.23",
+            "Exclude": "Build,Analyzers"
+          },
+          {
+            "Id": "System.Diagnostics.PerformanceCounter",
+            "Version": "9.0.23",
+            "Exclude": "Build,Analyzers"
+          }
+        ]
+      },
+      {
+        "TargetFramework": ".NETStandard2.0",
+        "Dependencies": [
+          {
+            "Id": null,
+            "Version": null,
+            "Exclude": null
+          }
+        ]
+      }
+    ],
+    "Evidence": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\dependencies\\NuGet\\metadata\\System.Data.OleDb\\System.Data.OleDb.9.0.23.nuspec"
+  }
+]

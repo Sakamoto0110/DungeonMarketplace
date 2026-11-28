@@ -1,0 +1,258 @@
+{
+  "Passed": true,
+  "Scenario": "functional-status-native-absent",
+  "Pid": 41860,
+  "ElapsedMs": 23706,
+  "Steps": [
+    {
+      "Id": "verified-emulator-composition",
+      "Passed": true,
+      "Utc": "2026-11-25T16:20:00.0871915+00:00",
+      "Evidence": {
+        "BoardReadiness": [
+          {
+            "BoardId": "PCB-A",
+            "Online": true,
+            "Ready": true,
+            "Protocol": "ASCII/1.1",
+            "AddressCount": 16,
+            "SafeError": null
+          },
+          {
+            "BoardId": "PCB-B",
+            "Online": true,
+            "Ready": true,
+            "Protocol": "PCB-B/1",
+            "AddressCount": 25,
+            "SafeError": null
+          }
+        ],
+        "OptionalObserversPresent": false,
+        "DevelopmentToolsEnabled": true,
+        "Scope": "Actual owned verified release emulator and COM; normal automatic handler independent of optional observers"
+      }
+    },
+    {
+      "Id": "login-neko-su-1",
+      "Passed": true,
+      "Utc": "2026-11-25T16:20:00.2149536+00:00",
+      "Evidence": {
+        "LastAuthenticationResult": 0,
+        "User": {
+          "UserId": "08534f75-1d37-417b-a446-2b1cf52eceed",
+          "Username": "neko-su",
+          "Role": 3
+        }
+      }
+    },
+    {
+      "Id": "conservative-reuse-deadline-S1",
+      "Passed": true,
+      "Utc": "2026-11-25T16:20:00.2923514+00:00",
+      "Evidence": {
+        "Slot": {
+          "SlotId": "01701f81-2ebc-470f-916f-10feb5cf2606",
+          "Kind": 0,
+          "BoardId": "PCB-A",
+          "Address": 0,
+          "Label": "S1",
+          "ProductId": "44dcd709-049d-4b16-9277-1db48a97ca52",
+          "ExemplarId": null,
+          "Capacity": 10,
+          "OnHand": 3,
+          "Held": 0,
+          "Enabled": true,
+          "Busy": false,
+          "HasUnknown": false,
+          "Revision": 66
+        },
+        "ElapsedMs": 61,
+        "Scope": "Actual persisted recovery deadline honored; no clock acceleration or reset"
+      }
+    },
+    {
+      "Id": "login-adverse-adventurer-3",
+      "Passed": true,
+      "Utc": "2026-11-25T16:20:00.4472032+00:00",
+      "Evidence": {
+        "LastAuthenticationResult": 0,
+        "User": {
+          "UserId": "f361cb83-56d9-4309-8576-963a0c1d9287",
+          "Username": "adverse-adventurer",
+          "Role": 0
+        }
+      }
+    },
+    {
+      "Id": "conservative-reuse-deadline-S1",
+      "Passed": true,
+      "Utc": "2026-11-25T16:20:00.5015832+00:00",
+      "Evidence": {
+        "Slot": {
+          "SlotId": "01701f81-2ebc-470f-916f-10feb5cf2606",
+          "Kind": 0,
+          "BoardId": "PCB-A",
+          "Address": 0,
+          "Label": "S1",
+          "ProductId": "44dcd709-049d-4b16-9277-1db48a97ca52",
+          "ExemplarId": null,
+          "Capacity": 10,
+          "OnHand": 3,
+          "Held": 0,
+          "Enabled": true,
+          "Busy": false,
+          "HasUnknown": false,
+          "Revision": 66
+        },
+        "ElapsedMs": 51,
+        "Scope": "Actual persisted recovery deadline honored; no clock acceleration or reset"
+      }
+    },
+    {
+      "Id": "login-neko-su-5",
+      "Passed": true,
+      "Utc": "2026-11-25T16:20:12.4413017+00:00",
+      "Evidence": {
+        "LastAuthenticationResult": 0,
+        "User": {
+          "UserId": "08534f75-1d37-417b-a446-2b1cf52eceed",
+          "Username": "neko-su",
+          "Role": 3
+        }
+      }
+    },
+    {
+      "Id": "login-adverse-adventurer-6",
+      "Passed": true,
+      "Utc": "2026-11-25T16:20:12.6537887+00:00",
+      "Evidence": {
+        "LastAuthenticationResult": 0,
+        "User": {
+          "UserId": "f361cb83-56d9-4309-8576-963a0c1d9287",
+          "Username": "adverse-adventurer",
+          "Role": 0
+        }
+      }
+    },
+    {
+      "Id": "normal-zero-byte-automatic-red5000",
+      "Passed": true,
+      "Utc": "2026-11-25T16:20:13.3855748+00:00",
+      "Evidence": {
+        "Before": {
+          "UserId": "f361cb83-56d9-4309-8576-963a0c1d9287",
+          "PostedCredits": 524,
+          "HeldCredits": 0,
+          "AvailableCredits": 524
+        },
+        "After": {
+          "UserId": "f361cb83-56d9-4309-8576-963a0c1d9287",
+          "PostedCredits": 524,
+          "HeldCredits": 0,
+          "AvailableCredits": 524
+        },
+        "Purchase": {
+          "PurchaseId": "159c37a7-34ab-47d0-881a-eea4e81d5603",
+          "UserId": "f361cb83-56d9-4309-8576-963a0c1d9287",
+          "SlotId": "01701f81-2ebc-470f-916f-10feb5cf2606",
+          "RequestedQuantity": 3,
+          "State": 3,
+          "Units": [
+            {
+              "UnitId": "e22e2256-6d35-4510-8873-52f39168b27e",
+              "UnitIndex": 1,
+              "AttemptId": "2fc1aec7-32c3-4216-af83-132198bc6b61",
+              "State": 3,
+              "UnitPriceCredits": 99,
+              "HardwareReasonCode": "RejectedBeforeSend"
+            },
+            {
+              "UnitId": "0f67d80c-6751-43b2-9e1f-533fc6aa5614",
+              "UnitIndex": 2,
+              "AttemptId": null,
+              "State": 4,
+              "UnitPriceCredits": 99,
+              "HardwareReasonCode": null
+            },
+            {
+              "UnitId": "1f67627b-9b1b-4eb3-a579-96420af20437",
+              "UnitIndex": 3,
+              "AttemptId": null,
+              "State": 4,
+              "UnitPriceCredits": 99,
+              "HardwareReasonCode": null
+            }
+          ],
+          "CreatedUtc": "2026-11-25T16:20:12.8808403+00:00",
+          "UpdatedUtc": "2026-11-25T16:20:13.0496673+00:00",
+          "AuthorizedTotalCredits": 297,
+          "PostedTotalCredits": 0,
+          "HeldTotalCredits": 0
+        },
+        "Indicator": {
+          "Code": 0,
+          "Value": {
+            "SignalId": "e7ce5a47-18e4-a2c8-9805-033f7af9c070",
+            "SlotId": "01701f81-2ebc-470f-916f-10feb5cf2606",
+            "Kind": 1,
+            "Delivery": 0,
+            "ObservedUtc": "2026-11-25T16:20:13.1725657+00:00",
+            "ExpiresUtc": "2026-11-25T16:20:18.1725657+00:00",
+            "ReasonCode": "SignalContractAck",
+            "OriginalAttemptId": "2fc1aec7-32c3-4216-af83-132198bc6b61",
+            "RequestedUtc": "2026-11-25T16:20:12.9879478+00:00",
+            "NotAfterUtc": "2026-11-25T16:20:17.9879478+00:00"
+          },
+          "SafeMessage": null
+        },
+        "UiSeverity": "ConfirmedError",
+        "Status": "Falha confirmada na opera\u00E7\u00E3o ou conex\u00E3o. Nenhuma retirada confirmada. Reserva liberada.",
+        "WithdrawalTx": 0,
+        "StatusTx": 1,
+        "TotalLedTx": 1,
+        "Counters": [
+          {
+            "BoardId": "PCB-A",
+            "ActuationCommands": 0,
+            "ReadOnlyProbes": 1,
+            "ActuationTxBytes": 0,
+            "ProbeTxBytes": 7,
+            "ResynchronizationTxBytes": 0,
+            "RxBytes": 61,
+            "Quarantined": false,
+            "StatusCommands": 1,
+            "StatusTxBytes": 30,
+            "TotalLedCommands": 1
+          },
+          {
+            "BoardId": "PCB-B",
+            "ActuationCommands": 0,
+            "ReadOnlyProbes": 1,
+            "ActuationTxBytes": 0,
+            "ProbeTxBytes": 7,
+            "ResynchronizationTxBytes": 0,
+            "RxBytes": 15,
+            "Quarantined": false,
+            "StatusCommands": 0,
+            "StatusTxBytes": 0,
+            "TotalLedCommands": 0
+          }
+        ],
+        "Scope": "Actual normal SpringPage action and deterministic recorded-error handler; explicit SU-admitted ZERO-BYTE fault before transport, then one extra supported status LED frame. No financial withdrawal frame."
+      }
+    },
+    {
+      "Id": "real-sql-convergence",
+      "Passed": true,
+      "Utc": "2026-11-25T16:20:23.783469+00:00",
+      "Evidence": {
+        "PendingCount": 0,
+        "ConflictCount": 0,
+        "OldestPendingUtc": null,
+        "LastSuccessUtc": "2026-11-25T16:20:23.7595142+00:00",
+        "Running": false
+      }
+    }
+  ],
+  "Mode": "In-process normal WPF actions with explicit synthetic confirmation; not native UI input"
+}

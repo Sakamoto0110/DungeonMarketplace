@@ -1,0 +1,72 @@
+{
+  "Verdict": "ACCEPTED_SCOPED_ORGANIZATION_ADOPTION_FINAL12",
+  "Meaning": "Ten bounded dispositions for this delta. Own execution, reviewed evidence and source inspection are distinguished. No aggregation with previous demo campaigns.",
+  "DesktopDllSha256": "3386DB1F3BE847259EFEB5D77324F3F25C71264EA91000E69F824D1FA8057552",
+  "Rows": [
+    {
+      "Id": "A01", "Status": "PASS", "Check": "Physical organization and evaluated inclusion",
+      "OwnBasis": "113 actual authored C# files exactly equal evaluated Compile items across all eight projects. No missing, duplicate or linked items; FunctionalProbe and AdoptionProbe are in the solution. All 98 old files are accounted for.",
+      "Limit": "Generated bin/obj files are excluded from authored counts. Responsibility grouping was inspected physically, not inferred from solution folders."
+    },
+    {
+      "Id": "A02", "Status": "PASS", "Check": "Move ledger and semantic separation",
+      "OwnBasis": "108 ledger rows match old frozen11 and final12 hashes: 83 pure moves, 13 split outputs, four moved semantic edits and eight unmoved identities. Five explicit new files complete 113. Exact split comparison preserves 41 Core declarations, three UI types and 19 Marketplace members. All four semantic diffs and five additions were inspected.",
+      "Limit": "Type ordering/recompilation changes consumer DLL identities; no whole-DLL equality with11 is claimed. Old-maintenance files were only mechanically hash-compared, not behaviorally reviewed."
+    },
+    {
+      "Id": "A03", "Status": "PASS", "Check": "XAML, resources and type identity",
+      "OwnBasis": "App/MainWindow XAML, manifest, build properties and schema SQL byte identities are preserved. Evaluated resource items and actual consumer manifest resource names remain compatible. Namespaces/partial declarations are preserved; own normal startup and Locker rendering work.",
+      "ReviewedBasis": "Sealed owner before/after evaluated resource inventory.",
+      "Limit": "Resource metadata comparison is not schema-upgrade execution. No deferred maintenance route was run."
+    },
+    {
+      "Id": "A04", "Status": "PASS", "Check": "Build and normal presentation",
+      "OwnBasis": "Full eight-project Release x64 solution build passed with zero warnings/errors. Same exact12 app PID32952/HWND29560682 has original positive first SHOW maximized on target monitor, DPI96 and restore anchor2700,-200. Original observer recorded maximum one in its bounded scope; resumed normal DevOFF window was maximized through native controls.",
+      "Limit": "Tests compiled only. Original observer ended before the resumed native session: 18,155 samples/36,453 identity-resolution failures limit completeness. No new first SHOW or gapless six-hour observation is claimed."
+    },
+    {
+      "Id": "A05", "Status": "PASS", "Check": "Unit telemetry outcome mapping",
+      "OwnBasis": "Actual delivered DLLs received distinct synthetic dispatch/disposition observations. Completed correlated snapshots map Fulfilled to Succeeded, FailedNoEffect to Failed and Unknown to Unknown. Queue drain was checked before inspecting results.",
+      "Limit": "Synthetic observer inputs; no new actual sale, debit or physical result was generated."
+    },
+    {
+      "Id": "A06", "Status": "PASS", "Check": "Effective HTTP headers and queries",
+      "OwnBasis": "Six actual typed-adapter transport-boundary requests: equipment discovery/detail and level1 spells for pt-BR/en. All send Accept application/json and Accept-Language pt-BR. Three locale queries each and two level1 filters are retained.",
+      "Limit": "Deterministic capturing HTTP handler. No new live-provider availability, served-locale or import claim; earlier live11 evidence keeps its own scope."
+    },
+    {
+      "Id": "A07", "Status": "PASS", "Check": "HardwareEngine/IHardwareProtocol identification experiment",
+      "OwnBasis": "Verified owned release emulator PID21856, actual COM6/COM3. Two identification callers per board yielded four identity-only TX and verified replies; all four quiet reads use50ms. No actuation or database command. Emulator/probe closed before WPF.",
+      "Limit": "One board was required; the second also passed. Experiment-only adoption. No production dispense migration, physical-PCB or lost/late-ACK qualification is claimed."
+    },
+    {
+      "Id": "A08", "Status": "PASS", "Check": "QueryBuilder provider experiment",
+      "OwnBasis": "Retained judge fixture87a8, real ACE/SQL and DbSession per provider. Structured/raw reads match the existing Rope identity/price23/approval; existing SourceKey plus absent ProductId returns zero. Repeated read and reversed raw parameter enumeration pass. No DML; before/after selected data remain equal.",
+      "Limit": "Experiment only. Normal application queries are unchanged. No broad null/type/row-limit matrix or schema work is claimed."
+    },
+    {
+      "Id": "A09", "Status": "PASS", "Check": "Normal typed Locker command",
+      "OwnBasis": "Source confirms one RelayCommand<SlotSnapshot> shared by25cells, actual parameters and independent Execute-level current/null/stale guards. Own normal DevOFF native selection changed from initialA1 toA2 and back toA1, with matching visible sheet/selection labels and25cells. Original screenshots and accessibility records are retained.",
+      "ReviewedBasis": "Exact12 owner programmatic WPF null/wrong-type/cloned-stale/inactive/prior-load no-effect and valid occupiedA4/reentry observations.",
+      "Limit": "Own positive cells were genuinely empty. Negative/lifecycle/occupied checks are reviewed programmatic evidence, not own native execution. Constant non-null CanExecute needs no manufactured dynamic notification. No touch claim."
+    },
+    {
+      "Id": "A10", "Status": "PASS", "Check": "Identity, preservation and closure",
+      "OwnBasis": "Final171 live/171 archive/76 output/108 ledger identities and85 owner evidence entries match. Fourteen local and ten remote SELECT columnsets are unchanged; retained11/11 receipt identity/hash fields and outbox state2 match. Paired keys unchanged. Native normal Close yielded app exit0, Host/family/provider/worker closure, observer exit, exclusive Access/lease reads and no sidecar.",
+      "CoordinatorBasis": "Separate final SQL/container closure06:48:09UTC: databaseONLINE, zero scoped sessions, shared server running, zero app/Host/emulator.",
+      "Limit": "Selected columnsets are not full-table equivalence. HardwareEngine/interface and QueryBuilder remain experiments; their new references do not establish normal-path adoption. Prior guard and preparation failures remain preserved."
+    }
+  ],
+  "OpenMaterialProductFailures": [],
+  "PreservedFailuresAndLimits": [
+    "Original five post-wake actions were refused by the helper input guard; this is not evidence of human interaction. User explicitly resumed and stated they had been asleep.",
+    "Initial observer readiness poll used an invalid Start-Sleep parameter after the observer started; the existing observer was recovered without spawning another or launching a product then.",
+    "Owner preparation build/serialization attempts and optional post-gate native click remain separately scoped, not relabeled as passing own tests.",
+    "Original bounded observer is not a continuous observation of the overnight interval; native tooltips are genuine capture state."
+  ],
+  "DeferredOrUnexercised": [
+    "Prior-installation migration/maintenance and unrelated physical policies, entirely excluded",
+    "Production HardwareEngine/QueryBuilder migration, dispense lost/late-ACK work and physical-PCB/touch qualification",
+    "No blanket168/49/19/41/300 rerun, updated broad SDK coverage percentage or aggregate historical count"
+  ]
+}

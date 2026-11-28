@@ -1,0 +1,175 @@
+{
+  "Passed": false,
+  "Scenario": "functional-operator-stock-freshness",
+  "Pid": 28236,
+  "ElapsedMs": 8372,
+  "SafeError": "CheckFailure",
+  "Assertion": "busy-rejection-retains-existing-phase-deadline",
+  "ConsumerFrames": [
+    "\u003CCheck\u003Ed__14.MoveNext",
+    "\u003COperatorStockFreshnessAsync\u003Ed__49.MoveNext",
+    "\u003CRunAsync\u003Ed__13.MoveNext"
+  ],
+  "Steps": [
+    {
+      "Id": "stock-freshness-normal-composition",
+      "Passed": true,
+      "Utc": "2026-11-25T20:36:43.2365656+00:00",
+      "Evidence": {
+        "DevelopmentToolsEnabled": false,
+        "BoardReadiness": [
+          {
+            "BoardId": "PCB-A",
+            "Online": true,
+            "Ready": true,
+            "Protocol": "ASCII/1.1",
+            "AddressCount": 16,
+            "SafeError": null
+          },
+          {
+            "BoardId": "PCB-B",
+            "Online": true,
+            "Ready": true,
+            "Protocol": "PCB-B/1",
+            "AddressCount": 25,
+            "SafeError": null
+          }
+        ],
+        "Scope": "Normal WPF tab/action paths with programmatic selection and one real owned-emulator Spring diagnostic; no replenishment/purchase repeated"
+      }
+    },
+    {
+      "Id": "login-neko-su-1",
+      "Passed": true,
+      "Utc": "2026-11-25T20:36:43.3614951+00:00",
+      "Evidence": {
+        "LastAuthenticationResult": 0,
+        "User": {
+          "UserId": "729b8958-c06b-4853-8b53-1945da240122",
+          "Username": "neko-su",
+          "Role": 3
+        }
+      }
+    },
+    {
+      "Id": "stock-freshness-real-startup-cooldown",
+      "Passed": true,
+      "Utc": "2026-11-25T20:36:51.406281+00:00",
+      "Evidence": {
+        "ElapsedMs": 7755,
+        "Scope": "Honor the retained transport journal\u0027s conservative per-address reopen interval; no reset, clock acceleration or denied-command retry"
+      }
+    },
+    {
+      "Id": "stock-freshness-one-diagnostic",
+      "Passed": true,
+      "Utc": "2026-11-25T20:36:51.567004+00:00",
+      "Evidence": {
+        "Result": {
+          "Code": 0,
+          "Value": {
+            "DiagnosticId": "252fa3e5-9abd-4d37-9d03-d12fa5164dca",
+            "Pulses": [
+              {
+                "PulseId": "34fe9238-90a0-44cd-8003-4f6570de1c21",
+                "Target": {
+                  "Kind": 0,
+                  "Address": 0,
+                  "BoardId": "PCB-A",
+                  "Label": "S1",
+                  "DurationMs": 5000
+                },
+                "Delivery": 0,
+                "ObservedUtc": "2026-11-25T20:36:51.5207463+00:00",
+                "ReasonCode": "DiagnosticContractAck"
+              }
+            ],
+            "Requested": 1,
+            "Completion": 0,
+            "BusyUntilUtc": "2026-11-25T20:36:56.5207463+00:00",
+            "Cancelled": false
+          },
+          "SafeMessage": null
+        },
+        "Counters": [
+          {
+            "BoardId": "PCB-A",
+            "ActuationCommands": 0,
+            "ReadOnlyProbes": 1,
+            "ActuationTxBytes": 0,
+            "ProbeTxBytes": 7,
+            "ResynchronizationTxBytes": 0,
+            "RxBytes": 61,
+            "Quarantined": false,
+            "StatusCommands": 0,
+            "StatusTxBytes": 0,
+            "DiagnosticCommands": 1,
+            "DiagnosticTxBytes": 30,
+            "TotalLedCommands": 1
+          },
+          {
+            "BoardId": "PCB-B",
+            "ActuationCommands": 0,
+            "ReadOnlyProbes": 1,
+            "ActuationTxBytes": 0,
+            "ProbeTxBytes": 7,
+            "ResynchronizationTxBytes": 0,
+            "RxBytes": 15,
+            "Quarantined": false,
+            "StatusCommands": 0,
+            "StatusTxBytes": 0,
+            "DiagnosticCommands": 0,
+            "DiagnosticTxBytes": 0,
+            "TotalLedCommands": 0
+          }
+        ],
+        "Summary": {
+          "Running": false,
+          "Result": "Teste conclu\u00EDdo \u2022 1 de 1 pulsos aceitos. Nenhum saldo ou estoque alterado.\nS1: pulso aceito",
+          "CommandsEnabled": true
+        }
+      }
+    },
+    {
+      "Id": "busy-rejection-retains-existing-phase-deadline",
+      "Passed": false,
+      "Utc": "2026-11-25T20:36:51.5964857+00:00",
+      "Evidence": {
+        "Code": 12,
+        "Counters": [
+          {
+            "BoardId": "PCB-A",
+            "ActuationCommands": 0,
+            "ReadOnlyProbes": 1,
+            "ActuationTxBytes": 0,
+            "ProbeTxBytes": 7,
+            "ResynchronizationTxBytes": 0,
+            "RxBytes": 61,
+            "Quarantined": false,
+            "StatusCommands": 0,
+            "StatusTxBytes": 0,
+            "DiagnosticCommands": 1,
+            "DiagnosticTxBytes": 30,
+            "TotalLedCommands": 1
+          },
+          {
+            "BoardId": "PCB-B",
+            "ActuationCommands": 0,
+            "ReadOnlyProbes": 1,
+            "ActuationTxBytes": 0,
+            "ProbeTxBytes": 7,
+            "ResynchronizationTxBytes": 0,
+            "RxBytes": 15,
+            "Quarantined": false,
+            "StatusCommands": 0,
+            "StatusTxBytes": 0,
+            "DiagnosticCommands": 0,
+            "DiagnosticTxBytes": 0,
+            "TotalLedCommands": 0
+          }
+        ],
+        "Scope": "A second denied request must not cancel the first admitted pulse\u0027s scheduled stock-expiry refresh"
+      }
+    }
+  ]
+}

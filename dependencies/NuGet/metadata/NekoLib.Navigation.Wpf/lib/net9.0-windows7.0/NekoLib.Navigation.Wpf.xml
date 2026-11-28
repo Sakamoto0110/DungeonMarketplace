@@ -1,0 +1,504 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>NekoLib.Navigation.Wpf</name>
+    </assembly>
+    <members>
+        <member name="T:NekoLib.Navigation.Wpf.Adapters.WpfEventDispatcherAdapter">
+            <summary>
+            Marshals callbacks onto the WPF UI thread via the host's <see cref="T:System.Windows.Threading.Dispatcher"/>.
+            Mirrors WinFormsEventDispatcherAdapter: runs inline when already on the UI
+            thread; otherwise marshals while the dispatcher is alive. During shutdown
+            only its owner may run callbacks inline; workers fail without execution.
+            </summary>
+        </member>
+        <member name="M:NekoLib.Navigation.Wpf.Adapters.WpfEventDispatcherAdapter.#ctor(System.Windows.Threading.Dispatcher)">
+            <summary>Initializes the adapter for one WPF dispatcher.</summary>
+            <param name="dispatcher">Dispatcher that owns the navigation UI.</param>
+        </member>
+        <member name="M:NekoLib.Navigation.Wpf.Adapters.WpfEventDispatcherAdapter.Invoke(System.Action)">
+            <inheritdoc />
+        </member>
+        <member name="M:NekoLib.Navigation.Wpf.Adapters.WpfEventDispatcherAdapter.BeginInvoke(System.Action)">
+            <inheritdoc />
+        </member>
+        <member name="T:NekoLib.Navigation.Wpf.Adapters.WpfEventSubscriptionAdapter">
+            <summary>
+            Reflection-based event subscriber. Identical to WinFormsEventSubscriptionAdapter
+            — the contract is platform-neutral; only the implementing assembly differs.
+            </summary>
+        </member>
+        <member name="M:NekoLib.Navigation.Wpf.Adapters.WpfEventSubscriptionAdapter.Attach``1(System.Object,System.String,``0)">
+            <inheritdoc />
+        </member>
+        <member name="M:NekoLib.Navigation.Wpf.Adapters.WpfEventSubscriptionAdapter.Detach``1(System.Object,System.String,``0)">
+            <inheritdoc />
+        </member>
+        <member name="T:NekoLib.Navigation.Wpf.Adapters.WpfFocusObserverAdapter">
+            <summary>
+            WPF <see cref="T:NekoLib.Navigation.Contracts.Platform.IFocusObserverAdapter"/>. Observes <c>LostKeyboardFocus</c>
+            on the tracked element and <c>Window.Deactivated</c> on its owning window,
+            so a popover dismisses both when the user clicks a sibling element AND
+            when the whole window loses focus.
+            </summary>
+        </member>
+        <member name="M:NekoLib.Navigation.Wpf.Adapters.WpfFocusObserverAdapter.Track(System.Object,System.Action)">
+            <inheritdoc />
+        </member>
+        <member name="T:NekoLib.Navigation.Wpf.Adapters.WpfInteractionBlocker">
+            <summary>
+            Blocks background interaction while a modal surface (dialog / prompt) is open.
+            Disables the host Panel's CURRENT children — not the host itself — so the
+            modal overlay, which the service adds to the same Panel right AFTER
+            <see cref="M:NekoLib.Navigation.Wpf.Adapters.WpfInteractionBlocker.Block"/>, stays interactive. Disabling the host root instead would
+            propagate the disabled state to that later-added overlay too (WPF coerces every
+            descendant's effective IsEnabled), leaving the dialog's own controls dead.
+            Only children we actually disabled are restored on <see cref="M:NekoLib.Navigation.Wpf.Adapters.WpfInteractionBlocker.Unblock"/>.
+            <para>
+            Every write goes through <see cref="M:System.Windows.DependencyObject.SetCurrentValue(System.Windows.DependencyProperty,System.Object)"/>. A
+            plain <c>IsEnabled = false</c> assignment sets a local value, which
+            permanently clears any <c>Binding</c> or style setter on the property — one
+            dialog was enough to sever a page's <c>IsEnabled</c> binding for the rest of
+            the process.
+            Background re-enable requests are deferred while modal ownership is held;
+            binding refreshes cannot make an earlier page or modal interactive.
+            </para>
+            </summary>
+        </member>
+        <member name="M:NekoLib.Navigation.Wpf.Adapters.WpfInteractionBlocker.#ctor(System.Windows.UIElement)">
+            <summary>Initializes a blocker for one WPF navigation root.</summary>
+            <param name="root">Root whose descendant elements are tracked.</param>
+        </member>
+        <member name="M:NekoLib.Navigation.Wpf.Adapters.WpfInteractionBlocker.Block">
+            <inheritdoc />
+        </member>
+        <member name="M:NekoLib.Navigation.Wpf.Adapters.WpfInteractionBlocker.Unblock">
+            <inheritdoc />
+        </member>
+        <member name="M:NekoLib.Navigation.Wpf.Adapters.WpfInteractionBlocker.OnViewAdded(System.Object,System.Boolean)">
+            <inheritdoc />
+        </member>
+        <member name="M:NekoLib.Navigation.Wpf.Adapters.WpfInteractionBlocker.OnViewRemoved(System.Object)">
+            <inheritdoc />
+        </member>
+        <member name="T:NekoLib.Navigation.Wpf.Adapters.WpfInteractionObserver">
+            <summary>
+            WPF's routed events bubble from leaf to root, so a single Preview subscription
+            at the host catches every mouse / key / text interaction regardless of how
+            deeply nested the source is — no per-control hooking required.
+            </summary>
+        </member>
+        <member name="E:NekoLib.Navigation.Wpf.Adapters.WpfInteractionObserver.InteractionDetected">
+            <inheritdoc />
+        </member>
+        <member name="M:NekoLib.Navigation.Wpf.Adapters.WpfInteractionObserver.#ctor(System.Windows.UIElement)">
+            <summary>Initializes input observation for one WPF root.</summary>
+            <param name="root">Root element whose routed input events are observed.</param>
+        </member>
+        <member name="M:NekoLib.Navigation.Wpf.Adapters.WpfInteractionObserver.#ctor(System.Windows.UIElement,NekoLib.Navigation.Contracts.Runtime.InteractionObservationMode)">
+            <summary>Observes routed events using an explicit, portable activity policy.</summary>
+            <param name="root">Root whose routed events are observed.</param>
+            <param name="mode">Input only, or input plus control changes. The original constructor retains its legacy policy.</param>
+        </member>
+        <member name="M:NekoLib.Navigation.Wpf.Adapters.WpfInteractionObserver.Dispose">
+            <summary>Removes every routed input handler installed by this observer.</summary>
+        </member>
+        <member name="T:NekoLib.Navigation.Wpf.Adapters.WpfPlatformAdapter">
+            <summary>
+            WPF platform adapter. Mirrors WinFormsPlatformAdapter — the host is expected
+            to be a <see cref="T:System.Windows.Controls.Panel"/> (typically a <see cref="T:System.Windows.Controls.Grid"/>) so layered
+            pages and overlays can coexist via Panel.ZIndex.
+            </summary>
+        </member>
+        <member name="M:NekoLib.Navigation.Wpf.Adapters.WpfPlatformAdapter.CanHandle(System.Object)">
+            <inheritdoc />
+        </member>
+        <member name="M:NekoLib.Navigation.Wpf.Adapters.WpfPlatformAdapter.CreateHost(System.Object)">
+            <inheritdoc />
+        </member>
+        <member name="M:NekoLib.Navigation.Wpf.Adapters.WpfPlatformAdapter.CreateEventDispatcher(System.Object)">
+            <inheritdoc />
+        </member>
+        <member name="M:NekoLib.Navigation.Wpf.Adapters.WpfPlatformAdapter.CreateEventSubscriber(System.Object)">
+            <inheritdoc />
+        </member>
+        <member name="M:NekoLib.Navigation.Wpf.Adapters.WpfPlatformAdapter.CreateInteractionBlocker(System.Object)">
+            <inheritdoc />
+        </member>
+        <member name="M:NekoLib.Navigation.Wpf.Adapters.WpfPlatformAdapter.CreateTimerAdapter">
+            <inheritdoc />
+        </member>
+        <member name="M:NekoLib.Navigation.Wpf.Adapters.WpfPlatformAdapter.GetDefaultLoadingMaskType">
+            <inheritdoc />
+        </member>
+        <member name="M:NekoLib.Navigation.Wpf.Adapters.WpfPlatformAdapter.CreateInteractionObserverAdapter(System.Object)">
+            <inheritdoc />
+        </member>
+        <member name="M:NekoLib.Navigation.Wpf.Adapters.WpfPlatformAdapter.CreateFocusObserver(System.Object)">
+            <inheritdoc />
+        </member>
+        <member name="T:NekoLib.Navigation.Wpf.Adapters.WpfTimerAdapter">
+            <summary>Wraps a WPF dispatcher timer for Navigation idle-timeout composition.</summary>
+        </member>
+        <member name="E:NekoLib.Navigation.Wpf.Adapters.WpfTimerAdapter.Tick">
+            <inheritdoc />
+        </member>
+        <member name="P:NekoLib.Navigation.Wpf.Adapters.WpfTimerAdapter.IntervalMilliseconds">
+            <inheritdoc />
+        </member>
+        <member name="M:NekoLib.Navigation.Wpf.Adapters.WpfTimerAdapter.#ctor(System.Int32)">
+            <summary>Initializes the timer with a positive interval.</summary>
+            <param name="intervalMillis">Initial interval in milliseconds.</param>
+        </member>
+        <member name="M:NekoLib.Navigation.Wpf.Adapters.WpfTimerAdapter.Start">
+            <inheritdoc />
+        </member>
+        <member name="M:NekoLib.Navigation.Wpf.Adapters.WpfTimerAdapter.Stop">
+            <inheritdoc />
+        </member>
+        <member name="M:NekoLib.Navigation.Wpf.Adapters.WpfTimerAdapter.Dispose">
+            <summary>Stops the native dispatcher timer.</summary>
+        </member>
+        <member name="T:NekoLib.Navigation.Wpf.Defaults.DefaultLoadingMask">
+            <summary>
+            Default WPF loading mask. Dimmed scrim with a centered message; participates
+            in the IPageOverlay lifecycle so the runtime can set the message via payload.
+            </summary>
+        </member>
+        <member name="P:NekoLib.Navigation.Wpf.Defaults.DefaultLoadingMask.NativeView">
+            <inheritdoc />
+        </member>
+        <member name="P:NekoLib.Navigation.Wpf.Defaults.DefaultLoadingMask.IsDisposed">
+            <inheritdoc />
+        </member>
+        <member name="M:NekoLib.Navigation.Wpf.Defaults.DefaultLoadingMask.#ctor">
+            <summary>Initializes the built-in centered loading message overlay.</summary>
+        </member>
+        <member name="M:NekoLib.Navigation.Wpf.Defaults.DefaultLoadingMask.OnOverlayOpenedAsync(System.Object)">
+            <inheritdoc />
+        </member>
+        <member name="M:NekoLib.Navigation.Wpf.Defaults.DefaultLoadingMask.OnOverlayClosingAsync">
+            <inheritdoc />
+        </member>
+        <member name="M:NekoLib.Navigation.Wpf.Defaults.DefaultLoadingMask.Dispose">
+            <summary>Marks the lightweight overlay disposed; it owns no unmanaged resources.</summary>
+        </member>
+        <member name="T:NekoLib.Navigation.Wpf.Hosting.AutoDismissPopoverBase">
+            <summary>
+            Popover that auto-dismisses when it loses focus. The default
+            <see cref="M:NekoLib.Navigation.Wpf.Hosting.AutoDismissPopoverBase.OnUnfocusAsync"/> resolves the completion callback with
+            <c>false</c>; override to add policy (e.g. confirm before closing).
+            The platform's
+            <see cref="T:NekoLib.Navigation.Contracts.Platform.IFocusObserverAdapter"/>
+            raises the unfocus notification when keyboard focus leaves this popover's
+            subtree or the owning window deactivates.
+            </summary>
+            <remarks>
+            <b>Dismissal follows focus, not hit testing.</b> Clicking elsewhere
+            dismisses only if what was clicked can take keyboard focus; clicking a
+            non-focusable element moves no focus and leaves the popover open. Tabbing
+            between this popover's own fields does not dismiss it either. See
+            <see cref="T:NekoLib.Navigation.Contracts.Pages.IUnfocusAware"/> and the overlay section of the Navigation
+            README.
+            </remarks>
+        </member>
+        <member name="M:NekoLib.Navigation.Wpf.Hosting.AutoDismissPopoverBase.OnUnfocusAsync">
+            <inheritdoc />
+        </member>
+        <member name="T:NekoLib.Navigation.Wpf.Hosting.DialogViewBase">
+            <summary>
+            WPF base class for dialog views. Subclasses call <see cref="M:NekoLib.Navigation.Wpf.Hosting.DialogViewBase.Confirm"/> /
+            <see cref="M:NekoLib.Navigation.Wpf.Hosting.DialogViewBase.Cancel"/> to resolve the awaiting service task. Centers itself
+            within the host using the designer-defined Width/Height (or default
+            UserControl sizing).
+            </summary>
+        </member>
+        <member name="P:NekoLib.Navigation.Wpf.Hosting.DialogViewBase.NativeView">
+            <inheritdoc />
+        </member>
+        <member name="P:NekoLib.Navigation.Wpf.Hosting.DialogViewBase.IsDisposed">
+            <inheritdoc />
+        </member>
+        <member name="P:NekoLib.Navigation.Wpf.Hosting.DialogViewBase.DesignMode">
+            <summary>Gets whether the control is running inside the WPF designer.</summary>
+        </member>
+        <member name="M:NekoLib.Navigation.Wpf.Hosting.DialogViewBase.#ctor">
+            <summary>Initializes a designer-safe centered dialog surface.</summary>
+        </member>
+        <member name="M:NekoLib.Navigation.Wpf.Hosting.DialogViewBase.OnShownAsync(System.Object)">
+            <summary>Override to react to the dialog becoming visible (apply payload, focus).</summary>
+        </member>
+        <member name="M:NekoLib.Navigation.Wpf.Hosting.DialogViewBase.Confirm">
+            <summary>Signals user confirmation. Subsequent completion calls are no-ops.</summary>
+        </member>
+        <member name="M:NekoLib.Navigation.Wpf.Hosting.DialogViewBase.Cancel">
+            <summary>Signals user cancellation. Subsequent completion calls are no-ops.</summary>
+        </member>
+        <member name="M:NekoLib.Navigation.Wpf.Hosting.DialogViewBase.Dispose">
+            <summary>
+            NAV-009(b): virtual so a subclass can extend disposal, the way the
+            WinForms bases allow through <c>Dispose(bool)</c>. An override must call
+            <c>base.Dispose()</c> — that is what clears the completion callback and
+            sets <see cref="P:NekoLib.Navigation.Wpf.Hosting.DialogViewBase.IsDisposed"/>.
+            </summary>
+        </member>
+        <member name="T:NekoLib.Navigation.Wpf.Hosting.PageView">
+            <summary>
+            WPF base class for navigated pages. Mirrors the WinForms PageView: implements
+            IPageView + IPageLifecycle + IPageVisibility and exposes a design-time-safe
+            DesignMode check.
+            </summary>
+        </member>
+        <member name="P:NekoLib.Navigation.Wpf.Hosting.PageView.NativeView">
+            <inheritdoc />
+        </member>
+        <member name="P:NekoLib.Navigation.Wpf.Hosting.PageView.IsDisposed">
+            <inheritdoc />
+        </member>
+        <member name="P:NekoLib.Navigation.Wpf.Hosting.PageView.DesignMode">
+            <summary>Gets whether the control is running inside the WPF designer.</summary>
+        </member>
+        <member name="P:NekoLib.Navigation.Wpf.Hosting.PageView.AllowBackNavigation">
+            <summary>
+            Compatibility property retained from the original base class. The
+            navigation runtime does not currently consult it; back/history policy
+            must not depend on this value.
+            </summary>
+        </member>
+        <member name="M:NekoLib.Navigation.Wpf.Hosting.PageView.#ctor">
+            <summary>Initializes a designer-safe WPF page view.</summary>
+        </member>
+        <member name="M:NekoLib.Navigation.Wpf.Hosting.PageView.OnNavigatedToAsync(NekoLib.Navigation.Metadata.NavigationArgs)">
+            <inheritdoc />
+        </member>
+        <member name="M:NekoLib.Navigation.Wpf.Hosting.PageView.OnNavigatedFromAsync">
+            <inheritdoc />
+        </member>
+        <member name="M:NekoLib.Navigation.Wpf.Hosting.PageView.ShowPage">
+            <inheritdoc />
+        </member>
+        <member name="M:NekoLib.Navigation.Wpf.Hosting.PageView.HidePage">
+            <inheritdoc />
+        </member>
+        <member name="M:NekoLib.Navigation.Wpf.Hosting.PageView.Dispose">
+            <summary>Marks the view disposed; WPF owns the native control lifetime.</summary>
+        </member>
+        <member name="T:NekoLib.Navigation.Wpf.Hosting.PopoverViewBase">
+            <summary>
+            WPF base class for popover views (non-blocking overlays). Subclasses call
+            <see cref="M:NekoLib.Navigation.Wpf.Hosting.PopoverViewBase.Complete(System.Boolean)"/> to resolve the awaiting service task. Unlike
+            <see cref="T:NekoLib.Navigation.Wpf.Hosting.DialogViewBase"/>, popovers do NOT center themselves — the
+            designer-defined alignment, margin, or attached Canvas position is
+            preserved so subclasses keep full control of placement.
+            <para>
+            For auto-dismissal on focus loss, derive from
+            <see cref="T:NekoLib.Navigation.Wpf.Hosting.AutoDismissPopoverBase"/> instead, or implement
+            <see cref="T:NekoLib.Navigation.Contracts.Pages.IUnfocusAware"/> directly.
+            </para>
+            </summary>
+        </member>
+        <member name="P:NekoLib.Navigation.Wpf.Hosting.PopoverViewBase.NativeView">
+            <inheritdoc />
+        </member>
+        <member name="P:NekoLib.Navigation.Wpf.Hosting.PopoverViewBase.IsDisposed">
+            <inheritdoc />
+        </member>
+        <member name="P:NekoLib.Navigation.Wpf.Hosting.PopoverViewBase.DesignMode">
+            <summary>Gets whether the control is running inside the WPF designer.</summary>
+        </member>
+        <member name="M:NekoLib.Navigation.Wpf.Hosting.PopoverViewBase.#ctor">
+            <summary>Initializes a designer-safe centered popover surface.</summary>
+        </member>
+        <member name="M:NekoLib.Navigation.Wpf.Hosting.PopoverViewBase.OnShownAsync(System.Object)">
+            <summary>
+            Override to react to the popover becoming visible (e.g. focus a control,
+            position relative to an anchor passed via <paramref name="payload"/>).
+            </summary>
+        </member>
+        <member name="M:NekoLib.Navigation.Wpf.Hosting.PopoverViewBase.Complete(System.Boolean)">
+            <summary>Resolves the awaiting task. Subsequent calls are no-ops.</summary>
+        </member>
+        <member name="M:NekoLib.Navigation.Wpf.Hosting.PopoverViewBase.Dispose">
+            <summary>
+            NAV-009(b): virtual so a subclass can extend disposal, the way the
+            WinForms bases allow through <c>Dispose(bool)</c>. An override must call
+            <c>base.Dispose()</c> — that is what clears the completion callback and
+            sets <see cref="P:NekoLib.Navigation.Wpf.Hosting.PopoverViewBase.IsDisposed"/>.
+            </summary>
+        </member>
+        <member name="T:NekoLib.Navigation.Wpf.Hosting.PromptViewBase`1">
+            <summary>
+            WPF base class for prompt views (typed result). Subclasses call
+            <see cref="M:NekoLib.Navigation.Wpf.Hosting.PromptViewBase`1.CompletePrompt(`0)"/> to resolve the awaiting service task.
+            Centered, like <see cref="T:NekoLib.Navigation.Wpf.Hosting.DialogViewBase"/>.
+            </summary>
+        </member>
+        <member name="P:NekoLib.Navigation.Wpf.Hosting.PromptViewBase`1.NativeView">
+            <inheritdoc />
+        </member>
+        <member name="P:NekoLib.Navigation.Wpf.Hosting.PromptViewBase`1.IsDisposed">
+            <inheritdoc />
+        </member>
+        <member name="P:NekoLib.Navigation.Wpf.Hosting.PromptViewBase`1.DesignMode">
+            <summary>Gets whether the control is running inside the WPF designer.</summary>
+        </member>
+        <member name="M:NekoLib.Navigation.Wpf.Hosting.PromptViewBase`1.#ctor">
+            <summary>Initializes a designer-safe centered prompt surface.</summary>
+        </member>
+        <member name="M:NekoLib.Navigation.Wpf.Hosting.PromptViewBase`1.OnShownAsync(System.Object)">
+            <summary>Override to react to the prompt becoming visible.</summary>
+        </member>
+        <member name="M:NekoLib.Navigation.Wpf.Hosting.PromptViewBase`1.CompletePrompt(`0)">
+            <summary>Resolves the awaiting task with the user's result. Subsequent calls are no-ops.</summary>
+        </member>
+        <member name="M:NekoLib.Navigation.Wpf.Hosting.PromptViewBase`1.Dispose">
+            <summary>
+            NAV-009(b): virtual so a subclass can extend disposal, the way the
+            WinForms bases allow through <c>Dispose(bool)</c>. An override must call
+            <c>base.Dispose()</c> — that is what clears the completion callback and
+            sets <see cref="P:NekoLib.Navigation.Wpf.Hosting.PromptViewBase`1.IsDisposed"/>.
+            </summary>
+        </member>
+        <member name="T:NekoLib.Navigation.Wpf.Hosting.ToastViewBase">
+            <summary>
+            WPF base class for toast views. Anchored to bottom-right by default and
+            dismisses on click (early-dismiss equivalent to the WinForms toast base).
+            </summary>
+            <remarks>
+            <b>Reachability:</b> a click on the background and on most children
+            dismisses, because the input system re-raises
+            <see cref="E:System.Windows.UIElement.MouseLeftButtonDown"/> along the bubble route of
+            <c>Mouse.MouseDownEvent</c>. A child that marks the event handled does not
+            — <see cref="T:System.Windows.Controls.Primitives.ButtonBase"/> does so
+            outside <c>ClickMode.Hover</c>. A toast that contains child controls must
+            therefore offer an explicit close affordance calling <see cref="M:NekoLib.Navigation.Wpf.Hosting.ToastViewBase.Dismiss"/>.
+            The WinForms base is stricter — see the overlay section of the Navigation
+            README.
+            </remarks>
+        </member>
+        <member name="P:NekoLib.Navigation.Wpf.Hosting.ToastViewBase.NativeView">
+            <inheritdoc />
+        </member>
+        <member name="P:NekoLib.Navigation.Wpf.Hosting.ToastViewBase.IsDisposed">
+            <inheritdoc />
+        </member>
+        <member name="P:NekoLib.Navigation.Wpf.Hosting.ToastViewBase.DesignMode">
+            <summary>Gets whether the control is running inside the WPF designer.</summary>
+        </member>
+        <member name="M:NekoLib.Navigation.Wpf.Hosting.ToastViewBase.#ctor">
+            <summary>Initializes a designer-safe anchored toast surface.</summary>
+        </member>
+        <member name="M:NekoLib.Navigation.Wpf.Hosting.ToastViewBase.OnShown(System.Object)">
+            <summary>Override to react to the toast becoming visible.</summary>
+        </member>
+        <member name="M:NekoLib.Navigation.Wpf.Hosting.ToastViewBase.Dismiss">
+            <summary>Programmatic early dismiss. Equivalent to the user clicking the toast.</summary>
+        </member>
+        <member name="M:NekoLib.Navigation.Wpf.Hosting.ToastViewBase.Dispose">
+            <summary>
+            NAV-009(b): virtual so a subclass can extend disposal, the way the
+            WinForms bases allow through <c>Dispose(bool)</c>. An override must call
+            <c>base.Dispose()</c> — that is what unsubscribes the click handler,
+            clears the dismiss callback and sets <see cref="P:NekoLib.Navigation.Wpf.Hosting.ToastViewBase.IsDisposed"/>.
+            </summary>
+        </member>
+        <member name="T:NekoLib.Navigation.Wpf.Hosting.WpfLayeredPageHostBase">
+            <summary>
+            Managed host that layers content pages and transient surfaces (toasts, dialogs,
+            prompts, the loading mask) inside a single Panel. Pages stay at the bottom of
+            the Z-order; every other child is kept above them so surfaces remain visible.
+            Mirrors WinFormsLayeredPageHostBase.
+            </summary>
+        </member>
+        <member name="P:NekoLib.Navigation.Wpf.Hosting.WpfLayeredPageHostBase.Root">
+            <summary>Gets the native panel that owns every page and overlay element.</summary>
+        </member>
+        <member name="M:NekoLib.Navigation.Wpf.Hosting.WpfLayeredPageHostBase.#ctor(System.Windows.Controls.Panel)">
+            <summary>Initializes a layered host over one WPF panel.</summary>
+            <param name="root">Native panel that owns the attached elements.</param>
+        </member>
+        <member name="P:NekoLib.Navigation.Wpf.Hosting.WpfLayeredPageHostBase.Surface">
+            <inheritdoc />
+        </member>
+        <member name="M:NekoLib.Navigation.Wpf.Hosting.WpfLayeredPageHostBase.FocusSurface">
+            <inheritdoc />
+        </member>
+        <member name="M:NekoLib.Navigation.Wpf.Hosting.WpfLayeredPageHostBase.Attach(NekoLib.Navigation.Contracts.Pages.IPageView)">
+            <inheritdoc />
+        </member>
+        <member name="M:NekoLib.Navigation.Wpf.Hosting.WpfLayeredPageHostBase.Detach(NekoLib.Navigation.Contracts.Pages.IPageView)">
+            <inheritdoc />
+        </member>
+        <member name="M:NekoLib.Navigation.Wpf.Hosting.WpfLayeredPageHostBase.BringToFront(NekoLib.Navigation.Contracts.Pages.IPageView)">
+            <inheritdoc />
+        </member>
+        <member name="M:NekoLib.Navigation.Wpf.Hosting.WpfLayeredPageHostBase.AddView(System.Object)">
+            <inheritdoc />
+        </member>
+        <member name="M:NekoLib.Navigation.Wpf.Hosting.WpfLayeredPageHostBase.RemoveView(System.Object)">
+            <inheritdoc />
+        </member>
+        <member name="M:NekoLib.Navigation.Wpf.Hosting.WpfLayeredPageHostBase.BringToFront(System.Object)">
+            <inheritdoc />
+        </member>
+        <member name="M:NekoLib.Navigation.Wpf.Hosting.WpfLayeredPageHostBase.Focus(System.Object)">
+            <summary>
+            Places keyboard focus <em>inside</em> the surface.
+            <para>
+            Every view base this host is asked to focus derives from
+            <see cref="T:System.Windows.Controls.UserControl"/>, which overrides <see cref="P:System.Windows.UIElement.Focusable"/>
+            to <c>false</c>. Calling <see cref="M:System.Windows.UIElement.Focus"/> on the surface is
+            therefore a guaranteed no-op, which left dialogs and prompts without
+            keyboard focus and left popovers unable to observe focus loss. Move focus
+            to the first focusable element within the surface instead, and fall back
+            to the surface itself only when it can genuinely take focus.
+            </para>
+            </summary>
+        </member>
+        <member name="T:NekoLib.Navigation.Wpf.Toolkit.WpfNavigationSurface">
+            <summary>
+            Read-only view of a WPF <see cref="T:System.Windows.FrameworkElement"/> as the navigation
+            surface. Reports its render-size bounds, DPI scale, visibility/enabled
+            state, and resolves named anchor points used to position overlays.
+            </summary>
+        </member>
+        <member name="M:NekoLib.Navigation.Wpf.Toolkit.WpfNavigationSurface.#ctor(System.Windows.FrameworkElement)">
+            <summary>Initializes a surface projection over one WPF element.</summary>
+            <param name="host">Native navigation root.</param>
+        </member>
+        <member name="P:NekoLib.Navigation.Wpf.Toolkit.WpfNavigationSurface.ClientBounds">
+            <inheritdoc />
+        </member>
+        <member name="P:NekoLib.Navigation.Wpf.Toolkit.WpfNavigationSurface.Scale">
+            <summary>
+            DPI factor of the host, where 1.0 is 96 DPI. Reading it never has a side
+            effect. Before the element is connected to a presentation source there is
+            no device transform to read, so it degrades to <c>1f</c>; see NAV-009(a)
+            for the matching WinForms rule.
+            </summary>
+        </member>
+        <member name="P:NekoLib.Navigation.Wpf.Toolkit.WpfNavigationSurface.IsActive">
+            <inheritdoc />
+        </member>
+        <member name="M:NekoLib.Navigation.Wpf.Toolkit.WpfNavigationSurface.ResolveAnchor(NekoLib.Navigation.Toolkit.Models.SurfaceAnchor)">
+            <inheritdoc />
+        </member>
+        <member name="T:NekoLib.Navigation.Wpf.Toolkit.WpfNavigationToolkit">
+            <summary>
+            WPF implementation of <see cref="T:NekoLib.Navigation.Toolkit.Abstractions.INavigationToolkit"/>. Wraps the host
+            element so consumers can query the surface and request focus without
+            referencing WPF types directly.
+            </summary>
+        </member>
+        <member name="M:NekoLib.Navigation.Wpf.Toolkit.WpfNavigationToolkit.#ctor(System.Windows.FrameworkElement)">
+            <summary>Initializes toolkit services for one WPF navigation root.</summary>
+            <param name="host">Native navigation root.</param>
+        </member>
+        <member name="P:NekoLib.Navigation.Wpf.Toolkit.WpfNavigationToolkit.Surface">
+            <inheritdoc />
+        </member>
+        <member name="M:NekoLib.Navigation.Wpf.Toolkit.WpfNavigationToolkit.FocusSurface">
+            <inheritdoc />
+        </member>
+    </members>
+</doc>

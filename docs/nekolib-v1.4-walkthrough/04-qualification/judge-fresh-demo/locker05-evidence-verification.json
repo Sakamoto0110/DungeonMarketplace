@@ -1,0 +1,176 @@
+{
+  "Utc": "2026-11-25T12:40:07.9277524+00:00",
+  "Captures": [
+    {
+      "Variant": "maximized",
+      "CapturePath": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\qualification\\desktop\\locker-responsive-milestone-05\\locker-native.jpg",
+      "ExpectedBytes": 134966,
+      "ActualBytes": 134966,
+      "ExpectedSha256": "8F3E737040B6A4DFFD54B47AC813DF10B186C7A940C408F7E4D339BA988FD29F",
+      "ActualSha256": "8F3E737040B6A4DFFD54B47AC813DF10B186C7A940C408F7E4D339BA988FD29F",
+      "HashMatches": true,
+      "HwndMatches": true,
+      "ExecutableMatches": true,
+      "Pid": 33644,
+      "Hwnd": 856910,
+      "ScreenshotWidth": 1080,
+      "ScreenshotHeight": 1872,
+      "ClientWidth": 1080,
+      "ClientHeight": 1849,
+      "Dpi": 96,
+      "IsZoomed": true,
+      "RestoreLeft": 2700,
+      "RestoreTop": -200,
+      "Grid": {
+        "Left": 24,
+        "Top": 87,
+        "Width": 1032,
+        "Height": 516,
+        "FullyInPage": true
+      },
+      "Sheet": {
+        "Left": 28,
+        "Top": 638,
+        "Width": 1024,
+        "Height": 330,
+        "FullyInPage": true
+      },
+      "Action": {
+        "Left": 852,
+        "Top": 984,
+        "Width": 200,
+        "Height": 57,
+        "FullyInPage": true
+      },
+      "ScrollOffset": 0,
+      "ScrollableHeight": 0,
+      "ButtonLabelCount": 32,
+      "NonFittingLabelCount": 0,
+      "PublicStateFingerprintMatches": true,
+      "FingerprintScope": "Public slot stock/holds/enabled/allocation and product identity/price; no financial command called by review",
+      "Scope": "Independent file hash/metadata consistency plus review of supplied runtime geometry/fingerprint; no own runtime/provider replay"
+    },
+    {
+      "Variant": "minimum-820x700-bottom",
+      "CapturePath": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\qualification\\desktop\\locker-responsive-milestone-05\\minimum-820x700-bottom\\locker-native.jpg",
+      "ExpectedBytes": 59655,
+      "ActualBytes": 59655,
+      "ExpectedSha256": "18CF85F4A3D5B5B6353BF5AEC40D13A99B34AA36B91A415623AB456C20BA29FD",
+      "ActualSha256": "18CF85F4A3D5B5B6353BF5AEC40D13A99B34AA36B91A415623AB456C20BA29FD",
+      "HashMatches": true,
+      "HwndMatches": true,
+      "ExecutableMatches": true,
+      "Pid": 12444,
+      "Hwnd": 9768792,
+      "ScreenshotWidth": 806,
+      "ScreenshotHeight": 693,
+      "ClientWidth": 804,
+      "ClientHeight": 661,
+      "Dpi": 96,
+      "IsZoomed": false,
+      "RestoreLeft": 2700,
+      "RestoreTop": -200,
+      "Grid": {
+        "Left": 24,
+        "Top": -219,
+        "Width": 739,
+        "Height": 220,
+        "FullyInPage": false
+      },
+      "Sheet": {
+        "Left": 28,
+        "Top": 36,
+        "Width": 731,
+        "Height": 236,
+        "FullyInPage": true
+      },
+      "Action": {
+        "Left": 559,
+        "Top": 288,
+        "Width": 200,
+        "Height": 57,
+        "FullyInPage": true
+      },
+      "ScrollOffset": 306,
+      "ScrollableHeight": 306,
+      "ButtonLabelCount": 32,
+      "NonFittingLabelCount": 0,
+      "PublicStateFingerprintMatches": true,
+      "FingerprintScope": "Public slot stock/holds/enabled/allocation and product identity/price; no financial command called by review",
+      "Scope": "Independent file hash/metadata consistency plus review of supplied runtime geometry/fingerprint; no own runtime/provider replay"
+    }
+  ],
+  "InputHashes": [
+    {
+      "Path": "review-handoff.md",
+      "Bytes": 4119,
+      "Sha256": "C1E53488B68FD910823B2332708CFBD8CC61834227880979BCB7CA765886CA21"
+    },
+    {
+      "Path": "source-manifest.json",
+      "Bytes": 11855,
+      "Sha256": "9A31C879C12C383FE6C0C91E19DCE22A6B2B11CC0AEB6D33A2B2097E796C71C4"
+    },
+    {
+      "Path": "publication-manifest.json",
+      "Bytes": 13796,
+      "Sha256": "922CB721619BA05B1F7FEF139BE3AC732757DB583546C76E022AD6DEA894960D"
+    },
+    {
+      "Path": "source-freeze.json",
+      "Bytes": 308,
+      "Sha256": "FB06A873BE04AE0DE38E9A19A0261DCED537C889EC0DD74F2A2C627B48BF71A7"
+    },
+    {
+      "Path": "closure.json",
+      "Bytes": 325,
+      "Sha256": "49F478F20F1C4B9C6A7485FA44CCE6E12073E73C1786C1701E411FBBC9C4173D"
+    },
+    {
+      "Path": "sql-closure.json",
+      "Bytes": 143,
+      "Sha256": "93E31133D72EBCD964AFDDB5871372B3C7DF7169EAE995E191F7256E3EBCFAE5"
+    },
+    {
+      "Path": "locker-selection.json",
+      "Bytes": 9944,
+      "Sha256": "B8F32C9A18F52390FBAABC42330DA50B21080B1BA6C0EE9D4C3C79A033A16B20"
+    },
+    {
+      "Path": "locker-native.jpg.json",
+      "Bytes": 532,
+      "Sha256": "D06A9B7F9B561F185DB78C03AB719E7AFBC7CF8D3DA43411880A3A48049C1838"
+    },
+    {
+      "Path": "capture-manifest.json",
+      "Bytes": 273,
+      "Sha256": "00CDE80242AE4F54997D8497D646E84DB63AD7F933A5D6F55C55DCC02A446EDB"
+    },
+    {
+      "Path": "locker-read-only-state.json",
+      "Bytes": 357,
+      "Sha256": "0AF9CB065B50A39BBF6E91A46B60AEC7B350D79E578D2C16AC67337C149A342D"
+    },
+    {
+      "Path": "minimum-820x700-bottom\\locker-selection.json",
+      "Bytes": 9942,
+      "Sha256": "7937958FB0C244FCC58DE5A9D6BD323EB1F216487EAC35716C5C1787B3BAC770"
+    },
+    {
+      "Path": "minimum-820x700-bottom\\locker-native.jpg.json",
+      "Bytes": 525,
+      "Sha256": "DCAB23A579A3CA7A0D9785D6444D31D1AD0B11FFA923C56572C1843A68761111"
+    },
+    {
+      "Path": "minimum-820x700-bottom\\capture-manifest.json",
+      "Bytes": 272,
+      "Sha256": "92674B97224F8060C0F9D580BC18A1A28E2C01E770310A0C30CD3704EFEE2FD3"
+    },
+    {
+      "Path": "minimum-820x700-bottom\\locker-read-only-state.json",
+      "Bytes": 357,
+      "Sha256": "638383B0E9271EE7EAA76195255BC52CC8A5BC24B141719F7AA20379F5B24CFC"
+    }
+  ],
+  "Scope": "Read-only frozen-candidate visual evidence review; no build/app/UI/provider execution"
+}

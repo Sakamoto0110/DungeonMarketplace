@@ -1,0 +1,12 @@
+{
+  "Utc": "2026-11-28T03:30:44.1536078+00:00",
+  "Scope": "Root reviewed implementer retained-fixture setup; not root execution, UI acceptance or navigation preservation.",
+  "File": "qualification\\desktop\\system-popup-accounts-20261127-01\\owner-setup14-resume01\\scenario-results.json",
+  "Sha256": "560A299339DFB178D7C8F6520DC1CAB8B68EA23FC0DBFD54772845E1CC2296AE",
+  "Passed": true,
+  "Steps": 6,
+  "AccountCount": 209,
+  "SpringRows": 16,
+  "PendingCount": 0,
+  "ConflictCount": 0
+}

@@ -1,0 +1,1566 @@
+{
+  "Utc": "2026-11-24T22:03:39.4099215+00:00",
+  "Reviewer": "independent_judge",
+  "ClaimedSnapshot": "9B6AF5F52331A9565FC657C99DAD102FDFBCF335FB2139AD96ED39C05E907018",
+  "IndependentSnapshotAlgorithm": "UTF8 sorted exact relative path|decimal byte length|uppercase SHA256, LF join, no trailing LF",
+  "IndependentSnapshotSha256": "534CCF833021DC5536F8DC24EE03C02B799634ADBBEBECC90F12376D5D4397E3",
+  "Groups": [
+    {
+      "Group": "CodeAndBuildFiles",
+      "Count": 27,
+      "AllMatch": true,
+      "Files": [
+        {
+          "Path": ".gitignore",
+          "Bytes": 60,
+          "ExpectedBytes": 60,
+          "Sha256": "794093466C4B609A61F033836BBE672AD14AE060CBBDB83B24005F18B7BC9E28",
+          "ExpectedSha256": "794093466C4B609A61F033836BBE672AD14AE060CBBDB83B24005F18B7BC9E28",
+          "Match": true
+        },
+        {
+          "Path": "contracts\\CURRENT.md",
+          "Bytes": 668,
+          "ExpectedBytes": 668,
+          "Sha256": "9AF88B181A9307D657AE26D8EEA75E2E4C6BC74F27609B71BA5DA43C3BDF9832",
+          "ExpectedSha256": "9AF88B181A9307D657AE26D8EEA75E2E4C6BC74F27609B71BA5DA43C3BDF9832",
+          "Match": true
+        },
+        {
+          "Path": "contracts\\v1.1.0\\delta.md",
+          "Bytes": 3371,
+          "ExpectedBytes": 3371,
+          "Sha256": "BBF784C7F133F2151731D849ADF601C67D5BD952A73A835609549F54C11C3A88",
+          "ExpectedSha256": "BBF784C7F133F2151731D849ADF601C67D5BD952A73A835609549F54C11C3A88",
+          "Match": true
+        },
+        {
+          "Path": "contracts\\v1.1.0\\persistence-seam.md",
+          "Bytes": 6019,
+          "ExpectedBytes": 6019,
+          "Sha256": "B10FFA472917397BFD1DB88C72FAD371A51862B5D81201CB97A45A2E3A9DA8F6",
+          "ExpectedSha256": "B10FFA472917397BFD1DB88C72FAD371A51862B5D81201CB97A45A2E3A9DA8F6",
+          "Match": true
+        },
+        {
+          "Path": "contracts\\v1.1.0\\public-api.md",
+          "Bytes": 9307,
+          "ExpectedBytes": 9307,
+          "Sha256": "7ECD136C1029D55B80795525AA33F8015DF8DE2F9618535058DC7CBF4925AB95",
+          "ExpectedSha256": "7ECD136C1029D55B80795525AA33F8015DF8DE2F9618535058DC7CBF4925AB95",
+          "Match": true
+        },
+        {
+          "Path": "Directory.Build.props",
+          "Bytes": 595,
+          "ExpectedBytes": 595,
+          "Sha256": "9E802DBDF3516FF630A7B4E13372E4743F3B754D9D28D6F2B4AD44FBCED60148",
+          "ExpectedSha256": "9E802DBDF3516FF630A7B4E13372E4743F3B754D9D28D6F2B4AD44FBCED60148",
+          "Match": true
+        },
+        {
+          "Path": "DungeonMarketplace.sln",
+          "Bytes": 4585,
+          "ExpectedBytes": 4585,
+          "Sha256": "884B77515C477F88D376FC295FEF91B570E24246F980697AE9B6CED614A9E1D2",
+          "ExpectedSha256": "884B77515C477F88D376FC295FEF91B570E24246F980697AE9B6CED614A9E1D2",
+          "Match": true
+        },
+        {
+          "Path": "global.json",
+          "Bytes": 74,
+          "ExpectedBytes": 74,
+          "Sha256": "A2FC42903F6116E827B05C71B1944329E1C9D40BBBCE5A9C9B611934A5F64789",
+          "ExpectedSha256": "A2FC42903F6116E827B05C71B1944329E1C9D40BBBCE5A9C9B611934A5F64789",
+          "Match": true
+        },
+        {
+          "Path": "NuGet.Config",
+          "Bytes": 355,
+          "ExpectedBytes": 355,
+          "Sha256": "CB93C65E28718AA9075FCE221E9F9CEA9E72D3FE1B30462383448A591F5B3AA1",
+          "ExpectedSha256": "CB93C65E28718AA9075FCE221E9F9CEA9E72D3FE1B30462383448A591F5B3AA1",
+          "Match": true
+        },
+        {
+          "Path": "README.md",
+          "Bytes": 3079,
+          "ExpectedBytes": 3079,
+          "Sha256": "FE551E2D4714BA6BEDF850671040432C12370CB4E7FAA631894B8F1BCAAE8064",
+          "ExpectedSha256": "FE551E2D4714BA6BEDF850671040432C12370CB4E7FAA631894B8F1BCAAE8064",
+          "Match": true
+        },
+        {
+          "Path": "src\\DungeonMarketplace.Core\\Contracts.cs",
+          "Bytes": 9086,
+          "ExpectedBytes": 9086,
+          "Sha256": "712B93D1653A5E737169AA63C7BC51AC7B3F17BF7A2BFF674CCD238CBE5142D8",
+          "ExpectedSha256": "712B93D1653A5E737169AA63C7BC51AC7B3F17BF7A2BFF674CCD238CBE5142D8",
+          "Match": true
+        },
+        {
+          "Path": "src\\DungeonMarketplace.Core\\DungeonMarketplace.Core.csproj",
+          "Bytes": 136,
+          "ExpectedBytes": 136,
+          "Sha256": "BCE53F73D28A00EB0C148581E67ED15EC97F5712B2A91CDDA2CBD111404A6857",
+          "ExpectedSha256": "BCE53F73D28A00EB0C148581E67ED15EC97F5712B2A91CDDA2CBD111404A6857",
+          "Match": true
+        },
+        {
+          "Path": "src\\DungeonMarketplace.Core\\packages.lock.json",
+          "Bytes": 114,
+          "ExpectedBytes": 114,
+          "Sha256": "9C7CDDAC1CBB27BE1AE8DD25F5B540E55F28C56879C06134D191E071B4D3ADE2",
+          "ExpectedSha256": "9C7CDDAC1CBB27BE1AE8DD25F5B540E55F28C56879C06134D191E071B4D3ADE2",
+          "Match": true
+        },
+        {
+          "Path": "src\\DungeonMarketplace.Desktop\\app.manifest",
+          "Bytes": 727,
+          "ExpectedBytes": 727,
+          "Sha256": "F5137F4DD9B2F7D39211947C889B33C9383C05FC9E5AF9A23D3542940965E18D",
+          "ExpectedSha256": "F5137F4DD9B2F7D39211947C889B33C9383C05FC9E5AF9A23D3542940965E18D",
+          "Match": true
+        },
+        {
+          "Path": "src\\DungeonMarketplace.Desktop\\App.xaml",
+          "Bytes": 1348,
+          "ExpectedBytes": 1348,
+          "Sha256": "CA577B3CD9CD0B5CDE92C678B1F431B39F70B29285A56A869819A0FFA845E504",
+          "ExpectedSha256": "CA577B3CD9CD0B5CDE92C678B1F431B39F70B29285A56A869819A0FFA845E504",
+          "Match": true
+        },
+        {
+          "Path": "src\\DungeonMarketplace.Desktop\\App.xaml.cs",
+          "Bytes": 9542,
+          "ExpectedBytes": 9542,
+          "Sha256": "0EC72C2EE2C237722A14756BD8071B8218AA68811AD99B4185752AA044DFE92F",
+          "ExpectedSha256": "0EC72C2EE2C237722A14756BD8071B8218AA68811AD99B4185752AA044DFE92F",
+          "Match": true
+        },
+        {
+          "Path": "src\\DungeonMarketplace.Desktop\\DungeonMarketplace.Desktop.csproj",
+          "Bytes": 1890,
+          "ExpectedBytes": 1890,
+          "Sha256": "C8CB697F495518090CE3B6B7044E25CA39462FE7BB9F54F711251BE1F547D373",
+          "ExpectedSha256": "C8CB697F495518090CE3B6B7044E25CA39462FE7BB9F54F711251BE1F547D373",
+          "Match": true
+        },
+        {
+          "Path": "src\\DungeonMarketplace.Desktop\\MainWindow.xaml",
+          "Bytes": 2696,
+          "ExpectedBytes": 2696,
+          "Sha256": "64BC516C2396772C9136AED2D3DC36E682FF799AA561F9DAADE8CD42E9CEC32C",
+          "ExpectedSha256": "64BC516C2396772C9136AED2D3DC36E682FF799AA561F9DAADE8CD42E9CEC32C",
+          "Match": true
+        },
+        {
+          "Path": "src\\DungeonMarketplace.Desktop\\MainWindow.xaml.cs",
+          "Bytes": 3197,
+          "ExpectedBytes": 3197,
+          "Sha256": "0F742A7D6D53DEC97987AFCFAC0262E8C241246DEB6CF4B80D73CFB729FD21CA",
+          "ExpectedSha256": "0F742A7D6D53DEC97987AFCFAC0262E8C241246DEB6CF4B80D73CFB729FD21CA",
+          "Match": true
+        },
+        {
+          "Path": "src\\DungeonMarketplace.Desktop\\packages.lock.json",
+          "Bytes": 26570,
+          "ExpectedBytes": 26570,
+          "Sha256": "345B1A10418502863EE90933CAD006D68081B7C2863EE53E465330A61030371D",
+          "ExpectedSha256": "345B1A10418502863EE90933CAD006D68081B7C2863EE53E465330A61030371D",
+          "Match": true
+        },
+        {
+          "Path": "tools\\DungeonMarketplace.FoundationProbe\\DungeonMarketplace.FoundationProbe.csproj",
+          "Bytes": 414,
+          "ExpectedBytes": 414,
+          "Sha256": "2D1406829D907053F02003D9CE566B4539600482D1D6500143B7FEC837A05E07",
+          "ExpectedSha256": "2D1406829D907053F02003D9CE566B4539600482D1D6500143B7FEC837A05E07",
+          "Match": true
+        },
+        {
+          "Path": "tools\\DungeonMarketplace.FoundationProbe\\packages.lock.json",
+          "Bytes": 11774,
+          "ExpectedBytes": 11774,
+          "Sha256": "EA11DCC82F76A89750E321E1706806F299852DF810DB8F01B8304133274A1F92",
+          "ExpectedSha256": "EA11DCC82F76A89750E321E1706806F299852DF810DB8F01B8304133274A1F92",
+          "Match": true
+        },
+        {
+          "Path": "tools\\DungeonMarketplace.FoundationProbe\\Program.cs",
+          "Bytes": 1488,
+          "ExpectedBytes": 1488,
+          "Sha256": "0A6A544A8C2F53A9F4BD1D466115C19717F239E338CDC7DF19AB3BA0F9E8322C",
+          "ExpectedSha256": "0A6A544A8C2F53A9F4BD1D466115C19717F239E338CDC7DF19AB3BA0F9E8322C",
+          "Match": true
+        },
+        {
+          "Path": "tools\\DungeonMarketplace.FoundationProbe\\ProviderChecks.cs",
+          "Bytes": 10960,
+          "ExpectedBytes": 10960,
+          "Sha256": "D2792384E8341793DA8A7036E1F0C28693979B407C9861F5AE8ABCE248902665",
+          "ExpectedSha256": "D2792384E8341793DA8A7036E1F0C28693979B407C9861F5AE8ABCE248902665",
+          "Match": true
+        },
+        {
+          "Path": "tools\\DungeonMarketplace.FoundationProbe\\SqlProvisioner.cs",
+          "Bytes": 5925,
+          "ExpectedBytes": 5925,
+          "Sha256": "1D66FA8A6857FDD7DA19384B4EFA743782FE3626C83A976ABB7F8001C1F8BAD6",
+          "ExpectedSha256": "1D66FA8A6857FDD7DA19384B4EFA743782FE3626C83A976ABB7F8001C1F8BAD6",
+          "Match": true
+        },
+        {
+          "Path": "tools\\DungeonMarketplace.FoundationProbe\\WpfSmokeRunner.cs",
+          "Bytes": 12584,
+          "ExpectedBytes": 12584,
+          "Sha256": "5CBF855B5FA3221BD99D9218A6553F7C018EE63A4EA99A11344ED0B6E6506515",
+          "ExpectedSha256": "5CBF855B5FA3221BD99D9218A6553F7C018EE63A4EA99A11344ED0B6E6506515",
+          "Match": true
+        },
+        {
+          "Path": "tools\\qualify-foundation.ps1",
+          "Bytes": 1963,
+          "ExpectedBytes": 1963,
+          "Sha256": "3CD124B0DD403F3CD01C268FA4D1A55802B469C97B0A03FBE2B291CA8F34E3A6",
+          "ExpectedSha256": "3CD124B0DD403F3CD01C268FA4D1A55802B469C97B0A03FBE2B291CA8F34E3A6",
+          "Match": true
+        }
+      ]
+    },
+    {
+      "Group": "QualifiedPublishedFiles",
+      "Count": 69,
+      "AllMatch": true,
+      "Files": [
+        {
+          "Path": "work\\foundation\\publish\\t01-final-20261124-02\\cs\\Microsoft.Data.SqlClient.resources.dll",
+          "Bytes": 139672,
+          "ExpectedBytes": 139672,
+          "Sha256": "B6DD6D3FAB53D5DEEA43D73A82CD06B95BAE3CFBE8723CDF4F347578B7EA0A56",
+          "ExpectedSha256": "B6DD6D3FAB53D5DEEA43D73A82CD06B95BAE3CFBE8723CDF4F347578B7EA0A56",
+          "Match": true
+        },
+        {
+          "Path": "work\\foundation\\publish\\t01-final-20261124-02\\de\\Microsoft.Data.SqlClient.resources.dll",
+          "Bytes": 144792,
+          "ExpectedBytes": 144792,
+          "Sha256": "BC6B39F38C1B9826C03C4B8442D2375C37D80735717BFEFB295A38EB2C7146B3",
+          "ExpectedSha256": "BC6B39F38C1B9826C03C4B8442D2375C37D80735717BFEFB295A38EB2C7146B3",
+          "Match": true
+        },
+        {
+          "Path": "work\\foundation\\publish\\t01-final-20261124-02\\DungeonMarketplace.Core.dll",
+          "Bytes": 68096,
+          "ExpectedBytes": 68096,
+          "Sha256": "7B466F2622D1C710AC7E323528636A64861FC8125038795EC824478EDFA66003",
+          "ExpectedSha256": "7B466F2622D1C710AC7E323528636A64861FC8125038795EC824478EDFA66003",
+          "Match": true
+        },
+        {
+          "Path": "work\\foundation\\publish\\t01-final-20261124-02\\DungeonMarketplace.Desktop.deps.json",
+          "Bytes": 41476,
+          "ExpectedBytes": 41476,
+          "Sha256": "D9456F26B094079376B48164D658450E9E4A56C8F323936A37BCD73779D39AB9",
+          "ExpectedSha256": "D9456F26B094079376B48164D658450E9E4A56C8F323936A37BCD73779D39AB9",
+          "Match": true
+        },
+        {
+          "Path": "work\\foundation\\publish\\t01-final-20261124-02\\DungeonMarketplace.Desktop.dll",
+          "Bytes": 44544,
+          "ExpectedBytes": 44544,
+          "Sha256": "A4CF3EC562260A0E8BA392E3713E352E2EEA751A10F5ED0D4DDDAD96B88964A8",
+          "ExpectedSha256": "A4CF3EC562260A0E8BA392E3713E352E2EEA751A10F5ED0D4DDDAD96B88964A8",
+          "Match": true
+        },
+        {
+          "Path": "work\\foundation\\publish\\t01-final-20261124-02\\DungeonMarketplace.Desktop.exe",
+          "Bytes": 156672,
+          "ExpectedBytes": 156672,
+          "Sha256": "05D0ED9FC26EDE382F502D49C0268AB1056FD920916C8241E5F14F882189D322",
+          "ExpectedSha256": "05D0ED9FC26EDE382F502D49C0268AB1056FD920916C8241E5F14F882189D322",
+          "Match": true
+        },
+        {
+          "Path": "work\\foundation\\publish\\t01-final-20261124-02\\DungeonMarketplace.Desktop.runtimeconfig.json",
+          "Bytes": 516,
+          "ExpectedBytes": 516,
+          "Sha256": "05917B409D59AF31BC8D3021BC06302A0C21C7D05B449603D6CC9F0301A2B66C",
+          "ExpectedSha256": "05917B409D59AF31BC8D3021BC06302A0C21C7D05B449603D6CC9F0301A2B66C",
+          "Match": true
+        },
+        {
+          "Path": "work\\foundation\\publish\\t01-final-20261124-02\\es\\Microsoft.Data.SqlClient.resources.dll",
+          "Bytes": 141720,
+          "ExpectedBytes": 141720,
+          "Sha256": "39334A280C50D93ADD362D72BF5918FEE95A96DBCCBBD8050E9CB118E084C9C9",
+          "ExpectedSha256": "39334A280C50D93ADD362D72BF5918FEE95A96DBCCBBD8050E9CB118E084C9C9",
+          "Match": true
+        },
+        {
+          "Path": "work\\foundation\\publish\\t01-final-20261124-02\\fr\\Microsoft.Data.SqlClient.resources.dll",
+          "Bytes": 147392,
+          "ExpectedBytes": 147392,
+          "Sha256": "03DF8C51B3C0183B3E4D85001D821384B3FF5022E14C348645A5F55BD16614DC",
+          "ExpectedSha256": "03DF8C51B3C0183B3E4D85001D821384B3FF5022E14C348645A5F55BD16614DC",
+          "Match": true
+        },
+        {
+          "Path": "work\\foundation\\publish\\t01-final-20261124-02\\it\\Microsoft.Data.SqlClient.resources.dll",
+          "Bytes": 142232,
+          "ExpectedBytes": 142232,
+          "Sha256": "3349BD32DDD9BE9236C8463D39EEB71B706DECF4E996C9B4E938E3B2DD82812C",
+          "ExpectedSha256": "3349BD32DDD9BE9236C8463D39EEB71B706DECF4E996C9B4E938E3B2DD82812C",
+          "Match": true
+        },
+        {
+          "Path": "work\\foundation\\publish\\t01-final-20261124-02\\ja\\Microsoft.Data.SqlClient.resources.dll",
+          "Bytes": 156568,
+          "ExpectedBytes": 156568,
+          "Sha256": "70C057A982DB701369D0F7DB6A21C2AE252F0606866B0B859861256F8A684320",
+          "ExpectedSha256": "70C057A982DB701369D0F7DB6A21C2AE252F0606866B0B859861256F8A684320",
+          "Match": true
+        },
+        {
+          "Path": "work\\foundation\\publish\\t01-final-20261124-02\\ko\\Microsoft.Data.SqlClient.resources.dll",
+          "Bytes": 144272,
+          "ExpectedBytes": 144272,
+          "Sha256": "042B66940A42784EBD1F670638C9211954731FD02C3B89960D7EDC17E7738487",
+          "ExpectedSha256": "042B66940A42784EBD1F670638C9211954731FD02C3B89960D7EDC17E7738487",
+          "Match": true
+        },
+        {
+          "Path": "work\\foundation\\publish\\t01-final-20261124-02\\Microsoft.Bcl.Cryptography.dll",
+          "Bytes": 16168,
+          "ExpectedBytes": 16168,
+          "Sha256": "E7C1072A8E23A72529CB98B6918F8CA849338FF6A956B04DF5C2720F5F58189B",
+          "ExpectedSha256": "E7C1072A8E23A72529CB98B6918F8CA849338FF6A956B04DF5C2720F5F58189B",
+          "Match": true
+        },
+        {
+          "Path": "work\\foundation\\publish\\t01-final-20261124-02\\Microsoft.Data.SqlClient.dll",
+          "Bytes": 1676184,
+          "ExpectedBytes": 1676184,
+          "Sha256": "8DC77DB19AE7F65EFC609E8989D4F4B720638529E1AF089B15469A52F019322D",
+          "ExpectedSha256": "8DC77DB19AE7F65EFC609E8989D4F4B720638529E1AF089B15469A52F019322D",
+          "Match": true
+        },
+        {
+          "Path": "work\\foundation\\publish\\t01-final-20261124-02\\Microsoft.Data.SqlClient.Extensions.Abstractions.dll",
+          "Bytes": 23488,
+          "ExpectedBytes": 23488,
+          "Sha256": "335BDF70C3C90EEEAC9A34F703F1F5318FEB53C8BD33E22551E3B12A2AD7DF3E",
+          "ExpectedSha256": "335BDF70C3C90EEEAC9A34F703F1F5318FEB53C8BD33E22551E3B12A2AD7DF3E",
+          "Match": true
+        },
+        {
+          "Path": "work\\foundation\\publish\\t01-final-20261124-02\\Microsoft.Data.SqlClient.Internal.Logging.dll",
+          "Bytes": 53696,
+          "ExpectedBytes": 53696,
+          "Sha256": "C3B9046D0C2481A4A35DCB9FC93669A0AF9D70586BDD0A00F04249680351C134",
+          "ExpectedSha256": "C3B9046D0C2481A4A35DCB9FC93669A0AF9D70586BDD0A00F04249680351C134",
+          "Match": true
+        },
+        {
+          "Path": "work\\foundation\\publish\\t01-final-20261124-02\\Microsoft.Data.SqlClient.SNI.dll",
+          "Bytes": 555416,
+          "ExpectedBytes": 555416,
+          "Sha256": "148451836C0D3D5B2076C095140FC770062B93E0969C840C33446FFF6E528DE1",
+          "ExpectedSha256": "148451836C0D3D5B2076C095140FC770062B93E0969C840C33446FFF6E528DE1",
+          "Match": true
+        },
+        {
+          "Path": "work\\foundation\\publish\\t01-final-20261124-02\\Microsoft.Extensions.Caching.Abstractions.dll",
+          "Bytes": 36136,
+          "ExpectedBytes": 36136,
+          "Sha256": "63466921440BDBBFD72807373C83775A7A8C4CB74EA46EB12B7C333F40E9B56C",
+          "ExpectedSha256": "63466921440BDBBFD72807373C83775A7A8C4CB74EA46EB12B7C333F40E9B56C",
+          "Match": true
+        },
+        {
+          "Path": "work\\foundation\\publish\\t01-final-20261124-02\\Microsoft.Extensions.Caching.Memory.dll",
+          "Bytes": 48464,
+          "ExpectedBytes": 48464,
+          "Sha256": "2E7315065FD68E8FD5EDB160357C33691958B5CEBCD7D6E0DA53E28934C530F2",
+          "ExpectedSha256": "2E7315065FD68E8FD5EDB160357C33691958B5CEBCD7D6E0DA53E28934C530F2",
+          "Match": true
+        },
+        {
+          "Path": "work\\foundation\\publish\\t01-final-20261124-02\\Microsoft.Extensions.DependencyInjection.Abstractions.dll",
+          "Bytes": 65872,
+          "ExpectedBytes": 65872,
+          "Sha256": "89D5C3E6921ADD4190C1560953050DBD0D319AD928C2B2B7B057B81D7BBD2782",
+          "ExpectedSha256": "89D5C3E6921ADD4190C1560953050DBD0D319AD928C2B2B7B057B81D7BBD2782",
+          "Match": true
+        },
+        {
+          "Path": "work\\foundation\\publish\\t01-final-20261124-02\\Microsoft.Extensions.Logging.Abstractions.dll",
+          "Bytes": 66896,
+          "ExpectedBytes": 66896,
+          "Sha256": "D16C3D50A73A157A224AC6765C485E71A37CA08B0674C831BF78A17699D3E7D7",
+          "ExpectedSha256": "D16C3D50A73A157A224AC6765C485E71A37CA08B0674C831BF78A17699D3E7D7",
+          "Match": true
+        },
+        {
+          "Path": "work\\foundation\\publish\\t01-final-20261124-02\\Microsoft.Extensions.Options.dll",
+          "Bytes": 65832,
+          "ExpectedBytes": 65832,
+          "Sha256": "BFA1C470A5326ABD4F51DAC1A3634ADD6D7A084752005B37BB5F4E24EA9FC5DB",
+          "ExpectedSha256": "BFA1C470A5326ABD4F51DAC1A3634ADD6D7A084752005B37BB5F4E24EA9FC5DB",
+          "Match": true
+        },
+        {
+          "Path": "work\\foundation\\publish\\t01-final-20261124-02\\Microsoft.Extensions.Primitives.dll",
+          "Bytes": 44880,
+          "ExpectedBytes": 44880,
+          "Sha256": "FD3AF3078083BB227526B8F91FC980DCB497002C9927DEE9FDC97034CD6FE782",
+          "ExpectedSha256": "FD3AF3078083BB227526B8F91FC980DCB497002C9927DEE9FDC97034CD6FE782",
+          "Match": true
+        },
+        {
+          "Path": "work\\foundation\\publish\\t01-final-20261124-02\\Microsoft.IdentityModel.Abstractions.dll",
+          "Bytes": 19488,
+          "ExpectedBytes": 19488,
+          "Sha256": "621B689A3F3567A7020B0D7EA34E40D5353B0F219831A4F374F397630B867EE0",
+          "ExpectedSha256": "621B689A3F3567A7020B0D7EA34E40D5353B0F219831A4F374F397630B867EE0",
+          "Match": true
+        },
+        {
+          "Path": "work\\foundation\\publish\\t01-final-20261124-02\\Microsoft.IdentityModel.JsonWebTokens.dll",
+          "Bytes": 173088,
+          "ExpectedBytes": 173088,
+          "Sha256": "3F4DE251B07B2AFB0E96DE356C4AD7030D9F7F73BDF1D13408C9DEC428175F29",
+          "ExpectedSha256": "3F4DE251B07B2AFB0E96DE356C4AD7030D9F7F73BDF1D13408C9DEC428175F29",
+          "Match": true
+        },
+        {
+          "Path": "work\\foundation\\publish\\t01-final-20261124-02\\Microsoft.IdentityModel.Logging.dll",
+          "Bytes": 38432,
+          "ExpectedBytes": 38432,
+          "Sha256": "477EC89CC9F88C5558BC3EEB6CEF854374B5BF6B258B2732EA19DED4BCC98EA2",
+          "ExpectedSha256": "477EC89CC9F88C5558BC3EEB6CEF854374B5BF6B258B2732EA19DED4BCC98EA2",
+          "Match": true
+        },
+        {
+          "Path": "work\\foundation\\publish\\t01-final-20261124-02\\Microsoft.IdentityModel.Protocols.dll",
+          "Bytes": 53320,
+          "ExpectedBytes": 53320,
+          "Sha256": "6A4CA6CCDD4D47150111D651A9EB46963C77D9366F8723C4F903C54885C31DF3",
+          "ExpectedSha256": "6A4CA6CCDD4D47150111D651A9EB46963C77D9366F8723C4F903C54885C31DF3",
+          "Match": true
+        },
+        {
+          "Path": "work\\foundation\\publish\\t01-final-20261124-02\\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll",
+          "Bytes": 137240,
+          "ExpectedBytes": 137240,
+          "Sha256": "FFBA379B3DA6061D8C8ABFB3F9853D327472FE902F0B8FC81182C65ADD126F5E",
+          "ExpectedSha256": "FFBA379B3DA6061D8C8ABFB3F9853D327472FE902F0B8FC81182C65ADD126F5E",
+          "Match": true
+        },
+        {
+          "Path": "work\\foundation\\publish\\t01-final-20261124-02\\Microsoft.IdentityModel.Tokens.dll",
+          "Bytes": 391240,
+          "ExpectedBytes": 391240,
+          "Sha256": "9B11ED6D0A0600ACE15F0BD34E830F2EE9326615B8F6592DFB0735B1C1318538",
+          "ExpectedSha256": "9B11ED6D0A0600ACE15F0BD34E830F2EE9326615B8F6592DFB0735B1C1318538",
+          "Match": true
+        },
+        {
+          "Path": "work\\foundation\\publish\\t01-final-20261124-02\\Microsoft.SqlServer.Server.dll",
+          "Bytes": 23976,
+          "ExpectedBytes": 23976,
+          "Sha256": "A9DCA1B42BC875F966B78B2C0880E62B838F0ED6567166D7F1F07AE4B76EC4BF",
+          "ExpectedSha256": "A9DCA1B42BC875F966B78B2C0880E62B838F0ED6567166D7F1F07AE4B76EC4BF",
+          "Match": true
+        },
+        {
+          "Path": "work\\foundation\\publish\\t01-final-20261124-02\\NekoLib.Core.dll",
+          "Bytes": 17408,
+          "ExpectedBytes": 17408,
+          "Sha256": "821489A17B226AEEBB36F68F1CCC0EC70D5086066C1DB820BBD19DAE4F61F36F",
+          "ExpectedSha256": "821489A17B226AEEBB36F68F1CCC0EC70D5086066C1DB820BBD19DAE4F61F36F",
+          "Match": true
+        },
+        {
+          "Path": "work\\foundation\\publish\\t01-final-20261124-02\\NekoLib.Data.dll",
+          "Bytes": 171520,
+          "ExpectedBytes": 171520,
+          "Sha256": "5869E5EA235DE11B2C2BDEAACBFCF3E91BE9B71CC466EDAE993AB83B30BBF027",
+          "ExpectedSha256": "5869E5EA235DE11B2C2BDEAACBFCF3E91BE9B71CC466EDAE993AB83B30BBF027",
+          "Match": true
+        },
+        {
+          "Path": "work\\foundation\\publish\\t01-final-20261124-02\\NekoLib.Devices.dll",
+          "Bytes": 61952,
+          "ExpectedBytes": 61952,
+          "Sha256": "755CC05E0A71F84C7333AF3FFB957CF09642C53504FE0BA60F37D9F08C391426",
+          "ExpectedSha256": "755CC05E0A71F84C7333AF3FFB957CF09642C53504FE0BA60F37D9F08C391426",
+          "Match": true
+        },
+        {
+          "Path": "work\\foundation\\publish\\t01-final-20261124-02\\NekoLib.Diagnostics.dll",
+          "Bytes": 36352,
+          "ExpectedBytes": 36352,
+          "Sha256": "B77C22187AAB358BA5BA6CD96C1ABDDA83F9F38E75CDBB3DDB9C92175FDE1BB5",
+          "ExpectedSha256": "B77C22187AAB358BA5BA6CD96C1ABDDA83F9F38E75CDBB3DDB9C92175FDE1BB5",
+          "Match": true
+        },
+        {
+          "Path": "work\\foundation\\publish\\t01-final-20261124-02\\NekoLib.Diagnostics.Windows.dll",
+          "Bytes": 10752,
+          "ExpectedBytes": 10752,
+          "Sha256": "0A30FAFA6E547CAAA928E41B0E6B7598E2D009ED12D769DA326DA094E8E24C71",
+          "ExpectedSha256": "0A30FAFA6E547CAAA928E41B0E6B7598E2D009ED12D769DA326DA094E8E24C71",
+          "Match": true
+        },
+        {
+          "Path": "work\\foundation\\publish\\t01-final-20261124-02\\NekoLib.Http.dll",
+          "Bytes": 26112,
+          "ExpectedBytes": 26112,
+          "Sha256": "2C543B3703A95CC9C5D853FDF24985F8789BBAC1A1A6EA4FF20604CC904D6343",
+          "ExpectedSha256": "2C543B3703A95CC9C5D853FDF24985F8789BBAC1A1A6EA4FF20604CC904D6343",
+          "Match": true
+        },
+        {
+          "Path": "work\\foundation\\publish\\t01-final-20261124-02\\NekoLib.Inspection.dll",
+          "Bytes": 17920,
+          "ExpectedBytes": 17920,
+          "Sha256": "26D52291C54C54089FFB330C9A818EAD7A3B00B413CF714CA690B960B5FDEE5B",
+          "ExpectedSha256": "26D52291C54C54089FFB330C9A818EAD7A3B00B413CF714CA690B960B5FDEE5B",
+          "Match": true
+        },
+        {
+          "Path": "work\\foundation\\publish\\t01-final-20261124-02\\NekoLib.Logging.dll",
+          "Bytes": 12288,
+          "ExpectedBytes": 12288,
+          "Sha256": "F830CB3AED8594FCFE0F118DEAE8B04A6CE23DA32D6FE0916D24A7E8BE494799",
+          "ExpectedSha256": "F830CB3AED8594FCFE0F118DEAE8B04A6CE23DA32D6FE0916D24A7E8BE494799",
+          "Match": true
+        },
+        {
+          "Path": "work\\foundation\\publish\\t01-final-20261124-02\\NekoLib.Mvvm.dll",
+          "Bytes": 8704,
+          "ExpectedBytes": 8704,
+          "Sha256": "AF453EF1544FCC31F26D5C11E83E13C5578E67AC335ACE13FD8461FCE250ACDE",
+          "ExpectedSha256": "AF453EF1544FCC31F26D5C11E83E13C5578E67AC335ACE13FD8461FCE250ACDE",
+          "Match": true
+        },
+        {
+          "Path": "work\\foundation\\publish\\t01-final-20261124-02\\NekoLib.Navigation.dll",
+          "Bytes": 278016,
+          "ExpectedBytes": 278016,
+          "Sha256": "7D267D57B7E3F81B4A6CDC9F3270E1936612A37549A4D26356974C1E4202B35F",
+          "ExpectedSha256": "7D267D57B7E3F81B4A6CDC9F3270E1936612A37549A4D26356974C1E4202B35F",
+          "Match": true
+        },
+        {
+          "Path": "work\\foundation\\publish\\t01-final-20261124-02\\NekoLib.Navigation.Wpf.dll",
+          "Bytes": 28160,
+          "ExpectedBytes": 28160,
+          "Sha256": "80784A640ACF5A47C666C63740DBBF34491DECA6C373D88CF4E331D10D8350E3",
+          "ExpectedSha256": "80784A640ACF5A47C666C63740DBBF34491DECA6C373D88CF4E331D10D8350E3",
+          "Match": true
+        },
+        {
+          "Path": "work\\foundation\\publish\\t01-final-20261124-02\\NekoLib.Pipes.dll",
+          "Bytes": 69632,
+          "ExpectedBytes": 69632,
+          "Sha256": "78B0CF2754352F6EFAAA8E8B433A0C348B9D69B5C5FF8820D1039D3943E51AFD",
+          "ExpectedSha256": "78B0CF2754352F6EFAAA8E8B433A0C348B9D69B5C5FF8820D1039D3943E51AFD",
+          "Match": true
+        },
+        {
+          "Path": "work\\foundation\\publish\\t01-final-20261124-02\\NekoLib.Telemetry.dll",
+          "Bytes": 9728,
+          "ExpectedBytes": 9728,
+          "Sha256": "EB51629FCCF91B88B0E5B4003048A1C0C8FF928E21D57966E84741033BBDDF62",
+          "ExpectedSha256": "EB51629FCCF91B88B0E5B4003048A1C0C8FF928E21D57966E84741033BBDDF62",
+          "Match": true
+        },
+        {
+          "Path": "work\\foundation\\publish\\t01-final-20261124-02\\NekoLib.Watchdog.dll",
+          "Bytes": 106496,
+          "ExpectedBytes": 106496,
+          "Sha256": "D2154167CAF0D4E00807E3B06048199DD99BF6FB7A3EBDA8AE12DAE31971CCFB",
+          "ExpectedSha256": "D2154167CAF0D4E00807E3B06048199DD99BF6FB7A3EBDA8AE12DAE31971CCFB",
+          "Match": true
+        },
+        {
+          "Path": "work\\foundation\\publish\\t01-final-20261124-02\\NekoLib.Watchdog.Host\\NekoLib.Core.dll",
+          "Bytes": 17408,
+          "ExpectedBytes": 17408,
+          "Sha256": "821489A17B226AEEBB36F68F1CCC0EC70D5086066C1DB820BBD19DAE4F61F36F",
+          "ExpectedSha256": "821489A17B226AEEBB36F68F1CCC0EC70D5086066C1DB820BBD19DAE4F61F36F",
+          "Match": true
+        },
+        {
+          "Path": "work\\foundation\\publish\\t01-final-20261124-02\\NekoLib.Watchdog.Host\\NekoLib.Core.xml",
+          "Bytes": 44182,
+          "ExpectedBytes": 44182,
+          "Sha256": "1064C7DDA0CA72D163BEA951B43EE1AB3CF76A640C90DD5F6972BEF5166E0528",
+          "ExpectedSha256": "1064C7DDA0CA72D163BEA951B43EE1AB3CF76A640C90DD5F6972BEF5166E0528",
+          "Match": true
+        },
+        {
+          "Path": "work\\foundation\\publish\\t01-final-20261124-02\\NekoLib.Watchdog.Host\\NekoLib.Pipes.dll",
+          "Bytes": 69632,
+          "ExpectedBytes": 69632,
+          "Sha256": "78B0CF2754352F6EFAAA8E8B433A0C348B9D69B5C5FF8820D1039D3943E51AFD",
+          "ExpectedSha256": "78B0CF2754352F6EFAAA8E8B433A0C348B9D69B5C5FF8820D1039D3943E51AFD",
+          "Match": true
+        },
+        {
+          "Path": "work\\foundation\\publish\\t01-final-20261124-02\\NekoLib.Watchdog.Host\\NekoLib.Pipes.xml",
+          "Bytes": 52170,
+          "ExpectedBytes": 52170,
+          "Sha256": "52D76EA4CE9F3A97BB42F12DD556A4A7B9E5412868555C292BE7DA58D8D8EFDB",
+          "ExpectedSha256": "52D76EA4CE9F3A97BB42F12DD556A4A7B9E5412868555C292BE7DA58D8D8EFDB",
+          "Match": true
+        },
+        {
+          "Path": "work\\foundation\\publish\\t01-final-20261124-02\\NekoLib.Watchdog.Host\\NekoLib.Watchdog.dll",
+          "Bytes": 106496,
+          "ExpectedBytes": 106496,
+          "Sha256": "D2154167CAF0D4E00807E3B06048199DD99BF6FB7A3EBDA8AE12DAE31971CCFB",
+          "ExpectedSha256": "D2154167CAF0D4E00807E3B06048199DD99BF6FB7A3EBDA8AE12DAE31971CCFB",
+          "Match": true
+        },
+        {
+          "Path": "work\\foundation\\publish\\t01-final-20261124-02\\NekoLib.Watchdog.Host\\NekoLib.Watchdog.Host.deps.json",
+          "Bytes": 1651,
+          "ExpectedBytes": 1651,
+          "Sha256": "D27A382B2E872755D16A8468F0848F56AB6E3FBC3EFD95CBA05ED957892EC9D0",
+          "ExpectedSha256": "D27A382B2E872755D16A8468F0848F56AB6E3FBC3EFD95CBA05ED957892EC9D0",
+          "Match": true
+        },
+        {
+          "Path": "work\\foundation\\publish\\t01-final-20261124-02\\NekoLib.Watchdog.Host\\NekoLib.Watchdog.Host.dll",
+          "Bytes": 10240,
+          "ExpectedBytes": 10240,
+          "Sha256": "03251383DB827E9A32D751CEE3E153CA6D938882C7DDF9476879955DFAF10817",
+          "ExpectedSha256": "03251383DB827E9A32D751CEE3E153CA6D938882C7DDF9476879955DFAF10817",
+          "Match": true
+        },
+        {
+          "Path": "work\\foundation\\publish\\t01-final-20261124-02\\NekoLib.Watchdog.Host\\NekoLib.Watchdog.Host.exe",
+          "Bytes": 156672,
+          "ExpectedBytes": 156672,
+          "Sha256": "AC57EC26AF7B3D7EDA928952792C53C526C9A3BA6EF474B3DEC0376DF2E934BB",
+          "ExpectedSha256": "AC57EC26AF7B3D7EDA928952792C53C526C9A3BA6EF474B3DEC0376DF2E934BB",
+          "Match": true
+        },
+        {
+          "Path": "work\\foundation\\publish\\t01-final-20261124-02\\NekoLib.Watchdog.Host\\NekoLib.Watchdog.Host.runtimeconfig.json",
+          "Bytes": 397,
+          "ExpectedBytes": 397,
+          "Sha256": "E3A9D5D0A25CA066E8B70401B5869B5CFC92D16F5FE89B83077CDFD4B7427711",
+          "ExpectedSha256": "E3A9D5D0A25CA066E8B70401B5869B5CFC92D16F5FE89B83077CDFD4B7427711",
+          "Match": true
+        },
+        {
+          "Path": "work\\foundation\\publish\\t01-final-20261124-02\\NekoLib.Watchdog.Host\\NekoLib.Watchdog.xml",
+          "Bytes": 35764,
+          "ExpectedBytes": 35764,
+          "Sha256": "DDDD754FAC5DA3ACE1A9E6D8D778674F9803F534C3D6337E056B65D336BB7CA4",
+          "ExpectedSha256": "DDDD754FAC5DA3ACE1A9E6D8D778674F9803F534C3D6337E056B65D336BB7CA4",
+          "Match": true
+        },
+        {
+          "Path": "work\\foundation\\publish\\t01-final-20261124-02\\Newtonsoft.Json.dll",
+          "Bytes": 712464,
+          "ExpectedBytes": 712464,
+          "Sha256": "22C649F75FCE5BE7C7CCDA8880473B634EF69ECF33F5D1AB8AD892CAF47D5A07",
+          "ExpectedSha256": "22C649F75FCE5BE7C7CCDA8880473B634EF69ECF33F5D1AB8AD892CAF47D5A07",
+          "Match": true
+        },
+        {
+          "Path": "work\\foundation\\publish\\t01-final-20261124-02\\pl\\Microsoft.Data.SqlClient.resources.dll",
+          "Bytes": 144792,
+          "ExpectedBytes": 144792,
+          "Sha256": "88FD0A578F7D574832887A669753A7674965F99D3D9133C40D33390256C3DDE5",
+          "ExpectedSha256": "88FD0A578F7D574832887A669753A7674965F99D3D9133C40D33390256C3DDE5",
+          "Match": true
+        },
+        {
+          "Path": "work\\foundation\\publish\\t01-final-20261124-02\\pt-BR\\Microsoft.Data.SqlClient.resources.dll",
+          "Bytes": 138648,
+          "ExpectedBytes": 138648,
+          "Sha256": "1E20C81756EDF95C2B491CA2C5197A6284542A9F099FEC794080438A005E0BD6",
+          "ExpectedSha256": "1E20C81756EDF95C2B491CA2C5197A6284542A9F099FEC794080438A005E0BD6",
+          "Match": true
+        },
+        {
+          "Path": "work\\foundation\\publish\\t01-final-20261124-02\\ru\\Microsoft.Data.SqlClient.resources.dll",
+          "Bytes": 186776,
+          "ExpectedBytes": 186776,
+          "Sha256": "CE676C909F1A2579406F7B8E3FA4C8EC1A2666D51522618F81B13CC3AF0388EB",
+          "ExpectedSha256": "CE676C909F1A2579406F7B8E3FA4C8EC1A2666D51522618F81B13CC3AF0388EB",
+          "Match": true
+        },
+        {
+          "Path": "work\\foundation\\publish\\t01-final-20261124-02\\System.Configuration.ConfigurationManager.dll",
+          "Bytes": 442664,
+          "ExpectedBytes": 442664,
+          "Sha256": "0EA7759736CCFEAC8732DBBAAEDA4D67A18C459B99CA3985E88FBB15FF0DE2A8",
+          "ExpectedSha256": "0EA7759736CCFEAC8732DBBAAEDA4D67A18C459B99CA3985E88FBB15FF0DE2A8",
+          "Match": true
+        },
+        {
+          "Path": "work\\foundation\\publish\\t01-final-20261124-02\\System.Data.OleDb.dll",
+          "Bytes": 388904,
+          "ExpectedBytes": 388904,
+          "Sha256": "2A7E12AC713CC673EBA7D5DCB55D383BC0E096595BE81AB4B7641C39E6C255BB",
+          "ExpectedSha256": "2A7E12AC713CC673EBA7D5DCB55D383BC0E096595BE81AB4B7641C39E6C255BB",
+          "Match": true
+        },
+        {
+          "Path": "work\\foundation\\publish\\t01-final-20261124-02\\System.Diagnostics.EventLog.dll",
+          "Bytes": 174416,
+          "ExpectedBytes": 174416,
+          "Sha256": "5562F4DF71A63620A0528ABDA8E245FC0D6391C52941CF87A9379474C38DC7FF",
+          "ExpectedSha256": "5562F4DF71A63620A0528ABDA8E245FC0D6391C52941CF87A9379474C38DC7FF",
+          "Match": true
+        },
+        {
+          "Path": "work\\foundation\\publish\\t01-final-20261124-02\\System.Diagnostics.PerformanceCounter.dll",
+          "Bytes": 138536,
+          "ExpectedBytes": 138536,
+          "Sha256": "3716AF853E734FC893C8C850A189AD569603E4AACB0B8D729FB64BCE25C3BEFC",
+          "ExpectedSha256": "3716AF853E734FC893C8C850A189AD569603E4AACB0B8D729FB64BCE25C3BEFC",
+          "Match": true
+        },
+        {
+          "Path": "work\\foundation\\publish\\t01-final-20261124-02\\System.IdentityModel.Tokens.Jwt.dll",
+          "Bytes": 92192,
+          "ExpectedBytes": 92192,
+          "Sha256": "64FD86C2F3A7762B124CE02215E5D00EE106A943E58BA3C01CC591747028283C",
+          "ExpectedSha256": "64FD86C2F3A7762B124CE02215E5D00EE106A943E58BA3C01CC591747028283C",
+          "Match": true
+        },
+        {
+          "Path": "work\\foundation\\publish\\t01-final-20261124-02\\System.IO.Ports.dll",
+          "Bytes": 89392,
+          "ExpectedBytes": 89392,
+          "Sha256": "A487D82F7293CE45A17DA8D770A65EFF62BA94332B0EFF7D65F53C344DAB01CB",
+          "ExpectedSha256": "A487D82F7293CE45A17DA8D770A65EFF62BA94332B0EFF7D65F53C344DAB01CB",
+          "Match": true
+        },
+        {
+          "Path": "work\\foundation\\publish\\t01-final-20261124-02\\System.Security.Cryptography.ProtectedData.dll",
+          "Bytes": 38224,
+          "ExpectedBytes": 38224,
+          "Sha256": "8D96FE5C89305BD9361A84381E74C89C3396C9E0F1D93C24CBA90D0D327EAE40",
+          "ExpectedSha256": "8D96FE5C89305BD9361A84381E74C89C3396C9E0F1D93C24CBA90D0D327EAE40",
+          "Match": true
+        },
+        {
+          "Path": "work\\foundation\\publish\\t01-final-20261124-02\\System.Threading.RateLimiting.dll",
+          "Bytes": 69408,
+          "ExpectedBytes": 69408,
+          "Sha256": "E818CF973F40EF47C86BF750BCDFE51EBDCAE5180236B3411540A5E8612810B9",
+          "ExpectedSha256": "E818CF973F40EF47C86BF750BCDFE51EBDCAE5180236B3411540A5E8612810B9",
+          "Match": true
+        },
+        {
+          "Path": "work\\foundation\\publish\\t01-final-20261124-02\\tr\\Microsoft.Data.SqlClient.resources.dll",
+          "Bytes": 135616,
+          "ExpectedBytes": 135616,
+          "Sha256": "38B87E81E8EEF3E59F388B0F139D499387BB9395F0F1CE0AB55E848A774EC526",
+          "ExpectedSha256": "38B87E81E8EEF3E59F388B0F139D499387BB9395F0F1CE0AB55E848A774EC526",
+          "Match": true
+        },
+        {
+          "Path": "work\\foundation\\publish\\t01-final-20261124-02\\zh-Hans\\Microsoft.Data.SqlClient.resources.dll",
+          "Bytes": 122304,
+          "ExpectedBytes": 122304,
+          "Sha256": "FFE3693804A1F41D7EA47AC05A5E0203A72B7280B94FD880DB369802F696AA30",
+          "ExpectedSha256": "FFE3693804A1F41D7EA47AC05A5E0203A72B7280B94FD880DB369802F696AA30",
+          "Match": true
+        },
+        {
+          "Path": "work\\foundation\\publish\\t01-final-20261124-02\\zh-Hant\\Microsoft.Data.SqlClient.resources.dll",
+          "Bytes": 123800,
+          "ExpectedBytes": 123800,
+          "Sha256": "01971B0AE675748076095F0210F7828E00C04AC9F48DD4A68D7A21C2EFF1F8FC",
+          "ExpectedSha256": "01971B0AE675748076095F0210F7828E00C04AC9F48DD4A68D7A21C2EFF1F8FC",
+          "Match": true
+        }
+      ]
+    },
+    {
+      "Group": "FinalProbeFiles",
+      "Count": 45,
+      "AllMatch": true,
+      "Files": [
+        {
+          "Path": "tools\\DungeonMarketplace.FoundationProbe\\bin\\Release\\net9.0-windows\\win-x64\\cs\\Microsoft.Data.SqlClient.resources.dll",
+          "Bytes": 139672,
+          "ExpectedBytes": 139672,
+          "Sha256": "B6DD6D3FAB53D5DEEA43D73A82CD06B95BAE3CFBE8723CDF4F347578B7EA0A56",
+          "ExpectedSha256": "B6DD6D3FAB53D5DEEA43D73A82CD06B95BAE3CFBE8723CDF4F347578B7EA0A56",
+          "Match": true
+        },
+        {
+          "Path": "tools\\DungeonMarketplace.FoundationProbe\\bin\\Release\\net9.0-windows\\win-x64\\de\\Microsoft.Data.SqlClient.resources.dll",
+          "Bytes": 144792,
+          "ExpectedBytes": 144792,
+          "Sha256": "BC6B39F38C1B9826C03C4B8442D2375C37D80735717BFEFB295A38EB2C7146B3",
+          "ExpectedSha256": "BC6B39F38C1B9826C03C4B8442D2375C37D80735717BFEFB295A38EB2C7146B3",
+          "Match": true
+        },
+        {
+          "Path": "tools\\DungeonMarketplace.FoundationProbe\\bin\\Release\\net9.0-windows\\win-x64\\DungeonMarketplace.FoundationProbe.deps.json",
+          "Bytes": 22096,
+          "ExpectedBytes": 22096,
+          "Sha256": "B2BAB39D2DC93D165B610A3B5B4F9BF2B4323FEA2120DEEF058A90D597C8C5E5",
+          "ExpectedSha256": "B2BAB39D2DC93D165B610A3B5B4F9BF2B4323FEA2120DEEF058A90D597C8C5E5",
+          "Match": true
+        },
+        {
+          "Path": "tools\\DungeonMarketplace.FoundationProbe\\bin\\Release\\net9.0-windows\\win-x64\\DungeonMarketplace.FoundationProbe.dll",
+          "Bytes": 78336,
+          "ExpectedBytes": 78336,
+          "Sha256": "CCA3D65FDFEF1A78D5AB77D6CB7C89A58DD2ADDD52E55A1E0CA56A725FA7EFE5",
+          "ExpectedSha256": "CCA3D65FDFEF1A78D5AB77D6CB7C89A58DD2ADDD52E55A1E0CA56A725FA7EFE5",
+          "Match": true
+        },
+        {
+          "Path": "tools\\DungeonMarketplace.FoundationProbe\\bin\\Release\\net9.0-windows\\win-x64\\DungeonMarketplace.FoundationProbe.exe",
+          "Bytes": 156672,
+          "ExpectedBytes": 156672,
+          "Sha256": "2C8B6636A5BA84FED94F828754BCFFE52FFC333ED5D31D2F474C915F2E274E75",
+          "ExpectedSha256": "2C8B6636A5BA84FED94F828754BCFFE52FFC333ED5D31D2F474C915F2E274E75",
+          "Match": true
+        },
+        {
+          "Path": "tools\\DungeonMarketplace.FoundationProbe\\bin\\Release\\net9.0-windows\\win-x64\\DungeonMarketplace.FoundationProbe.runtimeconfig.json",
+          "Bytes": 397,
+          "ExpectedBytes": 397,
+          "Sha256": "E3A9D5D0A25CA066E8B70401B5869B5CFC92D16F5FE89B83077CDFD4B7427711",
+          "ExpectedSha256": "E3A9D5D0A25CA066E8B70401B5869B5CFC92D16F5FE89B83077CDFD4B7427711",
+          "Match": true
+        },
+        {
+          "Path": "tools\\DungeonMarketplace.FoundationProbe\\bin\\Release\\net9.0-windows\\win-x64\\es\\Microsoft.Data.SqlClient.resources.dll",
+          "Bytes": 141720,
+          "ExpectedBytes": 141720,
+          "Sha256": "39334A280C50D93ADD362D72BF5918FEE95A96DBCCBBD8050E9CB118E084C9C9",
+          "ExpectedSha256": "39334A280C50D93ADD362D72BF5918FEE95A96DBCCBBD8050E9CB118E084C9C9",
+          "Match": true
+        },
+        {
+          "Path": "tools\\DungeonMarketplace.FoundationProbe\\bin\\Release\\net9.0-windows\\win-x64\\fr\\Microsoft.Data.SqlClient.resources.dll",
+          "Bytes": 147392,
+          "ExpectedBytes": 147392,
+          "Sha256": "03DF8C51B3C0183B3E4D85001D821384B3FF5022E14C348645A5F55BD16614DC",
+          "ExpectedSha256": "03DF8C51B3C0183B3E4D85001D821384B3FF5022E14C348645A5F55BD16614DC",
+          "Match": true
+        },
+        {
+          "Path": "tools\\DungeonMarketplace.FoundationProbe\\bin\\Release\\net9.0-windows\\win-x64\\it\\Microsoft.Data.SqlClient.resources.dll",
+          "Bytes": 142232,
+          "ExpectedBytes": 142232,
+          "Sha256": "3349BD32DDD9BE9236C8463D39EEB71B706DECF4E996C9B4E938E3B2DD82812C",
+          "ExpectedSha256": "3349BD32DDD9BE9236C8463D39EEB71B706DECF4E996C9B4E938E3B2DD82812C",
+          "Match": true
+        },
+        {
+          "Path": "tools\\DungeonMarketplace.FoundationProbe\\bin\\Release\\net9.0-windows\\win-x64\\ja\\Microsoft.Data.SqlClient.resources.dll",
+          "Bytes": 156568,
+          "ExpectedBytes": 156568,
+          "Sha256": "70C057A982DB701369D0F7DB6A21C2AE252F0606866B0B859861256F8A684320",
+          "ExpectedSha256": "70C057A982DB701369D0F7DB6A21C2AE252F0606866B0B859861256F8A684320",
+          "Match": true
+        },
+        {
+          "Path": "tools\\DungeonMarketplace.FoundationProbe\\bin\\Release\\net9.0-windows\\win-x64\\ko\\Microsoft.Data.SqlClient.resources.dll",
+          "Bytes": 144272,
+          "ExpectedBytes": 144272,
+          "Sha256": "042B66940A42784EBD1F670638C9211954731FD02C3B89960D7EDC17E7738487",
+          "ExpectedSha256": "042B66940A42784EBD1F670638C9211954731FD02C3B89960D7EDC17E7738487",
+          "Match": true
+        },
+        {
+          "Path": "tools\\DungeonMarketplace.FoundationProbe\\bin\\Release\\net9.0-windows\\win-x64\\Microsoft.Bcl.Cryptography.dll",
+          "Bytes": 16168,
+          "ExpectedBytes": 16168,
+          "Sha256": "E7C1072A8E23A72529CB98B6918F8CA849338FF6A956B04DF5C2720F5F58189B",
+          "ExpectedSha256": "E7C1072A8E23A72529CB98B6918F8CA849338FF6A956B04DF5C2720F5F58189B",
+          "Match": true
+        },
+        {
+          "Path": "tools\\DungeonMarketplace.FoundationProbe\\bin\\Release\\net9.0-windows\\win-x64\\Microsoft.Data.SqlClient.dll",
+          "Bytes": 1676184,
+          "ExpectedBytes": 1676184,
+          "Sha256": "8DC77DB19AE7F65EFC609E8989D4F4B720638529E1AF089B15469A52F019322D",
+          "ExpectedSha256": "8DC77DB19AE7F65EFC609E8989D4F4B720638529E1AF089B15469A52F019322D",
+          "Match": true
+        },
+        {
+          "Path": "tools\\DungeonMarketplace.FoundationProbe\\bin\\Release\\net9.0-windows\\win-x64\\Microsoft.Data.SqlClient.Extensions.Abstractions.dll",
+          "Bytes": 23488,
+          "ExpectedBytes": 23488,
+          "Sha256": "335BDF70C3C90EEEAC9A34F703F1F5318FEB53C8BD33E22551E3B12A2AD7DF3E",
+          "ExpectedSha256": "335BDF70C3C90EEEAC9A34F703F1F5318FEB53C8BD33E22551E3B12A2AD7DF3E",
+          "Match": true
+        },
+        {
+          "Path": "tools\\DungeonMarketplace.FoundationProbe\\bin\\Release\\net9.0-windows\\win-x64\\Microsoft.Data.SqlClient.Internal.Logging.dll",
+          "Bytes": 53696,
+          "ExpectedBytes": 53696,
+          "Sha256": "C3B9046D0C2481A4A35DCB9FC93669A0AF9D70586BDD0A00F04249680351C134",
+          "ExpectedSha256": "C3B9046D0C2481A4A35DCB9FC93669A0AF9D70586BDD0A00F04249680351C134",
+          "Match": true
+        },
+        {
+          "Path": "tools\\DungeonMarketplace.FoundationProbe\\bin\\Release\\net9.0-windows\\win-x64\\Microsoft.Data.SqlClient.SNI.dll",
+          "Bytes": 555416,
+          "ExpectedBytes": 555416,
+          "Sha256": "148451836C0D3D5B2076C095140FC770062B93E0969C840C33446FFF6E528DE1",
+          "ExpectedSha256": "148451836C0D3D5B2076C095140FC770062B93E0969C840C33446FFF6E528DE1",
+          "Match": true
+        },
+        {
+          "Path": "tools\\DungeonMarketplace.FoundationProbe\\bin\\Release\\net9.0-windows\\win-x64\\Microsoft.Extensions.Caching.Abstractions.dll",
+          "Bytes": 36136,
+          "ExpectedBytes": 36136,
+          "Sha256": "63466921440BDBBFD72807373C83775A7A8C4CB74EA46EB12B7C333F40E9B56C",
+          "ExpectedSha256": "63466921440BDBBFD72807373C83775A7A8C4CB74EA46EB12B7C333F40E9B56C",
+          "Match": true
+        },
+        {
+          "Path": "tools\\DungeonMarketplace.FoundationProbe\\bin\\Release\\net9.0-windows\\win-x64\\Microsoft.Extensions.Caching.Memory.dll",
+          "Bytes": 48464,
+          "ExpectedBytes": 48464,
+          "Sha256": "2E7315065FD68E8FD5EDB160357C33691958B5CEBCD7D6E0DA53E28934C530F2",
+          "ExpectedSha256": "2E7315065FD68E8FD5EDB160357C33691958B5CEBCD7D6E0DA53E28934C530F2",
+          "Match": true
+        },
+        {
+          "Path": "tools\\DungeonMarketplace.FoundationProbe\\bin\\Release\\net9.0-windows\\win-x64\\Microsoft.Extensions.DependencyInjection.Abstractions.dll",
+          "Bytes": 65872,
+          "ExpectedBytes": 65872,
+          "Sha256": "89D5C3E6921ADD4190C1560953050DBD0D319AD928C2B2B7B057B81D7BBD2782",
+          "ExpectedSha256": "89D5C3E6921ADD4190C1560953050DBD0D319AD928C2B2B7B057B81D7BBD2782",
+          "Match": true
+        },
+        {
+          "Path": "tools\\DungeonMarketplace.FoundationProbe\\bin\\Release\\net9.0-windows\\win-x64\\Microsoft.Extensions.Logging.Abstractions.dll",
+          "Bytes": 66896,
+          "ExpectedBytes": 66896,
+          "Sha256": "D16C3D50A73A157A224AC6765C485E71A37CA08B0674C831BF78A17699D3E7D7",
+          "ExpectedSha256": "D16C3D50A73A157A224AC6765C485E71A37CA08B0674C831BF78A17699D3E7D7",
+          "Match": true
+        },
+        {
+          "Path": "tools\\DungeonMarketplace.FoundationProbe\\bin\\Release\\net9.0-windows\\win-x64\\Microsoft.Extensions.Options.dll",
+          "Bytes": 65832,
+          "ExpectedBytes": 65832,
+          "Sha256": "BFA1C470A5326ABD4F51DAC1A3634ADD6D7A084752005B37BB5F4E24EA9FC5DB",
+          "ExpectedSha256": "BFA1C470A5326ABD4F51DAC1A3634ADD6D7A084752005B37BB5F4E24EA9FC5DB",
+          "Match": true
+        },
+        {
+          "Path": "tools\\DungeonMarketplace.FoundationProbe\\bin\\Release\\net9.0-windows\\win-x64\\Microsoft.Extensions.Primitives.dll",
+          "Bytes": 44880,
+          "ExpectedBytes": 44880,
+          "Sha256": "FD3AF3078083BB227526B8F91FC980DCB497002C9927DEE9FDC97034CD6FE782",
+          "ExpectedSha256": "FD3AF3078083BB227526B8F91FC980DCB497002C9927DEE9FDC97034CD6FE782",
+          "Match": true
+        },
+        {
+          "Path": "tools\\DungeonMarketplace.FoundationProbe\\bin\\Release\\net9.0-windows\\win-x64\\Microsoft.IdentityModel.Abstractions.dll",
+          "Bytes": 19488,
+          "ExpectedBytes": 19488,
+          "Sha256": "621B689A3F3567A7020B0D7EA34E40D5353B0F219831A4F374F397630B867EE0",
+          "ExpectedSha256": "621B689A3F3567A7020B0D7EA34E40D5353B0F219831A4F374F397630B867EE0",
+          "Match": true
+        },
+        {
+          "Path": "tools\\DungeonMarketplace.FoundationProbe\\bin\\Release\\net9.0-windows\\win-x64\\Microsoft.IdentityModel.JsonWebTokens.dll",
+          "Bytes": 173088,
+          "ExpectedBytes": 173088,
+          "Sha256": "3F4DE251B07B2AFB0E96DE356C4AD7030D9F7F73BDF1D13408C9DEC428175F29",
+          "ExpectedSha256": "3F4DE251B07B2AFB0E96DE356C4AD7030D9F7F73BDF1D13408C9DEC428175F29",
+          "Match": true
+        },
+        {
+          "Path": "tools\\DungeonMarketplace.FoundationProbe\\bin\\Release\\net9.0-windows\\win-x64\\Microsoft.IdentityModel.Logging.dll",
+          "Bytes": 38432,
+          "ExpectedBytes": 38432,
+          "Sha256": "477EC89CC9F88C5558BC3EEB6CEF854374B5BF6B258B2732EA19DED4BCC98EA2",
+          "ExpectedSha256": "477EC89CC9F88C5558BC3EEB6CEF854374B5BF6B258B2732EA19DED4BCC98EA2",
+          "Match": true
+        },
+        {
+          "Path": "tools\\DungeonMarketplace.FoundationProbe\\bin\\Release\\net9.0-windows\\win-x64\\Microsoft.IdentityModel.Protocols.dll",
+          "Bytes": 53320,
+          "ExpectedBytes": 53320,
+          "Sha256": "6A4CA6CCDD4D47150111D651A9EB46963C77D9366F8723C4F903C54885C31DF3",
+          "ExpectedSha256": "6A4CA6CCDD4D47150111D651A9EB46963C77D9366F8723C4F903C54885C31DF3",
+          "Match": true
+        },
+        {
+          "Path": "tools\\DungeonMarketplace.FoundationProbe\\bin\\Release\\net9.0-windows\\win-x64\\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll",
+          "Bytes": 137240,
+          "ExpectedBytes": 137240,
+          "Sha256": "FFBA379B3DA6061D8C8ABFB3F9853D327472FE902F0B8FC81182C65ADD126F5E",
+          "ExpectedSha256": "FFBA379B3DA6061D8C8ABFB3F9853D327472FE902F0B8FC81182C65ADD126F5E",
+          "Match": true
+        },
+        {
+          "Path": "tools\\DungeonMarketplace.FoundationProbe\\bin\\Release\\net9.0-windows\\win-x64\\Microsoft.IdentityModel.Tokens.dll",
+          "Bytes": 391240,
+          "ExpectedBytes": 391240,
+          "Sha256": "9B11ED6D0A0600ACE15F0BD34E830F2EE9326615B8F6592DFB0735B1C1318538",
+          "ExpectedSha256": "9B11ED6D0A0600ACE15F0BD34E830F2EE9326615B8F6592DFB0735B1C1318538",
+          "Match": true
+        },
+        {
+          "Path": "tools\\DungeonMarketplace.FoundationProbe\\bin\\Release\\net9.0-windows\\win-x64\\Microsoft.SqlServer.Server.dll",
+          "Bytes": 23976,
+          "ExpectedBytes": 23976,
+          "Sha256": "A9DCA1B42BC875F966B78B2C0880E62B838F0ED6567166D7F1F07AE4B76EC4BF",
+          "ExpectedSha256": "A9DCA1B42BC875F966B78B2C0880E62B838F0ED6567166D7F1F07AE4B76EC4BF",
+          "Match": true
+        },
+        {
+          "Path": "tools\\DungeonMarketplace.FoundationProbe\\bin\\Release\\net9.0-windows\\win-x64\\NekoLib.Data.dll",
+          "Bytes": 171520,
+          "ExpectedBytes": 171520,
+          "Sha256": "5869E5EA235DE11B2C2BDEAACBFCF3E91BE9B71CC466EDAE993AB83B30BBF027",
+          "ExpectedSha256": "5869E5EA235DE11B2C2BDEAACBFCF3E91BE9B71CC466EDAE993AB83B30BBF027",
+          "Match": true
+        },
+        {
+          "Path": "tools\\DungeonMarketplace.FoundationProbe\\bin\\Release\\net9.0-windows\\win-x64\\pl\\Microsoft.Data.SqlClient.resources.dll",
+          "Bytes": 144792,
+          "ExpectedBytes": 144792,
+          "Sha256": "88FD0A578F7D574832887A669753A7674965F99D3D9133C40D33390256C3DDE5",
+          "ExpectedSha256": "88FD0A578F7D574832887A669753A7674965F99D3D9133C40D33390256C3DDE5",
+          "Match": true
+        },
+        {
+          "Path": "tools\\DungeonMarketplace.FoundationProbe\\bin\\Release\\net9.0-windows\\win-x64\\pt-BR\\Microsoft.Data.SqlClient.resources.dll",
+          "Bytes": 138648,
+          "ExpectedBytes": 138648,
+          "Sha256": "1E20C81756EDF95C2B491CA2C5197A6284542A9F099FEC794080438A005E0BD6",
+          "ExpectedSha256": "1E20C81756EDF95C2B491CA2C5197A6284542A9F099FEC794080438A005E0BD6",
+          "Match": true
+        },
+        {
+          "Path": "tools\\DungeonMarketplace.FoundationProbe\\bin\\Release\\net9.0-windows\\win-x64\\ru\\Microsoft.Data.SqlClient.resources.dll",
+          "Bytes": 186776,
+          "ExpectedBytes": 186776,
+          "Sha256": "CE676C909F1A2579406F7B8E3FA4C8EC1A2666D51522618F81B13CC3AF0388EB",
+          "ExpectedSha256": "CE676C909F1A2579406F7B8E3FA4C8EC1A2666D51522618F81B13CC3AF0388EB",
+          "Match": true
+        },
+        {
+          "Path": "tools\\DungeonMarketplace.FoundationProbe\\bin\\Release\\net9.0-windows\\win-x64\\System.Configuration.ConfigurationManager.dll",
+          "Bytes": 442664,
+          "ExpectedBytes": 442664,
+          "Sha256": "0EA7759736CCFEAC8732DBBAAEDA4D67A18C459B99CA3985E88FBB15FF0DE2A8",
+          "ExpectedSha256": "0EA7759736CCFEAC8732DBBAAEDA4D67A18C459B99CA3985E88FBB15FF0DE2A8",
+          "Match": true
+        },
+        {
+          "Path": "tools\\DungeonMarketplace.FoundationProbe\\bin\\Release\\net9.0-windows\\win-x64\\System.Data.OleDb.dll",
+          "Bytes": 388904,
+          "ExpectedBytes": 388904,
+          "Sha256": "2A7E12AC713CC673EBA7D5DCB55D383BC0E096595BE81AB4B7641C39E6C255BB",
+          "ExpectedSha256": "2A7E12AC713CC673EBA7D5DCB55D383BC0E096595BE81AB4B7641C39E6C255BB",
+          "Match": true
+        },
+        {
+          "Path": "tools\\DungeonMarketplace.FoundationProbe\\bin\\Release\\net9.0-windows\\win-x64\\System.Diagnostics.EventLog.dll",
+          "Bytes": 174416,
+          "ExpectedBytes": 174416,
+          "Sha256": "5562F4DF71A63620A0528ABDA8E245FC0D6391C52941CF87A9379474C38DC7FF",
+          "ExpectedSha256": "5562F4DF71A63620A0528ABDA8E245FC0D6391C52941CF87A9379474C38DC7FF",
+          "Match": true
+        },
+        {
+          "Path": "tools\\DungeonMarketplace.FoundationProbe\\bin\\Release\\net9.0-windows\\win-x64\\System.Diagnostics.EventLog.Messages.dll",
+          "Bytes": 800592,
+          "ExpectedBytes": 800592,
+          "Sha256": "A50D3DEE45ADB82C59EC2BC6C193FE28D67D6842DD162E948D13361C0048ED26",
+          "ExpectedSha256": "A50D3DEE45ADB82C59EC2BC6C193FE28D67D6842DD162E948D13361C0048ED26",
+          "Match": true
+        },
+        {
+          "Path": "tools\\DungeonMarketplace.FoundationProbe\\bin\\Release\\net9.0-windows\\win-x64\\System.Diagnostics.PerformanceCounter.dll",
+          "Bytes": 138536,
+          "ExpectedBytes": 138536,
+          "Sha256": "3716AF853E734FC893C8C850A189AD569603E4AACB0B8D729FB64BCE25C3BEFC",
+          "ExpectedSha256": "3716AF853E734FC893C8C850A189AD569603E4AACB0B8D729FB64BCE25C3BEFC",
+          "Match": true
+        },
+        {
+          "Path": "tools\\DungeonMarketplace.FoundationProbe\\bin\\Release\\net9.0-windows\\win-x64\\System.IdentityModel.Tokens.Jwt.dll",
+          "Bytes": 92192,
+          "ExpectedBytes": 92192,
+          "Sha256": "64FD86C2F3A7762B124CE02215E5D00EE106A943E58BA3C01CC591747028283C",
+          "ExpectedSha256": "64FD86C2F3A7762B124CE02215E5D00EE106A943E58BA3C01CC591747028283C",
+          "Match": true
+        },
+        {
+          "Path": "tools\\DungeonMarketplace.FoundationProbe\\bin\\Release\\net9.0-windows\\win-x64\\System.Security.Cryptography.Pkcs.dll",
+          "Bytes": 319784,
+          "ExpectedBytes": 319784,
+          "Sha256": "996B209DB304F9B623A5DBAE541D533401941AD6DADCD6C491E80C09AA0AFE1B",
+          "ExpectedSha256": "996B209DB304F9B623A5DBAE541D533401941AD6DADCD6C491E80C09AA0AFE1B",
+          "Match": true
+        },
+        {
+          "Path": "tools\\DungeonMarketplace.FoundationProbe\\bin\\Release\\net9.0-windows\\win-x64\\System.Security.Cryptography.ProtectedData.dll",
+          "Bytes": 38224,
+          "ExpectedBytes": 38224,
+          "Sha256": "8D96FE5C89305BD9361A84381E74C89C3396C9E0F1D93C24CBA90D0D327EAE40",
+          "ExpectedSha256": "8D96FE5C89305BD9361A84381E74C89C3396C9E0F1D93C24CBA90D0D327EAE40",
+          "Match": true
+        },
+        {
+          "Path": "tools\\DungeonMarketplace.FoundationProbe\\bin\\Release\\net9.0-windows\\win-x64\\System.Threading.RateLimiting.dll",
+          "Bytes": 69408,
+          "ExpectedBytes": 69408,
+          "Sha256": "E818CF973F40EF47C86BF750BCDFE51EBDCAE5180236B3411540A5E8612810B9",
+          "ExpectedSha256": "E818CF973F40EF47C86BF750BCDFE51EBDCAE5180236B3411540A5E8612810B9",
+          "Match": true
+        },
+        {
+          "Path": "tools\\DungeonMarketplace.FoundationProbe\\bin\\Release\\net9.0-windows\\win-x64\\tr\\Microsoft.Data.SqlClient.resources.dll",
+          "Bytes": 135616,
+          "ExpectedBytes": 135616,
+          "Sha256": "38B87E81E8EEF3E59F388B0F139D499387BB9395F0F1CE0AB55E848A774EC526",
+          "ExpectedSha256": "38B87E81E8EEF3E59F388B0F139D499387BB9395F0F1CE0AB55E848A774EC526",
+          "Match": true
+        },
+        {
+          "Path": "tools\\DungeonMarketplace.FoundationProbe\\bin\\Release\\net9.0-windows\\win-x64\\zh-Hans\\Microsoft.Data.SqlClient.resources.dll",
+          "Bytes": 122304,
+          "ExpectedBytes": 122304,
+          "Sha256": "FFE3693804A1F41D7EA47AC05A5E0203A72B7280B94FD880DB369802F696AA30",
+          "ExpectedSha256": "FFE3693804A1F41D7EA47AC05A5E0203A72B7280B94FD880DB369802F696AA30",
+          "Match": true
+        },
+        {
+          "Path": "tools\\DungeonMarketplace.FoundationProbe\\bin\\Release\\net9.0-windows\\win-x64\\zh-Hant\\Microsoft.Data.SqlClient.resources.dll",
+          "Bytes": 123800,
+          "ExpectedBytes": 123800,
+          "Sha256": "01971B0AE675748076095F0210F7828E00C04AC9F48DD4A68D7A21C2EFF1F8FC",
+          "ExpectedSha256": "01971B0AE675748076095F0210F7828E00C04AC9F48DD4A68D7A21C2EFF1F8FC",
+          "Match": true
+        }
+      ]
+    },
+    {
+      "Group": "QualificationArtifacts",
+      "Count": 44,
+      "AllMatch": true,
+      "Files": [
+        {
+          "Path": "qualification\\foundation\\build-attempt-01.log",
+          "Bytes": 10195,
+          "ExpectedBytes": 10195,
+          "Sha256": "5C9F946767456FDF370A830D40249967E1B4C6468AC2E1EC4D87A2657C60CABF",
+          "ExpectedSha256": "5C9F946767456FDF370A830D40249967E1B4C6468AC2E1EC4D87A2657C60CABF",
+          "Match": true
+        },
+        {
+          "Path": "qualification\\foundation\\build-attempt-02.log",
+          "Bytes": 609,
+          "ExpectedBytes": 609,
+          "Sha256": "130FB974E2F80C04789528EDDAA148064AEED9FF8575062C54AEB4707B6FA4F6",
+          "ExpectedSha256": "130FB974E2F80C04789528EDDAA148064AEED9FF8575062C54AEB4707B6FA4F6",
+          "Match": true
+        },
+        {
+          "Path": "qualification\\foundation\\build-attempt-03.log",
+          "Bytes": 609,
+          "ExpectedBytes": 609,
+          "Sha256": "33A27569CB719D58DD758E8FEEBF01693BBC159B20200D30BA4B9D4A30691FCD",
+          "ExpectedSha256": "33A27569CB719D58DD758E8FEEBF01693BBC159B20200D30BA4B9D4A30691FCD",
+          "Match": true
+        },
+        {
+          "Path": "qualification\\foundation\\build-attempt-04.log",
+          "Bytes": 278,
+          "ExpectedBytes": 278,
+          "Sha256": "36D9A1BEFA415192DD5C32AF04E0B7CAC53C288B9F82BF8EC6B87BD132F7D501",
+          "ExpectedSha256": "36D9A1BEFA415192DD5C32AF04E0B7CAC53C288B9F82BF8EC6B87BD132F7D501",
+          "Match": true
+        },
+        {
+          "Path": "qualification\\foundation\\build-attempt-05.log",
+          "Bytes": 609,
+          "ExpectedBytes": 609,
+          "Sha256": "DFEE521C85D76B7F9B2BB2266062CAF9E95F16721A5C49819B6C115B512B5097",
+          "ExpectedSha256": "DFEE521C85D76B7F9B2BB2266062CAF9E95F16721A5C49819B6C115B512B5097",
+          "Match": true
+        },
+        {
+          "Path": "qualification\\foundation\\closure-checks.json",
+          "Bytes": 219,
+          "ExpectedBytes": 219,
+          "Sha256": "FF1A23F588E3F68203C49FC3D81AC7DC9688FEEBBD8FB21D9BB5A696467F32B1",
+          "ExpectedSha256": "FF1A23F588E3F68203C49FC3D81AC7DC9688FEEBBD8FB21D9BB5A696467F32B1",
+          "Match": true
+        },
+        {
+          "Path": "qualification\\foundation\\final-report.md",
+          "Bytes": 10475,
+          "ExpectedBytes": 10475,
+          "Sha256": "4BE5F42F4E4051D65F946F52957C65A8CC9A62C71604FF598441B1ACD4BF3726",
+          "ExpectedSha256": "4BE5F42F4E4051D65F946F52957C65A8CC9A62C71604FF598441B1ACD4BF3726",
+          "Match": true
+        },
+        {
+          "Path": "qualification\\foundation\\preservation-and-sdk.json",
+          "Bytes": 108,
+          "ExpectedBytes": 108,
+          "Sha256": "01C5BDB961BC419DED4027C25C54D75BCC89E5E3DC2CAE7CFE5CF5F8E8784032",
+          "ExpectedSha256": "01C5BDB961BC419DED4027C25C54D75BCC89E5E3DC2CAE7CFE5CF5F8E8784032",
+          "Match": true
+        },
+        {
+          "Path": "qualification\\foundation\\probe-final-build.log",
+          "Bytes": 278,
+          "ExpectedBytes": 278,
+          "Sha256": "0768828C335BD87DDC892EAC53D229F360E3A070C74FB5E2858E517676FED171",
+          "ExpectedSha256": "0768828C335BD87DDC892EAC53D229F360E3A070C74FB5E2858E517676FED171",
+          "Match": true
+        },
+        {
+          "Path": "qualification\\foundation\\providers-attempt-01\\providers.json",
+          "Bytes": 1631,
+          "ExpectedBytes": 1631,
+          "Sha256": "6A37DD327FCFC46D80CBB14E3FBEDBC16017CD07972AB0BD3B3582CC4FD93F11",
+          "ExpectedSha256": "6A37DD327FCFC46D80CBB14E3FBEDBC16017CD07972AB0BD3B3582CC4FD93F11",
+          "Match": true
+        },
+        {
+          "Path": "qualification\\foundation\\providers-attempt-02\\providers.json",
+          "Bytes": 1744,
+          "ExpectedBytes": 1744,
+          "Sha256": "78D3BD4A03DB0406D9BA02C1D8A5F144CCF92144ABB8961371223758FCE72C57",
+          "ExpectedSha256": "78D3BD4A03DB0406D9BA02C1D8A5F144CCF92144ABB8961371223758FCE72C57",
+          "Match": true
+        },
+        {
+          "Path": "qualification\\foundation\\providers-attempt-03\\providers.json",
+          "Bytes": 2463,
+          "ExpectedBytes": 2463,
+          "Sha256": "8CD71F24E3F3F83F1B1868D4DD7AFB7BA736C12E3E1D6C534A266A7B80C66E96",
+          "ExpectedSha256": "8CD71F24E3F3F83F1B1868D4DD7AFB7BA736C12E3E1D6C534A266A7B80C66E96",
+          "Match": true
+        },
+        {
+          "Path": "qualification\\foundation\\qualification-matrix.json",
+          "Bytes": 3714,
+          "ExpectedBytes": 3714,
+          "Sha256": "653F5ECB21C95942D51DD7C9667E8A3B1F7CC19D53BE7F051D0B99B076B5A77A",
+          "ExpectedSha256": "653F5ECB21C95942D51DD7C9667E8A3B1F7CC19D53BE7F051D0B99B076B5A77A",
+          "Match": true
+        },
+        {
+          "Path": "qualification\\foundation\\resolved-package-graph.json",
+          "Bytes": 43027,
+          "ExpectedBytes": 43027,
+          "Sha256": "665DFBFF75F92735531E4E4A070089D1E0BDD2FF97993E965AB82F6320DD1123",
+          "ExpectedSha256": "665DFBFF75F92735531E4E4A070089D1E0BDD2FF97993E965AB82F6320DD1123",
+          "Match": true
+        },
+        {
+          "Path": "qualification\\foundation\\restore-attempt-01.log",
+          "Bytes": 443,
+          "ExpectedBytes": 443,
+          "Sha256": "E0442FD9BFAAF222426E4A096D32A1532DE89EF8A8CB1687F6EA364D8CAA6D2B",
+          "ExpectedSha256": "E0442FD9BFAAF222426E4A096D32A1532DE89EF8A8CB1687F6EA364D8CAA6D2B",
+          "Match": true
+        },
+        {
+          "Path": "qualification\\foundation\\restore-attempt-02.log",
+          "Bytes": 215,
+          "ExpectedBytes": 215,
+          "Sha256": "5A74B2813E786AC4ABA12ED28CA8A995C08EF0B0C4DD48CDF0D9BA5D6D04C5BF",
+          "ExpectedSha256": "5A74B2813E786AC4ABA12ED28CA8A995C08EF0B0C4DD48CDF0D9BA5D6D04C5BF",
+          "Match": true
+        },
+        {
+          "Path": "qualification\\foundation\\reused-directory-rejection.json",
+          "Bytes": 193,
+          "ExpectedBytes": 193,
+          "Sha256": "B35D8C039909EAC48972E0509410C32AE9DB16EC6ED113C916E2A1F8BFB5ECE6",
+          "ExpectedSha256": "B35D8C039909EAC48972E0509410C32AE9DB16EC6ED113C916E2A1F8BFB5ECE6",
+          "Match": true
+        },
+        {
+          "Path": "qualification\\foundation\\reused-directory-rejection.log",
+          "Bytes": 104,
+          "ExpectedBytes": 104,
+          "Sha256": "3BE388D10F25949BEBCEE08186E4A8C33F48D306CDC8FA4A6FB822C8A5CD4BF2",
+          "ExpectedSha256": "3BE388D10F25949BEBCEE08186E4A8C33F48D306CDC8FA4A6FB822C8A5CD4BF2",
+          "Match": true
+        },
+        {
+          "Path": "qualification\\foundation\\secret-scan.json",
+          "Bytes": 405,
+          "ExpectedBytes": 405,
+          "Sha256": "AF4B1C7E5C7BB782B6F27C20081F2413F1218B926CA78A0C171519DB7555886A",
+          "ExpectedSha256": "AF4B1C7E5C7BB782B6F27C20081F2413F1218B926CA78A0C171519DB7555886A",
+          "Match": true
+        },
+        {
+          "Path": "qualification\\foundation\\t01-final-20261124-01\\build.log",
+          "Bytes": 1127,
+          "ExpectedBytes": 1127,
+          "Sha256": "B8CDD05400B8FBAC4D1D864670BB6A888FC23047B00FBC708AD93270F1D2754B",
+          "ExpectedSha256": "B8CDD05400B8FBAC4D1D864670BB6A888FC23047B00FBC708AD93270F1D2754B",
+          "Match": true
+        },
+        {
+          "Path": "qualification\\foundation\\t01-final-20261124-01\\providers\\providers.json",
+          "Bytes": 2462,
+          "ExpectedBytes": 2462,
+          "Sha256": "D9C3C37CE10D410C2CB10FB772986EE9B9156A24B568B645DA343C5D2A23BACB",
+          "ExpectedSha256": "D9C3C37CE10D410C2CB10FB772986EE9B9156A24B568B645DA343C5D2A23BACB",
+          "Match": true
+        },
+        {
+          "Path": "qualification\\foundation\\t01-final-20261124-01\\publish.log",
+          "Bytes": 451,
+          "ExpectedBytes": 451,
+          "Sha256": "43A1921ED419F072215683B5007D57F676E04917E98C721EFDC92EAFD70CFAF9",
+          "ExpectedSha256": "43A1921ED419F072215683B5007D57F676E04917E98C721EFDC92EAFD70CFAF9",
+          "Match": true
+        },
+        {
+          "Path": "qualification\\foundation\\t01-final-20261124-01\\restore.log",
+          "Bytes": 440,
+          "ExpectedBytes": 440,
+          "Sha256": "FDD7AF503858703ECC3B01192377B305BDECEBB98D61E132DC3832D72896201C",
+          "ExpectedSha256": "FDD7AF503858703ECC3B01192377B305BDECEBB98D61E132DC3832D72896201C",
+          "Match": true
+        },
+        {
+          "Path": "qualification\\foundation\\t01-final-20261124-01\\wpf-published\\application-cleanup.json",
+          "Bytes": 179,
+          "ExpectedBytes": 179,
+          "Sha256": "A0D48B2AED8F13733EEECE68033945FE3ECB2744ABBE5790F0CB9F89496712D6",
+          "ExpectedSha256": "A0D48B2AED8F13733EEECE68033945FE3ECB2744ABBE5790F0CB9F89496712D6",
+          "Match": true
+        },
+        {
+          "Path": "qualification\\foundation\\t01-final-20261124-01\\wpf-published\\application-smoke.json",
+          "Bytes": 3841,
+          "ExpectedBytes": 3841,
+          "Sha256": "9EA264B677E6024AA14371F7D3CA9981C0542AAB5773F209ED3A260D07FE3CFF",
+          "ExpectedSha256": "9EA264B677E6024AA14371F7D3CA9981C0542AAB5773F209ED3A260D07FE3CFF",
+          "Match": true
+        },
+        {
+          "Path": "qualification\\foundation\\t01-final-20261124-01\\wpf-published\\external-window-and-cleanup.json",
+          "Bytes": 1405,
+          "ExpectedBytes": 1405,
+          "Sha256": "826E1F29B5EB8711772EC17E3FF96FB026DCA9D1B2AB60D1F7B3194F08353A0C",
+          "ExpectedSha256": "826E1F29B5EB8711772EC17E3FF96FB026DCA9D1B2AB60D1F7B3194F08353A0C",
+          "Match": true
+        },
+        {
+          "Path": "qualification\\foundation\\t01-final-20261124-02\\build.log",
+          "Bytes": 609,
+          "ExpectedBytes": 609,
+          "Sha256": "9DF49B924956A2A51D37B93A850BE04D412C43B3ABD4D8557257FE319CBEE3FD",
+          "ExpectedSha256": "9DF49B924956A2A51D37B93A850BE04D412C43B3ABD4D8557257FE319CBEE3FD",
+          "Match": true
+        },
+        {
+          "Path": "qualification\\foundation\\t01-final-20261124-02\\final-run-inputs.json",
+          "Bytes": 2129,
+          "ExpectedBytes": 2129,
+          "Sha256": "D6B951D5619E3271F2E7F2EACFAA0B46C0A08EFF233DFDD9AAAD9957A9447628",
+          "ExpectedSha256": "D6B951D5619E3271F2E7F2EACFAA0B46C0A08EFF233DFDD9AAAD9957A9447628",
+          "Match": true
+        },
+        {
+          "Path": "qualification\\foundation\\t01-final-20261124-02\\providers-final-probe\\providers.json",
+          "Bytes": 2463,
+          "ExpectedBytes": 2463,
+          "Sha256": "C2BCA26E875817D00809045A02E554EFD307FCBF3AF071419CA478E479806FE1",
+          "ExpectedSha256": "C2BCA26E875817D00809045A02E554EFD307FCBF3AF071419CA478E479806FE1",
+          "Match": true
+        },
+        {
+          "Path": "qualification\\foundation\\t01-final-20261124-02\\providers\\providers.json",
+          "Bytes": 2463,
+          "ExpectedBytes": 2463,
+          "Sha256": "FBDC371293537999EF392164E680F7038C201207EB54CB4473C5F76F4ADA6EBE",
+          "ExpectedSha256": "FBDC371293537999EF392164E680F7038C201207EB54CB4473C5F76F4ADA6EBE",
+          "Match": true
+        },
+        {
+          "Path": "qualification\\foundation\\t01-final-20261124-02\\publish.log",
+          "Bytes": 451,
+          "ExpectedBytes": 451,
+          "Sha256": "2E4E5E07E5CE68CAEEE591506CA64FB2C2EA22E16F86B78FC6CEBC1D7A208AF2",
+          "ExpectedSha256": "2E4E5E07E5CE68CAEEE591506CA64FB2C2EA22E16F86B78FC6CEBC1D7A208AF2",
+          "Match": true
+        },
+        {
+          "Path": "qualification\\foundation\\t01-final-20261124-02\\restore.log",
+          "Bytes": 82,
+          "ExpectedBytes": 82,
+          "Sha256": "2AD9967F2280D0195AD457A92FE6A353A8492625846632386DF6DFC446EFE4BC",
+          "ExpectedSha256": "2AD9967F2280D0195AD457A92FE6A353A8492625846632386DF6DFC446EFE4BC",
+          "Match": true
+        },
+        {
+          "Path": "qualification\\foundation\\t01-final-20261124-02\\wpf-final-probe\\application-cleanup.json",
+          "Bytes": 179,
+          "ExpectedBytes": 179,
+          "Sha256": "14BE069FCF5D6C35AE958A4D81116977240A00DBFCA33F3774BAA750EB790A78",
+          "ExpectedSha256": "14BE069FCF5D6C35AE958A4D81116977240A00DBFCA33F3774BAA750EB790A78",
+          "Match": true
+        },
+        {
+          "Path": "qualification\\foundation\\t01-final-20261124-02\\wpf-final-probe\\application-smoke.json",
+          "Bytes": 3827,
+          "ExpectedBytes": 3827,
+          "Sha256": "1B927FB6993AA5365328B747CC3334A8E32F2F452214FE6837E87605E2A76D85",
+          "ExpectedSha256": "1B927FB6993AA5365328B747CC3334A8E32F2F452214FE6837E87605E2A76D85",
+          "Match": true
+        },
+        {
+          "Path": "qualification\\foundation\\t01-final-20261124-02\\wpf-final-probe\\external-window-and-cleanup.json",
+          "Bytes": 1400,
+          "ExpectedBytes": 1400,
+          "Sha256": "46CB17492084CC2EFC58C7D841B9A6C247B71B82CC4324D7579ECA3D73D80096",
+          "ExpectedSha256": "46CB17492084CC2EFC58C7D841B9A6C247B71B82CC4324D7579ECA3D73D80096",
+          "Match": true
+        },
+        {
+          "Path": "qualification\\foundation\\t01-final-20261124-02\\wpf-published\\application-cleanup.json",
+          "Bytes": 180,
+          "ExpectedBytes": 180,
+          "Sha256": "E77AE5EFAAB57820D89F370C0389EB15387BE97E725407DD9F48E7FC44494448",
+          "ExpectedSha256": "E77AE5EFAAB57820D89F370C0389EB15387BE97E725407DD9F48E7FC44494448",
+          "Match": true
+        },
+        {
+          "Path": "qualification\\foundation\\t01-final-20261124-02\\wpf-published\\application-smoke.json",
+          "Bytes": 3835,
+          "ExpectedBytes": 3835,
+          "Sha256": "94CBB4D052D268659F4259A6CA28C5E2723310D3982EDBFAB98C7EF7D84F6A6A",
+          "ExpectedSha256": "94CBB4D052D268659F4259A6CA28C5E2723310D3982EDBFAB98C7EF7D84F6A6A",
+          "Match": true
+        },
+        {
+          "Path": "qualification\\foundation\\t01-final-20261124-02\\wpf-published\\external-window-and-cleanup.json",
+          "Bytes": 1403,
+          "ExpectedBytes": 1403,
+          "Sha256": "5C578A50D335137C4FF3D8C6E772841147D07F743FED7B145AAA366824FA67F3",
+          "ExpectedSha256": "5C578A50D335137C4FF3D8C6E772841147D07F743FED7B145AAA366824FA67F3",
+          "Match": true
+        },
+        {
+          "Path": "qualification\\foundation\\wpf-build-attempt-01\\application-cleanup.json",
+          "Bytes": 180,
+          "ExpectedBytes": 180,
+          "Sha256": "0967E542040E11F47078DA2A5EAC7BDDB5878C67EAE5E52C463D356839C1F756",
+          "ExpectedSha256": "0967E542040E11F47078DA2A5EAC7BDDB5878C67EAE5E52C463D356839C1F756",
+          "Match": true
+        },
+        {
+          "Path": "qualification\\foundation\\wpf-build-attempt-01\\application-smoke.json",
+          "Bytes": 3669,
+          "ExpectedBytes": 3669,
+          "Sha256": "C7959F601D6926CE1E2C3F08025B2344E722AF0117E83E247F90F3D98A2B01FC",
+          "ExpectedSha256": "C7959F601D6926CE1E2C3F08025B2344E722AF0117E83E247F90F3D98A2B01FC",
+          "Match": true
+        },
+        {
+          "Path": "qualification\\foundation\\wpf-build-attempt-01\\runner-failure.json",
+          "Bytes": 434,
+          "ExpectedBytes": 434,
+          "Sha256": "787398AC1A179BE4FE975E629B57A5EE3056EB495470C0F0C4788A3A2F25F2D3",
+          "ExpectedSha256": "787398AC1A179BE4FE975E629B57A5EE3056EB495470C0F0C4788A3A2F25F2D3",
+          "Match": true
+        },
+        {
+          "Path": "qualification\\foundation\\wpf-build-attempt-02\\application-cleanup.json",
+          "Bytes": 180,
+          "ExpectedBytes": 180,
+          "Sha256": "4132C2F7BBB9555C89A2711675119F766261B413DB6D395A47C8267FD60096F4",
+          "ExpectedSha256": "4132C2F7BBB9555C89A2711675119F766261B413DB6D395A47C8267FD60096F4",
+          "Match": true
+        },
+        {
+          "Path": "qualification\\foundation\\wpf-build-attempt-02\\application-smoke.json",
+          "Bytes": 3670,
+          "ExpectedBytes": 3670,
+          "Sha256": "5AE65BD00FD6069DBA12AC033A02AE936FD919779F55CDA922C7F0A8BD776739",
+          "ExpectedSha256": "5AE65BD00FD6069DBA12AC033A02AE936FD919779F55CDA922C7F0A8BD776739",
+          "Match": true
+        },
+        {
+          "Path": "qualification\\foundation\\wpf-build-attempt-02\\external-window-and-cleanup.json",
+          "Bytes": 1401,
+          "ExpectedBytes": 1401,
+          "Sha256": "F2541BE4A4A91D5EB9346EA0FE1CE9A81D6DE41BA0287139B33D514A36BBFF17",
+          "ExpectedSha256": "F2541BE4A4A91D5EB9346EA0FE1CE9A81D6DE41BA0287139B33D514A36BBFF17",
+          "Match": true
+        }
+      ]
+    }
+  ],
+  "OriginalSnapshotCount": 11,
+  "OriginalSnapshotAllMatch": true,
+  "OriginalFiles": [
+    {
+      "Path": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\contracts\\decisions-and-roles.md",
+      "Match": true
+    },
+    {
+      "Path": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\contracts\\domain-and-events.md",
+      "Match": true
+    },
+    {
+      "Path": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\contracts\\fixtures\\three-traces.json",
+      "Match": true
+    },
+    {
+      "Path": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\contracts\\public-api.md",
+      "Match": true
+    },
+    {
+      "Path": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\contracts\\README.md",
+      "Match": true
+    },
+    {
+      "Path": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\qualification\\contracts\\canaries\\allowed-doc.md",
+      "Match": true
+    },
+    {
+      "Path": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\qualification\\contracts\\canaries\\docs-read.json",
+      "Match": true
+    },
+    {
+      "Path": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\qualification\\contracts\\evidence-template.json",
+      "Match": true
+    },
+    {
+      "Path": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\qualification\\contracts\\final-report.md",
+      "Match": true
+    },
+    {
+      "Path": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\qualification\\contracts\\matrix.md",
+      "Match": true
+    },
+    {
+      "Path": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\qualification\\contracts\\read-controls.md",
+      "Match": true
+    }
+  ],
+  "AllMatch": true
+}

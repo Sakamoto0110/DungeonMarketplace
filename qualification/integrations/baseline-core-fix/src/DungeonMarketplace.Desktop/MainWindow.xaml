@@ -1,0 +1,44 @@
+<Window x:Class="DungeonMarketplace.Desktop.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="NEKO MARKETPLACE" Width="840" Height="1180"
+        WindowStartupLocation="Manual" Left="2700" Top="-200"
+        Background="{StaticResource BackgroundBrush}" ResizeMode="NoResize">
+    <Grid Margin="34">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto" />
+            <RowDefinition Height="*" />
+            <RowDefinition Height="Auto" />
+        </Grid.RowDefinitions>
+        <StackPanel>
+            <TextBlock Text="NEKO MARKETPLACE" FontFamily="Georgia" FontSize="36" FontWeight="Bold"
+                       Foreground="{StaticResource AmberBrush}" />
+            <TextBlock Text="TERMINAL DMP-001   ·   DEMONSTRAÇÃO" FontSize="16" Margin="0,10,0,20" />
+            <Border BorderBrush="#6F5127" BorderThickness="0,0,0,1" />
+        </StackPanel>
+        <StackPanel Grid.Row="1" VerticalAlignment="Center">
+            <TextBlock Text="Toda jornada começa com uma escolha." FontFamily="Georgia" FontSize="36"
+                       TextAlignment="Center" Margin="12,0,12,36" />
+            <Border Background="{StaticResource PanelBrush}" BorderBrush="{StaticResource AmberBrush}"
+                    BorderThickness="1" CornerRadius="10" Padding="30" Margin="0,0,0,24">
+                <StackPanel>
+                    <TextBlock Text="SPRING" FontFamily="Georgia" FontSize="30" Foreground="{StaticResource AmberBrush}" />
+                    <TextBlock Text="Abasteça a mochila." Margin="0,12,0,0" />
+                </StackPanel>
+            </Border>
+            <Border Background="{StaticResource PanelBrush}" BorderBrush="{StaticResource AmberBrush}"
+                    BorderThickness="1" CornerRadius="10" Padding="30">
+                <StackPanel>
+                    <TextBlock Text="LOCKER" FontFamily="Georgia" FontSize="30" Foreground="{StaticResource AmberBrush}" />
+                    <TextBlock Text="Escolha seu exemplar." Margin="0,12,0,0" />
+                </StackPanel>
+            </Border>
+            <TextBlock Text="Preparando o terminal…" TextAlignment="Center" FontSize="18" Margin="0,28,0,0" />
+        </StackPanel>
+        <Grid Grid.Row="2" Margin="0,24,0,0">
+            <Grid.ColumnDefinitions><ColumnDefinition /><ColumnDefinition Width="Auto" /></Grid.ColumnDefinitions>
+            <TextBlock Text="Sessão · Anônimo" VerticalAlignment="Center" />
+            <Button Grid.Column="1" Content="Sair" Click="Exit_Click" AutomationProperties.AutomationId="ExitButton" />
+        </Grid>
+    </Grid>
+</Window>

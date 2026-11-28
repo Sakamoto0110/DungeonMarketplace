@@ -1,0 +1,73 @@
+[
+  {
+    "Id": "R01-fresh-real-login",
+    "Tool": "market_login",
+    "Arguments": {
+      "correlation": "b7b7b171-954d-448c-924d-70d7d5b69717",
+      "username": "neko-su",
+      "credentialRef": "staff-seed"
+    },
+    "ExpectOk": true,
+    "Expected": {
+      "data.Role": "Superuser"
+    }
+  },
+  {
+    "Id": "R02-fresh-history-route",
+    "Tool": "market_navigate",
+    "Arguments": {
+      "correlation": "76b47771-5c39-46f1-abee-e9dd5dbaa80e",
+      "route": "Histórico"
+    },
+    "ExpectOk": true,
+    "Expected": {
+      "data.Page": "StaffHistoryPage"
+    }
+  },
+  {
+    "Id": "R03-withdrawal-kind",
+    "Tool": "market_set_field",
+    "Arguments": {
+      "correlation": "27fa139b-b8b9-4748-b06b-7e189d9a7d26",
+      "field": "kind",
+      "value": "Withdrawal",
+      "target": "history"
+    },
+    "ExpectOk": true,
+    "Expected": {}
+  },
+  {
+    "Id": "R04-A1-filter",
+    "Tool": "market_set_field",
+    "Arguments": {
+      "correlation": "4ef2d8b2-47a1-412e-bb32-68ccf547c3fa",
+      "field": "search",
+      "value": "A1",
+      "target": "history"
+    },
+    "ExpectOk": true,
+    "Expected": {}
+  },
+  {
+    "Id": "R05-filter-apply",
+    "Tool": "market_invoke",
+    "Arguments": {
+      "correlation": "94af5c57-a1dc-4acd-a7b4-8859a6a87092",
+      "command": "history.apply"
+    },
+    "ExpectOk": true,
+    "Expected": {
+      "data.History.Total": 1
+    }
+  },
+  {
+    "Id": "R06-correct-actual-bound-unit",
+    "Tool": "market_snapshot",
+    "Arguments": {},
+    "ExpectOk": true,
+    "Expected": {
+      "data.HistoryDisplayBindings.BoundToActualList": true,
+      "data.HistoryDisplayBindings.Rows.0.Detail": "Unidade 1: Entregue • preço original 80 • débito 80 • reserva 0 créditos"
+    }
+  }
+]

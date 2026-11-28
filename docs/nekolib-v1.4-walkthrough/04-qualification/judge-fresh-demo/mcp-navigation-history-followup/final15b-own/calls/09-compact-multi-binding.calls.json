@@ -1,0 +1,79 @@
+[
+  {
+    "Id": "V01-new-session-login",
+    "Tool": "market_login",
+    "Arguments": {
+      "correlation": "bca44f41-d15f-4b15-bcad-74fde4331d23",
+      "credentialRef": "staff-seed",
+      "username": "neko-su"
+    },
+    "ExpectOk": true,
+    "ExpectedCode": null,
+    "Expected": {
+      "data.Role": "Superuser"
+    }
+  },
+  {
+    "Id": "V02-open-real-history",
+    "Tool": "market_navigate",
+    "Arguments": {
+      "route": "Histórico",
+      "correlation": "52142200-319b-43dc-b624-d76145ac9639"
+    },
+    "ExpectOk": true,
+    "ExpectedCode": null,
+    "Expected": {
+      "data.Page": "StaffHistoryPage"
+    }
+  },
+  {
+    "Id": "V03-withdrawal-filter",
+    "Tool": "market_set_field",
+    "Arguments": {
+      "field": "kind",
+      "correlation": "b1b4023f-ecd3-49cb-9546-88bb5c522883",
+      "value": "Withdrawal",
+      "target": "history"
+    },
+    "ExpectOk": true,
+    "ExpectedCode": null,
+    "Expected": {}
+  },
+  {
+    "Id": "V04-first-Spring",
+    "Tool": "market_set_field",
+    "Arguments": {
+      "field": "search",
+      "correlation": "1c79ddd3-468a-4a3d-b3ab-a9aee85d7ce7",
+      "value": "S1",
+      "target": "history"
+    },
+    "ExpectOk": true,
+    "ExpectedCode": null,
+    "Expected": {}
+  },
+  {
+    "Id": "V05-filter-apply",
+    "Tool": "market_invoke",
+    "Arguments": {
+      "command": "history.apply",
+      "correlation": "91b0c0cf-9320-45f1-948e-7dd3f1647f7e"
+    },
+    "ExpectOk": true,
+    "ExpectedCode": null,
+    "Expected": {
+      "data.History.Total": 1
+    }
+  },
+  {
+    "Id": "V06-actual-one-based-two-lines",
+    "Tool": "market_snapshot",
+    "Arguments": {},
+    "ExpectOk": true,
+    "ExpectedCode": null,
+    "Expected": {
+      "data.HistoryDisplayBindings.Rows.0.Detail": "Unidade 1: Entregue • preço original 10 • débito 10 • reserva 0 créditos\nUnidade 2: Entregue • preço original 10 • débito 10 • reserva 0 créditos",
+      "data.HistoryDisplayBindings.BoundToActualList": true
+    }
+  }
+]

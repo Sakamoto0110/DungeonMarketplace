@@ -1,0 +1,13 @@
+{
+  "Utc": "2026-11-25T22:00:05.0217519+00:00",
+  "Publication": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\work\\desktop-publish\\fresh-demo-delivery-20261125-11",
+  "SourceFiles": 154,
+  "OutputFiles": 76,
+  "ChangedInputs": 5,
+  "ExeSha256": "05D0ED9FC26EDE382F502D49C0268AB1056FD920916C8241E5F14F882189D322",
+  "DllSha256": "DCBACC60883E53F0138815301BEB3F9E549300EF8A022196612A55B0E6475FEA",
+  "SourceManifestSha256": "D72B37E4AD8090C289AB5326530D6201F5625E28FE99D8C7FA3BD4A4F40B8FC0",
+  "OutputManifestSha256": "7D477F2648EEEE167B70FED8677C30A74FCF830539E66B14105FDE44DCE6E685",
+  "AllListedBindingsExact": true,
+  "Scope": "All product/tools/tests/contracts frozen. Final owned SELECT-only snapshot follows before explicit runtime transfer; no new WPF/captures or effects planned."
+}

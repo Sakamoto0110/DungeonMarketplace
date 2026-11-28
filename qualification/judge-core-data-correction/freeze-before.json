@@ -1,0 +1,181 @@
+{
+  "Utc": "2026-11-25T00:22:31.694349+00:00",
+  "PublishedDirectory": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\work\\core-data-publish\\core-sync-fix-attempt-02",
+  "RunId": "judge-core-fix-20261124-01",
+  "Files": [
+    {
+      "Path": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\work\\core-data-publish\\core-sync-fix-attempt-02\\DungeonMarketplace.Core.Data.Tests.exe",
+      "ExpectedSha256": "247422B6A9F349364F45C02CB6D9A0CB8B2BD6999863F8514FEF3DA29A995E00",
+      "Sha256": "247422B6A9F349364F45C02CB6D9A0CB8B2BD6999863F8514FEF3DA29A995E00",
+      "Matches": true
+    },
+    {
+      "Path": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\work\\core-data-publish\\core-sync-fix-attempt-02\\DungeonMarketplace.Core.Data.Tests.dll",
+      "ExpectedSha256": "2C2262434F340B3C794A7CC6502E8F8674141EDB5D64DE9490AAA7548777FDF3",
+      "Sha256": "2C2262434F340B3C794A7CC6502E8F8674141EDB5D64DE9490AAA7548777FDF3",
+      "Matches": true
+    },
+    {
+      "Path": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\work\\core-data-publish\\core-sync-fix-attempt-02\\DungeonMarketplace.Core.dll",
+      "ExpectedSha256": "8143BF25F545E0A859D1AE9D41AD38BF43A58591BF229ED2D05E5068E4A63830",
+      "Sha256": "8143BF25F545E0A859D1AE9D41AD38BF43A58591BF229ED2D05E5068E4A63830",
+      "Matches": true
+    },
+    {
+      "Path": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\work\\core-data-publish\\core-sync-fix-attempt-02\\DungeonMarketplace.Persistence.dll",
+      "ExpectedSha256": "8D09D94B14B9B30B3D947703C6FFB226A9B8C58022F814BB753BD6B77574ED5E",
+      "Sha256": "8D09D94B14B9B30B3D947703C6FFB226A9B8C58022F814BB753BD6B77574ED5E",
+      "Matches": true
+    }
+  ],
+  "SourceFiles": [
+    {
+      "Path": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\src\\DungeonMarketplace.Core\\CommitContracts.cs",
+      "Sha256": "7D0940BCB0EC9AE5C4BC6B57590C66AB442AB125D686B1BD043563B1B7B08AEF",
+      "Bytes": 3048
+    },
+    {
+      "Path": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\src\\DungeonMarketplace.Core\\Contracts.cs",
+      "Sha256": "96556A06F9B5CC9525A31AD53AAC662F05F2B10733AC9AAACCDA16BB9374D80C",
+      "Bytes": 10179
+    },
+    {
+      "Path": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\src\\DungeonMarketplace.Core\\DungeonMarketplace.Core.csproj",
+      "Sha256": "BCE53F73D28A00EB0C148581E67ED15EC97F5712B2A91CDDA2CBD111404A6857",
+      "Bytes": 136
+    },
+    {
+      "Path": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\src\\DungeonMarketplace.Desktop\\App.xaml.cs",
+      "Sha256": "0EC72C2EE2C237722A14756BD8071B8218AA68811AD99B4185752AA044DFE92F",
+      "Bytes": 9542
+    },
+    {
+      "Path": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\src\\DungeonMarketplace.Desktop\\DungeonMarketplace.Desktop.csproj",
+      "Sha256": "C8CB697F495518090CE3B6B7044E25CA39462FE7BB9F54F711251BE1F547D373",
+      "Bytes": 1890
+    },
+    {
+      "Path": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\src\\DungeonMarketplace.Desktop\\MainWindow.xaml.cs",
+      "Sha256": "0F742A7D6D53DEC97987AFCFAC0262E8C241246DEB6CF4B80D73CFB729FD21CA",
+      "Bytes": 3197
+    },
+    {
+      "Path": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\src\\DungeonMarketplace.Persistence\\AccessStore.cs",
+      "Sha256": "00B6589067D2F21E1CC4E527331FC7DCE5548B122290F0AFEB70E3F20D26F705",
+      "Bytes": 19106
+    },
+    {
+      "Path": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\src\\DungeonMarketplace.Persistence\\DungeonMarketplace.Persistence.csproj",
+      "Sha256": "A67E1B310F7EC8728B18EC6D0CFFCF9EF02FD0BEFB0E5CB2E8E2E87BC5F8430D",
+      "Bytes": 535
+    },
+    {
+      "Path": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\src\\DungeonMarketplace.Persistence\\IdentityKeys.cs",
+      "Sha256": "8C4BF5FAD472E1D3437EA13849C00DB0012026692D5C6610ACDCFD8A36E8242F",
+      "Bytes": 7201
+    },
+    {
+      "Path": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\src\\DungeonMarketplace.Persistence\\Marketplace.Fulfillment.cs",
+      "Sha256": "70CA61E325D81C247899A07B0B2DB64C04995C93AC49819A8CCCE1B86B8A6D9C",
+      "Bytes": 31878
+    },
+    {
+      "Path": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\src\\DungeonMarketplace.Persistence\\Marketplace.Identity.cs",
+      "Sha256": "8B4E97F404DB11B9B6E7A2D8071E1DD57BEA41C1AB2A99A07D3B40CB6E4767EC",
+      "Bytes": 12509
+    },
+    {
+      "Path": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\src\\DungeonMarketplace.Persistence\\Marketplace.Inventory.cs",
+      "Sha256": "37C8F54373385CC720F7B59C952D2EED78779861AA1517009E343533D1DA190B",
+      "Bytes": 16848
+    },
+    {
+      "Path": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\src\\DungeonMarketplace.Persistence\\Marketplace.SyncControl.cs",
+      "Sha256": "D57C3C36A3673BDB2E100F3D7AE0BF198A38FE404FEB63E9177920AD8E64908A",
+      "Bytes": 1827
+    },
+    {
+      "Path": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\src\\DungeonMarketplace.Persistence\\Marketplace.Validation.cs",
+      "Sha256": "59D903D094BC7D297A5F15F029E7730E9821E9894C2D8330698948508E57E614",
+      "Bytes": 3943
+    },
+    {
+      "Path": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\src\\DungeonMarketplace.Persistence\\Marketplace.Wallet.cs",
+      "Sha256": "8C0835801250AD82A0B3E29FA689112076651A61EC5A7E36090E017900CBE04B",
+      "Bytes": 6652
+    },
+    {
+      "Path": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\src\\DungeonMarketplace.Persistence\\Schema\\AccessV1.sql",
+      "Sha256": "A04FF049D8899074F019617E251C2AAA7836A616F66262B676F9535F6B87BC5F",
+      "Bytes": 8455
+    },
+    {
+      "Path": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\src\\DungeonMarketplace.Persistence\\Schema\\RowModels.cs",
+      "Sha256": "2F33246CC4466C7E369B54CE8B46835DA29245AA79799B81A7598B3C339C3510",
+      "Bytes": 9817
+    },
+    {
+      "Path": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\src\\DungeonMarketplace.Persistence\\Schema\\SqlV1.sql",
+      "Sha256": "BC9F8A6D03F920F282BB7CA625A124F429BD54E695DF444260B1D924C6810100",
+      "Bytes": 8017
+    },
+    {
+      "Path": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\src\\DungeonMarketplace.Persistence\\SqlEventSink.cs",
+      "Sha256": "72D0B0CC757CCE75503A2ADCA4C2F3752F8C9C565C2CB7DB15DB320A55618859",
+      "Bytes": 21401
+    },
+    {
+      "Path": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\src\\DungeonMarketplace.Persistence\\SyncService.cs",
+      "Sha256": "7D9754E0BA43C4EBFB41911CB1A7FFBE49C4FEE7B695C9C7D0E2EDB8F244636A",
+      "Bytes": 16134
+    },
+    {
+      "Path": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\src\\DungeonMarketplace.Persistence\\TerminalWriterLease.cs",
+      "Sha256": "C431CCE8E77EAFB2A63BEA49AA6CEC016B87DD0AB4E098C866F03DF6B8B242D2",
+      "Bytes": 2166
+    },
+    {
+      "Path": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\tests\\DungeonMarketplace.Core.Data.Tests\\DungeonMarketplace.Core.Data.Tests.csproj",
+      "Sha256": "A6DE467C390C08A445940DDD0D3FC6671377231ADF7BEF4CE208A0F4B3F1DCAE",
+      "Bytes": 291
+    },
+    {
+      "Path": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\tests\\DungeonMarketplace.Core.Data.Tests\\Infrastructure.cs",
+      "Sha256": "2095E8C6196473C333B2A1D5D513B7E2C02B5B081C4105A1C3511AB245A55AE8",
+      "Bytes": 14463
+    },
+    {
+      "Path": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\tests\\DungeonMarketplace.Core.Data.Tests\\Program.cs",
+      "Sha256": "729A2051F1838794C427EDE9C6954443C6AC326462E41BAEBA0BC402947D45CA",
+      "Bytes": 4161
+    },
+    {
+      "Path": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\tests\\DungeonMarketplace.Core.Data.Tests\\Scenarios.Backlog.cs",
+      "Sha256": "28FCA946F0D439217E834A54F58644791811149B31481DF559AAC4F47A1AA7EF",
+      "Bytes": 12459
+    },
+    {
+      "Path": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\tests\\DungeonMarketplace.Core.Data.Tests\\Scenarios.cs",
+      "Sha256": "B6916734541E79771561BA8C965D6A2F43A9BA243A505F423B62B48289291E42",
+      "Bytes": 9130
+    },
+    {
+      "Path": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\tests\\DungeonMarketplace.Core.Data.Tests\\Scenarios.Flow.cs",
+      "Sha256": "F3DF01B747418E1BD041D825B2B15991B99501DC12AB628E69245BE5530803AB",
+      "Bytes": 30660
+    },
+    {
+      "Path": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\tests\\DungeonMarketplace.Core.Data.Tests\\Scenarios.Identity.cs",
+      "Sha256": "4E82368732A263947DA4B1BBE3767DF0341449F2B49FAD944F2CFFD12E0080FC",
+      "Bytes": 18415
+    },
+    {
+      "Path": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\tests\\DungeonMarketplace.Core.Data.Tests\\Scenarios.Sync.cs",
+      "Sha256": "818E8506D1262AF10F2CAA160DB28D3E20D5C081A25620CE00E5159BCC81E32D",
+      "Bytes": 28074
+    }
+  ],
+  "AllHashesMatch": true,
+  "ExecutionReleasedByCoordinator": true,
+  "ProductRebuild": false
+}

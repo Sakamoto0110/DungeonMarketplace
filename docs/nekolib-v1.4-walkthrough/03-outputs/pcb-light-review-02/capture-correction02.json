@@ -1,0 +1,4 @@
+{
+  "Utc": "2026-11-25T16:28:15.5432007+00:00",
+  "Correction": "Additive correction02 supersedes the off-frame pointer in capture-erratum.json. Use a-normal-green5000-off-visible.jpg: actual PCB-A LIGHT0 fully visible and off. a-normal-green5000-off-confirmed.jpg was occluded by PCB-B and is not accepted off proof. a-before-auto-red.jpg was unrelated occluding content and is not a PCB baseline; use a-before-auto-red-reselected.jpg. Earlier files are preserved unchanged."
+}

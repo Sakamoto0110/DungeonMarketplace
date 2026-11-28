@@ -1,0 +1,200 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>NekoLib.Inspection</name>
+    </assembly>
+    <members>
+        <member name="T:NekoLib.Inspection.InspectionOptions">
+            <summary>
+            Configures the bounded operation history owned by an
+            <see cref="T:NekoLib.Inspection.InspectionRuntime"/>. Values are captured at construction.
+            </summary>
+        </member>
+        <member name="P:NekoLib.Inspection.InspectionOptions.Capacity">
+            <summary>Gets or sets the retained operation capacity. The default is 1024 and the value must be at least 1.</summary>
+        </member>
+        <member name="T:NekoLib.Inspection.InspectionRuntime">
+            <summary>
+            Opt-in in-process inspection runtime. Modules receive only the
+            <see cref="T:NekoLib.Core.Inspection.IInspectionRecorder"/> push/register surface; consumers and
+            Diagnostics receive the read-only <see cref="T:NekoLib.Core.Inspection.IInspectionSnapshotSource"/>.
+            Registered actions never appear on the snapshot surface.
+            </summary>
+        </member>
+        <member name="M:NekoLib.Inspection.InspectionRuntime.#ctor(NekoLib.Inspection.InspectionOptions)">
+            <summary>
+            Creates an enabled caller-owned runtime from a captured options snapshot.
+            </summary>
+            <param name="options">Options to capture, or <c>null</c> for defaults.</param>
+            <exception cref="T:System.ArgumentOutOfRangeException"><see cref="P:NekoLib.Inspection.InspectionOptions.Capacity"/> is less than 1.</exception>
+        </member>
+        <member name="M:NekoLib.Inspection.InspectionRuntime.EnableGlobal(NekoLib.Inspection.InspectionOptions)">
+            <summary>
+            Creates and installs the single process-wide runtime exposed through
+            <see cref="P:NekoLib.Core.Inspection.InspectionProvider.Current"/>. Disposing the returned owner
+            restores the Core null implementation.
+            </summary>
+            <param name="options">Options to capture, or <c>null</c> for defaults.</param>
+            <returns>The installed runtime, whose disposal owns uninstallation.</returns>
+            <exception cref="T:System.InvalidOperationException">A global inspection runtime is already installed.</exception>
+            <exception cref="T:System.ArgumentOutOfRangeException"><see cref="P:NekoLib.Inspection.InspectionOptions.Capacity"/> is less than 1.</exception>
+            <exception cref="T:System.ObjectDisposedException">
+            The new runtime was disposed while activation was being completed.
+            </exception>
+            <exception cref="T:System.ArgumentException">
+            The recorder reported itself disabled while it was being installed.
+            </exception>
+            <remarks>
+            Every failure path rolls the installation back, so the process-wide slot
+            is never left holding a disabled recorder.
+            </remarks>
+        </member>
+        <member name="P:NekoLib.Inspection.InspectionRuntime.IsEnabled">
+            <summary>Gets whether the runtime still accepts and exposes inspection state.</summary>
+        </member>
+        <member name="M:NekoLib.Inspection.InspectionRuntime.Record(System.String,System.String,System.Func{System.Object})">
+            <summary>
+            Records a bounded passive operation. Payload failures are converted to
+            a type-only marker; valid calls after disposal are inert and do not
+            evaluate <paramref name="payload"/>.
+            </summary>
+            <param name="module">Non-blank module identity; <c>::</c> is reserved.</param>
+            <param name="operation">Non-blank operation name.</param>
+            <param name="payload">Optional synchronous payload factory evaluated before the operation lock.</param>
+            <exception cref="T:System.ArgumentNullException"><paramref name="module"/> or <paramref name="operation"/> is <c>null</c>.</exception>
+            <exception cref="T:System.ArgumentException">An identity is blank or <paramref name="module"/> contains <c>::</c>.</exception>
+        </member>
+        <member name="M:NekoLib.Inspection.InspectionRuntime.RegisterStateProvider(System.String,System.String,System.Func{System.Object})">
+            <summary>
+            Registers a pull-based state provider under the ordinal,
+            case-sensitive identity <c>module::key</c>.
+            </summary>
+            <param name="module">Non-blank module identity without <c>::</c>.</param>
+            <param name="key">Non-blank provider key without <c>::</c>.</param>
+            <param name="snapshot">Synchronous provider invoked by state capture.</param>
+            <returns>An idempotent handle that unregisters only this registration, or an inert handle after disposal.</returns>
+            <exception cref="T:System.ArgumentNullException">An identity or <paramref name="snapshot"/> is <c>null</c>.</exception>
+            <exception cref="T:System.ArgumentException">An identity is blank or contains <c>::</c>.</exception>
+            <exception cref="T:System.InvalidOperationException">The composed identity is already registered.</exception>
+        </member>
+        <member name="M:NekoLib.Inspection.InspectionRuntime.RegisterAction(System.String,System.String,System.Func{System.Object,System.Object})">
+            <summary>
+            Registers a synchronous experimental action under the ordinal,
+            case-sensitive identity <c>module::name</c>. This is not an
+            authorization or remote-execution boundary.
+            </summary>
+            <param name="module">Non-blank module identity without <c>::</c>.</param>
+            <param name="name">Non-blank action name without <c>::</c>.</param>
+            <param name="action">Action delegate invoked outside the registry lock.</param>
+            <returns>An idempotent handle that unregisters only this registration, or an inert handle after disposal.</returns>
+            <exception cref="T:System.ArgumentNullException">An identity or <paramref name="action"/> is <c>null</c>.</exception>
+            <exception cref="T:System.ArgumentException">An identity is blank or contains <c>::</c>.</exception>
+            <exception cref="T:System.InvalidOperationException">The composed identity is already registered.</exception>
+        </member>
+        <member name="M:NekoLib.Inspection.InspectionRuntime.CaptureSnapshot(System.Int32,System.TimeSpan)">
+            <summary>
+            Captures the newest operation window and invokes state providers in
+            registration order under one shared completion budget. The budget
+            bounds caller completion but does not cancel provider code.
+            </summary>
+            <param name="maxOperations">Maximum newest operations to include; zero is valid.</param>
+            <param name="timeout">Shared non-negative provider completion budget.</param>
+            <returns>A detached snapshot with timeout, null, and failure markers for provider outcomes.</returns>
+            <exception cref="T:System.ArgumentOutOfRangeException">A limit or timeout is negative.</exception>
+        </member>
+        <member name="M:NekoLib.Inspection.InspectionRuntime.CaptureState">
+            <summary>
+            Convenience synchronous read for a local Inspection owner. Providers are
+            invoked in registration order and their failures are isolated into the
+            same null and exception markers the budgeted capture uses.
+            <para/>
+            This applies <b>no completion budget</b>: it invokes each provider
+            directly and blocks for as long as a provider blocks. Bounded evidence
+            collectors, including <c>NekoLib.Diagnostics</c>, must use
+            <see cref="M:NekoLib.Core.Inspection.IInspectionSnapshotSource.CaptureSnapshot(System.Int32,System.TimeSpan)"/> and supply a
+            timeout instead.
+            </summary>
+            <returns>A new ordinal dictionary in provider registration order.</returns>
+        </member>
+        <member name="M:NekoLib.Inspection.InspectionRuntime.GetOperations">
+            <summary>Returns all currently retained operations in sequence order.</summary>
+            <returns>A detached collection whose payload values remain shallow references.</returns>
+        </member>
+        <member name="M:NekoLib.Inspection.InspectionRuntime.ClearOperations">
+            <summary>
+            Removes retained operations and increments the enabled clear count,
+            while preserving lifetime totals, eviction count, and sequence state.
+            Calls after disposal are inert.
+            </summary>
+        </member>
+        <member name="M:NekoLib.Inspection.InspectionRuntime.GetDiagnostics">
+            <summary>Captures current lifecycle, retention, lifetime counter, and registration diagnostics.</summary>
+            <returns>A best-effort immutable snapshot; operation and registry groups are not globally atomic.</returns>
+        </member>
+        <member name="M:NekoLib.Inspection.InspectionRuntime.TryInvokeAction(System.String,System.String,System.Object,System.Object@)">
+            <summary>
+            Invokes a registered experimental action synchronously outside the
+            registry lock. Action exceptions propagate to the caller.
+            </summary>
+            <param name="module">Non-blank module identity without <c>::</c>.</param>
+            <param name="name">Non-blank action name without <c>::</c>.</param>
+            <param name="argument">Caller-owned argument passed through unchanged.</param>
+            <param name="result">Receives the action result, or <c>null</c> when no action is found.</param>
+            <returns><c>true</c> when an action was found and invoked; otherwise <c>false</c>.</returns>
+            <exception cref="T:System.ArgumentNullException"><paramref name="module"/> or <paramref name="name"/> is <c>null</c>.</exception>
+            <exception cref="T:System.ArgumentException">An identity is blank or contains <c>::</c>.</exception>
+        </member>
+        <member name="M:NekoLib.Inspection.InspectionRuntime.StateKeys">
+            <summary>Returns current state-provider identities in registration order.</summary>
+            <returns>A detached list of ordinal, case-sensitive <c>module::key</c> identities.</returns>
+        </member>
+        <member name="M:NekoLib.Inspection.InspectionRuntime.ActionKeys">
+            <summary>Returns current experimental action identities in registration order.</summary>
+            <returns>A detached list of ordinal, case-sensitive <c>module::name</c> identities.</returns>
+        </member>
+        <member name="M:NekoLib.Inspection.InspectionRuntime.Dispose">
+            <summary>
+            Disables the runtime, uninstalls a global ownership slot when held,
+            and clears registrations and retained operations. Disposal is idempotent;
+            delegates already copied by a concurrent capture are not cancelled.
+            </summary>
+        </member>
+        <member name="T:NekoLib.Inspection.InspectionRuntimeDiagnostics">
+            <summary>
+            Immutable best-effort diagnostic snapshot of one inspection runtime.
+            Operation and registry groups are captured under separate locks and are
+            not one globally atomic instant.
+            </summary>
+        </member>
+        <member name="P:NekoLib.Inspection.InspectionRuntimeDiagnostics.IsEnabled">
+            <summary>Gets whether the runtime was enabled when this snapshot was captured.</summary>
+        </member>
+        <member name="P:NekoLib.Inspection.InspectionRuntimeDiagnostics.Capacity">
+            <summary>Gets the configured retained-operation capacity.</summary>
+        </member>
+        <member name="P:NekoLib.Inspection.InspectionRuntimeDiagnostics.RetainedCount">
+            <summary>Gets the number of operations retained at capture time.</summary>
+        </member>
+        <member name="P:NekoLib.Inspection.InspectionRuntimeDiagnostics.TotalRecorded">
+            <summary>Gets the lifetime number of operations recorded by the runtime.</summary>
+        </member>
+        <member name="P:NekoLib.Inspection.InspectionRuntimeDiagnostics.EvictedCount">
+            <summary>Gets the lifetime number of operations evicted by the capacity bound.</summary>
+        </member>
+        <member name="P:NekoLib.Inspection.InspectionRuntimeDiagnostics.ClearCount">
+            <summary>Gets the lifetime number of enabled clear requests.</summary>
+        </member>
+        <member name="P:NekoLib.Inspection.InspectionRuntimeDiagnostics.OldestSequence">
+            <summary>Gets the oldest retained sequence, or <c>null</c> when no operation is retained.</summary>
+        </member>
+        <member name="P:NekoLib.Inspection.InspectionRuntimeDiagnostics.NewestSequence">
+            <summary>Gets the newest retained sequence, or <c>null</c> when no operation is retained.</summary>
+        </member>
+        <member name="P:NekoLib.Inspection.InspectionRuntimeDiagnostics.ProviderCount">
+            <summary>Gets the number of registered state providers.</summary>
+        </member>
+        <member name="P:NekoLib.Inspection.InspectionRuntimeDiagnostics.ActionCount">
+            <summary>Gets the number of registered experimental actions.</summary>
+        </member>
+    </members>
+</doc>

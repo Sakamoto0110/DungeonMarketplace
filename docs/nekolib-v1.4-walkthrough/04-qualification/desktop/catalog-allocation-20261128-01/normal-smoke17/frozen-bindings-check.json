@@ -1,0 +1,12 @@
+{
+  "Passed": true,
+  "Mismatches": {
+    "source-manifest.json": [],
+    "output-manifest.json": [],
+    "mcp-tools-manifest.json": [],
+    "feature-tools-manifest.json": [],
+    "original244seal": [],
+    "observer58seal": [],
+    "bound50reader": []
+  }
+}

@@ -1,0 +1,306 @@
+[
+  {
+    "Path": "Assets\\Media\\neko-idle-amber-4k60.mp4",
+    "Match": true
+  },
+  {
+    "Path": "cs\\Microsoft.Data.SqlClient.resources.dll",
+    "Match": true
+  },
+  {
+    "Path": "de\\Microsoft.Data.SqlClient.resources.dll",
+    "Match": true
+  },
+  {
+    "Path": "DungeonMarketplace.Core.dll",
+    "Match": true
+  },
+  {
+    "Path": "DungeonMarketplace.Desktop.deps.json",
+    "Match": true
+  },
+  {
+    "Path": "DungeonMarketplace.Desktop.dll",
+    "Match": true
+  },
+  {
+    "Path": "DungeonMarketplace.Desktop.exe",
+    "Match": true
+  },
+  {
+    "Path": "DungeonMarketplace.Desktop.runtimeconfig.json",
+    "Match": true
+  },
+  {
+    "Path": "DungeonMarketplace.Integrations.dll",
+    "Match": true
+  },
+  {
+    "Path": "DungeonMarketplace.Persistence.dll",
+    "Match": true
+  },
+  {
+    "Path": "es\\Microsoft.Data.SqlClient.resources.dll",
+    "Match": true
+  },
+  {
+    "Path": "fr\\Microsoft.Data.SqlClient.resources.dll",
+    "Match": true
+  },
+  {
+    "Path": "it\\Microsoft.Data.SqlClient.resources.dll",
+    "Match": true
+  },
+  {
+    "Path": "ja\\Microsoft.Data.SqlClient.resources.dll",
+    "Match": true
+  },
+  {
+    "Path": "ko\\Microsoft.Data.SqlClient.resources.dll",
+    "Match": true
+  },
+  {
+    "Path": "Microsoft.Bcl.Cryptography.dll",
+    "Match": true
+  },
+  {
+    "Path": "Microsoft.Data.SqlClient.dll",
+    "Match": true
+  },
+  {
+    "Path": "Microsoft.Data.SqlClient.Extensions.Abstractions.dll",
+    "Match": true
+  },
+  {
+    "Path": "Microsoft.Data.SqlClient.Internal.Logging.dll",
+    "Match": true
+  },
+  {
+    "Path": "Microsoft.Data.SqlClient.SNI.dll",
+    "Match": true
+  },
+  {
+    "Path": "Microsoft.Extensions.Caching.Abstractions.dll",
+    "Match": true
+  },
+  {
+    "Path": "Microsoft.Extensions.Caching.Memory.dll",
+    "Match": true
+  },
+  {
+    "Path": "Microsoft.Extensions.DependencyInjection.Abstractions.dll",
+    "Match": true
+  },
+  {
+    "Path": "Microsoft.Extensions.Logging.Abstractions.dll",
+    "Match": true
+  },
+  {
+    "Path": "Microsoft.Extensions.Options.dll",
+    "Match": true
+  },
+  {
+    "Path": "Microsoft.Extensions.Primitives.dll",
+    "Match": true
+  },
+  {
+    "Path": "Microsoft.IdentityModel.Abstractions.dll",
+    "Match": true
+  },
+  {
+    "Path": "Microsoft.IdentityModel.JsonWebTokens.dll",
+    "Match": true
+  },
+  {
+    "Path": "Microsoft.IdentityModel.Logging.dll",
+    "Match": true
+  },
+  {
+    "Path": "Microsoft.IdentityModel.Protocols.dll",
+    "Match": true
+  },
+  {
+    "Path": "Microsoft.IdentityModel.Protocols.OpenIdConnect.dll",
+    "Match": true
+  },
+  {
+    "Path": "Microsoft.IdentityModel.Tokens.dll",
+    "Match": true
+  },
+  {
+    "Path": "Microsoft.SqlServer.Server.dll",
+    "Match": true
+  },
+  {
+    "Path": "NekoLib.Core.dll",
+    "Match": true
+  },
+  {
+    "Path": "NekoLib.Data.dll",
+    "Match": true
+  },
+  {
+    "Path": "NekoLib.Devices.dll",
+    "Match": true
+  },
+  {
+    "Path": "NekoLib.Diagnostics.dll",
+    "Match": true
+  },
+  {
+    "Path": "NekoLib.Diagnostics.Windows.dll",
+    "Match": true
+  },
+  {
+    "Path": "NekoLib.Http.dll",
+    "Match": true
+  },
+  {
+    "Path": "NekoLib.Inspection.dll",
+    "Match": true
+  },
+  {
+    "Path": "NekoLib.Logging.dll",
+    "Match": true
+  },
+  {
+    "Path": "NekoLib.Mvvm.dll",
+    "Match": true
+  },
+  {
+    "Path": "NekoLib.Navigation.dll",
+    "Match": true
+  },
+  {
+    "Path": "NekoLib.Navigation.Wpf.dll",
+    "Match": true
+  },
+  {
+    "Path": "NekoLib.Pipes.dll",
+    "Match": true
+  },
+  {
+    "Path": "NekoLib.Telemetry.dll",
+    "Match": true
+  },
+  {
+    "Path": "NekoLib.Watchdog.dll",
+    "Match": true
+  },
+  {
+    "Path": "NekoLib.Watchdog.Host\\NekoLib.Core.dll",
+    "Match": true
+  },
+  {
+    "Path": "NekoLib.Watchdog.Host\\NekoLib.Core.pdb",
+    "Match": true
+  },
+  {
+    "Path": "NekoLib.Watchdog.Host\\NekoLib.Core.xml",
+    "Match": true
+  },
+  {
+    "Path": "NekoLib.Watchdog.Host\\NekoLib.Pipes.dll",
+    "Match": true
+  },
+  {
+    "Path": "NekoLib.Watchdog.Host\\NekoLib.Pipes.pdb",
+    "Match": true
+  },
+  {
+    "Path": "NekoLib.Watchdog.Host\\NekoLib.Pipes.xml",
+    "Match": true
+  },
+  {
+    "Path": "NekoLib.Watchdog.Host\\NekoLib.Watchdog.dll",
+    "Match": true
+  },
+  {
+    "Path": "NekoLib.Watchdog.Host\\NekoLib.Watchdog.Host.deps.json",
+    "Match": true
+  },
+  {
+    "Path": "NekoLib.Watchdog.Host\\NekoLib.Watchdog.Host.dll",
+    "Match": true
+  },
+  {
+    "Path": "NekoLib.Watchdog.Host\\NekoLib.Watchdog.Host.exe",
+    "Match": true
+  },
+  {
+    "Path": "NekoLib.Watchdog.Host\\NekoLib.Watchdog.Host.pdb",
+    "Match": true
+  },
+  {
+    "Path": "NekoLib.Watchdog.Host\\NekoLib.Watchdog.Host.runtimeconfig.json",
+    "Match": true
+  },
+  {
+    "Path": "NekoLib.Watchdog.Host\\NekoLib.Watchdog.pdb",
+    "Match": true
+  },
+  {
+    "Path": "NekoLib.Watchdog.Host\\NekoLib.Watchdog.xml",
+    "Match": true
+  },
+  {
+    "Path": "Newtonsoft.Json.dll",
+    "Match": true
+  },
+  {
+    "Path": "pl\\Microsoft.Data.SqlClient.resources.dll",
+    "Match": true
+  },
+  {
+    "Path": "pt-BR\\Microsoft.Data.SqlClient.resources.dll",
+    "Match": true
+  },
+  {
+    "Path": "ru\\Microsoft.Data.SqlClient.resources.dll",
+    "Match": true
+  },
+  {
+    "Path": "System.Configuration.ConfigurationManager.dll",
+    "Match": true
+  },
+  {
+    "Path": "System.Data.OleDb.dll",
+    "Match": true
+  },
+  {
+    "Path": "System.Diagnostics.EventLog.dll",
+    "Match": true
+  },
+  {
+    "Path": "System.Diagnostics.PerformanceCounter.dll",
+    "Match": true
+  },
+  {
+    "Path": "System.IdentityModel.Tokens.Jwt.dll",
+    "Match": true
+  },
+  {
+    "Path": "System.IO.Ports.dll",
+    "Match": true
+  },
+  {
+    "Path": "System.Security.Cryptography.ProtectedData.dll",
+    "Match": true
+  },
+  {
+    "Path": "System.Threading.RateLimiting.dll",
+    "Match": true
+  },
+  {
+    "Path": "tr\\Microsoft.Data.SqlClient.resources.dll",
+    "Match": true
+  },
+  {
+    "Path": "zh-Hans\\Microsoft.Data.SqlClient.resources.dll",
+    "Match": true
+  },
+  {
+    "Path": "zh-Hant\\Microsoft.Data.SqlClient.resources.dll",
+    "Match": true
+  }
+]

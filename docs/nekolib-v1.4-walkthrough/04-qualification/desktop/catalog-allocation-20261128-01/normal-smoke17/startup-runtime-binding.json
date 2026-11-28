@@ -1,0 +1,42 @@
+{
+  "Utc": "2026-11-28T13:19:19.9016199+00:00",
+  "Pid": 6812,
+  "Executable": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\work\\desktop-publish\\fresh-demo-delivery-20261128-17\\DungeonMarketplace.Desktop.exe",
+  "CommandLine": "\"C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\work\\desktop-publish\\fresh-demo-delivery-20261128-17\\DungeonMarketplace.Desktop.exe\" --data-dir C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\work\\fresh-demo\\installation-20261125-01 --qualification-run C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\qualification/desktop/catalog-allocation-20261128-01/normal-smoke17 --qualification-manual-close --emulator-pid 42044",
+  "MappedConsumerModules": [
+    {
+      "Module": "DungeonMarketplace.Desktop.dll",
+      "Path": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\work\\desktop-publish\\fresh-demo-delivery-20261128-17\\DungeonMarketplace.Desktop.dll",
+      "BaseAddress": 2191919742976,
+      "Bytes": 1564672,
+      "Sha256": "F8183F68681BA633231B03465ACBFCC6FA27B8B9355D20BED87F1776F5591292"
+    },
+    {
+      "Module": "DungeonMarketplace.Persistence.dll",
+      "Path": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\work\\desktop-publish\\fresh-demo-delivery-20261128-17\\DungeonMarketplace.Persistence.dll",
+      "BaseAddress": 2190477099008,
+      "Bytes": 540672,
+      "Sha256": "A306E86FB85EF1CF244ADAE9480F32376D1FB7094C76895D143C82A34FC30FD5"
+    },
+    {
+      "Module": "DungeonMarketplace.Core.dll",
+      "Path": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\work\\desktop-publish\\fresh-demo-delivery-20261128-17\\DungeonMarketplace.Core.dll",
+      "BaseAddress": 2190477819904,
+      "Bytes": 180224,
+      "Sha256": "6C77CD9248384348C71116DC156FC1855B0B05F2D6D2B5C16AAB835146F60DE1"
+    },
+    {
+      "Module": "DungeonMarketplace.Integrations.dll",
+      "Path": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\work\\desktop-publish\\fresh-demo-delivery-20261128-17\\DungeonMarketplace.Integrations.dll",
+      "BaseAddress": 2190478016512,
+      "Bytes": 122880,
+      "Sha256": "6FCE02057C404454409E894E36100B06EE3EB0DDFE1A684B9BD2CD4EA61B9DB4"
+    }
+  ],
+  "StartupAndLocalFeatureReadiness": "Successful startup after DemoRuntime local ValidateReadyAsync and real protected config open; combined with active-after observer known marker. No private reflection/inspection endpoint.",
+  "McpEnabled": false,
+  "DevelopmentToolsEnabled": false,
+  "InitializeRequested": false,
+  "ChildCredentialRoute": "Start-OwnedProcess removes NEKOLIB_SQLSERVER_PASSWORD and SQLCMDPASSWORD when Initialize is false; no raw environment read/output",
+  "NativeProof": "application-smoke.json Sidecar/header geometry; no window activation or input"
+}

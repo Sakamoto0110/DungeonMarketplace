@@ -1,0 +1,23 @@
+{
+  "Utc": "2026-11-25T00:21:08.4253438Z",
+  "RunId": "core-sync-fix-attempt-02",
+  "Passed": true,
+  "Scope": "Read-only owned-process, all CoreData runtime login sessions, ACE lock files, shared-server running metadata and exact-secret text scan",
+  "OwnedProcesses": [],
+  "AccessLockFiles": [],
+  "Sql": {
+    "WaveRuntimeSessions": 0,
+    "CanonicalDatabaseState": "ONLINE"
+  },
+  "SharedSqlContainerRunning": [
+    "nekolib-sqlserver|Up 4 hours|127.0.0.1:1433->1433/tcp"
+  ],
+  "SecretScan": {
+    "FilesScanned": 120,
+    "ScopedApplicationCredentialsChecked": 10,
+    "InfrastructureCredentialChecked": true,
+    "MatchedPaths": [],
+    "SecretsPrinted": false,
+    "Scope": "Exact authorized infrastructure/generated app values; not a general independent audit"
+  }
+}

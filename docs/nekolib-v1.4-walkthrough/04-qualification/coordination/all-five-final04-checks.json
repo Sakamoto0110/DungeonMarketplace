@@ -1,0 +1,13 @@
+{
+  "Utc": "2026-11-25T13:14:51.9901047+00:00",
+  "Source": {
+    "Count": 66,
+    "Passed": true,
+    "Mismatches": []
+  },
+  "Publication": {
+    "Count": 76,
+    "Passed": true,
+    "Mismatches": []
+  }
+}

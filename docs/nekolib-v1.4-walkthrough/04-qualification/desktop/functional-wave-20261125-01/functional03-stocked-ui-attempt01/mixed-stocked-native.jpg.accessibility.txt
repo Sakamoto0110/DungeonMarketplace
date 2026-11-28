@@ -1,0 +1,70 @@
+Window: "NEKO MARKETPLACE — Demonstração", App: DungeonMarketplace.Desktop.exe.
+	0 window NEKO MARKETPLACE — Demonstração Secondary Actions: Raise
+		1 title bar (settable, string) Value: NEKO MARKETPLACE — Demonstração
+			2 menu bar System ID: MenuBar
+				3 menu item System
+			4 button Minimize
+			5 button Restore
+			6 button Close
+		7 text N
+		8 text NEKO
+		9 text MARKETPLACE
+		10 button functional-adventurer ID: AccountButton
+			11 text functional-adventurer
+		12 text POSTO DA GUILDA · TERMINAL 01
+		13 text DEMONSTRAÇÃO
+		14 button ID: SpringModeButton
+			15 text ♧
+			16 text Spring
+			17 text Suprimentos
+		18 button ID: LockerModeButton
+			19 text ▦
+			20 text Locker
+			21 text Exemplares
+		22 custom ID: SpringPage
+			23 text SUPRIMENTOS DE AVENTURA
+			24 button Atualizar
+				25 text Atualizar
+			26 text Prepare sua jornada.
+			27 text Escolha um produto e a quantidade para retirada no canal indicado.
+			28 pane
+				29 button Canal S1 • Oil of Etherealness selecionado
+					30 text ♧
+					31 text CANAL S1
+					32 text Oil of Etherealness
+					33 text Suprimento · retirada por unidade
+					34 text 2 disponíveis
+					35 text 10 créditos
+				36 button Canal S16 • Oil of Etherealness
+					37 text ♧
+					38 text CANAL S16
+					39 text Oil of Etherealness
+					40 text Suprimento · retirada por unidade
+					41 text 1 disponíveis
+					42 text 10 créditos
+			43 text SUA SELEÇÃO
+			44 text Oil of Etherealness
+			45 button −
+				46 text −
+			47 text field (edit) (settable, string) Value: 2
+			48 button +
+				49 text +
+			50 text Quantidade
+			51 button Comprar seleção →
+				52 text Comprar seleção →
+			53 text 20 créditos
+		54 button ← Voltar ID: BackButton
+			55 text ← Voltar
+		56 button ⌂ Início
+			57 text ⌂ Início
+		58 button ♙ Minha conta
+			59 text ♙ Minha conta
+		60 text AMBIENTE DE DEMONSTRAÇÃO
+		61 button ↓
+			62 text ↓
+		63 button (disabled) ⌁ Sistema ID: StaffButton
+			64 text (disabled) ⌁ Sistema
+
+Document text: ```
+2
+```

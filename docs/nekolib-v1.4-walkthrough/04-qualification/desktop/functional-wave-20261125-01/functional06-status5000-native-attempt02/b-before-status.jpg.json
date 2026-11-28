@@ -1,0 +1,18 @@
+{
+  "ObservedUtc": "2026-11-25T16:19:06.401Z",
+  "Window": {
+    "app": "process:C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\work\\integrations\\emulator-v1.2.1\\NekoPcbEmulator.App.exe",
+    "id": 137528,
+    "title": "PCB-B · Binary  —  serial://COM4@115200  —  1 client(s)"
+  },
+  "Screenshot": {
+    "height": 798,
+    "id": "screenshot-0",
+    "originX": 1823,
+    "originY": 158,
+    "width": 714,
+    "zIndex": 0
+  },
+  "Sha256": "fbcc7493b7d88b62b839bbaa09b7208423fc79fc3d6c917b9010d8b06a75e8c1",
+  "Facility": "Documented native sky Screenshot.url; original unretouched JPEG"
+}

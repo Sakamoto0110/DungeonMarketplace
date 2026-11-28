@@ -1,0 +1,85 @@
+{
+  "Utc": "2026-11-25T21:49:46.5317573+00:00",
+  "TerminalId": "DMP-FRESH-5b726092ef854519",
+  "DatabaseName": "DungeonMarketplace_FreshDemo_5b726092ef854519",
+  "LocalEvents": 16,
+  "DistinctRemoteEvents": 16,
+  "RemoteReceipts": 16,
+  "EventMismatches": [],
+  "Identities": [
+    {
+      "ProductId": "d94c66b1-bd5d-48f8-b635-21ea217e56a2",
+      "SourceKey": "dnd5eapi|2014|magic-items|oil-of-etherealness",
+      "Name": "Oil of Etherealness",
+      "Approved": 1,
+      "Price": 19,
+      "MasterIdentityMatch": true,
+      "ReplicaIdentityMatch": true,
+      "ReplicaPriceMatch": true,
+      "ReplicaApprovalMatch": true
+    },
+    {
+      "ProductId": "752aecf7-21a9-4292-9f32-cec66beecccf",
+      "SourceKey": "dnd5eapi|2014|equipment|rope-hempen-50-feet",
+      "Name": "Rope, hempen (50 feet)",
+      "Approved": 1,
+      "Price": 37,
+      "MasterIdentityMatch": true,
+      "ReplicaIdentityMatch": true,
+      "ReplicaPriceMatch": true,
+      "ReplicaApprovalMatch": true
+    },
+    {
+      "ProductId": "049a5fe2-d0dd-4769-b453-28abc56d24dc",
+      "SourceKey": "dnd5eapi|2014|monsters|giant-rat",
+      "Name": "Rato Gigante",
+      "Approved": 1,
+      "Price": 23,
+      "MasterIdentityMatch": true,
+      "ReplicaIdentityMatch": true,
+      "ReplicaPriceMatch": true,
+      "ReplicaApprovalMatch": true
+    }
+  ],
+  "Counts": {
+    "ExemplarRow": 1,
+    "MovementRow": 2,
+    "HoldRow": 0,
+    "UnitRow": 0,
+    "PurchaseRow": 0,
+    "LedgerRow": 0,
+    "AttemptRow": 0,
+    "ProductRow": 3,
+    "AccountRow": 3
+  },
+  "Movements": [
+    {
+      "MovementId": "e2c4e396-b801-418a-9057-0783c98ab3b9",
+      "SlotId": "46127268-1ede-42de-a049-687a1dc8b9d7",
+      "Delta": 3,
+      "EffectKey": "replenish:8fcaa0ce-9ae4-46e5-8c42-576cfac7638e",
+      "UnitId": "",
+      "OperationId": "8fcaa0ce-9ae4-46e5-8c42-576cfac7638e"
+    },
+    {
+      "MovementId": "3c4bb06f-b1c7-4945-a03d-3823dbe8818b",
+      "SlotId": "61501834-f9b4-4175-adeb-16899acda5ed",
+      "Delta": 1,
+      "EffectKey": "replenish:717f34a3-a971-4cfb-99cf-87139661aa04",
+      "UnitId": "",
+      "OperationId": "717f34a3-a971-4cfb-99cf-87139661aa04"
+    }
+  ],
+  "Exemplars": [
+    {
+      "ExemplarId": "656093cd-59be-4619-ba18-4f98a734c4e8",
+      "ProductId": "049a5fe2-d0dd-4769-b453-28abc56d24dc",
+      "Name": "Catalog qualification unit",
+      "Category": "",
+      "HitPoints": -1,
+      "AttributesJson": "{}",
+      "Trait": ""
+    }
+  ],
+  "Scope": "SELECT-only postclosure reconciliation of the retained new catalog fixture; three local↔SQL master identities, replicated local retail approval/price and immutable receipt hashes. Source catalog master and terminal retail pricing remain distinct authorities."
+}

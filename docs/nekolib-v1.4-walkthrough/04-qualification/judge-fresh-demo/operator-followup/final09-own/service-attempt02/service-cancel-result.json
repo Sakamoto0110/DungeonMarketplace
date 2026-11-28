@@ -1,0 +1,46 @@
+{
+  "Utc": "2026-11-25T20:54:29.809329+00:00",
+  "Context": {
+    "OperationId": "4bc30233-12d4-4751-a4cf-81e6b8a87cd9",
+    "SessionId": "d811caf5-2efe-4179-a4ee-ee4901111c83",
+    "Reason": "Independent real-COM partial cancellation after first accepted pulse"
+  },
+  "Code": "Cancelled",
+  "Value": {
+    "DiagnosticId": "4bc30233-12d4-4751-a4cf-81e6b8a87cd9",
+    "Pulses": [
+      {
+        "PulseId": "2fd805ea-895a-495c-910e-ecfe4f7e17d8",
+        "Target": {
+          "Kind": 0,
+          "Address": 0,
+          "BoardId": "PCB-A",
+          "Label": "S1",
+          "DurationMs": 5000
+        },
+        "Delivery": 0,
+        "ObservedUtc": "2026-11-25T20:54:29.7581564+00:00",
+        "ReasonCode": "DiagnosticContractAck"
+      }
+    ],
+    "Requested": 3,
+    "Completion": 1,
+    "BusyUntilUtc": "2026-11-25T20:54:34.7581564+00:00",
+    "Cancelled": true
+  },
+  "Progress": [
+    {
+      "PulseId": "2fd805ea-895a-495c-910e-ecfe4f7e17d8",
+      "Target": {
+        "Kind": 0,
+        "Address": 0,
+        "BoardId": "PCB-A",
+        "Label": "S1",
+        "DurationMs": 5000
+      },
+      "Delivery": 0,
+      "ObservedUtc": "2026-11-25T20:54:29.7581564+00:00",
+      "ReasonCode": "DiagnosticContractAck"
+    }
+  ]
+}

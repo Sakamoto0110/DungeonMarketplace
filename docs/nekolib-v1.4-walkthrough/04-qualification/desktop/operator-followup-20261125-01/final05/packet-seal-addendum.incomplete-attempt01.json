@@ -1,0 +1,9 @@
+{
+  "Utc": "2026-11-25T20:16:21.7476346+00:00",
+  "OriginalSealSha256": "0A14498EDF4C95A6FA819238CC0AB46C373DC2675273E8CD06D3AFE3AA235C9E",
+  "LinkedEvidenceManifestSha256": "1A1B797C6E292D47DE4618276D6EEE86E6F9D913F738B6405164840560CB3951",
+  "LinkedFiles": 8,
+  "PreservedDelivery02Files": 0,
+  "PreservedDelivery02Mismatches": [],
+  "Scope": "Additive binding for referenced completed external evidence. Original sealed packet/source/output unchanged. No product, runtime, dependency implementation or prior installation mutation."
+}

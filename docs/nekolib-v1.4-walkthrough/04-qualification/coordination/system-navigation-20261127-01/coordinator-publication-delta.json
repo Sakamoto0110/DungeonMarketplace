@@ -1,0 +1,17 @@
+{
+  "Utc": "2026-11-28T02:22:08.4827671+00:00",
+  "BeforeFiles": 76,
+  "AfterFiles": 76,
+  "Same": 75,
+  "Changed": [
+    {
+      "Path": "DungeonMarketplace.Desktop.dll",
+      "Same": false,
+      "Before": "3386DB1F3BE847259EFEB5D77324F3F25C71264EA91000E69F824D1FA8057552",
+      "After": "84C991C03B574AE2078E920FE32C279183E027A2D0F1B085138E3E879DD50C3F"
+    }
+  ],
+  "PathNormalization": "Windows/backslash and manifest forward-slash paths normalized to / before joining.",
+  "Scope": "Exact per-file manifest delta; actual publications independently rehashed separately.",
+  "Passed": true
+}

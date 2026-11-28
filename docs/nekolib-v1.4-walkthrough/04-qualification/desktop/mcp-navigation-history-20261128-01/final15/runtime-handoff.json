@@ -1,0 +1,65 @@
+{
+  "Utc": "2026-11-28T06:18:26.8209538+00:00",
+  "Runtime": [],
+  "Publication": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\work\\desktop-publish\\fresh-demo-delivery-20261128-15",
+  "McpTools": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\work\\desktop-publish\\fresh-demo-tools-20261128-15",
+  "Fixtures": [
+    {
+      "Path": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\work\\fresh-demo\\functional-history-20261128-01",
+      "ExclusiveReadable": [
+        "marketplace.accdb",
+        "marketplace.accdb.writer.lock"
+      ],
+      "AccessSidecarAbsent": true,
+      "ProtectedFiles": [
+        {
+          "Path": "fresh-demo.dpapi",
+          "Bytes": 790,
+          "Sha256": "5D1AC15D444427818EB8ACFD9FFEC1A24A9C325E997D646DBC930948328D168B"
+        },
+        {
+          "Path": "identity.dpapi",
+          "Bytes": 422,
+          "Sha256": "44C4DB896791C25493C6C72667B1D5DA14CF43EDE50C664098043A45C83A5C82"
+        },
+        {
+          "Path": "synthetic-account.dpapi",
+          "Bytes": 278,
+          "Sha256": "7E21F960A5AF8B1BA50FACDDAEA126A8619B1E5FD6569D5660774445CE02D5BA"
+        }
+      ],
+      "Setup": "Already prepared. Never Initialize or replay history-demo-setup/full account campaign. Reopen retained records only."
+    },
+    {
+      "Path": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\work\\fresh-demo\\functional-popup-accounts-20261128-01",
+      "ExclusiveReadable": [
+        "marketplace.accdb",
+        "marketplace.accdb.writer.lock"
+      ],
+      "AccessSidecarAbsent": true,
+      "ProtectedFiles": [
+        {
+          "Path": "fresh-demo.dpapi",
+          "Bytes": 790,
+          "Sha256": "6A0E9969B20DA5AF0005CC924FA59EB573D220AB4052DF378C989897FFE3A5B3"
+        },
+        {
+          "Path": "identity.dpapi",
+          "Bytes": 422,
+          "Sha256": "7ED695C4BD68450B6FDEB28ED4AFDADDE0CA21EC8BACFF0654F3F54016E4B357"
+        },
+        {
+          "Path": "synthetic-account.dpapi",
+          "Bytes": 278,
+          "Sha256": "3B7E415E4198568FB394CD6FCD0D6C6F8DEB015B5ED1C12799F7B3A6031132B0"
+        }
+      ],
+      "Setup": "Already prepared. Never Initialize or replay history-demo-setup/full account campaign. Reopen retained records only."
+    }
+  ],
+  "TemporaryLeasesRemaining": 0,
+  "BridgeMode": "Normal demo defaults OFF. Judge may explicitly start a new run below qualification/desktop/mcp-navigation-history-20261128-01 with a new nested DPAPI lease path. CLI tools output transcripts can belong to the judge packet.",
+  "Credentials": "Existing documented staff-seed reference; fixture-customer decrypts fixture/synthetic-account.dpapi only in memory. Never print or copy plaintext.",
+  "JudgeVisualBoundary": "Arrange functional states through sealed MCP client/server. Computer Use only for visual captures; main window anchor2700,-200, maximize normally.",
+  "Ownership": "Owner releases all app/provider/tools/emulator runtime. Root controls transfer. Owner evidence/report work only after freeze."
+}

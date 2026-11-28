@@ -1,0 +1,8 @@
+{
+  "Utc": "2026-11-25T00:23:14.884791+00:00",
+  "Passed": true,
+  "ManifestEntriesVerified": 171,
+  "CaseCount": 27,
+  "CaseIdsUnique": true,
+  "Scope": "Static packet check only; no provider/build/process workload."
+}

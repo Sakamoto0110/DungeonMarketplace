@@ -1,0 +1,14 @@
+{
+  "Id": "error-colour-is-not-refund-or-evidence",
+  "Passed": true,
+  "Utc": "2026-11-25T16:20:51.5209261+00:00",
+  "Evidence": {
+    "Code": 4,
+    "Wallet": {
+      "UserId": "f361cb83-56d9-4309-8576-963a0c1d9287",
+      "PostedCredits": 524,
+      "HeldCredits": 99,
+      "AvailableCredits": 425
+    }
+  }
+}

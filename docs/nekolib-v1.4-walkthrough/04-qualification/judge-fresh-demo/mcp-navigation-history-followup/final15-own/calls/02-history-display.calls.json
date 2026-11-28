@@ -1,0 +1,457 @@
+[
+  {
+    "Id": "H01-current-binding",
+    "Tool": "market_snapshot",
+    "Arguments": {},
+    "ExpectOk": true,
+    "ExpectedCode": null,
+    "Expected": {
+      "data.TerminalId": "DMP-FRESH-f5b8eebb3d8a4fe7"
+    },
+    "ExpectProtocolError": false
+  },
+  {
+    "Id": "H02-open-history-real-child",
+    "Tool": "market_navigate",
+    "Arguments": {
+      "correlation": "0f7fdcfa-b655-4c00-aaa4-63a530bec41a",
+      "route": "Histórico"
+    },
+    "ExpectOk": true,
+    "ExpectedCode": null,
+    "Expected": {
+      "data.Page": "StaffHistoryPage",
+      "data.LastNavigation.LifecycleCompleted": true,
+      "data.LastNavigation.From": "StaffSupervisionPage",
+      "data.History.Total": 11
+    },
+    "ExpectProtocolError": false
+  },
+  {
+    "Id": "H03-loaded-controls",
+    "Tool": "market_controls",
+    "Arguments": {},
+    "ExpectOk": true,
+    "ExpectedCode": null,
+    "Expected": {
+      "data.Page": "StaffHistoryPage"
+    },
+    "ExpectProtocolError": false
+  },
+  {
+    "Id": "H04-load-tail",
+    "Tool": "market_invoke",
+    "Arguments": {
+      "command": "history.load-more",
+      "correlation": "8078d5f0-d6e3-49ba-bbf5-0cafaee573b1"
+    },
+    "ExpectOk": true,
+    "ExpectedCode": null,
+    "Expected": {
+      "data.Page": "StaffHistoryPage"
+    },
+    "ExpectProtocolError": false
+  },
+  {
+    "Id": "H05-bounded-complete",
+    "Tool": "market_wait",
+    "Arguments": {
+      "timeoutMs": 3000,
+      "condition": "history-complete",
+      "page": "StaffHistoryPage"
+    },
+    "ExpectOk": true,
+    "ExpectedCode": "BoundedWait",
+    "Expected": {
+      "data.History.Loaded": 11,
+      "data.History.Total": 11,
+      "data.History.Paused": false
+    },
+    "ExpectProtocolError": false
+  },
+  {
+    "Id": "H06-complete-authorized-read",
+    "Tool": "market_history",
+    "Arguments": {
+      "toUtc": "2027-01-01T00:00:00Z",
+      "fromUtc": "2026-01-01T00:00:00Z",
+      "pageSize": 100
+    },
+    "ExpectOk": true,
+    "ExpectedCode": "Succeeded",
+    "Expected": {
+      "data.Page.ResetRequired": false,
+      "data.Page.TotalCount": 11,
+      "data.Page.HasMore": false
+    },
+    "ExpectProtocolError": false
+  },
+  {
+    "Id": "H07-kind-Welcome",
+    "Tool": "market_history",
+    "Arguments": {
+      "toUtc": "2027-01-01T00:00:00Z",
+      "fromUtc": "2026-01-01T00:00:00Z",
+      "kind": "Welcome",
+      "pageSize": 100
+    },
+    "ExpectOk": true,
+    "ExpectedCode": "Succeeded",
+    "Expected": {
+      "data.Page.ResetRequired": false,
+      "data.Page.TotalCount": 1
+    },
+    "ExpectProtocolError": false
+  },
+  {
+    "Id": "H07-kind-InitialCredit",
+    "Tool": "market_history",
+    "Arguments": {
+      "toUtc": "2027-01-01T00:00:00Z",
+      "fromUtc": "2026-01-01T00:00:00Z",
+      "kind": "InitialCredit",
+      "pageSize": 100
+    },
+    "ExpectOk": true,
+    "ExpectedCode": "Succeeded",
+    "Expected": {
+      "data.Page.ResetRequired": false,
+      "data.Page.TotalCount": 1
+    },
+    "ExpectProtocolError": false
+  },
+  {
+    "Id": "H07-kind-Charge",
+    "Tool": "market_history",
+    "Arguments": {
+      "toUtc": "2027-01-01T00:00:00Z",
+      "fromUtc": "2026-01-01T00:00:00Z",
+      "kind": "Charge",
+      "pageSize": 100
+    },
+    "ExpectOk": true,
+    "ExpectedCode": "Succeeded",
+    "Expected": {
+      "data.Page.ResetRequired": false,
+      "data.Page.TotalCount": 3
+    },
+    "ExpectProtocolError": false
+  },
+  {
+    "Id": "H07-kind-Adjustment",
+    "Tool": "market_history",
+    "Arguments": {
+      "toUtc": "2027-01-01T00:00:00Z",
+      "fromUtc": "2026-01-01T00:00:00Z",
+      "kind": "Adjustment",
+      "pageSize": 100
+    },
+    "ExpectOk": true,
+    "ExpectedCode": "Succeeded",
+    "Expected": {
+      "data.Page.ResetRequired": false,
+      "data.Page.TotalCount": 1
+    },
+    "ExpectProtocolError": false
+  },
+  {
+    "Id": "H07-kind-Refund",
+    "Tool": "market_history",
+    "Arguments": {
+      "toUtc": "2027-01-01T00:00:00Z",
+      "fromUtc": "2026-01-01T00:00:00Z",
+      "kind": "Refund",
+      "pageSize": 100
+    },
+    "ExpectOk": true,
+    "ExpectedCode": "Succeeded",
+    "Expected": {
+      "data.Page.ResetRequired": false,
+      "data.Page.TotalCount": 1
+    },
+    "ExpectProtocolError": false
+  },
+  {
+    "Id": "H07-kind-Withdrawal",
+    "Tool": "market_history",
+    "Arguments": {
+      "toUtc": "2027-01-01T00:00:00Z",
+      "fromUtc": "2026-01-01T00:00:00Z",
+      "kind": "Withdrawal",
+      "pageSize": 100
+    },
+    "ExpectOk": true,
+    "ExpectedCode": "Succeeded",
+    "Expected": {
+      "data.Page.ResetRequired": false,
+      "data.Page.TotalCount": 4
+    },
+    "ExpectProtocolError": false
+  },
+  {
+    "Id": "H08-unknown-original-reservation",
+    "Tool": "market_history",
+    "Arguments": {
+      "toUtc": "2027-01-01T00:00:00Z",
+      "fromUtc": "2026-01-01T00:00:00Z",
+      "kind": "Withdrawal",
+      "search": "S3"
+    },
+    "ExpectOk": true,
+    "ExpectedCode": null,
+    "Expected": {
+      "data.Page.Entries.0.Withdrawal.Units.0.State": 5,
+      "data.Page.Entries.0.Withdrawal.Position": "S3",
+      "data.Page.Entries.0.Withdrawal.Units.0.OriginalUnitPrice": 10,
+      "data.Page.Entries.0.Withdrawal.HeldCredits": 10,
+      "data.Page.Entries.0.Withdrawal.ChargedCredits": 0,
+      "data.Page.TotalCount": 1,
+      "data.Page.Entries.0.Amount": 0
+    },
+    "ExpectProtocolError": false
+  },
+  {
+    "Id": "H09-failed-no-effect-no-charge",
+    "Tool": "market_history",
+    "Arguments": {
+      "toUtc": "2027-01-01T00:00:00Z",
+      "fromUtc": "2026-01-01T00:00:00Z",
+      "kind": "Withdrawal",
+      "search": "S2"
+    },
+    "ExpectOk": true,
+    "ExpectedCode": null,
+    "Expected": {
+      "data.Page.Entries.0.Withdrawal.HeldCredits": 0,
+      "data.Page.Entries.0.Withdrawal.Units.0.ChargeId": null,
+      "data.Page.Entries.0.Withdrawal.ChargedCredits": 0,
+      "data.Page.TotalCount": 1,
+      "data.Page.Entries.0.Withdrawal.State": 3
+    },
+    "ExpectProtocolError": false
+  },
+  {
+    "Id": "H10-refund-keeps-original-item",
+    "Tool": "market_history",
+    "Arguments": {
+      "toUtc": "2027-01-01T00:00:00Z",
+      "fromUtc": "2026-01-01T00:00:00Z",
+      "kind": "Refund",
+      "search": "S1"
+    },
+    "ExpectOk": true,
+    "ExpectedCode": null,
+    "Expected": {
+      "data.Page.Entries.0.RelatedItem.Position": "S1",
+      "data.Page.Entries.0.RelatedItem.OriginalUnitPrice": 10,
+      "data.Page.Entries.0.Amount": 4,
+      "data.Page.TotalCount": 1
+    },
+    "ExpectProtocolError": false
+  },
+  {
+    "Id": "H11-locker-charge-keeps-exemplar",
+    "Tool": "market_history",
+    "Arguments": {
+      "toUtc": "2027-01-01T00:00:00Z",
+      "fromUtc": "2026-01-01T00:00:00Z",
+      "kind": "Charge",
+      "search": "Grik"
+    },
+    "ExpectOk": true,
+    "ExpectedCode": null,
+    "Expected": {
+      "data.Page.Entries.0.RelatedItem.Position": "A1",
+      "data.Page.Entries.0.RelatedItem.ExemplarName": "Grik • histórico",
+      "data.Page.Entries.0.RelatedItem.OriginalUnitPrice": 80,
+      "data.Page.Entries.0.Amount": -80,
+      "data.Page.TotalCount": 1
+    },
+    "ExpectProtocolError": false
+  },
+  {
+    "Id": "H12-visible-refund-kind",
+    "Tool": "market_set_field",
+    "Arguments": {
+      "target": "history",
+      "value": "Refund",
+      "field": "kind",
+      "correlation": "a6490f8c-cb63-486f-9a52-3f34a5fec829"
+    },
+    "ExpectOk": true,
+    "ExpectedCode": null,
+    "Expected": {
+      "data.History.SelectedKind": "Refund"
+    },
+    "ExpectProtocolError": false
+  },
+  {
+    "Id": "H13-visible-filter-applied",
+    "Tool": "market_invoke",
+    "Arguments": {
+      "command": "history.apply",
+      "correlation": "e6a49d52-68f2-4024-92d1-1399013a9b76"
+    },
+    "ExpectOk": true,
+    "ExpectedCode": null,
+    "Expected": {
+      "data.History.Total": 1,
+      "data.History.Kind": "Refund"
+    },
+    "ExpectProtocolError": false
+  },
+  {
+    "Id": "H14-invalid-from-entered",
+    "Tool": "market_set_field",
+    "Arguments": {
+      "target": "history",
+      "value": "invalid",
+      "field": "from",
+      "correlation": "420b0277-6420-4bc0-937c-809778d53e6e"
+    },
+    "ExpectOk": true,
+    "ExpectedCode": null,
+    "Expected": {},
+    "ExpectProtocolError": false
+  },
+  {
+    "Id": "H15-invalid-filter-pause",
+    "Tool": "market_invoke",
+    "Arguments": {
+      "command": "history.apply",
+      "correlation": "13897bac-71b4-4311-9caf-dea9091ef1cf"
+    },
+    "ExpectOk": true,
+    "ExpectedCode": null,
+    "Expected": {
+      "data.History.Paused": true
+    },
+    "ExpectProtocolError": false
+  },
+  {
+    "Id": "H16-restore-from",
+    "Tool": "market_set_field",
+    "Arguments": {
+      "target": "history",
+      "value": "2026-01-01",
+      "field": "from",
+      "correlation": "8098fa1d-3113-4288-8ad0-a731f84004f5"
+    },
+    "ExpectOk": true,
+    "ExpectedCode": null,
+    "Expected": {},
+    "ExpectProtocolError": false
+  },
+  {
+    "Id": "H17-restore-kind",
+    "Tool": "market_set_field",
+    "Arguments": {
+      "target": "history",
+      "value": "All",
+      "field": "kind",
+      "correlation": "3c183ffb-cd77-4168-bf45-b93295604630"
+    },
+    "ExpectOk": true,
+    "ExpectedCode": null,
+    "Expected": {},
+    "ExpectProtocolError": false
+  },
+  {
+    "Id": "H18-restore-all-filter",
+    "Tool": "market_invoke",
+    "Arguments": {
+      "command": "history.apply",
+      "correlation": "1533d59b-8c33-4fc4-bba0-de7d8fe77bc5"
+    },
+    "ExpectOk": true,
+    "ExpectedCode": null,
+    "Expected": {
+      "data.History.Paused": false,
+      "data.History.Total": 11,
+      "data.History.Kind": "All"
+    },
+    "ExpectProtocolError": false
+  },
+  {
+    "Id": "H19-reload-tail",
+    "Tool": "market_invoke",
+    "Arguments": {
+      "command": "history.load-more",
+      "correlation": "a4aaec77-e608-4c18-958e-6280883cfa2e"
+    },
+    "ExpectOk": true,
+    "ExpectedCode": null,
+    "Expected": {},
+    "ExpectProtocolError": false
+  },
+  {
+    "Id": "H20-tail-loaded",
+    "Tool": "market_wait",
+    "Arguments": {
+      "timeoutMs": 3000,
+      "condition": "history-complete",
+      "page": "StaffHistoryPage"
+    },
+    "ExpectOk": true,
+    "ExpectedCode": null,
+    "Expected": {
+      "data.History.Loaded": 11
+    },
+    "ExpectProtocolError": false
+  },
+  {
+    "Id": "H21-history-scroll-target",
+    "Tool": "market_scroll",
+    "Arguments": {
+      "target": "history",
+      "correlation": "c0a57d92-bcf5-4898-84a1-c4f988a0dbb4",
+      "offset": 100000
+    },
+    "ExpectOk": true,
+    "ExpectedCode": "Scrolled",
+    "Expected": {
+      "data.State.Page": "StaffHistoryPage",
+      "data.Target": "history"
+    },
+    "ExpectProtocolError": false
+  },
+  {
+    "Id": "H22-top-return-for-visual",
+    "Tool": "market_scroll",
+    "Arguments": {
+      "target": "history",
+      "correlation": "1d19fd59-3a1b-46f6-a53a-1ba43b792923",
+      "offset": 0
+    },
+    "ExpectOk": true,
+    "ExpectedCode": null,
+    "Expected": {
+      "data.VerticalOffset": 0,
+      "data.Target": "history"
+    },
+    "ExpectProtocolError": false
+  },
+  {
+    "Id": "H23-anchor-menu-over-history-for-read-evals",
+    "Tool": "market_system_menu",
+    "Arguments": {
+      "correlation": "44875743-05d0-459b-8c0e-9e49a9b04d12"
+    },
+    "ExpectOk": true,
+    "ExpectedCode": null,
+    "Expected": {
+      "data.Menu.Items": [
+        "Estoque",
+        "Catálogo",
+        "Sincronização",
+        "Retiradas incertas",
+        "Supervisão",
+        "Contas e créditos",
+        "Ajuda sobre retiradas"
+      ],
+      "data.Page": "StaffHistoryPage",
+      "data.Menu.Open": true
+    },
+    "ExpectProtocolError": false
+  }
+]

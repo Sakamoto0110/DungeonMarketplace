@@ -1,0 +1,1067 @@
+{
+  "Passed": true,
+  "Checks": [
+    {
+      "Id": "third-export-complete-same-binding",
+      "Passed": true,
+      "Actual": null
+    },
+    {
+      "Id": "Local-same-selected-table-set",
+      "Passed": true,
+      "Actual": null
+    },
+    {
+      "Id": "full-selected-AccountRow-same-as-prepare",
+      "Passed": true,
+      "Actual": 4
+    },
+    {
+      "Id": "full-selected-LedgerRow-same-as-prepare",
+      "Passed": true,
+      "Actual": 6
+    },
+    {
+      "Id": "full-selected-HoldRow-same-as-prepare",
+      "Passed": true,
+      "Actual": 4
+    },
+    {
+      "Id": "full-selected-PurchaseRow-same-as-prepare",
+      "Passed": true,
+      "Actual": 2
+    },
+    {
+      "Id": "full-selected-UnitRow-same-as-prepare",
+      "Passed": true,
+      "Actual": 4
+    },
+    {
+      "Id": "full-selected-AttemptRow-same-as-prepare",
+      "Passed": true,
+      "Actual": 4
+    },
+    {
+      "Id": "full-selected-MovementRow-same-as-prepare",
+      "Passed": true,
+      "Actual": 9
+    },
+    {
+      "Id": "full-selected-ResolutionRow-same-as-prepare",
+      "Passed": true,
+      "Actual": 0
+    },
+    {
+      "Id": "full-selected-OperationRow-same-as-prepare",
+      "Passed": true,
+      "Actual": 47
+    },
+    {
+      "Id": "full-selected-ProductRow-same-as-prepare",
+      "Passed": true,
+      "Actual": 37
+    },
+    {
+      "Id": "full-selected-ExemplarRow-same-as-prepare",
+      "Passed": true,
+      "Actual": 1
+    },
+    {
+      "Id": "full-selected-SchemaRow-same-as-prepare",
+      "Passed": true,
+      "Actual": 1
+    },
+    {
+      "Id": "full-selected-PriceRow-same-as-prepare",
+      "Passed": true,
+      "Actual": 8
+    },
+    {
+      "Id": "full-selected-EvidenceRow-same-as-prepare",
+      "Passed": true,
+      "Actual": 0
+    },
+    {
+      "Id": "full-selected-CurrentFreshFeatureRow-same-as-prepare",
+      "Passed": true,
+      "Actual": 1
+    },
+    {
+      "Id": "full-selected-SlotOfferRow-same-as-prepare",
+      "Passed": true,
+      "Actual": 3
+    },
+    {
+      "Id": "Remote-same-selected-table-set",
+      "Passed": true,
+      "Actual": null
+    },
+    {
+      "Id": "full-selected-DmpLedgerRow-same-as-prepare",
+      "Passed": true,
+      "Actual": 6
+    },
+    {
+      "Id": "full-selected-DmpMovementRow-same-as-prepare",
+      "Passed": true,
+      "Actual": 9
+    },
+    {
+      "Id": "full-selected-DmpPurchaseRow-same-as-prepare",
+      "Passed": true,
+      "Actual": 2
+    },
+    {
+      "Id": "full-selected-DmpUnitRow-same-as-prepare",
+      "Passed": true,
+      "Actual": 4
+    },
+    {
+      "Id": "full-selected-DmpHoldRow-same-as-prepare",
+      "Passed": true,
+      "Actual": 4
+    },
+    {
+      "Id": "full-selected-DmpAccountProjectionRow-same-as-prepare",
+      "Passed": true,
+      "Actual": 4
+    },
+    {
+      "Id": "full-selected-DmpProductRow-same-as-prepare",
+      "Passed": true,
+      "Actual": 37
+    },
+    {
+      "Id": "full-selected-DmpCatalogMaster-same-as-prepare",
+      "Passed": true,
+      "Actual": 37
+    },
+    {
+      "Id": "full-selected-DmpExemplarRow-same-as-prepare",
+      "Passed": true,
+      "Actual": 1
+    },
+    {
+      "Id": "full-selected-DmpSchema-same-as-prepare",
+      "Passed": true,
+      "Actual": 1
+    },
+    {
+      "Id": "full-selected-DmpCurrentFreshFeature-same-as-prepare",
+      "Passed": true,
+      "Actual": 1
+    },
+    {
+      "Id": "all-original-financial-selected-digest-identical",
+      "Passed": true,
+      "Actual": "FBF7626E8F88C5FC723DDDC4E43A198AC484FB1B183CFD0E88AC8D84208281EC"
+    },
+    {
+      "Id": "original-preactivation-AccountRow-unchanged",
+      "Passed": true,
+      "Actual": null
+    },
+    {
+      "Id": "original-preactivation-LedgerRow-unchanged",
+      "Passed": true,
+      "Actual": null
+    },
+    {
+      "Id": "original-preactivation-PurchaseRow-unchanged",
+      "Passed": true,
+      "Actual": null
+    },
+    {
+      "Id": "original-preactivation-UnitRow-unchanged",
+      "Passed": true,
+      "Actual": null
+    },
+    {
+      "Id": "original-preactivation-AttemptRow-unchanged",
+      "Passed": true,
+      "Actual": null
+    },
+    {
+      "Id": "original-preactivation-HoldRow-unchanged",
+      "Passed": true,
+      "Actual": null
+    },
+    {
+      "Id": "original-preactivation-MovementRow-unchanged",
+      "Passed": true,
+      "Actual": null
+    },
+    {
+      "Id": "original-preactivation-ResolutionRow-unchanged",
+      "Passed": true,
+      "Actual": null
+    },
+    {
+      "Id": "original-preactivation-PriceRow-unchanged",
+      "Passed": true,
+      "Actual": null
+    },
+    {
+      "Id": "original-preactivation-EvidenceRow-unchanged",
+      "Passed": true,
+      "Actual": null
+    },
+    {
+      "Id": "original-preactivation-ProductRow-unchanged",
+      "Passed": true,
+      "Actual": null
+    },
+    {
+      "Id": "original-preactivation-ExemplarRow-unchanged",
+      "Passed": true,
+      "Actual": null
+    },
+    {
+      "Id": "all28-local-slot-identities-retained",
+      "Passed": true,
+      "Actual": null
+    },
+    {
+      "Id": "recovery-only-slot-fields-S2",
+      "Passed": true,
+      "Actual": null
+    },
+    {
+      "Id": "recovery-only-slot-fields-E3",
+      "Passed": true,
+      "Actual": null
+    },
+    {
+      "Id": "exact-recovery-S2-E3",
+      "Passed": true,
+      "Actual": null
+    },
+    {
+      "Id": "125-local-event-identities",
+      "Passed": true,
+      "Actual": null
+    },
+    {
+      "Id": "old-outbox-immutable-payload-472374a7-5307-4f33-ba86-5aa503ee0373",
+      "Passed": true,
+      "Actual": null
+    },
+    {
+      "Id": "old-outbox-immutable-payload-fbabc273-7928-4634-aeb4-42e031ae127f",
+      "Passed": true,
+      "Actual": null
+    },
+    {
+      "Id": "old-outbox-immutable-payload-80fda63d-de87-4dda-abea-104a371f40ed",
+      "Passed": true,
+      "Actual": null
+    },
+    {
+      "Id": "old-outbox-immutable-payload-3e24a0cf-05f7-496f-adb2-64835eac4499",
+      "Passed": true,
+      "Actual": null
+    },
+    {
+      "Id": "old-outbox-immutable-payload-37abb3c4-9609-45c1-b3f4-5feb682b5166",
+      "Passed": true,
+      "Actual": null
+    },
+    {
+      "Id": "old-outbox-immutable-payload-a31aa37d-c93e-49bf-809b-62624f67bf30",
+      "Passed": true,
+      "Actual": null
+    },
+    {
+      "Id": "old-outbox-immutable-payload-b9bd32d3-fa1e-4ace-a2c1-a979d7da9638",
+      "Passed": true,
+      "Actual": null
+    },
+    {
+      "Id": "old-outbox-immutable-payload-bcf4f888-5ee4-442c-8acb-43ff3c674d55",
+      "Passed": true,
+      "Actual": null
+    },
+    {
+      "Id": "old-outbox-immutable-payload-1ceb2a0f-da58-422f-bb11-aaa520ff88f7",
+      "Passed": true,
+      "Actual": null
+    },
+    {
+      "Id": "old-outbox-immutable-payload-0a3a21c6-1477-41d0-b6e3-4b49b9522f24",
+      "Passed": true,
+      "Actual": null
+    },
+    {
+      "Id": "old-outbox-immutable-payload-b916b334-cc78-451f-b16c-b4ce6d7bbc9d",
+      "Passed": true,
+      "Actual": null
+    },
+    {
+      "Id": "old-outbox-immutable-payload-9d294576-f4aa-442b-b035-5fa95d289a35",
+      "Passed": true,
+      "Actual": null
+    },
+    {
+      "Id": "old-outbox-immutable-payload-71ad929b-1562-4550-912d-889077bb1f09",
+      "Passed": true,
+      "Actual": null
+    },
+    {
+      "Id": "old-outbox-immutable-payload-eb542780-3288-4c53-98a6-73f000496be4",
+      "Passed": true,
+      "Actual": null
+    },
+    {
+      "Id": "old-outbox-immutable-payload-40f102ae-6a5d-4391-bb33-b5665aca74ed",
+      "Passed": true,
+      "Actual": null
+    },
+    {
+      "Id": "old-outbox-immutable-payload-e726e01b-cfc3-4cab-9ea1-879685dcdcda",
+      "Passed": true,
+      "Actual": null
+    },
+    {
+      "Id": "old-outbox-immutable-payload-37d2bb45-ca8c-4964-b540-d16e01ad3c1f",
+      "Passed": true,
+      "Actual": null
+    },
+    {
+      "Id": "old-outbox-immutable-payload-27ca1e67-164f-4abe-bb05-5b6eed91dd80",
+      "Passed": true,
+      "Actual": null
+    },
+    {
+      "Id": "old-outbox-immutable-payload-bc7119f3-1f27-4054-929d-af32631852f6",
+      "Passed": true,
+      "Actual": null
+    },
+    {
+      "Id": "old-outbox-immutable-payload-5aa0ff04-3732-4738-bb42-bac1b4edb137",
+      "Passed": true,
+      "Actual": null
+    },
+    {
+      "Id": "old-outbox-immutable-payload-9815f067-f623-457e-84e1-34bd2c30aa60",
+      "Passed": true,
+      "Actual": null
+    },
+    {
+      "Id": "old-outbox-immutable-payload-ea714684-8ef1-4424-90e5-7f5bc5129ce4",
+      "Passed": true,
+      "Actual": null
+    },
+    {
+      "Id": "old-outbox-immutable-payload-4dde694d-9377-4bc7-ab12-327b51ca51c0",
+      "Passed": true,
+      "Actual": null
+    },
+    {
+      "Id": "old-outbox-immutable-payload-e20eea78-4f06-47a2-9a26-65681b3e84c4",
+      "Passed": true,
+      "Actual": null
+    },
+    {
+      "Id": "old-outbox-immutable-payload-d56bf874-8fa4-4498-a4af-f2aa2bb4565f",
+      "Passed": true,
+      "Actual": null
+    },
+    {
+      "Id": "old-outbox-immutable-payload-47cc701d-a7cc-46d0-89de-d151cf7d89e5",
+      "Passed": true,
+      "Actual": null
+    },
+    {
+      "Id": "old-outbox-immutable-payload-d003b320-68b3-4a49-be9a-860fc097cfaf",
+      "Passed": true,
+      "Actual": null
+    },
+    {
+      "Id": "old-outbox-immutable-payload-7071ee81-7f16-4ffe-8585-ffa1b0eb3107",
+      "Passed": true,
+      "Actual": null
+    },
+    {
+      "Id": "old-outbox-immutable-payload-a231bf42-aacf-4c66-b71f-d2a16f56007d",
+      "Passed": true,
+      "Actual": null
+    },
+    {
+      "Id": "old-outbox-immutable-payload-2f4a3a4f-9f11-4980-b872-74de96c83d7e",
+      "Passed": true,
+      "Actual": null
+    },
+    {
+      "Id": "old-outbox-immutable-payload-48296984-56ed-4fae-bbb7-60b8d3de4b98",
+      "Passed": true,
+      "Actual": null
+    },
+    {
+      "Id": "old-outbox-immutable-payload-45d23f4b-39d6-4a76-a8ec-084d1e3a6e2e",
+      "Passed": true,
+      "Actual": null
+    },
+    {
+      "Id": "old-outbox-immutable-payload-fdd7abae-3992-4867-b590-3383e0a9c5a6",
+      "Passed": true,
+      "Actual": null
+    },
+    {
+      "Id": "old-outbox-immutable-payload-cd404e2d-7e22-48ca-b09f-b1e5d5112560",
+      "Passed": true,
+      "Actual": null
+    },
+    {
+      "Id": "old-outbox-immutable-payload-55785158-49d9-4008-9aca-632fae8f35a2",
+      "Passed": true,
+      "Actual": null
+    },
+    {
+      "Id": "old-outbox-immutable-payload-740a24fe-4638-4a1f-946c-a2e097b3d406",
+      "Passed": true,
+      "Actual": null
+    },
+    {
+      "Id": "old-outbox-immutable-payload-0963d958-ab2f-4156-80c5-25fb320aed14",
+      "Passed": true,
+      "Actual": null
+    },
+    {
+      "Id": "old-outbox-immutable-payload-a1b98194-0936-4660-86e7-81ba2e23ede6",
+      "Passed": true,
+      "Actual": null
+    },
+    {
+      "Id": "old-outbox-immutable-payload-cb93bbc2-a67a-43f8-ae36-5dfef26dd1fb",
+      "Passed": true,
+      "Actual": null
+    },
+    {
+      "Id": "old-outbox-immutable-payload-90c2081a-fbc1-4ffd-8265-5416e87ceaaf",
+      "Passed": true,
+      "Actual": null
+    },
+    {
+      "Id": "old-outbox-immutable-payload-abf511fe-73bd-4f4b-8fc3-031e4996b577",
+      "Passed": true,
+      "Actual": null
+    },
+    {
+      "Id": "old-outbox-immutable-payload-d076b3c9-997d-45a8-a7da-4d4223c90bf9",
+      "Passed": true,
+      "Actual": null
+    },
+    {
+      "Id": "old-outbox-immutable-payload-c44da0ee-5e28-49ca-b050-45499888ac76",
+      "Passed": true,
+      "Actual": null
+    },
+    {
+      "Id": "old-outbox-immutable-payload-41358668-9fb2-4eba-9fe0-2ca6847a7b6c",
+      "Passed": true,
+      "Actual": null
+    },
+    {
+      "Id": "old-outbox-immutable-payload-3f450210-77be-44bb-b0db-50cd1aa8d5bf",
+      "Passed": true,
+      "Actual": null
+    },
+    {
+      "Id": "old-outbox-immutable-payload-b7dc98c7-e3e6-4890-b3c8-3760250dd3cf",
+      "Passed": true,
+      "Actual": null
+    },
+    {
+      "Id": "old-outbox-immutable-payload-93a2e8a1-58b2-4c80-a498-04c4215d58f6",
+      "Passed": true,
+      "Actual": null
+    },
+    {
+      "Id": "old-outbox-immutable-payload-0bdec8e5-0610-490b-865d-c93c686dcdb8",
+      "Passed": true,
+      "Actual": null
+    },
+    {
+      "Id": "old-outbox-immutable-payload-b755f0c0-dcee-40d3-9e9e-c5fe5bbb22ab",
+      "Passed": true,
+      "Actual": null
+    },
+    {
+      "Id": "old-outbox-immutable-payload-a6bea845-26ff-4bff-9255-92644d4e912e",
+      "Passed": true,
+      "Actual": null
+    },
+    {
+      "Id": "old-outbox-immutable-payload-6fec669b-e813-410a-ad0e-cf60fbe2bee7",
+      "Passed": true,
+      "Actual": null
+    },
+    {
+      "Id": "old-outbox-immutable-payload-2fa46350-67a7-42c5-a177-36ab88442919",
+      "Passed": true,
+      "Actual": null
+    },
+    {
+      "Id": "old-outbox-immutable-payload-a6f6ad4b-f484-4108-bf2c-56d553c95fa9",
+      "Passed": true,
+      "Actual": null
+    },
+    {
+      "Id": "old-outbox-immutable-payload-f74e7bb2-2312-47e6-a8b6-002c4dbd6edf",
+      "Passed": true,
+      "Actual": null
+    },
+    {
+      "Id": "old-outbox-immutable-payload-1b58d383-52a8-4d34-831a-172ef6ff8639",
+      "Passed": true,
+      "Actual": null
+    },
+    {
+      "Id": "old-outbox-immutable-payload-0ec09681-bf28-4239-a05d-336a0a633d7f",
+      "Passed": true,
+      "Actual": null
+    },
+    {
+      "Id": "old-outbox-immutable-payload-a4ce0286-58d5-4263-8070-2bc7d79d8b1b",
+      "Passed": true,
+      "Actual": null
+    },
+    {
+      "Id": "old-outbox-immutable-payload-cff0086d-cb13-4665-b779-58eb8df1ca62",
+      "Passed": true,
+      "Actual": null
+    },
+    {
+      "Id": "old-outbox-immutable-payload-2c4e0019-d3e3-4c2d-a9e1-c265891132ec",
+      "Passed": true,
+      "Actual": null
+    },
+    {
+      "Id": "old-outbox-immutable-payload-6750251c-8b4d-4357-9979-186eb74028d1",
+      "Passed": true,
+      "Actual": null
+    },
+    {
+      "Id": "old-outbox-immutable-payload-02b9de2e-4c07-43a5-9bed-a32f569d74c5",
+      "Passed": true,
+      "Actual": null
+    },
+    {
+      "Id": "old-outbox-immutable-payload-02566a21-1af3-48b5-84a7-645543f9f13a",
+      "Passed": true,
+      "Actual": null
+    },
+    {
+      "Id": "old-outbox-immutable-payload-bb1f1a17-c097-4a3e-90c8-10c703ead09c",
+      "Passed": true,
+      "Actual": null
+    },
+    {
+      "Id": "old-outbox-immutable-payload-cb568a43-fc34-44e0-8670-5e987d01c2fa",
+      "Passed": true,
+      "Actual": null
+    },
+    {
+      "Id": "old-outbox-immutable-payload-6dad446d-d9c9-49b2-acf2-4552386c4b80",
+      "Passed": true,
+      "Actual": null
+    },
+    {
+      "Id": "old-outbox-immutable-payload-b12adc13-45ff-4839-90d7-507420aeb903",
+      "Passed": true,
+      "Actual": null
+    },
+    {
+      "Id": "old-outbox-immutable-payload-8a6313d6-9f9e-4f9e-b0a8-f93c97cba10c",
+      "Passed": true,
+      "Actual": null
+    },
+    {
+      "Id": "old-outbox-immutable-payload-7eb76a1f-b210-424b-98d5-944e0e930c15",
+      "Passed": true,
+      "Actual": null
+    },
+    {
+      "Id": "old-outbox-immutable-payload-60cc178e-d998-463c-b531-70f54ec95add",
+      "Passed": true,
+      "Actual": null
+    },
+    {
+      "Id": "old-outbox-immutable-payload-300d03ce-fbd4-4082-b0dc-f693b22f1c79",
+      "Passed": true,
+      "Actual": null
+    },
+    {
+      "Id": "old-outbox-immutable-payload-06f97d34-6908-4a12-a5a7-19d0b60eabfb",
+      "Passed": true,
+      "Actual": null
+    },
+    {
+      "Id": "old-outbox-immutable-payload-c1c510bd-43f9-4671-820a-02c683567c3e",
+      "Passed": true,
+      "Actual": null
+    },
+    {
+      "Id": "old-outbox-immutable-payload-347e4987-a1cb-473f-92a1-ab05922ee5b1",
+      "Passed": true,
+      "Actual": null
+    },
+    {
+      "Id": "old-outbox-immutable-payload-00232acc-d44a-4ada-80a9-22afdf34f724",
+      "Passed": true,
+      "Actual": null
+    },
+    {
+      "Id": "old-outbox-immutable-payload-894e3c62-d375-401a-be6d-98e38feda211",
+      "Passed": true,
+      "Actual": null
+    },
+    {
+      "Id": "old-outbox-immutable-payload-5418a7de-25ed-4f73-bd1e-ba29fbe4bf40",
+      "Passed": true,
+      "Actual": null
+    },
+    {
+      "Id": "old-outbox-immutable-payload-184b9170-c204-43ce-80b1-f1ee7db1ef76",
+      "Passed": true,
+      "Actual": null
+    },
+    {
+      "Id": "old-outbox-immutable-payload-6fc820da-26a6-45c2-a482-268bc377515d",
+      "Passed": true,
+      "Actual": null
+    },
+    {
+      "Id": "old-outbox-immutable-payload-3f2f9a98-61fc-4b2c-a625-455ab459bdc2",
+      "Passed": true,
+      "Actual": null
+    },
+    {
+      "Id": "old-outbox-immutable-payload-28d3ffc0-0cb6-438b-9569-627896357ce9",
+      "Passed": true,
+      "Actual": null
+    },
+    {
+      "Id": "old-outbox-immutable-payload-fd8796a0-ed54-465f-87dc-4e6f0406f2f0",
+      "Passed": true,
+      "Actual": null
+    },
+    {
+      "Id": "old-outbox-immutable-payload-6c1a3436-ac40-4602-8ec9-1d6def188ee9",
+      "Passed": true,
+      "Actual": null
+    },
+    {
+      "Id": "old-outbox-immutable-payload-4d4ee8f6-334b-4d51-b161-0901157ba0a5",
+      "Passed": true,
+      "Actual": null
+    },
+    {
+      "Id": "old-outbox-immutable-payload-64645c86-a2c2-44fd-a08b-ae70fb3224b3",
+      "Passed": true,
+      "Actual": null
+    },
+    {
+      "Id": "old-outbox-immutable-payload-014776b5-581d-4557-8cd0-f71b1fb4649e",
+      "Passed": true,
+      "Actual": null
+    },
+    {
+      "Id": "old-outbox-immutable-payload-029a8346-50f0-4bb1-86b3-d3ce4daa5667",
+      "Passed": true,
+      "Actual": null
+    },
+    {
+      "Id": "old-outbox-immutable-payload-20325ed2-7599-4e74-93dd-a46a897c9c9b",
+      "Passed": true,
+      "Actual": null
+    },
+    {
+      "Id": "old-outbox-immutable-payload-6ba48fee-d248-46c1-abb4-33f184404bfe",
+      "Passed": true,
+      "Actual": null
+    },
+    {
+      "Id": "old-outbox-immutable-payload-89d6a8e8-28e6-4c64-8dbe-c4ae52b7ff0d",
+      "Passed": true,
+      "Actual": null
+    },
+    {
+      "Id": "old-outbox-immutable-payload-3546c9ea-e754-4410-b11f-0832fc768418",
+      "Passed": true,
+      "Actual": null
+    },
+    {
+      "Id": "old-outbox-immutable-payload-6654571e-5dd4-4c4b-88f9-2f66e071612c",
+      "Passed": true,
+      "Actual": null
+    },
+    {
+      "Id": "old-outbox-immutable-payload-8bc71a43-033b-483b-b856-775f18d2870c",
+      "Passed": true,
+      "Actual": null
+    },
+    {
+      "Id": "old-outbox-immutable-payload-57e57c8a-5293-4672-b058-ab45eae93966",
+      "Passed": true,
+      "Actual": null
+    },
+    {
+      "Id": "old-outbox-immutable-payload-bf6529fc-87d8-4e20-af28-c0daead2ba71",
+      "Passed": true,
+      "Actual": null
+    },
+    {
+      "Id": "old-outbox-immutable-payload-b4a1dbd6-fb2f-4d21-8b6e-8b3dbebf1c2c",
+      "Passed": true,
+      "Actual": null
+    },
+    {
+      "Id": "old-outbox-immutable-payload-01ba2bee-5b92-4e25-b9b6-fa9de7ddc03b",
+      "Passed": true,
+      "Actual": null
+    },
+    {
+      "Id": "old-outbox-immutable-payload-41d521bd-847f-45ed-95b6-cb4b7a1d6090",
+      "Passed": true,
+      "Actual": null
+    },
+    {
+      "Id": "old-outbox-immutable-payload-6c4f25c3-a56a-4632-9653-0bb9751f1e0e",
+      "Passed": true,
+      "Actual": null
+    },
+    {
+      "Id": "old-outbox-immutable-payload-482b6b11-ca80-430a-bd59-8203ebfd03c5",
+      "Passed": true,
+      "Actual": null
+    },
+    {
+      "Id": "old-outbox-immutable-payload-d92ee041-c963-486c-b695-04f83ca215ce",
+      "Passed": true,
+      "Actual": null
+    },
+    {
+      "Id": "old-outbox-immutable-payload-23864e6c-970c-4069-b930-48399d430c0f",
+      "Passed": true,
+      "Actual": null
+    },
+    {
+      "Id": "old-outbox-immutable-payload-5b5f6770-76e7-43a0-8d06-201065f541fd",
+      "Passed": true,
+      "Actual": null
+    },
+    {
+      "Id": "old-outbox-immutable-payload-f278810e-014a-4537-9120-abab20f1880b",
+      "Passed": true,
+      "Actual": null
+    },
+    {
+      "Id": "old-outbox-immutable-payload-2ba665a1-47e3-4a92-b92c-e8315490d4ec",
+      "Passed": true,
+      "Actual": null
+    },
+    {
+      "Id": "old-outbox-immutable-payload-12e85eea-d4be-4b40-b57d-8be99b94b534",
+      "Passed": true,
+      "Actual": null
+    },
+    {
+      "Id": "old-outbox-immutable-payload-c45233af-bf8f-4c75-9ff9-32dd2d7bced4",
+      "Passed": true,
+      "Actual": null
+    },
+    {
+      "Id": "old-outbox-immutable-payload-be1be97e-675a-4ca7-9c7f-b9260c654ee5",
+      "Passed": true,
+      "Actual": null
+    },
+    {
+      "Id": "old-outbox-immutable-payload-2dfc0aca-687a-48c8-b8ad-e0083fd319b1",
+      "Passed": true,
+      "Actual": null
+    },
+    {
+      "Id": "old-outbox-immutable-payload-81cde5dc-6d2a-48fc-9dc5-cc76b0b03685",
+      "Passed": true,
+      "Actual": null
+    },
+    {
+      "Id": "old-outbox-immutable-payload-cdaad296-7efb-4db2-be88-45c45bc37902",
+      "Passed": true,
+      "Actual": null
+    },
+    {
+      "Id": "old-outbox-immutable-payload-50d22601-f158-4f08-8b52-9984f9000673",
+      "Passed": true,
+      "Actual": null
+    },
+    {
+      "Id": "old-outbox-immutable-payload-a6fa38a7-7bb5-4ea4-b2ca-f496d7721b1e",
+      "Passed": true,
+      "Actual": null
+    },
+    {
+      "Id": "old-outbox-immutable-payload-9a761dc9-7e6c-4743-bad4-6c10e1b69cdd",
+      "Passed": true,
+      "Actual": null
+    },
+    {
+      "Id": "old-outbox-immutable-payload-87a50c66-1c3f-47a4-9ebd-6074982fc54c",
+      "Passed": true,
+      "Actual": null
+    },
+    {
+      "Id": "old-outbox-immutable-payload-aaaaf12e-e26e-41d1-94e4-361e1555d488",
+      "Passed": true,
+      "Actual": null
+    },
+    {
+      "Id": "old-outbox-immutable-payload-243b0f23-026c-4a5c-9d90-15f66a8702cc",
+      "Passed": true,
+      "Actual": null
+    },
+    {
+      "Id": "old-outbox-immutable-payload-1db07a3f-cab9-4ef5-9482-64176fdcde27",
+      "Passed": true,
+      "Actual": null
+    },
+    {
+      "Id": "old-outbox-immutable-payload-0794d0de-1e6a-437b-a42f-4d3284d15ffc",
+      "Passed": true,
+      "Actual": null
+    },
+    {
+      "Id": "old-outbox-immutable-payload-5c701d92-8a4c-44c8-9847-6cda8103e942",
+      "Passed": true,
+      "Actual": null
+    },
+    {
+      "Id": "old-outbox-immutable-payload-e90ef598-432c-4482-bc77-13710a10ab68",
+      "Passed": true,
+      "Actual": null
+    },
+    {
+      "Id": "old-outbox-immutable-payload-873fbacc-ac19-460e-93f8-1d08f435370a",
+      "Passed": true,
+      "Actual": null
+    },
+    {
+      "Id": "old-outbox-immutable-payload-ff5c7c5b-5fe2-47fd-88d9-c0df3c567fee",
+      "Passed": true,
+      "Actual": null
+    },
+    {
+      "Id": "old-outbox-immutable-payload-f280f17d-73b9-4c96-b45d-6e1d659931f2",
+      "Passed": true,
+      "Actual": null
+    },
+    {
+      "Id": "two-recovery-events-only",
+      "Passed": true,
+      "Actual": null
+    },
+    {
+      "Id": "two-expected-recovery-streams",
+      "Passed": true,
+      "Actual": null
+    },
+    {
+      "Id": "recovery-next-stream-version-slot:5263f9e3-ec0b-4d96-a860-dc46c254bfd0",
+      "Passed": true,
+      "Actual": null
+    },
+    {
+      "Id": "recovery-next-stream-version-slot:a8637f86-b856-43da-8920-64781dc94f56",
+      "Passed": true,
+      "Actual": null
+    },
+    {
+      "Id": "one-recovery-transaction",
+      "Passed": true,
+      "Actual": null
+    },
+    {
+      "Id": "no-pending-or-local-conflict",
+      "Passed": true,
+      "Actual": null
+    },
+    {
+      "Id": "125-unique-receipts",
+      "Passed": true,
+      "Actual": null
+    },
+    {
+      "Id": "original119-receipts-full-rows-preserved",
+      "Passed": true,
+      "Actual": null
+    },
+    {
+      "Id": "125-exact-full-terminal-tuples",
+      "Passed": true,
+      "Actual": null
+    },
+    {
+      "Id": "three-exact-remote-offers",
+      "Passed": true,
+      "Actual": null
+    },
+    {
+      "Id": "position-prices10-100-25",
+      "Passed": true,
+      "Actual": null
+    },
+    {
+      "Id": "same-five-remote-slot-identities",
+      "Passed": true,
+      "Actual": null
+    },
+    {
+      "Id": "remote-slot-allowed-feature-recovery-fields-S1",
+      "Passed": true,
+      "Actual": null
+    },
+    {
+      "Id": "remote-slot-current-local-selected-fields-S1",
+      "Passed": true,
+      "Actual": null
+    },
+    {
+      "Id": "remote-slot-allowed-feature-recovery-fields-S3",
+      "Passed": true,
+      "Actual": null
+    },
+    {
+      "Id": "remote-slot-current-local-selected-fields-S3",
+      "Passed": true,
+      "Actual": null
+    },
+    {
+      "Id": "remote-slot-allowed-feature-recovery-fields-S2",
+      "Passed": true,
+      "Actual": null
+    },
+    {
+      "Id": "remote-slot-current-local-selected-fields-S2",
+      "Passed": true,
+      "Actual": null
+    },
+    {
+      "Id": "remote-slot-allowed-feature-recovery-fields-A1",
+      "Passed": true,
+      "Actual": null
+    },
+    {
+      "Id": "remote-slot-current-local-selected-fields-A1",
+      "Passed": true,
+      "Actual": null
+    },
+    {
+      "Id": "remote-slot-allowed-feature-recovery-fields-E3",
+      "Passed": true,
+      "Actual": null
+    },
+    {
+      "Id": "remote-slot-current-local-selected-fields-E3",
+      "Passed": true,
+      "Actual": null
+    },
+    {
+      "Id": "local61audits-preserved-one-recover",
+      "Passed": true,
+      "Actual": null
+    },
+    {
+      "Id": "remote60audit-preserved-now62",
+      "Passed": true,
+      "Actual": null
+    },
+    {
+      "Id": "all-local-audits-projected",
+      "Passed": true,
+      "Actual": null
+    },
+    {
+      "Id": "normal-sidecar-startup-passed",
+      "Passed": true,
+      "Actual": null
+    },
+    {
+      "Id": "normal-flags-exact-data-noMCP-noDev-noInitialize",
+      "Passed": true,
+      "Actual": null
+    },
+    {
+      "Id": "four-actual-mapped-modules-exact",
+      "Passed": true,
+      "Actual": null
+    },
+    {
+      "Id": "normal-maximized-physical-restore2700-minus200",
+      "Passed": true,
+      "Actual": null
+    },
+    {
+      "Id": "one-session-one-normal-close-after120-before240",
+      "Passed": true,
+      "Actual": null
+    },
+    {
+      "Id": "zero-cleanup-workers-providers-scroll",
+      "Passed": true,
+      "Actual": null
+    },
+    {
+      "Id": "operations-drained-disposed",
+      "Passed": true,
+      "Actual": null
+    },
+    {
+      "Id": "identification-only-zeroLIGHT-zeroActuation",
+      "Passed": true,
+      "Actual": null
+    }
+  ],
+  "PrivateAfterExport": {
+    "Path": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\qualification\\desktop\\catalog-allocation-20261128-01\\normal-observer17\\private-exports\\after-normal-smoke01.json",
+    "Sha256": "8465E1FE5B3794E826D67E94B19D5BC6B299174FB8CCC3FAA289290F72FE775D"
+  },
+  "FinancialDigestUnchanged": "FBF7626E8F88C5FC723DDDC4E43A198AC484FB1B183CFD0E88AC8D84208281EC",
+  "MeasuredLifecycleEvents": [
+    {
+      "EventId": "de1168b8-1108-47e8-b0db-7d2029afb3ee",
+      "TransactionId": "398e8115-3f80-40b2-8be8-f6993c84480b",
+      "StreamId": "slot:5263f9e3-ec0b-4d96-a860-dc46c254bfd0",
+      "StreamVersion": 20,
+      "EventType": "ConservativeReuseDeadline",
+      "OperationId": "1faa5e5b-f551-420b-9ecf-22674a2e5045",
+      "PayloadHash": "28063bd1a582605228bdb05247769d1fc699681d8524ea8146f23783a4026bed",
+      "State": 2,
+      "Attempts": 1
+    },
+    {
+      "EventId": "1f42b6d0-8c50-46b5-8a76-0348f0daf817",
+      "TransactionId": "398e8115-3f80-40b2-8be8-f6993c84480b",
+      "StreamId": "slot:a8637f86-b856-43da-8920-64781dc94f56",
+      "StreamVersion": 4,
+      "EventType": "ConservativeReuseDeadline",
+      "OperationId": "1faa5e5b-f551-420b-9ecf-22674a2e5045",
+      "PayloadHash": "b79c1f6ada86a6c2a7f27a54e010ad7bbc02f061ab206a83090bb1544d1d54a4",
+      "State": 2,
+      "Attempts": 1
+    }
+  ],
+  "Prices": {
+    "S1": 10,
+    "S2": 100,
+    "A1": 25
+  },
+  "LocalEventCount": 125,
+  "ExactReceiptCount": 125,
+  "PendingCount": 0,
+  "LocalConflictCount": 0,
+  "RemoteConflictJournal": "Not exported by the sealed observer; no historical remote journal claim. All current local events and terminal receipt tuples agree exactly.",
+  "NoAdditionalAppOpen": true,
+  "NoFinancialStockBusinessCommands": true,
+  "Scope": "Post-judge normal readiness on same retained data, actual automatic120s scheduler, actual native frame and one normal close. Full selected keyed financial/business rows preserved; no credentials/private names in this comparison."
+}

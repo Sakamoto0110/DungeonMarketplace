@@ -1,0 +1,252 @@
+Window: "NEKO MARKETPLACE — Demonstração", App: DungeonMarketplace.Desktop.exe.
+	0 window NEKO MARKETPLACE — Demonstração Secondary Actions: Raise
+		1 title bar (settable, string) Value: NEKO MARKETPLACE — Demonstração
+			2 menu bar System ID: MenuBar
+				3 menu item System
+			4 button Minimize
+			5 button Restore
+			6 button Close
+		7 text N
+		8 text NEKO
+		9 text MARKETPLACE
+		10 button neko-su ID: AccountButton
+			11 text neko-su
+		12 text POSTO DA GUILDA · TERMINAL 01
+		13 text DEMONSTRAÇÃO
+		50 button ID: SpringModeButton
+			51 text ♧
+			52 text Spring
+			53 text Suprimentos
+		54 button ID: LockerModeButton
+			55 text ▦
+			56 text Locker
+			57 text Exemplares
+		58 custom ID: StaffPage
+			59 pane
+				62 text Sistema
+				63 button Sair da conta
+					64 text Sair da conta
+				65 button Estoque
+					66 text Estoque
+				67 button Testes do emulador
+					68 text Testes do emulador
+				69 button Catálogo
+					70 text Catálogo
+				71 button Sincronização
+					72 text Sincronização
+				73 button Retiradas incertas
+					74 text Retiradas incertas
+				75 button Supervisão
+					76 text Supervisão
+				77 button Contas e créditos
+					78 text Contas e créditos
+				79 button Ajuda sobre retiradas e reconciliação
+					80 text Ajuda sobre retiradas e reconciliação
+				81 text Estoque e preços são configurados pela equipe. As ações disponíveis dependem do perfil da sua conta.
+				238 button Atualizar estoque
+					239 text Atualizar estoque
+				240 custom
+					598 text Estoque
+					599 text 1. Catálogo: atualize ou importe, aprove e defina o preço. 2. Estoque: toque em um canal ou porta e aloque o produto se estiver vazio. 3. Adicione as unidades realmente colocadas no terminal. Importar ou alocar não adiciona unidades.
+					600 button Spring
+						601 text Spring
+					602 button Locker
+						603 text Locker
+					604 button A1
+						605 text A1
+					606 button A2
+						607 text A2
+					608 button A3
+						609 text A3
+					610 button A4
+						611 text A4
+					612 button A5
+						613 text A5
+					614 button B1
+						615 text B1
+					616 button B2
+						617 text B2
+					618 button B3
+						619 text B3
+					620 button B4
+						621 text B4
+					622 button B5
+						623 text B5
+					624 button C1
+						625 text C1
+					626 button C2
+						627 text C2
+					628 button C3
+						629 text C3
+					630 button C4
+						631 text C4
+					632 button C5
+						633 text C5
+					634 button D1
+						635 text D1
+					636 button D2
+						637 text D2
+					638 button D3
+						639 text D3
+					640 button D4
+						641 text D4
+					642 button D5
+						643 text D5
+					644 button E1
+						645 text E1
+					646 button E2
+						647 text E2
+					648 button E3
+						649 text E3
+					650 button E4
+						651 text E4
+					652 button E5
+						653 text E5
+					654 text A2 • Goblin
+					655 text Em estoque: 0 • Reservados: 0 • Disponíveis: 0 Capacidade: 1 • Espaço livre: 1 Ativo • Sem retirada em andamento
+					656 text Porta vazia • sem exemplar presente.
+					657 text Produto aprovado e com preço • compatível com esta posição
+					658 combo box
+					659 text 1 exemplar por porta
+					660 text 0 de 1 → 1 de 1
+					661 text Identidade da unidade que será colocada no Locker
+					662 text Nome do exemplar
+					663 text field (edit) (settable, string)
+					664 text Categoria (opcional)
+					665 text field (edit) (settable, string)
+					666 text Pontos de vida (opcional)
+					667 text field (edit) (settable, string)
+					668 text Força (opcional)
+					669 text field (edit) (settable, string)
+					670 text Destreza (opcional)
+					671 text field (edit) (settable, string)
+					672 text Constituição (opcional)
+					673 text field (edit) (settable, string)
+					674 text Inteligência (opcional)
+					675 text field (edit) (settable, string)
+					676 text Sabedoria (opcional)
+					677 text field (edit) (settable, string)
+					678 text Carisma (opcional)
+					679 text field (edit) (settable, string)
+					680 text Observação individual (opcional)
+					681 text field (edit) (settable, string)
+					682 text Observação (opcional)
+					683 text field (edit) (settable, string)
+					684 text
+					685 button Alocar produto na posição vazia
+						686 text Alocar produto na posição vazia
+					687 button Adicionar unidades ao estoque
+						688 text Adicionar unidades ao estoque
+					689 text Operador repõe apenas o produto já alocado. Administrador/Superuser prepara Catálogo e alocação. Retirada pendente, reserva ou posição ocupada bloqueiam alterações. A remoção de conteúdo continua fora desta operação.
+				134 scroll bar (settable, float) Value: 322 ID: VerticalScrollBar
+					135 button (disabled) ID: PART_LineUpButton
+					136 button (disabled) ID: PageUp
+					137 button (disabled) ID: PageDown
+					138 thumb (disabled)
+					139 button (disabled) ID: PART_LineDownButton
+		60 button ← Voltar ID: BackButton
+			61 text ← Voltar
+		21 button ⌂ Início
+			22 text ⌂ Início
+		23 button ♙ Minha conta
+			24 text ♙ Minha conta
+		25 text AMBIENTE DE DEMONSTRAÇÃO
+		26 button ↓
+			27 text ↓
+		48 button Sair da conta ID: SignOutButton
+			49 text Sair da conta
+		28 button ⌁ Sistema ID: StaffButton
+			29 text ⌁ Sistema
+
+Document text: ```
+Sistema
+Sair da conta
+Estoque
+Testes do emulador
+Catálogo
+Sincronização
+Retiradas incertas
+Supervisão
+Contas e créditos
+Ajuda sobre retiradas e reconciliação
+Supervisão • consulte o estado do processo.
+Estoque e preços são configurados pela equipe. As ações disponíveis dependem do perfil da sua conta.
+Pendentes: 49 • conflitos: 0
+Último envio: 25/11/2026 17:26
+ID da transação em conflito
+Motivo da nova tentativa
+Controladores
+Emulador de release • controladores prontos
+Atualizar estoque
+1. Catálogo: atualize ou importe, aprove e defina o preço.
+2. Estoque: toque em um canal ou porta e aloque o produto se estiver vazio.
+3. Adicione as unidades realmente colocadas no terminal. Importar ou alocar não adiciona unidades.
+Spring
+Locker
+A1
+A2
+A3
+A4
+A5
+B1
+B2
+B3
+B4
+B5
+C1
+C2
+C3
+C4
+C5
+D1
+D2
+D3
+D4
+D5
+E1
+E2
+E3
+E4
+E5
+A2 • Goblin
+Em estoque: 0 • Reservados: 0 • Disponíveis: 0
+Capacidade: 1 • Espaço livre: 1
+Ativo • Sem retirada em andamento
+Porta vazia • sem exemplar presente.
+Produto aprovado e com preço • compatível com esta posição
+1 exemplar por porta
+0 de 1 → 1 de 1
+Identidade da unidade que será colocada no Locker
+Nome do exemplar
+Categoria (opcional)
+Pontos de vida (opcional)
+Força (opcional)
+Destreza (opcional)
+Constituição (opcional)
+Inteligência (opcional)
+Sabedoria (opcional)
+Carisma (opcional)
+Observação individual (opcional)
+Observação (opcional)
+Alocar produto na posição vazia
+Adicionar unidades ao estoque
+Operador repõe apenas o produto já alocado. Administrador/Superuser prepara Catálogo e alocação. Retirada pendente, reserva ou posição ocupada bloqueiam alterações. A remoção de conteúdo continua fora desta operação.
+Somente emulador verificado • sem compra, sem alterar estoque ou saldo. Spring: 5 segundos. Locker: 7,5 segundos. Os indicadores acendem no emulador.
+Testar todos • 41 posições
+Spring • 16 canais
+S1
+S2
+S3
+S4
+S5
+S6
+S7
+S8
+S9
+S10
+S11
+S12
+S13
+S14
+S15
+```

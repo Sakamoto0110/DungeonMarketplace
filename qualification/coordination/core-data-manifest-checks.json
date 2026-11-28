@@ -1,0 +1,12 @@
+{
+  "CheckedUtc": "2026-11-24T23:37:26.3827701Z",
+  "SourceFiles": 44,
+  "SourceFailures": 0,
+  "ArtifactFiles": 54,
+  "ArtifactFailures": 0,
+  "PublishedFiles": 47,
+  "PublishedFailures": [],
+  "SuppliedPacketDigestsMatch": true,
+  "IndependentReplay": "In progress",
+  "Acceptance": "Pending independent verdict"
+}

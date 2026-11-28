@@ -1,0 +1,102 @@
+[
+  {
+    "Publication": "fresh-demo-operator-candidate-02",
+    "File": "DungeonMarketplace.Desktop.dll",
+    "Sha256": "AA2EBF7205D8E650D01A9AF7E0DE536CC0EA8B1F2EFA912ED85DDC13631A2CF3"
+  },
+  {
+    "Publication": "fresh-demo-operator-candidate-02",
+    "File": "DungeonMarketplace.Core.dll",
+    "Sha256": "1D78503EAC4E190CAB050371DC10A5FFCC8FBEA6764D6B71100E5AD84DC25187"
+  },
+  {
+    "Publication": "fresh-demo-operator-candidate-02",
+    "File": "DungeonMarketplace.Persistence.dll",
+    "Sha256": "61103C322418A3E33DEFF137EC7B49C350AC21216A2B38C2FBFEDAE22C1D6A39"
+  },
+  {
+    "Publication": "fresh-demo-operator-candidate-02",
+    "File": "DungeonMarketplace.Integrations.dll",
+    "Sha256": "FD1D5EAA4396562710F1E3BCAF3D4E5914E488ADB28F61163786BDA85D832895"
+  },
+  {
+    "Publication": "fresh-demo-operator-candidate-06",
+    "File": "DungeonMarketplace.Desktop.dll",
+    "Sha256": "A391B8FA6A794BD0A05EB4353F055CAFDF6721EFFF298710A258B40643C44C79"
+  },
+  {
+    "Publication": "fresh-demo-operator-candidate-06",
+    "File": "DungeonMarketplace.Core.dll",
+    "Sha256": "1D78503EAC4E190CAB050371DC10A5FFCC8FBEA6764D6B71100E5AD84DC25187"
+  },
+  {
+    "Publication": "fresh-demo-operator-candidate-06",
+    "File": "DungeonMarketplace.Persistence.dll",
+    "Sha256": "61103C322418A3E33DEFF137EC7B49C350AC21216A2B38C2FBFEDAE22C1D6A39"
+  },
+  {
+    "Publication": "fresh-demo-operator-candidate-06",
+    "File": "DungeonMarketplace.Integrations.dll",
+    "Sha256": "FD1D5EAA4396562710F1E3BCAF3D4E5914E488ADB28F61163786BDA85D832895"
+  },
+  {
+    "Publication": "fresh-demo-delivery-20261125-03",
+    "File": "DungeonMarketplace.Desktop.dll",
+    "Sha256": "EDF34676881BFF58DC689C976693FD3C469E8D7F84F59E3C7EFAD4548B2684E5"
+  },
+  {
+    "Publication": "fresh-demo-delivery-20261125-03",
+    "File": "DungeonMarketplace.Core.dll",
+    "Sha256": "1D78503EAC4E190CAB050371DC10A5FFCC8FBEA6764D6B71100E5AD84DC25187"
+  },
+  {
+    "Publication": "fresh-demo-delivery-20261125-03",
+    "File": "DungeonMarketplace.Persistence.dll",
+    "Sha256": "325AA8FCAD2D9B6438AD7F7FC85A7428416C2902D8E878914221FBC6951FC785"
+  },
+  {
+    "Publication": "fresh-demo-delivery-20261125-03",
+    "File": "DungeonMarketplace.Integrations.dll",
+    "Sha256": "1BB4EFCA257806884EDA78035CD4942646EB7AA606D24BAFF05ECE09708BC73D"
+  },
+  {
+    "Publication": "fresh-demo-delivery-20261125-04",
+    "File": "DungeonMarketplace.Desktop.dll",
+    "Sha256": "0E565F9D5A0B66698649758D9C7D0B18FF70BBF5FE9B19C42317A104F97C2050"
+  },
+  {
+    "Publication": "fresh-demo-delivery-20261125-04",
+    "File": "DungeonMarketplace.Core.dll",
+    "Sha256": "1D78503EAC4E190CAB050371DC10A5FFCC8FBEA6764D6B71100E5AD84DC25187"
+  },
+  {
+    "Publication": "fresh-demo-delivery-20261125-04",
+    "File": "DungeonMarketplace.Persistence.dll",
+    "Sha256": "325AA8FCAD2D9B6438AD7F7FC85A7428416C2902D8E878914221FBC6951FC785"
+  },
+  {
+    "Publication": "fresh-demo-delivery-20261125-04",
+    "File": "DungeonMarketplace.Integrations.dll",
+    "Sha256": "1BB4EFCA257806884EDA78035CD4942646EB7AA606D24BAFF05ECE09708BC73D"
+  },
+  {
+    "Publication": "fresh-demo-delivery-20261125-05",
+    "File": "DungeonMarketplace.Desktop.dll",
+    "Sha256": "8C7772032DCF77F504C5C0B0CA4FD8DA85F13615D234C42C9E455FED6F4D65E5"
+  },
+  {
+    "Publication": "fresh-demo-delivery-20261125-05",
+    "File": "DungeonMarketplace.Core.dll",
+    "Sha256": "1D78503EAC4E190CAB050371DC10A5FFCC8FBEA6764D6B71100E5AD84DC25187"
+  },
+  {
+    "Publication": "fresh-demo-delivery-20261125-05",
+    "File": "DungeonMarketplace.Persistence.dll",
+    "Sha256": "325AA8FCAD2D9B6438AD7F7FC85A7428416C2902D8E878914221FBC6951FC785"
+  },
+  {
+    "Publication": "fresh-demo-delivery-20261125-05",
+    "File": "DungeonMarketplace.Integrations.dll",
+    "Sha256": "1BB4EFCA257806884EDA78035CD4942646EB7AA606D24BAFF05ECE09708BC73D"
+  }
+]

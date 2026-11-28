@@ -1,0 +1,18 @@
+{
+  "Utc": "2026-11-25T14:59:54.193Z",
+  "window": {
+    "app": "process:C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\work\\desktop-publish\\fresh-demo-functional-candidate-18\\DungeonMarketplace.Desktop.exe",
+    "id": 8000372,
+    "title": "NEKO MARKETPLACE — Demonstração"
+  },
+  "screenshot": {
+    "height": 893,
+    "id": "screenshot-0",
+    "originX": 2707,
+    "originY": -200,
+    "width": 933,
+    "zIndex": 0
+  },
+  "sha256": "7509e0d89e350a7cf08f8761812cb2182bbdea169b5e8f64fb106182c2a7a599",
+  "facility": "Documented native Screenshot.url, raw original JPEG"
+}

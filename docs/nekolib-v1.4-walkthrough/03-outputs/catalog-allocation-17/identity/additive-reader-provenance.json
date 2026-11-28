@@ -1,0 +1,100 @@
+{
+  "Schema": "DungeonMarketplace.AdditiveReaderBinding/1",
+  "Utc": "2026-11-28T12:15:11.7564783+00:00",
+  "Publication": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\work\\desktop-publish\\fresh-demo-snapshot-tools-20261128-17-bound",
+  "FileCount": 50,
+  "OriginalSnapshot": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\work\\desktop-publish\\fresh-demo-feature-tools-20261128-17-final\\snapshot",
+  "Application": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\work\\desktop-publish\\fresh-demo-delivery-20261128-17",
+  "SourceBuildProviderExecutionPerformed": false,
+  "RequiredReaderAbiIdentical": true,
+  "RequiredReaderMembers": {
+    "DungeonMarketplace.Persistence.FreshDemoConfiguration.get_DatabaseName": "32|System.String|()",
+    "DungeonMarketplace.Persistence.FreshDemoConfiguration.get_SqlConnection": "32|System.String|()",
+    "DungeonMarketplace.Persistence.FreshDemoProvisioner.LoadAsync": "0|System.Threading.Tasks.Task`1<DungeonMarketplace.Persistence.FreshDemoConfiguration>|(System.String)",
+    "DungeonMarketplace.Persistence.FreshDemoConfiguration.get_TerminalId": "32|System.String|()"
+  },
+  "OriginalPersistence": {
+    "Version": "1.0.0.0",
+    "Mvid": "b9f88cd9-215e-48ca-b975-392bb1287741",
+    "Sha256": "F1F18E83B5F29C2ADB1805979C1A4BA43F481C6CB77B2635A6FC76DDA623DA32"
+  },
+  "FinalPersistence": {
+    "Version": "1.0.0.0",
+    "Mvid": "437ed592-f7cf-46b4-91c3-715c9e117da7",
+    "Sha256": "A306E86FB85EF1CF244ADAE9480F32376D1FB7094C76895D143C82A34FC30FD5"
+  },
+  "Reader": {
+    "ConsumerMemberReferences": [
+      {
+        "Type": "DungeonMarketplace.Persistence.FreshDemoProvisioner",
+        "Member": "LoadAsync",
+        "Signature": "000115125D011280A50E"
+      },
+      {
+        "Type": "DungeonMarketplace.Persistence.FreshDemoConfiguration",
+        "Member": "get_SqlConnection",
+        "Signature": "20000E"
+      },
+      {
+        "Type": "DungeonMarketplace.Persistence.FreshDemoConfiguration",
+        "Member": "get_TerminalId",
+        "Signature": "20000E"
+      },
+      {
+        "Type": "DungeonMarketplace.Persistence.FreshDemoConfiguration",
+        "Member": "get_DatabaseName",
+        "Signature": "20000E"
+      }
+    ],
+    "Mvid": "7ff68042-d91c-41cd-8277-0b61e42fb161",
+    "Sha256": "35F7513F610891EE2A10F62F37DFEF645F9B9DF5512B6636682D089C64F403E6"
+  },
+  "DependencyRebindings": [
+    {
+      "Module": "DungeonMarketplace.Core.dll",
+      "PriorSha256": "6C77CD9248384348C71116DC156FC1855B0B05F2D6D2B5C16AAB835146F60DE1",
+      "BoundSha256": "6C77CD9248384348C71116DC156FC1855B0B05F2D6D2B5C16AAB835146F60DE1",
+      "BytesChanged": false
+    },
+    {
+      "Module": "DungeonMarketplace.Persistence.dll",
+      "PriorSha256": "F1F18E83B5F29C2ADB1805979C1A4BA43F481C6CB77B2635A6FC76DDA623DA32",
+      "BoundSha256": "A306E86FB85EF1CF244ADAE9480F32376D1FB7094C76895D143C82A34FC30FD5",
+      "BytesChanged": true
+    }
+  ],
+  "CurrentHelperChecks": [
+    {
+      "Helper": "current",
+      "Module": "DungeonMarketplace.Core.dll",
+      "MatchesFinalApplication": true,
+      "Sha256": "6C77CD9248384348C71116DC156FC1855B0B05F2D6D2B5C16AAB835146F60DE1"
+    },
+    {
+      "Helper": "current",
+      "Module": "DungeonMarketplace.Persistence.dll",
+      "MatchesFinalApplication": true,
+      "Sha256": "A306E86FB85EF1CF244ADAE9480F32376D1FB7094C76895D143C82A34FC30FD5"
+    },
+    {
+      "Helper": "current-probe",
+      "Module": "DungeonMarketplace.Core.dll",
+      "MatchesFinalApplication": true,
+      "Sha256": "6C77CD9248384348C71116DC156FC1855B0B05F2D6D2B5C16AAB835146F60DE1"
+    },
+    {
+      "Helper": "current-probe",
+      "Module": "DungeonMarketplace.Persistence.dll",
+      "MatchesFinalApplication": true,
+      "Sha256": "A306E86FB85EF1CF244ADAE9480F32376D1FB7094C76895D143C82A34FC30FD5"
+    }
+  ],
+  "IntegrationDependency": "Not referenced/present in the original snapshot reader; not added. Current/current-probe also do not depend on Integrations.",
+  "CompatibilityBasis": "Four actual required public signatures resolve to identical named types/assembly version; exact same Core; unchanged snapshot executable/deps/runtimeconfig; reader references only FreshDemoProvisioner.LoadAsync and configuration getters. Candidate01 predates the corrected private ACE INTEGER layout validator and bounded preparation-stage reporting; neither is used by the offers SELECT path.",
+  "PreservedPackagingAttempts": "First PE helper used an extension as an instance method; then an overbroad comparison included private generated state fields and raw token shifts. Those packaging checks failed before any output copy/provider execution; retained logs/diff are not product ABI failures. Only the four actual required named public signatures are acceptance here.",
+  "SelectScope": "offers: DPAPI configuration load, ACE Mode=Read, fixed SELECTs and feature metadata, SQL SELECTs. No AccessStore open, Recover, command/admission/sync/activation call. No arbitrary SQL surface.",
+  "OtherModes": "The existing binary also retains watchdog-status/scan-runtime modes. This packaging does not add capabilities or execute any mode; judge must use the documented offers reader only.",
+  "Limits": "PE MVIDs are file metadata, not loaded-module observations. Judge still owns first execution and actual loaded module verification; no runtime/provider acceptance is claimed here.",
+  "Preserved": "final17 packet/seal/source/app/SDK and original191 feature bundle unchanged; legacy remains intentionally frozen16b.",
+  "Released": true
+}

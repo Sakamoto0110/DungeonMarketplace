@@ -1,0 +1,165 @@
+{
+  "Utc": "2026-11-26T00:15:43.053079+00:00",
+  "Passed": true,
+  "Mode": "query",
+  "Pid": 41848,
+  "Bindings": [
+    {
+      "FullName": "DungeonMarketplace.Core, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null",
+      "LoadedPath": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\tools\\DungeonMarketplace.AdoptionProbe\\bin\\Release\\net9.0-windows\\win-x64\\DungeonMarketplace.Core.dll",
+      "LoadedSha256": "56AA46D42AEBDA3AC5744A01FF2EB7E6740521948CB979AEC5C48AE9AF96FD31",
+      "DeliveredPath": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\work\\desktop-publish\\fresh-demo-delivery-20261125-12\\DungeonMarketplace.Core.dll",
+      "DeliveredSha256": "56AA46D42AEBDA3AC5744A01FF2EB7E6740521948CB979AEC5C48AE9AF96FD31"
+    },
+    {
+      "FullName": "DungeonMarketplace.Persistence, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null",
+      "LoadedPath": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\tools\\DungeonMarketplace.AdoptionProbe\\bin\\Release\\net9.0-windows\\win-x64\\DungeonMarketplace.Persistence.dll",
+      "LoadedSha256": "3154231C2B7ABB66A80D12BD0A320BCBDD353B9C00740C8E7F6318B98502BD17",
+      "DeliveredPath": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\work\\desktop-publish\\fresh-demo-delivery-20261125-12\\DungeonMarketplace.Persistence.dll",
+      "DeliveredSha256": "3154231C2B7ABB66A80D12BD0A320BCBDD353B9C00740C8E7F6318B98502BD17"
+    },
+    {
+      "FullName": "DungeonMarketplace.Integrations, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null",
+      "LoadedPath": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\tools\\DungeonMarketplace.AdoptionProbe\\bin\\Release\\net9.0-windows\\win-x64\\DungeonMarketplace.Integrations.dll",
+      "LoadedSha256": "6FCE02057C404454409E894E36100B06EE3EB0DDFE1A684B9BD2CD4EA61B9DB4",
+      "DeliveredPath": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\work\\desktop-publish\\fresh-demo-delivery-20261125-12\\DungeonMarketplace.Integrations.dll",
+      "DeliveredSha256": "6FCE02057C404454409E894E36100B06EE3EB0DDFE1A684B9BD2CD4EA61B9DB4"
+    },
+    {
+      "FullName": "DungeonMarketplace.Desktop, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null",
+      "LoadedPath": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\tools\\DungeonMarketplace.AdoptionProbe\\bin\\Release\\net9.0-windows\\win-x64\\DungeonMarketplace.Desktop.dll",
+      "LoadedSha256": "3386DB1F3BE847259EFEB5D77324F3F25C71264EA91000E69F824D1FA8057552",
+      "DeliveredPath": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\work\\desktop-publish\\fresh-demo-delivery-20261125-12\\DungeonMarketplace.Desktop.dll",
+      "DeliveredSha256": "3386DB1F3BE847259EFEB5D77324F3F25C71264EA91000E69F824D1FA8057552"
+    }
+  ],
+  "Result": {
+    "Passed": true,
+    "TerminalId": "DMP-FRESH-5b726092ef854519",
+    "DatabaseName": "DungeonMarketplace_FreshDemo_5b726092ef854519",
+    "SelectedIdentity": {
+      "ProductId": "752aecf7-21a9-4292-9f32-cec66beecccf",
+      "SourceKey": "dnd5eapi|2014|equipment|rope-hempen-50-feet",
+      "Name": "Rope, hempen (50 feet)",
+      "Price": 37,
+      "Approved": 1
+    },
+    "Access": {
+      "Passed": true,
+      "Table": "ProductRow",
+      "Structured": {
+        "ProductId": "752aecf7-21a9-4292-9f32-cec66beecccf",
+        "SourceKey": "dnd5eapi|2014|equipment|rope-hempen-50-feet",
+        "Name": "Rope, hempen (50 feet)",
+        "Price": 37,
+        "Approved": 1
+      },
+      "Parameterized": {
+        "ProductId": "752aecf7-21a9-4292-9f32-cec66beecccf",
+        "SourceKey": "dnd5eapi|2014|equipment|rope-hempen-50-feet",
+        "Name": "Rope, hempen (50 feet)",
+        "Price": 37,
+        "Approved": 1
+      },
+      "SameSession": true,
+      "ReversedRawParameterEnumeration": true,
+      "ReadOnlyRepeatedProjection": {
+        "ProductId": "752aecf7-21a9-4292-9f32-cec66beecccf",
+        "SourceKey": "dnd5eapi|2014|equipment|rope-hempen-50-feet",
+        "Name": "Rope, hempen (50 feet)",
+        "Price": 37,
+        "Approved": 1
+      },
+      "AbsentStructuredCount": 0,
+      "AbsentRawCount": 0,
+      "Translated": {
+        "Sql": "SELECT ProductId, SourceKey, Name, Price, Approved FROM ProductRow WHERE SourceKey = @p1 AND ProductId = @p2",
+        "Parameters": {
+          "@p1": "dnd5eapi|2014|equipment|rope-hempen-50-feet",
+          "@p2": "752aecf7-21a9-4292-9f32-cec66beecccf"
+        },
+        "LogicalParameters": [
+          {
+            "Name": "@p1",
+            "Value": "dnd5eapi|2014|equipment|rope-hempen-50-feet",
+            "Table": "ProductRow",
+            "Column": "SourceKey",
+            "SemanticType": "System.String"
+          },
+          {
+            "Name": "@p2",
+            "Value": "752aecf7-21a9-4292-9f32-cec66beecccf",
+            "Table": "ProductRow",
+            "Column": "ProductId",
+            "SemanticType": "System.String"
+          }
+        ]
+      },
+      "ParameterizedSql": "SELECT [ProductId],[SourceKey],[Name],[Price],[Approved] FROM [ProductRow] WHERE [SourceKey]=@p1 AND [ProductId]=@p2",
+      "ParameterizedValues": {
+        "@p2": "752aecf7-21a9-4292-9f32-cec66beecccf",
+        "@p1": "dnd5eapi|2014|equipment|rope-hempen-50-feet"
+      }
+    },
+    "SqlServer": {
+      "Passed": true,
+      "Table": "DmpProductRow",
+      "Structured": {
+        "ProductId": "752aecf7-21a9-4292-9f32-cec66beecccf",
+        "SourceKey": "dnd5eapi|2014|equipment|rope-hempen-50-feet",
+        "Name": "Rope, hempen (50 feet)",
+        "Price": 37,
+        "Approved": 1
+      },
+      "Parameterized": {
+        "ProductId": "752aecf7-21a9-4292-9f32-cec66beecccf",
+        "SourceKey": "dnd5eapi|2014|equipment|rope-hempen-50-feet",
+        "Name": "Rope, hempen (50 feet)",
+        "Price": 37,
+        "Approved": 1
+      },
+      "SameSession": true,
+      "ReversedRawParameterEnumeration": true,
+      "ReadOnlyRepeatedProjection": {
+        "ProductId": "752aecf7-21a9-4292-9f32-cec66beecccf",
+        "SourceKey": "dnd5eapi|2014|equipment|rope-hempen-50-feet",
+        "Name": "Rope, hempen (50 feet)",
+        "Price": 37,
+        "Approved": 1
+      },
+      "AbsentStructuredCount": 0,
+      "AbsentRawCount": 0,
+      "Translated": {
+        "Sql": "SELECT ProductId, SourceKey, Name, Price, Approved FROM DmpProductRow WHERE SourceKey = @p1 AND ProductId = @p2",
+        "Parameters": {
+          "@p1": "dnd5eapi|2014|equipment|rope-hempen-50-feet",
+          "@p2": "752aecf7-21a9-4292-9f32-cec66beecccf"
+        },
+        "LogicalParameters": [
+          {
+            "Name": "@p1",
+            "Value": "dnd5eapi|2014|equipment|rope-hempen-50-feet",
+            "Table": "DmpProductRow",
+            "Column": "SourceKey",
+            "SemanticType": "System.String"
+          },
+          {
+            "Name": "@p2",
+            "Value": "752aecf7-21a9-4292-9f32-cec66beecccf",
+            "Table": "DmpProductRow",
+            "Column": "ProductId",
+            "SemanticType": "System.String"
+          }
+        ]
+      },
+      "ParameterizedSql": "SELECT [ProductId],[SourceKey],[Name],[Price],[Approved] FROM [DmpProductRow] WHERE [SourceKey]=@p1 AND [ProductId]=@p2",
+      "ParameterizedValues": {
+        "@p2": "752aecf7-21a9-4292-9f32-cec66beecccf",
+        "@p1": "dnd5eapi|2014|equipment|rope-hempen-50-feet"
+      }
+    },
+    "Dml": 0,
+    "HardwareTx": 0,
+    "Decision": "Keep QueryBuilder as an isolated adoption experiment: the equivalent parameterized simple read works on both providers/sessions; no normal query changed and no broad rewrite justified."
+  }
+}

@@ -1,0 +1,149 @@
+{
+  "Schema": "DungeonMarketplace.RootNormalSelectedComparison/1",
+  "Utc": "2026-11-28T13:24:38.0729057Z",
+  "Passed": true,
+  "Checks": 30,
+  "Results": [
+    {
+      "Name": "Local.AccountRow unchanged",
+      "Passed": true
+    },
+    {
+      "Name": "Local.LedgerRow unchanged",
+      "Passed": true
+    },
+    {
+      "Name": "Local.HoldRow unchanged",
+      "Passed": true
+    },
+    {
+      "Name": "Local.PurchaseRow unchanged",
+      "Passed": true
+    },
+    {
+      "Name": "Local.UnitRow unchanged",
+      "Passed": true
+    },
+    {
+      "Name": "Local.AttemptRow unchanged",
+      "Passed": true
+    },
+    {
+      "Name": "Local.MovementRow unchanged",
+      "Passed": true
+    },
+    {
+      "Name": "Local.ResolutionRow unchanged",
+      "Passed": true
+    },
+    {
+      "Name": "Local.ProductRow unchanged",
+      "Passed": true
+    },
+    {
+      "Name": "Local.ExemplarRow unchanged",
+      "Passed": true
+    },
+    {
+      "Name": "Local.PriceRow unchanged",
+      "Passed": true
+    },
+    {
+      "Name": "Local.EvidenceRow unchanged",
+      "Passed": true
+    },
+    {
+      "Name": "Remote.DmpLedgerRow unchanged",
+      "Passed": true
+    },
+    {
+      "Name": "Remote.DmpMovementRow unchanged",
+      "Passed": true
+    },
+    {
+      "Name": "Remote.DmpPurchaseRow unchanged",
+      "Passed": true
+    },
+    {
+      "Name": "Remote.DmpUnitRow unchanged",
+      "Passed": true
+    },
+    {
+      "Name": "Remote.DmpHoldRow unchanged",
+      "Passed": true
+    },
+    {
+      "Name": "Remote.DmpAccountProjectionRow unchanged",
+      "Passed": true
+    },
+    {
+      "Name": "Remote.DmpProductRow unchanged",
+      "Passed": true
+    },
+    {
+      "Name": "Remote.DmpCatalogMaster unchanged",
+      "Passed": true
+    },
+    {
+      "Name": "Remote.DmpExemplarRow unchanged",
+      "Passed": true
+    },
+    {
+      "Name": "Original119 local event rows unchanged",
+      "Passed": true
+    },
+    {
+      "Name": "Original119 SQL receipt tuples unchanged",
+      "Passed": true
+    },
+    {
+      "Name": "Exactly2 measured ConservativeReuseDeadline smoke events",
+      "Passed": true
+    },
+    {
+      "Name": "Exactly125 local and remote events",
+      "Passed": true
+    },
+    {
+      "Name": "All125 outbox rows acknowledged",
+      "Passed": true
+    },
+    {
+      "Name": "All125 exact terminal-bound six-field receipt tuples",
+      "Passed": true
+    },
+    {
+      "Name": "Three local offers unchanged since activation",
+      "Passed": true
+    },
+    {
+      "Name": "Three remote offers exactly match local",
+      "Passed": true
+    },
+    {
+      "Name": "All three observers completed with exclusive read binding",
+      "Passed": true
+    }
+  ],
+  "BaselineEvents": 119,
+  "ActivationEvents": 4,
+  "MeasuredRecoveryEvents": 2,
+  "FinalLocalEvents": 125,
+  "FinalExactSqlReceipts": 125,
+  "Pending": 0,
+  "Source": "Three sealed-observer private exports, no provider access or business actions by coordinator",
+  "SnapshotSha256": [
+    {
+      "Name": "after-activation01.json",
+      "Sha256": "BD89FF9B293EA59F548B4BEA39228F93286B7C6F047848F36F2375701AFFD228"
+    },
+    {
+      "Name": "after-normal-smoke01.json",
+      "Sha256": "8465E1FE5B3794E826D67E94B19D5BC6B299174FB8CCC3FAA289290F72FE775D"
+    },
+    {
+      "Name": "before-activation01.json",
+      "Sha256": "A2D2EAE43595F8593A2F123B7FE66FFC3034E6BFBBB9C7396DAE7A772BF75121"
+    }
+  ]
+}

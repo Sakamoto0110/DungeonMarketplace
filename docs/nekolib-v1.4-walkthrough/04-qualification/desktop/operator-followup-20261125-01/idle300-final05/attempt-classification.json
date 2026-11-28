@@ -1,0 +1,9 @@
+{
+  "RecordedUtc": "2026-11-25T20:08:25.1411887+00:00",
+  "Attempt": "idle300-final05",
+  "Classification": "Incomplete qualification lifetime; not a product300s failure or pass",
+  "Cause": "Invoker incorrectly supplied AutomaticQualificationClose, enabling inherited18second smoke close",
+  "ScenarioResultsPresent": false,
+  "Correction": "Next attempt omits AutomaticQualificationClose; campaign self-closes after its bounded300s observation",
+  "ProductInputsChanged": false
+}

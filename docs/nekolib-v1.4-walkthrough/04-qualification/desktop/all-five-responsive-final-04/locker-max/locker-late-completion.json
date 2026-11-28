@@ -1,0 +1,7 @@
+{
+  "DifferentSlotLateResultRejected": true,
+  "SameSlotOlderRequestRejected": true,
+  "AppliedRequest": 5,
+  "CurrentRequest": 5,
+  "Scope": "Read-only actual catalog/exemplar/image loads with controlled completion gates"
+}

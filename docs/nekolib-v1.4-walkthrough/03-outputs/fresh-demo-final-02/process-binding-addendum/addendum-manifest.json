@@ -1,0 +1,62 @@
+[
+  {
+    "Path": "configuration-and-trigger-binding.json",
+    "Bytes": 7529,
+    "Sha256": "6FC0AB184BA780CD56ED31A5C52C440600B3DE01261E29D67553E217C91872D8"
+  },
+  {
+    "Path": "ConsumerMethodMetadata.cs",
+    "Bytes": 10401,
+    "Sha256": "E141D729539ED4276C5CBB84C34089EBAA759F8004CB07EA158346907AED222B"
+  },
+  {
+    "Path": "final-observed-watchdog-settings.json",
+    "Bytes": 471,
+    "Sha256": "D3BF561B2F0C4DC23B9CD4CC16634F82077A85A44EDE784F5E461CEB0F17A934"
+  },
+  {
+    "Path": "fresh-demo-delivery-20261125-02.methods.json",
+    "Bytes": 3937565,
+    "Sha256": "B1838CEF0A349656944FD7AED299656C05B0C747D6CCF4939D01DC344253D56B"
+  },
+  {
+    "Path": "fresh-demo-functional-candidate-05.methods.json",
+    "Bytes": 2562451,
+    "Sha256": "C29877CC003F6F6D6B21C80FF5B203B80B5018243C88F75E135ED76D9C50520F"
+  },
+  {
+    "Path": "fresh-demo-functional-candidate-06.methods.json",
+    "Bytes": 2637806,
+    "Sha256": "F0A6DA6A319D541A93D301DC59CA49B25E99C478FAF3AF292BD3F39FFA3A42CB"
+  },
+  {
+    "Path": "fresh-demo-functional-candidate-08.methods.json",
+    "Bytes": 2809710,
+    "Sha256": "6D7C183F6D22FCF4C512FF028C57C1622C0406AC9AD20A7F83AD330EA29F74D5"
+  },
+  {
+    "Path": "fresh-demo-functional-candidate-09.methods.json",
+    "Bytes": 2897584,
+    "Sha256": "5A71870251E77B32F9BD8B9A4BCC888490919F60B134F078478567D9F2B897E7"
+  },
+  {
+    "Path": "process-binding-note.md",
+    "Bytes": 7084,
+    "Sha256": "AB57DC54E0261C52B072346E3806D16982BE8078CEA9503218CD277284C6B7EA"
+  },
+  {
+    "Path": "release-dependency-binding.json",
+    "Bytes": 26157,
+    "Sha256": "FE4F250B965DC1375A42DDD68658A3D2D6EDFF96A881C40E8B81A7309863DCF8"
+  },
+  {
+    "Path": "retained-consumer-inputs.json",
+    "Bytes": 1881,
+    "Sha256": "7EF1F2D8766770ADEC92A201F40D8295718C44172190360C3BB50563BA475F06"
+  },
+  {
+    "Path": "same-name-comparison.json",
+    "Bytes": 302589,
+    "Sha256": "3DE34757342A35DBD550A8287023ECCF0BAF71022BA323CF78AD63112C2E6723"
+  }
+]

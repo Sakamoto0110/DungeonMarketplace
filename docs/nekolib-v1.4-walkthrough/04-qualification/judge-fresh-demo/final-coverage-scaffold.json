@@ -1,0 +1,845 @@
+{
+  "PreparedUtc": "2026-11-25T16:34:35.0328124+00:00",
+  "Scope": "Coverage scaffold only, not a run or verdict. Historical requirement durations are overridden by final-artifact-replay-plan.md: Spring5000/Locker7500/error5000.",
+  "RequirementSource": "qualification\\contracts\\matrix.md",
+  "RequirementSourceSha256": "7961D1A6A95813E8A38E6B59D330B03B74573B1114662FEBC07229194863C230",
+  "CaseCount": 49,
+  "Cases": [
+    {
+      "Id": "F01",
+      "Title": "Core",
+      "Requirement": "Same operation/unit correlation across business/navigation/sinks; optional null observer identical effects",
+      "Verdict": "Pending",
+      "ImplementationClassification": null,
+      "OwnExecution": "Not started",
+      "SavedEvidence": [],
+      "RelevantSourceBinding": [],
+      "Artifact": null,
+      "Fixture": null,
+      "Dependencies": [],
+      "HistoricalAttempts": [],
+      "Limits": [
+        "Awaiting exact final handoff and runtime release."
+      ]
+    },
+    {
+      "Id": "F02",
+      "Title": "Logging",
+      "Requirement": "Bounded rolling/recent logs/flush; seeded synthetic secret scan incl. exceptions",
+      "Verdict": "Pending",
+      "ImplementationClassification": null,
+      "OwnExecution": "Not started",
+      "SavedEvidence": [],
+      "RelevantSourceBinding": [],
+      "Artifact": null,
+      "Fixture": null,
+      "Dependencies": [],
+      "HistoricalAttempts": [],
+      "Limits": [
+        "Awaiting exact final handoff and runtime release."
+      ]
+    },
+    {
+      "Id": "F03",
+      "Title": "Telemetry",
+      "Requirement": "Reservation/dispatch/settle/sync timing; one terminal, retry distinguished from delivery",
+      "Verdict": "Pending",
+      "ImplementationClassification": null,
+      "OwnExecution": "Not started",
+      "SavedEvidence": [],
+      "RelevantSourceBinding": [],
+      "Artifact": null,
+      "Fixture": null,
+      "Dependencies": [],
+      "HistoricalAttempts": [],
+      "Limits": [
+        "Awaiting exact final handoff and runtime release."
+      ]
+    },
+    {
+      "Id": "F04",
+      "Title": "Inspection",
+      "Requirement": "Safe bounded/partial read-only snapshot; slow/unavailable provider/disposal",
+      "Verdict": "Pending",
+      "ImplementationClassification": null,
+      "OwnExecution": "Not started",
+      "SavedEvidence": [],
+      "RelevantSourceBinding": [],
+      "Artifact": null,
+      "Fixture": null,
+      "Dependencies": [],
+      "HistoricalAttempts": [],
+      "Limits": [
+        "Awaiting exact final handoff and runtime release."
+      ]
+    },
+    {
+      "Id": "F05",
+      "Title": "Diagnostics",
+      "Requirement": "Single fatal incident; bundle/partial/failed contributor evidence, safe contents",
+      "Verdict": "Pending",
+      "ImplementationClassification": null,
+      "OwnExecution": "Not started",
+      "SavedEvidence": [],
+      "RelevantSourceBinding": [],
+      "Artifact": null,
+      "Fixture": null,
+      "Dependencies": [],
+      "HistoricalAttempts": [],
+      "Limits": [
+        "Awaiting exact final handoff and runtime release."
+      ]
+    },
+    {
+      "Id": "F06",
+      "Title": "Diagnostics.Windows",
+      "Requirement": "WPF hook ownership; recoverable same PID/fatal new PID; scoped disposal; dump only on confirmed synthetic dump",
+      "Verdict": "Pending",
+      "ImplementationClassification": null,
+      "OwnExecution": "Not started",
+      "SavedEvidence": [],
+      "RelevantSourceBinding": [],
+      "Artifact": null,
+      "Fixture": null,
+      "Dependencies": [],
+      "HistoricalAttempts": [],
+      "Limits": [
+        "Awaiting exact final handoff and runtime release."
+      ]
+    },
+    {
+      "Id": "F07",
+      "Title": "Http",
+      "Requirement": "Actual potion typed member + level-one spell + goblin import; dedup/localization/zero stock/cache/offline; 404/429/timeout/malformed fixtures",
+      "Verdict": "Pending",
+      "ImplementationClassification": null,
+      "OwnExecution": "Not started",
+      "SavedEvidence": [],
+      "RelevantSourceBinding": [],
+      "Artifact": null,
+      "Fixture": null,
+      "Dependencies": [],
+      "HistoricalAttempts": [],
+      "Limits": [
+        "Awaiting exact final handoff and runtime release."
+      ]
+    },
+    {
+      "Id": "F08",
+      "Title": "Navigation",
+      "Requirement": "Three reuse/load policies, selection/auth/back/guards, idle/reset, no cross-user data",
+      "Verdict": "Pending",
+      "ImplementationClassification": null,
+      "OwnExecution": "Not started",
+      "SavedEvidence": [],
+      "RelevantSourceBinding": [],
+      "Artifact": null,
+      "Fixture": null,
+      "Dependencies": [],
+      "HistoricalAttempts": [],
+      "Limits": [
+        "Awaiting exact final handoff and runtime release."
+      ]
+    },
+    {
+      "Id": "F09",
+      "Title": "Navigation.Wpf",
+      "Requirement": "Native focus/touch/nested input block/IsEnabled/mask/popover/shutdown; actual coordinates per PID",
+      "Verdict": "Pending",
+      "ImplementationClassification": null,
+      "OwnExecution": "Not started",
+      "SavedEvidence": [],
+      "RelevantSourceBinding": [],
+      "Artifact": null,
+      "Fixture": null,
+      "Dependencies": [],
+      "HistoricalAttempts": [],
+      "Limits": [
+        "Awaiting exact final handoff and runtime release."
+      ]
+    },
+    {
+      "Id": "F10",
+      "Title": "Data",
+      "Requirement": "Real ACE reserve/settle/rollback/race/parameter ordering + SQL receipt transaction/lost ACK",
+      "Verdict": "Pending",
+      "ImplementationClassification": null,
+      "OwnExecution": "Not started",
+      "SavedEvidence": [],
+      "RelevantSourceBinding": [],
+      "Artifact": null,
+      "Fixture": null,
+      "Dependencies": [],
+      "HistoricalAttempts": [],
+      "Limits": [
+        "Awaiting exact final handoff and runtime release."
+      ]
+    },
+    {
+      "Id": "F11",
+      "Title": "Mvvm",
+      "Requirement": "Actual property/command state, direct invalid-role/quantity bypass rejection, late results",
+      "Verdict": "Pending",
+      "ImplementationClassification": null,
+      "OwnExecution": "Not started",
+      "SavedEvidence": [],
+      "RelevantSourceBinding": [],
+      "Artifact": null,
+      "Fixture": null,
+      "Dependencies": [],
+      "HistoricalAttempts": [],
+      "Limits": [
+        "Awaiting exact final handoff and runtime release."
+      ]
+    },
+    {
+      "Id": "F12",
+      "Title": "Devices",
+      "Requirement": "Codec/fake/loopback/emulator separately; exact TX/unit, timing, wrong/partial/late/reconnect and holds",
+      "Verdict": "Pending",
+      "ImplementationClassification": null,
+      "OwnExecution": "Not started",
+      "SavedEvidence": [],
+      "RelevantSourceBinding": [],
+      "Artifact": null,
+      "Fixture": null,
+      "Dependencies": [],
+      "HistoricalAttempts": [],
+      "Limits": [
+        "Awaiting exact final handoff and runtime release."
+      ]
+    },
+    {
+      "Id": "F13",
+      "Title": "Pipes",
+      "Requirement": "Real distinct Host PID structured ping/status and bounded unavailable path; read-only",
+      "Verdict": "Pending",
+      "ImplementationClassification": null,
+      "OwnExecution": "Not started",
+      "SavedEvidence": [],
+      "RelevantSourceBinding": [],
+      "Artifact": null,
+      "Fixture": null,
+      "Dependencies": [],
+      "HistoricalAttempts": [],
+      "Limits": [
+        "Awaiting exact final handoff and runtime release."
+      ]
+    },
+    {
+      "Id": "F14",
+      "Title": "Watchdog",
+      "Requirement": "Fatal/forced/sustained-hang replacement once; short stall/modal negatives; clean session/position/cleanup",
+      "Verdict": "Pending",
+      "ImplementationClassification": null,
+      "OwnExecution": "Not started",
+      "SavedEvidence": [],
+      "RelevantSourceBinding": [],
+      "Artifact": null,
+      "Fixture": null,
+      "Dependencies": [],
+      "HistoricalAttempts": [],
+      "Limits": [
+        "Awaiting exact final handoff and runtime release."
+      ]
+    },
+    {
+      "Id": "F15",
+      "Title": "Host",
+      "Requirement": "Exact package/TFM/RID/payload/runtime/handshake/status/restart/clean stop",
+      "Verdict": "Pending",
+      "ImplementationClassification": null,
+      "OwnExecution": "Not started",
+      "SavedEvidence": [],
+      "RelevantSourceBinding": [],
+      "Artifact": null,
+      "Fixture": null,
+      "Dependencies": [],
+      "HistoricalAttempts": [],
+      "Limits": [
+        "Awaiting exact final handoff and runtime release."
+      ]
+    },
+    {
+      "Id": "B01",
+      "Title": "Restore graph/one entry/window/Host/dependencies/roles/canary coverage",
+      "Requirement": "Restore graph/one entry/window/Host/dependencies/roles/canary coverage",
+      "Verdict": "Pending",
+      "ImplementationClassification": null,
+      "OwnExecution": "Not started",
+      "SavedEvidence": [],
+      "RelevantSourceBinding": [],
+      "Artifact": null,
+      "Fixture": null,
+      "Dependencies": [],
+      "HistoricalAttempts": [],
+      "Limits": [
+        "Awaiting exact final handoff and runtime release."
+      ]
+    },
+    {
+      "Id": "B02",
+      "Title": "Two Ana accounts/distinct usernames/emails/same password; duplicate constraints; 1,000 once/restart/login/roles/own history",
+      "Requirement": "Two Ana accounts/distinct usernames/emails/same password; duplicate constraints; 1,000 once/restart/login/roles/own history",
+      "Verdict": "Pending",
+      "ImplementationClassification": null,
+      "OwnExecution": "Not started",
+      "SavedEvidence": [],
+      "RelevantSourceBinding": [],
+      "Artifact": null,
+      "Fixture": null,
+      "Dependencies": [],
+      "HistoricalAttempts": [],
+      "Limits": [
+        "Awaiting exact final handoff and runtime release."
+      ]
+    },
+    {
+      "Id": "B03",
+      "Title": "Idle/Home/Spring/Locker, nested auth and preserved quote/quantity, revalidation/focus/video fallback/input timeout",
+      "Requirement": "Idle/Home/Spring/Locker, nested auth and preserved quote/quantity, revalidation/focus/video fallback/input timeout",
+      "Verdict": "Pending",
+      "ImplementationClassification": null,
+      "OwnExecution": "Not started",
+      "SavedEvidence": [],
+      "RelevantSourceBinding": [],
+      "Artifact": null,
+      "Fixture": null,
+      "Dependencies": [],
+      "HistoricalAttempts": [],
+      "Limits": [
+        "Awaiting exact final handoff and runtime release."
+      ]
+    },
+    {
+      "Id": "B04",
+      "Title": "Import/approve/allocate/replenish/overfill/audit/disable/test, durable exemplar and historical prices",
+      "Requirement": "Import/approve/allocate/replenish/overfill/audit/disable/test, durable exemplar and historical prices",
+      "Verdict": "Pending",
+      "ImplementationClassification": null,
+      "OwnExecution": "Not started",
+      "SavedEvidence": [],
+      "RelevantSourceBinding": [],
+      "Artifact": null,
+      "Fixture": null,
+      "Dependencies": [],
+      "HistoricalAttempts": [],
+      "Limits": [
+        "Awaiting exact final handoff and runtime release."
+      ]
+    },
+    {
+      "Id": "B05",
+      "Title": "Spring buy 3/reject 4; insufficient credit/empty/unknown/failure/partial/concurrent; Locker uncollected/unknown; D10 role/evidence/replay/conflict",
+      "Requirement": "Spring buy 3/reject 4; insufficient credit/empty/unknown/failure/partial/concurrent; Locker uncollected/unknown; D10 role/evidence/replay/conflict",
+      "Verdict": "Pending",
+      "ImplementationClassification": null,
+      "OwnExecution": "Not started",
+      "SavedEvidence": [],
+      "RelevantSourceBinding": [],
+      "Artifact": null,
+      "Fixture": null,
+      "Dependencies": [],
+      "HistoricalAttempts": [],
+      "Limits": [
+        "Awaiting exact final handoff and runtime release."
+      ]
+    },
+    {
+      "Id": "B06",
+      "Title": "Ten sync cases + X06–X08/X13/X16, real Access/SQL ID/version/receipt convergence",
+      "Requirement": "Ten sync cases + X06–X08/X13/X16, real Access/SQL ID/version/receipt convergence",
+      "Verdict": "Pending",
+      "ImplementationClassification": null,
+      "OwnExecution": "Not started",
+      "SavedEvidence": [],
+      "RelevantSourceBinding": [],
+      "Artifact": null,
+      "Fixture": null,
+      "Dependencies": [],
+      "HistoricalAttempts": [],
+      "Limits": [
+        "Awaiting exact final handoff and runtime release."
+      ]
+    },
+    {
+      "Id": "B07",
+      "Title": "X01–X17, clean shell/recovery/no repeat TX/no duplicate charge",
+      "Requirement": "X01–X17, clean shell/recovery/no repeat TX/no duplicate charge",
+      "Verdict": "Pending",
+      "ImplementationClassification": null,
+      "OwnExecution": "Not started",
+      "SavedEvidence": [],
+      "RelevantSourceBinding": [],
+      "Artifact": null,
+      "Fixture": null,
+      "Dependencies": [],
+      "HistoricalAttempts": [],
+      "Limits": [
+        "Awaiting exact final handoff and runtime release."
+      ]
+    },
+    {
+      "Id": "X01",
+      "Title": "Fatal dispatcher after durable marker; one report/replacement; Unknown/no resend",
+      "Requirement": "Fatal dispatcher after durable marker; one report/replacement; Unknown/no resend",
+      "Verdict": "Pending",
+      "ImplementationClassification": null,
+      "OwnExecution": "Not started",
+      "SavedEvidence": [],
+      "RelevantSourceBinding": [],
+      "Artifact": null,
+      "Fixture": null,
+      "Dependencies": [],
+      "HistoricalAttempts": [],
+      "Limits": [
+        "Awaiting exact final handoff and runtime release."
+      ]
+    },
+    {
+      "Id": "X02",
+      "Title": "Truly unhandled worker; prior rows intact; new PID/no extra TX",
+      "Requirement": "Truly unhandled worker; prior rows intact; new PID/no extra TX",
+      "Verdict": "Pending",
+      "ImplementationClassification": null,
+      "OwnExecution": "Not started",
+      "SavedEvidence": [],
+      "RelevantSourceBinding": [],
+      "Artifact": null,
+      "Fixture": null,
+      "Dependencies": [],
+      "HistoricalAttempts": [],
+      "Limits": [
+        "Awaiting exact final handoff and runtime release."
+      ]
+    },
+    {
+      "Id": "X03",
+      "Title": "Kill only owned consumer after Access commit; durable reopen/one replay/new PID",
+      "Requirement": "Kill only owned consumer after Access commit; durable reopen/one replay/new PID",
+      "Verdict": "Pending",
+      "ImplementationClassification": null,
+      "OwnExecution": "Not started",
+      "SavedEvidence": [],
+      "RelevantSourceBinding": [],
+      "Artifact": null,
+      "Fixture": null,
+      "Dependencies": [],
+      "HistoricalAttempts": [],
+      "Limits": [
+        "Awaiting exact final handoff and runtime release."
+      ]
+    },
+    {
+      "Id": "X04",
+      "Title": "Recoverable refresh; same PID/last usable catalog/zero money-stock-TX",
+      "Requirement": "Recoverable refresh; same PID/last usable catalog/zero money-stock-TX",
+      "Verdict": "Pending",
+      "ImplementationClassification": null,
+      "OwnExecution": "Not started",
+      "SavedEvidence": [],
+      "RelevantSourceBinding": [],
+      "Artifact": null,
+      "Fixture": null,
+      "Dependencies": [],
+      "HistoricalAttempts": [],
+      "Limits": [
+        "Awaiting exact final handoff and runtime release."
+      ]
+    },
+    {
+      "Id": "X05",
+      "Title": "Sustained native hang after grace; Host status/reason/new PID; short stall/modal retain PID",
+      "Requirement": "Sustained native hang after grace; Host status/reason/new PID; short stall/modal retain PID",
+      "Verdict": "Pending",
+      "ImplementationClassification": null,
+      "OwnExecution": "Not started",
+      "SavedEvidence": [],
+      "RelevantSourceBinding": [],
+      "Artifact": null,
+      "Fixture": null,
+      "Dependencies": [],
+      "HistoricalAttempts": [],
+      "Limits": [
+        "Awaiting exact final handoff and runtime release."
+      ]
+    },
+    {
+      "Id": "X06",
+      "Title": "Client SQL unavailable at boot/mid-sync; local sale/outbox then one remote effect; server preserved",
+      "Requirement": "Client SQL unavailable at boot/mid-sync; local sale/outbox then one remote effect; server preserved",
+      "Verdict": "Pending",
+      "ImplementationClassification": null,
+      "OwnExecution": "Not started",
+      "SavedEvidence": [],
+      "RelevantSourceBinding": [],
+      "Artifact": null,
+      "Fixture": null,
+      "Dependencies": [],
+      "HistoricalAttempts": [],
+      "Limits": [
+        "Awaiting exact final handoff and runtime release."
+      ]
+    },
+    {
+      "Id": "X07",
+      "Title": "Disposable Access unavailable; degraded/zero writes/TX/SQL bypass",
+      "Requirement": "Disposable Access unavailable; degraded/zero writes/TX/SQL bypass",
+      "Verdict": "Pending",
+      "ImplementationClassification": null,
+      "OwnExecution": "Not started",
+      "SavedEvidence": [],
+      "RelevantSourceBinding": [],
+      "Artifact": null,
+      "Fixture": null,
+      "Dependencies": [],
+      "HistoricalAttempts": [],
+      "Limits": [
+        "Awaiting exact final handoff and runtime release."
+      ]
+    },
+    {
+      "Id": "X08",
+      "Title": "Pre-reserve commit failure rolls back/zero TX; post-send settle failure retains marker/holds",
+      "Requirement": "Pre-reserve commit failure rolls back/zero TX; post-send settle failure retains marker/holds",
+      "Verdict": "Pending",
+      "ImplementationClassification": null,
+      "OwnExecution": "Not started",
+      "SavedEvidence": [],
+      "RelevantSourceBinding": [],
+      "Artifact": null,
+      "Fixture": null,
+      "Dependencies": [],
+      "HistoricalAttempts": [],
+      "Limits": [
+        "Awaiting exact final handoff and runtime release."
+      ]
+    },
+    {
+      "Id": "X09",
+      "Title": "Independently proven pre-send failure; zero TX/release/no debit",
+      "Requirement": "Independently proven pre-send failure; zero TX/release/no debit",
+      "Verdict": "Pending",
+      "ImplementationClassification": null,
+      "OwnExecution": "Not started",
+      "SavedEvidence": [],
+      "RelevantSourceBinding": [],
+      "Artifact": null,
+      "Fixture": null,
+      "Dependencies": [],
+      "HistoricalAttempts": [],
+      "Limits": [
+        "Awaiting exact final handoff and runtime release."
+      ]
+    },
+    {
+      "Id": "X10",
+      "Title": "Peer consumes/suppresses ACK; one TX/Unknown/holds",
+      "Requirement": "Peer consumes/suppresses ACK; one TX/Unknown/holds",
+      "Verdict": "Pending",
+      "ImplementationClassification": null,
+      "OwnExecution": "Not started",
+      "SavedEvidence": [],
+      "RelevantSourceBinding": [],
+      "Artifact": null,
+      "Fixture": null,
+      "Dependencies": [],
+      "HistoricalAttempts": [],
+      "Limits": [
+        "Awaiting exact final handoff and runtime release."
+      ]
+    },
+    {
+      "Id": "X11",
+      "Title": "Late generic A OK/mismatched B seq; no wrong settlement; fenced readiness",
+      "Requirement": "Late generic A OK/mismatched B seq; no wrong settlement; fenced readiness",
+      "Verdict": "Pending",
+      "ImplementationClassification": null,
+      "OwnExecution": "Not started",
+      "SavedEvidence": [],
+      "RelevantSourceBinding": [],
+      "Artifact": null,
+      "Fixture": null,
+      "Dependencies": [],
+      "HistoricalAttempts": [],
+      "Limits": [
+        "Awaiting exact final handoff and runtime release."
+      ]
+    },
+    {
+      "Id": "X12",
+      "Title": "Post-send crash or ACK/local commit gap; one TX/Unknown/no replay",
+      "Requirement": "Post-send crash or ACK/local commit gap; one TX/Unknown/no replay",
+      "Verdict": "Pending",
+      "ImplementationClassification": null,
+      "OwnExecution": "Not started",
+      "SavedEvidence": [],
+      "RelevantSourceBinding": [],
+      "Artifact": null,
+      "Fixture": null,
+      "Dependencies": [],
+      "HistoricalAttempts": [],
+      "Limits": [
+        "Awaiting exact final handoff and runtime release."
+      ]
+    },
+    {
+      "Id": "X13",
+      "Title": "SQL receipt+effect commit/ACK loss; matching ID/hash one effect on restart",
+      "Requirement": "SQL receipt+effect commit/ACK loss; matching ID/hash one effect on restart",
+      "Verdict": "Pending",
+      "ImplementationClassification": null,
+      "OwnExecution": "Not started",
+      "SavedEvidence": [],
+      "RelevantSourceBinding": [],
+      "Artifact": null,
+      "Fixture": null,
+      "Dependencies": [],
+      "HistoricalAttempts": [],
+      "Limits": [
+        "Awaiting exact final handoff and runtime release."
+      ]
+    },
+    {
+      "Id": "X14",
+      "Title": "Failing guard/navigation before activation; current page/focus recover/zero effects",
+      "Requirement": "Failing guard/navigation before activation; current page/focus recover/zero effects",
+      "Verdict": "Pending",
+      "ImplementationClassification": null,
+      "OwnExecution": "Not started",
+      "SavedEvidence": [],
+      "RelevantSourceBinding": [],
+      "Artifact": null,
+      "Fixture": null,
+      "Dependencies": [],
+      "HistoricalAttempts": [],
+      "Limits": [
+        "Awaiting exact final handoff and runtime release."
+      ]
+    },
+    {
+      "Id": "X15",
+      "Title": "Late/failing load after nav/signout; no replacement-page/user exposure; mask clears",
+      "Requirement": "Late/failing load after nav/signout; no replacement-page/user exposure; mask clears",
+      "Verdict": "Pending",
+      "ImplementationClassification": null,
+      "OwnExecution": "Not started",
+      "SavedEvidence": [],
+      "RelevantSourceBinding": [],
+      "Artifact": null,
+      "Fixture": null,
+      "Dependencies": [],
+      "HistoricalAttempts": [],
+      "Limits": [
+        "Awaiting exact final handoff and runtime release."
+      ]
+    },
+    {
+      "Id": "X16",
+      "Title": "Conflicting SQL digest/version; original retained/dependent wait/independent progress",
+      "Requirement": "Conflicting SQL digest/version; original retained/dependent wait/independent progress",
+      "Verdict": "Pending",
+      "ImplementationClassification": null,
+      "OwnExecution": "Not started",
+      "SavedEvidence": [],
+      "RelevantSourceBinding": [],
+      "Artifact": null,
+      "Fixture": null,
+      "Dependencies": [],
+      "HistoricalAttempts": [],
+      "Limits": [
+        "Awaiting exact final handoff and runtime release."
+      ]
+    },
+    {
+      "Id": "X17",
+      "Title": "Three Spring: first settled, second marked unknown, third unsent; restart no TX; original holds/deltas; D10 once",
+      "Requirement": "Three Spring: first settled, second marked unknown, third unsent; restart no TX; original holds/deltas; D10 once",
+      "Verdict": "Pending",
+      "ImplementationClassification": null,
+      "OwnExecution": "Not started",
+      "SavedEvidence": [],
+      "RelevantSourceBinding": [],
+      "Artifact": null,
+      "Fixture": null,
+      "Dependencies": [],
+      "HistoricalAttempts": [],
+      "Limits": [
+        "Awaiting exact final handoff and runtime release."
+      ]
+    },
+    {
+      "Id": "SY01",
+      "Title": "Both stores available",
+      "Requirement": "Both stores available",
+      "Verdict": "Pending",
+      "ImplementationClassification": null,
+      "OwnExecution": "Not started",
+      "SavedEvidence": [],
+      "RelevantSourceBinding": [],
+      "Artifact": null,
+      "Fixture": null,
+      "Dependencies": [],
+      "HistoricalAttempts": [],
+      "Limits": [
+        "Awaiting exact final handoff and runtime release."
+      ]
+    },
+    {
+      "Id": "SY02",
+      "Title": "SQL absent at boot",
+      "Requirement": "SQL absent at boot",
+      "Verdict": "Pending",
+      "ImplementationClassification": null,
+      "OwnExecution": "Not started",
+      "SavedEvidence": [],
+      "RelevantSourceBinding": [],
+      "Artifact": null,
+      "Fixture": null,
+      "Dependencies": [],
+      "HistoricalAttempts": [],
+      "Limits": [
+        "Awaiting exact final handoff and runtime release."
+      ]
+    },
+    {
+      "Id": "SY03",
+      "Title": "SQL drop mid-batch",
+      "Requirement": "SQL drop mid-batch",
+      "Verdict": "Pending",
+      "ImplementationClassification": null,
+      "OwnExecution": "Not started",
+      "SavedEvidence": [],
+      "RelevantSourceBinding": [],
+      "Artifact": null,
+      "Fixture": null,
+      "Dependencies": [],
+      "HistoricalAttempts": [],
+      "Limits": [
+        "Awaiting exact final handoff and runtime release."
+      ]
+    },
+    {
+      "Id": "SY04",
+      "Title": "Remote commit with lost acknowledgement",
+      "Requirement": "Remote commit with lost acknowledgement",
+      "Verdict": "Pending",
+      "ImplementationClassification": null,
+      "OwnExecution": "Not started",
+      "SavedEvidence": [],
+      "RelevantSourceBinding": [],
+      "Artifact": null,
+      "Fixture": null,
+      "Dependencies": [],
+      "HistoricalAttempts": [],
+      "Limits": [
+        "Awaiting exact final handoff and runtime release."
+      ]
+    },
+    {
+      "Id": "SY05",
+      "Title": "Crash while holding sync lease",
+      "Requirement": "Crash while holding sync lease",
+      "Verdict": "Pending",
+      "ImplementationClassification": null,
+      "OwnExecution": "Not started",
+      "SavedEvidence": [],
+      "RelevantSourceBinding": [],
+      "Artifact": null,
+      "Fixture": null,
+      "Dependencies": [],
+      "HistoricalAttempts": [],
+      "Limits": [
+        "Awaiting exact final handoff and runtime release."
+      ]
+    },
+    {
+      "Id": "SY06",
+      "Title": "Restart pending queue without hardware replay",
+      "Requirement": "Restart pending queue without hardware replay",
+      "Verdict": "Pending",
+      "ImplementationClassification": null,
+      "OwnExecution": "Not started",
+      "SavedEvidence": [],
+      "RelevantSourceBinding": [],
+      "Artifact": null,
+      "Fixture": null,
+      "Dependencies": [],
+      "HistoricalAttempts": [],
+      "Limits": [
+        "Awaiting exact final handoff and runtime release."
+      ]
+    },
+    {
+      "Id": "SY07",
+      "Title": "Matching duplicate and changed-payload duplicate",
+      "Requirement": "Matching duplicate and changed-payload duplicate",
+      "Verdict": "Pending",
+      "ImplementationClassification": null,
+      "OwnExecution": "Not started",
+      "SavedEvidence": [],
+      "RelevantSourceBinding": [],
+      "Artifact": null,
+      "Fixture": null,
+      "Dependencies": [],
+      "HistoricalAttempts": [],
+      "Limits": [
+        "Awaiting exact final handoff and runtime release."
+      ]
+    },
+    {
+      "Id": "SY08",
+      "Title": "Conflict, version gap and ordering",
+      "Requirement": "Conflict, version gap and ordering",
+      "Verdict": "Pending",
+      "ImplementationClassification": null,
+      "OwnExecution": "Not started",
+      "SavedEvidence": [],
+      "RelevantSourceBinding": [],
+      "Artifact": null,
+      "Fixture": null,
+      "Dependencies": [],
+      "HistoricalAttempts": [],
+      "Limits": [
+        "Awaiting exact final handoff and runtime release."
+      ]
+    },
+    {
+      "Id": "SY09",
+      "Title": "Access write failure before/after I/O",
+      "Requirement": "Access write failure before/after I/O",
+      "Verdict": "Pending",
+      "ImplementationClassification": null,
+      "OwnExecution": "Not started",
+      "SavedEvidence": [],
+      "RelevantSourceBinding": [],
+      "Artifact": null,
+      "Fixture": null,
+      "Dependencies": [],
+      "HistoricalAttempts": [],
+      "Limits": [
+        "Awaiting exact final handoff and runtime release."
+      ]
+    },
+    {
+      "Id": "SY10",
+      "Title": "New events beyond watermark and overlapping ticks",
+      "Requirement": "New events beyond watermark and overlapping ticks",
+      "Verdict": "Pending",
+      "ImplementationClassification": null,
+      "OwnExecution": "Not started",
+      "SavedEvidence": [],
+      "RelevantSourceBinding": [],
+      "Artifact": null,
+      "Fixture": null,
+      "Dependencies": [],
+      "HistoricalAttempts": [],
+      "Limits": [
+        "Awaiting exact final handoff and runtime release."
+      ]
+    }
+  ],
+  "DeferredOutsideInventory": [
+    "Older-installation maintenance; excluded from investigation/reproduction/fix/review/qualification."
+  ]
+}

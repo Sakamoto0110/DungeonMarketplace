@@ -1,0 +1,503 @@
+{
+  "Utc": "2026-11-26T00:25:33.8874534+00:00",
+  "Passed": true,
+  "Mode": "identity",
+  "Pid": 42860,
+  "Bindings": [
+    {
+      "FullName": "DungeonMarketplace.Core, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null",
+      "LoadedPath": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\tools\\DungeonMarketplace.AdoptionProbe\\bin\\Release\\net9.0-windows\\win-x64\\DungeonMarketplace.Core.dll",
+      "LoadedSha256": "56AA46D42AEBDA3AC5744A01FF2EB7E6740521948CB979AEC5C48AE9AF96FD31",
+      "DeliveredPath": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\work\\desktop-publish\\fresh-demo-delivery-20261125-12\\DungeonMarketplace.Core.dll",
+      "DeliveredSha256": "56AA46D42AEBDA3AC5744A01FF2EB7E6740521948CB979AEC5C48AE9AF96FD31"
+    },
+    {
+      "FullName": "DungeonMarketplace.Persistence, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null",
+      "LoadedPath": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\tools\\DungeonMarketplace.AdoptionProbe\\bin\\Release\\net9.0-windows\\win-x64\\DungeonMarketplace.Persistence.dll",
+      "LoadedSha256": "3154231C2B7ABB66A80D12BD0A320BCBDD353B9C00740C8E7F6318B98502BD17",
+      "DeliveredPath": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\work\\desktop-publish\\fresh-demo-delivery-20261125-12\\DungeonMarketplace.Persistence.dll",
+      "DeliveredSha256": "3154231C2B7ABB66A80D12BD0A320BCBDD353B9C00740C8E7F6318B98502BD17"
+    },
+    {
+      "FullName": "DungeonMarketplace.Integrations, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null",
+      "LoadedPath": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\tools\\DungeonMarketplace.AdoptionProbe\\bin\\Release\\net9.0-windows\\win-x64\\DungeonMarketplace.Integrations.dll",
+      "LoadedSha256": "6FCE02057C404454409E894E36100B06EE3EB0DDFE1A684B9BD2CD4EA61B9DB4",
+      "DeliveredPath": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\work\\desktop-publish\\fresh-demo-delivery-20261125-12\\DungeonMarketplace.Integrations.dll",
+      "DeliveredSha256": "6FCE02057C404454409E894E36100B06EE3EB0DDFE1A684B9BD2CD4EA61B9DB4"
+    },
+    {
+      "FullName": "DungeonMarketplace.Desktop, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null",
+      "LoadedPath": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\tools\\DungeonMarketplace.AdoptionProbe\\bin\\Release\\net9.0-windows\\win-x64\\DungeonMarketplace.Desktop.dll",
+      "LoadedSha256": "3386DB1F3BE847259EFEB5D77324F3F25C71264EA91000E69F824D1FA8057552",
+      "DeliveredPath": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\work\\desktop-publish\\fresh-demo-delivery-20261125-12\\DungeonMarketplace.Desktop.dll",
+      "DeliveredSha256": "3386DB1F3BE847259EFEB5D77324F3F25C71264EA91000E69F824D1FA8057552"
+    }
+  ],
+  "Result": {
+    "Passed": true,
+    "EmulatorPid": 21856,
+    "EmulatorPath": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\work\\integrations\\emulator-v1.2.1\\NekoPcbEmulator.App.exe",
+    "EmulatorSha256": "6B84A438463833AD76438AC0F63C675B8F6F2945AD9DA16C8B64E922638C5477",
+    "Results": [
+      {
+        "Board": "A",
+        "Port": "COM6",
+        "Passed": true,
+        "ConcurrentCallerCount": 2,
+        "Calls": [
+          {
+            "Utc": "2026-11-26T00:25:33.5388812+00:00",
+            "Method": "set_Log",
+            "QuietMs": null,
+            "Hex": null
+          },
+          {
+            "Utc": "2026-11-26T00:25:33.5390051+00:00",
+            "Method": "set_Log",
+            "QuietMs": null,
+            "Hex": null
+          },
+          {
+            "Utc": "2026-11-26T00:25:33.5432637+00:00",
+            "Method": "Configure",
+            "QuietMs": null,
+            "Hex": null
+          },
+          {
+            "Utc": "2026-11-26T00:25:33.545451+00:00",
+            "Method": "get_IsOpen",
+            "QuietMs": null,
+            "Hex": null
+          },
+          {
+            "Utc": "2026-11-26T00:25:33.5455236+00:00",
+            "Method": "Open",
+            "QuietMs": null,
+            "Hex": null
+          },
+          {
+            "Utc": "2026-11-26T00:25:33.5529677+00:00",
+            "Method": "Write",
+            "QuietMs": null,
+            "Hex": "5359532049443B"
+          },
+          {
+            "Utc": "2026-11-26T00:25:33.5551099+00:00",
+            "Method": "ReadAll",
+            "QuietMs": 50,
+            "Hex": null
+          },
+          {
+            "Utc": "2026-11-26T00:25:33.6328186+00:00",
+            "Method": "Configure",
+            "QuietMs": null,
+            "Hex": null
+          },
+          {
+            "Utc": "2026-11-26T00:25:33.6329839+00:00",
+            "Method": "get_IsOpen",
+            "QuietMs": null,
+            "Hex": null
+          },
+          {
+            "Utc": "2026-11-26T00:25:33.6331849+00:00",
+            "Method": "get_PortName",
+            "QuietMs": null,
+            "Hex": null
+          },
+          {
+            "Utc": "2026-11-26T00:25:33.6332051+00:00",
+            "Method": "Write",
+            "QuietMs": null,
+            "Hex": "5359532049443B"
+          },
+          {
+            "Utc": "2026-11-26T00:25:33.6334719+00:00",
+            "Method": "ReadAll",
+            "QuietMs": 50,
+            "Hex": null
+          }
+        ],
+        "Logs": [
+          {
+            "Utc": "2026-11-26T00:25:33.5431216+00:00",
+            "Level": "Info",
+            "Message": "[ControllerRaw] Starting \u0027identify\u0027"
+          },
+          {
+            "Utc": "2026-11-26T00:25:33.5431912+00:00",
+            "Level": "Debug",
+            "Message": "[ControllerRaw] Applying transport config"
+          },
+          {
+            "Utc": "2026-11-26T00:25:33.5454031+00:00",
+            "Level": "Info",
+            "Message": "[Transport] Config applied: 115200/8/None/One, Handshake=None, DTR=False, RTS=False, NL=\u0027\r\n\u0027"
+          },
+          {
+            "Utc": "2026-11-26T00:25:33.5454065+00:00",
+            "Level": "Info",
+            "Message": "[ControllerRaw] Opening endpoint \u0027COM6\u0027"
+          },
+          {
+            "Utc": "2026-11-26T00:25:33.5462819+00:00",
+            "Level": "Info",
+            "Message": "[Transport] Opening COM6"
+          },
+          {
+            "Utc": "2026-11-26T00:25:33.5522469+00:00",
+            "Level": "Info",
+            "Message": "[Transport] OPEN OK"
+          },
+          {
+            "Utc": "2026-11-26T00:25:33.55264+00:00",
+            "Level": "Debug",
+            "Message": "[ControllerRaw] Building command frame"
+          },
+          {
+            "Utc": "2026-11-26T00:25:33.552887+00:00",
+            "Level": "Raw",
+            "Message": "[ControllerRaw] TX \u2192 53 59 53 20 49 44 3B"
+          },
+          {
+            "Utc": "2026-11-26T00:25:33.5538621+00:00",
+            "Level": "Raw",
+            "Message": "[Transport] WRITE: 53 59 53 20 49 44 3B"
+          },
+          {
+            "Utc": "2026-11-26T00:25:33.5550407+00:00",
+            "Level": "Debug",
+            "Message": "[ControllerRaw] Awaiting response\u2026"
+          },
+          {
+            "Utc": "2026-11-26T00:25:33.5556256+00:00",
+            "Level": "Debug",
+            "Message": "[Transport] ReadAll start, timeout=2000ms quiet=50ms"
+          },
+          {
+            "Utc": "2026-11-26T00:25:33.6305223+00:00",
+            "Level": "Raw",
+            "Message": "[Transport] ReadAll DONE: 4F 4B 20 50 43 42 2D 41 20 41 53 43 49 49 2F 31 2E 31 20 4C 49 47 48 54 53 3D 31 36 20 4C 43 44 3D 32 30 78 34 78 35 20 50 41 4E 45 4C 3D 33 36 30 78 31 32 30 3B 0D 0A"
+          },
+          {
+            "Utc": "2026-11-26T00:25:33.6309419+00:00",
+            "Level": "Raw",
+            "Message": "[ControllerRaw] RX \u2190 4F 4B 20 50 43 42 2D 41 20 41 53 43 49 49 2F 31 2E 31 20 4C 49 47 48 54 53 3D 31 36 20 4C 43 44 3D 32 30 78 34 78 35 20 50 41 4E 45 4C 3D 33 36 30 78 31 32 30 3B 0D 0A"
+          },
+          {
+            "Utc": "2026-11-26T00:25:33.6325294+00:00",
+            "Level": "Info",
+            "Message": "[ControllerRaw] Completed \u2192 Status=VerifiedIdentity, Success=True"
+          },
+          {
+            "Utc": "2026-11-26T00:25:33.6328087+00:00",
+            "Level": "Info",
+            "Message": "[ControllerRaw] Starting \u0027identify\u0027"
+          },
+          {
+            "Utc": "2026-11-26T00:25:33.6328147+00:00",
+            "Level": "Debug",
+            "Message": "[ControllerRaw] Applying transport config"
+          },
+          {
+            "Utc": "2026-11-26T00:25:33.6329528+00:00",
+            "Level": "Info",
+            "Message": "[ControllerRaw] Opening endpoint \u0027COM6\u0027"
+          },
+          {
+            "Utc": "2026-11-26T00:25:33.6331925+00:00",
+            "Level": "Info",
+            "Message": "[ControllerRaw] Endpoint is already open \u0027COM6\u0027"
+          },
+          {
+            "Utc": "2026-11-26T00:25:33.6331929+00:00",
+            "Level": "Debug",
+            "Message": "[ControllerRaw] Building command frame"
+          },
+          {
+            "Utc": "2026-11-26T00:25:33.633199+00:00",
+            "Level": "Raw",
+            "Message": "[ControllerRaw] TX \u2192 53 59 53 20 49 44 3B"
+          },
+          {
+            "Utc": "2026-11-26T00:25:33.6333679+00:00",
+            "Level": "Raw",
+            "Message": "[Transport] WRITE: 53 59 53 20 49 44 3B"
+          },
+          {
+            "Utc": "2026-11-26T00:25:33.6334669+00:00",
+            "Level": "Debug",
+            "Message": "[ControllerRaw] Awaiting response\u2026"
+          },
+          {
+            "Utc": "2026-11-26T00:25:33.6336144+00:00",
+            "Level": "Debug",
+            "Message": "[Transport] ReadAll start, timeout=2000ms quiet=50ms"
+          },
+          {
+            "Utc": "2026-11-26T00:25:33.6910544+00:00",
+            "Level": "Raw",
+            "Message": "[Transport] ReadAll DONE: 4F 4B 20 50 43 42 2D 41 20 41 53 43 49 49 2F 31 2E 31 20 4C 49 47 48 54 53 3D 31 36 20 4C 43 44 3D 32 30 78 34 78 35 20 50 41 4E 45 4C 3D 33 36 30 78 31 32 30 3B 0D 0A"
+          },
+          {
+            "Utc": "2026-11-26T00:25:33.6910992+00:00",
+            "Level": "Raw",
+            "Message": "[ControllerRaw] RX \u2190 4F 4B 20 50 43 42 2D 41 20 41 53 43 49 49 2F 31 2E 31 20 4C 49 47 48 54 53 3D 31 36 20 4C 43 44 3D 32 30 78 34 78 35 20 50 41 4E 45 4C 3D 33 36 30 78 31 32 30 3B 0D 0A"
+          },
+          {
+            "Utc": "2026-11-26T00:25:33.6911739+00:00",
+            "Level": "Info",
+            "Message": "[ControllerRaw] Completed \u2192 Status=VerifiedIdentity, Success=True"
+          }
+        ],
+        "Responses": [
+          {
+            "Success": true,
+            "Status": "VerifiedIdentity",
+            "RawHex": "4F4B205043422D412041534349492F312E31204C49474854533D3136204C43443D3230783478352050414E454C3D333630783132303B0D0A",
+            "Elapsed": "00:00:00.0914011"
+          },
+          {
+            "Success": true,
+            "Status": "VerifiedIdentity",
+            "RawHex": "4F4B205043422D412041534349492F312E31204C49474854533D3136204C43443D3230783478352050414E454C3D333630783132303B0D0A",
+            "Elapsed": "00:00:00.0583699"
+          }
+        ],
+        "ReadOnlyIdentityTx": 2,
+        "ActuationTx": 0
+      },
+      {
+        "Board": "B",
+        "Port": "COM3",
+        "Passed": true,
+        "ConcurrentCallerCount": 2,
+        "Calls": [
+          {
+            "Utc": "2026-11-26T00:25:33.6939007+00:00",
+            "Method": "set_Log",
+            "QuietMs": null,
+            "Hex": null
+          },
+          {
+            "Utc": "2026-11-26T00:25:33.6939022+00:00",
+            "Method": "set_Log",
+            "QuietMs": null,
+            "Hex": null
+          },
+          {
+            "Utc": "2026-11-26T00:25:33.6939177+00:00",
+            "Method": "Configure",
+            "QuietMs": null,
+            "Hex": null
+          },
+          {
+            "Utc": "2026-11-26T00:25:33.6939243+00:00",
+            "Method": "get_IsOpen",
+            "QuietMs": null,
+            "Hex": null
+          },
+          {
+            "Utc": "2026-11-26T00:25:33.693927+00:00",
+            "Method": "Open",
+            "QuietMs": null,
+            "Hex": null
+          },
+          {
+            "Utc": "2026-11-26T00:25:33.6946653+00:00",
+            "Method": "Write",
+            "QuietMs": null,
+            "Hex": "A55A0215126C09"
+          },
+          {
+            "Utc": "2026-11-26T00:25:33.6947325+00:00",
+            "Method": "ReadAll",
+            "QuietMs": 50,
+            "Hex": null
+          },
+          {
+            "Utc": "2026-11-26T00:25:33.771849+00:00",
+            "Method": "Configure",
+            "QuietMs": null,
+            "Hex": null
+          },
+          {
+            "Utc": "2026-11-26T00:25:33.7718531+00:00",
+            "Method": "get_IsOpen",
+            "QuietMs": null,
+            "Hex": null
+          },
+          {
+            "Utc": "2026-11-26T00:25:33.7718565+00:00",
+            "Method": "get_PortName",
+            "QuietMs": null,
+            "Hex": null
+          },
+          {
+            "Utc": "2026-11-26T00:25:33.7719451+00:00",
+            "Method": "Write",
+            "QuietMs": null,
+            "Hex": "A55A021612395A"
+          },
+          {
+            "Utc": "2026-11-26T00:25:33.7720501+00:00",
+            "Method": "ReadAll",
+            "QuietMs": 50,
+            "Hex": null
+          }
+        ],
+        "Logs": [
+          {
+            "Utc": "2026-11-26T00:25:33.6939169+00:00",
+            "Level": "Info",
+            "Message": "[ControllerRaw] Starting \u0027identify\u0027"
+          },
+          {
+            "Utc": "2026-11-26T00:25:33.6939174+00:00",
+            "Level": "Debug",
+            "Message": "[ControllerRaw] Applying transport config"
+          },
+          {
+            "Utc": "2026-11-26T00:25:33.6939238+00:00",
+            "Level": "Info",
+            "Message": "[Transport] Config applied: 115200/8/None/One, Handshake=None, DTR=False, RTS=False, NL=\u0027\r\n\u0027"
+          },
+          {
+            "Utc": "2026-11-26T00:25:33.6939241+00:00",
+            "Level": "Info",
+            "Message": "[ControllerRaw] Opening endpoint \u0027COM3\u0027"
+          },
+          {
+            "Utc": "2026-11-26T00:25:33.6940316+00:00",
+            "Level": "Info",
+            "Message": "[Transport] Opening COM3"
+          },
+          {
+            "Utc": "2026-11-26T00:25:33.6943608+00:00",
+            "Level": "Info",
+            "Message": "[Transport] OPEN OK"
+          },
+          {
+            "Utc": "2026-11-26T00:25:33.6943661+00:00",
+            "Level": "Debug",
+            "Message": "[ControllerRaw] Building command frame"
+          },
+          {
+            "Utc": "2026-11-26T00:25:33.6946631+00:00",
+            "Level": "Raw",
+            "Message": "[ControllerRaw] TX \u2192 A5 5A 02 15 12 6C 09"
+          },
+          {
+            "Utc": "2026-11-26T00:25:33.6946697+00:00",
+            "Level": "Raw",
+            "Message": "[Transport] WRITE: A5 5A 02 15 12 6C 09"
+          },
+          {
+            "Utc": "2026-11-26T00:25:33.694731+00:00",
+            "Level": "Debug",
+            "Message": "[ControllerRaw] Awaiting response\u2026"
+          },
+          {
+            "Utc": "2026-11-26T00:25:33.6947351+00:00",
+            "Level": "Debug",
+            "Message": "[Transport] ReadAll start, timeout=2000ms quiet=50ms"
+          },
+          {
+            "Utc": "2026-11-26T00:25:33.7709371+00:00",
+            "Level": "Raw",
+            "Message": "[Transport] ReadAll DONE: A5 5A 0A 15 92 01 05 05 50 43 42 2D 42 5C 09"
+          },
+          {
+            "Utc": "2026-11-26T00:25:33.7709626+00:00",
+            "Level": "Raw",
+            "Message": "[ControllerRaw] RX \u2190 A5 5A 0A 15 92 01 05 05 50 43 42 2D 42 5C 09"
+          },
+          {
+            "Utc": "2026-11-26T00:25:33.7718206+00:00",
+            "Level": "Info",
+            "Message": "[ControllerRaw] Completed \u2192 Status=VerifiedIdentity, Success=True"
+          },
+          {
+            "Utc": "2026-11-26T00:25:33.7718469+00:00",
+            "Level": "Info",
+            "Message": "[ControllerRaw] Starting \u0027identify\u0027"
+          },
+          {
+            "Utc": "2026-11-26T00:25:33.7718474+00:00",
+            "Level": "Debug",
+            "Message": "[ControllerRaw] Applying transport config"
+          },
+          {
+            "Utc": "2026-11-26T00:25:33.7718526+00:00",
+            "Level": "Info",
+            "Message": "[ControllerRaw] Opening endpoint \u0027COM3\u0027"
+          },
+          {
+            "Utc": "2026-11-26T00:25:33.7719373+00:00",
+            "Level": "Info",
+            "Message": "[ControllerRaw] Endpoint is already open \u0027COM3\u0027"
+          },
+          {
+            "Utc": "2026-11-26T00:25:33.7719378+00:00",
+            "Level": "Debug",
+            "Message": "[ControllerRaw] Building command frame"
+          },
+          {
+            "Utc": "2026-11-26T00:25:33.7719409+00:00",
+            "Level": "Raw",
+            "Message": "[ControllerRaw] TX \u2192 A5 5A 02 16 12 39 5A"
+          },
+          {
+            "Utc": "2026-11-26T00:25:33.7719485+00:00",
+            "Level": "Raw",
+            "Message": "[Transport] WRITE: A5 5A 02 16 12 39 5A"
+          },
+          {
+            "Utc": "2026-11-26T00:25:33.772048+00:00",
+            "Level": "Debug",
+            "Message": "[ControllerRaw] Awaiting response\u2026"
+          },
+          {
+            "Utc": "2026-11-26T00:25:33.7720535+00:00",
+            "Level": "Debug",
+            "Message": "[Transport] ReadAll start, timeout=2000ms quiet=50ms"
+          },
+          {
+            "Utc": "2026-11-26T00:25:33.8472587+00:00",
+            "Level": "Raw",
+            "Message": "[Transport] ReadAll DONE: A5 5A 0A 16 92 01 05 05 50 43 42 2D 42 ED C6"
+          },
+          {
+            "Utc": "2026-11-26T00:25:33.8472874+00:00",
+            "Level": "Raw",
+            "Message": "[ControllerRaw] RX \u2190 A5 5A 0A 16 92 01 05 05 50 43 42 2D 42 ED C6"
+          },
+          {
+            "Utc": "2026-11-26T00:25:33.8473243+00:00",
+            "Level": "Info",
+            "Message": "[ControllerRaw] Completed \u2192 Status=VerifiedIdentity, Success=True"
+          }
+        ],
+        "Responses": [
+          {
+            "Success": true,
+            "Status": "VerifiedIdentity",
+            "RawHex": "A55A0A15920105055043422D425C09",
+            "Elapsed": "00:00:00.0779016"
+          },
+          {
+            "Success": true,
+            "Status": "VerifiedIdentity",
+            "RawHex": "A55A0A16920105055043422D42EDC6",
+            "Elapsed": "00:00:00.0754749"
+          }
+        ],
+        "ReadOnlyIdentityTx": 2,
+        "ActuationTx": 0
+      }
+    ],
+    "ActuationTx": 0,
+    "DatabaseCommands": 0,
+    "Decision": "Experiment only. Engine owns configuration/open/gate/send/read/parse/log forwarding; consumer owns correlation, durable journal, eligibility, retries prohibition and Unknown holds. Withdrawal adapter remains unchanged."
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "Scope": "Unpublished root staging of reports/code/identity only; no raw DB/credential/SQL exports copied",
+  "Passed": true,
+  "Files": [
+    {
+      "Path": "reports\\implementation-15b.md",
+      "Bytes": 10913,
+      "Sha256": "2D2B83633DC2B4F7F18F77A4C599A27EF7C947F01ECFBD64A971A166DD6844C5",
+      "Passed": true
+    },
+    {
+      "Path": "identity\\source-manifest.json",
+      "Bytes": 41661,
+      "Sha256": "22EA858C33BA7630389957D98BE7C3A6E220660A71A0C77AD3E04C4F5006FD53",
+      "Passed": true
+    },
+    {
+      "Path": "identity\\app-manifest.json",
+      "Bytes": 12708,
+      "Sha256": "6F3C168268D07A91B0B9931E8339C0D51B7DE7853323AD37A7E6A7DCA8D1C5E7",
+      "Passed": true
+    },
+    {
+      "Path": "identity\\tools-manifest.json",
+      "Bytes": 11728,
+      "Sha256": "60B21F1D579A1C434C627C1627F1797523AAA6B5A1FC33E56412FDA55CB5FE34",
+      "Passed": true
+    },
+    {
+      "Path": "identity\\owner-seal.json",
+      "Bytes": 2806,
+      "Sha256": "077B52B3BB6245544BF31144079AB20D810D7E584F6BB51EF7329D6F19424F2E",
+      "Passed": true
+    },
+    {
+      "Path": "identity\\owner-evidence-manifest.json",
+      "Bytes": 3823,
+      "Sha256": "3DE56882FB326531C443604C39EC526C5FF48B717141D558DAC70CE4C0654C17",
+      "Passed": true
+    },
+    {
+      "Path": "reviewed-source.zip",
+      "Bytes": 157614703,
+      "Sha256": "323C558F0A757E2B882FFECC5585D7E5265E97F28E1888418C648BA80136BCC6",
+      "Passed": true
+    }
+  ]
+}

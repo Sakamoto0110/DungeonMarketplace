@@ -1,0 +1,76 @@
+{
+  "Status": "PREPARED_ONLY_PENDING_FINAL17_BINDING",
+  "SyntaxAndReferenceSchemaPassed": true,
+  "ReferenceTools": 25,
+  "Files": 8,
+  "DraftCalls": 69,
+  "UniqueCallIds": 69,
+  "IntentionalLocalReplayPairs": 1,
+  "UnresolvedTokens": [
+    "__FIXTURE_CUSTOMER_USERNAME__",
+    "__S2_PRODUCT_ID__",
+    "__S2_PRICE_TEXT__",
+    "__S2_PRICE_CREDITS__",
+    "__A1_PRICE_CREDITS__",
+    "__API_MEMBER_A__",
+    "__API_MEMBER_B__",
+    "__API_RESOURCE_KEY_A__",
+    "__API_RESOURCE_KEY_B__"
+  ],
+  "McpCallsExecuted": 0,
+  "ProvidersOpened": 0,
+  "ApplicationControlled": false,
+  "ProductEdited": false,
+  "BuildExecuted": false,
+  "FrozenArtifactBound": false,
+  "FixtureStateBound": false,
+  "AdditionalDomainEffectsProposed": 0,
+  "AllowedPurchaseActions": [
+    "open",
+    "cancel"
+  ],
+  "ForbiddenPurchaseAction": "confirm",
+  "Groups": [
+    {
+      "File": "01-role-routes-admin.draft.calls.json",
+      "Calls": 21,
+      "SHA256": "78E0F18A7A2EAB049183AD537AE00B5F3E510E6A0EF4926FE5E4E3C994CFF07B"
+    },
+    {
+      "File": "02-admin-local-drafts-combo.draft.calls.json",
+      "Calls": 11,
+      "SHA256": "A8007B1BB4E4D489374708146CD9D78783CA8CE6E37923C326BF8AF7CD16DACF"
+    },
+    {
+      "File": "03-admin-locker-readonly.draft.calls.json",
+      "Calls": 3,
+      "SHA256": "D9635ADFDC14730B8BA6D535BAB4B5148E1E2EEB8B7471B8F781201B6A4BAE38"
+    },
+    {
+      "File": "04-superuser-API-search.draft.calls.json",
+      "Calls": 10,
+      "SHA256": "6F76E1946EAFE0ABC36131BFDC7C7E2B83B98B44819C49EDE8DFC08E71F40605"
+    },
+    {
+      "File": "05-API-selection-and-real-Back.draft.calls.json",
+      "Calls": 8,
+      "SHA256": "F221F322365DC2BD1B362DBBC3D626744A0B8B4C78FF1A08D4A51FEC16EC702E"
+    },
+    {
+      "File": "06-authorized-readonly-facts-and-replay.draft.calls.json",
+      "Calls": 8,
+      "SHA256": "E9239F1AB6CDC42D2E553CB54A5F92CC95675B51926DB1DD41B30B18FECC051B"
+    },
+    {
+      "File": "07-customer-door-price-readonly.draft.calls.json",
+      "Calls": 5,
+      "SHA256": "7967223767C05F054C507F143FCA708FA6ED05CF19A28F938AE9A25B685C0C9F"
+    },
+    {
+      "File": "08-normal-close.draft.calls.json",
+      "Calls": 3,
+      "SHA256": "03817C19713711FE9F3197B20AECDB84A858CF5FC3AE86F7816F860F78CE65DB"
+    }
+  ],
+  "Issues": []
+}

@@ -1,0 +1,55 @@
+{
+  "contractVersion": "dmp-contracts/1.0.0",
+  "classification": "Specification fixtures only; no consumer/provider execution",
+  "terminalId": "DMP-T00-SYNTHETIC",
+  "namespace": "t00-contracts-20261124",
+  "traces": [
+    {
+      "id": "T00-WELCOME-REPLAY",
+      "requirements": ["I01", "I03", "W02", "D02R", "B02"],
+      "initial": { "accounts": 0, "creditEntries": 0, "postedCredits": 0 },
+      "registration": { "operationId": "00000000-0000-0000-0000-000000000101", "userId": "00000000-0000-0000-0000-000000000201", "personalName": "Ana", "username": "ana-one", "email": "ana-one@example.com", "password": "omitted-from-evidence" },
+      "steps": [
+        { "action": "Commit account + unique username/email + welcome + outbox atomically", "expected": { "accounts": 1, "welcomeEffectKey": "welcome:00000000-0000-0000-0000-000000000201", "welcomeEntries": 1, "postedCredits": 1000, "heldCredits": 0, "availableCredits": 1000 } },
+        { "action": "Replay identical operation, concurrent duplicate, restart/provision retry", "expected": { "accounts": 1, "welcomeEntries": 1, "postedCredits": 1000 } },
+        { "action": "Register another Ana using distinct username/email and same chosen password", "expected": { "accounts": 2, "welcomeEntries": 2, "postedPerAccount": 1000, "distinctSaltAndVerifier": true } },
+        { "action": "Duplicate username and duplicate email independently", "expected": { "newAccounts": 0, "newWelcomeEntries": 0, "codes": ["DuplicateUsername", "DuplicateEmail"] } }
+      ],
+      "serialTx": 0,
+      "actualExecution": "not run"
+    },
+    {
+      "id": "T00-SPRING-SECOND-UNKNOWN",
+      "requirements": ["W01", "W02", "W04", "H01", "B05", "X17", "D10"],
+      "initial": { "postedCredits": 1000, "heldCredits": 0, "onHand": 3, "heldStock": 0, "unitPriceCredits": 10, "requestedQuantity": 3 },
+      "steps": [
+        { "action": "Reserve three units", "expected": { "postedCredits": 1000, "heldCredits": 30, "availableCredits": 970, "onHand": 3, "heldStock": 3, "availableStock": 0, "serialTx": 0 } },
+        { "action": "Unit 1 marker; one accepted 2500 ms pulse; settle once", "expected": { "postedCredits": 990, "heldCredits": 20, "availableCredits": 970, "onHand": 2, "heldStock": 2, "availableStock": 0, "serialTx": 1, "unit1": "Fulfilled" } },
+        { "action": "Wait at least 2500 ms after unit 1 ACK; unit 2 marker/send; suppress reply", "expected": { "unit2": "Unknown", "serialTx": 2, "postedCredits": 990, "heldCredits": 20, "onHand": 2, "heldStock": 2 } },
+        { "action": "Stop sequence, release proven unattempted unit 3, restart", "expected": { "unit1": "Fulfilled", "unit2": "Unknown", "unit3": "ReleasedUnattempted", "postedCredits": 990, "heldCredits": 10, "availableCredits": 980, "onHand": 2, "heldStock": 1, "unheldStock": 1, "sellableStockWhileSlotBlocked": 0, "serialTx": 2, "recoveryExtraTx": 0, "purchaseState": "RequiresAttention" } }
+      ],
+      "resolutionBranches": [
+        { "outcome": "Fulfilled", "actorRolesAllowed": ["Operator", "Administrator", "Superuser"], "evidence": "Independent specific witnessed rotation correlated to unit 2 attempt and reliable stock baseline", "expected": { "postedCredits": 980, "heldCredits": 0, "availableCredits": 980, "onHand": 1, "heldStock": 0, "serialTx": 2, "unit2ChargeEntries": 1, "unit2StockMoves": 1 } },
+        { "outcome": "NoEffect", "actorRolesAllowed": ["Operator", "Administrator", "Superuser"], "evidence": "Independent specific no-effect proof for the unit 2 attempt, sufficient under resolution policy", "expected": { "postedCredits": 990, "heldCredits": 0, "availableCredits": 990, "onHand": 2, "heldStock": 0, "serialTx": 2, "unit2ChargeEntries": 0, "unit2StockMoves": 0 } },
+        { "outcome": "MissingOrInsufficientEvidence", "expected": { "code": "InsufficientEvidence", "unit2": "Unknown", "heldCredits": 10, "heldStock": 1, "serialTx": 2 } },
+        { "outcome": "CommonRoleResolution", "expected": { "code": "Forbidden", "unit2": "Unknown", "serialTx": 2 } },
+        { "outcome": "ReplaySameResolution", "expected": { "returnsOriginal": true, "newChargeEntries": 0, "newStockMoves": 0, "extraTx": 0 } },
+        { "outcome": "ConflictingSecondResolution", "expected": { "code": "AlreadyResolved", "stateUnchanged": true, "extraTx": 0 } }
+      ],
+      "lockerNegativeEvidence": "Item present after lost ACK cannot prove opening failed; retain Unknown without independent opening/no-effect proof.",
+      "actualExecution": "not run"
+    },
+    {
+      "id": "T00-SQL-COMMIT-LOST-ACK",
+      "requirements": ["D01R", "D02R", "B06", "X13"],
+      "initial": { "localOutboxPending": 1, "sqlReceipts": 0, "sqlEffects": 0 },
+      "eventIdentity": { "eventId": "00000000-0000-0000-0000-000000000301", "transactionId": "00000000-0000-0000-0000-000000000401", "terminalId": "DMP-T00-SYNTHETIC", "streamId": "wallet:00000000-0000-0000-0000-000000000201", "streamVersion": 1, "payloadHash": "same immutable SHA-256 on every replay" },
+      "steps": [
+        { "action": "SQL atomically commits receipt + projection/version; drop reply", "expected": { "localOutboxPending": 1, "sqlReceipts": 1, "sqlEffects": 1, "serialTx": 0 } },
+        { "action": "Restart, reacquire expired lease, replay exact event/group bytes", "expected": { "matchingReceipt": true, "sqlReceipts": 1, "sqlEffects": 1, "localOutboxPending": 0, "serialTx": 0 } },
+        { "action": "Same event identity with altered hash", "expected": { "conflictQuarantined": true, "sqlEffects": 1, "dependentStreamBlocked": true, "independentStreamsMayProgress": true, "serialTx": 0 } }
+      ],
+      "actualExecution": "not run"
+    }
+  ]
+}

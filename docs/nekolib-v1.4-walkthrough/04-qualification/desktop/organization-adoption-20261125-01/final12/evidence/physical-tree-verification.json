@@ -1,0 +1,322 @@
+{
+  "Passed": true,
+  "BaselineAuthoredCs": 98,
+  "CurrentAuthoredCs": 113,
+  "Projects": [
+    {
+      "Project": "src\\DungeonMarketplace.Core\\DungeonMarketplace.Core.csproj",
+      "AuthoredCs": 12,
+      "EvaluatedCompile": 12,
+      "ExactDiskEquality": true
+    },
+    {
+      "Project": "src\\DungeonMarketplace.Desktop\\DungeonMarketplace.Desktop.csproj",
+      "AuthoredCs": 49,
+      "EvaluatedCompile": 49,
+      "ExactDiskEquality": true
+    },
+    {
+      "Project": "src\\DungeonMarketplace.Integrations\\DungeonMarketplace.Integrations.csproj",
+      "AuthoredCs": 5,
+      "EvaluatedCompile": 5,
+      "ExactDiskEquality": true
+    },
+    {
+      "Project": "src\\DungeonMarketplace.Persistence\\DungeonMarketplace.Persistence.csproj",
+      "AuthoredCs": 22,
+      "EvaluatedCompile": 22,
+      "ExactDiskEquality": true
+    },
+    {
+      "Project": "tests\\DungeonMarketplace.Core.Data.Tests\\DungeonMarketplace.Core.Data.Tests.csproj",
+      "AuthoredCs": 16,
+      "EvaluatedCompile": 16,
+      "ExactDiskEquality": true
+    },
+    {
+      "Project": "tools\\DungeonMarketplace.AdoptionProbe\\DungeonMarketplace.AdoptionProbe.csproj",
+      "AuthoredCs": 4,
+      "EvaluatedCompile": 4,
+      "ExactDiskEquality": true
+    },
+    {
+      "Project": "tools\\DungeonMarketplace.FoundationProbe\\DungeonMarketplace.FoundationProbe.csproj",
+      "AuthoredCs": 4,
+      "EvaluatedCompile": 4,
+      "ExactDiskEquality": true
+    },
+    {
+      "Project": "tools\\DungeonMarketplace.FunctionalProbe\\DungeonMarketplace.FunctionalProbe.csproj",
+      "AuthoredCs": 1,
+      "EvaluatedCompile": 1,
+      "ExactDiskEquality": true
+    }
+  ],
+  "ProjectInventoryMatchesSolution": true,
+  "Resources": [
+    {
+      "Project": "DungeonMarketplace.Core",
+      "Kind": "Page",
+      "Previous": [],
+      "Current": [],
+      "Equal": true
+    },
+    {
+      "Project": "DungeonMarketplace.Core",
+      "Kind": "ApplicationDefinition",
+      "Previous": [],
+      "Current": [],
+      "Equal": true
+    },
+    {
+      "Project": "DungeonMarketplace.Core",
+      "Kind": "EmbeddedResource",
+      "Previous": [],
+      "Current": [],
+      "Equal": true
+    },
+    {
+      "Project": "DungeonMarketplace.Core",
+      "Kind": "Content",
+      "Previous": [],
+      "Current": [],
+      "Equal": true
+    },
+    {
+      "Project": "DungeonMarketplace.Desktop",
+      "Kind": "Page",
+      "Previous": [
+        "MainWindow.xaml"
+      ],
+      "Current": [
+        "MainWindow.xaml"
+      ],
+      "Equal": true
+    },
+    {
+      "Project": "DungeonMarketplace.Desktop",
+      "Kind": "ApplicationDefinition",
+      "Previous": [
+        "App.xaml"
+      ],
+      "Current": [
+        "App.xaml"
+      ],
+      "Equal": true
+    },
+    {
+      "Project": "DungeonMarketplace.Desktop",
+      "Kind": "EmbeddedResource",
+      "Previous": [],
+      "Current": [],
+      "Equal": true
+    },
+    {
+      "Project": "DungeonMarketplace.Desktop",
+      "Kind": "Content",
+      "Previous": [
+        "Assets/Media/neko-idle-amber-4k60.mp4"
+      ],
+      "Current": [
+        "Assets/Media/neko-idle-amber-4k60.mp4"
+      ],
+      "Equal": true
+    },
+    {
+      "Project": "DungeonMarketplace.Integrations",
+      "Kind": "Page",
+      "Previous": [],
+      "Current": [],
+      "Equal": true
+    },
+    {
+      "Project": "DungeonMarketplace.Integrations",
+      "Kind": "ApplicationDefinition",
+      "Previous": [],
+      "Current": [],
+      "Equal": true
+    },
+    {
+      "Project": "DungeonMarketplace.Integrations",
+      "Kind": "EmbeddedResource",
+      "Previous": [],
+      "Current": [],
+      "Equal": true
+    },
+    {
+      "Project": "DungeonMarketplace.Integrations",
+      "Kind": "Content",
+      "Previous": [],
+      "Current": [],
+      "Equal": true
+    },
+    {
+      "Project": "DungeonMarketplace.Persistence",
+      "Kind": "Page",
+      "Previous": [],
+      "Current": [],
+      "Equal": true
+    },
+    {
+      "Project": "DungeonMarketplace.Persistence",
+      "Kind": "ApplicationDefinition",
+      "Previous": [],
+      "Current": [],
+      "Equal": true
+    },
+    {
+      "Project": "DungeonMarketplace.Persistence",
+      "Kind": "EmbeddedResource",
+      "Previous": [
+        "Schema\\AccessUpgradeV2.sql",
+        "Schema\\AccessV1.sql",
+        "Schema\\AccessV2.sql",
+        "Schema\\SqlUpgradeV2.sql",
+        "Schema\\SqlV1.sql",
+        "Schema\\SqlV2.sql"
+      ],
+      "Current": [
+        "Schema\\AccessUpgradeV2.sql",
+        "Schema\\AccessV1.sql",
+        "Schema\\AccessV2.sql",
+        "Schema\\SqlUpgradeV2.sql",
+        "Schema\\SqlV1.sql",
+        "Schema\\SqlV2.sql"
+      ],
+      "Equal": true
+    },
+    {
+      "Project": "DungeonMarketplace.Persistence",
+      "Kind": "Content",
+      "Previous": [],
+      "Current": [],
+      "Equal": true
+    },
+    {
+      "Project": "DungeonMarketplace.Core.Data.Tests",
+      "Kind": "Page",
+      "Previous": [],
+      "Current": [],
+      "Equal": true
+    },
+    {
+      "Project": "DungeonMarketplace.Core.Data.Tests",
+      "Kind": "ApplicationDefinition",
+      "Previous": [],
+      "Current": [],
+      "Equal": true
+    },
+    {
+      "Project": "DungeonMarketplace.Core.Data.Tests",
+      "Kind": "EmbeddedResource",
+      "Previous": [],
+      "Current": [],
+      "Equal": true
+    },
+    {
+      "Project": "DungeonMarketplace.Core.Data.Tests",
+      "Kind": "Content",
+      "Previous": [],
+      "Current": [],
+      "Equal": true
+    },
+    {
+      "Project": "DungeonMarketplace.FoundationProbe",
+      "Kind": "Page",
+      "Previous": [],
+      "Current": [],
+      "Equal": true
+    },
+    {
+      "Project": "DungeonMarketplace.FoundationProbe",
+      "Kind": "ApplicationDefinition",
+      "Previous": [],
+      "Current": [],
+      "Equal": true
+    },
+    {
+      "Project": "DungeonMarketplace.FoundationProbe",
+      "Kind": "EmbeddedResource",
+      "Previous": [],
+      "Current": [],
+      "Equal": true
+    },
+    {
+      "Project": "DungeonMarketplace.FoundationProbe",
+      "Kind": "Content",
+      "Previous": [],
+      "Current": [],
+      "Equal": true
+    },
+    {
+      "Project": "DungeonMarketplace.FunctionalProbe",
+      "Kind": "Page",
+      "Previous": [],
+      "Current": [],
+      "Equal": true
+    },
+    {
+      "Project": "DungeonMarketplace.FunctionalProbe",
+      "Kind": "ApplicationDefinition",
+      "Previous": [],
+      "Current": [],
+      "Equal": true
+    },
+    {
+      "Project": "DungeonMarketplace.FunctionalProbe",
+      "Kind": "EmbeddedResource",
+      "Previous": [],
+      "Current": [],
+      "Equal": true
+    },
+    {
+      "Project": "DungeonMarketplace.FunctionalProbe",
+      "Kind": "Content",
+      "Previous": [],
+      "Current": [],
+      "Equal": true
+    }
+  ],
+  "LedgerCategories": {
+    "MechanicalSplit": 13,
+    "MoveAndSemanticEdit": 4,
+    "PureMove": 83,
+    "UnmovedIdentity": 8
+  },
+  "NewFiles": [
+    {
+      "Path": "src/DungeonMarketplace.Desktop/Qualification/Campaigns/Navigation/LockerCommandReview.cs",
+      "Sha256": "A954E093AEE198DD571EA1D3307CA2891AE73DFD1531107FA2F7CD104E7021DE",
+      "Classification": "NewBoundedQualificationTool"
+    },
+    {
+      "Path": "tools/DungeonMarketplace.AdoptionProbe/Data/QueryExperiment.cs",
+      "Sha256": "45C20844CABCE617E0F561579324B913D48045C620402F05B1DE00020647C499",
+      "Classification": "NewBoundedQualificationTool"
+    },
+    {
+      "Path": "tools/DungeonMarketplace.AdoptionProbe/Devices/IdentityExperiment.cs",
+      "Sha256": "03E95D276BBE6773A72F2343A9F3265659A4F4C56ED994958F1DA305A4B29422",
+      "Classification": "NewBoundedQualificationTool"
+    },
+    {
+      "Path": "tools/DungeonMarketplace.AdoptionProbe/Program.cs",
+      "Sha256": "161E455150568D69EA9219F596A72C06A5082E0F2D32B17728A1A989AC2DEA18",
+      "Classification": "NewBoundedQualificationTool"
+    },
+    {
+      "Path": "tools/DungeonMarketplace.AdoptionProbe/Regressions/ReleaseRegressions.cs",
+      "Sha256": "1E44A0983A5407973F16059B39DD9AAADA5A9FF25D379526ED8B18B609D622A9",
+      "Classification": "NewBoundedQualificationTool"
+    }
+  ],
+  "WithdrawalAdapter": {
+    "OldPath": "src/DungeonMarketplace.Integrations/SerialControllerAdapter.cs",
+    "NewPath": "src/DungeonMarketplace.Integrations/Devices/SerialControllerAdapter.cs",
+    "OldSha256": "38937DB50BA5CBDC2F8C642CCA966FFB1B776C1C9C9FA1525C155BC8645BA75C",
+    "NewSha256": "38937DB50BA5CBDC2F8C642CCA966FFB1B776C1C9C9FA1525C155BC8645BA75C",
+    "Classification": "PureMove",
+    "InitialOutputSha256": "38937DB50BA5CBDC2F8C642CCA966FFB1B776C1C9C9FA1525C155BC8645BA75C"
+  },
+  "Scope": "All authored .cs on disk versus evaluated SDK Compile items, no bin/obj/dependency/snapshot/work sources; full source/resource paths checked; no default test runner executed."
+}

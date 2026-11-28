@@ -1,0 +1,60 @@
+{
+  "Utc": "2026-11-28T04:08:16.0304461+00:00",
+  "Status": "OWNER_PACKET_SEALED_FOR_INDEPENDENT_REVIEW",
+  "SourceFiles": 196,
+  "PublicationFiles": 76,
+  "EvidenceFiles": 429,
+  "Scope": "This seal binds the frozen owner packet. Final native judge acceptance is pending and remains a separate report. Source/publication frozen earlier; only report/evidence copies were added afterward.",
+  "Bindings": [
+    {
+      "Path": "REPORT.md",
+      "Bytes": 17386,
+      "Sha256": "F2E8782855282B96B6BD711F11FDA23D90717B101CB2B82C0ACFD92B0806A2A2"
+    },
+    {
+      "Path": "source-manifest.json",
+      "Bytes": 37955,
+      "Sha256": "6E402F47384092C46B5D5196F8A293F5BA0116BF512803813B91DF3E634FFC13"
+    },
+    {
+      "Path": "output-manifest.json",
+      "Bytes": 12708,
+      "Sha256": "781C8777A6AEC47A9FC2260D5D455E650DB1F310583515AC916E8976FC1EE4C7"
+    },
+    {
+      "Path": "reviewed-source.zip",
+      "Bytes": 157463347,
+      "Sha256": "0B5E6294EB87E9E6F5908F02E1F93F68C5BC713182B402A7D1C7EAA1EE69728E"
+    },
+    {
+      "Path": "evidence-manifest.json",
+      "Bytes": 81071,
+      "Sha256": "D5BE88CF447610EC7E4486C75AD5A83528FD437A507E224B12D0DACA80E697E8"
+    },
+    {
+      "Path": "freeze.json",
+      "Bytes": 1715,
+      "Sha256": "D716F5C67FB4EE0A28E7D127510E981DFC181DB71BC6C4169171A2448CDBAE5E"
+    },
+    {
+      "Path": "runtime-handoff.json",
+      "Bytes": 2126,
+      "Sha256": "1A9CEF1D16F70758A73D93C8FCB55FF620594A0EB3B0EB5D05C9A9FB83ACACD4"
+    },
+    {
+      "Path": "core-case-source-artifact-binding.json",
+      "Bytes": 15485,
+      "Sha256": "06BEBB10AA14F87F9C42CFB6C3B3F5DE54D3B95DF2658E84A78CB27004CBC1CD"
+    },
+    {
+      "Path": "tested-publication-binding.json",
+      "Bytes": 21178,
+      "Sha256": "924A726ED91A94782EC5CDCCBECA0F52DADB5458A26D5918D2C4C5E1D35150ED"
+    },
+    {
+      "Path": "expected-ui-effects-and-sql.json",
+      "Bytes": 3919,
+      "Sha256": "5931599E021BCEA66BAAFEF424A302FCE7E70A9719CB993C92870375EA04210A"
+    }
+  ]
+}

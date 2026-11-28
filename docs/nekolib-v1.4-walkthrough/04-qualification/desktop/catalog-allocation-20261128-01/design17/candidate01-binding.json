@@ -1,0 +1,38 @@
+{
+  "FeatureToolFiles": 94,
+  "Scope": "Source/build/publication only; no app/provider/client/server/visual process executed in delivery17 yet.",
+  "ManagedModules": [
+    {
+      "Path": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\work\\desktop-publish\\fresh-demo-delivery-20261128-17-candidate01\\DungeonMarketplace.Desktop.dll",
+      "Hash": "F8183F68681BA633231B03465ACBFCC6FA27B8B9355D20BED87F1776F5591292"
+    },
+    {
+      "Path": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\work\\desktop-publish\\fresh-demo-delivery-20261128-17-candidate01\\DungeonMarketplace.Core.dll",
+      "Hash": "6C77CD9248384348C71116DC156FC1855B0B05F2D6D2B5C16AAB835146F60DE1"
+    },
+    {
+      "Path": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\work\\desktop-publish\\fresh-demo-delivery-20261128-17-candidate01\\DungeonMarketplace.Persistence.dll",
+      "Hash": "F1F18E83B5F29C2ADB1805979C1A4BA43F481C6CB77B2635A6FC76DDA623DA32"
+    },
+    {
+      "Path": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\work\\desktop-publish\\fresh-demo-delivery-20261128-17-candidate01\\DungeonMarketplace.Integrations.dll",
+      "Hash": "6FCE02057C404454409E894E36100B06EE3EB0DDFE1A684B9BD2CD4EA61B9DB4"
+    }
+  ],
+  "LegacyBindings": [
+    {
+      "ExactFrozen16b": true,
+      "Name": "DungeonMarketplace.Core.dll",
+      "Sha256": "D14F1F5149C48EAF60B39F44BB9C9E2B3A6FE6E4BA5927CFD5A0D194E7616F8E"
+    },
+    {
+      "ExactFrozen16b": true,
+      "Name": "DungeonMarketplace.Persistence.dll",
+      "Sha256": "CD9013655304D9A9DC2E0FAE0ECA337EB759B4CCF62D2CF0A93535693E27F22D"
+    }
+  ],
+  "Application": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\work\\desktop-publish\\fresh-demo-delivery-20261128-17-candidate01",
+  "AppFiles": 76,
+  "ToolsFiles": 66,
+  "Utc": "2026-11-28T11:01:44.6473668Z"
+}

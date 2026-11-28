@@ -1,0 +1,14 @@
+{
+  "Utc": "2026-11-25T17:13:20.610512+00:00",
+  "PublicationFiles": 76,
+  "PublicationMismatches": 0,
+  "SourceFiles": 143,
+  "SourceMismatches": 0,
+  "ProductRuntime": [],
+  "DatabaseExclusiveRead": true,
+  "WriterLeaseReacquired": true,
+  "AccessLockFiles": [],
+  "MainObserverStopped": true,
+  "FinalFaultObserverStopped": true,
+  "Scope": "Final post-run exact-output/source hash and owned runtime/lease check; existing paired fresh data retained."
+}

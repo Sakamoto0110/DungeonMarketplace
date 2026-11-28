@@ -1,0 +1,39 @@
+{
+  "Passed": true,
+  "Scenario": "functional-auth-races",
+  "Pid": 18676,
+  "ElapsedMs": 324,
+  "Steps": [
+    {
+      "Id": "login-neko-op-0",
+      "Passed": true,
+      "Utc": "2026-11-25T15:02:11.5447116+00:00",
+      "Evidence": {
+        "LastAuthenticationResult": 0,
+        "User": {
+          "UserId": "661cb739-51e9-46f2-80a2-33daabfe9160",
+          "Username": "neko-op",
+          "Role": 1
+        }
+      }
+    },
+    {
+      "Id": "late-auth-orphan-session-logged-out",
+      "Passed": true,
+      "Utc": "2026-11-25T15:02:11.5691196+00:00",
+      "Evidence": {
+        "OrphanSessionId": "dea87d85-aa9c-4a6b-bccc-d857009f122d",
+        "OrphanRemoved": true,
+        "OldAccepted": false,
+        "Replacement": {
+          "UserId": "661cb739-51e9-46f2-80a2-33daabfe9160",
+          "Username": "neko-op",
+          "Role": 1
+        },
+        "StatusUnchanged": true,
+        "Generation": 8
+      }
+    }
+  ],
+  "Mode": "In-process normal WPF actions with explicit synthetic confirmation; not native UI input"
+}

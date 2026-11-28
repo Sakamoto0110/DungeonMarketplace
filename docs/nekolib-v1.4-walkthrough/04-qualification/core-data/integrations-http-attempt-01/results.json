@@ -1,0 +1,173 @@
+{
+  "RunId": "integrations-http-attempt-01",
+  "GeneratedUtc": "2026-11-25T00:59:06.8000364+00:00",
+  "SqlDatabase": "DungeonMarketplace_CoreData_a0908cfdcb40",
+  "LoginName": "dmp_core_a0908cfdcb40",
+  "RunComplete": true,
+  "ExpectedCases": 1,
+  "Passed": true,
+  "Cases": [
+    {
+      "Id": "I-HTTP-FIXTURES",
+      "Name": "NekoLib.Http faults, verified media repair and real-store cache preservation",
+      "Passed": true,
+      "ElapsedMs": 2251,
+      "Dependencies": {
+        "Access": "Real ACE 16 x64",
+        "Sql": "Real dedicated SQL Server",
+        "Board": "Substitute when exercised; no serial",
+        "Catalog": "NekoLib.Http injected handlers and synthetic image / real SQL master",
+        "Clock": "Accelerated substitute for cycle/lease time; HTTP/media deadlines use real wall time"
+      },
+      "Evidence": {
+        "ProductId": "ecb834e8-d7b1-4c20-a8e0-71738678e23e",
+        "ApiCalls": 9,
+        "MediaCalls": 4,
+        "Faults": [
+          {
+            "Fault": "404",
+            "Result": "RemoteUnavailable",
+            "LastCachePreserved": true
+          },
+          {
+            "Fault": "malformed",
+            "Result": "RemoteUnavailable",
+            "LastCachePreserved": true
+          },
+          {
+            "Fault": "oversized",
+            "Result": "RemoteUnavailable",
+            "LastCachePreserved": true
+          },
+          {
+            "Fault": "timeout",
+            "Result": "RemoteUnavailable",
+            "LastCachePreserved": true
+          }
+        ],
+        "Observations": [
+          {
+            "Utc": "2026-11-25T00:59:05.8537313+00:00",
+            "Endpoint": "monsters/goblin",
+            "Status": 200,
+            "RequestedLanguage": "pt-BR",
+            "ServedLanguage": "en",
+            "BodyUtf8Bytes": 308,
+            "BodySha256": "2bb4d710c6faf4f4dede874796c1db66f9dda948746896a6a51005b327fbfeab",
+            "Outcome": "Received",
+            "Attempt": 1
+          },
+          {
+            "Utc": "2026-11-25T00:59:06.114672+00:00",
+            "Endpoint": "monsters/goblin",
+            "Status": 404,
+            "RequestedLanguage": "pt-BR",
+            "ServedLanguage": null,
+            "BodyUtf8Bytes": 2,
+            "BodySha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+            "Outcome": "HttpFailure",
+            "Attempt": 1
+          },
+          {
+            "Utc": "2026-11-25T00:59:06.1288219+00:00",
+            "Endpoint": "monsters/goblin",
+            "Status": null,
+            "RequestedLanguage": "pt-BR",
+            "ServedLanguage": null,
+            "BodyUtf8Bytes": 0,
+            "BodySha256": null,
+            "Outcome": "HttpResponseDeserializationException",
+            "Attempt": 1
+          },
+          {
+            "Utc": "2026-11-25T00:59:06.1424567+00:00",
+            "Endpoint": "monsters/goblin",
+            "Status": null,
+            "RequestedLanguage": "pt-BR",
+            "ServedLanguage": null,
+            "BodyUtf8Bytes": 0,
+            "BodySha256": null,
+            "Outcome": "HttpResponseContentTooLargeException",
+            "Attempt": 1
+          },
+          {
+            "Utc": "2026-11-25T00:59:06.2621575+00:00",
+            "Endpoint": "monsters/goblin",
+            "Status": null,
+            "RequestedLanguage": "pt-BR",
+            "ServedLanguage": null,
+            "BodyUtf8Bytes": 0,
+            "BodySha256": null,
+            "Outcome": "Deadline",
+            "Attempt": 1
+          },
+          {
+            "Utc": "2026-11-25T00:59:06.2768364+00:00",
+            "Endpoint": "monsters/goblin",
+            "Status": 429,
+            "RequestedLanguage": "pt-BR",
+            "ServedLanguage": null,
+            "BodyUtf8Bytes": 2,
+            "BodySha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+            "Outcome": "HttpFailure",
+            "Attempt": 1
+          },
+          {
+            "Utc": "2026-11-25T00:59:06.2771943+00:00",
+            "Endpoint": "monsters/goblin",
+            "Status": 200,
+            "RequestedLanguage": "pt-BR",
+            "ServedLanguage": "en",
+            "BodyUtf8Bytes": 308,
+            "BodySha256": "2bb4d710c6faf4f4dede874796c1db66f9dda948746896a6a51005b327fbfeab",
+            "Outcome": "Received",
+            "Attempt": 2
+          },
+          {
+            "Utc": "2026-11-25T00:59:06.3418459+00:00",
+            "Endpoint": "monsters/goblin",
+            "Status": 429,
+            "RequestedLanguage": "pt-BR",
+            "ServedLanguage": null,
+            "BodyUtf8Bytes": 2,
+            "BodySha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+            "Outcome": "HttpFailure",
+            "Attempt": 1
+          },
+          {
+            "Utc": "2026-11-25T00:59:06.3418594+00:00",
+            "Endpoint": "monsters/goblin",
+            "Status": 429,
+            "RequestedLanguage": "pt-BR",
+            "ServedLanguage": null,
+            "BodyUtf8Bytes": 0,
+            "BodySha256": null,
+            "Outcome": "RetryAfterDeferred",
+            "Attempt": 1
+          },
+          {
+            "Utc": "2026-11-25T00:59:06.4130527+00:00",
+            "Endpoint": "monsters/goblin",
+            "Status": 200,
+            "RequestedLanguage": "en",
+            "ServedLanguage": "en",
+            "BodyUtf8Bytes": 308,
+            "BodySha256": "2bb4d710c6faf4f4dede874796c1db66f9dda948746896a6a51005b327fbfeab",
+            "Outcome": "Received",
+            "Attempt": 1
+          }
+        ],
+        "ImageHash": "3a19b2e78698876577847b8881a1d84cb2ee6f90f9f9fa9ca5d588f6a52bf58d",
+        "ImageWidth": 1,
+        "ImageHeight": 1,
+        "SameRevisionRepair": true,
+        "PathTraversalRejected": true,
+        "IdentityMismatchRejected": true,
+        "OfflineReopen": true,
+        "LongRetryAfterDeferred": true,
+        "EndlessMediaBodyDeadlineMs": 456,
+        "Classification": "Real NekoLib.Http via injected handlers; real ACE/SQL; synthetic one-pixel PNG; no live provider"
+      }
+    }
+  ]
+}

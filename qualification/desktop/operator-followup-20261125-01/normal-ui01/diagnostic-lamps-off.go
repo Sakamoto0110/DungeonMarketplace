@@ -1,0 +1,1 @@
+Observed native finite expiry; all recorded addresses transmitted once; A postbatch on frame shows last three stillon, earlierpulses alreadyexpired naturally.

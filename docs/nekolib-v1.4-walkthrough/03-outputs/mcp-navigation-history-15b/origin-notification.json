@@ -1,0 +1,10 @@
+{
+  "Utc": "2026-11-28 07:19:54 UTC",
+  "ThreadId": "01a20f2b-4f8e-73c0-99e8-c6c6c42916ba",
+  "HostId": "local",
+  "IsError": false,
+  "ReturnedContent": [
+    "{\"threadId\":\"01a20f2b-4f8e-73c0-99e8-c6c6c42916ba\"}"
+  ],
+  "Scope": "Authorized final15b result notification after independent acceptance and root seal/publication validation."
+}

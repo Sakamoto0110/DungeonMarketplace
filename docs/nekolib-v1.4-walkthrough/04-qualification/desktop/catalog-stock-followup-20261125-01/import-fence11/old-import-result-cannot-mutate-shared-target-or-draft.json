@@ -1,0 +1,100 @@
+{
+  "Id": "old-import-result-cannot-mutate-shared-target-or-draft",
+  "Passed": true,
+  "Utc": "2026-11-25T21:59:02.8282559+00:00",
+  "Evidence": {
+    "Result": {
+      "Code": 0,
+      "ProductId": "752aecf7-21a9-4292-9f32-cec66beecccf",
+      "Source": {
+        "Provider": "dnd5eapi",
+        "Ruleset": "2014",
+        "Collection": "equipment",
+        "Index": "rope-hempen-50-feet"
+      }
+    },
+    "Lifetime": {
+      "Requested": 2,
+      "Published": 1,
+      "CatalogView": 3,
+      "InstalledCatalogView": 2
+    },
+    "Ui": {
+      "Route": 0,
+      "Language": "pt-BR",
+      "SelectedMember": null,
+      "SelectedProduct": {
+        "ProductId": "d94c66b1-bd5d-48f8-b635-21ea217e56a2",
+        "Source": {
+          "Provider": "dnd5eapi",
+          "Ruleset": "2014",
+          "Collection": "magic-items",
+          "Index": "oil-of-etherealness"
+        },
+        "Name": "Oil of Etherealness",
+        "Description": "Potion, rare\nBeads of this cloudy gray oil form on the outside of its container and quickly evaporate. The oil can cover a Medium or smaller creature, along with the equipment it\u0027s wearing and carrying (one additional vial is required for each size category above Medium). Applying the oil takes 10 minutes. The affected creature then gains the effect of the etherealness spell for 1 hour.",
+        "RequestedLanguage": "pt-BR",
+        "ServedLanguage": "en",
+        "Approved": true,
+        "PriceCredits": 19,
+        "Revision": 3,
+        "CatalogVariants": [
+          {
+            "RequestedLanguage": "pt-BR",
+            "ServedLanguage": "en",
+            "Name": "Oil of Etherealness",
+            "Description": "Potion, rare\nBeads of this cloudy gray oil form on the outside of its container and quickly evaporate. The oil can cover a Medium or smaller creature, along with the equipment it\u0027s wearing and carrying (one additional vial is required for each size category above Medium). Applying the oil takes 10 minutes. The affected creature then gains the effect of the etherealness spell for 1 hour.",
+            "SourceUrl": "https://www.dnd5eapi.co/api/2014/magic-items/oil-of-etherealness?lang=pt-BR",
+            "ContentSha256": "6ced14f745a85f00d3da9ef1cc978fc4ecd26d4cb1a1fc88f20e5acad4139c22",
+            "SourceRevision": "W/\u00222c6-Jjc66whhXht3WLbRAVl6RYGzujc\u0022",
+            "FetchedUtc": "2026-11-25T21:40:45.2006986+00:00",
+            "Image": {
+              "SourceUrl": "",
+              "Sha256": "",
+              "CacheKey": "",
+              "MediaType": "",
+              "Width": 0,
+              "Height": 0,
+              "Status": 1
+            },
+            "AttributionStatus": "SourceAttributionRecorded_LicenseUnverified",
+            "AttributionNotice": "D\u0026D 5e SRD 2014 via dnd5eapi.co; artwork licensing not independently established.",
+            "Attributes": [
+              {
+                "Name": "equipment_category",
+                "Kind": 3,
+                "Value": "{\u0022index\u0022:\u0022potion\u0022,\u0022name\u0022:\u0022Potion\u0022,\u0022url\u0022:\u0022/api/2014/equipment-categories/potion\u0022}"
+              },
+              {
+                "Name": "rarity",
+                "Kind": 3,
+                "Value": "{\u0022name\u0022:\u0022Rare\u0022}"
+              },
+              {
+                "Name": "updated_at",
+                "Kind": 0,
+                "Value": "2026-04-01T20:35:37.946Z"
+              },
+              {
+                "Name": "variant",
+                "Kind": 2,
+                "Value": "false"
+              },
+              {
+                "Name": "variants",
+                "Kind": 3,
+                "Value": "[]"
+              }
+            ]
+          }
+        ]
+      },
+      "PriceDraft": "31",
+      "Details": "Oil of Etherealness\nAprovado \u2022 19 cr\u00E9ditos",
+      "Eligibility": "Pronto para uma posi\u00E7\u00E3o vazia compat\u00EDvel em Spring ou Locker.",
+      "Notice": "Busque um item na API ou selecione um produto j\u00E1 cadastrado.",
+      "ReadyForStock": true,
+      "Busy": false
+    }
+  }
+}

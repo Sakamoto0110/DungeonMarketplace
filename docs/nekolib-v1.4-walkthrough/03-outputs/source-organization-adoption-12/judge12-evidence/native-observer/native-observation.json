@@ -1,0 +1,201 @@
+{
+  "Utc": "2026-11-26T00:41:06.0574661+00:00",
+  "Snapshot": {
+    "StartedUtc": "2026-11-26T00:26:05.6947728+00:00",
+    "ObservedUtc": "2026-11-26T00:41:06.0404221+00:00",
+    "ObserverPid": 35836,
+    "ExactExecutablePaths": [
+      "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\work\\desktop-publish\\fresh-demo-delivery-20261125-12\\DungeonMarketplace.Desktop.exe"
+    ],
+    "HookInstalled": true,
+    "PerMonitorV2ThreadContext": true,
+    "TargetAnchorX": 2700,
+    "TargetAnchorY": -200,
+    "TargetMonitorHandle": 131073,
+    "TargetMonitorRead": true,
+    "TargetMonitorBounds": {
+      "Left": 2560,
+      "Top": -348,
+      "Right": 3640,
+      "Bottom": 1572
+    },
+    "TargetWorkArea": {
+      "Left": 2560,
+      "Top": -348,
+      "Right": 3640,
+      "Bottom": 1524
+    },
+    "SamplingIntervalMs": 20,
+    "SampleCount": 18155,
+    "MaximumVisiblePrimaryWindows": 1,
+    "CurrentVisiblePrimaryWindows": [
+      {
+        "Pid": 32952,
+        "ProcessStartUtc": "2026-11-26T00:26:18.6345745Z",
+        "Executable": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\work\\desktop-publish\\fresh-demo-delivery-20261125-12\\DungeonMarketplace.Desktop.exe",
+        "Hwnd": 29560682,
+        "RectRead": true,
+        "Left": 2700,
+        "Top": -200,
+        "Right": 3800,
+        "Bottom": 700,
+        "Dpi": 96,
+        "IsZoomed": false,
+        "MonitorHandle": 131073,
+        "IsTargetMonitor": true,
+        "MonitorInfoRead": true,
+        "MonitorBounds": {
+          "Left": 2560,
+          "Top": -348,
+          "Right": 3640,
+          "Bottom": 1572
+        },
+        "WorkArea": {
+          "Left": 2560,
+          "Top": -348,
+          "Right": 3640,
+          "Bottom": 1524
+        },
+        "ExtendedFrameRead": true,
+        "ExtendedFrameBounds": {
+          "Left": 2707,
+          "Top": -200,
+          "Right": 3793,
+          "Bottom": 693
+        },
+        "NativeRectCoversWorkArea": false,
+        "ExtendedFrameMatchesWorkArea": false,
+        "WindowPlacementRead": true,
+        "WindowPlacementShowCommand": 1,
+        "NormalPlacementWorkspaceRaw": {
+          "Left": 2700,
+          "Top": -200,
+          "Right": 3800,
+          "Bottom": 700
+        }
+      }
+    ],
+    "ProcessIdentities": [
+      {
+        "Pid": 32952,
+        "Executable": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\work\\desktop-publish\\fresh-demo-delivery-20261125-12\\DungeonMarketplace.Desktop.exe",
+        "StartUtc": "2026-11-26T00:26:18.6345745Z"
+      }
+    ],
+    "WindowEvents": [
+      {
+        "Utc": "2026-11-26T00:26:19.5328415+00:00",
+        "NativeEventTimeMs": 106815359,
+        "Event": "SHOW",
+        "IsRootWindow": true,
+        "IsUnowned": true,
+        "Visible": true,
+        "Pid": 32952,
+        "ProcessStartUtc": "2026-11-26T00:26:18.6345745Z",
+        "Executable": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\work\\desktop-publish\\fresh-demo-delivery-20261125-12\\DungeonMarketplace.Desktop.exe",
+        "Hwnd": 29560682,
+        "RectRead": true,
+        "Left": 2552,
+        "Top": -356,
+        "Right": 3648,
+        "Bottom": 1532,
+        "Dpi": 96,
+        "IsZoomed": true,
+        "MonitorHandle": 131073,
+        "IsTargetMonitor": true,
+        "MonitorInfoRead": true,
+        "MonitorBounds": {
+          "Left": 2560,
+          "Top": -348,
+          "Right": 3640,
+          "Bottom": 1572
+        },
+        "WorkArea": {
+          "Left": 2560,
+          "Top": -348,
+          "Right": 3640,
+          "Bottom": 1524
+        },
+        "ExtendedFrameRead": true,
+        "ExtendedFrameBounds": {
+          "Left": 2560,
+          "Top": -348,
+          "Right": 3640,
+          "Bottom": 1524
+        },
+        "NativeRectCoversWorkArea": true,
+        "ExtendedFrameMatchesWorkArea": true,
+        "WindowPlacementRead": true,
+        "WindowPlacementShowCommand": 3,
+        "NormalPlacementWorkspaceRaw": {
+          "Left": 2700,
+          "Top": -200,
+          "Right": 3800,
+          "Bottom": 700
+        }
+      }
+    ],
+    "IdentityResolutionFailures": 36453,
+    "Scope": "External native SHOW/HIDE/DESTROY hook plus 20 ms enumeration; exact executable path filter; no input or window mutation"
+  },
+  "FirstShowByProcess": [
+    {
+      "Utc": "2026-11-26T00:26:19.5328415+00:00",
+      "NativeEventTimeMs": 106815359,
+      "Event": "SHOW",
+      "IsRootWindow": true,
+      "IsUnowned": true,
+      "Visible": true,
+      "Pid": 32952,
+      "ProcessStartUtc": "2026-11-26T00:26:18.6345745Z",
+      "Executable": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\work\\desktop-publish\\fresh-demo-delivery-20261125-12\\DungeonMarketplace.Desktop.exe",
+      "Hwnd": 29560682,
+      "RectRead": true,
+      "Left": 2552,
+      "Top": -356,
+      "Right": 3648,
+      "Bottom": 1532,
+      "Dpi": 96,
+      "IsZoomed": true,
+      "MonitorHandle": 131073,
+      "IsTargetMonitor": true,
+      "MonitorInfoRead": true,
+      "MonitorBounds": {
+        "Left": 2560,
+        "Top": -348,
+        "Right": 3640,
+        "Bottom": 1572
+      },
+      "WorkArea": {
+        "Left": 2560,
+        "Top": -348,
+        "Right": 3640,
+        "Bottom": 1524
+      },
+      "ExtendedFrameRead": true,
+      "ExtendedFrameBounds": {
+        "Left": 2560,
+        "Top": -348,
+        "Right": 3640,
+        "Bottom": 1524
+      },
+      "NativeRectCoversWorkArea": true,
+      "ExtendedFrameMatchesWorkArea": true,
+      "WindowPlacementRead": true,
+      "WindowPlacementShowCommand": 3,
+      "NormalPlacementWorkspaceRaw": {
+        "Left": 2700,
+        "Top": -200,
+        "Right": 3800,
+        "Bottom": 700
+      }
+    }
+  ],
+  "PrimaryShowCount": 1,
+  "UnexpectedFirstPresentationCount": 0,
+  "AllFirstShowsMaximizedOnTargetMonitor": true,
+  "WorkAreaAssessment": "Inspect each first SHOW native/DWM frame against recorded target work area. Invisible resize borders may extend native GetWindowRect beyond that area.",
+  "RestoreAnchorAssessment": "Raw WINDOWPLACEMENT normal bounds are retained in their native coordinate space; independently verify physical restore origin (2700,-200) without treating maximized Left/Top as that origin.",
+  "MaximumOnePrimaryObserved": true,
+  "ObservationLimit": "Window enumeration is sampled; SHOW event delivery is asynchronous. Maximized first presentation and restore placement are separate checks. This is native evidence, not business or recovery acceptance."
+}

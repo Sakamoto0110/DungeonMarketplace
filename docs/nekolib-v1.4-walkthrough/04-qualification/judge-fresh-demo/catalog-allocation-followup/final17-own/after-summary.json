@@ -1,0 +1,24 @@
+{
+  "Accounts": 4,
+  "Products": 3,
+  "Offers": 4,
+  "Purchases": 2,
+  "LedgerRows": 5,
+  "LedgerSum": 800.0,
+  "Movements": 7,
+  "EventsBefore": 72,
+  "EventsAfter": 74,
+  "Receipts": 74,
+  "NewEvents": [
+    {
+      "Name": "ConservativeReuseDeadline",
+      "Count": 2
+    }
+  ],
+  "NewAudits": [
+    {
+      "Name": "Recover",
+      "Count": 2
+    }
+  ]
+}

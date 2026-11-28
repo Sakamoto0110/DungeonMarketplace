@@ -1,0 +1,321 @@
+{
+  "utc": "2026-11-25T21:11:09.285192+00:00",
+  "files": [
+    {
+      "path": "account.jpg",
+      "bytes": 95544,
+      "sha256": "B208A654A01A93B22393F410DA1C287EFAB3942F7D36D64DE39FFF7DA19FC221"
+    },
+    {
+      "path": "actual-artifact-binding-classified.json",
+      "bytes": 6371,
+      "sha256": "F69132474E3DB52458B053FF254BECA150C2350CA428CFE6D8A73B42CFAC9EF4"
+    },
+    {
+      "path": "actual300-input-only-sensitive-cleanup.json",
+      "bytes": 2841,
+      "sha256": "B85B124A46A3CFB071A44ED7A3DEDCD73F1FBBCC44127F38B9085989F474C5E5"
+    },
+    {
+      "path": "after-sync-final-external.json",
+      "bytes": 349009,
+      "sha256": "2E9EE83F69593391BECD98990DADAC629E7FD10C103051AE5409B57DED7AD084"
+    },
+    {
+      "path": "backend-focused-binding.json",
+      "bytes": 764,
+      "sha256": "D78599532E4FC5115FEFCB87840FA83AD2426CA2892AE001B4A44BFDE39F733E"
+    },
+    {
+      "path": "captures.html",
+      "bytes": 3828,
+      "sha256": "51B941F8AB77F771E64C96A6AE3DF429642A911BD97D27F7855F1DD6E2AAEE70"
+    },
+    {
+      "path": "COMPLETION.md",
+      "bytes": 6745,
+      "sha256": "C77CAE33B4B1CBDF717EB47FBB5CBC024497262DE3BE9D0BFB9D488CF1FCAB8C"
+    },
+    {
+      "path": "coordinator-correction09-check.json",
+      "bytes": 314,
+      "sha256": "D8C9770B79FAC69C27EFF803490BEE193D31D66E240A9ED22872AB51365073F0"
+    },
+    {
+      "path": "coordinator-final-validation.json",
+      "bytes": 878,
+      "sha256": "591845FE469A6131C2B65E71F83FBA5823DDEE15C047005EBCAA55DB3F83B033"
+    },
+    {
+      "path": "coordinator-final09-identity-check.json",
+      "bytes": 477,
+      "sha256": "797448EC4B401ECA0AB5CDD58A5D4E48B48BDE34D16F16A6F3A9EA491E28FE3C"
+    },
+    {
+      "path": "coordinator-implementation-check.json",
+      "bytes": 620,
+      "sha256": "7145F46BD74472680D5F89E0BAD4464090D0A03E5A3D7C2C9D36AF8E23A42F60"
+    },
+    {
+      "path": "coordinator-initial-identity-check.json",
+      "bytes": 464,
+      "sha256": "8A431ECAB637D24F5A0D49D323F040A6B411CE436DB00F7B21654D577DA6ED38"
+    },
+    {
+      "path": "coordinator-own-replay-facts.json",
+      "bytes": 1059,
+      "sha256": "CF380FBB9D40CA937AB54E5AD136CD8079FF152E5014745EA5C07A4F894DEB11"
+    },
+    {
+      "path": "coordinator-sql-closure-final.json",
+      "bytes": 634,
+      "sha256": "DE1208AE4C95A6AB60AB83E18C832CBB2F63EEB622539C062E7B0FDF4154118F"
+    },
+    {
+      "path": "coordinator-sql-closure.json",
+      "bytes": 631,
+      "sha256": "70DBB7617174BD34AEA99A898F810BAFA7B4E81164E751AD5A0FDF22A23F529F"
+    },
+    {
+      "path": "delta-from-delivery02.json",
+      "bytes": 5319,
+      "sha256": "C6B7B234054FEECFAF6C558501791C759CED03D77B5BD608449058605F7E616F"
+    },
+    {
+      "path": "disposition19.json",
+      "bytes": 10788,
+      "sha256": "339EBFBAADEF9CAEAF02C029B55BF75691B9EE590EE561AF128C3F352756C219"
+    },
+    {
+      "path": "event-receipt-reconciliation.json",
+      "bytes": 27918,
+      "sha256": "E3AF5D88001708F33DD7C827FC0846F1C4A295A698F7450683AC2E32A8221B59"
+    },
+    {
+      "path": "evidence-manifest.json",
+      "bytes": 64242,
+      "sha256": "411F961DE805449BB8CCB927E26B6BA1224ACCF9CA585C78901578FC9E72F2A2"
+    },
+    {
+      "path": "explicit-signout-confirmed-anonymous.png",
+      "bytes": 116507,
+      "sha256": "7E1C34219194562A6173CAA5B0F0F5620DFB0F521F46C238F6C46BF46357F70E"
+    },
+    {
+      "path": "final-verification.json",
+      "bytes": 11876,
+      "sha256": "7B2F80B726F1D16EA3679926BC7F7E88D2A17D27D8CEDFB2D19E45A564D68CAD"
+    },
+    {
+      "path": "freeze.json",
+      "bytes": 877,
+      "sha256": "23A30276C49FBF6352D582152B02EBE48EA12E199ECDA45172ED5994CA376173"
+    },
+    {
+      "path": "freshness-first-confirmation-success9.png",
+      "bytes": 188597,
+      "sha256": "C4B5FA26E9AA50A2680E00411617AF622637D2FDFCC17AA7CC40550AF077522B"
+    },
+    {
+      "path": "implementation-copy-manifest.json",
+      "bytes": 4255,
+      "sha256": "E10A0AB3845283480718FA254894B49678CC57FA5EC0DEC219DB74F45A78E00C"
+    },
+    {
+      "path": "implementation09\\archive-verification.json",
+      "bytes": 178,
+      "sha256": "046C9C52D267774C178CF00A9D7277C4F4C10A123B2CFD137B39E73D805CD459"
+    },
+    {
+      "path": "implementation09\\copy-manifest.json",
+      "bytes": 2803,
+      "sha256": "8864C06BD440B39A83C49B6BBA7111CA23E1CB0B35F77B02A3DD4970F85BA6C1"
+    },
+    {
+      "path": "implementation09\\delta-from-final05.json",
+      "bytes": 1898,
+      "sha256": "BA562761CD456679B1BA68433781FA9D016251C532838F07B58C59CCC7C260A8"
+    },
+    {
+      "path": "implementation09\\evidence-manifest.json",
+      "bytes": 25850,
+      "sha256": "1911E563FB9BFB288C2563E80D8213EB848FDFA356EF2D7CEC6BEF9A43D4CA56"
+    },
+    {
+      "path": "implementation09\\freeze-and-runtime-handoff.json",
+      "bytes": 1030,
+      "sha256": "86646EC37436181665B3F00B262CF71E5AA21625813638F7C98E9047F1B4FEE9"
+    },
+    {
+      "path": "implementation09\\output-manifest.json",
+      "bytes": 12736,
+      "sha256": "2C48F0599F326F6C8748BEB978D2DE18CFB480C8BED0A5A7936F989F5433136B"
+    },
+    {
+      "path": "implementation09\\packet-seal.json",
+      "bytes": 710,
+      "sha256": "93FC52349542F3372093458B1B6A58F5548879153E2E08FDD18D94E55D4C33BB"
+    },
+    {
+      "path": "implementation09\\REPORT.md",
+      "bytes": 8718,
+      "sha256": "F02783A8812FFF304FB36C771B0765BF76649ECAF31E0933B3CED8A3D91FE21C"
+    },
+    {
+      "path": "implementation09\\run-closure.json",
+      "bytes": 5791,
+      "sha256": "43F00BF67D19B72F2BEB48E82334233C965C590812619F18BB6CEABCFB3E4E64"
+    },
+    {
+      "path": "implementation09\\source-manifest.json",
+      "bytes": 27788,
+      "sha256": "5C1D54C00E64C41102313AB628165D706B637F8BC0AADFACE4D9F278AFEA2298"
+    },
+    {
+      "path": "implementation09\\unchanged-input-binding.json",
+      "bytes": 2670,
+      "sha256": "EB1BF0093FF5A8D65E29270A72F731234DEEA340546EE7A14427460CEFFDED9E"
+    },
+    {
+      "path": "independent-copy-manifest.json",
+      "bytes": 2335,
+      "sha256": "DD8109331DE4532288AE9C77EF8DB59C57557A892A915B2BC4F9FC4DF17C1464"
+    },
+    {
+      "path": "independent-evidence-manifest.json",
+      "bytes": 19950,
+      "sha256": "0A2C7095F8AF059019D44ECF6FFF0F595C731446FD536CFCD25BA2393AB547F3"
+    },
+    {
+      "path": "independent-native-copy-manifest.json",
+      "bytes": 1631,
+      "sha256": "B8564E346A9F13892C4CCADB2983DEBD59046579B9E1800949430F2FCCA0DE07"
+    },
+    {
+      "path": "independent-review.md",
+      "bytes": 12283,
+      "sha256": "D2FD4E5F15F7D98D90DE26392C86B65C1CD4BE5176D5C4831ECE8529D7F33C87"
+    },
+    {
+      "path": "index.html",
+      "bytes": 7387,
+      "sha256": "6ADFB8008F18DBED2E88D674C2D9AF4615AD3B57207850072A1B923AA96B2E7F"
+    },
+    {
+      "path": "locker-name-required-only.png",
+      "bytes": 184814,
+      "sha256": "DFD911277C6A1DEDCA7BB7D075B14CF8E60DCEBF766C7F88790A682484D969F4"
+    },
+    {
+      "path": "native-a-stocked-s1-green-unoccluded.png",
+      "bytes": 122854,
+      "sha256": "38D50CAA84E9FEE7A965A530582D4CAE99AC6AF5E22559C7EAF5E8281CFEF28A"
+    },
+    {
+      "path": "native-b-stocked-a1-green.png",
+      "bytes": 65571,
+      "sha256": "23A1618DEB37F683CC6C917447A3E08B9702EB8DEFD8EEC7467325E71A1977C1"
+    },
+    {
+      "path": "native-copy-manifest.json",
+      "bytes": 3195,
+      "sha256": "30BE6DF6FB15A849AFFD7D3D6CE82AA5BC1920ED0D0A5CCD3EE7BA33766891CB"
+    },
+    {
+      "path": "origin-notification.json",
+      "bytes": 318,
+      "sha256": "860655B7D74BD355485FE17DD852B09368303BA2773B1E1F5B9E857C19ACC622"
+    },
+    {
+      "path": "output-manifest.json",
+      "bytes": 12736,
+      "sha256": "16A6A394FC29C589F455313FA521CAC67A3E0D41FCA5B0672D1D23B58D686D0A"
+    },
+    {
+      "path": "own-final09-frame-reconciliation.json",
+      "bytes": 2014,
+      "sha256": "491CAD1BDD2FD715DADF16971EC8B71F1FD9445CF7A635A3E21992461E7AD045"
+    },
+    {
+      "path": "packet-seal-addendum.json",
+      "bytes": 818,
+      "sha256": "580697F73B5112AAAF9E1C7F8355CB369E56BE3DE2AC999A187CAEA45D923387"
+    },
+    {
+      "path": "packet-seal.json",
+      "bytes": 981,
+      "sha256": "0A14498EDF4C95A6FA819238CC0AB46C373DC2675273E8CD06D3AFE3AA235C9E"
+    },
+    {
+      "path": "report-identity.json",
+      "bytes": 1648,
+      "sha256": "0E92DFD3FF54B254BE3896F50A73CF263B9EA344DCCF1AD3E5C9992352BF812C"
+    },
+    {
+      "path": "REPORT.md",
+      "bytes": 13377,
+      "sha256": "772CA05D9ED0F9951C9202242A2CBD51879EA85464136E889A5806F15497F65C"
+    },
+    {
+      "path": "runtime-handoff.json",
+      "bytes": 8174,
+      "sha256": "43ED523864B13ADC1F9B1F91CDBC40D2BB8C5A7CE69BC12550B0E4C50A07BAA0"
+    },
+    {
+      "path": "selectonly-reconciliation.json",
+      "bytes": 1461,
+      "sha256": "55206FCEA6B2EBEAE7C0C5E14E180DE451008D4A7EE309D89E12107B3172F2B8"
+    },
+    {
+      "path": "source-manifest.json",
+      "bytes": 27589,
+      "sha256": "AF522952F5CB802089BD219D8172E4FFF4E8B6B351B6FC8B0D5F8BE93383A1AB"
+    },
+    {
+      "path": "Start Demo.cmd",
+      "bytes": 690,
+      "sha256": "1C860783638AB605B9A1F8CA64E4A4851194300D7198F9E9850A6DA80CD79FAD"
+    },
+    {
+      "path": "stock-current-after-diagnostics09.jpg",
+      "bytes": 189884,
+      "sha256": "B73AEF8A009EAC6FD8024F6A40D1BDA400DD3266DC98687DEBBD7AB75770085D"
+    },
+    {
+      "path": "stock-locker-actual-identity.jpg",
+      "bytes": 184656,
+      "sha256": "4352FA34B4AB7E35087712508950A2F1E6A46CC82EB61478B10D3345287794E6"
+    },
+    {
+      "path": "stock-locker-numeric-fields-scrolled.jpg",
+      "bytes": 182315,
+      "sha256": "2633F954F2583E55CB80991239B7A4AB8B0B0D92195BF9962B9BDF162868E91A"
+    },
+    {
+      "path": "stock-spring-operator-preview.jpg",
+      "bytes": 167424,
+      "sha256": "B9C9E6703549488173C44A665384563A3336CEA68D8664E5E0E5A8BD54963578"
+    },
+    {
+      "path": "stock-unmapped-allocation.jpg",
+      "bytes": 195974,
+      "sha256": "DD92C924E14E129EC3BC55D9EBC92F931449E7ECBEC2DC656CB0C0138DA07A30"
+    },
+    {
+      "path": "system-diagnostic-buttons.jpg",
+      "bytes": 190883,
+      "sha256": "752D4F59959436B9B916AA9CE33714D0287E90F2F8F5C80FF4C20668FF2D22AB"
+    },
+    {
+      "path": "targeted-disposition.json",
+      "bytes": 5444,
+      "sha256": "3C5D2927E6D023D2E144389C21D037539A6FD2CE4116FD96AC9329D11606BA49"
+    },
+    {
+      "path": "validation-stock-handler-binding.json",
+      "bytes": 21819,
+      "sha256": "B2C5689D68E5215616E900E7913B74F8900901DEA66868225D0AC009CE34DBE5"
+    }
+  ],
+  "scope": "Local final operator follow-up package; self excluded"
+}

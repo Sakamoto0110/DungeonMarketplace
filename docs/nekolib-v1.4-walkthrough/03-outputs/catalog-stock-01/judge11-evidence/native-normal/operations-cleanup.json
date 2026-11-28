@@ -1,0 +1,11 @@
+{
+  "ProviderCallsBeforePostDisposeProbe": 0,
+  "ProviderCallsAfterProbe": 0,
+  "PostDisposeSnapshot": "ReturnedWithoutRegisteredProvider",
+  "WorkerDrained": true,
+  "WpfHookRemoved": true,
+  "CrashHandlersRemoved": true,
+  "InspectionDisposed": true,
+  "LoggerDisposedOffDispatcher": true,
+  "BundleEvents": []
+}

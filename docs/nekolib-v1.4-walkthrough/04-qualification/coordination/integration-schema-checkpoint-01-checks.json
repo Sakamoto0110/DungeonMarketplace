@@ -1,0 +1,9 @@
+{
+  "CheckedUtc": "2026-11-25T00:41:07.3930701Z",
+  "Contract": "dmp-contracts/1.3.0",
+  "Inputs": 10,
+  "AllMatch": true,
+  "Failures": [],
+  "Disposition": "DTO/DDL direction reviewed; executable upgrade, catalog and transport still pending",
+  "NextOwner": "consumer_owner"
+}

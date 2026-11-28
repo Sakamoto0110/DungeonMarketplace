@@ -1,0 +1,379 @@
+{
+  "Utc": "2026-11-25T22:23:19.8776627+00:00",
+  "Publication": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\work\\desktop-publish\\fresh-demo-delivery-20261125-11",
+  "Terminal": "DMP-FRESH-87a8be0b82e2421d",
+  "Database": "DungeonMarketplace_FreshDemo_87a8be0b82e2421d",
+  "SourceEntries": 154,
+  "SourceMismatches": 0,
+  "OutputEntries": 76,
+  "OutputMismatches": 0,
+  "ArchiveEntries": 154,
+  "ArchiveMismatches": 0,
+  "ReviewedOwnerEvidenceEntries": 60,
+  "OwnerEvidenceMismatches": 0,
+  "Bindings": 12,
+  "BindingMismatches": 0,
+  "ProductIdentities": [
+    {
+      "ProductId": "74e123e4-6d89-467c-b28a-5eb16d26645b",
+      "SourceKey": "dnd5eapi|2014|magic-items|oil-of-etherealness",
+      "Name": "Oil of Etherealness",
+      "Approved": 1,
+      "Price": 17,
+      "ReplicaCount": 1,
+      "MasterCount": 1,
+      "Match": true
+    },
+    {
+      "ProductId": "dabd95b9-5bf8-4a4c-ae0e-98a49e4c2121",
+      "SourceKey": "dnd5eapi|2014|equipment|rope-silk-50-feet",
+      "Name": "Rope, silk (50 feet)",
+      "Approved": 1,
+      "Price": 23,
+      "ReplicaCount": 1,
+      "MasterCount": 1,
+      "Match": true
+    }
+  ],
+  "ProductIdentityMismatches": 0,
+  "TargetAtImport": [
+    {
+      "ProductId": "dabd95b9-5bf8-4a4c-ae0e-98a49e4c2121",
+      "SourceKey": "dnd5eapi|2014|equipment|rope-silk-50-feet",
+      "Provider": "dnd5eapi",
+      "Ruleset": "2014",
+      "Collection": "equipment",
+      "ResourceIndex": "rope-silk-50-feet",
+      "Name": "Rope, silk (50 feet)",
+      "Approved": 0,
+      "Price": 0,
+      "Revision": 1,
+      "MasterRevision": 1
+    }
+  ],
+  "ImportStockMovements": 0,
+  "NoTargetValidation": {
+    "Products": 0,
+    "Movements": 0,
+    "Ledger": 0
+  },
+  "BeforeReplenish": {
+    "S4": [
+      {
+        "SlotId": "aa331d25-468f-46cd-a81c-8f30888407b2",
+        "Label": "S4",
+        "OnHand": 0,
+        "Enabled": 1,
+        "Revision": 2,
+        "BusyUntilUtc": ""
+      }
+    ],
+    "MovementCount": 0,
+    "SlotCount": 41
+  },
+  "FinalS4LocalSelectedColumns": {
+    "SlotId": "aa331d25-468f-46cd-a81c-8f30888407b2",
+    "Label": "S4",
+    "OnHand": 2,
+    "Enabled": 1,
+    "Revision": 3,
+    "BusyUntilUtc": ""
+  },
+  "SupplementalLocalS4": {
+    "SlotId": "aa331d25-468f-46cd-a81c-8f30888407b2",
+    "Kind": 0,
+    "BoardId": "PCB-A",
+    "Address": 3,
+    "Label": "S4",
+    "ProductId": "dabd95b9-5bf8-4a4c-ae0e-98a49e4c2121",
+    "ExemplarId": "",
+    "Capacity": 10,
+    "OnHand": 2,
+    "Enabled": 1,
+    "PendingDisable": 0,
+    "Revision": 3,
+    "BusyUntilUtc": ""
+  },
+  "SupplementalLocalAssignmentMatchesSql": true,
+  "FinalS4Sql": {
+    "TerminalId": "DMP-FRESH-87a8be0b82e2421d",
+    "SlotId": "aa331d25-468f-46cd-a81c-8f30888407b2",
+    "Kind": 0,
+    "BoardId": "PCB-A",
+    "Address": 3,
+    "Label": "S4",
+    "ProductId": "dabd95b9-5bf8-4a4c-ae0e-98a49e4c2121",
+    "ExemplarId": "",
+    "Capacity": 10,
+    "OnHand": 2,
+    "Enabled": 1,
+    "PendingDisable": 0,
+    "Revision": 3,
+    "BusyUntilUtc": "",
+    "LastDurationMs": 0
+  },
+  "FinalMovementRows": [
+    {
+      "MovementId": "faa7e872-fe98-4f0f-b289-b0208463106a",
+      "SlotId": "aa331d25-468f-46cd-a81c-8f30888407b2",
+      "Delta": 2,
+      "EffectKey": "replenish:55abaeb7-1d65-4560-8fe7-57bfe133faf4",
+      "UnitId": "",
+      "OperationId": "55abaeb7-1d65-4560-8fe7-57bfe133faf4"
+    }
+  ],
+  "FinalSlots": 41,
+  "PositiveStockSlots": 1,
+  "Ledger": 0,
+  "Purchases": 0,
+  "Units": 0,
+  "Holds": 0,
+  "Attempts": 0,
+  "Exemplars": 0,
+  "ReopenSelectedColumnsets": [
+    {
+      "Table": "AccountRow",
+      "Rows": 3,
+      "Equal": true
+    },
+    {
+      "Table": "LedgerRow",
+      "Rows": 0,
+      "Equal": true
+    },
+    {
+      "Table": "SlotRow",
+      "Rows": 41,
+      "Equal": true
+    },
+    {
+      "Table": "HoldRow",
+      "Rows": 0,
+      "Equal": true
+    },
+    {
+      "Table": "PurchaseRow",
+      "Rows": 0,
+      "Equal": true
+    },
+    {
+      "Table": "UnitRow",
+      "Rows": 0,
+      "Equal": true
+    },
+    {
+      "Table": "AttemptRow",
+      "Rows": 0,
+      "Equal": true
+    },
+    {
+      "Table": "OutboxRow",
+      "Rows": 11,
+      "Equal": true
+    },
+    {
+      "Table": "MovementRow",
+      "Rows": 1,
+      "Equal": true
+    },
+    {
+      "Table": "ResolutionRow",
+      "Rows": 0,
+      "Equal": true
+    },
+    {
+      "Table": "AuditRow",
+      "Rows": 11,
+      "Equal": true
+    },
+    {
+      "Table": "OperationRow",
+      "Rows": 11,
+      "Equal": true
+    },
+    {
+      "Table": "ProductRow",
+      "Rows": 2,
+      "Equal": true
+    },
+    {
+      "Table": "ExemplarRow",
+      "Rows": 0,
+      "Equal": true
+    }
+  ],
+  "ReopenSelectedColumnsetCount": 14,
+  "ReopenSelectedColumnsetMismatches": 0,
+  "ReopenScope": "Equality of14explicitSELECTcolumnsets only, not full-table equivalence; localS4assignment/capacity supplied by a separate final SELECT-only supplement",
+  "LocalEvents": 11,
+  "RemoteEvents": 11,
+  "DistinctLocalIds": 11,
+  "DistinctRemoteIds": 11,
+  "ReceiptMismatches": 0,
+  "AllAcknowledged": true,
+  "Keys": [
+    {
+      "File": "fresh-demo.dpapi",
+      "Match": true
+    },
+    {
+      "File": "identity.dpapi",
+      "Match": true
+    }
+  ],
+  "Lanes": [
+    {
+      "Lane": "native-normal",
+      "Pid": 39924,
+      "ExitCode": 0,
+      "HostPids": [
+        27764
+      ],
+      "FamilyClosed": true,
+      "EmulatorPid": null,
+      "Remaining": [],
+      "Workers": 0,
+      "Providers": 0,
+      "SerialObservations": 0
+    },
+    {
+      "Lane": "native-reopen",
+      "Pid": 12280,
+      "ExitCode": 0,
+      "HostPids": [
+        40544
+      ],
+      "FamilyClosed": true,
+      "EmulatorPid": null,
+      "Remaining": [],
+      "Workers": 0,
+      "Providers": 0,
+      "SerialObservations": 0
+    }
+  ],
+  "NativeObserver": {
+    "FirstShows": [
+      {
+        "Utc": "2026-11-25T19:16:17.8161582-03:00",
+        "NativeEventTimeMs": 99013656,
+        "Event": "SHOW",
+        "IsRootWindow": true,
+        "IsUnowned": true,
+        "Visible": true,
+        "Pid": 12280,
+        "ProcessStartUtc": "2026-11-25T22:16:16.864243Z",
+        "Executable": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\work\\desktop-publish\\fresh-demo-delivery-20261125-11\\DungeonMarketplace.Desktop.exe",
+        "Hwnd": 40506992,
+        "RectRead": true,
+        "Left": 2552,
+        "Top": -356,
+        "Right": 3648,
+        "Bottom": 1532,
+        "Dpi": 96,
+        "IsZoomed": true,
+        "MonitorHandle": 131073,
+        "IsTargetMonitor": true,
+        "MonitorInfoRead": true,
+        "MonitorBounds": {
+          "Left": 2560,
+          "Top": -348,
+          "Right": 3640,
+          "Bottom": 1572
+        },
+        "WorkArea": {
+          "Left": 2560,
+          "Top": -348,
+          "Right": 3640,
+          "Bottom": 1524
+        },
+        "ExtendedFrameRead": true,
+        "ExtendedFrameBounds": {
+          "Left": 2560,
+          "Top": -348,
+          "Right": 3640,
+          "Bottom": 1524
+        },
+        "NativeRectCoversWorkArea": true,
+        "ExtendedFrameMatchesWorkArea": true,
+        "WindowPlacementRead": true,
+        "WindowPlacementShowCommand": 3,
+        "NormalPlacementWorkspaceRaw": {
+          "Left": 2700,
+          "Top": -200,
+          "Right": 3800,
+          "Bottom": 700
+        }
+      },
+      {
+        "Utc": "2026-11-25T19:02:15.1644301-03:00",
+        "NativeEventTimeMs": 98170921,
+        "Event": "SHOW",
+        "IsRootWindow": true,
+        "IsUnowned": true,
+        "Visible": true,
+        "Pid": 39924,
+        "ProcessStartUtc": "2026-11-25T22:02:14.1324433Z",
+        "Executable": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\work\\desktop-publish\\fresh-demo-delivery-20261125-11\\DungeonMarketplace.Desktop.exe",
+        "Hwnd": 17963954,
+        "RectRead": true,
+        "Left": 2552,
+        "Top": -356,
+        "Right": 3648,
+        "Bottom": 1532,
+        "Dpi": 96,
+        "IsZoomed": true,
+        "MonitorHandle": 131073,
+        "IsTargetMonitor": true,
+        "MonitorInfoRead": true,
+        "MonitorBounds": {
+          "Left": 2560,
+          "Top": -348,
+          "Right": 3640,
+          "Bottom": 1572
+        },
+        "WorkArea": {
+          "Left": 2560,
+          "Top": -348,
+          "Right": 3640,
+          "Bottom": 1524
+        },
+        "ExtendedFrameRead": true,
+        "ExtendedFrameBounds": {
+          "Left": 2560,
+          "Top": -348,
+          "Right": 3640,
+          "Bottom": 1524
+        },
+        "NativeRectCoversWorkArea": true,
+        "ExtendedFrameMatchesWorkArea": true,
+        "WindowPlacementRead": true,
+        "WindowPlacementShowCommand": 3,
+        "NormalPlacementWorkspaceRaw": {
+          "Left": 2700,
+          "Top": -200,
+          "Right": 3800,
+          "Bottom": 700
+        }
+      }
+    ],
+    "MaxPrimary": 1,
+    "Samples": 20028,
+    "IdentityResolutionFailures": 40381,
+    "Limit": "Window enumeration is sampled; SHOW event delivery is asynchronous. Maximized first presentation and restore placement are separate checks. This is native evidence, not business or recovery acceptance."
+  },
+  "ExclusiveLocks": [
+    {
+      "File": "marketplace.accdb",
+      "ExclusiveRead": true
+    },
+    {
+      "File": "marketplace.accdb.writer.lock",
+      "ExclusiveRead": true
+    }
+  ],
+  "SidecarExists": false,
+  "RemainingRuntime": [],
+  "CoordinatorSqlClosure": "C:\\Users\\Nekovih\\Documents\\Codex\\2026-11-25\\dungeonmarketplace-demo-coordination\\outputs\\catalog-stock-01\\coordinator-sql-closure-final.json",
+  "CoordinatorClosureSha256": "0606C1069B6182DA9CDA284E43005DC20C2ED8E21A372EE2B4985D3C1CBB9FDE",
+  "ClosureBasis": "Separately attributed independent coordinator SELECT-only after judge runtime closed; shared server preserved"
+}

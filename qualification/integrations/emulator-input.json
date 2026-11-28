@@ -1,0 +1,9 @@
+{
+  "PreparedUtc": "2026-11-25T01:14:53.177690+00:00",
+  "Archive": "C:\\Users\\Nekovih\\.codex\\visualizations\\2026\\11\\24\\01a20f2b-4f8e-73c0-99e8-c6c6c42916ba\\dependencies\\NekoPcbEmulator\\v1.2.1\\NekoPcbEmulator-1.2.1-win-x64-self-contained.zip",
+  "ArchiveSha256": "0A50E2F11C5014AA49D5859F8E6FF0023796BD9191BA8DFCF4CC7E6BA39CDB39",
+  "Scope": "Extracted only compiled self-contained App executable from verified release; no PDB/source/test client opened",
+  "Executable": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\work\\integrations\\emulator-v1.2.1\\NekoPcbEmulator.App.exe",
+  "Bytes": 51958320,
+  "ExecutableSha256": "6B84A438463833AD76438AC0F63C675B8F6F2945AD9DA16C8B64E922638C5477"
+}

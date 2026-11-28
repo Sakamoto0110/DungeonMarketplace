@@ -1,0 +1,36 @@
+{
+  "Utc": "2026-11-25T00:27:44.3814363+00:00",
+  "ComparisonCount": 7,
+  "SourceSchemaDtoEntries": 5,
+  "AllMatch": true,
+  "Checks": [
+    {
+      "Path": "src/DungeonMarketplace.Core/Contracts.cs",
+      "Matches": true
+    },
+    {
+      "Path": "src/DungeonMarketplace.Core/CommitContracts.cs",
+      "Matches": true
+    },
+    {
+      "Path": "src/DungeonMarketplace.Persistence/Schema/RowModels.cs",
+      "Matches": true
+    },
+    {
+      "Path": "src/DungeonMarketplace.Persistence/Schema/AccessV1.sql",
+      "Matches": true
+    },
+    {
+      "Path": "src/DungeonMarketplace.Persistence/Schema/SqlV1.sql",
+      "Matches": true
+    },
+    {
+      "Path": "contracts/v1.2.1/delta.md",
+      "Matches": true
+    },
+    {
+      "Path": "qualification/core-data/schema-freeze-final.json",
+      "Matches": true
+    }
+  ]
+}

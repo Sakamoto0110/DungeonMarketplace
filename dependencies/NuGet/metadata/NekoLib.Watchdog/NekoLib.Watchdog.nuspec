@@ -1,0 +1,28 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2013/05/nuspec.xsd">
+  <metadata>
+    <id>NekoLib.Watchdog</id>
+    <version>1.4.0</version>
+    <title>NekoLib Watchdog</title>
+    <authors>Rafael Sakamoto</authors>
+    <license type="expression">MIT</license>
+    <licenseUrl>https://licenses.nuget.org/MIT</licenseUrl>
+    <readme>README.md</readme>
+    <projectUrl>https://github.com/Sakamoto0110/NekoLib</projectUrl>
+    <description>Process supervision with opt-in same-executable desktop auto bootstrap, configurable UI-hang recovery, crash bundling and RPC control.</description>
+    <copyright>Copyright © 2026 Rafael Sakamoto</copyright>
+    <tags>nekolib watchdog auto-bootstrap self-host ui-hang process-supervision kiosk pos</tags>
+    <repository type="git" url="https://github.com/Sakamoto0110/NekoLib" commit="86340ab27ade1322225a3ae2005b6a32c59ab005" />
+    <dependencies>
+      <group targetFramework=".NETFramework4.8.1">
+        <dependency id="NekoLib.Core" version="1.4.0" exclude="Build,Analyzers" />
+        <dependency id="NekoLib.Pipes" version="1.4.0" exclude="Build,Analyzers" />
+        <dependency id="Newtonsoft.Json" version="13.0.3" exclude="Build,Analyzers" />
+      </group>
+      <group targetFramework="net9.0-windows7.0">
+        <dependency id="NekoLib.Core" version="1.4.0" exclude="Build,Analyzers" />
+        <dependency id="NekoLib.Pipes" version="1.4.0" exclude="Build,Analyzers" />
+      </group>
+    </dependencies>
+  </metadata>
+</package>

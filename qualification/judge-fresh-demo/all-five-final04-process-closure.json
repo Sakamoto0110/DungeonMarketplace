@@ -1,0 +1,12 @@
+{
+  "Utc": "2026-11-25T13:16:29.4179098+00:00",
+  "ExactExecutablePaths": [
+    "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\work\\desktop-publish\\fresh-demo-all-five-responsive-final-04\\DungeonMarketplace.Desktop.exe",
+    "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\work\\desktop-publish\\fresh-demo-all-five-responsive-final-04\\NekoLib.Watchdog.Host\\NekoLib.Watchdog.Host.exe"
+  ],
+  "WaitedMs": 18,
+  "RemainingProcesses": [],
+  "UnresolvedSameNameProcesses": [],
+  "Passed": true,
+  "Scope": "Read-only exact-path process closure observation; no process killed, no server/container action, no command line captured"
+}

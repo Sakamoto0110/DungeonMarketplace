@@ -1,0 +1,27 @@
+[
+  {
+    "file": "native-a-stocked-s1-green-unoccluded.png",
+    "source": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\qualification\\judge-fresh-demo\\operator-followup\\final09-own\\native-normal\\native-a-stocked-s1-green-unoccluded.png",
+    "sha256": "38D50CAA84E9FEE7A965A530582D4CAE99AC6AF5E22559C7EAF5E8281CFEF28A"
+  },
+  {
+    "file": "native-b-stocked-a1-green.png",
+    "source": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\qualification\\judge-fresh-demo\\operator-followup\\final09-own\\native-normal\\native-b-stocked-a1-green.png",
+    "sha256": "23A1618DEB37F683CC6C917447A3E08B9702EB8DEFD8EEC7467325E71A1977C1"
+  },
+  {
+    "file": "locker-name-required-only.png",
+    "source": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\qualification\\judge-fresh-demo\\operator-followup\\final09-own\\native-normal\\locker-name-required-only.png",
+    "sha256": "DFD911277C6A1DEDCA7BB7D075B14CF8E60DCEBF766C7F88790A682484D969F4"
+  },
+  {
+    "file": "freshness-first-confirmation-success9.png",
+    "source": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\qualification\\judge-fresh-demo\\operator-followup\\final09-own\\native-normal\\freshness-first-confirmation-success9.png",
+    "sha256": "C4B5FA26E9AA50A2680E00411617AF622637D2FDFCC17AA7CC40550AF077522B"
+  },
+  {
+    "file": "explicit-signout-confirmed-anonymous.png",
+    "source": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\qualification\\judge-fresh-demo\\operator-followup\\final09-own\\native-normal\\explicit-signout-confirmed-anonymous.png",
+    "sha256": "7E1C34219194562A6173CAA5B0F0F5620DFB0F521F46C238F6C46BF46357F70E"
+  }
+]

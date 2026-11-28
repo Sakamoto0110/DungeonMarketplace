@@ -1,0 +1,234 @@
+{
+  "Passed": true,
+  "Scenario": "functional-operator-logoff",
+  "Pid": 27092,
+  "ElapsedMs": 81710,
+  "Steps": [
+    {
+      "Id": "operator-normal-composition",
+      "Passed": true,
+      "Utc": "2026-11-25T19:45:07.1869216+00:00",
+      "Evidence": {
+        "DevelopmentToolsEnabled": true,
+        "BoardReadiness": [
+          {
+            "BoardId": "PCB-A",
+            "Online": true,
+            "Ready": true,
+            "Protocol": "ASCII/1.1",
+            "AddressCount": 16,
+            "SafeError": null
+          },
+          {
+            "BoardId": "PCB-B",
+            "Online": true,
+            "Ready": true,
+            "Protocol": "PCB-B/1",
+            "AddressCount": 25,
+            "SafeError": null
+          }
+        ],
+        "Scope": "Marked fixture opt-in only for the existing UI-result completion gate; native logoff uses normal visible button, no fault trigger"
+      }
+    },
+    {
+      "Id": "login-neko-su-1",
+      "Passed": true,
+      "Utc": "2026-11-25T19:45:07.3192884+00:00",
+      "Evidence": {
+        "LastAuthenticationResult": 0,
+        "User": {
+          "UserId": "729b8958-c06b-4853-8b53-1945da240122",
+          "Username": "neko-su",
+          "Role": 3
+        }
+      }
+    },
+    {
+      "Id": "operator-buyer-authentication",
+      "Passed": true,
+      "Utc": "2026-11-25T19:45:07.4348347+00:00",
+      "Evidence": {
+        "LastAuthenticationResult": 0,
+        "Scope": "Reuse existing fixture account if present; never reset welcome/history"
+      }
+    },
+    {
+      "Id": "logoff-clears-nested-drafts-and-chrome",
+      "Passed": true,
+      "Utc": "2026-11-25T19:45:07.7339509+00:00",
+      "Evidence": {
+        "FormsBefore": [
+          {
+            "Kind": "Login",
+            "Width": 720,
+            "Height": 465,
+            "ReviewOnlyUnsentDraft": true,
+            "Fields": [
+              "Username",
+              "Password"
+            ],
+            "PasswordMasked": true,
+            "ChromeBlocked": true,
+            "UnderlyingSlotId": null,
+            "Quantity": 1
+          },
+          {
+            "Kind": "Registration",
+            "Width": 720,
+            "Height": 614,
+            "ReviewOnlyUnsentDraft": true,
+            "Fields": [
+              "PersonalName",
+              "Username",
+              "Email",
+              "Password"
+            ],
+            "PasswordMasked": true,
+            "ChromeBlocked": true,
+            "UnderlyingSlotId": null,
+            "Quantity": 1
+          }
+        ],
+        "ChromeBefore": {
+          "Depth": 2,
+          "ChromeBlocked": true,
+          "HeaderEnabled": false,
+          "ModesEnabled": false,
+          "NavigationEnabled": false,
+          "FooterEnabled": false,
+          "ScrimZ": 1005,
+          "Surfaces": [
+            {
+              "Type": "LoginDialog",
+              "Z": 1003,
+              "HostedDirectly": true
+            },
+            {
+              "Type": "RegistrationDialog",
+              "Z": 1006,
+              "HostedDirectly": true
+            }
+          ]
+        },
+        "Scope": "Programmatic existing SignOutAsync on unsent nested drafts; native visible action tested separately below"
+      }
+    },
+    {
+      "Id": "login-operator-adventurer-4",
+      "Passed": true,
+      "Utc": "2026-11-25T19:45:07.8621443+00:00",
+      "Evidence": {
+        "LastAuthenticationResult": 0,
+        "User": {
+          "UserId": "6fc960da-8d78-447d-b5ec-2a9926b33a01",
+          "Username": "operator-adventurer",
+          "Role": 0
+        }
+      }
+    },
+    {
+      "Id": "conservative-reuse-deadline-S1",
+      "Passed": true,
+      "Utc": "2026-11-25T19:45:07.9128723+00:00",
+      "Evidence": {
+        "Slot": {
+          "SlotId": "e9f5b9b2-3b63-4185-90e2-38088e608e17",
+          "Kind": 0,
+          "BoardId": "PCB-A",
+          "Address": 0,
+          "Label": "S1",
+          "ProductId": "140b4b38-ae02-4a34-b3c4-ee6072586acf",
+          "ExemplarId": null,
+          "Capacity": 10,
+          "OnHand": 8,
+          "Held": 0,
+          "Enabled": true,
+          "Busy": false,
+          "HasUnknown": false,
+          "Revision": 6
+        },
+        "ElapsedMs": 46,
+        "Scope": "Actual persisted recovery deadline honored; no clock acceleration or reset"
+      }
+    },
+    {
+      "Id": "native-logoff-fences-late-purchase",
+      "Passed": true,
+      "Utc": "2026-11-25T19:46:28.8420653+00:00",
+      "Evidence": {
+        "Generation": 12,
+        "PreviousGeneration": 10,
+        "Current": "IdlePage",
+        "Forms": [],
+        "Chrome": {
+          "Depth": 0,
+          "ChromeBlocked": false,
+          "HeaderEnabled": true,
+          "ModesEnabled": true,
+          "NavigationEnabled": true,
+          "FooterEnabled": true,
+          "ScrimZ": 1007,
+          "Surfaces": []
+        },
+        "Input": [
+          {
+            "Utc": "2026-11-25T19:45:30.1960741+00:00",
+            "Timestamp": 899660972883,
+            "Kind": "Mouse",
+            "Region": "Page",
+            "ModalDepth": 0
+          },
+          {
+            "Utc": "2026-11-25T19:45:55.9514804+00:00",
+            "Timestamp": 899918526946,
+            "Kind": "Mouse",
+            "Region": "Page",
+            "ModalDepth": 0
+          },
+          {
+            "Utc": "2026-11-25T19:46:28.7798132+00:00",
+            "Timestamp": 900246810274,
+            "Kind": "Mouse",
+            "Region": "Page",
+            "ModalDepth": 0
+          }
+        ],
+        "Counters": [
+          {
+            "BoardId": "PCB-A",
+            "ActuationCommands": 1,
+            "ReadOnlyProbes": 1,
+            "ActuationTxBytes": 30,
+            "ProbeTxBytes": 7,
+            "ResynchronizationTxBytes": 0,
+            "RxBytes": 61,
+            "Quarantined": false,
+            "StatusCommands": 0,
+            "StatusTxBytes": 0,
+            "DiagnosticCommands": 0,
+            "DiagnosticTxBytes": 0,
+            "TotalLedCommands": 1
+          },
+          {
+            "BoardId": "PCB-B",
+            "ActuationCommands": 0,
+            "ReadOnlyProbes": 1,
+            "ActuationTxBytes": 0,
+            "ProbeTxBytes": 7,
+            "ResynchronizationTxBytes": 0,
+            "RxBytes": 15,
+            "Quarantined": false,
+            "StatusCommands": 0,
+            "StatusTxBytes": 0,
+            "DiagnosticCommands": 0,
+            "DiagnosticTxBytes": 0,
+            "TotalLedCommands": 0
+          }
+        ],
+        "Scope": "Native explicit logoff after real purchase; old completion cannot reopen account/session; durable worker was not cancelled/resubmitted"
+      }
+    }
+  ],
+  "Mode": "In-process normal WPF actions with explicit synthetic confirmation; not native UI input"
+}

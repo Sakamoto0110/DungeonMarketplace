@@ -1,0 +1,549 @@
+{
+  "Passed": true,
+  "Scope": "Selected exported ACE/SQL columns, not entire files/tables. Exactly two owner stock entries on candidate06; later consumer08/09/final16 reads/cancels do not replay them. Existing normal f5 deadline recovery is declared separately. e313 has no exported data delta.",
+  "Checks": [
+    {
+      "Name": "Two saves preserve AccountRow",
+      "Passed": true
+    },
+    {
+      "Name": "Final readonly reopens preserve AccountRow",
+      "Passed": true
+    },
+    {
+      "Name": "Two saves preserve LedgerRow",
+      "Passed": true
+    },
+    {
+      "Name": "Final readonly reopens preserve LedgerRow",
+      "Passed": true
+    },
+    {
+      "Name": "Two saves preserve HoldRow",
+      "Passed": true
+    },
+    {
+      "Name": "Final readonly reopens preserve HoldRow",
+      "Passed": true
+    },
+    {
+      "Name": "Two saves preserve PurchaseRow",
+      "Passed": true
+    },
+    {
+      "Name": "Final readonly reopens preserve PurchaseRow",
+      "Passed": true
+    },
+    {
+      "Name": "Two saves preserve UnitRow",
+      "Passed": true
+    },
+    {
+      "Name": "Final readonly reopens preserve UnitRow",
+      "Passed": true
+    },
+    {
+      "Name": "Two saves preserve AttemptRow",
+      "Passed": true
+    },
+    {
+      "Name": "Final readonly reopens preserve AttemptRow",
+      "Passed": true
+    },
+    {
+      "Name": "Two saves preserve ResolutionRow",
+      "Passed": true
+    },
+    {
+      "Name": "Final readonly reopens preserve ResolutionRow",
+      "Passed": true
+    },
+    {
+      "Name": "Two saves preserve ProductRow",
+      "Passed": true
+    },
+    {
+      "Name": "Final readonly reopens preserve ProductRow",
+      "Passed": true
+    },
+    {
+      "Name": "All original movements preserved",
+      "Passed": true
+    },
+    {
+      "Name": "Exactly two explicit replenishment movements",
+      "Passed": true
+    },
+    {
+      "Name": "S1 one unit/actual operator/product",
+      "Passed": true
+    },
+    {
+      "Name": "S1 automatic context plus exact optional note",
+      "Passed": true
+    },
+    {
+      "Name": "S1 one durable operation/effect key",
+      "Passed": true
+    },
+    {
+      "Name": "A1 one unit/actual operator/product",
+      "Passed": true
+    },
+    {
+      "Name": "A1 automatic context plus exact optional note",
+      "Passed": true
+    },
+    {
+      "Name": "A1 one durable operation/effect key",
+      "Passed": true
+    },
+    {
+      "Name": "Only intended physical positions changed",
+      "Passed": true
+    },
+    {
+      "Name": "S1 exact quantity/revision delta",
+      "Passed": true
+    },
+    {
+      "Name": "A1 exact quantity/revision delta",
+      "Passed": true
+    },
+    {
+      "Name": "Only S1/A1 slot rows changed during commits",
+      "Passed": true
+    },
+    {
+      "Name": "Existing exemplar history preserved",
+      "Passed": true
+    },
+    {
+      "Name": "Exactly one named Locker exemplar/individual trait",
+      "Passed": true
+    },
+    {
+      "Name": "S1 SQL movement SlotId",
+      "Passed": true
+    },
+    {
+      "Name": "S1 SQL movement Delta",
+      "Passed": true
+    },
+    {
+      "Name": "S1 SQL movement EffectKey",
+      "Passed": true
+    },
+    {
+      "Name": "S1 SQL movement OperationId",
+      "Passed": true
+    },
+    {
+      "Name": "S1 SQL movement ProductId",
+      "Passed": true
+    },
+    {
+      "Name": "S1 SQL movement ExemplarId",
+      "Passed": true
+    },
+    {
+      "Name": "S1 SQL movement ActorId",
+      "Passed": true
+    },
+    {
+      "Name": "S1 SQL movement Reason",
+      "Passed": true
+    },
+    {
+      "Name": "S1 persisted operator audit",
+      "Passed": true
+    },
+    {
+      "Name": "A1 SQL movement SlotId",
+      "Passed": true
+    },
+    {
+      "Name": "A1 SQL movement Delta",
+      "Passed": true
+    },
+    {
+      "Name": "A1 SQL movement EffectKey",
+      "Passed": true
+    },
+    {
+      "Name": "A1 SQL movement OperationId",
+      "Passed": true
+    },
+    {
+      "Name": "A1 SQL movement ProductId",
+      "Passed": true
+    },
+    {
+      "Name": "A1 SQL movement ExemplarId",
+      "Passed": true
+    },
+    {
+      "Name": "A1 SQL movement ActorId",
+      "Passed": true
+    },
+    {
+      "Name": "A1 SQL movement Reason",
+      "Passed": true
+    },
+    {
+      "Name": "A1 persisted operator audit",
+      "Passed": true
+    },
+    {
+      "Name": "Final readonly reopens add no MovementRow",
+      "Passed": true
+    },
+    {
+      "Name": "Final readonly reopens add no ExemplarRow",
+      "Passed": true
+    },
+    {
+      "Name": "Final readonly reopens add no OperationRow",
+      "Passed": true
+    },
+    {
+      "Name": "Before saves96/96 exact receipts",
+      "Passed": true
+    },
+    {
+      "Name": "After saves98/98 exact receipts",
+      "Passed": true
+    },
+    {
+      "Name": "Final f5 closed102/102 exact receipts",
+      "Passed": true
+    },
+    {
+      "Name": "Readonly reopens only four conservative deadline events",
+      "Passed": true
+    },
+    {
+      "Name": "Readonly reopens only two system Recover audits",
+      "Passed": true
+    },
+    {
+      "Name": "S2 readonly metadata only",
+      "Passed": true
+    },
+    {
+      "Name": "S3 readonly metadata only",
+      "Passed": true
+    },
+    {
+      "Name": "Readonly slot deltas only S2/S3",
+      "Passed": true
+    },
+    {
+      "Name": "Final f5 accounts/ledger/movements unchanged except two entries",
+      "Passed": true
+    },
+    {
+      "Name": "e313 unchanged Local.AccountRow",
+      "Passed": true
+    },
+    {
+      "Name": "e313 unchanged Local.LedgerRow",
+      "Passed": true
+    },
+    {
+      "Name": "e313 unchanged Local.SlotRow",
+      "Passed": true
+    },
+    {
+      "Name": "e313 unchanged Local.HoldRow",
+      "Passed": true
+    },
+    {
+      "Name": "e313 unchanged Local.PurchaseRow",
+      "Passed": true
+    },
+    {
+      "Name": "e313 unchanged Local.UnitRow",
+      "Passed": true
+    },
+    {
+      "Name": "e313 unchanged Local.AttemptRow",
+      "Passed": true
+    },
+    {
+      "Name": "e313 unchanged Local.OutboxRow",
+      "Passed": true
+    },
+    {
+      "Name": "e313 unchanged Local.MovementRow",
+      "Passed": true
+    },
+    {
+      "Name": "e313 unchanged Local.ResolutionRow",
+      "Passed": true
+    },
+    {
+      "Name": "e313 unchanged Local.AuditRow",
+      "Passed": true
+    },
+    {
+      "Name": "e313 unchanged Local.OperationRow",
+      "Passed": true
+    },
+    {
+      "Name": "e313 unchanged Local.ProductRow",
+      "Passed": true
+    },
+    {
+      "Name": "e313 unchanged Local.ExemplarRow",
+      "Passed": true
+    },
+    {
+      "Name": "e313 unchanged Remote.DmpInbox",
+      "Passed": true
+    },
+    {
+      "Name": "e313 unchanged Remote.DmpLedgerRow",
+      "Passed": true
+    },
+    {
+      "Name": "e313 unchanged Remote.DmpMovementRow",
+      "Passed": true
+    },
+    {
+      "Name": "e313 unchanged Remote.DmpPurchaseRow",
+      "Passed": true
+    },
+    {
+      "Name": "e313 unchanged Remote.DmpUnitRow",
+      "Passed": true
+    },
+    {
+      "Name": "e313 unchanged Remote.DmpHoldRow",
+      "Passed": true
+    },
+    {
+      "Name": "e313 unchanged Remote.DmpSlotRow",
+      "Passed": true
+    },
+    {
+      "Name": "e313 unchanged Remote.DmpAccountProjectionRow",
+      "Passed": true
+    },
+    {
+      "Name": "e313 unchanged Remote.DmpAuditRow",
+      "Passed": true
+    },
+    {
+      "Name": "e313 unchanged Remote.DmpProductRow",
+      "Passed": true
+    },
+    {
+      "Name": "e313 unchanged Remote.DmpCatalogMaster",
+      "Passed": true
+    },
+    {
+      "Name": "e313 unchanged Remote.DmpExemplarRow",
+      "Passed": true
+    },
+    {
+      "Name": "e313342/342 exact receipts",
+      "Passed": true
+    },
+    {
+      "Name": "e313213accounts/4ledger3037/16movements",
+      "Passed": true
+    }
+  ],
+  "DeclaredStockMovements": [
+    {
+      "MovementId": "6b029036-2ab0-4f0f-970f-da42b88a324c",
+      "SlotId": "a38957fb-f843-4e0b-9081-6f7b451a97e9",
+      "Delta": 1,
+      "EffectKey": "replenish:14a53aca-a00e-46ad-8aa2-49fd444ad813",
+      "UnitId": "",
+      "OperationId": "14a53aca-a00e-46ad-8aa2-49fd444ad813",
+      "ProductId": "9a1b84af-94dc-4248-bd24-e986ca094a81",
+      "ExemplarId": "",
+      "ActorId": "f0a6b47b-5a3a-41cd-9592-6f36716f0b7e",
+      "Reason": "Replenish S1: product 9a1b84af-94dc-4248-bd24-e986ca094a81, units 1. Observation: Delivery16 explicit Spring entry, one unit; retained stock fixture verification.",
+      "OccurredUtc": "2026-11-28T08:28:53.6383635+00:00"
+    },
+    {
+      "MovementId": "c8312110-2d10-4a5f-84dd-6b64496f495a",
+      "SlotId": "55ac1334-c964-4805-9ac0-624a2a90e4c1",
+      "Delta": 1,
+      "EffectKey": "replenish:82aa5fef-1862-44ca-93b6-046c111ec92f",
+      "UnitId": "",
+      "OperationId": "82aa5fef-1862-44ca-93b6-046c111ec92f",
+      "ProductId": "77b1eb4b-e1af-4990-92fb-d57249add3b2",
+      "ExemplarId": "7f6df81c-b303-482d-aa05-5e8f9cca4e86",
+      "ActorId": "f0a6b47b-5a3a-41cd-9592-6f36716f0b7e",
+      "Reason": "Replenish A1: product 77b1eb4b-e1af-4990-92fb-d57249add3b2, units 1. Observation: Delivery16 explicit Locker entry, one exemplar; retained stock fixture verification.",
+      "OccurredUtc": "2026-11-28T08:29:51.9615434+00:00"
+    }
+  ],
+  "NewExemplar": [
+    {
+      "ExemplarId": "7f6df81c-b303-482d-aa05-5e8f9cca4e86",
+      "ProductId": "77b1eb4b-e1af-4990-92fb-d57249add3b2",
+      "Name": "Grik • reposição16",
+      "Category": "Goblin • qualificação de histórico",
+      "HitPoints": -1,
+      "AttributesJson": "{}",
+      "Trait": "Delivery16 individual exemplar identity"
+    }
+  ],
+  "CommitSlotDeltas": [
+    {
+      "SlotId": "a38957fb-f843-4e0b-9081-6f7b451a97e9",
+      "Label": "S1",
+      "Differences": {
+        "OnHand": {
+          "Before": 1,
+          "After": 2
+        },
+        "Revision": {
+          "Before": 9,
+          "After": 10
+        }
+      }
+    },
+    {
+      "SlotId": "55ac1334-c964-4805-9ac0-624a2a90e4c1",
+      "Label": "A1",
+      "Differences": {
+        "OnHand": {
+          "Before": 0,
+          "After": 1
+        },
+        "Revision": {
+          "Before": 7,
+          "After": 8
+        },
+        "ExemplarId": {
+          "Before": "",
+          "After": "7f6df81c-b303-482d-aa05-5e8f9cca4e86"
+        }
+      }
+    }
+  ],
+  "ReadonlySlotMetadataDeltas": [
+    {
+      "Label": "S2",
+      "Differences": {
+        "Revision": {
+          "Before": 16,
+          "After": 18
+        },
+        "BusyUntilUtc": {
+          "Before": "2026-11-28T08:26:21.1144042+00:00",
+          "After": "2026-11-28T09:03:23.8342247+00:00"
+        }
+      }
+    },
+    {
+      "Label": "S3",
+      "Differences": {
+        "Revision": {
+          "Before": 16,
+          "After": 18
+        },
+        "BusyUntilUtc": {
+          "Before": "2026-11-28T08:26:21.1223758+00:00",
+          "After": "2026-11-28T09:03:23.8428820+00:00"
+        }
+      }
+    }
+  ],
+  "ReadonlyConservativeEvents": [
+    {
+      "EventId": "bc268925-8d2e-497f-8b10-f62d5bdc4a37",
+      "TransactionId": "44266569-9377-426c-bae4-544dc35d7ef2",
+      "StreamId": "slot:0aa4dcd4-21bc-4338-a349-4a7ba4ed78cd",
+      "StreamVersion": 16,
+      "EventType": "ConservativeReuseDeadline",
+      "OperationId": "5acf22d4-3a8e-49bd-837e-8117c4b2a257",
+      "PayloadHash": "3c89f197d5cbefe22a693bba3f7e99a6e8b332aa6839eba7bf292c8383cc884b",
+      "State": 2,
+      "Attempts": 1
+    },
+    {
+      "EventId": "8b89e934-b5bf-40cc-91f1-a6fb4effccd6",
+      "TransactionId": "44266569-9377-426c-bae4-544dc35d7ef2",
+      "StreamId": "slot:a0712b0c-ab3f-4e55-bea8-310c4085aaea",
+      "StreamVersion": 17,
+      "EventType": "ConservativeReuseDeadline",
+      "OperationId": "5acf22d4-3a8e-49bd-837e-8117c4b2a257",
+      "PayloadHash": "6bd8ae01811cbc78e25c96fc7193bca61169101739cc3028c844eb406d2dfb49",
+      "State": 2,
+      "Attempts": 1
+    },
+    {
+      "EventId": "5c070951-5b2a-4f28-95f2-bdf4eb38b26f",
+      "TransactionId": "dd0771d6-5d65-4b12-ae0f-b175773525c8",
+      "StreamId": "slot:0aa4dcd4-21bc-4338-a349-4a7ba4ed78cd",
+      "StreamVersion": 17,
+      "EventType": "ConservativeReuseDeadline",
+      "OperationId": "9fc444e0-e284-4ec4-b325-ae80520c9f47",
+      "PayloadHash": "eed1ca7b72561ee2c0f0ca8aae073e2ae655511e8167fef87f522a82e917ad6a",
+      "State": 2,
+      "Attempts": 1
+    },
+    {
+      "EventId": "cbab341e-bbe1-48a5-a713-c1ae113421d7",
+      "TransactionId": "dd0771d6-5d65-4b12-ae0f-b175773525c8",
+      "StreamId": "slot:a0712b0c-ab3f-4e55-bea8-310c4085aaea",
+      "StreamVersion": 18,
+      "EventType": "ConservativeReuseDeadline",
+      "OperationId": "9fc444e0-e284-4ec4-b325-ae80520c9f47",
+      "PayloadHash": "93ac815c47475a14f17537b9a68ddfa6e1902b04f3648a046f3ae2efcde2afe2",
+      "State": 2,
+      "Attempts": 1
+    }
+  ],
+  "ReadonlyRecoverAudit": [
+    {
+      "AuditId": "1d8e8585-0928-4848-bfb8-4c460e76bcb3",
+      "Kind": "Recover",
+      "ActorId": "",
+      "ActorRole": -1,
+      "OperationId": "5acf22d4-3a8e-49bd-837e-8117c4b2a257",
+      "Reason": "System transaction",
+      "SubjectId": "0aa4dcd4-21bc-4338-a349-4a7ba4ed78cd",
+      "OccurredUtc": "2026-11-28T08:54:15.7745456+00:00"
+    },
+    {
+      "AuditId": "a73f69ac-5d72-4b11-9057-068b05995551",
+      "Kind": "Recover",
+      "ActorId": "",
+      "ActorRole": -1,
+      "OperationId": "9fc444e0-e284-4ec4-b325-ae80520c9f47",
+      "Reason": "System transaction",
+      "SubjectId": "0aa4dcd4-21bc-4338-a349-4a7ba4ed78cd",
+      "OccurredUtc": "2026-11-28T09:03:18.7820356+00:00"
+    }
+  ],
+  "Bindings": [
+    {
+      "Path": "functional01/before-two-saves-external.json",
+      "Sha256": "C8AA7E78AC18EA95A9AB07C9EE43CFC56766FAC7A0B9FA23DFA234F59B26A29F"
+    },
+    {
+      "Path": "functional01/after-two-saves-external.json",
+      "Sha256": "B51F48F81FBD980592F474838F8734301AB809A33D880008F410BE6F66BAD9D3"
+    },
+    {
+      "Path": "functional03/after-final-readonly09-external.json",
+      "Sha256": "57D2D25A84E15A52CE8D9289BA395235B61E809C2EC9C85DAF8AADD5784F3814"
+    },
+    {
+      "Path": "before-e313-readonly-external.json",
+      "Sha256": "D1D285DB9D6BB3D9E7950C4CFE0526E81F55EF279FFA07811F637313E00F29E7"
+    },
+    {
+      "Path": "after-e313-readonly-external.json",
+      "Sha256": "450FC407CD9EE4358CEB3C165470B1F33FDFDCAF6D2B7A57159CC15BE5940CE5"
+    }
+  ]
+}

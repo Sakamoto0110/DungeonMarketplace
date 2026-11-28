@@ -1,0 +1,9 @@
+{
+  "utc": "2026-11-25T17:05:16.591824+00:00",
+  "addendumEntries": 12,
+  "copiedFiles": 13,
+  "releaseComparisons": 80,
+  "failures": [],
+  "passed": true,
+  "scope": "Archive/copy/declared release comparison checks. IL behavioral interpretation remains the independent judge responsibility; changed startup/Operations wiring is not inferred equal."
+}

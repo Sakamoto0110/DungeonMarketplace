@@ -1,0 +1,125 @@
+{
+  "Utc": "2026-11-25T21:54:03.0494805+00:00",
+  "Disposition": "STOPPED_BEFORE_CATALOG_ACTION_FOR_NARROW_IMPORT_VIEW_FENCE",
+  "Terminal": "DMP-FRESH-87a8be0b82e2421d",
+  "Database": "DungeonMarketplace_FreshDemo_87a8be0b82e2421d",
+  "InitializedOnce": true,
+  "InitializedPid": 35740,
+  "NormalPid": 31768,
+  "NormalExit": 0,
+  "FamilyClosed": true,
+  "HostPids": [
+    21844
+  ],
+  "NoEmulator": true,
+  "DevelopmentTools": false,
+  "Products": 0,
+  "Slots": 41,
+  "Ledger": 0,
+  "Movements": 0,
+  "Purchases": 0,
+  "Units": 0,
+  "Holds": 0,
+  "Attempts": 0,
+  "NativeProgress": "Authenticated synthetic Admin and opened System only; no catalog discovery/import/approval/price/allocation/replenishment submitted",
+  "Tables": [
+    {
+      "Name": "AccountRow",
+      "Before": 3,
+      "After": 3,
+      "Equal": true
+    },
+    {
+      "Name": "LedgerRow",
+      "Before": 0,
+      "After": 0,
+      "Equal": true
+    },
+    {
+      "Name": "SlotRow",
+      "Before": 41,
+      "After": 41,
+      "Equal": true
+    },
+    {
+      "Name": "HoldRow",
+      "Before": 0,
+      "After": 0,
+      "Equal": true
+    },
+    {
+      "Name": "PurchaseRow",
+      "Before": 0,
+      "After": 0,
+      "Equal": true
+    },
+    {
+      "Name": "UnitRow",
+      "Before": 0,
+      "After": 0,
+      "Equal": true
+    },
+    {
+      "Name": "AttemptRow",
+      "Before": 0,
+      "After": 0,
+      "Equal": true
+    },
+    {
+      "Name": "OutboxRow",
+      "Before": 3,
+      "After": 3,
+      "Equal": true
+    },
+    {
+      "Name": "MovementRow",
+      "Before": 0,
+      "After": 0,
+      "Equal": true
+    },
+    {
+      "Name": "ResolutionRow",
+      "Before": 0,
+      "After": 0,
+      "Equal": true
+    },
+    {
+      "Name": "AuditRow",
+      "Before": 3,
+      "After": 3,
+      "Equal": true
+    },
+    {
+      "Name": "OperationRow",
+      "Before": 3,
+      "After": 3,
+      "Equal": true
+    },
+    {
+      "Name": "ProductRow",
+      "Before": 0,
+      "After": 0,
+      "Equal": true
+    },
+    {
+      "Name": "ExemplarRow",
+      "Before": 0,
+      "After": 0,
+      "Equal": true
+    }
+  ],
+  "RemainingRuntime": [],
+  "ExclusiveLocks": [
+    {
+      "File": "marketplace.accdb",
+      "ExclusiveRead": true
+    },
+    {
+      "File": "marketplace.accdb.writer.lock",
+      "ExclusiveRead": true
+    }
+  ],
+  "SidecarExists": false,
+  "RuntimeReleased": true,
+  "Scope": "Final10 partial, not accepted; preserve same new fixture for next artifact, never Initialize again"
+}

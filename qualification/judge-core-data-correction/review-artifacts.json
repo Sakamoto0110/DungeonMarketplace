@@ -1,0 +1,83 @@
+{
+  "Utc": "2026-11-25T00:35:05.8071737+00:00",
+  "Reviewer": "/root/independent_judge",
+  "Verdict": "PASS_CORRECTION_HEADLESS_T06",
+  "Files": [
+    {
+      "Path": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\qualification\\judge-core-data-correction\\closed-packet-integrity.json",
+      "Bytes": 890,
+      "Sha256": "A8ED8035A73B6EFEBFC3891FE1850B68E69F1743A846824009E6674F861FE105"
+    },
+    {
+      "Path": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\qualification\\judge-core-data-correction\\final-integrity-and-closure.json",
+      "Bytes": 2318,
+      "Sha256": "03EA31B2C7700B77A6ABF8818D5FB2AF769C751A29838CE6E89851308620EDD2"
+    },
+    {
+      "Path": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\qualification\\judge-core-data-correction\\findings.json",
+      "Bytes": 4372,
+      "Sha256": "528CB359EF9BBF0BBCAF539DEED73D857A80D438B59070B6512219089860CB9E"
+    },
+    {
+      "Path": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\qualification\\judge-core-data-correction\\focused-harness-build.log",
+      "Bytes": 451,
+      "Sha256": "2FA9822506F5D0AD362448E1EDBB5FB9CC51CB6F8516D1D9D796CFFC9665B386"
+    },
+    {
+      "Path": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\qualification\\judge-core-data-correction\\focused-run-01.json",
+      "Bytes": 1862,
+      "Sha256": "F3A5F77DEBB19EFC897F5930B5AB4F9B3BE20704C07B9AF7649A8818759063C8"
+    },
+    {
+      "Path": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\qualification\\judge-core-data-correction\\freeze-before.json",
+      "Bytes": 8877,
+      "Sha256": "16FACC301B62EED6E69EB5FBD7CC23277EEF643C18C22BCD4C2C90BDDD08CB1E"
+    },
+    {
+      "Path": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\qualification\\judge-core-data-correction\\replay-console.log",
+      "Bytes": 422,
+      "Sha256": "8FB5333385DAA6C75618F4E75C79A5EABFC72C9CBFC933B36AEAABD68C7618A8"
+    },
+    {
+      "Path": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\qualification\\judge-core-data-correction\\reproduction\\Program.cs",
+      "Bytes": 15335,
+      "Sha256": "B55874A7D5292E3D93E88219CB1E0582984AE7C307D9AE608EFBAA6FDE12E555"
+    },
+    {
+      "Path": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\qualification\\judge-core-data-correction\\reproduction\\README.md",
+      "Bytes": 1357,
+      "Sha256": "5A10F740B9B61B4298B267940F49F42F6B914480905E2877D232B8BC68943DF2"
+    },
+    {
+      "Path": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\qualification\\judge-core-data-correction\\reproduction\\SyncGroupCorrectionReview.csproj",
+      "Bytes": 893,
+      "Sha256": "E4D656CF0110EF58BABA4571044CF80BD50F2C76559AC50FDAFF42833FAC9933"
+    },
+    {
+      "Path": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\qualification\\judge-core-data-correction\\runtime-observation-01.json",
+      "Bytes": 721,
+      "Sha256": "6914487DF7E650EDB844F805550B8777A150AB31D1A206D3CD882F747F2714FD"
+    },
+    {
+      "Path": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\qualification\\judge-core-data-correction\\schema-contract-integrity.json",
+      "Bytes": 867,
+      "Sha256": "0CC974C7C051D0CBBB788C50400EDCB09AC31B50B5E27050E8C9780A7C7D773A"
+    },
+    {
+      "Path": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\qualification\\judge-core-data-correction\\static-inputs.json",
+      "Bytes": 940,
+      "Sha256": "49476C38052CD5CCBCE804F504054506BE2401E4C406F26974EBC7130C7B33C3"
+    },
+    {
+      "Path": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\qualification\\judge-core-data-correction\\static-review.md",
+      "Bytes": 2900,
+      "Sha256": "8CFE262CD623BB9445BB2F1D09AE6939D8F4978CC6FF66C8B7D4C1B04FA1B77A"
+    },
+    {
+      "Path": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\qualification\\judge-core-data-correction\\VERDICT.md",
+      "Bytes": 4310,
+      "Sha256": "1D69643889682D2D0034AE529AE72B33D4CFABCC6B5DE3F4204D11F506712788"
+    }
+  ],
+  "NoBackgroundWriter": true
+}

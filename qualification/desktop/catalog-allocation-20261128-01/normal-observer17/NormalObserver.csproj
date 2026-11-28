@@ -1,0 +1,16 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net9.0-windows</TargetFramework>
+    <AssemblyName>DungeonMarketplace.NormalObserver17</AssemblyName>
+    <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="Program.cs" />
+    <Reference Include="DungeonMarketplace.Core"><HintPath>../../../../work/desktop-publish/fresh-demo-delivery-20261128-17/DungeonMarketplace.Core.dll</HintPath><Private>true</Private></Reference>
+    <Reference Include="DungeonMarketplace.Persistence"><HintPath>../../../../work/desktop-publish/fresh-demo-delivery-20261128-17/DungeonMarketplace.Persistence.dll</HintPath><Private>true</Private></Reference>
+    <PackageReference Include="NekoLib.Data" Version="[1.4.0]" />
+    <PackageReference Include="System.Data.OleDb" Version="[9.0.23]" />
+    <PackageReference Include="Microsoft.Data.SqlClient" Version="[7.1.2]" />
+  </ItemGroup>
+</Project>

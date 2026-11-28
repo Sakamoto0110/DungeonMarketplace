@@ -1,0 +1,15 @@
+{
+  "Utc": "2026-11-26T06:57:29.2913638+00:00",
+  "Checks": {
+    "Publication12": true,
+    "RetainedOwnerData": true,
+    "NoInitialize": true,
+    "NormalDevOff": true,
+    "WithEmulator": true,
+    "PowerShellExists": true,
+    "ExeExists": true,
+    "HostExists": true
+  },
+  "Passed": true,
+  "Scope": "Static accepted launcher verification; no product was launched."
+}

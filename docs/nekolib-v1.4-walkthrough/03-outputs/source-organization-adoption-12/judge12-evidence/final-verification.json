@@ -1,0 +1,268 @@
+{
+  "Utc": "2026-11-26T06:54:28.2135839+00:00",
+  "Verdict": "ACCEPTED_SCOPED_ORGANIZATION_ADOPTION_FINAL12",
+  "Publication": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\work\\desktop-publish\\fresh-demo-delivery-20261125-12",
+  "ExeSha256": "05D0ED9FC26EDE382F502D49C0268AB1056FD920916C8241E5F14F882189D322",
+  "DesktopSha256": "3386DB1F3BE847259EFEB5D77324F3F25C71264EA91000E69F824D1FA8057552",
+  "Source": {
+    "Utc": "2026-11-26T03:48:10.0072922-03:00",
+    "SourceCount": 171,
+    "SourceMismatches": 0,
+    "OutputCount": 76,
+    "OutputMismatches": 0,
+    "ArchiveCount": 171,
+    "ArchiveMismatches": 0,
+    "LedgerRows": 108,
+    "LedgerMismatches": 0,
+    "OldAuthored": 98,
+    "CurrentAuthored": 113,
+    "OldUnaccounted": [],
+    "NewAdditions": [
+      "src/DungeonMarketplace.Desktop/Qualification/Campaigns/Navigation/LockerCommandReview.cs",
+      "tools/DungeonMarketplace.AdoptionProbe/Program.cs",
+      "tools/DungeonMarketplace.AdoptionProbe/Data/QueryExperiment.cs",
+      "tools/DungeonMarketplace.AdoptionProbe/Devices/IdentityExperiment.cs",
+      "tools/DungeonMarketplace.AdoptionProbe/Regressions/ReleaseRegressions.cs"
+    ],
+    "LedgerTargetsAbsent": [],
+    "ExeSha256": "05D0ED9FC26EDE382F502D49C0268AB1056FD920916C8241E5F14F882189D322",
+    "DesktopSha256": "3386DB1F3BE847259EFEB5D77324F3F25C71264EA91000E69F824D1FA8057552",
+    "SourceManifestSha256": "CB523DD75FFC98387502B9CA51F00BAB4F9129B3EF5A7FE02D0035CD4581BD5C",
+    "OutputManifestSha256": "BA6DE8986E8426785CB63B8F90BF0A17D8193FDDA30DF472FF5E734848ADD456",
+    "ArchiveSha256": "B29FB9F738E7A0B4002A0C46D92F2FFE22AA9C0395E290224CEFD0E2DCD325B6",
+    "LedgerSha256": "106B34F96BD46EDAC41D155EA90F0570065495AD0FF10BFDA40106F255C0597D"
+  },
+  "EvaluatedProjects": 8,
+  "PhysicalAuthoredCs": 113,
+  "EvaluatedAuthoredCs": 113,
+  "CompileDifferences": 0,
+  "Build": "Own full Release x64 solution build, zero warnings/errors; tests compiled only, no default scenario execution",
+  "OwnerEvidenceEntries": 85,
+  "OwnerEvidenceMismatches": 0,
+  "ActualReleaseBindingComparisons": 16,
+  "ActualReleaseBindingMismatches": 0,
+  "Telemetry": [
+    {
+      "Expected": "Succeeded",
+      "Actual": "Succeeded",
+      "Purchase": "e4cc188d-921b-4f12-b260-b8e84af0c5da",
+      "Unit": "782c028f-137a-4692-86de-3fa6f18c78d3",
+      "Attempt": "19ab48ce-aed4-4121-a5b6-b776434e3a3e"
+    },
+    {
+      "Expected": "Failed",
+      "Actual": "Failed",
+      "Purchase": "233b4f4a-4ca4-4bd6-b962-688efe67f648",
+      "Unit": "bcd29554-b0f8-4dab-8589-5519d7a47848",
+      "Attempt": "a3b4be5b-5d9f-4d20-b046-3ac63c04135b"
+    },
+    {
+      "Expected": "Unknown",
+      "Actual": "Unknown",
+      "Purchase": "c539e7dd-2868-45b6-844f-430afc31bb54",
+      "Unit": "92e4f00c-c28d-441e-95f1-2c5a9de1dc3f",
+      "Attempt": "4880d99b-771d-4a5f-a5ce-9284de985aa9"
+    }
+  ],
+  "TelemetryMismatches": 0,
+  "EffectiveRequests": 6,
+  "EffectiveHeaderMismatches": 0,
+  "PtBrQueryCount": 3,
+  "EnQueryCount": 3,
+  "SpellLevel1QueryCount": 2,
+  "HeaderDependency": "Actual delivered adapter with deterministic capturing transport; no new live public HTTP/import claim",
+  "Query": {
+    "Terminal": "DMP-FRESH-87a8be0b82e2421d",
+    "Database": "DungeonMarketplace_FreshDemo_87a8be0b82e2421d",
+    "SelectedIdentity": {
+      "ProductId": "dabd95b9-5bf8-4a4c-ae0e-98a49e4c2121",
+      "SourceKey": "dnd5eapi|2014|equipment|rope-silk-50-feet",
+      "Name": "Rope, silk (50 feet)",
+      "Price": 23,
+      "Approved": 1
+    },
+    "AccessPresentEqual": true,
+    "SqlPresentEqual": true,
+    "AccessAbsent": 0,
+    "SqlAbsent": 0,
+    "Dml": 0,
+    "Adoption": "Experiment only; no normal application read migrated"
+  },
+  "IdentityWire": [
+    {
+      "Board": "A",
+      "Port": "COM6",
+      "WriteCount": 2,
+      "Hex": [
+        "5359532049443B",
+        "5359532049443B"
+      ],
+      "IdentityOnly": true,
+      "RepliesVerified": true,
+      "Quiet50Reads": 2
+    },
+    {
+      "Board": "B",
+      "Port": "COM3",
+      "WriteCount": 2,
+      "Hex": [
+        "A55A0215126C09",
+        "A55A021612395A"
+      ],
+      "IdentityOnly": true,
+      "RepliesVerified": true,
+      "Quiet50Reads": 2
+    }
+  ],
+  "TotalIdentityTx": 4.0,
+  "ActuationTx": 0,
+  "EngineAdoption": "Experiment-only identification using exact owned release emulator and actual COM; no dispense migration or lost/late-ACK qualification",
+  "Native": {
+    "SameOriginalPid": 32952,
+    "SameHwnd": 29560682,
+    "OwnA2ThenA1Selected": true,
+    "CellCount": 25,
+    "Input": "Actual native indexed control clicks, normal DevOFF, empty cells on own retained87a8 fixture",
+    "MaximizedResume": true,
+    "OriginalFirstShows": [
+      {
+        "Utc": "2026-11-25T21:26:19.5328415-03:00",
+        "NativeEventTimeMs": 106815359,
+        "Event": "SHOW",
+        "IsRootWindow": true,
+        "IsUnowned": true,
+        "Visible": true,
+        "Pid": 32952,
+        "ProcessStartUtc": "2026-11-26T00:26:18.6345745Z",
+        "Executable": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\work\\desktop-publish\\fresh-demo-delivery-20261125-12\\DungeonMarketplace.Desktop.exe",
+        "Hwnd": 29560682,
+        "RectRead": true,
+        "Left": 2552,
+        "Top": -356,
+        "Right": 3648,
+        "Bottom": 1532,
+        "Dpi": 96,
+        "IsZoomed": true,
+        "MonitorHandle": 131073,
+        "IsTargetMonitor": true,
+        "MonitorInfoRead": true,
+        "MonitorBounds": {
+          "Left": 2560,
+          "Top": -348,
+          "Right": 3640,
+          "Bottom": 1572
+        },
+        "WorkArea": {
+          "Left": 2560,
+          "Top": -348,
+          "Right": 3640,
+          "Bottom": 1524
+        },
+        "ExtendedFrameRead": true,
+        "ExtendedFrameBounds": {
+          "Left": 2560,
+          "Top": -348,
+          "Right": 3640,
+          "Bottom": 1524
+        },
+        "NativeRectCoversWorkArea": true,
+        "ExtendedFrameMatchesWorkArea": true,
+        "WindowPlacementRead": true,
+        "WindowPlacementShowCommand": 3,
+        "NormalPlacementWorkspaceRaw": {
+          "Left": 2700,
+          "Top": -200,
+          "Right": 3800,
+          "Bottom": 700
+        }
+      }
+    ],
+    "OriginalObserverUtc": "2026-11-25T21:41:06.0574661-03:00",
+    "OriginalMaxOne": true,
+    "OriginalMaxVisible": 1,
+    "OriginalSamples": 18155,
+    "OriginalIdentityResolutionFailures": 36453,
+    "ObserverLimit": "Original bounded15-minute sampled/event scope only; it ended before the resumed native choices and does not prove all six hours. No new first SHOW is claimed."
+  },
+  "TypedCommandAdoption": "Normal Locker production path: one RelayCommand<SlotSnapshot> for25cells; own native valid choices, source guards, separately reviewed owner programmatic invalid/stale/inactive checks",
+  "LocalSelectedColumnsets": 14,
+  "RemoteSelectedColumnsets": 10,
+  "PreservationMismatches": 0,
+  "PreservationLimit": "14 local and10 remote selected SELECT columnsets, not complete table/column equivalence",
+  "LocalEvents": 11,
+  "RemoteReceipts": 11,
+  "ReceiptMismatches": 0,
+  "KeyChecks": [
+    {
+      "File": "fresh-demo.dpapi",
+      "Match": true
+    },
+    {
+      "File": "identity.dpapi",
+      "Match": true
+    }
+  ],
+  "SmokePassed": true,
+  "AppCleanup": {
+    "Utc": "2026-11-26T03:46:42.4101569-03:00",
+    "ConsumerPid": 32952,
+    "CleanupCompletedBeforeWatchdogShutdown": true,
+    "PendingWorkers": 0,
+    "OpenProviderSessions": 0
+  },
+  "OperationsCleanup": {
+    "ProviderCallsBeforePostDisposeProbe": 0,
+    "ProviderCallsAfterProbe": 0,
+    "PostDisposeSnapshot": "ReturnedWithoutRegisteredProvider",
+    "WorkerDrained": true,
+    "WpfHookRemoved": true,
+    "CrashHandlersRemoved": true,
+    "InspectionDisposed": true,
+    "LoggerDisposedOffDispatcher": true,
+    "BundleEvents": []
+  },
+  "LauncherExitCode": 0,
+  "FamilyClosed": true,
+  "OwnClosure": {
+    "Utc": "2026-11-26T03:47:22.775692-03:00",
+    "AppPid": 32952,
+    "HostPid": 11388,
+    "OriginalRunnerExitCode": 0,
+    "NativeSelection": "Own actual native A2 then A1 in same original normal DevOFF app; no programmatic page/handler invocation",
+    "ObserverPid": 35836,
+    "ObserverExited": true,
+    "RemainingRuntime": [],
+    "ExclusiveReads": [
+      {
+        "File": "marketplace.accdb",
+        "ExclusiveRead": true
+      },
+      {
+        "File": "marketplace.accdb.writer.lock",
+        "ExclusiveRead": true
+      }
+    ],
+    "AccessSidecarExists": false,
+    "LocalSelectedColumnsets": 14,
+    "RemoteSelectedColumnsets": 10,
+    "PreservationMismatches": 0,
+    "Scope": "After native normal close and final SELECT helper exit; no shared SQL stop/reset. Coordinator SQL session closure follows separately."
+  },
+  "CoordinatorSqlClosure": "C:\\Users\\Nekovih\\Documents\\Codex\\2026-11-25\\dungeonmarketplace-demo-coordination\\outputs\\source-organization-adoption-12\\coordinator-sql-closure-final.json",
+  "CoordinatorSqlClosureSha256": "248ADA798629B90B4E923C221776A610CB3D150E604ADE0FD766181441079354",
+  "CoordinatorClosure": {
+    "Utc": "2026-11-26T03:48:09.1389958-03:00",
+    "Sql": {
+      "DatabaseName": "DungeonMarketplace_FreshDemo_87a8be0b82e2421d",
+      "DatabaseState": "ONLINE",
+      "ScopedSessions": 0
+    },
+    "SharedContainer": "running",
+    "Runtime": [],
+    "Passed": true,
+    "Scope": "SELECT-only sys.databases/sys.dm_exec_sessions and container status inspection. Existing credential environment restored. No server/container stop, database reset or product input."
+  },
+  "PriorGuard": "Helper-reported user-input guard only; not evidence a human interacted. User explicitly resumed and stated they had been asleep. Original partial checkpoint remains unchanged.",
+  "OpenMaterialProductFailures": [],
+  "NoFurtherRuntime": "All app/provider/emulator/native actions completed; evidence-only writes remain"
+}

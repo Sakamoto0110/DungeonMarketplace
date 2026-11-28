@@ -1,0 +1,32 @@
+{
+  "Passed": true,
+  "Publication": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\work\\desktop-publish\\fresh-demo-delivery-20261128-15b",
+  "McpTools": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\work\\desktop-publish\\fresh-demo-tools-20261128-15",
+  "Transcript": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\qualification\\desktop\\mcp-navigation-history-20261128-01\\owner15b\\run01\\mcp-transcript.json",
+  "TranscriptSha256": "8B136EA674671D2E8A5A69DDD696FE9009EBE0881D0C15FCCB9B4354FA869196",
+  "McpCalls": 26,
+  "AllCallsPassed": true,
+  "ManagedAssemblies": [
+    {
+      "Path": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\work\\desktop-publish\\fresh-demo-delivery-20261128-15b\\DungeonMarketplace.Desktop.dll",
+      "Sha256": "C2AB022C72671F72A67596C99F091B843C792A82B8AB9AC4B1A58F4B76BBA2EC",
+      "LoadedModuleVersionId": "d4b532a0-3a6c-4edb-803a-5154b2e303e2"
+    },
+    {
+      "Path": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\work\\desktop-publish\\fresh-demo-delivery-20261128-15b\\DungeonMarketplace.Core.dll",
+      "Sha256": "D14F1F5149C48EAF60B39F44BB9C9E2B3A6FE6E4BA5927CFD5A0D194E7616F8E",
+      "LoadedModuleVersionId": "a694048c-294e-4ad4-aeb1-2da711e11ac3"
+    },
+    {
+      "Path": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\work\\desktop-publish\\fresh-demo-delivery-20261128-15b\\DungeonMarketplace.Persistence.dll",
+      "Sha256": "CD9013655304D9A9DC2E0FAE0ECA337EB759B4CCF62D2CF0A93535693E27F22D",
+      "LoadedModuleVersionId": "2801da0e-893a-4df7-8147-0f8505554960"
+    },
+    {
+      "Path": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\work\\desktop-publish\\fresh-demo-delivery-20261128-15b\\DungeonMarketplace.Integrations.dll",
+      "Sha256": "6FCE02057C404454409E894E36100B06EE3EB0DDFE1A684B9BD2CD4EA61B9DB4",
+      "LoadedModuleVersionId": "c5476d3e-9aef-4d5e-aa0e-ca779f755e6a"
+    }
+  ],
+  "Scope": "Final15b was published before these actual SDK MCP calls. All delivered application bytes are frozen now; only launcher source default changed afterwards. No recompilation/copy substitution."
+}

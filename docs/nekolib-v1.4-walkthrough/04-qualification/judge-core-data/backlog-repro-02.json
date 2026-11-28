@@ -1,0 +1,71 @@
+{
+  "Utc": "2026-11-24T23:52:17.6899515+00:00",
+  "Runtime": ".NET 9.0.22",
+  "Architecture": "X64",
+  "Reproduced": true,
+  "ProductCoreSha256": "8143BF25F545E0A859D1AE9D41AD38BF43A58591BF229ED2D05E5068E4A63830",
+  "ProductPersistenceSha256": "A526C0BD1312F0A7E6EBAA2D12E30B4DF6381913FB670CE5411F950B5D072703",
+  "Fixture": "Real ACE sender schema with synthetic outbox; remote receipt sink is a substitute, zero SQL/hardware/GUI",
+  "Blocked": {
+    "Name": "blocked-4096",
+    "BlockedDescendants": 4096,
+    "Ticks": 2,
+    "RemoteCalls": 0,
+    "IndependentEventId": "cc889fae-fadd-4216-a0a4-c0653f7ca432",
+    "IndependentStates": [
+      0,
+      0
+    ],
+    "Statuses": [
+      {
+        "PendingCount": 4097,
+        "ConflictCount": 4096,
+        "OldestPendingUtc": "2026-11-24T23:50:49.8766086+00:00",
+        "LastSuccessUtc": null,
+        "Running": false
+      },
+      {
+        "PendingCount": 4097,
+        "ConflictCount": 4096,
+        "OldestPendingUtc": "2026-11-24T23:50:49.8766086+00:00",
+        "LastSuccessUtc": null,
+        "Running": false
+      }
+    ],
+    "TickElapsedMs": [
+      19632,
+      19190
+    ],
+    "QueuedStatusReadElapsedMs": [
+      307,
+      159
+    ],
+    "StoreDegraded": false
+  },
+  "Control": {
+    "Name": "control-4095",
+    "BlockedDescendants": 4095,
+    "Ticks": 1,
+    "RemoteCalls": 1,
+    "IndependentEventId": "63ffe2a7-2624-4d25-87e0-e8deee19a5a2",
+    "IndependentStates": [
+      2
+    ],
+    "Statuses": [
+      {
+        "PendingCount": 4095,
+        "ConflictCount": 4095,
+        "OldestPendingUtc": "2026-11-24T23:51:33.1379825+00:00",
+        "LastSuccessUtc": "2026-11-24T23:51:59.2635936+00:00",
+        "Running": false
+      }
+    ],
+    "TickElapsedMs": [
+      39381
+    ],
+    "QueuedStatusReadElapsedMs": [
+      155
+    ],
+    "StoreDegraded": false
+  }
+}

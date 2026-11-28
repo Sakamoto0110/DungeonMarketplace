@@ -1,0 +1,10 @@
+{
+  "Utc": "2026-11-28T04:50:47.2719378Z",
+  "Sql": {
+    "DatabaseName": "DungeonMarketplace_CoreData_de82ee09893d",
+    "DatabaseState": "ONLINE",
+    "ScopedSessions": 0
+  },
+  "Passed": true,
+  "Scope": "SELECT-only final scoped session inspection for the own B03 retained Core fixture; no provider startup, server stop, reset or credential disclosure."
+}

@@ -1,0 +1,68 @@
+{
+  "Passed": false,
+  "Scenario": "functional-operator-popup-scroll",
+  "Pid": 19276,
+  "ElapsedMs": 574,
+  "SafeError": "CheckFailure",
+  "Assertion": "focused-loaded-account-scroll-policy",
+  "ConsumerFrames": [
+    "\u003CCheck\u003Ed__30.MoveNext",
+    "\u003CSystemPopupScrollProbeAsync\u003Ed__54.MoveNext",
+    "\u003CRunAsync\u003Ed__29.MoveNext"
+  ],
+  "Steps": [
+    {
+      "Id": "login-neko-adm-0",
+      "Passed": true,
+      "Utc": "2026-11-28T03:47:09.0645164+00:00",
+      "Evidence": {
+        "LastAuthenticationResult": 0,
+        "User": {
+          "UserId": "5a9c10e9-6e29-4f8f-8f00-e02f82bbadbc",
+          "Username": "neko-adm",
+          "Role": 2
+        }
+      }
+    },
+    {
+      "Id": "focused-loaded-account-scroll-policy",
+      "Passed": false,
+      "Utc": "2026-11-28T03:47:09.5272544+00:00",
+      "Evidence": {
+        "Scroll": {
+          "IsLoaded": true,
+          "IsVisible": true,
+          "Policy": {
+            "Watching": false,
+            "ActiveViewers": 4,
+            "VerticalSource": "Local",
+            "HorizontalSource": "Local",
+            "VerticalLocalType": "BindingExpression",
+            "HorizontalLocalType": "BindingExpression"
+          },
+          "Vertical": "Auto",
+          "Horizontal": "Auto",
+          "ComputedVertical": "Visible",
+          "ComputedHorizontal": "Collapsed",
+          "VerticalOffset": 8888,
+          "ScrollableHeight": 8888,
+          "ScrollableWidth": 0
+        },
+        "CurrentPage": "StaffAccountsPage",
+        "Accounts": {
+          "Total": 209
+        },
+        "Bars": [
+          {
+            "IsVisible": true,
+            "Visibility": "Visible"
+          },
+          {
+            "IsVisible": false,
+            "Visibility": "Collapsed"
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,284 @@
+[
+  {
+    "Package": "nekolib.core",
+    "EntryCount": 11,
+    "ExtractedMetadata": [
+      "NekoLib.Core.nuspec",
+      "LICENSE.txt",
+      "README.md",
+      "lib/net481/NekoLib.Core.xml",
+      "lib/net9.0/NekoLib.Core.xml"
+    ],
+    "UnopenedExcluded": [],
+    "BuildAssetNames": [],
+    "LibraryTargetNames": [
+      "lib/net481/NekoLib.Core.dll",
+      "lib/net9.0/NekoLib.Core.dll"
+    ],
+    "SignaturePresent": true
+  },
+  {
+    "Package": "nekolib.data",
+    "EntryCount": 11,
+    "ExtractedMetadata": [
+      "NekoLib.Data.nuspec",
+      "LICENSE.txt",
+      "README.md",
+      "lib/net481/NekoLib.Data.xml",
+      "lib/net9.0/NekoLib.Data.xml"
+    ],
+    "UnopenedExcluded": [],
+    "BuildAssetNames": [],
+    "LibraryTargetNames": [
+      "lib/net481/NekoLib.Data.dll",
+      "lib/net9.0/NekoLib.Data.dll"
+    ],
+    "SignaturePresent": true
+  },
+  {
+    "Package": "nekolib.devices",
+    "EntryCount": 11,
+    "ExtractedMetadata": [
+      "NekoLib.Devices.nuspec",
+      "LICENSE.txt",
+      "README.md",
+      "lib/net481/NekoLib.Devices.xml",
+      "lib/net9.0/NekoLib.Devices.xml"
+    ],
+    "UnopenedExcluded": [],
+    "BuildAssetNames": [],
+    "LibraryTargetNames": [
+      "lib/net481/NekoLib.Devices.dll",
+      "lib/net9.0/NekoLib.Devices.dll"
+    ],
+    "SignaturePresent": true
+  },
+  {
+    "Package": "nekolib.diagnostics",
+    "EntryCount": 11,
+    "ExtractedMetadata": [
+      "NekoLib.Diagnostics.nuspec",
+      "LICENSE.txt",
+      "README.md",
+      "lib/net481/NekoLib.Diagnostics.xml",
+      "lib/net9.0/NekoLib.Diagnostics.xml"
+    ],
+    "UnopenedExcluded": [],
+    "BuildAssetNames": [],
+    "LibraryTargetNames": [
+      "lib/net481/NekoLib.Diagnostics.dll",
+      "lib/net9.0/NekoLib.Diagnostics.dll"
+    ],
+    "SignaturePresent": true
+  },
+  {
+    "Package": "nekolib.diagnostics.windows",
+    "EntryCount": 11,
+    "ExtractedMetadata": [
+      "NekoLib.Diagnostics.Windows.nuspec",
+      "LICENSE.txt",
+      "README.md",
+      "lib/net481/NekoLib.Diagnostics.Windows.xml",
+      "lib/net9.0-windows7.0/NekoLib.Diagnostics.Windows.xml"
+    ],
+    "UnopenedExcluded": [],
+    "BuildAssetNames": [],
+    "LibraryTargetNames": [
+      "lib/net481/NekoLib.Diagnostics.Windows.dll",
+      "lib/net9.0-windows7.0/NekoLib.Diagnostics.Windows.dll"
+    ],
+    "SignaturePresent": true
+  },
+  {
+    "Package": "nekolib.http",
+    "EntryCount": 11,
+    "ExtractedMetadata": [
+      "NekoLib.Http.nuspec",
+      "LICENSE.txt",
+      "README.md",
+      "lib/net481/NekoLib.Http.xml",
+      "lib/net9.0/NekoLib.Http.xml"
+    ],
+    "UnopenedExcluded": [],
+    "BuildAssetNames": [],
+    "LibraryTargetNames": [
+      "lib/net481/NekoLib.Http.dll",
+      "lib/net9.0/NekoLib.Http.dll"
+    ],
+    "SignaturePresent": true
+  },
+  {
+    "Package": "nekolib.inspection",
+    "EntryCount": 11,
+    "ExtractedMetadata": [
+      "NekoLib.Inspection.nuspec",
+      "LICENSE.txt",
+      "README.md",
+      "lib/net481/NekoLib.Inspection.xml",
+      "lib/net9.0/NekoLib.Inspection.xml"
+    ],
+    "UnopenedExcluded": [],
+    "BuildAssetNames": [],
+    "LibraryTargetNames": [
+      "lib/net481/NekoLib.Inspection.dll",
+      "lib/net9.0/NekoLib.Inspection.dll"
+    ],
+    "SignaturePresent": true
+  },
+  {
+    "Package": "nekolib.logging",
+    "EntryCount": 11,
+    "ExtractedMetadata": [
+      "NekoLib.Logging.nuspec",
+      "LICENSE.txt",
+      "README.md",
+      "lib/net481/NekoLib.Logging.xml",
+      "lib/net9.0/NekoLib.Logging.xml"
+    ],
+    "UnopenedExcluded": [],
+    "BuildAssetNames": [],
+    "LibraryTargetNames": [
+      "lib/net481/NekoLib.Logging.dll",
+      "lib/net9.0/NekoLib.Logging.dll"
+    ],
+    "SignaturePresent": true
+  },
+  {
+    "Package": "nekolib.mvvm",
+    "EntryCount": 11,
+    "ExtractedMetadata": [
+      "NekoLib.Mvvm.nuspec",
+      "LICENSE.txt",
+      "README.md",
+      "lib/net481/NekoLib.Mvvm.xml",
+      "lib/net9.0/NekoLib.Mvvm.xml"
+    ],
+    "UnopenedExcluded": [],
+    "BuildAssetNames": [],
+    "LibraryTargetNames": [
+      "lib/net481/NekoLib.Mvvm.dll",
+      "lib/net9.0/NekoLib.Mvvm.dll"
+    ],
+    "SignaturePresent": true
+  },
+  {
+    "Package": "nekolib.navigation",
+    "EntryCount": 11,
+    "ExtractedMetadata": [
+      "NekoLib.Navigation.nuspec",
+      "LICENSE.txt",
+      "README.md",
+      "lib/net481/NekoLib.Navigation.xml",
+      "lib/net9.0/NekoLib.Navigation.xml"
+    ],
+    "UnopenedExcluded": [],
+    "BuildAssetNames": [],
+    "LibraryTargetNames": [
+      "lib/net481/NekoLib.Navigation.dll",
+      "lib/net9.0/NekoLib.Navigation.dll"
+    ],
+    "SignaturePresent": true
+  },
+  {
+    "Package": "nekolib.navigation.wpf",
+    "EntryCount": 11,
+    "ExtractedMetadata": [
+      "NekoLib.Navigation.Wpf.nuspec",
+      "LICENSE.txt",
+      "README.md",
+      "lib/net481/NekoLib.Navigation.Wpf.xml",
+      "lib/net9.0-windows7.0/NekoLib.Navigation.Wpf.xml"
+    ],
+    "UnopenedExcluded": [],
+    "BuildAssetNames": [],
+    "LibraryTargetNames": [
+      "lib/net481/NekoLib.Navigation.Wpf.dll",
+      "lib/net9.0-windows7.0/NekoLib.Navigation.Wpf.dll"
+    ],
+    "SignaturePresent": true
+  },
+  {
+    "Package": "nekolib.pipes",
+    "EntryCount": 11,
+    "ExtractedMetadata": [
+      "NekoLib.Pipes.nuspec",
+      "LICENSE.txt",
+      "README.md",
+      "lib/net481/NekoLib.Pipes.xml",
+      "lib/net9.0/NekoLib.Pipes.xml"
+    ],
+    "UnopenedExcluded": [],
+    "BuildAssetNames": [],
+    "LibraryTargetNames": [
+      "lib/net481/NekoLib.Pipes.dll",
+      "lib/net9.0/NekoLib.Pipes.dll"
+    ],
+    "SignaturePresent": true
+  },
+  {
+    "Package": "nekolib.telemetry",
+    "EntryCount": 11,
+    "ExtractedMetadata": [
+      "NekoLib.Telemetry.nuspec",
+      "LICENSE.txt",
+      "README.md",
+      "lib/net481/NekoLib.Telemetry.xml",
+      "lib/net9.0/NekoLib.Telemetry.xml"
+    ],
+    "UnopenedExcluded": [],
+    "BuildAssetNames": [],
+    "LibraryTargetNames": [
+      "lib/net481/NekoLib.Telemetry.dll",
+      "lib/net9.0/NekoLib.Telemetry.dll"
+    ],
+    "SignaturePresent": true
+  },
+  {
+    "Package": "nekolib.watchdog",
+    "EntryCount": 13,
+    "ExtractedMetadata": [
+      "NekoLib.Watchdog.nuspec",
+      "LICENSE.txt",
+      "README.md",
+      "lib/net481/NekoLib.Watchdog.xml",
+      "lib/net9.0-windows7.0/NekoLib.Watchdog.xml"
+    ],
+    "UnopenedExcluded": [],
+    "BuildAssetNames": [
+      "build/NekoLib.Watchdog.targets"
+    ],
+    "LibraryTargetNames": [
+      "lib/net481/NekoLib.Watchdog.dll",
+      "lib/net9.0-windows7.0/NekoLib.Watchdog.dll"
+    ],
+    "SignaturePresent": true
+  },
+  {
+    "Package": "nekolib.watchdog.host",
+    "EntryCount": 49,
+    "ExtractedMetadata": [
+      "NekoLib.Watchdog.Host.nuspec",
+      "LICENSE.txt",
+      "README.md"
+    ],
+    "UnopenedExcluded": [
+      "tools/net481/NekoLib.Core.pdb",
+      "tools/net481/NekoLib.Pipes.pdb",
+      "tools/net481/NekoLib.Watchdog.Host.pdb",
+      "tools/net481/NekoLib.Watchdog.pdb",
+      "tools/net9.0-windows7.0/win-x64/NekoLib.Core.pdb",
+      "tools/net9.0-windows7.0/win-x64/NekoLib.Pipes.pdb",
+      "tools/net9.0-windows7.0/win-x64/NekoLib.Watchdog.Host.pdb",
+      "tools/net9.0-windows7.0/win-x64/NekoLib.Watchdog.pdb",
+      "tools/net9.0-windows7.0/win-x86/NekoLib.Core.pdb",
+      "tools/net9.0-windows7.0/win-x86/NekoLib.Pipes.pdb",
+      "tools/net9.0-windows7.0/win-x86/NekoLib.Watchdog.Host.pdb",
+      "tools/net9.0-windows7.0/win-x86/NekoLib.Watchdog.pdb"
+    ],
+    "BuildAssetNames": [
+      "build/NekoLib.Watchdog.Host.targets"
+    ],
+    "LibraryTargetNames": [],
+    "SignaturePresent": true
+  }
+]

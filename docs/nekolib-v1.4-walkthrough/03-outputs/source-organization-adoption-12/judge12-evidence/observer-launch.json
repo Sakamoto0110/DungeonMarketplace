@@ -1,0 +1,16 @@
+{
+  "Utc": "2026-11-26T00:26:18.1558677+00:00",
+  "ObserverPid": 35836,
+  "Ready": {
+    "Utc": "2026-11-25T21:26:05.6961909-03:00",
+    "ObserverPid": 35836,
+    "Ready": true,
+    "ExactExecutablePaths": [
+      "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\work\\desktop-publish\\fresh-demo-delivery-20261125-12\\DungeonMarketplace.Desktop.exe"
+    ],
+    "PriorProcesses": [],
+    "StopRequestPath": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\qualification\\judge-fresh-demo\\organization-adoption-followup\\final12-own\\native-observer\\stop.request",
+    "Scope": "Passive observer only; does not launch or control the product"
+  },
+  "RecoveredSetupError": "After starting the observer, readiness poll used invalid Start-Sleep -Milliseconds200. No product launched then; existing observer readiness recovered without creating another observer."
+}

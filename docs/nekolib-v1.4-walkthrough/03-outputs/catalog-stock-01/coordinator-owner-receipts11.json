@@ -1,0 +1,361 @@
+{
+  "Utc": "2026-11-25T22:03:59.5609699+00:00",
+  "Snapshot": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\qualification\\desktop\\catalog-stock-followup-20261125-01\\final11\\retained-state-selectonly.json",
+  "SnapshotSha256": "864CFC4DA8FBE20F6E0051E6FEF69C06441528CE2FD27AFA04E800C55056E067",
+  "TerminalId": "DMP-FRESH-5b726092ef854519",
+  "DatabaseName": "DungeonMarketplace_FreshDemo_5b726092ef854519",
+  "LocalEvents": 16,
+  "UniqueLocalEvents": 16,
+  "Receipts": 16,
+  "UniqueReceipts": 16,
+  "DuplicateReceipts": [],
+  "ReceiptDifferences": [],
+  "LocalTableCounts": {
+    "AccountRow": 3,
+    "LedgerRow": 0,
+    "SlotRow": 41,
+    "HoldRow": 0,
+    "PurchaseRow": 0,
+    "UnitRow": 0,
+    "AttemptRow": 0,
+    "OutboxRow": 16,
+    "MovementRow": 2,
+    "ResolutionRow": 0,
+    "AuditRow": 16,
+    "OperationRow": 19,
+    "ProductRow": 3,
+    "ExemplarRow": 1
+  },
+  "NonSyncedEventStates": [],
+  "Slots": [
+    {
+      "Label": "S1",
+      "ProductId": null,
+      "ExemplarId": null,
+      "OnHand": 0,
+      "Capacity": null,
+      "Enabled": 1
+    },
+    {
+      "Label": "S2",
+      "ProductId": null,
+      "ExemplarId": null,
+      "OnHand": 0,
+      "Capacity": null,
+      "Enabled": 1
+    },
+    {
+      "Label": "S3",
+      "ProductId": null,
+      "ExemplarId": null,
+      "OnHand": 0,
+      "Capacity": null,
+      "Enabled": 1
+    },
+    {
+      "Label": "S4",
+      "ProductId": null,
+      "ExemplarId": null,
+      "OnHand": 3,
+      "Capacity": null,
+      "Enabled": 1
+    },
+    {
+      "Label": "S5",
+      "ProductId": null,
+      "ExemplarId": null,
+      "OnHand": 0,
+      "Capacity": null,
+      "Enabled": 1
+    },
+    {
+      "Label": "S6",
+      "ProductId": null,
+      "ExemplarId": null,
+      "OnHand": 0,
+      "Capacity": null,
+      "Enabled": 1
+    },
+    {
+      "Label": "S7",
+      "ProductId": null,
+      "ExemplarId": null,
+      "OnHand": 0,
+      "Capacity": null,
+      "Enabled": 1
+    },
+    {
+      "Label": "S8",
+      "ProductId": null,
+      "ExemplarId": null,
+      "OnHand": 0,
+      "Capacity": null,
+      "Enabled": 1
+    },
+    {
+      "Label": "S9",
+      "ProductId": null,
+      "ExemplarId": null,
+      "OnHand": 0,
+      "Capacity": null,
+      "Enabled": 1
+    },
+    {
+      "Label": "S10",
+      "ProductId": null,
+      "ExemplarId": null,
+      "OnHand": 0,
+      "Capacity": null,
+      "Enabled": 1
+    },
+    {
+      "Label": "S11",
+      "ProductId": null,
+      "ExemplarId": null,
+      "OnHand": 0,
+      "Capacity": null,
+      "Enabled": 1
+    },
+    {
+      "Label": "S12",
+      "ProductId": null,
+      "ExemplarId": null,
+      "OnHand": 0,
+      "Capacity": null,
+      "Enabled": 1
+    },
+    {
+      "Label": "S13",
+      "ProductId": null,
+      "ExemplarId": null,
+      "OnHand": 0,
+      "Capacity": null,
+      "Enabled": 1
+    },
+    {
+      "Label": "S14",
+      "ProductId": null,
+      "ExemplarId": null,
+      "OnHand": 0,
+      "Capacity": null,
+      "Enabled": 1
+    },
+    {
+      "Label": "S15",
+      "ProductId": null,
+      "ExemplarId": null,
+      "OnHand": 0,
+      "Capacity": null,
+      "Enabled": 1
+    },
+    {
+      "Label": "S16",
+      "ProductId": null,
+      "ExemplarId": null,
+      "OnHand": 0,
+      "Capacity": null,
+      "Enabled": 1
+    },
+    {
+      "Label": "A1",
+      "ProductId": null,
+      "ExemplarId": null,
+      "OnHand": 0,
+      "Capacity": null,
+      "Enabled": 1
+    },
+    {
+      "Label": "A2",
+      "ProductId": null,
+      "ExemplarId": null,
+      "OnHand": 0,
+      "Capacity": null,
+      "Enabled": 1
+    },
+    {
+      "Label": "A3",
+      "ProductId": null,
+      "ExemplarId": null,
+      "OnHand": 0,
+      "Capacity": null,
+      "Enabled": 1
+    },
+    {
+      "Label": "A4",
+      "ProductId": null,
+      "ExemplarId": null,
+      "OnHand": 1,
+      "Capacity": null,
+      "Enabled": 1
+    },
+    {
+      "Label": "A5",
+      "ProductId": null,
+      "ExemplarId": null,
+      "OnHand": 0,
+      "Capacity": null,
+      "Enabled": 1
+    },
+    {
+      "Label": "B1",
+      "ProductId": null,
+      "ExemplarId": null,
+      "OnHand": 0,
+      "Capacity": null,
+      "Enabled": 1
+    },
+    {
+      "Label": "B2",
+      "ProductId": null,
+      "ExemplarId": null,
+      "OnHand": 0,
+      "Capacity": null,
+      "Enabled": 1
+    },
+    {
+      "Label": "B3",
+      "ProductId": null,
+      "ExemplarId": null,
+      "OnHand": 0,
+      "Capacity": null,
+      "Enabled": 1
+    },
+    {
+      "Label": "B4",
+      "ProductId": null,
+      "ExemplarId": null,
+      "OnHand": 0,
+      "Capacity": null,
+      "Enabled": 1
+    },
+    {
+      "Label": "B5",
+      "ProductId": null,
+      "ExemplarId": null,
+      "OnHand": 0,
+      "Capacity": null,
+      "Enabled": 1
+    },
+    {
+      "Label": "C1",
+      "ProductId": null,
+      "ExemplarId": null,
+      "OnHand": 0,
+      "Capacity": null,
+      "Enabled": 1
+    },
+    {
+      "Label": "C2",
+      "ProductId": null,
+      "ExemplarId": null,
+      "OnHand": 0,
+      "Capacity": null,
+      "Enabled": 1
+    },
+    {
+      "Label": "C3",
+      "ProductId": null,
+      "ExemplarId": null,
+      "OnHand": 0,
+      "Capacity": null,
+      "Enabled": 1
+    },
+    {
+      "Label": "C4",
+      "ProductId": null,
+      "ExemplarId": null,
+      "OnHand": 0,
+      "Capacity": null,
+      "Enabled": 1
+    },
+    {
+      "Label": "C5",
+      "ProductId": null,
+      "ExemplarId": null,
+      "OnHand": 0,
+      "Capacity": null,
+      "Enabled": 1
+    },
+    {
+      "Label": "D1",
+      "ProductId": null,
+      "ExemplarId": null,
+      "OnHand": 0,
+      "Capacity": null,
+      "Enabled": 1
+    },
+    {
+      "Label": "D2",
+      "ProductId": null,
+      "ExemplarId": null,
+      "OnHand": 0,
+      "Capacity": null,
+      "Enabled": 1
+    },
+    {
+      "Label": "D3",
+      "ProductId": null,
+      "ExemplarId": null,
+      "OnHand": 0,
+      "Capacity": null,
+      "Enabled": 1
+    },
+    {
+      "Label": "D4",
+      "ProductId": null,
+      "ExemplarId": null,
+      "OnHand": 0,
+      "Capacity": null,
+      "Enabled": 1
+    },
+    {
+      "Label": "D5",
+      "ProductId": null,
+      "ExemplarId": null,
+      "OnHand": 0,
+      "Capacity": null,
+      "Enabled": 1
+    },
+    {
+      "Label": "E1",
+      "ProductId": null,
+      "ExemplarId": null,
+      "OnHand": 0,
+      "Capacity": null,
+      "Enabled": 1
+    },
+    {
+      "Label": "E2",
+      "ProductId": null,
+      "ExemplarId": null,
+      "OnHand": 0,
+      "Capacity": null,
+      "Enabled": 1
+    },
+    {
+      "Label": "E3",
+      "ProductId": null,
+      "ExemplarId": null,
+      "OnHand": 0,
+      "Capacity": null,
+      "Enabled": 1
+    },
+    {
+      "Label": "E4",
+      "ProductId": null,
+      "ExemplarId": null,
+      "OnHand": 0,
+      "Capacity": null,
+      "Enabled": 1
+    },
+    {
+      "Label": "E5",
+      "ProductId": null,
+      "ExemplarId": null,
+      "OnHand": 0,
+      "Capacity": null,
+      "Enabled": 1
+    }
+  ],
+  "Passed": true
+}

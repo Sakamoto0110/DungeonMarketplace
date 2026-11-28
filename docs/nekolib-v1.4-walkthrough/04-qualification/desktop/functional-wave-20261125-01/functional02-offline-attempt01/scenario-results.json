@@ -1,0 +1,266 @@
+{
+  "Passed": true,
+  "Scenario": "functional-offline-sell",
+  "Pid": 39096,
+  "ElapsedMs": 4823,
+  "Steps": [
+    {
+      "Id": "login-functional-adventurer-0",
+      "Passed": true,
+      "Utc": "2026-11-25T13:37:05.1576447+00:00",
+      "Evidence": {
+        "LastAuthenticationResult": 0,
+        "User": {
+          "UserId": "ffa0fae5-6d4c-4edc-a2ac-97ff18e46dcf",
+          "Username": "functional-adventurer",
+          "Role": 0
+        }
+      }
+    },
+    {
+      "Id": "reopened-wallet-history",
+      "Passed": true,
+      "Utc": "2026-11-25T13:37:05.2280598+00:00",
+      "Evidence": {
+        "Wallet": {
+          "UserId": "ffa0fae5-6d4c-4edc-a2ac-97ff18e46dcf",
+          "PostedCredits": 945,
+          "HeldCredits": 0,
+          "AvailableCredits": 945
+        },
+        "History": [
+          {
+            "PurchaseId": "9e4e4458-e2c8-497f-8d56-cf4ef7f20e20",
+            "UserId": "ffa0fae5-6d4c-4edc-a2ac-97ff18e46dcf",
+            "SlotId": "cac6ac36-eb15-4119-882d-857561a83bd6",
+            "RequestedQuantity": 3,
+            "State": 2,
+            "Units": [
+              {
+                "UnitId": "6f2b7328-2c66-4d21-8393-c6787c329628",
+                "UnitIndex": 1,
+                "AttemptId": "7aee802b-fac7-47d3-89b4-3856eac9352a",
+                "State": 2,
+                "UnitPriceCredits": 10
+              },
+              {
+                "UnitId": "b1493e63-3906-4047-8f0c-dc5a5ebe04a5",
+                "UnitIndex": 2,
+                "AttemptId": "81053828-8461-441f-a6d8-75a76f78831a",
+                "State": 2,
+                "UnitPriceCredits": 10
+              },
+              {
+                "UnitId": "23fe97d4-67eb-493c-a80f-4938fd3c8436",
+                "UnitIndex": 3,
+                "AttemptId": "188f4c74-99da-430d-a790-9f70ccd07961",
+                "State": 2,
+                "UnitPriceCredits": 10
+              }
+            ],
+            "CreatedUtc": "2026-11-25T13:34:57.3353788+00:00",
+            "UpdatedUtc": "2026-11-25T13:35:02.6895343+00:00",
+            "AuthorizedTotalCredits": 30,
+            "PostedTotalCredits": 30,
+            "HeldTotalCredits": 0
+          },
+          {
+            "PurchaseId": "7ab91c58-e366-4842-bad9-2f483b5d4655",
+            "UserId": "ffa0fae5-6d4c-4edc-a2ac-97ff18e46dcf",
+            "SlotId": "5bc6665a-69f5-4c36-b2b6-83af111dfb7d",
+            "RequestedQuantity": 1,
+            "State": 2,
+            "Units": [
+              {
+                "UnitId": "7374583c-f8e9-4f53-b377-617d519c927b",
+                "UnitIndex": 1,
+                "AttemptId": "1ddfbda1-4649-424f-aa03-85ed0077320f",
+                "State": 2,
+                "UnitPriceCredits": 25
+              }
+            ],
+            "CreatedUtc": "2026-11-25T13:35:06.1476613+00:00",
+            "UpdatedUtc": "2026-11-25T13:35:06.3223819+00:00",
+            "AuthorizedTotalCredits": 25,
+            "PostedTotalCredits": 25,
+            "HeldTotalCredits": 0
+          }
+        ]
+      }
+    },
+    {
+      "Id": "login-neko-su-2",
+      "Passed": true,
+      "Utc": "2026-11-25T13:37:05.3433138+00:00",
+      "Evidence": {
+        "LastAuthenticationResult": 0,
+        "User": {
+          "UserId": "5b01511a-544b-4ca7-b99b-caa94e39f0d7",
+          "Username": "neko-su",
+          "Role": 3
+        }
+      }
+    },
+    {
+      "Id": "login-functional-adventurer-3",
+      "Passed": true,
+      "Utc": "2026-11-25T13:37:05.491677+00:00",
+      "Evidence": {
+        "LastAuthenticationResult": 0,
+        "User": {
+          "UserId": "ffa0fae5-6d4c-4edc-a2ac-97ff18e46dcf",
+          "Username": "functional-adventurer",
+          "Role": 0
+        }
+      }
+    },
+    {
+      "Id": "conservative-reuse-deadline-S1",
+      "Passed": true,
+      "Utc": "2026-11-25T13:37:05.6050809+00:00",
+      "Evidence": {
+        "Slot": {
+          "SlotId": "cac6ac36-eb15-4119-882d-857561a83bd6",
+          "Kind": 0,
+          "BoardId": "PCB-A",
+          "Address": 0,
+          "Label": "S1",
+          "ProductId": "fc0566d4-df98-4c41-9cba-44d4024906c0",
+          "ExemplarId": null,
+          "Capacity": 10,
+          "OnHand": 3,
+          "Held": 0,
+          "Enabled": true,
+          "Busy": false,
+          "HasUnknown": false,
+          "Revision": 16
+        },
+        "ElapsedMs": 40,
+        "Scope": "Actual persisted recovery deadline honored; no clock acceleration or reset"
+      }
+    },
+    {
+      "Id": "offline-sale-durable-backlog",
+      "Passed": true,
+      "Utc": "2026-11-25T13:37:09.7897962+00:00",
+      "Evidence": {
+        "Wallet": {
+          "UserId": "ffa0fae5-6d4c-4edc-a2ac-97ff18e46dcf",
+          "PostedCredits": 935,
+          "HeldCredits": 0,
+          "AvailableCredits": 935
+        },
+        "Pending": {
+          "PendingCount": 11,
+          "ConflictCount": 0,
+          "OldestPendingUtc": "2026-11-25T13:37:05.3471687+00:00",
+          "LastSuccessUtc": "2026-11-25T13:35:17.3726589+00:00",
+          "Running": false
+        },
+        "History": [
+          {
+            "PurchaseId": "9e4e4458-e2c8-497f-8d56-cf4ef7f20e20",
+            "UserId": "ffa0fae5-6d4c-4edc-a2ac-97ff18e46dcf",
+            "SlotId": "cac6ac36-eb15-4119-882d-857561a83bd6",
+            "RequestedQuantity": 3,
+            "State": 2,
+            "Units": [
+              {
+                "UnitId": "6f2b7328-2c66-4d21-8393-c6787c329628",
+                "UnitIndex": 1,
+                "AttemptId": "7aee802b-fac7-47d3-89b4-3856eac9352a",
+                "State": 2,
+                "UnitPriceCredits": 10
+              },
+              {
+                "UnitId": "b1493e63-3906-4047-8f0c-dc5a5ebe04a5",
+                "UnitIndex": 2,
+                "AttemptId": "81053828-8461-441f-a6d8-75a76f78831a",
+                "State": 2,
+                "UnitPriceCredits": 10
+              },
+              {
+                "UnitId": "23fe97d4-67eb-493c-a80f-4938fd3c8436",
+                "UnitIndex": 3,
+                "AttemptId": "188f4c74-99da-430d-a790-9f70ccd07961",
+                "State": 2,
+                "UnitPriceCredits": 10
+              }
+            ],
+            "CreatedUtc": "2026-11-25T13:34:57.3353788+00:00",
+            "UpdatedUtc": "2026-11-25T13:35:02.6895343+00:00",
+            "AuthorizedTotalCredits": 30,
+            "PostedTotalCredits": 30,
+            "HeldTotalCredits": 0
+          },
+          {
+            "PurchaseId": "7ab91c58-e366-4842-bad9-2f483b5d4655",
+            "UserId": "ffa0fae5-6d4c-4edc-a2ac-97ff18e46dcf",
+            "SlotId": "5bc6665a-69f5-4c36-b2b6-83af111dfb7d",
+            "RequestedQuantity": 1,
+            "State": 2,
+            "Units": [
+              {
+                "UnitId": "7374583c-f8e9-4f53-b377-617d519c927b",
+                "UnitIndex": 1,
+                "AttemptId": "1ddfbda1-4649-424f-aa03-85ed0077320f",
+                "State": 2,
+                "UnitPriceCredits": 25
+              }
+            ],
+            "CreatedUtc": "2026-11-25T13:35:06.1476613+00:00",
+            "UpdatedUtc": "2026-11-25T13:35:06.3223819+00:00",
+            "AuthorizedTotalCredits": 25,
+            "PostedTotalCredits": 25,
+            "HeldTotalCredits": 0
+          },
+          {
+            "PurchaseId": "aebdcb7a-c1ec-4b36-95a0-65e76c60596c",
+            "UserId": "ffa0fae5-6d4c-4edc-a2ac-97ff18e46dcf",
+            "SlotId": "cac6ac36-eb15-4119-882d-857561a83bd6",
+            "RequestedQuantity": 1,
+            "State": 2,
+            "Units": [
+              {
+                "UnitId": "2b28e9e9-55b6-4a96-ae75-40969982e88f",
+                "UnitIndex": 1,
+                "AttemptId": "c892d414-351d-4399-af13-a26ee2e2a362",
+                "State": 2,
+                "UnitPriceCredits": 10
+              }
+            ],
+            "CreatedUtc": "2026-11-25T13:37:05.7996654+00:00",
+            "UpdatedUtc": "2026-11-25T13:37:07.0255661+00:00",
+            "AuthorizedTotalCredits": 10,
+            "PostedTotalCredits": 10,
+            "HeldTotalCredits": 0
+          }
+        ],
+        "Counters": [
+          {
+            "BoardId": "PCB-A",
+            "ActuationCommands": 1,
+            "ReadOnlyProbes": 1,
+            "ActuationTxBytes": 30,
+            "ProbeTxBytes": 7,
+            "ResynchronizationTxBytes": 0,
+            "RxBytes": 61,
+            "Quarantined": false
+          },
+          {
+            "BoardId": "PCB-B",
+            "ActuationCommands": 0,
+            "ReadOnlyProbes": 1,
+            "ActuationTxBytes": 0,
+            "ProbeTxBytes": 7,
+            "ResynchronizationTxBytes": 0,
+            "RxBytes": 15,
+            "Quarantined": false
+          }
+        ],
+        "RemoteBoundary": "Explicit audited client unavailable; shared SQL remains running"
+      }
+    }
+  ],
+  "Mode": "In-process normal WPF actions with explicit synthetic confirmation; not native UI input"
+}

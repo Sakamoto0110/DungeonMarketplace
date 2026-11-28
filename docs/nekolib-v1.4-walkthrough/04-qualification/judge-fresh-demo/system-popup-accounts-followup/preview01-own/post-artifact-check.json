@@ -1,0 +1,27 @@
+{
+  "Utc": "2026-11-28T02:59:04.2470289+00:00",
+  "Checks": [
+    {
+      "Manifest": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\qualification\\desktop\\system-popup-accounts-20261127-01\\preview01\\source-manifest.json",
+      "Base": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace",
+      "Count": 191,
+      "Failures": [],
+      "Passed": true
+    },
+    {
+      "Manifest": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\qualification\\desktop\\system-popup-accounts-20261127-01\\preview01\\output-manifest.json",
+      "Base": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\work\\desktop-publish\\fresh-demo-delivery-20261127-14-preview01",
+      "Count": 76,
+      "Failures": [],
+      "Passed": true
+    }
+  ],
+  "Archive": {
+    "Path": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\qualification\\desktop\\system-popup-accounts-20261127-01\\preview01\\reviewed-source.zip",
+    "Expected": 191,
+    "Actual": 191,
+    "Failures": [],
+    "Passed": true
+  },
+  "Passed": true
+}

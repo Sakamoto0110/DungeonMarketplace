@@ -1,0 +1,26 @@
+{
+  "Passed": true,
+  "Rows": [
+    {
+      "Projection": "TerminalId",
+      "Equal": true
+    },
+    {
+      "Projection": "DatabaseName",
+      "Equal": true
+    },
+    {
+      "Projection": "Local",
+      "Equal": true
+    },
+    {
+      "Projection": "Remote",
+      "Equal": true
+    },
+    {
+      "Projection": "Scope",
+      "Equal": true
+    }
+  ],
+  "Scope": "Read-only consumer snapshots around normal DevOFF session; all selected business projections, no mutation commands."
+}

@@ -1,0 +1,37 @@
+[
+  {
+    "Publication": "fresh-demo-functional-candidate-05",
+    "Path": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\work\\desktop-publish\\fresh-demo-functional-candidate-05\\DungeonMarketplace.Desktop.dll",
+    "Bytes": 523776,
+    "LastWriteUtc": "2026-11-25T14:05:58.16176Z",
+    "Sha256": "835A6FB5BBBA2E4C4FFADFF3403E20F4802277FE25A33677C5F484AB10925956"
+  },
+  {
+    "Publication": "fresh-demo-functional-candidate-06",
+    "Path": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\work\\desktop-publish\\fresh-demo-functional-candidate-06\\DungeonMarketplace.Desktop.dll",
+    "Bytes": 539648,
+    "LastWriteUtc": "2026-11-25T14:23:21.1434839Z",
+    "Sha256": "0DB7D58FD7AE2E3547F82BBEA1B49803A1D259BEE43A907A98432E3C4D10E50B"
+  },
+  {
+    "Publication": "fresh-demo-functional-candidate-08",
+    "Path": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\work\\desktop-publish\\fresh-demo-functional-candidate-08\\DungeonMarketplace.Desktop.dll",
+    "Bytes": 571904,
+    "LastWriteUtc": "2026-11-25T14:31:29.4968865Z",
+    "Sha256": "C393FF0ABE6BEDA8BD6449900776BFD586B75589FC194C6B981DF91A9A17EAD4"
+  },
+  {
+    "Publication": "fresh-demo-functional-candidate-09",
+    "Path": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\work\\desktop-publish\\fresh-demo-functional-candidate-09\\DungeonMarketplace.Desktop.dll",
+    "Bytes": 589824,
+    "LastWriteUtc": "2026-11-25T14:34:41.4360986Z",
+    "Sha256": "A42FF0661D5F87B93EAA59349395AD489E69B9EFF032834240A7B327DD70E5E2"
+  },
+  {
+    "Publication": "fresh-demo-delivery-20261125-02",
+    "Path": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\work\\desktop-publish\\fresh-demo-delivery-20261125-02\\DungeonMarketplace.Desktop.dll",
+    "Bytes": 834560,
+    "LastWriteUtc": "2026-11-25T16:30:45.389172Z",
+    "Sha256": "03C311B2B63EF182D98CF759E00CE2C89B23AEE81D2D49686327C97CBCC01E75"
+  }
+]

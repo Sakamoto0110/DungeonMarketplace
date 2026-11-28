@@ -1,0 +1,36 @@
+{
+  "Utc": "2026-11-28T09:57:18.6958214Z",
+  "Passed": true,
+  "Packet": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\qualification\\desktop\\stock-inline-restock-20261128-01\\final16b",
+  "SourceFiles": 220,
+  "ArchiveFiles": 220,
+  "ApplicationFiles": 76,
+  "ActualApplicationFiles": 76,
+  "ToolsFiles": 66,
+  "ActualToolsFiles": 66,
+  "DesktopSha256": "D6302E54B1F6E1746387831075E89609E49B6B9E1D016CF158A50B10F731C840",
+  "Identities": [
+    {
+      "Path": "source-manifest.json",
+      "Bytes": 42696,
+      "Sha256": "AA5EE75B6B8DF982AE7189C88F5D7182FA1D44DCCC2463EBB713CC428F6F4807"
+    },
+    {
+      "Path": "output-manifest.json",
+      "Bytes": 12708,
+      "Sha256": "33FB11B757FD03E32CD5DB7ECD3156A8B97EC22E641D2E45DEE40846D5B40F0E"
+    },
+    {
+      "Path": "mcp-tools-manifest.json",
+      "Bytes": 11728,
+      "Sha256": "530885C1FD7DC054FBC022A62BA0E110A95351181A56D67BDCDD2A239D22C6FE"
+    },
+    {
+      "Path": "reviewed-source.zip",
+      "Bytes": 157670368,
+      "Sha256": "A194D313B6FFA49A00AFB6BD1FA96EBCE056ABF187CB520D573E1A5EFE9B9163"
+    }
+  ],
+  "Runtime": [],
+  "Mismatches": []
+}

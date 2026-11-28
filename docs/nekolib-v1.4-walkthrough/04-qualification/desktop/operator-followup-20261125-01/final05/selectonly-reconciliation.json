@@ -1,0 +1,58 @@
+{
+  "Utc": "2026-11-25T20:13:58.0400562+00:00",
+  "TerminalId": "DMP-FRESH-049fa1e884c84193",
+  "LocalOutbox": 176,
+  "RemoteReceipts": 176,
+  "EventFieldMismatches": [],
+  "ProjectionIds": [
+    {
+      "Local": "LedgerRow",
+      "Remote": "DmpLedgerRow",
+      "LocalCount": 2,
+      "RemoteCount": 2,
+      "Missing": [],
+      "Unexpected": []
+    },
+    {
+      "Local": "MovementRow",
+      "Remote": "DmpMovementRow",
+      "LocalCount": 6,
+      "RemoteCount": 6,
+      "Missing": [],
+      "Unexpected": []
+    },
+    {
+      "Local": "PurchaseRow",
+      "Remote": "DmpPurchaseRow",
+      "LocalCount": 1,
+      "RemoteCount": 1,
+      "Missing": [],
+      "Unexpected": []
+    },
+    {
+      "Local": "UnitRow",
+      "Remote": "DmpUnitRow",
+      "LocalCount": 1,
+      "RemoteCount": 1,
+      "Missing": [],
+      "Unexpected": []
+    },
+    {
+      "Local": "HoldRow",
+      "Remote": "DmpHoldRow",
+      "LocalCount": 1,
+      "RemoteCount": 1,
+      "Missing": [],
+      "Unexpected": []
+    },
+    {
+      "Local": "SlotRow",
+      "Remote": "DmpSlotRow",
+      "LocalCount": 29,
+      "RemoteCount": 29,
+      "Missing": [],
+      "Unexpected": []
+    }
+  ],
+  "Scope": "SELECT-only postclosure reconciliation of retained synthetic operator fixture; full event identity/transaction/stream/version/type/payload hashes, projection ID sets and counts. This is not a new blanket49run."
+}

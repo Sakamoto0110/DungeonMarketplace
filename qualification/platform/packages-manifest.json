@@ -1,0 +1,152 @@
+[
+  {
+    "Id": "NekoLib.Core",
+    "Version": "1.4.0",
+    "Url": "https://api.nuget.org/v3-flatcontainer/nekolib.core/1.4.0/nekolib.core.1.4.0.nupkg",
+    "Path": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\dependencies\\NuGet\\packages\\nekolib.core.1.4.0.nupkg",
+    "Status": "Downloaded",
+    "Sha256": "1C5434B8503E201FE4D9B1AD905292D2D5E78965AB6086A369A0DDF75757B1D6",
+    "Bytes": 55171,
+    "Utc": "2026-11-24T21:27:34.8037547Z"
+  },
+  {
+    "Id": "NekoLib.Logging",
+    "Version": "1.4.0",
+    "Url": "https://api.nuget.org/v3-flatcontainer/nekolib.logging/1.4.0/nekolib.logging.1.4.0.nupkg",
+    "Path": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\dependencies\\NuGet\\packages\\nekolib.logging.1.4.0.nupkg",
+    "Status": "Downloaded",
+    "Sha256": "54C4FE079178A3F5E6F9ECB69F3AF9DFFEC56D4E6A5F81C83A03CCC880861B04",
+    "Bytes": 44487,
+    "Utc": "2026-11-24T21:27:35.0804960Z"
+  },
+  {
+    "Id": "NekoLib.Telemetry",
+    "Version": "1.4.0",
+    "Url": "https://api.nuget.org/v3-flatcontainer/nekolib.telemetry/1.4.0/nekolib.telemetry.1.4.0.nupkg",
+    "Path": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\dependencies\\NuGet\\packages\\nekolib.telemetry.1.4.0.nupkg",
+    "Status": "Downloaded",
+    "Sha256": "F3F15C81327D7F97F6841C04F621F3D60E7536A00541B82E95E720CE73D21C64",
+    "Bytes": 37977,
+    "Utc": "2026-11-24T21:27:35.3593720Z"
+  },
+  {
+    "Id": "NekoLib.Inspection",
+    "Version": "1.4.0",
+    "Url": "https://api.nuget.org/v3-flatcontainer/nekolib.inspection/1.4.0/nekolib.inspection.1.4.0.nupkg",
+    "Path": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\dependencies\\NuGet\\packages\\nekolib.inspection.1.4.0.nupkg",
+    "Status": "Downloaded",
+    "Sha256": "35846AF0B865956A03208324840617CC799D1C4D6908AB72255050A8C2ACFB12",
+    "Bytes": 47492,
+    "Utc": "2026-11-24T21:27:35.6816602Z"
+  },
+  {
+    "Id": "NekoLib.Diagnostics",
+    "Version": "1.4.0",
+    "Url": "https://api.nuget.org/v3-flatcontainer/nekolib.diagnostics/1.4.0/nekolib.diagnostics.1.4.0.nupkg",
+    "Path": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\dependencies\\NuGet\\packages\\nekolib.diagnostics.1.4.0.nupkg",
+    "Status": "Downloaded",
+    "Sha256": "406399AD8DA7CC2AF30519A8B5A8CEDEAAF5EBD737BB9074BDCAAABE9661AD56",
+    "Bytes": 66436,
+    "Utc": "2026-11-24T21:27:35.9650576Z"
+  },
+  {
+    "Id": "NekoLib.Diagnostics.Windows",
+    "Version": "1.4.0",
+    "Url": "https://api.nuget.org/v3-flatcontainer/nekolib.diagnostics.windows/1.4.0/nekolib.diagnostics.windows.1.4.0.nupkg",
+    "Path": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\dependencies\\NuGet\\packages\\nekolib.diagnostics.windows.1.4.0.nupkg",
+    "Status": "Downloaded",
+    "Sha256": "010C49F5334EC2328DCB54EA441097A995E6134508E2B0BDA9B0C47A7CAC0C54",
+    "Bytes": 39239,
+    "Utc": "2026-11-24T21:27:36.2785328Z"
+  },
+  {
+    "Id": "NekoLib.Http",
+    "Version": "1.4.0",
+    "Url": "https://api.nuget.org/v3-flatcontainer/nekolib.http/1.4.0/nekolib.http.1.4.0.nupkg",
+    "Path": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\dependencies\\NuGet\\packages\\nekolib.http.1.4.0.nupkg",
+    "Status": "Downloaded",
+    "Sha256": "EA697EF97F93D845B63EAE565DE481237E560508712FFE453150717002872259",
+    "Bytes": 59107,
+    "Utc": "2026-11-24T21:27:36.5217855Z"
+  },
+  {
+    "Id": "NekoLib.Navigation",
+    "Version": "1.4.0",
+    "Url": "https://api.nuget.org/v3-flatcontainer/nekolib.navigation/1.4.0/nekolib.navigation.1.4.0.nupkg",
+    "Path": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\dependencies\\NuGet\\packages\\nekolib.navigation.1.4.0.nupkg",
+    "Status": "Downloaded",
+    "Sha256": "16BC1DE1D66C7658FF7EF7E65FCEE46643D39F2FE10B1F60B30D103B07FFC603",
+    "Bytes": 292414,
+    "Utc": "2026-11-24T21:27:36.8258325Z"
+  },
+  {
+    "Id": "NekoLib.Navigation.Wpf",
+    "Version": "1.4.0",
+    "Url": "https://api.nuget.org/v3-flatcontainer/nekolib.navigation.wpf/1.4.0/nekolib.navigation.wpf.1.4.0.nupkg",
+    "Path": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\dependencies\\NuGet\\packages\\nekolib.navigation.wpf.1.4.0.nupkg",
+    "Status": "Downloaded",
+    "Sha256": "04942D6ACAD019F0522B0E09F055CE8EA776460881AC09F4FFE02C256E9C7468",
+    "Bytes": 61554,
+    "Utc": "2026-11-24T21:27:37.1151288Z"
+  },
+  {
+    "Id": "NekoLib.Data",
+    "Version": "1.4.0",
+    "Url": "https://api.nuget.org/v3-flatcontainer/nekolib.data/1.4.0/nekolib.data.1.4.0.nupkg",
+    "Path": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\dependencies\\NuGet\\packages\\nekolib.data.1.4.0.nupkg",
+    "Status": "Downloaded",
+    "Sha256": "1ECA53243F8734FA6899C63D67816DB2F0278B8E4F230128C22E1AD268C4DCCA",
+    "Bytes": 194160,
+    "Utc": "2026-11-24T21:27:37.3996456Z"
+  },
+  {
+    "Id": "NekoLib.Mvvm",
+    "Version": "1.4.0",
+    "Url": "https://api.nuget.org/v3-flatcontainer/nekolib.mvvm/1.4.0/nekolib.mvvm.1.4.0.nupkg",
+    "Path": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\dependencies\\NuGet\\packages\\nekolib.mvvm.1.4.0.nupkg",
+    "Status": "Downloaded",
+    "Sha256": "05C023E7925956AD51768F95F2A6B74F6E0B3E14745E3DD13C6D65BC6D18DF41",
+    "Bytes": 38547,
+    "Utc": "2026-11-24T21:27:37.6872386Z"
+  },
+  {
+    "Id": "NekoLib.Devices",
+    "Version": "1.4.0",
+    "Url": "https://api.nuget.org/v3-flatcontainer/nekolib.devices/1.4.0/nekolib.devices.1.4.0.nupkg",
+    "Path": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\dependencies\\NuGet\\packages\\nekolib.devices.1.4.0.nupkg",
+    "Status": "Downloaded",
+    "Sha256": "F6C02F161BC63D31E145D1B149A149F3665340AEC56D9F64A2D316C85567A071",
+    "Bytes": 91217,
+    "Utc": "2026-11-24T21:27:37.9736938Z"
+  },
+  {
+    "Id": "NekoLib.Pipes",
+    "Version": "1.4.0",
+    "Url": "https://api.nuget.org/v3-flatcontainer/nekolib.pipes/1.4.0/nekolib.pipes.1.4.0.nupkg",
+    "Path": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\dependencies\\NuGet\\packages\\nekolib.pipes.1.4.0.nupkg",
+    "Status": "Downloaded",
+    "Sha256": "F1BC81A41DFCCCA1B453F5AB891F8A6D4A17F9E8C4C079C919DF02DA1FA75E42",
+    "Bytes": 101339,
+    "Utc": "2026-11-24T21:27:38.5533651Z"
+  },
+  {
+    "Id": "NekoLib.Watchdog",
+    "Version": "1.4.0",
+    "Url": "https://api.nuget.org/v3-flatcontainer/nekolib.watchdog/1.4.0/nekolib.watchdog.1.4.0.nupkg",
+    "Path": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\dependencies\\NuGet\\packages\\nekolib.watchdog.1.4.0.nupkg",
+    "Status": "Downloaded",
+    "Sha256": "4BFC2372709C5D2D45D9480ED865DBBB3E3364AB0970DD663F63E9F957EC7C76",
+    "Bytes": 139886,
+    "Utc": "2026-11-24T21:27:39.2709548Z"
+  },
+  {
+    "Id": "NekoLib.Watchdog.Host",
+    "Version": "1.4.0",
+    "Url": "https://api.nuget.org/v3-flatcontainer/nekolib.watchdog.host/1.4.0/nekolib.watchdog.host.1.4.0.nupkg",
+    "Path": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\dependencies\\NuGet\\packages\\nekolib.watchdog.host.1.4.0.nupkg",
+    "Status": "Downloaded",
+    "Sha256": "3131A971D72CA8F2CD6302702DCEA89B7404B7E051E23C57B6F9162A9249DF7A",
+    "Bytes": 909334,
+    "Utc": "2026-11-24T21:27:39.6735269Z"
+  }
+]

@@ -1,0 +1,995 @@
+{
+  "Passed": true,
+  "Scenario": "functional-operator-system-navigation",
+  "Pid": 5740,
+  "ElapsedMs": 1888,
+  "Steps": [
+    {
+      "Id": "system-effective-attribute-policies",
+      "Passed": true,
+      "Utc": "2026-11-28T02:15:51.1795495+00:00",
+      "Evidence": {
+        "Descriptors": [
+          {
+            "Page": "IdlePage",
+            "Name": "IdlePage",
+            "Role": "Idle",
+            "Reuse": "StrongSingleton",
+            "Load": "ShowImmediately",
+            "IdleTimeoutSeconds": 300,
+            "Guard": null
+          },
+          {
+            "Page": "StaffHelpPopover",
+            "Name": "StaffHelpPopover",
+            "Role": "Normal",
+            "Reuse": "Transient",
+            "Load": "ShowImmediately",
+            "IdleTimeoutSeconds": null,
+            "Guard": null
+          },
+          {
+            "Page": "ConfirmDialog",
+            "Name": "ConfirmDialog",
+            "Role": "Normal",
+            "Reuse": "Transient",
+            "Load": "ShowImmediately",
+            "IdleTimeoutSeconds": null,
+            "Guard": null
+          },
+          {
+            "Page": "StaffStockPage",
+            "Name": "StaffStockPage",
+            "Role": "Normal",
+            "Reuse": "Transient",
+            "Load": "ShowImmediately",
+            "IdleTimeoutSeconds": null,
+            "Guard": "RequireRoleGuard"
+          },
+          {
+            "Page": "ReasonPrompt",
+            "Name": "ReasonPrompt",
+            "Role": "Normal",
+            "Reuse": "Transient",
+            "Load": "ShowImmediately",
+            "IdleTimeoutSeconds": null,
+            "Guard": null
+          },
+          {
+            "Page": "StaffUncertainPage",
+            "Name": "StaffUncertainPage",
+            "Role": "Normal",
+            "Reuse": "Transient",
+            "Load": "ShowImmediately",
+            "IdleTimeoutSeconds": null,
+            "Guard": "RequireRoleGuard"
+          },
+          {
+            "Page": "WalletPage",
+            "Name": "WalletPage",
+            "Role": "Normal",
+            "Reuse": "Transient",
+            "Load": "ShowImmediately",
+            "IdleTimeoutSeconds": null,
+            "Guard": "RequireAuthenticatedGuard"
+          },
+          {
+            "Page": "HomePage",
+            "Name": "HomePage",
+            "Role": "Normal",
+            "Reuse": "StrongSingleton",
+            "Load": "ShowImmediately",
+            "IdleTimeoutSeconds": null,
+            "Guard": null
+          },
+          {
+            "Page": "SpringPage",
+            "Name": "SpringPage",
+            "Role": "Normal",
+            "Reuse": "WeakSingleton",
+            "Load": "LoadBeforeShow",
+            "IdleTimeoutSeconds": null,
+            "Guard": null
+          },
+          {
+            "Page": "StaffSyncPage",
+            "Name": "StaffSyncPage",
+            "Role": "Normal",
+            "Reuse": "Transient",
+            "Load": "ShowImmediately",
+            "IdleTimeoutSeconds": null,
+            "Guard": "RequireRoleGuard"
+          },
+          {
+            "Page": "LoginDialog",
+            "Name": "LoginDialog",
+            "Role": "Normal",
+            "Reuse": "Transient",
+            "Load": "ShowImmediately",
+            "IdleTimeoutSeconds": null,
+            "Guard": null
+          },
+          {
+            "Page": "StaffEmulatorPage",
+            "Name": "StaffEmulatorPage",
+            "Role": "Normal",
+            "Reuse": "Transient",
+            "Load": "ShowImmediately",
+            "IdleTimeoutSeconds": null,
+            "Guard": "RequireRoleGuard"
+          },
+          {
+            "Page": "StaffPage",
+            "Name": "StaffPage",
+            "Role": "Normal",
+            "Reuse": "Transient",
+            "Load": "ShowImmediately",
+            "IdleTimeoutSeconds": null,
+            "Guard": "RequireRoleGuard"
+          },
+          {
+            "Page": "OperationToast",
+            "Name": "OperationToast",
+            "Role": "Normal",
+            "Reuse": "Transient",
+            "Load": "ShowImmediately",
+            "IdleTimeoutSeconds": null,
+            "Guard": null
+          },
+          {
+            "Page": "StaffSupervisionPage",
+            "Name": "StaffSupervisionPage",
+            "Role": "Normal",
+            "Reuse": "Transient",
+            "Load": "ShowImmediately",
+            "IdleTimeoutSeconds": null,
+            "Guard": "RequireRoleGuard"
+          },
+          {
+            "Page": "StaffCatalogPage",
+            "Name": "StaffCatalogPage",
+            "Role": "Normal",
+            "Reuse": "Transient",
+            "Load": "ShowImmediately",
+            "IdleTimeoutSeconds": null,
+            "Guard": "RequireRoleGuard"
+          },
+          {
+            "Page": "LockerPage",
+            "Name": "LockerPage",
+            "Role": "Normal",
+            "Reuse": "WeakSingleton",
+            "Load": "LoadInBackground",
+            "IdleTimeoutSeconds": null,
+            "Guard": null
+          },
+          {
+            "Page": "StaffQualificationPage",
+            "Name": "StaffQualificationPage",
+            "Role": "Normal",
+            "Reuse": "Transient",
+            "Load": "ShowImmediately",
+            "IdleTimeoutSeconds": null,
+            "Guard": "RequireRoleGuard"
+          },
+          {
+            "Page": "DefaultLoadingMask",
+            "Name": "DefaultLoadingMask",
+            "Role": "Normal",
+            "Reuse": "Transient",
+            "Load": "ShowImmediately",
+            "IdleTimeoutSeconds": null,
+            "Guard": null
+          },
+          {
+            "Page": "RegistrationDialog",
+            "Name": "RegistrationDialog",
+            "Role": "Normal",
+            "Reuse": "Transient",
+            "Load": "ShowImmediately",
+            "IdleTimeoutSeconds": null,
+            "Guard": null
+          },
+          {
+            "Page": "StaffAccountsPage",
+            "Name": "StaffAccountsPage",
+            "Role": "Normal",
+            "Reuse": "Transient",
+            "Load": "ShowImmediately",
+            "IdleTimeoutSeconds": null,
+            "Guard": "RequireRoleGuard"
+          }
+        ],
+        "EffectiveInputOnlyTimeoutMs": 300000,
+        "Scope": "Actual running registry descriptors built from public attributes; no ConfigurePages overrides."
+      }
+    },
+    {
+      "Id": "system-anonymous-disabled-and-route-denied",
+      "Passed": true,
+      "Utc": "2026-11-28T02:15:51.2441417+00:00",
+      "Evidence": {
+        "FooterVisible": true,
+        "IsEnabled": false,
+        "Current": "HomePage"
+      }
+    },
+    {
+      "Id": "system-customer-disabled-and-routes-denied",
+      "Passed": true,
+      "Utc": "2026-11-28T02:15:51.3742317+00:00",
+      "Evidence": {
+        "FooterVisible": true,
+        "IsEnabled": false,
+        "Current": "HomePage",
+        "Wallet": {
+          "UserId": "21eb6bb4-479a-4f45-8316-59629bbd4ea7",
+          "PostedCredits": 1000,
+          "HeldCredits": 0,
+          "AvailableCredits": 1000
+        }
+      }
+    },
+    {
+      "Id": "login-neko-op-3",
+      "Passed": true,
+      "Utc": "2026-11-28T02:15:51.4665876+00:00",
+      "Evidence": {
+        "LastAuthenticationResult": 0,
+        "User": {
+          "UserId": "a6089699-18d0-42b7-b678-ef8e1320acef",
+          "Username": "neko-op",
+          "Role": 1
+        }
+      }
+    },
+    {
+      "Id": "system-menu-Operator",
+      "Passed": true,
+      "Utc": "2026-11-28T02:15:51.5013556+00:00",
+      "Evidence": {
+        "Role": "Operator",
+        "Expected": [
+          "Estoque",
+          "Sincroniza\u00E7\u00E3o",
+          "Retiradas incertas",
+          "Supervis\u00E3o"
+        ],
+        "Buttons": [
+          "Estoque",
+          "Sincroniza\u00E7\u00E3o",
+          "Retiradas incertas",
+          "Supervis\u00E3o",
+          "Ajuda sobre retiradas e reconcilia\u00E7\u00E3o"
+        ],
+        "Page": "StaffPage",
+        "Scope": "Actual lightweight menu and control tree; no hidden area forms."
+      }
+    },
+    {
+      "Id": "system-operator-admin-routes-denied",
+      "Passed": true,
+      "Utc": "2026-11-28T02:15:51.5137844+00:00",
+      "Evidence": {
+        "Current": "StaffPage"
+      }
+    },
+    {
+      "Id": "system-area-Operator-StaffStockPage",
+      "Passed": true,
+      "Utc": "2026-11-28T02:15:51.6311234+00:00",
+      "Evidence": {
+        "Area": "Estoque",
+        "Page": "StaffStockPage",
+        "PreviousMenuDisposed": true,
+        "StockPanels": 1,
+        "CatalogPanels": 0,
+        "Input": "Programmatic actual WPF command/event, not native input"
+      }
+    },
+    {
+      "Id": "system-back-menu-Operator-StaffStockPage",
+      "Passed": true,
+      "Utc": "2026-11-28T02:15:51.6461631+00:00",
+      "Evidence": {
+        "Current": "StaffPage",
+        "PreviousAreaDisposed": true
+      }
+    },
+    {
+      "Id": "system-area-Operator-StaffSyncPage",
+      "Passed": true,
+      "Utc": "2026-11-28T02:15:51.6633285+00:00",
+      "Evidence": {
+        "Area": "Sincroniza\u00E7\u00E3o",
+        "Page": "StaffSyncPage",
+        "PreviousMenuDisposed": true,
+        "StockPanels": 0,
+        "CatalogPanels": 0,
+        "Input": "Programmatic actual WPF command/event, not native input"
+      }
+    },
+    {
+      "Id": "system-back-menu-Operator-StaffSyncPage",
+      "Passed": true,
+      "Utc": "2026-11-28T02:15:51.6723978+00:00",
+      "Evidence": {
+        "Current": "StaffPage",
+        "PreviousAreaDisposed": true
+      }
+    },
+    {
+      "Id": "system-area-Operator-StaffUncertainPage",
+      "Passed": true,
+      "Utc": "2026-11-28T02:15:51.7011903+00:00",
+      "Evidence": {
+        "Area": "Retiradas incertas",
+        "Page": "StaffUncertainPage",
+        "PreviousMenuDisposed": true,
+        "StockPanels": 0,
+        "CatalogPanels": 0,
+        "Input": "Programmatic actual WPF command/event, not native input"
+      }
+    },
+    {
+      "Id": "system-back-menu-Operator-StaffUncertainPage",
+      "Passed": true,
+      "Utc": "2026-11-28T02:15:51.7086608+00:00",
+      "Evidence": {
+        "Current": "StaffPage",
+        "PreviousAreaDisposed": true
+      }
+    },
+    {
+      "Id": "system-area-Operator-StaffSupervisionPage",
+      "Passed": true,
+      "Utc": "2026-11-28T02:15:51.7189246+00:00",
+      "Evidence": {
+        "Area": "Supervis\u00E3o",
+        "Page": "StaffSupervisionPage",
+        "PreviousMenuDisposed": true,
+        "StockPanels": 0,
+        "CatalogPanels": 0,
+        "Input": "Programmatic actual WPF command/event, not native input"
+      }
+    },
+    {
+      "Id": "system-back-menu-Operator-StaffSupervisionPage",
+      "Passed": true,
+      "Utc": "2026-11-28T02:15:51.7365184+00:00",
+      "Evidence": {
+        "Current": "StaffPage",
+        "PreviousAreaDisposed": true
+      }
+    },
+    {
+      "Id": "system-menu-back-home-no-cycle-Operator",
+      "Passed": true,
+      "Utc": "2026-11-28T02:15:51.7522394+00:00",
+      "Evidence": {
+        "Current": "HomePage"
+      }
+    },
+    {
+      "Id": "login-neko-adm-15",
+      "Passed": true,
+      "Utc": "2026-11-28T02:15:51.8347368+00:00",
+      "Evidence": {
+        "LastAuthenticationResult": 0,
+        "User": {
+          "UserId": "066cd669-2603-4330-a5c9-cdaa7d3b5dc8",
+          "Username": "neko-adm",
+          "Role": 2
+        }
+      }
+    },
+    {
+      "Id": "system-menu-Administrator",
+      "Passed": true,
+      "Utc": "2026-11-28T02:15:51.8469996+00:00",
+      "Evidence": {
+        "Role": "Administrator",
+        "Expected": [
+          "Estoque",
+          "Cat\u00E1logo",
+          "Sincroniza\u00E7\u00E3o",
+          "Retiradas incertas",
+          "Supervis\u00E3o",
+          "Contas e cr\u00E9ditos"
+        ],
+        "Buttons": [
+          "Estoque",
+          "Cat\u00E1logo",
+          "Sincroniza\u00E7\u00E3o",
+          "Retiradas incertas",
+          "Supervis\u00E3o",
+          "Contas e cr\u00E9ditos",
+          "Ajuda sobre retiradas e reconcilia\u00E7\u00E3o"
+        ],
+        "Page": "StaffPage",
+        "Scope": "Actual lightweight menu and control tree; no hidden area forms."
+      }
+    },
+    {
+      "Id": "system-area-Administrator-StaffStockPage",
+      "Passed": true,
+      "Utc": "2026-11-28T02:15:51.9350874+00:00",
+      "Evidence": {
+        "Area": "Estoque",
+        "Page": "StaffStockPage",
+        "PreviousMenuDisposed": true,
+        "StockPanels": 1,
+        "CatalogPanels": 0,
+        "Input": "Programmatic actual WPF command/event, not native input"
+      }
+    },
+    {
+      "Id": "system-back-menu-Administrator-StaffStockPage",
+      "Passed": true,
+      "Utc": "2026-11-28T02:15:51.9466069+00:00",
+      "Evidence": {
+        "Current": "StaffPage",
+        "PreviousAreaDisposed": true
+      }
+    },
+    {
+      "Id": "system-area-Administrator-StaffCatalogPage",
+      "Passed": true,
+      "Utc": "2026-11-28T02:15:51.976216+00:00",
+      "Evidence": {
+        "Area": "Cat\u00E1logo",
+        "Page": "StaffCatalogPage",
+        "PreviousMenuDisposed": true,
+        "StockPanels": 0,
+        "CatalogPanels": 1,
+        "Input": "Programmatic actual WPF command/event, not native input"
+      }
+    },
+    {
+      "Id": "system-back-menu-Administrator-StaffCatalogPage",
+      "Passed": true,
+      "Utc": "2026-11-28T02:15:51.9842583+00:00",
+      "Evidence": {
+        "Current": "StaffPage",
+        "PreviousAreaDisposed": true
+      }
+    },
+    {
+      "Id": "system-area-Administrator-StaffSyncPage",
+      "Passed": true,
+      "Utc": "2026-11-28T02:15:52.0013236+00:00",
+      "Evidence": {
+        "Area": "Sincroniza\u00E7\u00E3o",
+        "Page": "StaffSyncPage",
+        "PreviousMenuDisposed": true,
+        "StockPanels": 0,
+        "CatalogPanels": 0,
+        "Input": "Programmatic actual WPF command/event, not native input"
+      }
+    },
+    {
+      "Id": "system-back-menu-Administrator-StaffSyncPage",
+      "Passed": true,
+      "Utc": "2026-11-28T02:15:52.0119713+00:00",
+      "Evidence": {
+        "Current": "StaffPage",
+        "PreviousAreaDisposed": true
+      }
+    },
+    {
+      "Id": "system-area-Administrator-StaffUncertainPage",
+      "Passed": true,
+      "Utc": "2026-11-28T02:15:52.0326391+00:00",
+      "Evidence": {
+        "Area": "Retiradas incertas",
+        "Page": "StaffUncertainPage",
+        "PreviousMenuDisposed": true,
+        "StockPanels": 0,
+        "CatalogPanels": 0,
+        "Input": "Programmatic actual WPF command/event, not native input"
+      }
+    },
+    {
+      "Id": "system-back-menu-Administrator-StaffUncertainPage",
+      "Passed": true,
+      "Utc": "2026-11-28T02:15:52.0409783+00:00",
+      "Evidence": {
+        "Current": "StaffPage",
+        "PreviousAreaDisposed": true
+      }
+    },
+    {
+      "Id": "system-area-Administrator-StaffSupervisionPage",
+      "Passed": true,
+      "Utc": "2026-11-28T02:15:52.0504351+00:00",
+      "Evidence": {
+        "Area": "Supervis\u00E3o",
+        "Page": "StaffSupervisionPage",
+        "PreviousMenuDisposed": true,
+        "StockPanels": 0,
+        "CatalogPanels": 0,
+        "Input": "Programmatic actual WPF command/event, not native input"
+      }
+    },
+    {
+      "Id": "system-back-menu-Administrator-StaffSupervisionPage",
+      "Passed": true,
+      "Utc": "2026-11-28T02:15:52.0609648+00:00",
+      "Evidence": {
+        "Current": "StaffPage",
+        "PreviousAreaDisposed": true
+      }
+    },
+    {
+      "Id": "system-area-Administrator-StaffAccountsPage",
+      "Passed": true,
+      "Utc": "2026-11-28T02:15:52.0762254+00:00",
+      "Evidence": {
+        "Area": "Contas e cr\u00E9ditos",
+        "Page": "StaffAccountsPage",
+        "PreviousMenuDisposed": true,
+        "StockPanels": 0,
+        "CatalogPanels": 0,
+        "Input": "Programmatic actual WPF command/event, not native input"
+      }
+    },
+    {
+      "Id": "system-back-menu-Administrator-StaffAccountsPage",
+      "Passed": true,
+      "Utc": "2026-11-28T02:15:52.0856023+00:00",
+      "Evidence": {
+        "Current": "StaffPage",
+        "PreviousAreaDisposed": true
+      }
+    },
+    {
+      "Id": "system-menu-back-home-no-cycle-Administrator",
+      "Passed": true,
+      "Utc": "2026-11-28T02:15:52.0969878+00:00",
+      "Evidence": {
+        "Current": "HomePage"
+      }
+    },
+    {
+      "Id": "login-neko-su-30",
+      "Passed": true,
+      "Utc": "2026-11-28T02:15:52.2022177+00:00",
+      "Evidence": {
+        "LastAuthenticationResult": 0,
+        "User": {
+          "UserId": "407b7f70-39cc-41d5-b746-f714ade0b124",
+          "Username": "neko-su",
+          "Role": 3
+        }
+      }
+    },
+    {
+      "Id": "system-menu-Superuser",
+      "Passed": true,
+      "Utc": "2026-11-28T02:15:52.2318171+00:00",
+      "Evidence": {
+        "Role": "Superuser",
+        "Expected": [
+          "Estoque",
+          "Cat\u00E1logo",
+          "Sincroniza\u00E7\u00E3o",
+          "Retiradas incertas",
+          "Supervis\u00E3o",
+          "Contas e cr\u00E9ditos"
+        ],
+        "Buttons": [
+          "Estoque",
+          "Cat\u00E1logo",
+          "Sincroniza\u00E7\u00E3o",
+          "Retiradas incertas",
+          "Supervis\u00E3o",
+          "Contas e cr\u00E9ditos",
+          "Ajuda sobre retiradas e reconcilia\u00E7\u00E3o"
+        ],
+        "Page": "StaffPage",
+        "Scope": "Actual lightweight menu and control tree; no hidden area forms."
+      }
+    },
+    {
+      "Id": "system-area-Superuser-StaffStockPage",
+      "Passed": true,
+      "Utc": "2026-11-28T02:15:52.3466229+00:00",
+      "Evidence": {
+        "Area": "Estoque",
+        "Page": "StaffStockPage",
+        "PreviousMenuDisposed": true,
+        "StockPanels": 1,
+        "CatalogPanels": 0,
+        "Input": "Programmatic actual WPF command/event, not native input"
+      }
+    },
+    {
+      "Id": "system-back-menu-Superuser-StaffStockPage",
+      "Passed": true,
+      "Utc": "2026-11-28T02:15:52.3705727+00:00",
+      "Evidence": {
+        "Current": "StaffPage",
+        "PreviousAreaDisposed": true
+      }
+    },
+    {
+      "Id": "system-area-Superuser-StaffCatalogPage",
+      "Passed": true,
+      "Utc": "2026-11-28T02:15:52.39339+00:00",
+      "Evidence": {
+        "Area": "Cat\u00E1logo",
+        "Page": "StaffCatalogPage",
+        "PreviousMenuDisposed": true,
+        "StockPanels": 0,
+        "CatalogPanels": 1,
+        "Input": "Programmatic actual WPF command/event, not native input"
+      }
+    },
+    {
+      "Id": "system-back-menu-Superuser-StaffCatalogPage",
+      "Passed": true,
+      "Utc": "2026-11-28T02:15:52.4044354+00:00",
+      "Evidence": {
+        "Current": "StaffPage",
+        "PreviousAreaDisposed": true
+      }
+    },
+    {
+      "Id": "system-area-Superuser-StaffSyncPage",
+      "Passed": true,
+      "Utc": "2026-11-28T02:15:52.4205254+00:00",
+      "Evidence": {
+        "Area": "Sincroniza\u00E7\u00E3o",
+        "Page": "StaffSyncPage",
+        "PreviousMenuDisposed": true,
+        "StockPanels": 0,
+        "CatalogPanels": 0,
+        "Input": "Programmatic actual WPF command/event, not native input"
+      }
+    },
+    {
+      "Id": "system-back-menu-Superuser-StaffSyncPage",
+      "Passed": true,
+      "Utc": "2026-11-28T02:15:52.4285443+00:00",
+      "Evidence": {
+        "Current": "StaffPage",
+        "PreviousAreaDisposed": true
+      }
+    },
+    {
+      "Id": "system-area-Superuser-StaffUncertainPage",
+      "Passed": true,
+      "Utc": "2026-11-28T02:15:52.4489106+00:00",
+      "Evidence": {
+        "Area": "Retiradas incertas",
+        "Page": "StaffUncertainPage",
+        "PreviousMenuDisposed": true,
+        "StockPanels": 0,
+        "CatalogPanels": 0,
+        "Input": "Programmatic actual WPF command/event, not native input"
+      }
+    },
+    {
+      "Id": "system-back-menu-Superuser-StaffUncertainPage",
+      "Passed": true,
+      "Utc": "2026-11-28T02:15:52.4601653+00:00",
+      "Evidence": {
+        "Current": "StaffPage",
+        "PreviousAreaDisposed": true
+      }
+    },
+    {
+      "Id": "system-area-Superuser-StaffSupervisionPage",
+      "Passed": true,
+      "Utc": "2026-11-28T02:15:52.4726657+00:00",
+      "Evidence": {
+        "Area": "Supervis\u00E3o",
+        "Page": "StaffSupervisionPage",
+        "PreviousMenuDisposed": true,
+        "StockPanels": 0,
+        "CatalogPanels": 0,
+        "Input": "Programmatic actual WPF command/event, not native input"
+      }
+    },
+    {
+      "Id": "system-back-menu-Superuser-StaffSupervisionPage",
+      "Passed": true,
+      "Utc": "2026-11-28T02:15:52.4824238+00:00",
+      "Evidence": {
+        "Current": "StaffPage",
+        "PreviousAreaDisposed": true
+      }
+    },
+    {
+      "Id": "system-area-Superuser-StaffAccountsPage",
+      "Passed": true,
+      "Utc": "2026-11-28T02:15:52.4955196+00:00",
+      "Evidence": {
+        "Area": "Contas e cr\u00E9ditos",
+        "Page": "StaffAccountsPage",
+        "PreviousMenuDisposed": true,
+        "StockPanels": 0,
+        "CatalogPanels": 0,
+        "Input": "Programmatic actual WPF command/event, not native input"
+      }
+    },
+    {
+      "Id": "system-back-menu-Superuser-StaffAccountsPage",
+      "Passed": true,
+      "Utc": "2026-11-28T02:15:52.5048629+00:00",
+      "Evidence": {
+        "Current": "StaffPage",
+        "PreviousAreaDisposed": true
+      }
+    },
+    {
+      "Id": "system-emulator-route-preserved-without-actuation",
+      "Passed": true,
+      "Utc": "2026-11-28T02:15:52.5499456+00:00",
+      "Evidence": {
+        "Current": "StaffEmulatorPage",
+        "Scope": "Superuser-only diagnostic page materialized; no emulator or channel command opened."
+      }
+    },
+    {
+      "Id": "system-footer-from-area-opens-menu",
+      "Passed": true,
+      "Utc": "2026-11-28T02:15:52.563193+00:00",
+      "Evidence": {
+        "Current": "StaffPage",
+        "PreviousAreaDisposed": true
+      }
+    },
+    {
+      "Id": "system-menu-back-home-no-cycle-Superuser",
+      "Passed": true,
+      "Utc": "2026-11-28T02:15:52.5739717+00:00",
+      "Evidence": {
+        "Current": "HomePage"
+      }
+    },
+    {
+      "Id": "login-neko-adm-47",
+      "Passed": true,
+      "Utc": "2026-11-28T02:15:52.6778007+00:00",
+      "Evidence": {
+        "LastAuthenticationResult": 0,
+        "User": {
+          "UserId": "066cd669-2603-4330-a5c9-cdaa7d3b5dc8",
+          "Username": "neko-adm",
+          "Role": 2
+        }
+      }
+    },
+    {
+      "Id": "system-catalog-stock-exact-context",
+      "Passed": true,
+      "Utc": "2026-11-28T02:15:52.9297217+00:00",
+      "Evidence": {
+        "Product": {
+          "ProductId": "4b8505b9-7f5a-4c4f-a189-cf181e539d0e",
+          "Source": {
+            "Provider": "dnd5eapi",
+            "Ruleset": "2014",
+            "Collection": "equipment",
+            "Index": "rope-silk-50-feet"
+          }
+        },
+        "Stock": {
+          "Kind": "Spring",
+          "Address": 3,
+          "Slot": {
+            "SlotId": "546ec384-6697-4b99-9eb3-4e219dafb119",
+            "Kind": 0,
+            "BoardId": "PCB-A",
+            "Address": 3,
+            "Label": "S4",
+            "ProductId": null,
+            "ExemplarId": null,
+            "Capacity": 10,
+            "OnHand": 0,
+            "Held": 0,
+            "Enabled": true,
+            "Busy": false,
+            "HasUnknown": false,
+            "Revision": 1
+          },
+          "ProductId": "4b8505b9-7f5a-4c4f-a189-cf181e539d0e",
+          "Quantity": "3",
+          "Preview": "Primeiro aloque o produto; depois adicione as unidades.",
+          "LockerFieldsVisible": false,
+          "Validation": [],
+          "FirstInvalidField": null,
+          "ServiceSubmissions": 0,
+          "LastAuditReason": null,
+          "LastResultCode": null,
+          "CanReplenish": false,
+          "Notice": "",
+          "Refreshing": false,
+          "DraftValues": {
+            "quantity": "3",
+            "capacity": "10",
+            "name": "",
+            "category": "Rope, silk (50 feet)",
+            "hp": "",
+            "strength": "",
+            "dexterity": "",
+            "constitution": "",
+            "intelligence": "",
+            "wisdom": "",
+            "charisma": "",
+            "trait": "",
+            "reason": "Unsent navigation draft"
+          }
+        },
+        "Input": "Programmatic actual navigation shortcut; no allocation or replenishment."
+      }
+    },
+    {
+      "Id": "system-orphan-catalog-cannot-navigate-or-publish",
+      "Passed": true,
+      "Utc": "2026-11-28T02:15:52.9353718+00:00",
+      "Evidence": {
+        "CatalogDisposed": true,
+        "Current": "StaffStockPage"
+      }
+    },
+    {
+      "Id": "system-stock-catalog-selection-and-draft",
+      "Passed": true,
+      "Utc": "2026-11-28T02:15:52.9696757+00:00",
+      "Evidence": {
+        "Catalog": {
+          "Route": 0,
+          "Language": "pt-BR",
+          "SelectedMember": null,
+          "SelectedProduct": {
+            "ProductId": "4b8505b9-7f5a-4c4f-a189-cf181e539d0e",
+            "Source": {
+              "Provider": "dnd5eapi",
+              "Ruleset": "2014",
+              "Collection": "equipment",
+              "Index": "rope-silk-50-feet"
+            },
+            "Name": "Rope, silk (50 feet)",
+            "Description": "Rope, whether made of hemp or silk, has 2 hit points and can be burst with a DC 17 Strength check.",
+            "RequestedLanguage": "pt-BR",
+            "ServedLanguage": "en",
+            "Approved": true,
+            "PriceCredits": 23,
+            "Revision": 3,
+            "CatalogVariants": [
+              {
+                "RequestedLanguage": "pt-BR",
+                "ServedLanguage": "en",
+                "Name": "Rope, silk (50 feet)",
+                "Description": "Rope, whether made of hemp or silk, has 2 hit points and can be burst with a DC 17 Strength check.",
+                "SourceUrl": "https://www.dnd5eapi.co/api/2014/equipment/rope-silk-50-feet?lang=pt-BR",
+                "ContentSha256": "49b468a95c948e6f4cf5c51c67d779ca4c5cf02b7dfdeef3d4a561b7272a40fb",
+                "SourceRevision": "W/\u0022340-oAkEQc1LCrRlsV3CgH1TxYKPmsY\u0022",
+                "FetchedUtc": "2026-11-28T02:06:48.052092+00:00",
+                "Image": {
+                  "SourceUrl": "",
+                  "Sha256": "",
+                  "CacheKey": "",
+                  "MediaType": "",
+                  "Width": 0,
+                  "Height": 0,
+                  "Status": 1
+                },
+                "AttributionStatus": "SourceAttributionRecorded_LicenseUnverified",
+                "AttributionNotice": "D\u0026D 5e SRD 2014 via dnd5eapi.co; artwork licensing not independently established.",
+                "Attributes": [
+                  {
+                    "Name": "contents",
+                    "Kind": 3,
+                    "Value": "[]"
+                  },
+                  {
+                    "Name": "cost",
+                    "Kind": 3,
+                    "Value": "{\u0022quantity\u0022:10,\u0022unit\u0022:\u0022gp\u0022}"
+                  },
+                  {
+                    "Name": "equipment_categories",
+                    "Kind": 3,
+                    "Value": "[{\u0022index\u0022:\u0022adventuring-gear\u0022,\u0022name\u0022:\u0022Adventuring Gear\u0022,\u0022url\u0022:\u0022/api/2014/equipment-categories/adventuring-gear\u0022},{\u0022index\u0022:\u0022standard-gear\u0022,\u0022name\u0022:\u0022Standard Gear\u0022,\u0022url\u0022:\u0022/api/2014/equipment-categories/standard-gear\u0022}]"
+                  },
+                  {
+                    "Name": "equipment_category",
+                    "Kind": 3,
+                    "Value": "{\u0022index\u0022:\u0022adventuring-gear\u0022,\u0022name\u0022:\u0022Adventuring Gear\u0022,\u0022url\u0022:\u0022/api/2014/equipment-categories/adventuring-gear\u0022}"
+                  },
+                  {
+                    "Name": "gear_category",
+                    "Kind": 3,
+                    "Value": "{\u0022index\u0022:\u0022standard-gear\u0022,\u0022name\u0022:\u0022Standard Gear\u0022,\u0022url\u0022:\u0022/api/2014/equipment-categories/standard-gear\u0022}"
+                  },
+                  {
+                    "Name": "properties",
+                    "Kind": 3,
+                    "Value": "[]"
+                  },
+                  {
+                    "Name": "special",
+                    "Kind": 3,
+                    "Value": "[]"
+                  },
+                  {
+                    "Name": "updated_at",
+                    "Kind": 0,
+                    "Value": "2026-09-23T20:15:25.117Z"
+                  },
+                  {
+                    "Name": "weight",
+                    "Kind": 1,
+                    "Value": "5"
+                  }
+                ]
+              }
+            ]
+          },
+          "PriceDraft": "41",
+          "Details": "Rope, silk (50 feet)\nAprovado \u2022 23 cr\u00E9ditos",
+          "Eligibility": "Pronto para uma posi\u00E7\u00E3o vazia compat\u00EDvel em Spring ou Locker.",
+          "Notice": "Busque um item na API ou selecione um produto j\u00E1 cadastrado.",
+          "ReadyForStock": true,
+          "Busy": false
+        },
+        "Position": "S4",
+        "SavedPrice": 23,
+        "UnsavedDraft": "41"
+      }
+    },
+    {
+      "Id": "system-orphan-stock-draft-rejected",
+      "Passed": true,
+      "Utc": "2026-11-28T02:15:52.9851009+00:00",
+      "Evidence": {
+        "StockPageDisposed": true,
+        "Quantity": "3"
+      }
+    },
+    {
+      "Id": "system-shortcut-back-menu-home",
+      "Passed": true,
+      "Utc": "2026-11-28T02:15:53.0113429+00:00",
+      "Evidence": {
+        "Current": "HomePage"
+      }
+    },
+    {
+      "Id": "system-footer-logoff-clears-context",
+      "Passed": true,
+      "Utc": "2026-11-28T02:15:53.031675+00:00",
+      "Evidence": {
+        "Anonymous": true,
+        "WorkspaceReplaced": true,
+        "Current": "IdlePage"
+      }
+    },
+    {
+      "Id": "system-no-hardware-opened",
+      "Passed": true,
+      "Utc": "2026-11-28T02:15:53.0348068+00:00",
+      "Evidence": {
+        "DevelopmentToolsEnabled": false,
+        "Traffic": 0,
+        "Scope": "Navigation campaign only; setup has separate result. No financial/stock/physical operation submitted."
+      }
+    },
+    {
+      "Id": "real-sql-convergence",
+      "Passed": true,
+      "Utc": "2026-11-28T02:15:53.0577412+00:00",
+      "Evidence": {
+        "PendingCount": 0,
+        "ConflictCount": 0,
+        "OldestPendingUtc": null,
+        "LastSuccessUtc": "2026-11-28T02:06:48.7921498+00:00",
+        "Running": false
+      }
+    }
+  ],
+  "Mode": "In-process normal WPF actions with explicit synthetic confirmation; not native UI input"
+}

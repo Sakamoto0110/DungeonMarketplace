@@ -1,0 +1,421 @@
+{
+  "Utc": "2026-11-26T00:15:59.1810963+00:00",
+  "Pid": 41268,
+  "Executable": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\work\\desktop-publish\\fresh-demo-delivery-20261125-12\\DungeonMarketplace.Desktop.exe",
+  "Page": "LockerPage",
+  "Native": {
+    "Stage": "VisualReviewObservation",
+    "Utc": "2026-11-26T00:15:59.1811058+00:00",
+    "Pid": 41268,
+    "Hwnd": 14685214,
+    "Left": 2552,
+    "Top": -356,
+    "Right": 3648,
+    "Bottom": 1532,
+    "ClientWidth": 1080,
+    "ClientHeight": 1849,
+    "Dpi": 96,
+    "Visible": true,
+    "IsZoomed": true,
+    "Monitor": {
+      "Left": 2560,
+      "Top": -348,
+      "Right": 3640,
+      "Bottom": 1572
+    },
+    "WorkArea": {
+      "Left": 2560,
+      "Top": -348,
+      "Right": 3640,
+      "Bottom": 1524
+    },
+    "RestoreLeft": 2700,
+    "RestoreTop": -200
+  },
+  "Selection": {
+    "Slot": {
+      "SlotId": "61501834-f9b4-4175-adeb-16899acda5ed",
+      "Kind": 1,
+      "BoardId": "PCB-B",
+      "Address": 3,
+      "Label": "A4",
+      "ProductId": "049a5fe2-d0dd-4769-b453-28abc56d24dc",
+      "ExemplarId": "656093cd-59be-4619-ba18-4f98a734c4e8",
+      "Capacity": 1,
+      "OnHand": 1,
+      "Held": 0,
+      "Enabled": true,
+      "Busy": false,
+      "HasUnknown": false,
+      "Revision": 3
+    },
+    "Product": {
+      "ProductId": "049a5fe2-d0dd-4769-b453-28abc56d24dc",
+      "Name": "Rato Gigante",
+      "PriceCredits": 23,
+      "Source": {
+        "Provider": "dnd5eapi",
+        "Ruleset": "2014",
+        "Collection": "monsters",
+        "Index": "giant-rat"
+      }
+    },
+    "Exemplar": {
+      "ExemplarId": "656093cd-59be-4619-ba18-4f98a734c4e8",
+      "ProductId": "049a5fe2-d0dd-4769-b453-28abc56d24dc",
+      "Name": "Catalog qualification unit",
+      "Category": "",
+      "HitPoints": null,
+      "AttributesJson": "{}",
+      "Trait": ""
+    },
+    "Image": {
+      "SourceUrl": "https://www.dnd5eapi.co/api/images/monsters/giant-rat.png",
+      "Sha256": "3f591c7ad721e247ec4214b40880654290ab622bc84f7776365bcf9d57a7d7de",
+      "CacheKey": "3f591c7ad721e247ec4214b40880654290ab622bc84f7776365bcf9d57a7d7de.png",
+      "MediaType": "image/png",
+      "Width": 1024,
+      "Height": 1024,
+      "Status": 0
+    },
+    "ImageRendered": true,
+    "Layout": "Responsive WPF Grid/Auto/star rows and real-DIP controls; tight local grouping, no global zoom or tall-only distributed gaps",
+    "PageWidth": 1080,
+    "PageHeight": 1533,
+    "Grid": {
+      "Left": 24,
+      "Top": 87,
+      "Width": 1032,
+      "Height": 546,
+      "FullyInPage": true
+    },
+    "Sheet": {
+      "Left": 28,
+      "Top": 668,
+      "Width": 1024,
+      "Height": 265,
+      "FullyInPage": true
+    },
+    "Action": {
+      "Left": 852,
+      "Top": 949,
+      "Width": 200,
+      "Height": 57,
+      "FullyInPage": true
+    },
+    "LowerGap": 527,
+    "LocalSpacing": {
+      "PageTop": 12,
+      "HeadingBottom": 18,
+      "OccupancyTop": 6,
+      "OccupancyBottom": 14,
+      "SheetAction": 16
+    },
+    "ScrollOffset": 0,
+    "ScrollableHeight": 0
+  },
+  "Authentication": [],
+  "Modal": {
+    "Depth": 0,
+    "ChromeBlocked": false,
+    "HeaderEnabled": true,
+    "ModesEnabled": true,
+    "NavigationEnabled": true,
+    "FooterEnabled": true,
+    "ScrimZ": 0,
+    "Surfaces": []
+  },
+  "ButtonLabels": [
+    {
+      "Label": "\u2659 Entrar",
+      "FontSize": 15,
+      "Width": 100,
+      "Height": 44,
+      "DesiredLabelWidth": 58.330000000000005,
+      "AvailableLabelWidth": 66,
+      "Fits": true
+    },
+    {
+      "Label": "A1",
+      "FontSize": 17,
+      "Width": 198,
+      "Height": 101,
+      "DesiredLabelWidth": 20.130000000000003,
+      "AvailableLabelWidth": 190,
+      "Fits": true
+    },
+    {
+      "Label": "A2",
+      "FontSize": 17,
+      "Width": 198,
+      "Height": 101,
+      "DesiredLabelWidth": 20.130000000000003,
+      "AvailableLabelWidth": 190,
+      "Fits": true
+    },
+    {
+      "Label": "A3",
+      "FontSize": 17,
+      "Width": 198,
+      "Height": 101,
+      "DesiredLabelWidth": 20.130000000000003,
+      "AvailableLabelWidth": 190,
+      "Fits": true
+    },
+    {
+      "Label": "A4  \u2659",
+      "FontSize": 17,
+      "Width": 198,
+      "Height": 101,
+      "DesiredLabelWidth": 46.443333333333335,
+      "AvailableLabelWidth": 186.8,
+      "Fits": true
+    },
+    {
+      "Label": "A5",
+      "FontSize": 17,
+      "Width": 198,
+      "Height": 101,
+      "DesiredLabelWidth": 20.130000000000003,
+      "AvailableLabelWidth": 190,
+      "Fits": true
+    },
+    {
+      "Label": "B1",
+      "FontSize": 17,
+      "Width": 198,
+      "Height": 101,
+      "DesiredLabelWidth": 18.91,
+      "AvailableLabelWidth": 190,
+      "Fits": true
+    },
+    {
+      "Label": "B2",
+      "FontSize": 17,
+      "Width": 198,
+      "Height": 101,
+      "DesiredLabelWidth": 18.91,
+      "AvailableLabelWidth": 190,
+      "Fits": true
+    },
+    {
+      "Label": "B3",
+      "FontSize": 17,
+      "Width": 198,
+      "Height": 101,
+      "DesiredLabelWidth": 18.91,
+      "AvailableLabelWidth": 190,
+      "Fits": true
+    },
+    {
+      "Label": "B4",
+      "FontSize": 17,
+      "Width": 198,
+      "Height": 101,
+      "DesiredLabelWidth": 18.91,
+      "AvailableLabelWidth": 190,
+      "Fits": true
+    },
+    {
+      "Label": "B5",
+      "FontSize": 17,
+      "Width": 198,
+      "Height": 101,
+      "DesiredLabelWidth": 18.91,
+      "AvailableLabelWidth": 190,
+      "Fits": true
+    },
+    {
+      "Label": "C1",
+      "FontSize": 17,
+      "Width": 198,
+      "Height": 101,
+      "DesiredLabelWidth": 19.69,
+      "AvailableLabelWidth": 190,
+      "Fits": true
+    },
+    {
+      "Label": "C2",
+      "FontSize": 17,
+      "Width": 198,
+      "Height": 101,
+      "DesiredLabelWidth": 19.69,
+      "AvailableLabelWidth": 190,
+      "Fits": true
+    },
+    {
+      "Label": "C3",
+      "FontSize": 17,
+      "Width": 198,
+      "Height": 101,
+      "DesiredLabelWidth": 19.69,
+      "AvailableLabelWidth": 190,
+      "Fits": true
+    },
+    {
+      "Label": "C4",
+      "FontSize": 17,
+      "Width": 198,
+      "Height": 101,
+      "DesiredLabelWidth": 19.69,
+      "AvailableLabelWidth": 190,
+      "Fits": true
+    },
+    {
+      "Label": "C5",
+      "FontSize": 17,
+      "Width": 198,
+      "Height": 101,
+      "DesiredLabelWidth": 19.69,
+      "AvailableLabelWidth": 190,
+      "Fits": true
+    },
+    {
+      "Label": "D1",
+      "FontSize": 17,
+      "Width": 198,
+      "Height": 101,
+      "DesiredLabelWidth": 21.083333333333336,
+      "AvailableLabelWidth": 190,
+      "Fits": true
+    },
+    {
+      "Label": "D2",
+      "FontSize": 17,
+      "Width": 198,
+      "Height": 101,
+      "DesiredLabelWidth": 21.083333333333336,
+      "AvailableLabelWidth": 190,
+      "Fits": true
+    },
+    {
+      "Label": "D3",
+      "FontSize": 17,
+      "Width": 198,
+      "Height": 101,
+      "DesiredLabelWidth": 21.083333333333336,
+      "AvailableLabelWidth": 190,
+      "Fits": true
+    },
+    {
+      "Label": "D4",
+      "FontSize": 17,
+      "Width": 198,
+      "Height": 101,
+      "DesiredLabelWidth": 21.083333333333336,
+      "AvailableLabelWidth": 190,
+      "Fits": true
+    },
+    {
+      "Label": "D5",
+      "FontSize": 17,
+      "Width": 198,
+      "Height": 101,
+      "DesiredLabelWidth": 21.083333333333336,
+      "AvailableLabelWidth": 190,
+      "Fits": true
+    },
+    {
+      "Label": "E1",
+      "FontSize": 17,
+      "Width": 198,
+      "Height": 101,
+      "DesiredLabelWidth": 17.763333333333335,
+      "AvailableLabelWidth": 190,
+      "Fits": true
+    },
+    {
+      "Label": "E2",
+      "FontSize": 17,
+      "Width": 198,
+      "Height": 101,
+      "DesiredLabelWidth": 17.763333333333335,
+      "AvailableLabelWidth": 190,
+      "Fits": true
+    },
+    {
+      "Label": "E3",
+      "FontSize": 17,
+      "Width": 198,
+      "Height": 101,
+      "DesiredLabelWidth": 17.763333333333335,
+      "AvailableLabelWidth": 190,
+      "Fits": true
+    },
+    {
+      "Label": "E4",
+      "FontSize": 17,
+      "Width": 198,
+      "Height": 101,
+      "DesiredLabelWidth": 17.763333333333335,
+      "AvailableLabelWidth": 190,
+      "Fits": true
+    },
+    {
+      "Label": "E5",
+      "FontSize": 17,
+      "Width": 198,
+      "Height": 101,
+      "DesiredLabelWidth": 17.763333333333335,
+      "AvailableLabelWidth": 190,
+      "Fits": true
+    },
+    {
+      "Label": "Retirar exemplar  \u2192",
+      "FontSize": 17,
+      "Width": 200,
+      "Height": 57,
+      "DesiredLabelWidth": 146.44,
+      "AvailableLabelWidth": 150,
+      "Fits": true
+    },
+    {
+      "Label": "\u2190  Voltar",
+      "FontSize": 15,
+      "Width": 360,
+      "Height": 62,
+      "DesiredLabelWidth": 59.88,
+      "AvailableLabelWidth": 328,
+      "Fits": true
+    },
+    {
+      "Label": "\u2302  In\u00EDcio",
+      "FontSize": 15,
+      "Width": 360,
+      "Height": 62,
+      "DesiredLabelWidth": 56.82333333333334,
+      "AvailableLabelWidth": 328,
+      "Fits": true
+    },
+    {
+      "Label": "\u2659  Minha conta",
+      "FontSize": 15,
+      "Width": 360,
+      "Height": 62,
+      "DesiredLabelWidth": 105.97333333333334,
+      "AvailableLabelWidth": 328,
+      "Fits": true
+    },
+    {
+      "Label": "\u2193",
+      "FontSize": 19,
+      "Width": 40,
+      "Height": 40,
+      "DesiredLabelWidth": 8.97,
+      "AvailableLabelWidth": 30,
+      "Fits": true
+    },
+    {
+      "Label": "\u2301 Sistema",
+      "FontSize": 12,
+      "Width": 86,
+      "Height": 48,
+      "DesiredLabelWidth": 54.56,
+      "AvailableLabelWidth": 54,
+      "Fits": true
+    }
+  ],
+  "DigitizerCapabilities": 0,
+  "MaximumTouchContacts": 0,
+  "Scope": "Read-only actual catalog/inventory/exemplar display; synthetic unsent authentication drafts; no business submission, provisioning or stock command"
+}

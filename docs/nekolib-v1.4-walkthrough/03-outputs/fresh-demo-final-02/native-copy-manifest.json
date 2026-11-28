@@ -1,0 +1,89 @@
+{
+  "scope": "Exact delivery02 native screenshots and original mock references; unchanged image bytes",
+  "files": [
+    {
+      "file": "home-native.jpg",
+      "source": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\qualification\\desktop\\fresh-demo-final-20261125-02\\native-views\\home.jpg",
+      "sha256": "39C2DEB98CFD29C53757D08942A39969024D8EE9190270070E8DF77E04A15055",
+      "bytes": 97812
+    },
+    {
+      "file": "spring-native.jpg",
+      "source": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\qualification\\desktop\\fresh-demo-final-20261125-02\\native-views\\spring.jpg",
+      "sha256": "C248D71DE3DC7434EBD246CB27984BA5FB98D923D2FE1933F535573E32F0D05D",
+      "bytes": 95155
+    },
+    {
+      "file": "locker-native.jpg",
+      "source": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\qualification\\desktop\\fresh-demo-final-20261125-02\\native-views\\locker.jpg",
+      "sha256": "99171F8C0FB8B8E4205489A3B579B4B6EC458984647918F4E9BD85D1E2D19D3D",
+      "bytes": 146850
+    },
+    {
+      "file": "login-native.jpg",
+      "source": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\qualification\\desktop\\fresh-demo-final-20261125-02\\native-views\\login.jpg",
+      "sha256": "FA97C4027035CDC8A60247AC44D80C847FE0935348BD6F4023E5020B1DE1AFE9",
+      "bytes": 94638
+    },
+    {
+      "file": "signup-native.jpg",
+      "source": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\qualification\\desktop\\fresh-demo-final-20261125-02\\native-views\\signup.jpg",
+      "sha256": "110F1482D7AB3ECD0A398DBFBC7E183DD3D7BA2A6B8B6771B6C609CFA21527E3",
+      "bytes": 107618
+    },
+    {
+      "file": "idle-native.jpg",
+      "source": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\qualification\\desktop\\fresh-demo-final-20261125-02\\native-views\\idle.jpg",
+      "sha256": "3D507DB705EFFC3E5C23B10A6538650499AD6C85E10F20BB3ED81F5760D43F23",
+      "bytes": 115616
+    },
+    {
+      "file": "home-mock.png",
+      "source": "C:\\Users\\Nekovih\\Documents\\Codex\\2026-11-25\\dungeonmarketplace-demo-coordination\\outputs\\visual-review-01\\home-mock.png",
+      "sha256": "F43EB2C73681C0A4AF6E35C2219B3A93DC25DE29ED59F831BFAF85AD9567AF65",
+      "bytes": 25212
+    },
+    {
+      "file": "spring-mock.png",
+      "source": "C:\\Users\\Nekovih\\Documents\\Codex\\2026-11-25\\dungeonmarketplace-demo-coordination\\outputs\\visual-review-01\\spring-mock.png",
+      "sha256": "13B83377D5EA3346893082E518EF79EE968E91E90213B00F88BD810BB6CBDDF7",
+      "bytes": 31601
+    },
+    {
+      "file": "locker-mock.png",
+      "source": "C:\\Users\\Nekovih\\Documents\\Codex\\2026-11-25\\dungeonmarketplace-demo-coordination\\outputs\\visual-review-01\\locker-mock.png",
+      "sha256": "FCB0848DCE0519A458B79A7364261A4DC4A2FF8ED36EF566A50B93DB47E48BC5",
+      "bytes": 34822
+    },
+    {
+      "file": "login-mock.png",
+      "source": "C:\\Users\\Nekovih\\Documents\\Codex\\2026-11-25\\dungeonmarketplace-demo-coordination\\outputs\\visual-review-01\\login-mock.png",
+      "sha256": "705688181BDCEAA2ADC7934EAE04CBAC66640A5E4930CB6B432645AEC7DA033A",
+      "bytes": 30700
+    },
+    {
+      "file": "signup-mock.png",
+      "source": "C:\\Users\\Nekovih\\Documents\\Codex\\2026-11-25\\dungeonmarketplace-demo-coordination\\outputs\\visual-review-01\\signup-mock.png",
+      "sha256": "807AE99A80C069DB169CE8350AA04A4A18EBF2A690CD204695BDAAF183CE9A42",
+      "bytes": 30428
+    },
+    {
+      "file": "native-capture-scope.json",
+      "source": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\qualification\\desktop\\fresh-demo-final-20261125-02\\native-views\\readonly-final-result.json",
+      "sha256": "798439213F5F847484883ABCB763F5283F0202C048015ED1FBC282EF3CAF45B9",
+      "bytes": 503
+    },
+    {
+      "file": "idle-video-wake-result.json",
+      "source": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\qualification\\desktop\\fresh-demo-final-20261125-02\\idle-wake-video\\wake-result.json",
+      "sha256": "C93B72EDD03475AFEB410DA59AC5FBEA7EFFD3431E7D72E3A64780980139A680",
+      "bytes": 1238
+    },
+    {
+      "file": "idle-fallback-wake-result.json",
+      "source": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\qualification\\desktop\\fresh-demo-final-20261125-02\\idle-wake-fallback\\wake-result.json",
+      "sha256": "6447806B2ADC7F0026BA47C7091BF179793343077A17807414ABD1333B3CE5C3",
+      "bytes": 1236
+    }
+  ]
+}

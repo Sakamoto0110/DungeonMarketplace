@@ -1,0 +1,11 @@
+{
+  "Utc": "2026-11-25T13:12:02.8964235+00:00",
+  "Processes": [],
+  "OwnedRuntimeCount": 0,
+  "WriterLeaseReacquired": true,
+  "AccessExclusiveReadOpened": true,
+  "AccessLaccdbPresent": false,
+  "ProductWritesClosed": true,
+  "RuntimeClosed": true,
+  "DataResetOrDeleted": false
+}

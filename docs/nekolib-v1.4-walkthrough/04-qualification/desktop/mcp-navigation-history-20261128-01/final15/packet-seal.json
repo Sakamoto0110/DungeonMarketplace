@@ -1,0 +1,61 @@
+{
+  "Utc": "2026-11-28T06:21:46.3731642+00:00",
+  "Status": "OWNER_PACKET_SEALED_FOR_INDEPENDENT_REVIEW",
+  "SourceFiles": 215,
+  "PublicationFiles": 76,
+  "McpToolsFiles": 66,
+  "EvidenceFiles": 161,
+  "Scope": "Source/application/tools frozen earlier. Owner evidence only afterward. Final independent native visual acceptance pending; runtime transfer controlled by root.",
+  "Bindings": [
+    {
+      "Path": "REPORT.md",
+      "Bytes": 17623,
+      "Sha256": "7C5509AE226ED2B44BB130BBA04B2D42A0104DE86C964292267370574B40CC22"
+    },
+    {
+      "Path": "source-manifest.json",
+      "Bytes": 41661,
+      "Sha256": "6E1240887FE0CD11A90F2C39D6D0A48AC7FC982AE65EDE13229BCF1EF44C3E10"
+    },
+    {
+      "Path": "output-manifest.json",
+      "Bytes": 12708,
+      "Sha256": "A4E4B3758C7DCE5D12AFCB4049ED6BC83FE783B51DE0288CB51FC83ACD01F59B"
+    },
+    {
+      "Path": "mcp-tools-manifest.json",
+      "Bytes": 11728,
+      "Sha256": "60B21F1D579A1C434C627C1627F1797523AAA6B5A1FC33E56412FDA55CB5FE34"
+    },
+    {
+      "Path": "reviewed-source.zip",
+      "Bytes": 157613008,
+      "Sha256": "64DEB18B4063C524426D43AAF04FF6607B53879E838148110688A0FDE5E9C853"
+    },
+    {
+      "Path": "freeze.json",
+      "Bytes": 1107,
+      "Sha256": "474D9986410D9FB75D090C79F698D57CF67D1A3CEDB4FED8F0D46736F6B556BC"
+    },
+    {
+      "Path": "runtime-handoff.json",
+      "Bytes": 3051,
+      "Sha256": "CD9B3A5AEE2482C4FA366028F58AC4E8C67EEC92F814D76F8545ADAB4A02D879"
+    },
+    {
+      "Path": "tested-publication-binding.json",
+      "Bytes": 21186,
+      "Sha256": "0B7BE39980A5B648914C806ACAE78F36CF552178F6A9C572942102F409C63909"
+    },
+    {
+      "Path": "provider-read-final-binding.json",
+      "Bytes": 652,
+      "Sha256": "A1F1BB26686864B08FFAEA5D933111A1FC1EE4A0C62382B69528620BC10586F5"
+    },
+    {
+      "Path": "evidence-manifest.json",
+      "Bytes": 27352,
+      "Sha256": "E0A96718DD9B16C55C99FA123EF894916EE081ED71B628104ACEDFB4843EBCA4"
+    }
+  ]
+}

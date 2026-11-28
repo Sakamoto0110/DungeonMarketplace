@@ -1,0 +1,16 @@
+{
+  "Utc": "2026-11-28T09:52:47.235015+00:00",
+  "Released": true,
+  "RemainingProductProcesses": 0,
+  "PendingWorkers": 0,
+  "ProviderSessions": 0,
+  "ScrollChromeRegistrations": 0,
+  "CapabilityLeaseRemoved": true,
+  "ExclusiveAccessAndNoSidecar": {
+    "AccessFile": "marketplace.accdb",
+    "LockSidecars": 0,
+    "ExclusiveReadOpen": true,
+    "Utc": "2026-11-28T09:52:27.7062865Z"
+  },
+  "Scope": "Owner stopped all app/provider/client/server/visual operations; root controls the next independent runtime transfer. Only report/evidence/seal work remains."
+}

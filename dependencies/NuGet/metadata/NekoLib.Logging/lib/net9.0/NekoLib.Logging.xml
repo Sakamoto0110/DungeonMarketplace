@@ -1,0 +1,195 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>NekoLib.Logging</name>
+    </assembly>
+    <members>
+        <member name="T:NekoLib.Logging.Logger">
+            <summary>
+            Synchronous ordered logging pipeline. Accepted entries are dispatched to
+            sinks inline and in registration order; one failing sink never suppresses
+            later sinks.
+            <para/>
+            Every sink observes the same delivery order, and each writer's own entries
+            keep that writer's order. Entries are stamped before the dispatch lock is
+            taken, so under concurrent writers <c>TimestampUtc</c> is not a
+            delivery-order key.
+            </summary>
+        </member>
+        <member name="M:NekoLib.Logging.Logger.#ctor(NekoLib.Core.Logging.LogLevel,NekoLib.Core.Logging.ILogSink[])">
+            <summary>
+            Creates a logger with the specified minimum level, default retention
+            and sink-disposal behavior, and a copied sink set.
+            </summary>
+            <param name="minLevel">Minimum severity accepted by the pipeline.</param>
+            <param name="sinks">Sinks invoked synchronously in registration order; null elements are ignored.</param>
+        </member>
+        <member name="M:NekoLib.Logging.Logger.#ctor(NekoLib.Logging.LoggerOptions,NekoLib.Core.Logging.ILogSink[])">
+            <summary>
+            Creates a logger from a captured options snapshot and a copied sink set.
+            </summary>
+            <param name="options">Options to capture, or <c>null</c> for defaults.</param>
+            <param name="sinks">Sinks invoked synchronously in registration order; null elements are ignored.</param>
+            <exception cref="T:System.ArgumentOutOfRangeException">
+            <see cref="P:NekoLib.Logging.LoggerOptions.RecentEntryCapacity"/> is less than 1.
+            </exception>
+        </member>
+        <member name="M:NekoLib.Logging.Logger.CopySinks(NekoLib.Core.Logging.ILogSink[])">
+            <summary>
+            Takes the pipeline's own copy of the sink set. A caller that passes an
+            explicitly constructed array keeps a reference to it, and swapping an
+            element afterwards must not re-target dispatch or change what disposal
+            flushes and disposes. Null elements are dropped once here rather than
+            being re-checked on every write.
+            </summary>
+        </member>
+        <member name="M:NekoLib.Logging.Logger.Log(NekoLib.Core.Logging.LogLevel,System.String,System.Exception,System.String)">
+            <summary>
+            Records and synchronously dispatches an entry when its severity meets
+            the configured threshold. Calls after disposal are ignored, and sink
+            exceptions are isolated.
+            </summary>
+            <param name="level">Entry severity.</param>
+            <param name="message">Caller-supplied message; the pipeline does not redact it.</param>
+            <param name="exception">Optional exception evidence.</param>
+            <param name="category">Optional application category.</param>
+        </member>
+        <member name="M:NekoLib.Logging.Logger.GetRecentEntries(System.Int32)">
+            <summary>
+            Returns the newest retained entries in chronological order, bounded by
+            <paramref name="maxEntries"/> and by the configured capacity. The
+            result is a fresh collection that never aliases pipeline state, and it
+            stays readable after disposal so an incident collector can still take a
+            post-shutdown snapshot.
+            </summary>
+            <param name="maxEntries">Maximum number of newest retained entries to return.</param>
+            <returns>A detached chronological collection, or an empty collection for a non-positive limit.</returns>
+        </member>
+        <member name="M:NekoLib.Logging.Logger.Flush(System.TimeSpan)">
+            <summary>
+            Requests completion of pending sink work within
+            <paramref name="timeout"/>. A sink that fails does not stop later
+            sinks while budget remains; budget exhaustion stops further flush
+            admission. <c>false</c> means completion was not confirmed for at
+            least one sink inside the budget; it does not cancel that sink, which
+            may still be running - and may therefore observe a later
+            <c>Write</c> concurrently with its own <c>Flush</c>. Returns
+            <c>true</c> after disposal completes, because disposal performs the
+            final flush. A concurrent disposal still observes this timeout.
+            </summary>
+            <param name="timeout">Total non-negative completion budget across lock admission and all flushable sinks.</param>
+            <returns><c>true</c> when completion was confirmed for every admitted sink; otherwise <c>false</c>.</returns>
+            <exception cref="T:System.ArgumentOutOfRangeException">
+            <paramref name="timeout"/> is negative, which includes
+            <see cref="F:System.Threading.Timeout.InfiniteTimeSpan"/>. A bounded completion request
+            has no unbounded form; use <see cref="M:NekoLib.Logging.Logger.Dispose"/> for that.
+            </exception>
+        </member>
+        <member name="M:NekoLib.Logging.Logger.FlushSink(NekoLib.Core.Logging.IFlushableLogSink,System.TimeSpan)">
+            <summary>
+            Requests one sink flush within the remaining budget. A sink that
+            outlives the budget keeps running on its own thread; the caller only
+            learns that completion was not confirmed.
+            </summary>
+        </member>
+        <member name="M:NekoLib.Logging.Logger.Dispose">
+            <summary>
+            Stops accepting entries, then performs one final best-effort flush of
+            every flushable sink and disposes them when
+            <see cref="P:NekoLib.Logging.LoggerOptions.DisposeSinks"/> is set. Borrowed sinks are
+            flushed but never disposed, which is what lets two loggers share one
+            sink. Idempotent, and never throws: sink failures are isolated.
+            <para/>
+            This final flush carries no time budget. Call
+            <see cref="M:NekoLib.Logging.Logger.Flush(System.TimeSpan)"/> first when shutdown must be bounded.
+            </summary>
+        </member>
+        <member name="T:NekoLib.Logging.LoggerOptions">
+            <summary>
+            Configures filtering, bounded recent retention, and sink ownership for a
+            <see cref="T:NekoLib.Logging.Logger"/>. Values are captured at construction.
+            </summary>
+        </member>
+        <member name="P:NekoLib.Logging.LoggerOptions.MinimumLevel">
+            <summary>Gets or sets the minimum accepted severity. The default is <see cref="F:NekoLib.Core.Logging.LogLevel.Info"/>.</summary>
+        </member>
+        <member name="P:NekoLib.Logging.LoggerOptions.RecentEntryCapacity">
+            <summary>Gets or sets the recent-entry capacity. The default is 1024 and the value must be at least 1.</summary>
+        </member>
+        <member name="P:NekoLib.Logging.LoggerOptions.DisposeSinks">
+            <summary>Gets or sets whether disposing the logger also disposes disposable sinks. The default is <c>true</c>.</summary>
+        </member>
+        <member name="T:NekoLib.Logging.Sinks.DebugLogSink">
+            <summary>
+            Writes formatted entries to the process trace channel, which the default
+            listener forwards to the attached debugger and to the Windows debug
+            output stream.
+            <para/>
+            This deliberately uses <see cref="T:System.Diagnostics.Trace"/> and not <see cref="T:System.Diagnostics.Debug"/>.
+            <c>Debug.WriteLine</c> is <c>[Conditional("DEBUG")]</c>, so the call is
+            removed from the Release assembly that ships in the package and the sink
+            discards every entry. <c>TRACE</c> is defined for both configurations of
+            this project.
+            </summary>
+        </member>
+        <member name="M:NekoLib.Logging.Sinks.DebugLogSink.Write(NekoLib.Core.Logging.LogEntry)">
+            <summary>Formats and writes one entry to <see cref="T:System.Diagnostics.Trace"/>; trace-listener failures are isolated.</summary>
+            <param name="entry">Entry to write.</param>
+            <exception cref="T:System.ArgumentNullException"><paramref name="entry"/> is <c>null</c>.</exception>
+        </member>
+        <member name="T:NekoLib.Logging.Sinks.RollingFileLogSink">
+            <summary>
+            Thread-safe rolling file sink. Instances targeting the same normalized
+            path serialize within this process. Cross-process writers are rejected by
+            the file share mode and surface as sink failures to the owning logger.
+            </summary>
+        </member>
+        <member name="M:NekoLib.Logging.Sinks.RollingFileLogSink.#ctor(NekoLib.Logging.Sinks.RollingFileLogSinkOptions)">
+            <summary>
+            Creates a sink from a captured options snapshot and joins the
+            process-wide serialization gate for the normalized path.
+            </summary>
+            <param name="options">Required rolling-file options.</param>
+            <exception cref="T:System.ArgumentNullException"><paramref name="options"/> or its encoding is <c>null</c>.</exception>
+            <exception cref="T:System.ArgumentException">The configured file path is blank.</exception>
+            <exception cref="T:System.ArgumentOutOfRangeException">A size or retention bound is below its supported minimum.</exception>
+        </member>
+        <member name="P:NekoLib.Logging.Sinks.RollingFileLogSink.FilePath">
+            <summary>Gets the absolute file path captured at construction.</summary>
+        </member>
+        <member name="M:NekoLib.Logging.Sinks.RollingFileLogSink.Write(NekoLib.Core.Logging.LogEntry)">
+            <summary>
+            Appends one formatted line, rotating first when the encoded line would
+            exceed the configured bound. Error and Fatal entries force a disk flush.
+            <para/>
+            The target directory is created when it is missing. The constructor
+            normalizes the path but never touches the filesystem, so an unusable
+            location first fails here, as a sink failure the owning pipeline
+            absorbs.
+            </summary>
+            <param name="entry">Entry to persist.</param>
+            <exception cref="T:System.ArgumentNullException"><paramref name="entry"/> is <c>null</c>.</exception>
+        </member>
+        <member name="M:NekoLib.Logging.Sinks.RollingFileLogSink.Flush">
+            <summary>Waits for any in-progress write to this normalized path to finish.</summary>
+        </member>
+        <member name="T:NekoLib.Logging.Sinks.RollingFileLogSinkOptions">
+            <summary>
+            Configures one <see cref="T:NekoLib.Logging.Sinks.RollingFileLogSink"/>. Values are captured and
+            the path is normalized when the sink is constructed.
+            </summary>
+        </member>
+        <member name="P:NekoLib.Logging.Sinks.RollingFileLogSinkOptions.FilePath">
+            <summary>Gets or sets the required live log path. Relative paths use the construction-time working directory.</summary>
+        </member>
+        <member name="P:NekoLib.Logging.Sinks.RollingFileLogSinkOptions.MaximumFileBytes">
+            <summary>Gets or sets the pre-write rotation threshold in encoded bytes. The default is 4 MiB and the minimum is 1024.</summary>
+        </member>
+        <member name="P:NekoLib.Logging.Sinks.RollingFileLogSinkOptions.RetainedFileCount">
+            <summary>Gets or sets the number of archives retained in addition to the live file. The default is 4 and the minimum is 1.</summary>
+        </member>
+        <member name="P:NekoLib.Logging.Sinks.RollingFileLogSinkOptions.Encoding">
+            <summary>Gets or sets the line encoding. The default is UTF-8 without a byte-order mark and the value cannot be <c>null</c>.</summary>
+        </member>
+    </members>
+</doc>

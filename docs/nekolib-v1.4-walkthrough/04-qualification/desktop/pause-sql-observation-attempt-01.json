@@ -1,0 +1,7 @@
+{
+  "Utc": "2026-11-25T11:21:46.2662877+00:00",
+  "Passed": false,
+  "Stage": "PauseSqlObservation01",
+  "SafeError": "PowerShellSqlBuilderPropertyAdapter",
+  "Reason": "Legacy PowerShell interpreted DataSource as a connection keyword; no connection opened and no data changed"
+}

@@ -1,0 +1,197 @@
+{
+  "Passed": true,
+  "Scope": "Two pure SELECT exports around one normal retained e313 session. No setup, save, allocation, financial or hardware command was invoked.",
+  "Sets": [
+    {
+      "Provider": "Local",
+      "Set": "AccountRow",
+      "BeforeRows": 213,
+      "AfterRows": 213,
+      "Equal": true
+    },
+    {
+      "Provider": "Local",
+      "Set": "LedgerRow",
+      "BeforeRows": 4,
+      "AfterRows": 4,
+      "Equal": true
+    },
+    {
+      "Provider": "Local",
+      "Set": "SlotRow",
+      "BeforeRows": 41,
+      "AfterRows": 41,
+      "Equal": true
+    },
+    {
+      "Provider": "Local",
+      "Set": "HoldRow",
+      "BeforeRows": 0,
+      "AfterRows": 0,
+      "Equal": true
+    },
+    {
+      "Provider": "Local",
+      "Set": "PurchaseRow",
+      "BeforeRows": 0,
+      "AfterRows": 0,
+      "Equal": true
+    },
+    {
+      "Provider": "Local",
+      "Set": "UnitRow",
+      "BeforeRows": 0,
+      "AfterRows": 0,
+      "Equal": true
+    },
+    {
+      "Provider": "Local",
+      "Set": "AttemptRow",
+      "BeforeRows": 0,
+      "AfterRows": 0,
+      "Equal": true
+    },
+    {
+      "Provider": "Local",
+      "Set": "OutboxRow",
+      "BeforeRows": 342,
+      "AfterRows": 342,
+      "Equal": true
+    },
+    {
+      "Provider": "Local",
+      "Set": "MovementRow",
+      "BeforeRows": 16,
+      "AfterRows": 16,
+      "Equal": true
+    },
+    {
+      "Provider": "Local",
+      "Set": "ResolutionRow",
+      "BeforeRows": 0,
+      "AfterRows": 0,
+      "Equal": true
+    },
+    {
+      "Provider": "Local",
+      "Set": "AuditRow",
+      "BeforeRows": 256,
+      "AfterRows": 256,
+      "Equal": true
+    },
+    {
+      "Provider": "Local",
+      "Set": "OperationRow",
+      "BeforeRows": 252,
+      "AfterRows": 252,
+      "Equal": true
+    },
+    {
+      "Provider": "Local",
+      "Set": "ProductRow",
+      "BeforeRows": 1,
+      "AfterRows": 1,
+      "Equal": true
+    },
+    {
+      "Provider": "Local",
+      "Set": "ExemplarRow",
+      "BeforeRows": 0,
+      "AfterRows": 0,
+      "Equal": true
+    },
+    {
+      "Provider": "Remote",
+      "Set": "DmpInbox",
+      "BeforeRows": 342,
+      "AfterRows": 342,
+      "Equal": true
+    },
+    {
+      "Provider": "Remote",
+      "Set": "DmpLedgerRow",
+      "BeforeRows": 4,
+      "AfterRows": 4,
+      "Equal": true
+    },
+    {
+      "Provider": "Remote",
+      "Set": "DmpMovementRow",
+      "BeforeRows": 16,
+      "AfterRows": 16,
+      "Equal": true
+    },
+    {
+      "Provider": "Remote",
+      "Set": "DmpPurchaseRow",
+      "BeforeRows": 0,
+      "AfterRows": 0,
+      "Equal": true
+    },
+    {
+      "Provider": "Remote",
+      "Set": "DmpUnitRow",
+      "BeforeRows": 0,
+      "AfterRows": 0,
+      "Equal": true
+    },
+    {
+      "Provider": "Remote",
+      "Set": "DmpHoldRow",
+      "BeforeRows": 0,
+      "AfterRows": 0,
+      "Equal": true
+    },
+    {
+      "Provider": "Remote",
+      "Set": "DmpSlotRow",
+      "BeforeRows": 41,
+      "AfterRows": 41,
+      "Equal": true
+    },
+    {
+      "Provider": "Remote",
+      "Set": "DmpAccountProjectionRow",
+      "BeforeRows": 213,
+      "AfterRows": 213,
+      "Equal": true
+    },
+    {
+      "Provider": "Remote",
+      "Set": "DmpAuditRow",
+      "BeforeRows": 256,
+      "AfterRows": 256,
+      "Equal": true
+    },
+    {
+      "Provider": "Remote",
+      "Set": "DmpProductRow",
+      "BeforeRows": 1,
+      "AfterRows": 1,
+      "Equal": true
+    },
+    {
+      "Provider": "Remote",
+      "Set": "DmpCatalogMaster",
+      "BeforeRows": 1,
+      "AfterRows": 1,
+      "Equal": true
+    },
+    {
+      "Provider": "Remote",
+      "Set": "DmpExemplarRow",
+      "BeforeRows": 0,
+      "AfterRows": 0,
+      "Equal": true
+    }
+  ],
+  "ProtectedFilesEqual": 3,
+  "Accounts": 213,
+  "LedgerRows": 4,
+  "LedgerSum": 3037,
+  "LocalEvents": 342,
+  "ExactSqlReceipts": 342,
+  "StockMovements": 16,
+  "DeadlineRecoveryEventDelta": 0,
+  "BusinessMutationDelta": 0
+}

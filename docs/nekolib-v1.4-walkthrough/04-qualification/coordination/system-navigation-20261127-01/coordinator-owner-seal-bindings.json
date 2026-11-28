@@ -1,0 +1,56 @@
+{
+  "Utc": "2026-11-28T02:26:00.4364253+00:00",
+  "Packet": "qualification/desktop/system-navigation-20261127-01/final13",
+  "TopIdentities": [
+    {
+      "Path": "REPORT.md",
+      "Expected": "9521C12CE5EF48FEC19A102190C7F076C8826142E510BCB92CB0EED6E9D390C0",
+      "Actual": "9521C12CE5EF48FEC19A102190C7F076C8826142E510BCB92CB0EED6E9D390C0",
+      "Match": true
+    },
+    {
+      "Path": "evidence-manifest.json",
+      "Expected": "5534205E15648DDDC225D0B344E6EF1391A68138A414E6F802AEB22788A10A6F",
+      "Actual": "5534205E15648DDDC225D0B344E6EF1391A68138A414E6F802AEB22788A10A6F",
+      "Match": true
+    },
+    {
+      "Path": "packet-seal.json",
+      "Expected": "49728C6A5EB1E74AECBEB58B34EFF3E39509F814B018140C4450F43709AC7834",
+      "Actual": "49728C6A5EB1E74AECBEB58B34EFF3E39509F814B018140C4450F43709AC7834",
+      "Match": true
+    }
+  ],
+  "Bindings": [
+    {
+      "Path": "REPORT.md",
+      "Match": true
+    },
+    {
+      "Path": "source-manifest.json",
+      "Match": true
+    },
+    {
+      "Path": "output-manifest.json",
+      "Match": true
+    },
+    {
+      "Path": "reviewed-source.zip",
+      "Match": true
+    },
+    {
+      "Path": "evidence-manifest.json",
+      "Match": true
+    },
+    {
+      "Path": "freeze.json",
+      "Match": true
+    },
+    {
+      "Path": "runtime-handoff.json",
+      "Match": true
+    }
+  ],
+  "EvidenceEntries": 280,
+  "Passed": true
+}

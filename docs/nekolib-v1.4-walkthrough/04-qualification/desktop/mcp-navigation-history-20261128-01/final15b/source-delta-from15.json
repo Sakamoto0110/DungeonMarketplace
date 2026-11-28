@@ -1,0 +1,11 @@
+{
+  "Added": [],
+  "Removed": [],
+  "Changed": [
+    "src/DungeonMarketplace.Desktop/Qualification/Mcp/QualificationBridge.cs",
+    "src/DungeonMarketplace.Desktop/Views/Staff/History/StaffHistoryPanel.cs",
+    "tools/start-fresh-demo.ps1"
+  ],
+  "SourceFiles": 215,
+  "Scope": "Original delivery15 remains immutable and rejected; only formatting, bounded qualification snapshot and default additive launcher change."
+}

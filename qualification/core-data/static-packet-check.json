@@ -1,0 +1,9 @@
+{
+  "Utc": "2026-11-24T23:35:33.656051+00:00",
+  "Passed": true,
+  "ManifestEntriesVerified": 210,
+  "JsonParsed": 24,
+  "CaseIdsUnique": true,
+  "InitialFreezeRetained": true,
+  "Scope": "Static packet verification only; no providers, processes or build invoked."
+}

@@ -1,0 +1,65 @@
+{
+  "Utc": "2026-11-25T00:32:43.5203151+00:00",
+  "CanonicalFiles": [
+    {
+      "Path": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\work\\core-data-publish\\core-sync-fix-attempt-02\\DungeonMarketplace.Core.Data.Tests.exe",
+      "Sha256": "247422B6A9F349364F45C02CB6D9A0CB8B2BD6999863F8514FEF3DA29A995E00",
+      "ExpectedSha256": "247422B6A9F349364F45C02CB6D9A0CB8B2BD6999863F8514FEF3DA29A995E00",
+      "Matches": true
+    },
+    {
+      "Path": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\work\\core-data-publish\\core-sync-fix-attempt-02\\DungeonMarketplace.Core.Data.Tests.dll",
+      "Sha256": "2C2262434F340B3C794A7CC6502E8F8674141EDB5D64DE9490AAA7548777FDF3",
+      "ExpectedSha256": "2C2262434F340B3C794A7CC6502E8F8674141EDB5D64DE9490AAA7548777FDF3",
+      "Matches": true
+    },
+    {
+      "Path": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\work\\core-data-publish\\core-sync-fix-attempt-02\\DungeonMarketplace.Core.dll",
+      "Sha256": "8143BF25F545E0A859D1AE9D41AD38BF43A58591BF229ED2D05E5068E4A63830",
+      "ExpectedSha256": "8143BF25F545E0A859D1AE9D41AD38BF43A58591BF229ED2D05E5068E4A63830",
+      "Matches": true
+    },
+    {
+      "Path": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\work\\core-data-publish\\core-sync-fix-attempt-02\\DungeonMarketplace.Persistence.dll",
+      "Sha256": "8D09D94B14B9B30B3D947703C6FFB226A9B8C58022F814BB753BD6B77574ED5E",
+      "ExpectedSha256": "8D09D94B14B9B30B3D947703C6FFB226A9B8C58022F814BB753BD6B77574ED5E",
+      "Matches": true
+    }
+  ],
+  "SourceFilesUnchanged": true,
+  "AllFourBinariesUnchanged": true,
+  "ClosedManifests": [
+    {
+      "Manifest": "source-manifest.json",
+      "Count": 45,
+      "AllMatch": true,
+      "Mismatches": [
+        null
+      ]
+    },
+    {
+      "Manifest": "published-output-manifest.json",
+      "Count": 47,
+      "AllMatch": true,
+      "Mismatches": [
+        null
+      ]
+    },
+    {
+      "Manifest": "artifact-manifest.json",
+      "Count": 32,
+      "AllMatch": true,
+      "Mismatches": [
+        null
+      ]
+    }
+  ],
+  "OwnedProcesses": [],
+  "AceLocks": [],
+  "SqlClosurePassed": true,
+  "SqlSessions": 0,
+  "SharedSqlRunning": true,
+  "NoProcessesOrLocks": true,
+  "OnlyJudgeHarnessCompiled": true,
+  "ProductRebuilt": false
+}

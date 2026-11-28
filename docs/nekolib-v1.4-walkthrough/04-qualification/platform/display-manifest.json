@@ -1,0 +1,51 @@
+{
+  "Utc": "2026-11-24T21:28:37.8578607Z",
+  "ProcessId": 20244,
+  "Method": "EnumDisplayMonitors/GetMonitorInfo with per-monitor-v2 thread context; GetDpiForMonitor and GetScaleFactorForMonitor",
+  "NoVisibleWindowCreated": true,
+  "RequiredPhysicalTopLeft": {
+    "Y": -200,
+    "X": 2700
+  },
+  "RequiredPointOnMonitor": true,
+  "ContainingDevices": [
+    "\\\\.\\DISPLAY2"
+  ],
+  "Monitors": [
+    {
+      "Device": "\\\\.\\DISPLAY1",
+      "Primary": true,
+      "Left": 0,
+      "Top": 0,
+      "Right": 2560,
+      "Bottom": 1080,
+      "WorkLeft": 0,
+      "WorkTop": 0,
+      "WorkRight": 2560,
+      "WorkBottom": 1032,
+      "EffectiveDpiX": 96,
+      "EffectiveDpiY": 96,
+      "DpiHResult": 0,
+      "ScalePercent": 100,
+      "ScaleHResult": 0
+    },
+    {
+      "Device": "\\\\.\\DISPLAY2",
+      "Primary": false,
+      "Left": 2560,
+      "Top": -348,
+      "Right": 3640,
+      "Bottom": 1572,
+      "WorkLeft": 2560,
+      "WorkTop": -348,
+      "WorkRight": 3640,
+      "WorkBottom": 1524,
+      "EffectiveDpiX": 96,
+      "EffectiveDpiY": 96,
+      "DpiHResult": 0,
+      "ScalePercent": 100,
+      "ScaleHResult": 0
+    }
+  ],
+  "Qualification": "Metadata only; actual native Marketplace window rect must be asserted by PID from first appearance and after Watchdog restart"
+}

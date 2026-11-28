@@ -1,0 +1,7 @@
+{
+  "Utc": "2026-11-24T21:29:15.3775788Z",
+  "Command": "dotnet nuget verify --all <15 exact package files>",
+  "ExitCode": 0,
+  "PackageCount": 15,
+  "Log": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\qualification\\platform\\nuget-signature-verification.txt"
+}

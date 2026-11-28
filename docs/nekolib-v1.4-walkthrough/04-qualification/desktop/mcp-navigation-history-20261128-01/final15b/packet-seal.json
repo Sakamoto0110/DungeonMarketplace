@@ -1,0 +1,83 @@
+{
+  "Schema": "DungeonMarketplace.OwnerPacketSeal/1",
+  "Utc": "2026-11-28T06:46:14.847458+00:00",
+  "Status": "OWNER_PACKET_SEALED_FOR_INDEPENDENT_REVIEW",
+  "SourceFiles": 215,
+  "PublicationFiles": 76,
+  "McpToolsFiles": 66,
+  "EvidenceFiles": 23,
+  "ActualMcpCalls": 26,
+  "Scope": "Source/app/tools frozen earlier; only owner report/evidence work after root-controlled runtime release. Native acceptance pending. Original15 rejected immutable. MCP tools reused exactly from frozen15.",
+  "Bindings": [
+    {
+      "Path": "REPORT.md",
+      "Bytes": 10913,
+      "Sha256": "2D2B83633DC2B4F7F18F77A4C599A27EF7C947F01ECFBD64A971A166DD6844C5"
+    },
+    {
+      "Path": "source-manifest.json",
+      "Bytes": 41661,
+      "Sha256": "22EA858C33BA7630389957D98BE7C3A6E220660A71A0C77AD3E04C4F5006FD53"
+    },
+    {
+      "Path": "source-delta-from15.json",
+      "Bytes": 431,
+      "Sha256": "B63994B5BD30F1D35143395553017E608644113777E51DF0123F87420E967607"
+    },
+    {
+      "Path": "output-manifest.json",
+      "Bytes": 12708,
+      "Sha256": "6F3C168268D07A91B0B9931E8339C0D51B7DE7853323AD37A7E6A7DCA8D1C5E7"
+    },
+    {
+      "Path": "output-delta-from15.json",
+      "Bytes": 130,
+      "Sha256": "8E2CD741218D342096AD8F3DB61070F07FEDEEC58917CB69CC6BE3553B0F80D2"
+    },
+    {
+      "Path": "mcp-tools-manifest.json",
+      "Bytes": 11728,
+      "Sha256": "60B21F1D579A1C434C627C1627F1797523AAA6B5A1FC33E56412FDA55CB5FE34"
+    },
+    {
+      "Path": "reviewed-source.zip",
+      "Bytes": 157614703,
+      "Sha256": "323C558F0A757E2B882FFECC5585D7E5265E97F28E1888418C648BA80136BCC6"
+    },
+    {
+      "Path": "freeze.json",
+      "Bytes": 1313,
+      "Sha256": "3F141BEBDA7D5F7889245FF6D344EA42C9F05E83886ECA9EC95C6AA6C88E42E8"
+    },
+    {
+      "Path": "runtime-handoff.json",
+      "Bytes": 3188,
+      "Sha256": "0B96F547390FAA796ABCABFFDCE466F612802EB0B9E6A88865B8902DA98C60F4"
+    },
+    {
+      "Path": "tested-publication-binding.json",
+      "Bytes": 2091,
+      "Sha256": "04E684380ECBA83313F87F5D73A11F03760C53861579B62B252B45A71E245DD1"
+    },
+    {
+      "Path": "provider-read-final-binding.json",
+      "Bytes": 874,
+      "Sha256": "C85375921A345DA50546A8F9463C0146148EDA97A88CCC859FBBB157502A676A"
+    },
+    {
+      "Path": "qualification-summary.json",
+      "Bytes": 6519,
+      "Sha256": "44E46649A83F23BD8F2CD6FD734268A304114D24FB6DB6AD95A763780CBCDD46"
+    },
+    {
+      "Path": "original15-rejection-reference.json",
+      "Bytes": 713,
+      "Sha256": "556FCF5789980F91118629C2B95C7D3A31447EC21F43CED55C98EBC61672177C"
+    },
+    {
+      "Path": "evidence-manifest.json",
+      "Bytes": 3823,
+      "Sha256": "3DE56882FB326531C443604C39EC526C5FF48B717141D558DAC70CE4C0654C17"
+    }
+  ]
+}

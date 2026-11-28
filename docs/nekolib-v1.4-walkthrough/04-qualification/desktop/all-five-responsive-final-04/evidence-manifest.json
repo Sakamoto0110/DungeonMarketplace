@@ -1,0 +1,1117 @@
+[
+  {
+    "Path": "capture-manifest.json",
+    "Bytes": 5815,
+    "Sha256": "63A8C6D2BFF21851865F7EDC2CB401292D008687AD4735872557151A86319574"
+  },
+  {
+    "Path": "closure.json",
+    "Bytes": 294,
+    "Sha256": "28796B83882957B2E400AA2C01630F8DFDF03A74BDAE797EAA41EC55454CD289"
+  },
+  {
+    "Path": "home-max\\application-cleanup.json",
+    "Bytes": 180,
+    "Sha256": "47EC7A09304534266B538D22EFEC9FB5C820859A392B4F3CAC7472D8FC095B3E"
+  },
+  {
+    "Path": "home-max\\application-smoke.json",
+    "Bytes": 5122,
+    "Sha256": "52705D6CEF956813A5AB49F32C493BD0B6CB4C035B84ABE8967045DF055CCADA"
+  },
+  {
+    "Path": "home-max\\idle-media-lifecycle.json",
+    "Bytes": 2139,
+    "Sha256": "E8A7FA17CB40B2A71DC9159EAF7ACB681E8727F6A59E22ED722C42D584F9B095"
+  },
+  {
+    "Path": "home-max\\launch.json",
+    "Bytes": 368,
+    "Sha256": "C3254735B4DF1A10546AAC6FCCDD0141F53D2275E1CBC47486B27F8B9AEC986A"
+  },
+  {
+    "Path": "home-max\\locker-read-only-state.json",
+    "Bytes": 357,
+    "Sha256": "333284B4CEF40C892935AA5F544BB22A996C9FBBD800D6F11DC516749681A833"
+  },
+  {
+    "Path": "home-max\\native.jpg",
+    "Bytes": 99205,
+    "Sha256": "A6DBCC25E0E885A1BF1D744EF1A4F5DCD34F4080D9DE6C2F524FCFA5F9EE2E1D"
+  },
+  {
+    "Path": "home-max\\native.jpg.accessibility.txt",
+    "Bytes": 1715,
+    "Sha256": "650B246F4FBE5311B52A1D3E6200A68E25E491A5BA1682D06B956110F9F354F1"
+  },
+  {
+    "Path": "home-max\\native.jpg.json",
+    "Bytes": 612,
+    "Sha256": "D9DD3BC7D0EA1ABB756B36A20CD6170450AA260BA63427D39036E5A898BA5465"
+  },
+  {
+    "Path": "home-max\\visual-selection-final.json",
+    "Bytes": 2435,
+    "Sha256": "8672BE9452108124B4053D1341BF4F632B69B4933D1465549C3CD209F4A5E1A7"
+  },
+  {
+    "Path": "home-max\\visual-selection-initial.json",
+    "Bytes": 2436,
+    "Sha256": "F77B295C0FA2E0E8600F03EE9E498BFD965136A79388992285481E924094FD09"
+  },
+  {
+    "Path": "home-max\\visual-selection-live.json",
+    "Bytes": 2436,
+    "Sha256": "09460B837D345F2392FF83C2121CFC96CA63B4F05C825190FFEAD993669FF1A9"
+  },
+  {
+    "Path": "home-min-recheck\\application-cleanup.json",
+    "Bytes": 180,
+    "Sha256": "AFCB364136ADAB78AFDFCF14E96A8E5BF397C30C4AE4ACA3260949EE4B539595"
+  },
+  {
+    "Path": "home-min-recheck\\application-smoke.json",
+    "Bytes": 5119,
+    "Sha256": "2DD7440C393B674B5734094BE50829D59CA2756A81E45B7FE73584284BDD7C4A"
+  },
+  {
+    "Path": "home-min-recheck\\idle-media-lifecycle.json",
+    "Bytes": 2139,
+    "Sha256": "92BE97976435A93C2ACF580CD8FC8A7C455A18D412BE81A7ABDA021F08702E19"
+  },
+  {
+    "Path": "home-min-recheck\\launch.json",
+    "Bytes": 383,
+    "Sha256": "2EAFFEA639D408DF8A11D693F3AC39A08AD411AB049D70E90218C0B70B0A03ED"
+  },
+  {
+    "Path": "home-min-recheck\\locker-read-only-state.json",
+    "Bytes": 357,
+    "Sha256": "7D5DBBD0B8B37851F41A9E2D2BE339E44C676C5D4E1D4550FC5EE1A27CD04EC0"
+  },
+  {
+    "Path": "home-min-recheck\\native.jpg",
+    "Bytes": 59673,
+    "Sha256": "3FEAE042D0879D5E509EFF9F86C3A440388D293CA62362EF78D9E13597E26BBA"
+  },
+  {
+    "Path": "home-min-recheck\\native.jpg.accessibility.txt",
+    "Bytes": 1982,
+    "Sha256": "3E5CE2F6ACB6FFEE795133749F42A767420444D4DD423545C795EC9DB1F82139"
+  },
+  {
+    "Path": "home-min-recheck\\native.jpg.json",
+    "Bytes": 610,
+    "Sha256": "CCA28377EE5C09B90206D57A6988DDD241161CF34706A02E38C737EE0354C034"
+  },
+  {
+    "Path": "home-min-recheck\\visual-selection-final.json",
+    "Bytes": 2434,
+    "Sha256": "0ED30C3FAF6548748E816D2B138053C3F7FC614A5652EF2A270560290D49F083"
+  },
+  {
+    "Path": "home-min-recheck\\visual-selection-initial.json",
+    "Bytes": 2432,
+    "Sha256": "7A60F7BAB9D573B6E0E4623EB3896D6A1111636C5C04BAB0355C092BA367D9BE"
+  },
+  {
+    "Path": "home-min-recheck\\visual-selection-live.json",
+    "Bytes": 2434,
+    "Sha256": "90088A67D8168AD6747EB419D62BFBC8A11B1AB1E411E80936B62E30523A3799"
+  },
+  {
+    "Path": "home-min\\application-cleanup.json",
+    "Bytes": 178,
+    "Sha256": "C68F267F02E392C14623D3989AD0981E44AE8CE4F27460F220FEF3A80A9F5173"
+  },
+  {
+    "Path": "home-min\\application-smoke.json",
+    "Bytes": 5104,
+    "Sha256": "A9BC329D8507AEEE38221450C85C644BFE69F7B17816207BF56E245742FB2523"
+  },
+  {
+    "Path": "home-min\\idle-media-lifecycle.json",
+    "Bytes": 2132,
+    "Sha256": "DE416F62C67BCD7299C8E14C30350E8DA96BA7D78F4C9C99A73FBC95FD67C4CA"
+  },
+  {
+    "Path": "home-min\\launch.json",
+    "Bytes": 374,
+    "Sha256": "9105E3C7D93A907D257380BAE54EE90949EEA021217E32FDDA7AB92324DEF36B"
+  },
+  {
+    "Path": "home-min\\locker-read-only-state.json",
+    "Bytes": 357,
+    "Sha256": "FE6C0AE163742C3A9DD276B14E1A5924B64B5082897E705414ABB2EB73958F58"
+  },
+  {
+    "Path": "home-min\\visual-selection-final.json",
+    "Bytes": 2431,
+    "Sha256": "029BDC3270418A006156E933EDB42BDBC265FFB9959865F11CCF5A83FF70D620"
+  },
+  {
+    "Path": "home-min\\visual-selection-initial.json",
+    "Bytes": 2431,
+    "Sha256": "A3006EB0084D2E1E1BCB3A2256993E8BBF3F09482EAC78EF9AB040320DCD3EE4"
+  },
+  {
+    "Path": "home-min\\visual-selection-live.json",
+    "Bytes": 2431,
+    "Sha256": "571AB21970D446866336868B7F5EBDE643D0A9952D833CE562542BE495EAB0B0"
+  },
+  {
+    "Path": "installation-identity.json",
+    "Bytes": 779,
+    "Sha256": "761B9BDC760928E46C9BD34CA6C5744851FF6857F71E3F43662E5E860D29B333"
+  },
+  {
+    "Path": "locker-max-clean\\application-cleanup.json",
+    "Bytes": 180,
+    "Sha256": "076EDE72F2774EB04474C7631AAA91B16DDC7858F079A10272E2627AB984A42B"
+  },
+  {
+    "Path": "locker-max-clean\\application-smoke.json",
+    "Bytes": 5122,
+    "Sha256": "602E4181035DDC93944841D8A6FE13E89AD59AF1F2B8042B85C02F231547670E"
+  },
+  {
+    "Path": "locker-max-clean\\idle-media-lifecycle.json",
+    "Bytes": 2139,
+    "Sha256": "07F10277D4B0B09F6338DFB0A237DC25D5B0BC4030114B8A165D3C0CB35BCCCD"
+  },
+  {
+    "Path": "locker-max-clean\\launch.json",
+    "Bytes": 378,
+    "Sha256": "55018058C9C276764DA71E96A0E38B5592737C550E31A2305C6175D3D5E4E7F9"
+  },
+  {
+    "Path": "locker-max-clean\\locker-read-only-state.json",
+    "Bytes": 357,
+    "Sha256": "513970C4242ACD674B6CCC840838A903ACA9FFE75B6C4E3DAD3BEFF5AAC46832"
+  },
+  {
+    "Path": "locker-max-clean\\native.jpg",
+    "Bytes": 147422,
+    "Sha256": "5CAF2044F06CFF985AE279009EC39C262FE6A532F5B5AD189F1FDE886FBB4727"
+  },
+  {
+    "Path": "locker-max-clean\\native.jpg.accessibility.txt",
+    "Bytes": 4530,
+    "Sha256": "F82DB5C31B6ECAFD7C6AC555E376A2577BBB7FEA02A532C2B57E313DEA3C3C87"
+  },
+  {
+    "Path": "locker-max-clean\\native.jpg.json",
+    "Bytes": 612,
+    "Sha256": "7B0FB171D52B01BAD90F364D1577235AD1E2ECC9AD1AC0F07638972AB1725109"
+  },
+  {
+    "Path": "locker-max-clean\\visual-selection-final.json",
+    "Bytes": 10316,
+    "Sha256": "AF889EBE53DFFD08AD3B532C7B080C251B67E0940B45470564C499C8CBF4EE14"
+  },
+  {
+    "Path": "locker-max-clean\\visual-selection-initial.json",
+    "Bytes": 10316,
+    "Sha256": "C56FB0B519B6663168E71AF1E5C363321BC2E7F7B93A95EAD07AA66C42BC1488"
+  },
+  {
+    "Path": "locker-max-clean\\visual-selection-live.json",
+    "Bytes": 10316,
+    "Sha256": "77C8FFF303A63BE6F626F020D16A781B2DFD65C4DE0BF5453FDB72C2BF149658"
+  },
+  {
+    "Path": "locker-max-stable\\application-cleanup.json",
+    "Bytes": 180,
+    "Sha256": "1C2F2A774AF81384374514B57492828F20746EAA3A381D274A6419CAC8FC71FA"
+  },
+  {
+    "Path": "locker-max-stable\\application-smoke.json",
+    "Bytes": 5123,
+    "Sha256": "276FE4261B132F646E6C8F91C4131A9459D26202C87F3418C055C3A9FE00C42B"
+  },
+  {
+    "Path": "locker-max-stable\\idle-media-lifecycle.json",
+    "Bytes": 2139,
+    "Sha256": "AD91C050DB2706C944EA7AFC1F34CD7DD3C3EC454FA9D27A8050D687117E898D"
+  },
+  {
+    "Path": "locker-max-stable\\launch.json",
+    "Bytes": 377,
+    "Sha256": "D27478440F882697F4BAA37EE3B82E259CFCBDFE02D780A8D897C7504282DB6D"
+  },
+  {
+    "Path": "locker-max-stable\\locker-read-only-state.json",
+    "Bytes": 357,
+    "Sha256": "E436E5B0A0FD5348329D4D7602C3CDEA66FE393F80DAC211E39C6A69C26565BC"
+  },
+  {
+    "Path": "locker-max-stable\\visual-selection-final.json",
+    "Bytes": 10315,
+    "Sha256": "975D233C38DB097893164354A0105A2446E58DAF3A3A2AD0E249A751B1F0BB15"
+  },
+  {
+    "Path": "locker-max-stable\\visual-selection-initial.json",
+    "Bytes": 10316,
+    "Sha256": "294751259A355A3322E9D44DB9FAB43B92B3577AA5847557FD43DD26F084B1CD"
+  },
+  {
+    "Path": "locker-max-stable\\visual-selection-live.json",
+    "Bytes": 10315,
+    "Sha256": "00AF22B86088D081910A37F1B97FE71C723FD07D2C5075CB114F358478E99163"
+  },
+  {
+    "Path": "locker-max\\application-cleanup.json",
+    "Bytes": 180,
+    "Sha256": "24935CACEDAB34D6ADA00777FA8D7C7E98C34586004FD12015C7B2070CAFB1B8"
+  },
+  {
+    "Path": "locker-max\\application-smoke.json",
+    "Bytes": 5119,
+    "Sha256": "33925FDF93CAC8CA1EA32BB3814FFFB639148CEDBF1B9857F6A83CF8C70EE54C"
+  },
+  {
+    "Path": "locker-max\\idle-media-lifecycle.json",
+    "Bytes": 2138,
+    "Sha256": "D861310E1B903511FB3968D023737222BCDE2E872300670D585AA72291611427"
+  },
+  {
+    "Path": "locker-max\\launch.json",
+    "Bytes": 372,
+    "Sha256": "8227C252A186FB679BA33AEFFF9F89829372D0B828C2932AF126938B14AD5352"
+  },
+  {
+    "Path": "locker-max\\locker-late-completion.json",
+    "Bytes": 230,
+    "Sha256": "B7E2EEE4083BD04A0AF39AD1D51CCBCC83E6B5A72B5EA7C86779D010A235F44B"
+  },
+  {
+    "Path": "locker-max\\locker-read-only-state.json",
+    "Bytes": 357,
+    "Sha256": "82ED1ED8B0051F5EB978FFCB9464CAD13F178240402AADB4345F6C4842C38ED7"
+  },
+  {
+    "Path": "locker-max\\native.jpg",
+    "Bytes": 147422,
+    "Sha256": "5CAF2044F06CFF985AE279009EC39C262FE6A532F5B5AD189F1FDE886FBB4727"
+  },
+  {
+    "Path": "locker-max\\native.jpg.accessibility.txt",
+    "Bytes": 4530,
+    "Sha256": "F82DB5C31B6ECAFD7C6AC555E376A2577BBB7FEA02A532C2B57E313DEA3C3C87"
+  },
+  {
+    "Path": "locker-max\\native.jpg.json",
+    "Bytes": 611,
+    "Sha256": "9B8A81FBD1B2C0765DE2D9EF623F96250D6974BA215F9A0D47C3C384B2A76629"
+  },
+  {
+    "Path": "locker-max\\visual-selection-final.json",
+    "Bytes": 10314,
+    "Sha256": "6D4007CCDF0030201FBAC6C567C07185BEBC204FADC85160BDC93365C9B21E57"
+  },
+  {
+    "Path": "locker-max\\visual-selection-initial.json",
+    "Bytes": 10315,
+    "Sha256": "6CCF998780721EF3C5D06013A1739D1BA6875E0CFFC7586BDB64FDAD0C60CBE9"
+  },
+  {
+    "Path": "locker-max\\visual-selection-live.json",
+    "Bytes": 10313,
+    "Sha256": "7DCA8803B8CD59B606767EE6AE0BA607374839283FCE98CA43AF6FA4F9E161F3"
+  },
+  {
+    "Path": "locker-min\\application-cleanup.json",
+    "Bytes": 180,
+    "Sha256": "9AEA3C8C2D70BA155A7B1479FA38086C4D8F36B778A44CB371A2FDB0E0466611"
+  },
+  {
+    "Path": "locker-min\\application-smoke.json",
+    "Bytes": 5115,
+    "Sha256": "0B1C102E5E1C07309C05AC546B5116EAE8FD8AE48FD2F0DC13F7374C76D3E864"
+  },
+  {
+    "Path": "locker-min\\idle-media-lifecycle.json",
+    "Bytes": 2139,
+    "Sha256": "60EED046318E36AC79BCEDB4D76133B358ACA6FD97AF13EE903F567A9D443CFD"
+  },
+  {
+    "Path": "locker-min\\launch.json",
+    "Bytes": 379,
+    "Sha256": "A40B87C9231E1336947F41ED2770943CFACEA4FCD752F0A5BCF01DE9ADE2C304"
+  },
+  {
+    "Path": "locker-min\\locker-read-only-state.json",
+    "Bytes": 357,
+    "Sha256": "14AB2DAF003D08D001BA55DF87143EC9C62E9710C607335ED2A67B1105C0D05B"
+  },
+  {
+    "Path": "locker-min\\native.jpg",
+    "Bytes": 66515,
+    "Sha256": "A937B74667F4348F26453CB1C864C4E5E33E433A4BCA3B55D635DECD95684E2D"
+  },
+  {
+    "Path": "locker-min\\native.jpg.accessibility.txt",
+    "Bytes": 4688,
+    "Sha256": "5BD4D00CCBD7919B0E82B1755F8DD32C5247B296868240ED3DE5F05F3D8DC608"
+  },
+  {
+    "Path": "locker-min\\native.jpg.json",
+    "Bytes": 609,
+    "Sha256": "04956A379058DEBBED142E98B5C3910A59AF53EE4D866CF60CBB48B64CDA28A2"
+  },
+  {
+    "Path": "locker-min\\visual-selection-final.json",
+    "Bytes": 10287,
+    "Sha256": "3C2FEC5D4F3733571C2EEFF432FD169931D36970419010741B883F4E10E8DA84"
+  },
+  {
+    "Path": "locker-min\\visual-selection-initial.json",
+    "Bytes": 10285,
+    "Sha256": "CFD5E65CF1EA2E02FE5272D6E5CCD7067E91C65682757973C13C30818942B9C5"
+  },
+  {
+    "Path": "locker-min\\visual-selection-live.json",
+    "Bytes": 10285,
+    "Sha256": "81523C200090778A222CE01600845315BA65B45E1B4065548B386AF5118B5A89"
+  },
+  {
+    "Path": "login-max\\application-cleanup.json",
+    "Bytes": 180,
+    "Sha256": "4A31663B1DAF61065AEAF759654A9F81EF7866BEF9ABEC624ABDF1579333B24E"
+  },
+  {
+    "Path": "login-max\\application-smoke.json",
+    "Bytes": 5115,
+    "Sha256": "B99C2A152C9C31533FF50002174D8D3E72B80A92BFEC48DE6306E24FCEC1D25D"
+  },
+  {
+    "Path": "login-max\\idle-media-lifecycle.json",
+    "Bytes": 2137,
+    "Sha256": "C71D767F588D6912739F98817BE63B356186E4BB965D7E39252AA42DC1255D36"
+  },
+  {
+    "Path": "login-max\\launch.json",
+    "Bytes": 370,
+    "Sha256": "5E4D8E49EE10BBBCB7A316E3DB461B99CFE86EA71F212BB1BD64070227586025"
+  },
+  {
+    "Path": "login-max\\locker-read-only-state.json",
+    "Bytes": 357,
+    "Sha256": "F12765283C65186312B65042236831D70C5ED3544D61EAE85A483D4D94B13DB2"
+  },
+  {
+    "Path": "login-max\\native.jpg",
+    "Bytes": 103731,
+    "Sha256": "C6817A3C1E6E88468838A46C3C45B03DFFBF595755EA59E6E8D1B638DF32719C"
+  },
+  {
+    "Path": "login-max\\native.jpg.accessibility.txt",
+    "Bytes": 3400,
+    "Sha256": "8BEDBAC483F0148D93AE1B0782DC71B7F0BBD9D53AAA4CAEEDC719DEB7CF2DA5"
+  },
+  {
+    "Path": "login-max\\native.jpg.json",
+    "Bytes": 611,
+    "Sha256": "3D4D6452B1460F94C6D506A85855325E951AB0F2B86230501414812ADB7D554F"
+  },
+  {
+    "Path": "login-max\\visual-selection-final.json",
+    "Bytes": 6524,
+    "Sha256": "C39318748007267DE79FB6F7640C31DBC91CBD67E418988CB3EC770C50CE365A"
+  },
+  {
+    "Path": "login-max\\visual-selection-initial.json",
+    "Bytes": 6524,
+    "Sha256": "E86FFB0D7D9C36C7837476A4520009B6983DEB04D1CFB5CD04CBD2D220D1F8E4"
+  },
+  {
+    "Path": "login-max\\visual-selection-live.json",
+    "Bytes": 6524,
+    "Sha256": "F1BEDB0129FE594387C210ADBEA7F4C2DC5CF9C9F53714FA321AC8ECC495861A"
+  },
+  {
+    "Path": "login-min\\application-cleanup.json",
+    "Bytes": 180,
+    "Sha256": "DA24E887E6BB60A73124260E6459160231BC740FC48BAC4D9B88962354CB41FC"
+  },
+  {
+    "Path": "login-min\\application-smoke.json",
+    "Bytes": 5115,
+    "Sha256": "A011CB049279D7E569D1B2AE2DF456C221DB44FDF77EAB70F5E49E3DAE8FA5FF"
+  },
+  {
+    "Path": "login-min\\idle-media-lifecycle.json",
+    "Bytes": 2137,
+    "Sha256": "5B7C7AEEAEB7D14C046344D118EF4ACED4932AA93613D9D7C4A05B2F19FDC0B3"
+  },
+  {
+    "Path": "login-min\\launch.json",
+    "Bytes": 377,
+    "Sha256": "26E7862CFBCFB8E52500AF4E5092A8057464DD36DD02E90C7883CC99BFE9A8F3"
+  },
+  {
+    "Path": "login-min\\locker-read-only-state.json",
+    "Bytes": 357,
+    "Sha256": "56538052502172D40C88A122AABB4B8833E96C50C8158F10795BABD67BDB2C65"
+  },
+  {
+    "Path": "login-min\\native.jpg",
+    "Bytes": 53298,
+    "Sha256": "2882859C4C8A645E50B8EF1B6605E0B55FD436148C0D2A9D8753A21459BFACC2"
+  },
+  {
+    "Path": "login-min\\native.jpg.accessibility.txt",
+    "Bytes": 3789,
+    "Sha256": "0A87B04AA88180F515BAA14477F615D4E192826C56BB153DEF8C88D2EC316E86"
+  },
+  {
+    "Path": "login-min\\native.jpg.json",
+    "Bytes": 609,
+    "Sha256": "BF286DC0952AA7C2E2D48AA5533B0E7D86A865FFC8C9CA43501B3ED6B75C30F0"
+  },
+  {
+    "Path": "login-min\\visual-selection-final.json",
+    "Bytes": 7229,
+    "Sha256": "FFDBB7A6348669EDC77F43B8B432FAAF50FEB7646B81747C707F509D77291C16"
+  },
+  {
+    "Path": "login-min\\visual-selection-initial.json",
+    "Bytes": 7229,
+    "Sha256": "FCB298D09081138A8114079007CF2C5A0D6403438C92207210B99C063A5B93C5"
+  },
+  {
+    "Path": "login-min\\visual-selection-live.json",
+    "Bytes": 7229,
+    "Sha256": "476F937C09DD96192DFFBD57F4A831DAA5416F328A56BB0999E87A54F92BAC45"
+  },
+  {
+    "Path": "manifest-verification.json",
+    "Bytes": 245,
+    "Sha256": "7F81A392C77F91641CBE58B729746B09F8F4CA0F58B2D5E0B26101782A927F22"
+  },
+  {
+    "Path": "media-asset.json",
+    "Bytes": 730,
+    "Sha256": "D104F138C91F7073F25781CA728E4B3A89966C6E4274C4584571BA7C71ABF457"
+  },
+  {
+    "Path": "publication-manifest.json",
+    "Bytes": 12735,
+    "Sha256": "79C42427FFEFFF713DCA7DB73EC9C797F58B0C87180CFC384E0C7067C6824F16"
+  },
+  {
+    "Path": "publish.log",
+    "Bytes": 0,
+    "Sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "Path": "reviewed-source\\Directory.Build.props",
+    "Bytes": 595,
+    "Sha256": "9E802DBDF3516FF630A7B4E13372E4743F3B754D9D28D6F2B4AD44FBCED60148"
+  },
+  {
+    "Path": "reviewed-source\\DungeonMarketplace.sln",
+    "Bytes": 8391,
+    "Sha256": "D59B7EC10C69D7B4F519AE9C7755426515F3FCFB0F9CF4122E6D6118869A7AB8"
+  },
+  {
+    "Path": "reviewed-source\\global.json",
+    "Bytes": 74,
+    "Sha256": "A2FC42903F6116E827B05C71B1944329E1C9D40BBBCE5A9C9B611934A5F64789"
+  },
+  {
+    "Path": "reviewed-source\\NuGet.Config",
+    "Bytes": 355,
+    "Sha256": "CB93C65E28718AA9075FCE221E9F9CEA9E72D3FE1B30462383448A591F5B3AA1"
+  },
+  {
+    "Path": "reviewed-source\\README.md",
+    "Bytes": 4578,
+    "Sha256": "54B234DD04D851BCC6339D034EEFFC6548699CEAC50A6E2540D85DF282C980C1"
+  },
+  {
+    "Path": "reviewed-source\\src\\DungeonMarketplace.Core\\CatalogContracts.cs",
+    "Bytes": 2288,
+    "Sha256": "35D506B8CD9DBD4C08C3A5B2563F9273E7FD29A3C32A0FEDC4586BCDBA2ECB8D"
+  },
+  {
+    "Path": "reviewed-source\\src\\DungeonMarketplace.Core\\CommitContracts.cs",
+    "Bytes": 3048,
+    "Sha256": "7D0940BCB0EC9AE5C4BC6B57590C66AB442AB125D686B1BD043563B1B7B08AEF"
+  },
+  {
+    "Path": "reviewed-source\\src\\DungeonMarketplace.Core\\Contracts.cs",
+    "Bytes": 10452,
+    "Sha256": "4D7B2D68E1C9E6CF5CEEB726D35A23E006F96D5748A58D162945CBCED5EF52A3"
+  },
+  {
+    "Path": "reviewed-source\\src\\DungeonMarketplace.Core\\DungeonMarketplace.Core.csproj",
+    "Bytes": 136,
+    "Sha256": "BCE53F73D28A00EB0C148581E67ED15EC97F5712B2A91CDDA2CBD111404A6857"
+  },
+  {
+    "Path": "reviewed-source\\src\\DungeonMarketplace.Core\\packages.lock.json",
+    "Bytes": 114,
+    "Sha256": "9C7CDDAC1CBB27BE1AE8DD25F5B540E55F28C56879C06134D191E071B4D3ADE2"
+  },
+  {
+    "Path": "reviewed-source\\src\\DungeonMarketplace.Desktop\\app.manifest",
+    "Bytes": 727,
+    "Sha256": "F5137F4DD9B2F7D39211947C889B33C9383C05FC9E5AF9A23D3542940965E18D"
+  },
+  {
+    "Path": "reviewed-source\\src\\DungeonMarketplace.Desktop\\App.xaml",
+    "Bytes": 3963,
+    "Sha256": "08B7F4D676C8F3F1ED4804F9E7CBAC58EFEB244528819173E6AF987B8D16D4A6"
+  },
+  {
+    "Path": "reviewed-source\\src\\DungeonMarketplace.Desktop\\App.xaml.cs",
+    "Bytes": 21654,
+    "Sha256": "6E904A1B45B8B2CAFF0F8674C9B4C9F60AEE2E5071E90DF932C30A0B1FCC46D4"
+  },
+  {
+    "Path": "reviewed-source\\src\\DungeonMarketplace.Desktop\\AuthenticationDialogs.cs",
+    "Bytes": 8041,
+    "Sha256": "8496CA33B680286D779C52447557026423045B9F8ECB0720E48B1CCA2C20D443"
+  },
+  {
+    "Path": "reviewed-source\\src\\DungeonMarketplace.Desktop\\DemoRuntime.cs",
+    "Bytes": 6166,
+    "Sha256": "70962BCA3D8C77CB4EBF1389A8D3C34E9617B9CDC0251A5A713808411E77DA92"
+  },
+  {
+    "Path": "reviewed-source\\src\\DungeonMarketplace.Desktop\\DesktopCampaign.cs",
+    "Bytes": 23248,
+    "Sha256": "E3C83B7B89E8C6660061CFDEF57EBCA37987A41B2841B8DBD5ED7528DAEB9E04"
+  },
+  {
+    "Path": "reviewed-source\\src\\DungeonMarketplace.Desktop\\DevelopmentFaults.cs",
+    "Bytes": 956,
+    "Sha256": "FE23E69B00520FECAF3EB370D01ACFA20AE1DEF2F129D067B41E1A9177D05B11"
+  },
+  {
+    "Path": "reviewed-source\\src\\DungeonMarketplace.Desktop\\DungeonMarketplace.Desktop.csproj",
+    "Bytes": 2249,
+    "Sha256": "1174404982B2F11B2DF30D3BD05871E31808E6CDE794CBA4BA123E1E53ECBCA4"
+  },
+  {
+    "Path": "reviewed-source\\src\\DungeonMarketplace.Desktop\\HomePage.cs",
+    "Bytes": 2526,
+    "Sha256": "EF84AD7809FB7DD2E2B3476D07869B9E8D193A5501AD68D2BD447ECBA537C253"
+  },
+  {
+    "Path": "reviewed-source\\src\\DungeonMarketplace.Desktop\\IdlePage.cs",
+    "Bytes": 5832,
+    "Sha256": "4ED228008F1019B1D2AA5B73F2A60D84B89DB2A5FE6D915D70FDCE4290B4F6AF"
+  },
+  {
+    "Path": "reviewed-source\\src\\DungeonMarketplace.Desktop\\InteractionDesign.cs",
+    "Bytes": 3618,
+    "Sha256": "6EB11FE9EFE92203CFD77306CE7C1D75ED7E09066CC32BFAED00A348ACB2D4E8"
+  },
+  {
+    "Path": "reviewed-source\\src\\DungeonMarketplace.Desktop\\LockerPage.cs",
+    "Bytes": 20827,
+    "Sha256": "7C046108B56B715EB7A8F93A01F797E7C620140D0D73C32BD0B4B3CE6EDA71C9"
+  },
+  {
+    "Path": "reviewed-source\\src\\DungeonMarketplace.Desktop\\MainWindow.xaml",
+    "Bytes": 6007,
+    "Sha256": "0DAF34AD570913B246B88E3A790B21CC183F9E9E5D9AC038473EE0D8986B3E40"
+  },
+  {
+    "Path": "reviewed-source\\src\\DungeonMarketplace.Desktop\\MainWindow.xaml.cs",
+    "Bytes": 14738,
+    "Sha256": "94B7DC997A8725984369335BD5C63BAB8EA74546548294A270FAE7C80159046E"
+  },
+  {
+    "Path": "reviewed-source\\src\\DungeonMarketplace.Desktop\\MarketplacePages.cs",
+    "Bytes": 6464,
+    "Sha256": "BBCC8038B3878C84B5245953E83CB9C72E845151DCD907C9EDF259BC34132E7B"
+  },
+  {
+    "Path": "reviewed-source\\src\\DungeonMarketplace.Desktop\\MarketplaceViewModel.cs",
+    "Bytes": 7405,
+    "Sha256": "911F50FD0237E75986FC5699EB52D8E829EF72C9A816C5DF9E5EF3678D9A2453"
+  },
+  {
+    "Path": "reviewed-source\\src\\DungeonMarketplace.Desktop\\OperationsRuntime.cs",
+    "Bytes": 9081,
+    "Sha256": "4344FFE80B0D2B809839F9C869ACA1EEF8926B92828CC62A4635BF44867F0906"
+  },
+  {
+    "Path": "reviewed-source\\src\\DungeonMarketplace.Desktop\\packages.lock.json",
+    "Bytes": 27156,
+    "Sha256": "5318B23EC4D87D6360C96ED285BB39614902371A016A19C1D2E432ECD82102D5"
+  },
+  {
+    "Path": "reviewed-source\\src\\DungeonMarketplace.Desktop\\SpringPage.cs",
+    "Bytes": 17020,
+    "Sha256": "88E04FF474463C023666EEF94CCDE0197B2D6E3B84E17A0C183EDCB973094C9A"
+  },
+  {
+    "Path": "reviewed-source\\src\\DungeonMarketplace.Desktop\\StaffPage.cs",
+    "Bytes": 17819,
+    "Sha256": "C9B4590EDA95E44B2C5BAE47AEDE48E6D73BF1CC4A539A8F986A0F44450D7592"
+  },
+  {
+    "Path": "reviewed-source\\src\\DungeonMarketplace.Desktop\\TerminalDesign.cs",
+    "Bytes": 2199,
+    "Sha256": "82356D9AF666F5FFFD37956647D3FCB58C334FDD26E167D6F341ABEFDB96CA7D"
+  },
+  {
+    "Path": "reviewed-source\\src\\DungeonMarketplace.Desktop\\VisualMediaCampaign.cs",
+    "Bytes": 6206,
+    "Sha256": "B89400D6525C59DE9B62CB3408310E10A924DE4C82F311B8BDE3342B1A4BFF30"
+  },
+  {
+    "Path": "reviewed-source\\src\\DungeonMarketplace.Integrations\\CatalogMediaCache.cs",
+    "Bytes": 9005,
+    "Sha256": "E5400340D9CF870455DDAC2A175431CC53993B544CAF7EE7750265D904E42EF1"
+  },
+  {
+    "Path": "reviewed-source\\src\\DungeonMarketplace.Integrations\\DndCatalogSource.cs",
+    "Bytes": 13509,
+    "Sha256": "EF6019B794030CBF3F2838B9B16E3D599F41CA7A75A9E55F2786687F1EDD292D"
+  },
+  {
+    "Path": "reviewed-source\\src\\DungeonMarketplace.Integrations\\DungeonMarketplace.Integrations.csproj",
+    "Bytes": 406,
+    "Sha256": "90A937B86DDC0153F46517123038BAC26752BCEDE5D925F8FDBCF85CAE2F8A78"
+  },
+  {
+    "Path": "reviewed-source\\src\\DungeonMarketplace.Integrations\\packages.lock.json",
+    "Bytes": 11170,
+    "Sha256": "FAF853A2FE1291F1E6759B0A8E9E2CC662EA7177E3C4FCAA87571DEA18B15ABD"
+  },
+  {
+    "Path": "reviewed-source\\src\\DungeonMarketplace.Integrations\\PcbCodecs.cs",
+    "Bytes": 5477,
+    "Sha256": "D9C948010160B769A1EBC0C21A9B64CAD40322A8331AE3CCDC9B829DF4EDC961"
+  },
+  {
+    "Path": "reviewed-source\\src\\DungeonMarketplace.Integrations\\SerialControllerAdapter.cs",
+    "Bytes": 16756,
+    "Sha256": "DCFD9907BABEE62ADF97A7C53830461C3967E3A7A78AC17A1FA50FF591C392BA"
+  },
+  {
+    "Path": "reviewed-source\\src\\DungeonMarketplace.Integrations\\SerialPairProbe.cs",
+    "Bytes": 2145,
+    "Sha256": "B5C22D4E665A4E1C200BBC005A82045EC38F808A3DC6FBA8EAA1E662621EE40C"
+  },
+  {
+    "Path": "reviewed-source\\src\\DungeonMarketplace.Persistence\\AccessStore.cs",
+    "Bytes": 25172,
+    "Sha256": "697F3799B9A3B8051FD115B366E98223A57FDB381776791489EA0A5908D2EA0F"
+  },
+  {
+    "Path": "reviewed-source\\src\\DungeonMarketplace.Persistence\\CatalogPersistence.cs",
+    "Bytes": 6131,
+    "Sha256": "BCD1AC8D9CBAA8E4C59DC57B0012E9F6DEFAF0921B3B664E3715EE367265D5EB"
+  },
+  {
+    "Path": "reviewed-source\\src\\DungeonMarketplace.Persistence\\DungeonMarketplace.Persistence.csproj",
+    "Bytes": 535,
+    "Sha256": "A67E1B310F7EC8728B18EC6D0CFFCF9EF02FD0BEFB0E5CB2E8E2E87BC5F8430D"
+  },
+  {
+    "Path": "reviewed-source\\src\\DungeonMarketplace.Persistence\\FreshDemoProvisioner.cs",
+    "Bytes": 5477,
+    "Sha256": "C80E9447CA0F89FA364A6E2D57D08F23226943AFAA48789015AB3E068A1FBE44"
+  },
+  {
+    "Path": "reviewed-source\\src\\DungeonMarketplace.Persistence\\IdentityKeys.cs",
+    "Bytes": 7201,
+    "Sha256": "8C4BF5FAD472E1D3437EA13849C00DB0012026692D5C6610ACDCFD8A36E8242F"
+  },
+  {
+    "Path": "reviewed-source\\src\\DungeonMarketplace.Persistence\\Marketplace.Fulfillment.cs",
+    "Bytes": 32087,
+    "Sha256": "49B924B57D06423EAF73A20249E698793B73C6F32B01FB35E806D78C56C4909D"
+  },
+  {
+    "Path": "reviewed-source\\src\\DungeonMarketplace.Persistence\\Marketplace.Identity.cs",
+    "Bytes": 12808,
+    "Sha256": "7D2BF3FEE419EDADC8D806AF62082F844AD695D2E3E2BDE25A410BCDBA097D17"
+  },
+  {
+    "Path": "reviewed-source\\src\\DungeonMarketplace.Persistence\\Marketplace.Inventory.cs",
+    "Bytes": 18704,
+    "Sha256": "49A7EEC0A802AF2C8C3813D8FEE58C00973136632ED6A9A50C6549CD6784FDC9"
+  },
+  {
+    "Path": "reviewed-source\\src\\DungeonMarketplace.Persistence\\Marketplace.Operations.cs",
+    "Bytes": 4672,
+    "Sha256": "B7033D01C01F05DFEF3B885F79E5B1408BEFD1EB26F7E8AD67E864C376FAEC44"
+  },
+  {
+    "Path": "reviewed-source\\src\\DungeonMarketplace.Persistence\\Marketplace.SyncControl.cs",
+    "Bytes": 1827,
+    "Sha256": "D57C3C36A3673BDB2E100F3D7AE0BF198A38FE404FEB63E9177920AD8E64908A"
+  },
+  {
+    "Path": "reviewed-source\\src\\DungeonMarketplace.Persistence\\Marketplace.Validation.cs",
+    "Bytes": 3943,
+    "Sha256": "59D903D094BC7D297A5F15F029E7730E9821E9894C2D8330698948508E57E614"
+  },
+  {
+    "Path": "reviewed-source\\src\\DungeonMarketplace.Persistence\\Marketplace.Wallet.cs",
+    "Bytes": 6652,
+    "Sha256": "8C0835801250AD82A0B3E29FA689112076651A61EC5A7E36090E017900CBE04B"
+  },
+  {
+    "Path": "reviewed-source\\src\\DungeonMarketplace.Persistence\\packages.lock.json",
+    "Bytes": 11847,
+    "Sha256": "1CB1D087A38C4B18D8CF891E12D632E4195176FDCFC607F70F7FC3D95DE98D35"
+  },
+  {
+    "Path": "reviewed-source\\src\\DungeonMarketplace.Persistence\\Schema\\AccessUpgradeV2.sql",
+    "Bytes": 1236,
+    "Sha256": "D879B6131198F1C0B32E3B6A7A9EFBCB2963F1C93B6264320D42D1005699EEF8"
+  },
+  {
+    "Path": "reviewed-source\\src\\DungeonMarketplace.Persistence\\Schema\\AccessV1.sql",
+    "Bytes": 8455,
+    "Sha256": "A04FF049D8899074F019617E251C2AAA7836A616F66262B676F9535F6B87BC5F"
+  },
+  {
+    "Path": "reviewed-source\\src\\DungeonMarketplace.Persistence\\Schema\\AccessV2.sql",
+    "Bytes": 9691,
+    "Sha256": "ACF8B4F7A36A62E26CB39B4520B13EFFDC2CC87C81EC240740B263E0FB86408C"
+  },
+  {
+    "Path": "reviewed-source\\src\\DungeonMarketplace.Persistence\\Schema\\CatalogSchemaRows.cs",
+    "Bytes": 1213,
+    "Sha256": "8FF2DA681AAA98011CEEAB9C6ABBD5BF636ABE7B552854C70094451DFB350C8F"
+  },
+  {
+    "Path": "reviewed-source\\src\\DungeonMarketplace.Persistence\\Schema\\RowModels.cs",
+    "Bytes": 9817,
+    "Sha256": "2F33246CC4466C7E369B54CE8B46835DA29245AA79799B81A7598B3C339C3510"
+  },
+  {
+    "Path": "reviewed-source\\src\\DungeonMarketplace.Persistence\\Schema\\SqlUpgradeV2.sql",
+    "Bytes": 1322,
+    "Sha256": "DE41380002AEB4F91D449F8BB2DAB3EC8E367951F68C3CDB23C1242FBF074D5A"
+  },
+  {
+    "Path": "reviewed-source\\src\\DungeonMarketplace.Persistence\\Schema\\SqlV1.sql",
+    "Bytes": 8017,
+    "Sha256": "BC9F8A6D03F920F282BB7CA625A124F429BD54E695DF444260B1D924C6810100"
+  },
+  {
+    "Path": "reviewed-source\\src\\DungeonMarketplace.Persistence\\Schema\\SqlV2.sql",
+    "Bytes": 9339,
+    "Sha256": "03DD8A702A9C564C2A6684A9A0FC2598377C86611755F0B46F7C7B3738554DB8"
+  },
+  {
+    "Path": "reviewed-source\\src\\DungeonMarketplace.Persistence\\SqlCatalogVariants.cs",
+    "Bytes": 3776,
+    "Sha256": "3383A38EB38984E9934D0B356CF97A9E66E808313984A14863CEE54BD4F915A9"
+  },
+  {
+    "Path": "reviewed-source\\src\\DungeonMarketplace.Persistence\\SqlEventSink.cs",
+    "Bytes": 22309,
+    "Sha256": "D841E032ADBF32A99AD46111F6DE6C1D2A9DCB3EEAAA0DF9435826C9D3AD8F3E"
+  },
+  {
+    "Path": "reviewed-source\\src\\DungeonMarketplace.Persistence\\SqlSchemaMaintenance.cs",
+    "Bytes": 3017,
+    "Sha256": "0E6A413EF27B1FE7DE2D77A609E695591BB4CE9F010BF9F3B2BC344966A41534"
+  },
+  {
+    "Path": "reviewed-source\\src\\DungeonMarketplace.Persistence\\SyncService.cs",
+    "Bytes": 16484,
+    "Sha256": "A68BEC508F98CDCF025BE3C80E29F939EC79199CE4DBC1754AE07B33C29974DA"
+  },
+  {
+    "Path": "reviewed-source\\src\\DungeonMarketplace.Persistence\\TerminalWriterLease.cs",
+    "Bytes": 2375,
+    "Sha256": "706E39E20AF8B2929F1C399BE6A57C5809E231C27A53C463B9CD4B6AEF76020E"
+  },
+  {
+    "Path": "scene-matrix.json",
+    "Bytes": 47197,
+    "Sha256": "FD7AC2F165F6590F70FBD87D679F006C491E52B214C83D4B6DD5165856A2008F"
+  },
+  {
+    "Path": "signup-max\\application-cleanup.json",
+    "Bytes": 180,
+    "Sha256": "D42FB354B52BD80DE3FECFF0447CFD2A4FCEED06FA7E0B428174E4601CFE4B1A"
+  },
+  {
+    "Path": "signup-max\\application-smoke.json",
+    "Bytes": 5120,
+    "Sha256": "74485E3FE2FA4BE37195CD31266B38820117226CDB45EDDB560B5AEE3B642963"
+  },
+  {
+    "Path": "signup-max\\idle-media-lifecycle.json",
+    "Bytes": 2139,
+    "Sha256": "7B72B6E7487C668EA0C81689DB1308AC633FD62B3B55AEE4FD5FDD3930ED369E"
+  },
+  {
+    "Path": "signup-max\\launch.json",
+    "Bytes": 372,
+    "Sha256": "0209CA9C594A8671F1488A06ACDFC3393552CC7C88528B3BA20D9308B03B6FFF"
+  },
+  {
+    "Path": "signup-max\\locker-read-only-state.json",
+    "Bytes": 357,
+    "Sha256": "E0B16CB05ABAA2DCBCA9FA5E01225857444FF40D7BA53B64930E8301D46B67E9"
+  },
+  {
+    "Path": "signup-max\\native.jpg",
+    "Bytes": 115129,
+    "Sha256": "50B2CE4AE3CC67336FA77B1C1282FDB82394FBC8123A967309338DF5975B7B7C"
+  },
+  {
+    "Path": "signup-max\\native.jpg.accessibility.txt",
+    "Bytes": 4371,
+    "Sha256": "BC0C91FFE20C00880DE5FF163E8425F961FD2B3D1A91FBC7428378FC92B068BC"
+  },
+  {
+    "Path": "signup-max\\native.jpg.json",
+    "Bytes": 612,
+    "Sha256": "391FB84D96B9E4D481139DED2032B69034B7A5E0F657E77021837E3E42286071"
+  },
+  {
+    "Path": "signup-max\\visual-selection-final.json",
+    "Bytes": 7657,
+    "Sha256": "DB1AA52CD834338BFAEF2008AA16D903AC8E650DED475FAC907A95F7361E1D6C"
+  },
+  {
+    "Path": "signup-max\\visual-selection-initial.json",
+    "Bytes": 7657,
+    "Sha256": "687FCC37357599BEBC5C332222FF25CD952A65866EF950528AAB2501DF994678"
+  },
+  {
+    "Path": "signup-max\\visual-selection-live.json",
+    "Bytes": 7657,
+    "Sha256": "CE9232D4DAC88494221B1131ECE1AAA8C446FA1FC621C63807FE5EE9B09848B6"
+  },
+  {
+    "Path": "signup-min\\application-cleanup.json",
+    "Bytes": 179,
+    "Sha256": "7C706F0B02EFB634274992615909C517568C388E7E06BBCABB97CC9698F68CB4"
+  },
+  {
+    "Path": "signup-min\\application-smoke.json",
+    "Bytes": 5118,
+    "Sha256": "521136FF8101C292DA3C2D54886D840A377FA4F6BDCB2AB93F6B1819C7964318"
+  },
+  {
+    "Path": "signup-min\\idle-media-lifecycle.json",
+    "Bytes": 2139,
+    "Sha256": "29814C89BE111CEED479483B6D4BFA9D51A4CA8FC650A82AEEB28513F1E44268"
+  },
+  {
+    "Path": "signup-min\\launch.json",
+    "Bytes": 379,
+    "Sha256": "B71327D1A9E7DCDD8079F3BEA9549747BB4D30EA4FB62DEE2E903851FA727269"
+  },
+  {
+    "Path": "signup-min\\locker-read-only-state.json",
+    "Bytes": 357,
+    "Sha256": "6F30E51B2B158F5497D05AA0294D13048AAB869E98F299E950053B0771D82758"
+  },
+  {
+    "Path": "signup-min\\native.jpg",
+    "Bytes": 55942,
+    "Sha256": "759F355BF90C1A20D7042120B205F0D8CFFE34EE3ED64DCDFAE7E44A84A061E1"
+  },
+  {
+    "Path": "signup-min\\native.jpg.accessibility.txt",
+    "Bytes": 4963,
+    "Sha256": "EC71B8D0A5FC008C568F89E73B4FCDBF54306976E1E4AD4AF8C5C23A4AA69860"
+  },
+  {
+    "Path": "signup-min\\native.jpg.json",
+    "Bytes": 610,
+    "Sha256": "B31DDC27234AB596D571B0D33679EB23FC3F3EF5F344762A263E11B7F48DE38F"
+  },
+  {
+    "Path": "signup-min\\visual-selection-final.json",
+    "Bytes": 8363,
+    "Sha256": "EC0668B6A6AAC0E1D5323368A80398640C7DFA0873562A72829B14C6DB63CE04"
+  },
+  {
+    "Path": "signup-min\\visual-selection-initial.json",
+    "Bytes": 8363,
+    "Sha256": "0524C535783657372FE0457FA039483D9B60CFFE859C5222F7A3ADDF49A31C0F"
+  },
+  {
+    "Path": "signup-min\\visual-selection-live.json",
+    "Bytes": 8363,
+    "Sha256": "04628F7260A32F3BD6F9D9D82DAB003BB4FD6E66297B5E996ED320F02C8A69E4"
+  },
+  {
+    "Path": "smoke-summary.json",
+    "Bytes": 1941,
+    "Sha256": "F12DB075C7639959EF4A6F7399E24D0453BDFC57E8DCFADBF83C2C483BEAC04D"
+  },
+  {
+    "Path": "source-manifest.json",
+    "Bytes": 12035,
+    "Sha256": "74B0ABFD55DF973BE76AC0C3A2C1093207ED570F70B2EA1F76C240648B425B39"
+  },
+  {
+    "Path": "spring-max\\application-cleanup.json",
+    "Bytes": 180,
+    "Sha256": "9425E1F9DB9675E9E54D3AB90A54D5FA4FB0A255BE42873CE6F1C81B8717A698"
+  },
+  {
+    "Path": "spring-max\\application-smoke.json",
+    "Bytes": 5119,
+    "Sha256": "DB3521CAA57BAB49A48DDF8C1F34A4FB8E4AA5DCBCF9E7FE7A932B88F047E0D5"
+  },
+  {
+    "Path": "spring-max\\idle-media-lifecycle.json",
+    "Bytes": 2138,
+    "Sha256": "554C74995E092E69269F03B77938C337032012276EA633F958A6EE1D4857A3CB"
+  },
+  {
+    "Path": "spring-max\\launch.json",
+    "Bytes": 372,
+    "Sha256": "E0535410E8AFECEFDD582BE3466FA7ADD41FC8606990A627E8AD082F701753ED"
+  },
+  {
+    "Path": "spring-max\\locker-read-only-state.json",
+    "Bytes": 357,
+    "Sha256": "97CB6E40DF8E6045C69BEDE52F378B31EA08D2DF7B8CBB5ADFFCDD1C2550393A"
+  },
+  {
+    "Path": "spring-max\\native.jpg",
+    "Bytes": 115106,
+    "Sha256": "F7EB1947A807E897E5D576AAB7CFA9320CDFB03DB51791179ABA2481236FB770"
+  },
+  {
+    "Path": "spring-max\\native.jpg.accessibility.txt",
+    "Bytes": 2328,
+    "Sha256": "559EEF3B3B94C04CE978713F742E9DA9B9E0C505FD5512A0AEF98559D8341962"
+  },
+  {
+    "Path": "spring-max\\native.jpg.json",
+    "Bytes": 611,
+    "Sha256": "8133F74403C8DBCDB1FD92879602FB1FFC474182EAF8783675E5D53E90A9CCD3"
+  },
+  {
+    "Path": "spring-max\\spring-draft-state.json",
+    "Bytes": 661,
+    "Sha256": "961A5F90E035DA09AE57FEABE81482898C3EE87EF94A049482CDAB839F051DD5"
+  },
+  {
+    "Path": "spring-max\\visual-selection-final.json",
+    "Bytes": 5717,
+    "Sha256": "ACE6B38E0E9BCA80B73200124366F8D13CD83874B0AE2DDD08644FC34E5DE608"
+  },
+  {
+    "Path": "spring-max\\visual-selection-initial.json",
+    "Bytes": 5717,
+    "Sha256": "64B0F1ECF85C6AB88FB80970F4EC43A099A544FE8C1D790E949055D0A9265B92"
+  },
+  {
+    "Path": "spring-max\\visual-selection-live.json",
+    "Bytes": 5717,
+    "Sha256": "B7E44258269B5D5E09DC6DB57ED52EEDE4E8503C60C341D2D31173DEF110C01E"
+  },
+  {
+    "Path": "spring-min\\after-wheel-state.json",
+    "Bytes": 9742,
+    "Sha256": "4135937D3E1F20E5089ABB12203561604697C904756782DB98261FCA4C31693B"
+  },
+  {
+    "Path": "spring-min\\after-wheel.jpg",
+    "Bytes": 62705,
+    "Sha256": "DC4FF2126022EE47581FFB7C444BD0BE13F036F5238E72842D15C5D1A398E933"
+  },
+  {
+    "Path": "spring-min\\after-wheel.jpg.accessibility.txt",
+    "Bytes": 2519,
+    "Sha256": "926E9BD7D6F982AEBB41CF595A3450FE1250A21CC57F40B7CDD166E71F86A5F2"
+  },
+  {
+    "Path": "spring-min\\after-wheel.jpg.json",
+    "Bytes": 610,
+    "Sha256": "F46D1DB26B857934F82943F0A5E3AD79B127A42CB97E62CB0718A18430E1930B"
+  },
+  {
+    "Path": "spring-min\\application-cleanup.json",
+    "Bytes": 180,
+    "Sha256": "4948D85742A36EA38402576E15C3B5C86705AEDBD4D88C883C430D5B4D679C1B"
+  },
+  {
+    "Path": "spring-min\\application-smoke.json",
+    "Bytes": 5120,
+    "Sha256": "053D0F9ABC3DEFE1C3A84D4B40C9BA6725493D5E5F98DC7F617C26BBC68AA32D"
+  },
+  {
+    "Path": "spring-min\\before-wheel.jpg",
+    "Bytes": 62944,
+    "Sha256": "5F857F86677D819369B68E1343DE424BE8D7971DB814E01826CAC9645ED6A87E"
+  },
+  {
+    "Path": "spring-min\\before-wheel.jpg.accessibility.txt",
+    "Bytes": 2517,
+    "Sha256": "7B3188398010A3A4A5BCE1406BA63AAB754DDFA858E29D24AB51959A9DAE9C00"
+  },
+  {
+    "Path": "spring-min\\before-wheel.jpg.json",
+    "Bytes": 610,
+    "Sha256": "C8F2F231CF4826600022807D5ECA4F255A0C568325BB41A67DE1EC05B50CEA70"
+  },
+  {
+    "Path": "spring-min\\idle-media-lifecycle.json",
+    "Bytes": 2139,
+    "Sha256": "0FFB4A5278B5797E6E8B17BF4DF001B2AF613C7C64DE3CEC2FA6C9B38317D15F"
+  },
+  {
+    "Path": "spring-min\\launch.json",
+    "Bytes": 75,
+    "Sha256": "5C71530013A1F9BB9305E079D4A287D94416E4A0C4C0258DB62BE7B3285024DC"
+  },
+  {
+    "Path": "spring-min\\locker-read-only-state.json",
+    "Bytes": 357,
+    "Sha256": "57AF39C8A255A1115620D0978BD65B644262AE1FFF8169A170BC06832CF3EDF9"
+  },
+  {
+    "Path": "spring-min\\pinned-wheel-result.json",
+    "Bytes": 523,
+    "Sha256": "5134D569877F9ABC37633A8340E5597FA29FCBD76BB39E74EAB9BFA9980D0D10"
+  },
+  {
+    "Path": "spring-min\\spring-draft-state.json",
+    "Bytes": 661,
+    "Sha256": "961A5F90E035DA09AE57FEABE81482898C3EE87EF94A049482CDAB839F051DD5"
+  },
+  {
+    "Path": "spring-min\\visual-selection-final.json",
+    "Bytes": 9742,
+    "Sha256": "31FD15C5A889627598AC10E37033C58458045FC7734BD83372F4DB23EEF879D0"
+  },
+  {
+    "Path": "spring-min\\visual-selection-initial.json",
+    "Bytes": 5948,
+    "Sha256": "0E97C80E2FAC874BFBD1597461759B020C10D2095E99778FF0B8F4C5B3617235"
+  },
+  {
+    "Path": "spring-min\\visual-selection-live.json",
+    "Bytes": 9742,
+    "Sha256": "18486BAD0ECAF9030F134606DF0CFCF081807C3DFD571032A8D41457EC07A613"
+  },
+  {
+    "Path": "sql-closure.json",
+    "Bytes": 143,
+    "Sha256": "1F947A3C55C347A8D109CA4C23AF748538AC22E3C82D15880BFBA92EBFD90AC2"
+  },
+  {
+    "Path": "visual-wave-report.md",
+    "Bytes": 13726,
+    "Sha256": "41F960F67E92F875957E4A34618B30B5CCE07A489480DCD5CC7258E6DA7B7B4A"
+  },
+  {
+    "Path": "visual-wave-summary.json",
+    "Bytes": 4708,
+    "Sha256": "A31E721819597584BF5C02124E1849D383C89EA5FC7B1FA93FB02772E0E7B863"
+  }
+]

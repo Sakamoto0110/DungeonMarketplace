@@ -1,0 +1,12 @@
+{
+  "Utc": "2026-11-28T09:39:19.3265695+00:00",
+  "Sql": {
+    "DatabaseName": "DungeonMarketplace_FreshDemo_e31343fff38a4271",
+    "DatabaseState": "ONLINE",
+    "ScopedSessions": 0
+  },
+  "SharedContainer": "running",
+  "Runtime": [],
+  "Passed": true,
+  "Scope": "SELECT-only sys.databases/sys.dm_exec_sessions and container status inspection. Existing credential environment restored. Runtime filtering is limited to the consumer repository path, excluding unrelated NekoLib smoke processes. No server/container stop, database reset or product input."
+}

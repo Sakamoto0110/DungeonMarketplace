@@ -1,0 +1,79 @@
+{
+  "Passed": true,
+  "BusinessWrites": 0,
+  "ProtectedFilesEqual": 3,
+  "LocalBusinessSetsEqual": [
+    "AccountRow",
+    "LedgerRow",
+    "HoldRow",
+    "PurchaseRow",
+    "UnitRow",
+    "AttemptRow",
+    "MovementRow",
+    "ResolutionRow",
+    "OperationRow",
+    "ProductRow",
+    "ExemplarRow",
+    "SchemaRow",
+    "PriceRow",
+    "EvidenceRow",
+    "SlotOfferRow",
+    "CurrentFreshFeatureRow"
+  ],
+  "SetDeltas": [
+    {
+      "Provider": "Local",
+      "Set": "SlotRow",
+      "Before": 41,
+      "After": 41
+    },
+    {
+      "Provider": "Local",
+      "Set": "OutboxRow",
+      "Before": 27,
+      "After": 28
+    },
+    {
+      "Provider": "Local",
+      "Set": "AuditRow",
+      "Before": 17,
+      "After": 18
+    },
+    {
+      "Provider": "Remote",
+      "Set": "DmpInbox",
+      "Before": 27,
+      "After": 28
+    },
+    {
+      "Provider": "Remote",
+      "Set": "DmpSlotRow",
+      "Before": 1,
+      "After": 1
+    },
+    {
+      "Provider": "Remote",
+      "Set": "DmpAuditRow",
+      "Before": 17,
+      "After": 18
+    }
+  ],
+  "NormalRecoveryEvents": [
+    {
+      "EventId": "fa095f1e-e31f-4260-8d6e-741e53421983",
+      "TransactionId": "9fcb740c-22b8-4ddf-a32d-ceb5f03a89d7",
+      "StreamId": "slot:faa799c0-62be-4512-a91c-896c00e843fd",
+      "StreamVersion": 9,
+      "EventType": "ConservativeReuseDeadline",
+      "OperationId": "4627adc9-3a64-4cc9-bb1f-797a9020462d",
+      "PayloadHash": "3b4aaeb2ca2e02fe1b32ec7878c1c453d5de3c3c0562171e391c76a1e5fa1d59",
+      "State": 2,
+      "Attempts": 1
+    }
+  ],
+  "LocalEvents": 28,
+  "SqlReceipts": 28,
+  "Accounts": 4,
+  "LedgerRows": 2,
+  "LedgerSum": 950
+}

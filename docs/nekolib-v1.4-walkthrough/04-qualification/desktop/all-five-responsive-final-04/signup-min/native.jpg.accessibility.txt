@@ -1,0 +1,129 @@
+Window: "NEKO MARKETPLACE — Demonstração", App: DungeonMarketplace.Desktop.exe.
+	0 window NEKO MARKETPLACE — Demonstração Secondary Actions: Raise
+		1 title bar (settable, string) Value: NEKO MARKETPLACE — Demonstração
+			2 menu bar System ID: MenuBar
+				3 menu item System
+			4 button Minimize
+			5 button Maximize
+			6 button Close
+		7 text (disabled) N
+		8 text (disabled) NEKO
+		9 text (disabled) MARKETPLACE
+		10 button (disabled) ♙ Entrar ID: AccountButton
+			11 text (disabled) ♙ Entrar
+		12 text (disabled) POSTO DA GUILDA · TERMINAL 01
+		13 text (disabled) DEMONSTRAÇÃO
+		21 button (disabled) ID: SpringModeButton
+			22 text (disabled) ♧
+			23 text (disabled) Spring
+			24 text (disabled) Suprimentos
+		25 button (disabled) ID: LockerModeButton
+			26 text (disabled) ▦
+			27 text (disabled) Locker
+			28 text (disabled) Exemplares
+		29 button (disabled) ← Voltar ID: BackButton
+			30 text (disabled) ← Voltar
+		31 button (disabled) ⌂ Início
+			32 text (disabled) ⌂ Início
+		33 button (disabled) ♙ Minha conta
+			34 text (disabled) ♙ Minha conta
+		35 text (disabled) AMBIENTE DE DEMONSTRAÇÃO
+		36 button (disabled) ↓
+			37 text (disabled) ↓
+		38 button (disabled) ⌁ Sistema ID: StaffButton
+			39 text (disabled) ⌁ Sistema
+		40 custom (disabled) ID: SpringPage
+			41 text (disabled) SUPRIMENTOS DE AVENTURA
+			42 button (disabled) Atualizar
+				43 text (disabled) Atualizar
+			44 text (disabled) Prepare sua jornada.
+			45 pane (disabled)
+				46 button (disabled) Canal S1 • Oil of Etherealness selecionado
+					47 text (disabled) ♧
+					48 text (disabled) CANAL S1
+					49 text (disabled) Oil of Etherealness
+					50 text (disabled) Suprimento · retirada por unidade
+					51 text (disabled) 6 disponíveis
+					52 text (disabled) 10 créditos
+				53 button (disabled) Canal S2 • vazio
+					54 text (disabled) ♧
+					55 text (disabled) CANAL S2
+					56 text (disabled) Canal sem produto
+					57 text (disabled) Aguardando preparação da equipe
+					58 text (disabled) 0 disponíveis
+					59 text (disabled) —
+				60 button (disabled) Canal S3 • vazio
+					61 text (disabled) ♧
+					62 text (disabled) CANAL S3
+					63 text (disabled) Canal sem produto
+					64 text (disabled) Aguardando preparação da equipe
+					65 text (disabled) 0 disponíveis
+					66 text (disabled) —
+				67 scroll bar (disabled) Value: 0 ID: VerticalScrollBar
+					68 button (disabled) ID: PART_LineUpButton
+					69 button (disabled) ID: PageUp
+					70 button (disabled) ID: PageDown
+					71 thumb (disabled)
+					72 button (disabled) ID: PART_LineDownButton
+			73 text (disabled) SUA SELEÇÃO
+			74 text (disabled) Oil of Etherealness
+			75 button (disabled) −
+				76 text (disabled) −
+			77 text field (edit) (disabled, settable, string) Value: 2
+			78 button (disabled) +
+				79 text (disabled) +
+			80 text (disabled) Quantidade
+			81 button (disabled) Comprar seleção →
+				82 text (disabled) Comprar seleção →
+			83 text (disabled) 20 créditos
+		84 custom (disabled) ID: LoginDialog
+			85 button (disabled) ×
+				86 text (disabled) ×
+			87 text (disabled) CONTA
+			88 text (disabled) Entre na sua conta.
+			89 pane (disabled)
+				90 text (disabled) Nome de usuário
+				91 text field (edit) (disabled, settable, string) Nome de usuário Value: aventureiro_demo
+				92 text (disabled) Senha
+				93 text field (edit) (disabled, settable, string) Senha
+				94 scroll bar (disabled) Value: 0 ID: VerticalScrollBar
+					95 button (disabled) ID: PART_LineUpButton
+					96 button (disabled) ID: PageUp
+					97 button (disabled) ID: PageDown
+					98 thumb (disabled)
+					99 button (disabled) ID: PART_LineDownButton
+			100 button (disabled) Cancelar
+				101 text (disabled) Cancelar
+			102 button (disabled) Entrar
+				103 text (disabled) Entrar
+			104 button (disabled) Criar conta
+				105 text (disabled) Criar conta
+		106 custom ID: RegistrationDialog
+			107 button ×
+				108 text ×
+			109 text CADASTRO DE CLIENTE
+			110 text Crie sua conta.
+			111 pane
+				112 text Nome pessoal
+				113 text field (edit) (settable, string) Nome pessoal Value: Aventureiro de demonstração
+				114 text Nome de usuário
+				115 text field (edit) (settable, string) Nome de usuário Value: aventureiro_demo
+				116 text E-mail
+				117 text field (edit) (settable, string) E-mail Value: aventureiro.demo@example.com
+				118 text Senha
+				119 text field (edit) (settable, string) Senha
+				120 scroll bar (settable, float) Value: 0 ID: VerticalScrollBar
+					121 button (disabled) ID: PART_LineUpButton
+					122 button (disabled) ID: PageUp
+					123 button (disabled) ID: PageDown
+					124 thumb (disabled)
+					125 button (disabled) ID: PART_LineDownButton
+			126 button Já tenho conta
+				127 text Já tenho conta
+			128 button Criar e entrar
+				129 text Criar e entrar
+			130 text Ao criar sua conta, você recebe 1.000 créditos.
+
+Document text: ```
+●●●●●●●●●●●●●●●●●
+```

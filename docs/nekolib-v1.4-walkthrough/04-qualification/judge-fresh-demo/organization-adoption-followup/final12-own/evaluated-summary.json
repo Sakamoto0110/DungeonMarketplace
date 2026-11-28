@@ -1,0 +1,82 @@
+[
+  {
+    "Project": "DungeonMarketplace.Core.csproj",
+    "AuthoredCompile": 12,
+    "TotalCompile": 12,
+    "Missing": 0,
+    "DuplicateFullPaths": 0,
+    "Linked": 0,
+    "TargetFramework": "net9.0-windows",
+    "PlatformTarget": "x64"
+  },
+  {
+    "Project": "DungeonMarketplace.Desktop.csproj",
+    "AuthoredCompile": 49,
+    "TotalCompile": 49,
+    "Missing": 0,
+    "DuplicateFullPaths": 0,
+    "Linked": 0,
+    "TargetFramework": "net9.0-windows",
+    "PlatformTarget": "x64"
+  },
+  {
+    "Project": "DungeonMarketplace.Integrations.csproj",
+    "AuthoredCompile": 5,
+    "TotalCompile": 5,
+    "Missing": 0,
+    "DuplicateFullPaths": 0,
+    "Linked": 0,
+    "TargetFramework": "net9.0-windows",
+    "PlatformTarget": "x64"
+  },
+  {
+    "Project": "DungeonMarketplace.Persistence.csproj",
+    "AuthoredCompile": 22,
+    "TotalCompile": 22,
+    "Missing": 0,
+    "DuplicateFullPaths": 0,
+    "Linked": 0,
+    "TargetFramework": "net9.0-windows",
+    "PlatformTarget": "x64"
+  },
+  {
+    "Project": "DungeonMarketplace.Core.Data.Tests.csproj",
+    "AuthoredCompile": 16,
+    "TotalCompile": 16,
+    "Missing": 0,
+    "DuplicateFullPaths": 0,
+    "Linked": 0,
+    "TargetFramework": "net9.0-windows",
+    "PlatformTarget": "x64"
+  },
+  {
+    "Project": "DungeonMarketplace.AdoptionProbe.csproj",
+    "AuthoredCompile": 4,
+    "TotalCompile": 4,
+    "Missing": 0,
+    "DuplicateFullPaths": 0,
+    "Linked": 0,
+    "TargetFramework": "net9.0-windows",
+    "PlatformTarget": "x64"
+  },
+  {
+    "Project": "DungeonMarketplace.FoundationProbe.csproj",
+    "AuthoredCompile": 4,
+    "TotalCompile": 4,
+    "Missing": 0,
+    "DuplicateFullPaths": 0,
+    "Linked": 0,
+    "TargetFramework": "net9.0-windows",
+    "PlatformTarget": "x64"
+  },
+  {
+    "Project": "DungeonMarketplace.FunctionalProbe.csproj",
+    "AuthoredCompile": 1,
+    "TotalCompile": 1,
+    "Missing": 0,
+    "DuplicateFullPaths": 0,
+    "Linked": 0,
+    "TargetFramework": "net9.0-windows",
+    "PlatformTarget": "x64"
+  }
+]

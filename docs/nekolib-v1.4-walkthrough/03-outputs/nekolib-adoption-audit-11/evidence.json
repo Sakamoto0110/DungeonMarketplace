@@ -1,0 +1,536 @@
+{
+  "release": "fresh-demo-delivery-20261125-11",
+  "pinnedVersion": "1.4.0",
+  "target": "net9.0-windows / win-x64",
+  "reverified": {
+    "archivedInputCount": 154,
+    "publishedFileCount": 76,
+    "pinnedPublicDocuments": 17,
+    "hashMismatches": 0,
+    "sha256": {
+      "archivedInputManifest": "D72B37E4AD8090C289AB5326530D6201F5625E28FE99D8C7FA3BD4A4F40B8FC0",
+      "publicationManifest": "7D477F2648EEEE167B70FED8677C30A74FCF830539E66B14105FDE44DCE6E685",
+      "pinnedDocsManifest": "0EEEAB805A31CC477D1DCB944500B5C22B42B57F55D5438A759D42BEA86DF60D",
+      "desktopAssembly": "DCBACC60883E53F0138815301BEB3F9E549300EF8A022196612A55B0E6475FEA"
+    }
+  },
+  "typeBreadth": {
+    "method": "ECMA-335 metadata only. Form distinct pairs of assembly and qualified type name from TypeRef rows in four frozen consumer DLLs. Intersect with top-level public types and nested public types in publicly visible containers in the 14 published module DLLs. Count each generic definition once. No forwarded types in these modules. Compiled qualification paths are included. This is neither a call count nor runtime coverage.",
+    "publicTypes": 273,
+    "distinctReferencedPublicTypes": 96,
+    "percentage": 35.2,
+    "consumers": [
+      "DungeonMarketplace.Core",
+      "DungeonMarketplace.Desktop",
+      "DungeonMarketplace.Integrations",
+      "DungeonMarketplace.Persistence"
+    ],
+    "modules": [
+      {
+        "name": "NekoLib.Core",
+        "exported": 24,
+        "referenced": 15,
+        "types": [
+          "NekoLib.Core.Inspection.IInspectionRecorder",
+          "NekoLib.Core.Inspection.IInspectionSnapshotSource",
+          "NekoLib.Core.Inspection.InspectionSnapshot",
+          "NekoLib.Core.Logging.ILogFlusher",
+          "NekoLib.Core.Logging.ILogSink",
+          "NekoLib.Core.Logging.ILogSnapshotSource",
+          "NekoLib.Core.Logging.ILogger",
+          "NekoLib.Core.Logging.LogEntry",
+          "NekoLib.Core.Logging.LogLevel",
+          "NekoLib.Core.Telemetry.ITelemetry",
+          "NekoLib.Core.Telemetry.ITelemetryOperation",
+          "NekoLib.Core.Telemetry.ITelemetrySink",
+          "NekoLib.Core.Telemetry.ITelemetrySnapshotSource",
+          "NekoLib.Core.Telemetry.TelemetryOperation",
+          "NekoLib.Core.Telemetry.TelemetryOutcome"
+        ],
+        "exportedOrForwardedRows": 0
+      },
+      {
+        "name": "NekoLib.Data",
+        "exported": 63,
+        "referenced": 11,
+        "types": [
+          "NekoLib.Data.Connection.DbConnectionAbstractFactory`1",
+          "NekoLib.Data.Connection.DbConnectionFactoryOwnership",
+          "NekoLib.Data.Connection.IDbConnectionFactory",
+          "NekoLib.Data.DatabaseGatewayOptions",
+          "NekoLib.Data.DbParameterSpec",
+          "NekoLib.Data.DbSession",
+          "NekoLib.Data.Gateway.DatabaseGateway",
+          "NekoLib.Data.Query.AccessQueryTranslator",
+          "NekoLib.Data.Query.IDbQueryTranslator",
+          "NekoLib.Data.Query.QueryExecutionContext",
+          "NekoLib.Data.Query.SqlServerQueryTranslator"
+        ],
+        "exportedOrForwardedRows": 0
+      },
+      {
+        "name": "NekoLib.Devices",
+        "exported": 17,
+        "referenced": 3,
+        "types": [
+          "NekoLib.Devices.Core.Abstractions.SerialConfig",
+          "NekoLib.Devices.Core.Transport.ICommTransport",
+          "NekoLib.Devices.Core.Transport.SerialCommTransport"
+        ],
+        "exportedOrForwardedRows": 0
+      },
+      {
+        "name": "NekoLib.Diagnostics",
+        "exported": 7,
+        "referenced": 5,
+        "types": [
+          "NekoLib.Diagnostics.CrashBundleFailedEventArgs",
+          "NekoLib.Diagnostics.CrashBundleWrittenEventArgs",
+          "NekoLib.Diagnostics.CrashDumpLevel",
+          "NekoLib.Diagnostics.CrashHandler",
+          "NekoLib.Diagnostics.CrashHandlerOptions"
+        ],
+        "exportedOrForwardedRows": 0
+      },
+      {
+        "name": "NekoLib.Diagnostics.Windows",
+        "exported": 2,
+        "referenced": 1,
+        "types": [
+          "NekoLib.Diagnostics.Windows.WindowsCrash"
+        ],
+        "exportedOrForwardedRows": 0
+      },
+      {
+        "name": "NekoLib.Http",
+        "exported": 16,
+        "referenced": 12,
+        "types": [
+          "NekoLib.Http.HttpApiCatalog",
+          "NekoLib.Http.HttpApiCatalogBuilder",
+          "NekoLib.Http.HttpApiClient",
+          "NekoLib.Http.HttpApiClientOptions",
+          "NekoLib.Http.HttpApiResponse`1",
+          "NekoLib.Http.HttpEndpoint",
+          "NekoLib.Http.HttpEndpoint`2",
+          "NekoLib.Http.HttpResponseContentTooLargeException",
+          "NekoLib.Http.HttpResponseDeserializationException",
+          "NekoLib.Http.RelativeUri",
+          "NekoLib.Http.RelativeUriBuilder",
+          "NekoLib.Http.Serialization.IHttpBodySerializer"
+        ],
+        "exportedOrForwardedRows": 0
+      },
+      {
+        "name": "NekoLib.Inspection",
+        "exported": 3,
+        "referenced": 2,
+        "types": [
+          "NekoLib.Inspection.InspectionOptions",
+          "NekoLib.Inspection.InspectionRuntime"
+        ],
+        "exportedOrForwardedRows": 0
+      },
+      {
+        "name": "NekoLib.Logging",
+        "exported": 5,
+        "referenced": 4,
+        "types": [
+          "NekoLib.Logging.Logger",
+          "NekoLib.Logging.LoggerOptions",
+          "NekoLib.Logging.Sinks.RollingFileLogSink",
+          "NekoLib.Logging.Sinks.RollingFileLogSinkOptions"
+        ],
+        "exportedOrForwardedRows": 0
+      },
+      {
+        "name": "NekoLib.Mvvm",
+        "exported": 3,
+        "referenced": 2,
+        "types": [
+          "NekoLib.Mvvm.RelayCommand",
+          "NekoLib.Mvvm.ViewModelBase"
+        ],
+        "exportedOrForwardedRows": 0
+      },
+      {
+        "name": "NekoLib.Navigation",
+        "exported": 85,
+        "referenced": 23,
+        "types": [
+          "NekoLib.Navigation.Bootstrap.PageBuilderConfigurator",
+          "NekoLib.Navigation.Bootstrap.PageNavBootstrap",
+          "NekoLib.Navigation.Bootstrap.PageRuleBuilder`1",
+          "NekoLib.Navigation.Contracts.Pages.IBackgroundLoadable",
+          "NekoLib.Navigation.Contracts.Pages.IPageStateful",
+          "NekoLib.Navigation.Contracts.Pages.IPageView",
+          "NekoLib.Navigation.Contracts.Runtime.IDialogService",
+          "NekoLib.Navigation.Contracts.Runtime.IInteractionObserverService",
+          "NekoLib.Navigation.Contracts.Runtime.IPopoverService",
+          "NekoLib.Navigation.Contracts.Runtime.IPromptService",
+          "NekoLib.Navigation.Contracts.Runtime.InteractionObservationMode",
+          "NekoLib.Navigation.Diagnostics.GuardDeniedEvent",
+          "NekoLib.Navigation.Diagnostics.NavigationEventHub",
+          "NekoLib.Navigation.Metadata.Attributes.RequireAuthenticatedAttribute",
+          "NekoLib.Navigation.Metadata.Attributes.RequireRoleAttribute",
+          "NekoLib.Navigation.Metadata.NavigationArgs",
+          "NekoLib.Navigation.Metadata.NavigationLoadMode",
+          "NekoLib.Navigation.Metadata.NavigationResult",
+          "NekoLib.Navigation.NavigationService",
+          "NekoLib.Navigation.Runtime.Core.NavigationContext",
+          "NekoLib.Navigation.Runtime.History.NavigationHistory",
+          "NekoLib.Navigation.Runtime.Services.ServiceLocator",
+          "NekoLib.Navigation.Runtime.Session.NavigationSession"
+        ],
+        "exportedOrForwardedRows": 0
+      },
+      {
+        "name": "NekoLib.Navigation.Wpf",
+        "exported": 17,
+        "referenced": 8,
+        "types": [
+          "NekoLib.Navigation.Wpf.Adapters.WpfInteractionObserver",
+          "NekoLib.Navigation.Wpf.Adapters.WpfPlatformAdapter",
+          "NekoLib.Navigation.Wpf.Hosting.AutoDismissPopoverBase",
+          "NekoLib.Navigation.Wpf.Hosting.DialogViewBase",
+          "NekoLib.Navigation.Wpf.Hosting.PageView",
+          "NekoLib.Navigation.Wpf.Hosting.PopoverViewBase",
+          "NekoLib.Navigation.Wpf.Hosting.PromptViewBase`1",
+          "NekoLib.Navigation.Wpf.Hosting.ToastViewBase"
+        ],
+        "exportedOrForwardedRows": 0
+      },
+      {
+        "name": "NekoLib.Pipes",
+        "exported": 19,
+        "referenced": 3,
+        "types": [
+          "NekoLib.Pipes.PipeClient",
+          "NekoLib.Pipes.PipeClientOptions",
+          "NekoLib.Pipes.PipeMessage"
+        ],
+        "exportedOrForwardedRows": 0
+      },
+      {
+        "name": "NekoLib.Telemetry",
+        "exported": 2,
+        "referenced": 2,
+        "types": [
+          "NekoLib.Telemetry.TelemetryPipeline",
+          "NekoLib.Telemetry.TelemetryPipelineOptions"
+        ],
+        "exportedOrForwardedRows": 0
+      },
+      {
+        "name": "NekoLib.Watchdog",
+        "exported": 10,
+        "referenced": 5,
+        "types": [
+          "NekoLib.Watchdog.WatchdogAutoBootstrap",
+          "NekoLib.Watchdog.WatchdogAutoBootstrapOptions",
+          "NekoLib.Watchdog.WatchdogController",
+          "NekoLib.Watchdog.WatchdogHostingMode",
+          "NekoLib.Watchdog.WatchdogOptions"
+        ],
+        "exportedOrForwardedRows": 0
+      }
+    ],
+    "unrecognised": []
+  },
+  "releaseBindings": {
+    "DungeonMarketplace.Desktop.dll": {
+      "11": "DCBACC60883E53F0138815301BEB3F9E549300EF8A022196612A55B0E6475FEA",
+      "02": "03C311B2B63EF182D98CF759E00CE2C89B23AEE81D2D49686327C97CBCC01E75",
+      "09": "D4C2A64E56A9C03C4D436E0290BC2AF2EB802932B3DFA1A4EFB065CF9936ABCA"
+    },
+    "DungeonMarketplace.Core.dll": {
+      "11": "1D78503EAC4E190CAB050371DC10A5FFCC8FBEA6764D6B71100E5AD84DC25187",
+      "02": "1E71510F936992015CC0C712730B8D2B78F3EE31A220C69E7F08F9D503F03A31",
+      "09": "1D78503EAC4E190CAB050371DC10A5FFCC8FBEA6764D6B71100E5AD84DC25187"
+    },
+    "DungeonMarketplace.Integrations.dll": {
+      "11": "1BB4EFCA257806884EDA78035CD4942646EB7AA606D24BAFF05ECE09708BC73D",
+      "02": "81D8A3B02F60DF133E383D1D4BD30E7164FE7A480ACD74F95F250DC9952AD0F6",
+      "09": "1BB4EFCA257806884EDA78035CD4942646EB7AA606D24BAFF05ECE09708BC73D"
+    },
+    "DungeonMarketplace.Persistence.dll": {
+      "11": "325AA8FCAD2D9B6438AD7F7FC85A7428416C2902D8E878914221FBC6951FC785",
+      "02": "79CA809144500DCE8AE2A54BE358B0CFF73F45FE9A5CBE2898881C7A9323E420",
+      "09": "325AA8FCAD2D9B6438AD7F7FC85A7428416C2902D8E878914221FBC6951FC785"
+    },
+    "NekoLib.Watchdog.Host/NekoLib.Watchdog.Host.dll": {
+      "11": "03251383DB827E9A32D751CEE3E153CA6D938882C7DDF9476879955DFAF10817",
+      "02": "03251383DB827E9A32D751CEE3E153CA6D938882C7DDF9476879955DFAF10817",
+      "09": "03251383DB827E9A32D751CEE3E153CA6D938882C7DDF9476879955DFAF10817"
+    },
+    "NekoLib.Core.dll": {
+      "11": "821489A17B226AEEBB36F68F1CCC0EC70D5086066C1DB820BBD19DAE4F61F36F",
+      "02": "821489A17B226AEEBB36F68F1CCC0EC70D5086066C1DB820BBD19DAE4F61F36F",
+      "09": "821489A17B226AEEBB36F68F1CCC0EC70D5086066C1DB820BBD19DAE4F61F36F"
+    },
+    "NekoLib.Data.dll": {
+      "11": "5869E5EA235DE11B2C2BDEAACBFCF3E91BE9B71CC466EDAE993AB83B30BBF027",
+      "02": "5869E5EA235DE11B2C2BDEAACBFCF3E91BE9B71CC466EDAE993AB83B30BBF027",
+      "09": "5869E5EA235DE11B2C2BDEAACBFCF3E91BE9B71CC466EDAE993AB83B30BBF027"
+    },
+    "NekoLib.Devices.dll": {
+      "11": "755CC05E0A71F84C7333AF3FFB957CF09642C53504FE0BA60F37D9F08C391426",
+      "02": "755CC05E0A71F84C7333AF3FFB957CF09642C53504FE0BA60F37D9F08C391426",
+      "09": "755CC05E0A71F84C7333AF3FFB957CF09642C53504FE0BA60F37D9F08C391426"
+    },
+    "NekoLib.Diagnostics.dll": {
+      "11": "B77C22187AAB358BA5BA6CD96C1ABDDA83F9F38E75CDBB3DDB9C92175FDE1BB5",
+      "02": "B77C22187AAB358BA5BA6CD96C1ABDDA83F9F38E75CDBB3DDB9C92175FDE1BB5",
+      "09": "B77C22187AAB358BA5BA6CD96C1ABDDA83F9F38E75CDBB3DDB9C92175FDE1BB5"
+    },
+    "NekoLib.Diagnostics.Windows.dll": {
+      "11": "0A30FAFA6E547CAAA928E41B0E6B7598E2D009ED12D769DA326DA094E8E24C71",
+      "02": "0A30FAFA6E547CAAA928E41B0E6B7598E2D009ED12D769DA326DA094E8E24C71",
+      "09": "0A30FAFA6E547CAAA928E41B0E6B7598E2D009ED12D769DA326DA094E8E24C71"
+    },
+    "NekoLib.Http.dll": {
+      "11": "2C543B3703A95CC9C5D853FDF24985F8789BBAC1A1A6EA4FF20604CC904D6343",
+      "02": "2C543B3703A95CC9C5D853FDF24985F8789BBAC1A1A6EA4FF20604CC904D6343",
+      "09": "2C543B3703A95CC9C5D853FDF24985F8789BBAC1A1A6EA4FF20604CC904D6343"
+    },
+    "NekoLib.Inspection.dll": {
+      "11": "26D52291C54C54089FFB330C9A818EAD7A3B00B413CF714CA690B960B5FDEE5B",
+      "02": "26D52291C54C54089FFB330C9A818EAD7A3B00B413CF714CA690B960B5FDEE5B",
+      "09": "26D52291C54C54089FFB330C9A818EAD7A3B00B413CF714CA690B960B5FDEE5B"
+    },
+    "NekoLib.Logging.dll": {
+      "11": "F830CB3AED8594FCFE0F118DEAE8B04A6CE23DA32D6FE0916D24A7E8BE494799",
+      "02": "F830CB3AED8594FCFE0F118DEAE8B04A6CE23DA32D6FE0916D24A7E8BE494799",
+      "09": "F830CB3AED8594FCFE0F118DEAE8B04A6CE23DA32D6FE0916D24A7E8BE494799"
+    },
+    "NekoLib.Mvvm.dll": {
+      "11": "AF453EF1544FCC31F26D5C11E83E13C5578E67AC335ACE13FD8461FCE250ACDE",
+      "02": "AF453EF1544FCC31F26D5C11E83E13C5578E67AC335ACE13FD8461FCE250ACDE",
+      "09": "AF453EF1544FCC31F26D5C11E83E13C5578E67AC335ACE13FD8461FCE250ACDE"
+    },
+    "NekoLib.Navigation.dll": {
+      "11": "7D267D57B7E3F81B4A6CDC9F3270E1936612A37549A4D26356974C1E4202B35F",
+      "02": "7D267D57B7E3F81B4A6CDC9F3270E1936612A37549A4D26356974C1E4202B35F",
+      "09": "7D267D57B7E3F81B4A6CDC9F3270E1936612A37549A4D26356974C1E4202B35F"
+    },
+    "NekoLib.Navigation.Wpf.dll": {
+      "11": "80784A640ACF5A47C666C63740DBBF34491DECA6C373D88CF4E331D10D8350E3",
+      "02": "80784A640ACF5A47C666C63740DBBF34491DECA6C373D88CF4E331D10D8350E3",
+      "09": "80784A640ACF5A47C666C63740DBBF34491DECA6C373D88CF4E331D10D8350E3"
+    },
+    "NekoLib.Pipes.dll": {
+      "11": "78B0CF2754352F6EFAAA8E8B433A0C348B9D69B5C5FF8820D1039D3943E51AFD",
+      "02": "78B0CF2754352F6EFAAA8E8B433A0C348B9D69B5C5FF8820D1039D3943E51AFD",
+      "09": "78B0CF2754352F6EFAAA8E8B433A0C348B9D69B5C5FF8820D1039D3943E51AFD"
+    },
+    "NekoLib.Telemetry.dll": {
+      "11": "EB51629FCCF91B88B0E5B4003048A1C0C8FF928E21D57966E84741033BBDDF62",
+      "02": "EB51629FCCF91B88B0E5B4003048A1C0C8FF928E21D57966E84741033BBDDF62",
+      "09": "EB51629FCCF91B88B0E5B4003048A1C0C8FF928E21D57966E84741033BBDDF62"
+    },
+    "NekoLib.Watchdog.dll": {
+      "11": "D2154167CAF0D4E00807E3B06048199DD99BF6FB7A3EBDA8AE12DAE31971CCFB",
+      "02": "D2154167CAF0D4E00807E3B06048199DD99BF6FB7A3EBDA8AE12DAE31971CCFB",
+      "09": "D2154167CAF0D4E00807E3B06048199DD99BF6FB7A3EBDA8AE12DAE31971CCFB"
+    },
+    "Desktop/OperationsRuntime.cs": {
+      "11": "8F420D07EB598055ADF34E6E0526AF02227C1850DB7BB5540EA3B04F57EACDBF",
+      "02": "8F420D07EB598055ADF34E6E0526AF02227C1850DB7BB5540EA3B04F57EACDBF",
+      "09": "8F420D07EB598055ADF34E6E0526AF02227C1850DB7BB5540EA3B04F57EACDBF"
+    },
+    "Desktop/App.xaml.cs": {
+      "11": "6A0A3AF6BAD04775052356C92F8A8D0674AC984A57079EFF2211FC5E1DDDF950",
+      "02": "6A0A3AF6BAD04775052356C92F8A8D0674AC984A57079EFF2211FC5E1DDDF950",
+      "09": "6A0A3AF6BAD04775052356C92F8A8D0674AC984A57079EFF2211FC5E1DDDF950"
+    },
+    "Desktop/MainWindow.xaml.cs": {
+      "11": "23D2FAB5D968C843A081CEBB8B933A551D8518F922676E5909BFED1BE8279CD3",
+      "02": "ADE36D2D620360311D60C54B98BAF18CAEA31542568B32677EF237E59D9B2EEF",
+      "09": "23D2FAB5D968C843A081CEBB8B933A551D8518F922676E5909BFED1BE8279CD3"
+    },
+    "Desktop/MarketplaceViewModel.cs": {
+      "11": "521B3348EFAB3A48AA186B1E2A6945A174BDE895E2ECD60984A20F423312C47B",
+      "02": "521B3348EFAB3A48AA186B1E2A6945A174BDE895E2ECD60984A20F423312C47B",
+      "09": "521B3348EFAB3A48AA186B1E2A6945A174BDE895E2ECD60984A20F423312C47B"
+    },
+    "Desktop/SupervisorStatusReader.cs": {
+      "11": "863396DE066D7B4952E0EE8A8E26A6B3159F22BE95D6CB0F2A67A2D65806B622",
+      "02": "863396DE066D7B4952E0EE8A8E26A6B3159F22BE95D6CB0F2A67A2D65806B622",
+      "09": "863396DE066D7B4952E0EE8A8E26A6B3159F22BE95D6CB0F2A67A2D65806B622"
+    },
+    "Desktop/AuthenticationDialogs.cs": {
+      "11": "8496CA33B680286D779C52447557026423045B9F8ECB0720E48B1CCA2C20D443",
+      "02": "8496CA33B680286D779C52447557026423045B9F8ECB0720E48B1CCA2C20D443",
+      "09": "8496CA33B680286D779C52447557026423045B9F8ECB0720E48B1CCA2C20D443"
+    },
+    "Desktop/StaffCatalogPanel.cs": {
+      "11": "014E57768DBEAA93715405A2C2146BD73D880D63FA5E4B57FD54DA365D49522E",
+      "02": null,
+      "09": null
+    },
+    "Desktop/StaffStockPanel.cs": {
+      "11": "435CEA640E896491947A18D0C1D3C39480F813A24AC8D78546689CAECADF322B",
+      "02": null,
+      "09": "E627CA22A84E2ABB98005CB9020B79386AB5248C7817D9D7940404F88EF13A09"
+    },
+    "Integrations/DndCatalogSource.cs": {
+      "11": "EF6019B794030CBF3F2838B9B16E3D599F41CA7A75A9E55F2786687F1EDD292D",
+      "02": "EF6019B794030CBF3F2838B9B16E3D599F41CA7A75A9E55F2786687F1EDD292D",
+      "09": "EF6019B794030CBF3F2838B9B16E3D599F41CA7A75A9E55F2786687F1EDD292D"
+    },
+    "Integrations/CatalogMediaCache.cs": {
+      "11": "E5400340D9CF870455DDAC2A175431CC53993B544CAF7EE7750265D904E42EF1",
+      "02": "E5400340D9CF870455DDAC2A175431CC53993B544CAF7EE7750265D904E42EF1",
+      "09": "E5400340D9CF870455DDAC2A175431CC53993B544CAF7EE7750265D904E42EF1"
+    },
+    "Integrations/SerialControllerAdapter.cs": {
+      "11": "38937DB50BA5CBDC2F8C642CCA966FFB1B776C1C9C9FA1525C155BC8645BA75C",
+      "02": "398DA219D2D2E925AB7F77B4E990F59B0581EB8D9E5943517C5AC4D2E5DAE340",
+      "09": "38937DB50BA5CBDC2F8C642CCA966FFB1B776C1C9C9FA1525C155BC8645BA75C"
+    },
+    "Persistence/AccessStore.cs": {
+      "11": "22C83B94BAB5D8A8E8DC899C304FB755E6471D0BDF2027E1DE0409C6728F2F35",
+      "02": "22C83B94BAB5D8A8E8DC899C304FB755E6471D0BDF2027E1DE0409C6728F2F35",
+      "09": "22C83B94BAB5D8A8E8DC899C304FB755E6471D0BDF2027E1DE0409C6728F2F35"
+    },
+    "Persistence/SqlEventSink.cs": {
+      "11": "D841E032ADBF32A99AD46111F6DE6C1D2A9DCB3EEAAA0DF9435826C9D3AD8F3E",
+      "02": "D841E032ADBF32A99AD46111F6DE6C1D2A9DCB3EEAAA0DF9435826C9D3AD8F3E",
+      "09": "D841E032ADBF32A99AD46111F6DE6C1D2A9DCB3EEAAA0DF9435826C9D3AD8F3E"
+    },
+    "Persistence/SyncService.cs": {
+      "11": "A68BEC508F98CDCF025BE3C80E29F939EC79199CE4DBC1754AE07B33C29974DA",
+      "02": "A68BEC508F98CDCF025BE3C80E29F939EC79199CE4DBC1754AE07B33C29974DA",
+      "09": "A68BEC508F98CDCF025BE3C80E29F939EC79199CE4DBC1754AE07B33C29974DA"
+    }
+  },
+  "receiptExports": {
+    "11": {
+      "local": 11,
+      "remote": 11,
+      "distinctLocalIds": 11,
+      "distinctRemoteIds": 11,
+      "matchedFields": [
+        "EventId",
+        "TransactionId",
+        "StreamId",
+        "StreamVersion",
+        "PayloadHash",
+        "EventType"
+      ],
+      "fullMultisetsIdentical": true,
+      "snapshotSHA256": "EE0F6483B052E244A3F7768E1E15C659074478B1590630A695F03A3E283E4166",
+      "localStockMovementRows": 1,
+      "localLedgerRows": 0,
+      "stockExample": {
+        "slot": "S4",
+        "onHand": 2,
+        "capacity": 10,
+        "price": 23,
+        "sourceKey": "dnd5eapi|2014|equipment|rope-silk-50-feet",
+        "movementDelta": 2
+      }
+    },
+    "02": {
+      "local": 89,
+      "remote": 89,
+      "distinctLocalIds": 89,
+      "distinctRemoteIds": 89,
+      "matchedFields": [
+        "EventId",
+        "TransactionId",
+        "StreamId",
+        "StreamVersion",
+        "PayloadHash",
+        "EventType"
+      ],
+      "fullMultisetsIdentical": true,
+      "snapshotSHA256": "1EA38676787571452DC66D79EC19CB265F25B1AE48D34FDF8DD0EDE3CD5C60D1",
+      "localStockMovementRows": 8,
+      "localLedgerRows": 9
+    },
+    "09": {
+      "local": 271,
+      "remote": 271,
+      "distinctLocalIds": 271,
+      "distinctRemoteIds": 271,
+      "matchedFields": [
+        "EventId",
+        "TransactionId",
+        "StreamId",
+        "StreamVersion",
+        "PayloadHash",
+        "EventType"
+      ],
+      "fullMultisetsIdentical": true,
+      "snapshotSHA256": "2E9EE83F69593391BECD98990DADAC629E7FD10C103051AE5409B57DED7AD084",
+      "localStockMovementRows": 5,
+      "localLedgerRows": 0
+    }
+  },
+  "isolatedProbes": {
+    "http": {
+      "fixture": "In-memory HttpMessageHandler; release 11 source adapter and NekoLib.Http DLLs; no network, SQL or serial",
+      "requests": [
+        {
+          "method": "GET",
+          "uri": "https://www.dnd5eapi.co/api/2014/equipment?lang=pt-BR",
+          "accept": "",
+          "acceptLanguage": ""
+        },
+        {
+          "method": "GET",
+          "uri": "https://www.dnd5eapi.co/api/2014/equipment?lang=en",
+          "accept": "",
+          "acceptLanguage": ""
+        },
+        {
+          "method": "GET",
+          "uri": "https://www.dnd5eapi.co/api/2014/spells?lang=pt-BR",
+          "accept": "",
+          "acceptLanguage": ""
+        }
+      ],
+      "results": [
+        "Succeeded",
+        "Succeeded",
+        "RemoteUnavailable",
+        "RemoteUnavailable"
+      ],
+      "totalRequests": 3,
+      "fourthCallSuppressed": true
+    },
+    "telemetry": {
+      "fixture": "Release 11 OperationsRuntime with synthetic consumer commit observations on an STA thread; no database or actuation",
+      "rows": [
+        {
+          "input": "Fulfilled",
+          "name": "unit",
+          "outcome": "Succeeded"
+        },
+        {
+          "input": "FailedNoEffect",
+          "name": "unit",
+          "outcome": "Succeeded"
+        },
+        {
+          "input": "Unknown",
+          "name": "unit",
+          "outcome": "Unknown"
+        }
+      ]
+    }
+  },
+  "replayNotes": {
+    "http": [
+      "Construct the published DndCatalogSource and CatalogMediaCache in an empty temp directory. Inject a capturing HttpMessageHandler at the catalog transport seam. Do not add default headers to the handler.",
+      "Return valid fixture JSON membership with HTTP 200 for equipment in pt-BR then en. For the third call, spells in pt-BR, return 429 with Retry-After 300 seconds. Immediately request monsters in pt-BR. Record requests received at the handler.",
+      "Both successful result sets contained one stable equipment identity. No fourth transport request arrived."
+    ],
+    "telemetry": [
+      "On a fresh STA thread construct the published OperationsRuntime with Dispatcher.CurrentDispatcher and an isolated temporary directory.",
+      "For each of Fulfilled, FailedNoEffect and Unknown use fresh purchase/unit/attempt/operation IDs. Feed MarkDispatch with a DispatchStarted UnitCorrelation, then Disposition with the terminal UnitCorrelation and the same IDs to ObserveCommit.",
+      "Wait up to five seconds for the matching OperationId through Telemetry.GetRecentOperations. Record the unit operation Outcome and dispose on the original thread. Uses synthetic observations; no purchase or board command."
+    ]
+  }
+}

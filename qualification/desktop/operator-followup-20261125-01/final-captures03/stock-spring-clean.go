@@ -1,0 +1,1 @@
+Observed Operator currentproduct/capacity facts with quantity-preview-reason-Add only.

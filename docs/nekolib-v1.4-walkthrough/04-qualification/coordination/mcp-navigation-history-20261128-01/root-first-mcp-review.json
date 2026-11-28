@@ -1,0 +1,126 @@
+{
+  "Scope": "Root read-only review of owner first real MCP transcript; before-fix evidence, not independent execution or final acceptance",
+  "Transcript": "qualification/desktop/mcp-navigation-history-20261128-01/minimum02/mcp-transcript.json",
+  "Sha256": "87C20BDA19EF36C25566449812088BB3075889B3C1AAC806F5E8B3055150080D",
+  "Server": "DungeonMarketplace.McpServer",
+  "ToolCount": 8,
+  "CallCount": 7,
+  "Calls": [
+    {
+      "Id": "initial",
+      "Tool": "market_snapshot",
+      "Ok": true,
+      "Code": "Snapshot",
+      "Page": "IdlePage",
+      "Navigation": null,
+      "Back": [
+        null
+      ]
+    },
+    {
+      "Id": "home",
+      "Tool": "market_navigate",
+      "Ok": true,
+      "Code": "NavigationCompleted",
+      "Page": "HomePage",
+      "Navigation": {
+        "From": "IdlePage",
+        "To": "HomePage",
+        "IsBackNavigation": false,
+        "LifecycleCompleted": true
+      },
+      "Back": [
+        "IdlePage"
+      ]
+    },
+    {
+      "Id": "login",
+      "Tool": "market_login",
+      "Ok": true,
+      "Code": "Authenticated",
+      "Page": "HomePage",
+      "Navigation": {
+        "From": "IdlePage",
+        "To": "HomePage",
+        "IsBackNavigation": false,
+        "LifecycleCompleted": true
+      },
+      "Back": [
+        "IdlePage"
+      ]
+    },
+    {
+      "Id": "supervision",
+      "Tool": "market_navigate",
+      "Ok": true,
+      "Code": "NavigationCompleted",
+      "Page": "StaffSupervisionPage",
+      "Navigation": {
+        "From": "HomePage",
+        "To": "StaffSupervisionPage",
+        "IsBackNavigation": false,
+        "LifecycleCompleted": true
+      },
+      "Back": [
+        "HomePage",
+        "IdlePage"
+      ]
+    },
+    {
+      "Id": "child",
+      "Tool": "market_navigate",
+      "Ok": true,
+      "Code": "NavigationCompleted",
+      "Page": "StaffEmulatorPage",
+      "Navigation": {
+        "From": "StaffSupervisionPage",
+        "To": "StaffEmulatorPage",
+        "IsBackNavigation": false,
+        "LifecycleCompleted": true
+      },
+      "Back": [
+        "StaffSupervisionPage",
+        "HomePage",
+        "IdlePage"
+      ]
+    },
+    {
+      "Id": "old-back",
+      "Tool": "market_back",
+      "Ok": true,
+      "Code": "BackCompleted",
+      "Page": "HomePage",
+      "Navigation": {
+        "From": "StaffEmulatorPage",
+        "To": "HomePage",
+        "IsBackNavigation": false,
+        "LifecycleCompleted": true
+      },
+      "Back": [
+        "StaffEmulatorPage",
+        "StaffSupervisionPage",
+        "HomePage",
+        "IdlePage"
+      ]
+    },
+    {
+      "Id": "final",
+      "Tool": "market_snapshot",
+      "Ok": true,
+      "Code": "Snapshot",
+      "Page": "HomePage",
+      "Navigation": {
+        "From": "StaffEmulatorPage",
+        "To": "HomePage",
+        "IsBackNavigation": false,
+        "LifecycleCompleted": true
+      },
+      "Back": [
+        "StaffEmulatorPage",
+        "StaffSupervisionPage",
+        "HomePage",
+        "IdlePage"
+      ]
+    }
+  ]
+}

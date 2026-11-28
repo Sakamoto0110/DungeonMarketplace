@@ -1,0 +1,1 @@
+Allowed synthetic documentation only.

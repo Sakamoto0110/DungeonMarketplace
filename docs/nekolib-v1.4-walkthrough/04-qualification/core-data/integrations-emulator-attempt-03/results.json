@@ -1,0 +1,114 @@
+{
+  "RunId": "integrations-emulator-attempt-03",
+  "GeneratedUtc": "2026-11-25T01:19:49.5722994+00:00",
+  "SqlDatabase": "DungeonMarketplace_CoreData_0e4d8bed7828",
+  "LoginName": "dmp_core_0e4d8bed7828",
+  "RunComplete": true,
+  "ExpectedCases": 1,
+  "Passed": true,
+  "Cases": [
+    {
+      "Id": "I-EMULATOR",
+      "Name": "Verified real emulator serial Spring/Locker through durable services",
+      "Passed": true,
+      "ElapsedMs": 22184,
+      "Dependencies": {
+        "Access": "Real ACE 16 x64",
+        "Sql": "Real dedicated SQL Server",
+        "Board": "Actual verified v1.2.1 emulator over real paired COM",
+        "Catalog": "Actual anonymous D\u0026D HTTP and verified media where available / real SQL master",
+        "Clock": "Actual monotonic ACK pacing and wall clock"
+      },
+      "Evidence": {
+        "EmulatorPid": 30872,
+        "ExecutableSha256": "6B84A438463833AD76438AC0F63C675B8F6F2945AD9DA16C8B64E922638C5477",
+        "ArchiveSha256": "0A50E2F11C5014AA49D5859F8E6FF0023796BD9191BA8DFCF4CC7E6BA39CDB39",
+        "ActualCoreClr": null,
+        "Ports": [
+          "A:COM6\u003C-\u003ECOM5",
+          "B:COM3\u003C-\u003ECOM4"
+        ],
+        "Baud": 115200,
+        "Settings": "8N1/no handshake",
+        "OwnedWindows": [
+          {
+            "Pid": 30872,
+            "Hwnd": 399220,
+            "Title": "PCB-B \u00B7 Binary  \u2014  serial://COM4@115200  \u2014  1 client(s)",
+            "Left": 1816,
+            "Top": 158,
+            "Right": 2544,
+            "Bottom": 963
+          },
+          {
+            "Pid": 30872,
+            "Hwnd": 530280,
+            "Title": "PCB-A \u00B7 ASCII  \u2014  serial://COM5@115200  \u2014  1 client(s)",
+            "Left": 1430,
+            "Top": 126,
+            "Right": 2544,
+            "Bottom": 962
+          }
+        ],
+        "SpringPurchase": "bf537a2f-de38-4b66-afb3-e697861f393c",
+        "SpringOriginalUnitPrice": 10,
+        "LaterPrice": 99,
+        "SpringAckToNextTxMs": [
+          2551.9244,
+          2555.5438
+        ],
+        "LockerPurchase": "6f9edf62-7f54-4087-9602-1f3f7aed2ccb",
+        "WalletPosted": 945,
+        "Commands": [
+          {
+            "BoardId": "PCB-A",
+            "ActuationCommands": 3,
+            "ReadOnlyProbes": 1,
+            "ActuationTxBytes": 90,
+            "ProbeTxBytes": 7,
+            "ResynchronizationTxBytes": 0,
+            "RxBytes": 71,
+            "Quarantined": false
+          },
+          {
+            "BoardId": "PCB-B",
+            "ActuationCommands": 1,
+            "ReadOnlyProbes": 1,
+            "ActuationTxBytes": 14,
+            "ProbeTxBytes": 7,
+            "ResynchronizationTxBytes": 0,
+            "RxBytes": 23,
+            "Quarantined": false
+          }
+        ],
+        "Projection": {
+          "Receipts": 50,
+          "LedgerEntries": 5,
+          "ActiveHeldCredits": 0,
+          "PostedCredits": 945,
+          "OnHand": 0,
+          "Attempts": 4,
+          "Resolutions": 0,
+          "Audits": 29,
+          "ExactEventBytesAndHashes": true,
+          "StreamVersions": {
+            "account:32d116c6-f47a-481d-8eab-37846cc15108": 1,
+            "account:35edaa8a-a3f9-46e5-9497-f90bde98c5ed": 1,
+            "account:37230bdb-5c84-4bce-ae59-89c5c224da64": 1,
+            "account:7e17dd3e-8c0b-4211-90e0-9c67ddb9a480": 1,
+            "product:15b72106-bd7f-4900-bd2c-0929cfc7b96b": 3,
+            "product:86317b44-192f-42db-8e0c-26a93dce5104": 6,
+            "purchase:6f9edf62-7f54-4087-9602-1f3f7aed2ccb": 3,
+            "purchase:bf537a2f-de38-4b66-afb3-e697861f393c": 7,
+            "slot:b79a4c9f-7cf3-4147-9a63-1313d7be1a50": 6,
+            "slot:d2114503-85c3-469c-86f9-c96716e0cb31": 10,
+            "wallet:7e17dd3e-8c0b-4211-90e0-9c67ddb9a480": 11
+          },
+          "ActuationCommands": 0,
+          "ReadOnlyProbes": 0
+        },
+        "Classification": "Real verified v1.2.1 emulator / paired serial / ACE\u002BSQL / actual HTTP catalog; LED simulation only, no parcel/door sensor or Marketplace GUI"
+      }
+    }
+  ]
+}

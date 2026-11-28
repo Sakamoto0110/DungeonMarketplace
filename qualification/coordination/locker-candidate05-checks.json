@@ -1,0 +1,22 @@
+{
+  "Utc": "2026-11-25T12:38:22.9290337+00:00",
+  "Scope": "Read-only exact-file identity and closure reception; no new runtime or provider connection",
+  "Source": {
+    "Manifest": "qualification\\desktop\\locker-responsive-milestone-05\\source-manifest.json",
+    "Count": 61,
+    "Passed": true,
+    "Failures": []
+  },
+  "Publication": {
+    "Manifest": "qualification\\desktop\\locker-responsive-milestone-05\\publication-manifest.json",
+    "Count": 76,
+    "Passed": true,
+    "Failures": []
+  },
+  "HistoricalPublication": {
+    "Manifest": "qualification\\integrations\\published-output-manifest.json",
+    "Count": 50,
+    "Passed": true,
+    "Failures": []
+  }
+}

@@ -1,0 +1,4155 @@
+{
+  "Passed": false,
+  "Scenario": "functional-operator-popup-accounts",
+  "Pid": 8064,
+  "ElapsedMs": 2617,
+  "SafeError": "CheckFailure",
+  "Assertion": "accounts-continuous-real-list-beyond200",
+  "ConsumerFrames": [
+    "\u003CCheck\u003Ed__30.MoveNext",
+    "\u003CSystemPopupAccountsAsync\u003Ed__51.MoveNext",
+    "\u003CRunAsync\u003Ed__29.MoveNext"
+  ],
+  "Steps": [
+    {
+      "Id": "popup-normal-real-composition",
+      "Passed": true,
+      "Utc": "2026-11-28T03:45:06.8070913+00:00",
+      "Evidence": {
+        "DevelopmentToolsEnabled": false,
+        "Scope": "Normal marked fixture, real ACE/SQL. Own input is programmatic WPF commands/events, never native Computer Use."
+      }
+    },
+    {
+      "Id": "popup-attribute-registry-no-menu-page",
+      "Passed": true,
+      "Utc": "2026-11-28T03:45:06.8210711+00:00",
+      "Evidence": {
+        "Descriptors": [
+          {
+            "Page": "StaffSupervisionPage",
+            "Reuse": "Transient",
+            "Load": "ShowImmediately",
+            "IdleTimeoutSeconds": null,
+            "Guard": "RequireRoleGuard"
+          },
+          {
+            "Page": "StaffAccountDialog",
+            "Reuse": "Transient",
+            "Load": "ShowImmediately",
+            "IdleTimeoutSeconds": null,
+            "Guard": "RequireRoleGuard"
+          },
+          {
+            "Page": "WalletPage",
+            "Reuse": "Transient",
+            "Load": "ShowImmediately",
+            "IdleTimeoutSeconds": null,
+            "Guard": "RequireAuthenticatedGuard"
+          },
+          {
+            "Page": "ConfirmDialog",
+            "Reuse": "Transient",
+            "Load": "ShowImmediately",
+            "IdleTimeoutSeconds": null,
+            "Guard": null
+          },
+          {
+            "Page": "SpringPage",
+            "Reuse": "WeakSingleton",
+            "Load": "LoadBeforeShow",
+            "IdleTimeoutSeconds": null,
+            "Guard": null
+          },
+          {
+            "Page": "LockerPage",
+            "Reuse": "WeakSingleton",
+            "Load": "LoadInBackground",
+            "IdleTimeoutSeconds": null,
+            "Guard": null
+          },
+          {
+            "Page": "OperationToast",
+            "Reuse": "Transient",
+            "Load": "ShowImmediately",
+            "IdleTimeoutSeconds": null,
+            "Guard": null
+          },
+          {
+            "Page": "DefaultLoadingMask",
+            "Reuse": "Transient",
+            "Load": "ShowImmediately",
+            "IdleTimeoutSeconds": null,
+            "Guard": null
+          },
+          {
+            "Page": "LoginDialog",
+            "Reuse": "Transient",
+            "Load": "ShowImmediately",
+            "IdleTimeoutSeconds": null,
+            "Guard": null
+          },
+          {
+            "Page": "StaffStockPage",
+            "Reuse": "Transient",
+            "Load": "ShowImmediately",
+            "IdleTimeoutSeconds": null,
+            "Guard": "RequireRoleGuard"
+          },
+          {
+            "Page": "IdlePage",
+            "Reuse": "StrongSingleton",
+            "Load": "ShowImmediately",
+            "IdleTimeoutSeconds": 300,
+            "Guard": null
+          },
+          {
+            "Page": "StaffQualificationPage",
+            "Reuse": "Transient",
+            "Load": "ShowImmediately",
+            "IdleTimeoutSeconds": null,
+            "Guard": "RequireRoleGuard"
+          },
+          {
+            "Page": "StaffCatalogPage",
+            "Reuse": "Transient",
+            "Load": "ShowImmediately",
+            "IdleTimeoutSeconds": null,
+            "Guard": "RequireRoleGuard"
+          },
+          {
+            "Page": "StaffSyncPage",
+            "Reuse": "Transient",
+            "Load": "ShowImmediately",
+            "IdleTimeoutSeconds": null,
+            "Guard": "RequireRoleGuard"
+          },
+          {
+            "Page": "StaffAccountsPage",
+            "Reuse": "Transient",
+            "Load": "ShowImmediately",
+            "IdleTimeoutSeconds": null,
+            "Guard": "RequireRoleGuard"
+          },
+          {
+            "Page": "StaffUncertainPage",
+            "Reuse": "Transient",
+            "Load": "ShowImmediately",
+            "IdleTimeoutSeconds": null,
+            "Guard": "RequireRoleGuard"
+          },
+          {
+            "Page": "StaffHelpPopover",
+            "Reuse": "Transient",
+            "Load": "ShowImmediately",
+            "IdleTimeoutSeconds": null,
+            "Guard": null
+          },
+          {
+            "Page": "HomePage",
+            "Reuse": "StrongSingleton",
+            "Load": "ShowImmediately",
+            "IdleTimeoutSeconds": null,
+            "Guard": null
+          },
+          {
+            "Page": "ReasonPrompt",
+            "Reuse": "Transient",
+            "Load": "ShowImmediately",
+            "IdleTimeoutSeconds": null,
+            "Guard": null
+          },
+          {
+            "Page": "StaffEmulatorPage",
+            "Reuse": "Transient",
+            "Load": "ShowImmediately",
+            "IdleTimeoutSeconds": null,
+            "Guard": "RequireRoleGuard"
+          },
+          {
+            "Page": "RegistrationDialog",
+            "Reuse": "Transient",
+            "Load": "ShowImmediately",
+            "IdleTimeoutSeconds": null,
+            "Guard": null
+          }
+        ]
+      }
+    },
+    {
+      "Id": "popup-anonymous-visible-disabled",
+      "Passed": true,
+      "Utc": "2026-11-28T03:45:06.8839734+00:00",
+      "Evidence": {
+        "IsVisible": true,
+        "IsEnabled": false,
+        "Menu": {
+          "Open": false,
+          "ReturnPage": "HomePage",
+          "Items": [],
+          "Left": null,
+          "Top": null,
+          "Width": 0,
+          "Height": 0,
+          "Anchor": {
+            "X": 972,
+            "Y": 1801
+          },
+          "AnchorWidth": 86,
+          "CurrentPage": "HomePage",
+          "InObservedShell": true
+        }
+      }
+    },
+    {
+      "Id": "popup-customer-visible-disabled",
+      "Passed": true,
+      "Utc": "2026-11-28T03:45:06.9927102+00:00",
+      "Evidence": {
+        "IsVisible": true,
+        "IsEnabled": false,
+        "Menu": {
+          "Open": false,
+          "ReturnPage": "HomePage",
+          "Items": [],
+          "Left": null,
+          "Top": null,
+          "Width": 0,
+          "Height": 0,
+          "Anchor": {
+            "X": 972,
+            "Y": 1801
+          },
+          "AnchorWidth": 86,
+          "CurrentPage": "HomePage",
+          "InObservedShell": true
+        }
+      }
+    },
+    {
+      "Id": "login-neko-op-4",
+      "Passed": true,
+      "Utc": "2026-11-28T03:45:07.0868806+00:00",
+      "Evidence": {
+        "LastAuthenticationResult": 0,
+        "User": {
+          "UserId": "13687f5a-383a-4248-b9e3-39972d39b33f",
+          "Username": "neko-op",
+          "Role": 1
+        }
+      }
+    },
+    {
+      "Id": "popup-menu-Operator",
+      "Passed": true,
+      "Utc": "2026-11-28T03:45:07.1335465+00:00",
+      "Evidence": {
+        "Role": "Operator",
+        "Menu": {
+          "Open": true,
+          "ReturnPage": "HomePage",
+          "Items": [
+            "Estoque",
+            "Sincroniza\u00E7\u00E3o",
+            "Retiradas incertas",
+            "Supervis\u00E3o",
+            "Ajuda sobre retiradas"
+          ],
+          "Left": 766,
+          "Top": 1521,
+          "Width": 292,
+          "Height": 273,
+          "Anchor": {
+            "X": 972,
+            "Y": 1801
+          },
+          "AnchorWidth": 86,
+          "CurrentPage": "HomePage",
+          "InObservedShell": true
+        },
+        "Buttons": [
+          {
+            "Title": "Estoque",
+            "Width": 276,
+            "Height": 44
+          },
+          {
+            "Title": "Sincroniza\u00E7\u00E3o",
+            "Width": 276,
+            "Height": 44
+          },
+          {
+            "Title": "Retiradas incertas",
+            "Width": 276,
+            "Height": 44
+          },
+          {
+            "Title": "Supervis\u00E3o",
+            "Width": 276,
+            "Height": 44
+          },
+          {
+            "Title": "Ajuda sobre retiradas",
+            "Width": 276,
+            "Height": 44
+          }
+        ]
+      }
+    },
+    {
+      "Id": "popup-area-Operator-StaffStockPage",
+      "Passed": true,
+      "Utc": "2026-11-28T03:45:07.2980254+00:00",
+      "Evidence": {
+        "Current": "StaffStockPage",
+        "MenuOpen": false
+      }
+    },
+    {
+      "Id": "popup-back-public-and-reopen-Operator-StaffStockPage",
+      "Passed": true,
+      "Utc": "2026-11-28T03:45:07.3211739+00:00",
+      "Evidence": {
+        "PreviousAreaDisposed": true,
+        "Menu": {
+          "Open": true,
+          "ReturnPage": "HomePage",
+          "Items": [
+            "Estoque",
+            "Sincroniza\u00E7\u00E3o",
+            "Retiradas incertas",
+            "Supervis\u00E3o",
+            "Ajuda sobre retiradas"
+          ],
+          "Left": 766,
+          "Top": 1521,
+          "Width": 292,
+          "Height": 273,
+          "Anchor": {
+            "X": 972,
+            "Y": 1801
+          },
+          "AnchorWidth": 86,
+          "CurrentPage": "HomePage",
+          "InObservedShell": true
+        },
+        "Return": "Explicit forward return to captured public origin, not framework GoBack"
+      }
+    },
+    {
+      "Id": "popup-area-Operator-StaffSyncPage",
+      "Passed": true,
+      "Utc": "2026-11-28T03:45:07.344485+00:00",
+      "Evidence": {
+        "Current": "StaffSyncPage",
+        "MenuOpen": false
+      }
+    },
+    {
+      "Id": "popup-back-public-and-reopen-Operator-StaffSyncPage",
+      "Passed": true,
+      "Utc": "2026-11-28T03:45:07.3584603+00:00",
+      "Evidence": {
+        "PreviousAreaDisposed": true,
+        "Menu": {
+          "Open": true,
+          "ReturnPage": "HomePage",
+          "Items": [
+            "Estoque",
+            "Sincroniza\u00E7\u00E3o",
+            "Retiradas incertas",
+            "Supervis\u00E3o",
+            "Ajuda sobre retiradas"
+          ],
+          "Left": 766,
+          "Top": 1521,
+          "Width": 292,
+          "Height": 273,
+          "Anchor": {
+            "X": 972,
+            "Y": 1801
+          },
+          "AnchorWidth": 86,
+          "CurrentPage": "HomePage",
+          "InObservedShell": true
+        },
+        "Return": "Explicit forward return to captured public origin, not framework GoBack"
+      }
+    },
+    {
+      "Id": "popup-area-Operator-StaffUncertainPage",
+      "Passed": true,
+      "Utc": "2026-11-28T03:45:07.3927099+00:00",
+      "Evidence": {
+        "Current": "StaffUncertainPage",
+        "MenuOpen": false
+      }
+    },
+    {
+      "Id": "popup-back-public-and-reopen-Operator-StaffUncertainPage",
+      "Passed": true,
+      "Utc": "2026-11-28T03:45:07.4126582+00:00",
+      "Evidence": {
+        "PreviousAreaDisposed": true,
+        "Menu": {
+          "Open": true,
+          "ReturnPage": "HomePage",
+          "Items": [
+            "Estoque",
+            "Sincroniza\u00E7\u00E3o",
+            "Retiradas incertas",
+            "Supervis\u00E3o",
+            "Ajuda sobre retiradas"
+          ],
+          "Left": 766,
+          "Top": 1521,
+          "Width": 292,
+          "Height": 273,
+          "Anchor": {
+            "X": 972,
+            "Y": 1801
+          },
+          "AnchorWidth": 86,
+          "CurrentPage": "HomePage",
+          "InObservedShell": true
+        },
+        "Return": "Explicit forward return to captured public origin, not framework GoBack"
+      }
+    },
+    {
+      "Id": "popup-area-Operator-StaffSupervisionPage",
+      "Passed": true,
+      "Utc": "2026-11-28T03:45:07.4272094+00:00",
+      "Evidence": {
+        "Current": "StaffSupervisionPage",
+        "MenuOpen": false
+      }
+    },
+    {
+      "Id": "popup-back-public-and-reopen-Operator-StaffSupervisionPage",
+      "Passed": true,
+      "Utc": "2026-11-28T03:45:07.4448741+00:00",
+      "Evidence": {
+        "PreviousAreaDisposed": true,
+        "Menu": {
+          "Open": true,
+          "ReturnPage": "HomePage",
+          "Items": [
+            "Estoque",
+            "Sincroniza\u00E7\u00E3o",
+            "Retiradas incertas",
+            "Supervis\u00E3o",
+            "Ajuda sobre retiradas"
+          ],
+          "Left": 766,
+          "Top": 1521,
+          "Width": 292,
+          "Height": 273,
+          "Anchor": {
+            "X": 972,
+            "Y": 1801
+          },
+          "AnchorWidth": 86,
+          "CurrentPage": "HomePage",
+          "InObservedShell": true
+        },
+        "Return": "Explicit forward return to captured public origin, not framework GoBack"
+      }
+    },
+    {
+      "Id": "login-neko-adm-14",
+      "Passed": true,
+      "Utc": "2026-11-28T03:45:07.5413298+00:00",
+      "Evidence": {
+        "LastAuthenticationResult": 0,
+        "User": {
+          "UserId": "5a9c10e9-6e29-4f8f-8f00-e02f82bbadbc",
+          "Username": "neko-adm",
+          "Role": 2
+        }
+      }
+    },
+    {
+      "Id": "popup-menu-Administrator",
+      "Passed": true,
+      "Utc": "2026-11-28T03:45:07.5678696+00:00",
+      "Evidence": {
+        "Role": "Administrator",
+        "Menu": {
+          "Open": true,
+          "ReturnPage": "HomePage",
+          "Items": [
+            "Estoque",
+            "Cat\u00E1logo",
+            "Sincroniza\u00E7\u00E3o",
+            "Retiradas incertas",
+            "Supervis\u00E3o",
+            "Contas e cr\u00E9ditos",
+            "Ajuda sobre retiradas"
+          ],
+          "Left": 766,
+          "Top": 1433,
+          "Width": 292,
+          "Height": 361,
+          "Anchor": {
+            "X": 972,
+            "Y": 1801
+          },
+          "AnchorWidth": 86,
+          "CurrentPage": "HomePage",
+          "InObservedShell": true
+        },
+        "Buttons": [
+          {
+            "Title": "Estoque",
+            "Width": 276,
+            "Height": 44
+          },
+          {
+            "Title": "Cat\u00E1logo",
+            "Width": 276,
+            "Height": 44
+          },
+          {
+            "Title": "Sincroniza\u00E7\u00E3o",
+            "Width": 276,
+            "Height": 44
+          },
+          {
+            "Title": "Retiradas incertas",
+            "Width": 276,
+            "Height": 44
+          },
+          {
+            "Title": "Supervis\u00E3o",
+            "Width": 276,
+            "Height": 44
+          },
+          {
+            "Title": "Contas e cr\u00E9ditos",
+            "Width": 276,
+            "Height": 44
+          },
+          {
+            "Title": "Ajuda sobre retiradas",
+            "Width": 276,
+            "Height": 44
+          }
+        ]
+      }
+    },
+    {
+      "Id": "popup-area-Administrator-StaffStockPage",
+      "Passed": true,
+      "Utc": "2026-11-28T03:45:07.662657+00:00",
+      "Evidence": {
+        "Current": "StaffStockPage",
+        "MenuOpen": false
+      }
+    },
+    {
+      "Id": "popup-back-public-and-reopen-Administrator-StaffStockPage",
+      "Passed": true,
+      "Utc": "2026-11-28T03:45:07.6811024+00:00",
+      "Evidence": {
+        "PreviousAreaDisposed": true,
+        "Menu": {
+          "Open": true,
+          "ReturnPage": "HomePage",
+          "Items": [
+            "Estoque",
+            "Cat\u00E1logo",
+            "Sincroniza\u00E7\u00E3o",
+            "Retiradas incertas",
+            "Supervis\u00E3o",
+            "Contas e cr\u00E9ditos",
+            "Ajuda sobre retiradas"
+          ],
+          "Left": 766,
+          "Top": 1433,
+          "Width": 292,
+          "Height": 361,
+          "Anchor": {
+            "X": 972,
+            "Y": 1801
+          },
+          "AnchorWidth": 86,
+          "CurrentPage": "HomePage",
+          "InObservedShell": true
+        },
+        "Return": "Explicit forward return to captured public origin, not framework GoBack"
+      }
+    },
+    {
+      "Id": "popup-area-Administrator-StaffCatalogPage",
+      "Passed": true,
+      "Utc": "2026-11-28T03:45:07.7270728+00:00",
+      "Evidence": {
+        "Current": "StaffCatalogPage",
+        "MenuOpen": false
+      }
+    },
+    {
+      "Id": "popup-back-public-and-reopen-Administrator-StaffCatalogPage",
+      "Passed": true,
+      "Utc": "2026-11-28T03:45:07.7483359+00:00",
+      "Evidence": {
+        "PreviousAreaDisposed": true,
+        "Menu": {
+          "Open": true,
+          "ReturnPage": "HomePage",
+          "Items": [
+            "Estoque",
+            "Cat\u00E1logo",
+            "Sincroniza\u00E7\u00E3o",
+            "Retiradas incertas",
+            "Supervis\u00E3o",
+            "Contas e cr\u00E9ditos",
+            "Ajuda sobre retiradas"
+          ],
+          "Left": 766,
+          "Top": 1433,
+          "Width": 292,
+          "Height": 361,
+          "Anchor": {
+            "X": 972,
+            "Y": 1801
+          },
+          "AnchorWidth": 86,
+          "CurrentPage": "HomePage",
+          "InObservedShell": true
+        },
+        "Return": "Explicit forward return to captured public origin, not framework GoBack"
+      }
+    },
+    {
+      "Id": "popup-area-Administrator-StaffSyncPage",
+      "Passed": true,
+      "Utc": "2026-11-28T03:45:07.7699653+00:00",
+      "Evidence": {
+        "Current": "StaffSyncPage",
+        "MenuOpen": false
+      }
+    },
+    {
+      "Id": "popup-back-public-and-reopen-Administrator-StaffSyncPage",
+      "Passed": true,
+      "Utc": "2026-11-28T03:45:07.7890032+00:00",
+      "Evidence": {
+        "PreviousAreaDisposed": true,
+        "Menu": {
+          "Open": true,
+          "ReturnPage": "HomePage",
+          "Items": [
+            "Estoque",
+            "Cat\u00E1logo",
+            "Sincroniza\u00E7\u00E3o",
+            "Retiradas incertas",
+            "Supervis\u00E3o",
+            "Contas e cr\u00E9ditos",
+            "Ajuda sobre retiradas"
+          ],
+          "Left": 766,
+          "Top": 1433,
+          "Width": 292,
+          "Height": 361,
+          "Anchor": {
+            "X": 972,
+            "Y": 1801
+          },
+          "AnchorWidth": 86,
+          "CurrentPage": "HomePage",
+          "InObservedShell": true
+        },
+        "Return": "Explicit forward return to captured public origin, not framework GoBack"
+      }
+    },
+    {
+      "Id": "popup-area-Administrator-StaffUncertainPage",
+      "Passed": true,
+      "Utc": "2026-11-28T03:45:07.8155827+00:00",
+      "Evidence": {
+        "Current": "StaffUncertainPage",
+        "MenuOpen": false
+      }
+    },
+    {
+      "Id": "popup-back-public-and-reopen-Administrator-StaffUncertainPage",
+      "Passed": true,
+      "Utc": "2026-11-28T03:45:07.8369439+00:00",
+      "Evidence": {
+        "PreviousAreaDisposed": true,
+        "Menu": {
+          "Open": true,
+          "ReturnPage": "HomePage",
+          "Items": [
+            "Estoque",
+            "Cat\u00E1logo",
+            "Sincroniza\u00E7\u00E3o",
+            "Retiradas incertas",
+            "Supervis\u00E3o",
+            "Contas e cr\u00E9ditos",
+            "Ajuda sobre retiradas"
+          ],
+          "Left": 766,
+          "Top": 1433,
+          "Width": 292,
+          "Height": 361,
+          "Anchor": {
+            "X": 972,
+            "Y": 1801
+          },
+          "AnchorWidth": 86,
+          "CurrentPage": "HomePage",
+          "InObservedShell": true
+        },
+        "Return": "Explicit forward return to captured public origin, not framework GoBack"
+      }
+    },
+    {
+      "Id": "popup-area-Administrator-StaffSupervisionPage",
+      "Passed": true,
+      "Utc": "2026-11-28T03:45:07.8502908+00:00",
+      "Evidence": {
+        "Current": "StaffSupervisionPage",
+        "MenuOpen": false
+      }
+    },
+    {
+      "Id": "popup-back-public-and-reopen-Administrator-StaffSupervisionPage",
+      "Passed": true,
+      "Utc": "2026-11-28T03:45:07.8686073+00:00",
+      "Evidence": {
+        "PreviousAreaDisposed": true,
+        "Menu": {
+          "Open": true,
+          "ReturnPage": "HomePage",
+          "Items": [
+            "Estoque",
+            "Cat\u00E1logo",
+            "Sincroniza\u00E7\u00E3o",
+            "Retiradas incertas",
+            "Supervis\u00E3o",
+            "Contas e cr\u00E9ditos",
+            "Ajuda sobre retiradas"
+          ],
+          "Left": 766,
+          "Top": 1433,
+          "Width": 292,
+          "Height": 361,
+          "Anchor": {
+            "X": 972,
+            "Y": 1801
+          },
+          "AnchorWidth": 86,
+          "CurrentPage": "HomePage",
+          "InObservedShell": true
+        },
+        "Return": "Explicit forward return to captured public origin, not framework GoBack"
+      }
+    },
+    {
+      "Id": "popup-area-Administrator-StaffAccountsPage",
+      "Passed": true,
+      "Utc": "2026-11-28T03:45:08.1208252+00:00",
+      "Evidence": {
+        "Current": "StaffAccountsPage",
+        "MenuOpen": false
+      }
+    },
+    {
+      "Id": "popup-back-public-and-reopen-Administrator-StaffAccountsPage",
+      "Passed": true,
+      "Utc": "2026-11-28T03:45:08.1542782+00:00",
+      "Evidence": {
+        "PreviousAreaDisposed": true,
+        "Menu": {
+          "Open": true,
+          "ReturnPage": "HomePage",
+          "Items": [
+            "Estoque",
+            "Cat\u00E1logo",
+            "Sincroniza\u00E7\u00E3o",
+            "Retiradas incertas",
+            "Supervis\u00E3o",
+            "Contas e cr\u00E9ditos",
+            "Ajuda sobre retiradas"
+          ],
+          "Left": 766,
+          "Top": 1433,
+          "Width": 292,
+          "Height": 361,
+          "Anchor": {
+            "X": 972,
+            "Y": 1801
+          },
+          "AnchorWidth": 86,
+          "CurrentPage": "HomePage",
+          "InObservedShell": true
+        },
+        "Return": "Explicit forward return to captured public origin, not framework GoBack"
+      }
+    },
+    {
+      "Id": "login-neko-su-28",
+      "Passed": true,
+      "Utc": "2026-11-28T03:45:08.2457262+00:00",
+      "Evidence": {
+        "LastAuthenticationResult": 0,
+        "User": {
+          "UserId": "34dc0513-1abb-4bbb-b58f-721a8da36079",
+          "Username": "neko-su",
+          "Role": 3
+        }
+      }
+    },
+    {
+      "Id": "popup-menu-Superuser",
+      "Passed": true,
+      "Utc": "2026-11-28T03:45:08.2638128+00:00",
+      "Evidence": {
+        "Role": "Superuser",
+        "Menu": {
+          "Open": true,
+          "ReturnPage": "HomePage",
+          "Items": [
+            "Estoque",
+            "Cat\u00E1logo",
+            "Sincroniza\u00E7\u00E3o",
+            "Retiradas incertas",
+            "Supervis\u00E3o",
+            "Contas e cr\u00E9ditos",
+            "Ajuda sobre retiradas"
+          ],
+          "Left": 766,
+          "Top": 1433,
+          "Width": 292,
+          "Height": 361,
+          "Anchor": {
+            "X": 972,
+            "Y": 1801
+          },
+          "AnchorWidth": 86,
+          "CurrentPage": "HomePage",
+          "InObservedShell": true
+        },
+        "Buttons": [
+          {
+            "Title": "Estoque",
+            "Width": 276,
+            "Height": 44
+          },
+          {
+            "Title": "Cat\u00E1logo",
+            "Width": 276,
+            "Height": 44
+          },
+          {
+            "Title": "Sincroniza\u00E7\u00E3o",
+            "Width": 276,
+            "Height": 44
+          },
+          {
+            "Title": "Retiradas incertas",
+            "Width": 276,
+            "Height": 44
+          },
+          {
+            "Title": "Supervis\u00E3o",
+            "Width": 276,
+            "Height": 44
+          },
+          {
+            "Title": "Contas e cr\u00E9ditos",
+            "Width": 276,
+            "Height": 44
+          },
+          {
+            "Title": "Ajuda sobre retiradas",
+            "Width": 276,
+            "Height": 44
+          }
+        ]
+      }
+    },
+    {
+      "Id": "popup-area-Superuser-StaffStockPage",
+      "Passed": true,
+      "Utc": "2026-11-28T03:45:08.3518619+00:00",
+      "Evidence": {
+        "Current": "StaffStockPage",
+        "MenuOpen": false
+      }
+    },
+    {
+      "Id": "popup-back-public-and-reopen-Superuser-StaffStockPage",
+      "Passed": true,
+      "Utc": "2026-11-28T03:45:08.3685174+00:00",
+      "Evidence": {
+        "PreviousAreaDisposed": true,
+        "Menu": {
+          "Open": true,
+          "ReturnPage": "HomePage",
+          "Items": [
+            "Estoque",
+            "Cat\u00E1logo",
+            "Sincroniza\u00E7\u00E3o",
+            "Retiradas incertas",
+            "Supervis\u00E3o",
+            "Contas e cr\u00E9ditos",
+            "Ajuda sobre retiradas"
+          ],
+          "Left": 766,
+          "Top": 1433,
+          "Width": 292,
+          "Height": 361,
+          "Anchor": {
+            "X": 972,
+            "Y": 1801
+          },
+          "AnchorWidth": 86,
+          "CurrentPage": "HomePage",
+          "InObservedShell": true
+        },
+        "Return": "Explicit forward return to captured public origin, not framework GoBack"
+      }
+    },
+    {
+      "Id": "popup-area-Superuser-StaffCatalogPage",
+      "Passed": true,
+      "Utc": "2026-11-28T03:45:08.3984988+00:00",
+      "Evidence": {
+        "Current": "StaffCatalogPage",
+        "MenuOpen": false
+      }
+    },
+    {
+      "Id": "popup-back-public-and-reopen-Superuser-StaffCatalogPage",
+      "Passed": true,
+      "Utc": "2026-11-28T03:45:08.4296748+00:00",
+      "Evidence": {
+        "PreviousAreaDisposed": true,
+        "Menu": {
+          "Open": true,
+          "ReturnPage": "HomePage",
+          "Items": [
+            "Estoque",
+            "Cat\u00E1logo",
+            "Sincroniza\u00E7\u00E3o",
+            "Retiradas incertas",
+            "Supervis\u00E3o",
+            "Contas e cr\u00E9ditos",
+            "Ajuda sobre retiradas"
+          ],
+          "Left": 766,
+          "Top": 1433,
+          "Width": 292,
+          "Height": 361,
+          "Anchor": {
+            "X": 972,
+            "Y": 1801
+          },
+          "AnchorWidth": 86,
+          "CurrentPage": "HomePage",
+          "InObservedShell": true
+        },
+        "Return": "Explicit forward return to captured public origin, not framework GoBack"
+      }
+    },
+    {
+      "Id": "popup-area-Superuser-StaffSyncPage",
+      "Passed": true,
+      "Utc": "2026-11-28T03:45:08.4537183+00:00",
+      "Evidence": {
+        "Current": "StaffSyncPage",
+        "MenuOpen": false
+      }
+    },
+    {
+      "Id": "popup-back-public-and-reopen-Superuser-StaffSyncPage",
+      "Passed": true,
+      "Utc": "2026-11-28T03:45:08.4706828+00:00",
+      "Evidence": {
+        "PreviousAreaDisposed": true,
+        "Menu": {
+          "Open": true,
+          "ReturnPage": "HomePage",
+          "Items": [
+            "Estoque",
+            "Cat\u00E1logo",
+            "Sincroniza\u00E7\u00E3o",
+            "Retiradas incertas",
+            "Supervis\u00E3o",
+            "Contas e cr\u00E9ditos",
+            "Ajuda sobre retiradas"
+          ],
+          "Left": 766,
+          "Top": 1433,
+          "Width": 292,
+          "Height": 361,
+          "Anchor": {
+            "X": 972,
+            "Y": 1801
+          },
+          "AnchorWidth": 86,
+          "CurrentPage": "HomePage",
+          "InObservedShell": true
+        },
+        "Return": "Explicit forward return to captured public origin, not framework GoBack"
+      }
+    },
+    {
+      "Id": "popup-area-Superuser-StaffUncertainPage",
+      "Passed": true,
+      "Utc": "2026-11-28T03:45:08.4973777+00:00",
+      "Evidence": {
+        "Current": "StaffUncertainPage",
+        "MenuOpen": false
+      }
+    },
+    {
+      "Id": "popup-back-public-and-reopen-Superuser-StaffUncertainPage",
+      "Passed": true,
+      "Utc": "2026-11-28T03:45:08.516774+00:00",
+      "Evidence": {
+        "PreviousAreaDisposed": true,
+        "Menu": {
+          "Open": true,
+          "ReturnPage": "HomePage",
+          "Items": [
+            "Estoque",
+            "Cat\u00E1logo",
+            "Sincroniza\u00E7\u00E3o",
+            "Retiradas incertas",
+            "Supervis\u00E3o",
+            "Contas e cr\u00E9ditos",
+            "Ajuda sobre retiradas"
+          ],
+          "Left": 766,
+          "Top": 1433,
+          "Width": 292,
+          "Height": 361,
+          "Anchor": {
+            "X": 972,
+            "Y": 1801
+          },
+          "AnchorWidth": 86,
+          "CurrentPage": "HomePage",
+          "InObservedShell": true
+        },
+        "Return": "Explicit forward return to captured public origin, not framework GoBack"
+      }
+    },
+    {
+      "Id": "popup-area-Superuser-StaffSupervisionPage",
+      "Passed": true,
+      "Utc": "2026-11-28T03:45:08.5339987+00:00",
+      "Evidence": {
+        "Current": "StaffSupervisionPage",
+        "MenuOpen": false
+      }
+    },
+    {
+      "Id": "popup-back-public-and-reopen-Superuser-StaffSupervisionPage",
+      "Passed": true,
+      "Utc": "2026-11-28T03:45:08.5499764+00:00",
+      "Evidence": {
+        "PreviousAreaDisposed": true,
+        "Menu": {
+          "Open": true,
+          "ReturnPage": "HomePage",
+          "Items": [
+            "Estoque",
+            "Cat\u00E1logo",
+            "Sincroniza\u00E7\u00E3o",
+            "Retiradas incertas",
+            "Supervis\u00E3o",
+            "Contas e cr\u00E9ditos",
+            "Ajuda sobre retiradas"
+          ],
+          "Left": 766,
+          "Top": 1433,
+          "Width": 292,
+          "Height": 361,
+          "Anchor": {
+            "X": 972,
+            "Y": 1801
+          },
+          "AnchorWidth": 86,
+          "CurrentPage": "HomePage",
+          "InObservedShell": true
+        },
+        "Return": "Explicit forward return to captured public origin, not framework GoBack"
+      }
+    },
+    {
+      "Id": "popup-area-Superuser-StaffAccountsPage",
+      "Passed": true,
+      "Utc": "2026-11-28T03:45:08.6720518+00:00",
+      "Evidence": {
+        "Current": "StaffAccountsPage",
+        "MenuOpen": false
+      }
+    },
+    {
+      "Id": "popup-back-public-and-reopen-Superuser-StaffAccountsPage",
+      "Passed": true,
+      "Utc": "2026-11-28T03:45:08.6967941+00:00",
+      "Evidence": {
+        "PreviousAreaDisposed": true,
+        "Menu": {
+          "Open": true,
+          "ReturnPage": "HomePage",
+          "Items": [
+            "Estoque",
+            "Cat\u00E1logo",
+            "Sincroniza\u00E7\u00E3o",
+            "Retiradas incertas",
+            "Supervis\u00E3o",
+            "Contas e cr\u00E9ditos",
+            "Ajuda sobre retiradas"
+          ],
+          "Left": 766,
+          "Top": 1433,
+          "Width": 292,
+          "Height": 361,
+          "Anchor": {
+            "X": 972,
+            "Y": 1801
+          },
+          "AnchorWidth": 86,
+          "CurrentPage": "HomePage",
+          "InObservedShell": true
+        },
+        "Return": "Explicit forward return to captured public origin, not framework GoBack"
+      }
+    },
+    {
+      "Id": "login-neko-adm-42",
+      "Passed": true,
+      "Utc": "2026-11-28T03:45:08.7948765+00:00",
+      "Evidence": {
+        "LastAuthenticationResult": 0,
+        "User": {
+          "UserId": "5a9c10e9-6e29-4f8f-8f00-e02f82bbadbc",
+          "Username": "neko-adm",
+          "Role": 2
+        }
+      }
+    },
+    {
+      "Id": "popup-retired-opening-cannot-navigate",
+      "Passed": true,
+      "Utc": "2026-11-28T03:45:08.9325399+00:00",
+      "Evidence": {
+        "Menu": {
+          "Open": true,
+          "ReturnPage": "HomePage",
+          "Items": [
+            "Estoque",
+            "Cat\u00E1logo",
+            "Sincroniza\u00E7\u00E3o",
+            "Retiradas incertas",
+            "Supervis\u00E3o",
+            "Contas e cr\u00E9ditos",
+            "Ajuda sobre retiradas"
+          ],
+          "Left": 766,
+          "Top": 1433,
+          "Width": 292,
+          "Height": 361,
+          "Anchor": {
+            "X": 972,
+            "Y": 1801
+          },
+          "AnchorWidth": 86,
+          "CurrentPage": "HomePage",
+          "InObservedShell": true
+        }
+      }
+    },
+    {
+      "Id": "accounts-initial-browse-all-profiles",
+      "Passed": true,
+      "Utc": "2026-11-28T03:45:09.0964162+00:00",
+      "Evidence": {
+        "Total": 209,
+        "Loaded": 50,
+        "Complete": false,
+        "Accounts": [
+          {
+            "UserId": "9e528dad-81e1-4e8b-b3bc-4559af3901ef",
+            "PersonalName": "Repeated account name",
+            "Username": "browse-000",
+            "Role": 0,
+            "Enabled": true
+          },
+          {
+            "UserId": "3f925864-d4b0-4eb0-807a-0bb3e21677f7",
+            "PersonalName": "Repeated account name",
+            "Username": "browse-001",
+            "Role": 1,
+            "Enabled": true
+          },
+          {
+            "UserId": "fb5bed9e-cf11-4397-8628-7db035e05790",
+            "PersonalName": "Repeated account name",
+            "Username": "browse-002",
+            "Role": 2,
+            "Enabled": true
+          },
+          {
+            "UserId": "27525eb6-a0a1-4b9b-84a8-873f4701545a",
+            "PersonalName": "Repeated account name",
+            "Username": "browse-003",
+            "Role": 3,
+            "Enabled": true
+          },
+          {
+            "UserId": "f071e42d-886f-4466-878b-cee7737cc88c",
+            "PersonalName": "Repeated account name",
+            "Username": "browse-004",
+            "Role": 0,
+            "Enabled": true
+          },
+          {
+            "UserId": "522727c5-b328-4168-aad9-caaaccea69d3",
+            "PersonalName": "Repeated account name",
+            "Username": "browse-005",
+            "Role": 1,
+            "Enabled": true
+          },
+          {
+            "UserId": "e412045e-a3af-43d3-9617-36165d60d6a5",
+            "PersonalName": "Repeated account name",
+            "Username": "browse-006",
+            "Role": 2,
+            "Enabled": true
+          },
+          {
+            "UserId": "e0640394-86a4-4874-b540-ca8c8eea9c23",
+            "PersonalName": "Repeated account name",
+            "Username": "browse-007",
+            "Role": 3,
+            "Enabled": true
+          },
+          {
+            "UserId": "454d7bcb-980b-4ed0-aa70-93b09dd07b47",
+            "PersonalName": "Repeated account name",
+            "Username": "browse-008",
+            "Role": 0,
+            "Enabled": true
+          },
+          {
+            "UserId": "e028cbe5-3281-4f87-8ac3-fed3f23fb7e1",
+            "PersonalName": "Repeated account name",
+            "Username": "browse-009",
+            "Role": 1,
+            "Enabled": true
+          },
+          {
+            "UserId": "38809eb0-5f04-46e8-8d6c-6ec7f9b94e7b",
+            "PersonalName": "Repeated account name",
+            "Username": "browse-010",
+            "Role": 2,
+            "Enabled": true
+          },
+          {
+            "UserId": "22c6c2f0-5505-49be-8724-7eb227188d34",
+            "PersonalName": "Repeated account name",
+            "Username": "browse-011",
+            "Role": 3,
+            "Enabled": true
+          },
+          {
+            "UserId": "b6600ac9-55ad-48c1-bcff-8859b10e0eb9",
+            "PersonalName": "Repeated account name",
+            "Username": "browse-012",
+            "Role": 0,
+            "Enabled": true
+          },
+          {
+            "UserId": "33951bae-7c57-46cc-ac35-2959bec8cc24",
+            "PersonalName": "Repeated account name",
+            "Username": "browse-013",
+            "Role": 1,
+            "Enabled": true
+          },
+          {
+            "UserId": "7040c392-65a1-4051-9384-8f5606091a43",
+            "PersonalName": "Repeated account name",
+            "Username": "browse-014",
+            "Role": 2,
+            "Enabled": true
+          },
+          {
+            "UserId": "2078cc3d-874f-40f6-ab39-984d56a9c16b",
+            "PersonalName": "Repeated account name",
+            "Username": "browse-015",
+            "Role": 3,
+            "Enabled": true
+          },
+          {
+            "UserId": "9f6c6769-7f38-4d91-913f-0a6cb021506f",
+            "PersonalName": "Repeated account name",
+            "Username": "browse-016",
+            "Role": 0,
+            "Enabled": true
+          },
+          {
+            "UserId": "82513575-1243-4265-b2fa-48d23e5b67d1",
+            "PersonalName": "Repeated account name",
+            "Username": "browse-017",
+            "Role": 1,
+            "Enabled": true
+          },
+          {
+            "UserId": "29ab7ae8-c7e8-4f8c-ba8c-486458f9e464",
+            "PersonalName": "Repeated account name",
+            "Username": "browse-018",
+            "Role": 2,
+            "Enabled": true
+          },
+          {
+            "UserId": "3ce33fae-1099-4517-a7de-df7fbdea4105",
+            "PersonalName": "Repeated account name",
+            "Username": "browse-019",
+            "Role": 3,
+            "Enabled": true
+          },
+          {
+            "UserId": "da6a7cbc-6a84-4971-a7bc-ca02a44857ca",
+            "PersonalName": "Repeated account name",
+            "Username": "browse-020",
+            "Role": 0,
+            "Enabled": true
+          },
+          {
+            "UserId": "f23341db-df81-4309-8335-065b6a1a930f",
+            "PersonalName": "Repeated account name",
+            "Username": "browse-021",
+            "Role": 1,
+            "Enabled": true
+          },
+          {
+            "UserId": "6d4ae145-2177-4cc0-83e5-68f94711472e",
+            "PersonalName": "Repeated account name",
+            "Username": "browse-022",
+            "Role": 2,
+            "Enabled": true
+          },
+          {
+            "UserId": "7a1fab89-cfdc-41b7-9506-adedfd16957f",
+            "PersonalName": "Repeated account name",
+            "Username": "browse-023",
+            "Role": 3,
+            "Enabled": true
+          },
+          {
+            "UserId": "0cb07d84-f69d-430f-8ac9-d496d1ec0806",
+            "PersonalName": "Repeated account name",
+            "Username": "browse-024",
+            "Role": 0,
+            "Enabled": true
+          },
+          {
+            "UserId": "965ba491-6d2e-4953-bf7a-9ef13d8d77ff",
+            "PersonalName": "Repeated account name",
+            "Username": "browse-025",
+            "Role": 1,
+            "Enabled": true
+          },
+          {
+            "UserId": "08d50ac8-76fd-481a-9a25-2900d8cec5e7",
+            "PersonalName": "Repeated account name",
+            "Username": "browse-026",
+            "Role": 2,
+            "Enabled": true
+          },
+          {
+            "UserId": "e3b3b4df-3224-40b6-8005-e2e0298df072",
+            "PersonalName": "Repeated account name",
+            "Username": "browse-027",
+            "Role": 3,
+            "Enabled": true
+          },
+          {
+            "UserId": "a85ec51d-99db-4116-8899-8711e4c7c6f9",
+            "PersonalName": "Repeated account name",
+            "Username": "browse-028",
+            "Role": 0,
+            "Enabled": true
+          },
+          {
+            "UserId": "90affbf1-fc62-473f-b5c8-5154ad04ace4",
+            "PersonalName": "Repeated account name",
+            "Username": "browse-029",
+            "Role": 1,
+            "Enabled": true
+          },
+          {
+            "UserId": "9de4feb0-0e2f-4bcf-9b32-4a543f4ba1a3",
+            "PersonalName": "Repeated account name",
+            "Username": "browse-030",
+            "Role": 2,
+            "Enabled": true
+          },
+          {
+            "UserId": "61f31666-5960-4103-a3bb-dec310cf0136",
+            "PersonalName": "Repeated account name",
+            "Username": "browse-031",
+            "Role": 3,
+            "Enabled": true
+          },
+          {
+            "UserId": "9c4904c2-e68f-47a7-b2fc-1e1614c9a565",
+            "PersonalName": "Repeated account name",
+            "Username": "browse-032",
+            "Role": 0,
+            "Enabled": true
+          },
+          {
+            "UserId": "b414be1a-13a0-4fc8-8e06-b2d085bad8f3",
+            "PersonalName": "Repeated account name",
+            "Username": "browse-033",
+            "Role": 1,
+            "Enabled": true
+          },
+          {
+            "UserId": "49e43b6f-9352-40ee-afea-dd415c8933f5",
+            "PersonalName": "Repeated account name",
+            "Username": "browse-034",
+            "Role": 2,
+            "Enabled": true
+          },
+          {
+            "UserId": "83297c21-5957-47ed-8f33-3c18ad9860f8",
+            "PersonalName": "Repeated account name",
+            "Username": "browse-035",
+            "Role": 3,
+            "Enabled": true
+          },
+          {
+            "UserId": "58b4b564-0b8d-4a40-b8f5-ce7d11021a04",
+            "PersonalName": "Repeated account name",
+            "Username": "browse-036",
+            "Role": 0,
+            "Enabled": true
+          },
+          {
+            "UserId": "45fb35cf-7af2-490c-bef1-1399f9cda982",
+            "PersonalName": "Repeated account name",
+            "Username": "browse-037",
+            "Role": 1,
+            "Enabled": true
+          },
+          {
+            "UserId": "49dacb15-2093-422f-abcf-37feb43f4338",
+            "PersonalName": "Repeated account name",
+            "Username": "browse-038",
+            "Role": 2,
+            "Enabled": true
+          },
+          {
+            "UserId": "bc8e6b5a-0224-4d47-9fbc-990cb25de22b",
+            "PersonalName": "Repeated account name",
+            "Username": "browse-039",
+            "Role": 3,
+            "Enabled": true
+          },
+          {
+            "UserId": "ff29d7bf-a398-451d-811f-067c7f3db98b",
+            "PersonalName": "Repeated account name",
+            "Username": "browse-040",
+            "Role": 0,
+            "Enabled": true
+          },
+          {
+            "UserId": "9ed16730-ad5a-491a-988d-bea2e33eb1da",
+            "PersonalName": "Repeated account name",
+            "Username": "browse-041",
+            "Role": 1,
+            "Enabled": true
+          },
+          {
+            "UserId": "5a7bf5f2-82f2-446b-9040-705afac971e7",
+            "PersonalName": "Repeated account name",
+            "Username": "browse-042",
+            "Role": 2,
+            "Enabled": true
+          },
+          {
+            "UserId": "3e5787dc-e412-4ffa-97bf-3d8299121411",
+            "PersonalName": "Repeated account name",
+            "Username": "browse-043",
+            "Role": 3,
+            "Enabled": true
+          },
+          {
+            "UserId": "90fd4a74-5b39-449f-bc64-a65f9660bf74",
+            "PersonalName": "Repeated account name",
+            "Username": "browse-044",
+            "Role": 0,
+            "Enabled": true
+          },
+          {
+            "UserId": "ba0f0d98-3037-4410-9058-09a7d239e7b7",
+            "PersonalName": "Repeated account name",
+            "Username": "browse-045",
+            "Role": 1,
+            "Enabled": true
+          },
+          {
+            "UserId": "a44e310d-9d4a-452d-b030-d16a41c05813",
+            "PersonalName": "Repeated account name",
+            "Username": "browse-046",
+            "Role": 2,
+            "Enabled": true
+          },
+          {
+            "UserId": "e66d5bbf-aa2e-48e3-bb06-7135e446727f",
+            "PersonalName": "Repeated account name",
+            "Username": "browse-047",
+            "Role": 3,
+            "Enabled": true
+          },
+          {
+            "UserId": "b95ad450-0828-43eb-b5d7-158440583175",
+            "PersonalName": "Repeated account name",
+            "Username": "browse-048",
+            "Role": 0,
+            "Enabled": true
+          },
+          {
+            "UserId": "65d310c1-f4e3-4863-8663-d0f8a9892f99",
+            "PersonalName": "Repeated account name",
+            "Username": "browse-049",
+            "Role": 1,
+            "Enabled": true
+          },
+          {
+            "UserId": "227daa57-aed9-4b9e-94f3-24a1444ced06",
+            "PersonalName": "Repeated account name",
+            "Username": "browse-050",
+            "Role": 2,
+            "Enabled": true
+          },
+          {
+            "UserId": "a19b12b7-1c68-4c21-9df6-5fbfc3b07338",
+            "PersonalName": "Repeated account name",
+            "Username": "browse-051",
+            "Role": 3,
+            "Enabled": true
+          },
+          {
+            "UserId": "4a60c71c-deb4-4f04-be53-4a6e9c3f0623",
+            "PersonalName": "Repeated account name",
+            "Username": "browse-052",
+            "Role": 0,
+            "Enabled": true
+          },
+          {
+            "UserId": "1cd26150-3f44-4b12-b3a9-3c869e430a2d",
+            "PersonalName": "Repeated account name",
+            "Username": "browse-053",
+            "Role": 1,
+            "Enabled": true
+          },
+          {
+            "UserId": "3db1d18e-057a-4fc2-a282-203f3e4e7079",
+            "PersonalName": "Repeated account name",
+            "Username": "browse-054",
+            "Role": 2,
+            "Enabled": true
+          },
+          {
+            "UserId": "80b83208-f924-4ab4-b65a-155c1d3a03e0",
+            "PersonalName": "Repeated account name",
+            "Username": "browse-055",
+            "Role": 3,
+            "Enabled": true
+          },
+          {
+            "UserId": "6a49f0a2-cced-46a2-aa65-d2aae5703037",
+            "PersonalName": "Repeated account name",
+            "Username": "browse-056",
+            "Role": 0,
+            "Enabled": true
+          },
+          {
+            "UserId": "498c87c5-7d96-48ae-a023-ee8d8b590e77",
+            "PersonalName": "Repeated account name",
+            "Username": "browse-057",
+            "Role": 1,
+            "Enabled": true
+          },
+          {
+            "UserId": "8f9dfe4e-3cb4-4ffd-8de0-3ec1d396239f",
+            "PersonalName": "Repeated account name",
+            "Username": "browse-058",
+            "Role": 2,
+            "Enabled": true
+          },
+          {
+            "UserId": "53cf785d-0ec6-4a52-bf36-35105ae5c4b7",
+            "PersonalName": "Repeated account name",
+            "Username": "browse-059",
+            "Role": 3,
+            "Enabled": true
+          },
+          {
+            "UserId": "72ddba92-6d8a-4374-aa79-97a8f59d4a54",
+            "PersonalName": "Repeated account name",
+            "Username": "browse-060",
+            "Role": 0,
+            "Enabled": true
+          },
+          {
+            "UserId": "25e63f73-f909-451a-a7f5-b58b8afd02b9",
+            "PersonalName": "Repeated account name",
+            "Username": "browse-061",
+            "Role": 1,
+            "Enabled": true
+          },
+          {
+            "UserId": "6d236019-fef7-464b-a8be-01b635f2a065",
+            "PersonalName": "Repeated account name",
+            "Username": "browse-062",
+            "Role": 2,
+            "Enabled": true
+          },
+          {
+            "UserId": "7725de12-2b4e-48af-97fa-42671fc5d23f",
+            "PersonalName": "Repeated account name",
+            "Username": "browse-063",
+            "Role": 3,
+            "Enabled": true
+          },
+          {
+            "UserId": "5d64a224-401b-4399-aa80-bac2b82ad699",
+            "PersonalName": "Repeated account name",
+            "Username": "browse-064",
+            "Role": 0,
+            "Enabled": true
+          },
+          {
+            "UserId": "ebcc32dc-8608-45a6-8428-d08a4e4b42c2",
+            "PersonalName": "Repeated account name",
+            "Username": "browse-065",
+            "Role": 1,
+            "Enabled": true
+          },
+          {
+            "UserId": "1a6e0cc3-c29b-44a4-a0a1-06943cfe8876",
+            "PersonalName": "Repeated account name",
+            "Username": "browse-066",
+            "Role": 2,
+            "Enabled": true
+          },
+          {
+            "UserId": "bdf28cf7-0695-4550-b406-b6610780915c",
+            "PersonalName": "Repeated account name",
+            "Username": "browse-067",
+            "Role": 3,
+            "Enabled": true
+          },
+          {
+            "UserId": "1bc89040-490b-44fe-afae-9f61d32645f4",
+            "PersonalName": "Repeated account name",
+            "Username": "browse-068",
+            "Role": 0,
+            "Enabled": true
+          },
+          {
+            "UserId": "3098fe5c-a623-4578-a28a-cdf45e8ac0d6",
+            "PersonalName": "Repeated account name",
+            "Username": "browse-069",
+            "Role": 1,
+            "Enabled": true
+          },
+          {
+            "UserId": "9aaca02f-3805-4756-91f5-dafc065c23a7",
+            "PersonalName": "Repeated account name",
+            "Username": "browse-070",
+            "Role": 2,
+            "Enabled": true
+          },
+          {
+            "UserId": "4fb32201-3a21-4a3b-ac00-572a50d781a7",
+            "PersonalName": "Repeated account name",
+            "Username": "browse-071",
+            "Role": 3,
+            "Enabled": true
+          },
+          {
+            "UserId": "3a697ab5-120a-4f2c-be20-55b64035b444",
+            "PersonalName": "Repeated account name",
+            "Username": "browse-072",
+            "Role": 0,
+            "Enabled": true
+          },
+          {
+            "UserId": "f6014bea-7776-4bdd-bd14-4531daad9d3c",
+            "PersonalName": "Repeated account name",
+            "Username": "browse-073",
+            "Role": 1,
+            "Enabled": true
+          },
+          {
+            "UserId": "d9bd2bae-0c8e-470f-b617-c554b2eb3d17",
+            "PersonalName": "Repeated account name",
+            "Username": "browse-074",
+            "Role": 2,
+            "Enabled": true
+          },
+          {
+            "UserId": "f6f77b2d-a9e3-474e-9c59-f98f54db7b6e",
+            "PersonalName": "Repeated account name",
+            "Username": "browse-075",
+            "Role": 3,
+            "Enabled": true
+          },
+          {
+            "UserId": "b800da6c-fea6-41ee-b8f1-6d9757c37511",
+            "PersonalName": "Repeated account name",
+            "Username": "browse-076",
+            "Role": 0,
+            "Enabled": true
+          },
+          {
+            "UserId": "a7aa8caf-b3d8-44ac-9250-63c452fa68d7",
+            "PersonalName": "Repeated account name",
+            "Username": "browse-077",
+            "Role": 1,
+            "Enabled": true
+          },
+          {
+            "UserId": "757002d3-0f04-477c-af17-abeed54e6a32",
+            "PersonalName": "Repeated account name",
+            "Username": "browse-078",
+            "Role": 2,
+            "Enabled": true
+          },
+          {
+            "UserId": "45c5d716-5a67-471e-895e-950714edaa23",
+            "PersonalName": "Repeated account name",
+            "Username": "browse-079",
+            "Role": 3,
+            "Enabled": true
+          },
+          {
+            "UserId": "6ab5a149-d5c8-4b95-8ab1-263ae10cb205",
+            "PersonalName": "Repeated account name",
+            "Username": "browse-080",
+            "Role": 0,
+            "Enabled": true
+          },
+          {
+            "UserId": "7ca53ac7-b976-441e-81be-ee212985bff4",
+            "PersonalName": "Repeated account name",
+            "Username": "browse-081",
+            "Role": 1,
+            "Enabled": true
+          },
+          {
+            "UserId": "b8ebcc3e-5fa7-4237-a4a1-603cb47238a0",
+            "PersonalName": "Repeated account name",
+            "Username": "browse-082",
+            "Role": 2,
+            "Enabled": true
+          },
+          {
+            "UserId": "43098eb4-5767-4b01-962b-6641b9d00786",
+            "PersonalName": "Repeated account name",
+            "Username": "browse-083",
+            "Role": 3,
+            "Enabled": true
+          },
+          {
+            "UserId": "5dc81cff-71dd-439b-abae-4684e289a990",
+            "PersonalName": "Repeated account name",
+            "Username": "browse-084",
+            "Role": 0,
+            "Enabled": true
+          },
+          {
+            "UserId": "f54a621d-c9e1-49b0-9e67-96622176acf2",
+            "PersonalName": "Repeated account name",
+            "Username": "browse-085",
+            "Role": 1,
+            "Enabled": true
+          },
+          {
+            "UserId": "96f8774d-dd4f-4b63-9920-a3716dcc21d8",
+            "PersonalName": "Repeated account name",
+            "Username": "browse-086",
+            "Role": 2,
+            "Enabled": true
+          },
+          {
+            "UserId": "4cb0c4fa-13a0-4275-86a6-5a1f67620000",
+            "PersonalName": "Repeated account name",
+            "Username": "browse-087",
+            "Role": 3,
+            "Enabled": true
+          },
+          {
+            "UserId": "baef1c9e-11bf-4603-81cc-bf013470416d",
+            "PersonalName": "Repeated account name",
+            "Username": "browse-088",
+            "Role": 0,
+            "Enabled": true
+          },
+          {
+            "UserId": "bd00bf6b-e73e-4c03-976a-97ff92ccc6c2",
+            "PersonalName": "Repeated account name",
+            "Username": "browse-089",
+            "Role": 1,
+            "Enabled": true
+          },
+          {
+            "UserId": "1b77bc4f-0bf9-4370-92fe-07b6470a20c3",
+            "PersonalName": "Repeated account name",
+            "Username": "browse-090",
+            "Role": 2,
+            "Enabled": true
+          },
+          {
+            "UserId": "4425d7f3-9fbc-4d70-9c7b-9bd3452d1268",
+            "PersonalName": "Repeated account name",
+            "Username": "browse-091",
+            "Role": 3,
+            "Enabled": true
+          },
+          {
+            "UserId": "15eda4c9-2e53-43c5-ae2f-14f385f29918",
+            "PersonalName": "Repeated account name",
+            "Username": "browse-092",
+            "Role": 0,
+            "Enabled": true
+          },
+          {
+            "UserId": "be90ec60-d59b-45fe-911e-c540b4418ad5",
+            "PersonalName": "Repeated account name",
+            "Username": "browse-093",
+            "Role": 1,
+            "Enabled": true
+          },
+          {
+            "UserId": "152491ed-029a-40e8-ac1d-2fd444cf3d44",
+            "PersonalName": "Repeated account name",
+            "Username": "browse-094",
+            "Role": 2,
+            "Enabled": true
+          },
+          {
+            "UserId": "77ed9eab-bd76-48d8-a5f3-a4bc279171f0",
+            "PersonalName": "Repeated account name",
+            "Username": "browse-095",
+            "Role": 3,
+            "Enabled": true
+          },
+          {
+            "UserId": "07d37c90-b487-4f43-b251-3bcb81909caf",
+            "PersonalName": "Repeated account name",
+            "Username": "browse-096",
+            "Role": 0,
+            "Enabled": true
+          },
+          {
+            "UserId": "7e8b9f0d-0031-49a1-954b-6dc02372aec8",
+            "PersonalName": "Repeated account name",
+            "Username": "browse-097",
+            "Role": 1,
+            "Enabled": true
+          },
+          {
+            "UserId": "ecae9604-c601-4f67-a6fe-6b8444639061",
+            "PersonalName": "Repeated account name",
+            "Username": "browse-098",
+            "Role": 2,
+            "Enabled": true
+          },
+          {
+            "UserId": "eeecfbb9-69f0-4cbb-a97b-62e92cb26fe4",
+            "PersonalName": "Repeated account name",
+            "Username": "browse-099",
+            "Role": 3,
+            "Enabled": true
+          },
+          {
+            "UserId": "985c511c-de3d-4dc4-aaa5-6c1b21011a4a",
+            "PersonalName": "Repeated account name",
+            "Username": "browse-100",
+            "Role": 0,
+            "Enabled": true
+          },
+          {
+            "UserId": "a423af6d-f4e9-4299-a4d1-3c86ffba336d",
+            "PersonalName": "Repeated account name",
+            "Username": "browse-101",
+            "Role": 1,
+            "Enabled": true
+          },
+          {
+            "UserId": "d1a62bbc-9fd2-41c6-8a5b-ae00110c802a",
+            "PersonalName": "Repeated account name",
+            "Username": "browse-102",
+            "Role": 2,
+            "Enabled": true
+          },
+          {
+            "UserId": "eb777f51-3e70-4642-91f0-86e50a385bac",
+            "PersonalName": "Repeated account name",
+            "Username": "browse-103",
+            "Role": 3,
+            "Enabled": true
+          },
+          {
+            "UserId": "b2ee8d96-f091-4245-9630-b6743afccb6e",
+            "PersonalName": "Repeated account name",
+            "Username": "browse-104",
+            "Role": 0,
+            "Enabled": true
+          },
+          {
+            "UserId": "f1230b38-09f9-4479-9f8a-67bd43072ee0",
+            "PersonalName": "Repeated account name",
+            "Username": "browse-105",
+            "Role": 1,
+            "Enabled": true
+          },
+          {
+            "UserId": "7e3082f8-8e52-4762-8fcf-61445c55bb45",
+            "PersonalName": "Repeated account name",
+            "Username": "browse-106",
+            "Role": 2,
+            "Enabled": true
+          },
+          {
+            "UserId": "2fa62ee2-57c5-4a3c-8e88-e868386af862",
+            "PersonalName": "Repeated account name",
+            "Username": "browse-107",
+            "Role": 3,
+            "Enabled": true
+          },
+          {
+            "UserId": "bfc48917-66b3-4d8c-ba18-6c38cc68f306",
+            "PersonalName": "Repeated account name",
+            "Username": "browse-108",
+            "Role": 0,
+            "Enabled": true
+          },
+          {
+            "UserId": "697e812f-62c5-4b44-9c59-e366075c3475",
+            "PersonalName": "Repeated account name",
+            "Username": "browse-109",
+            "Role": 1,
+            "Enabled": true
+          },
+          {
+            "UserId": "2125f90b-c5d7-4717-a28e-1ffecf954713",
+            "PersonalName": "Repeated account name",
+            "Username": "browse-110",
+            "Role": 2,
+            "Enabled": true
+          },
+          {
+            "UserId": "09592f89-f669-4088-8e87-d1a6a9fedf4e",
+            "PersonalName": "Repeated account name",
+            "Username": "browse-111",
+            "Role": 3,
+            "Enabled": true
+          },
+          {
+            "UserId": "f47fcc2f-29f9-4ebf-b23f-ea89d9900bb8",
+            "PersonalName": "Repeated account name",
+            "Username": "browse-112",
+            "Role": 0,
+            "Enabled": true
+          },
+          {
+            "UserId": "1d29d7b0-d250-4d9c-9321-bc711701c5f7",
+            "PersonalName": "Repeated account name",
+            "Username": "browse-113",
+            "Role": 1,
+            "Enabled": true
+          },
+          {
+            "UserId": "667fb874-f4a9-4e14-b4db-59e9f6d0c874",
+            "PersonalName": "Repeated account name",
+            "Username": "browse-114",
+            "Role": 2,
+            "Enabled": true
+          },
+          {
+            "UserId": "82d3a4ee-fcd7-4235-adf4-42d83bc9f6c7",
+            "PersonalName": "Repeated account name",
+            "Username": "browse-115",
+            "Role": 3,
+            "Enabled": true
+          },
+          {
+            "UserId": "e89d59ce-4ec8-4ff8-8eec-a84f08723f7d",
+            "PersonalName": "Repeated account name",
+            "Username": "browse-116",
+            "Role": 0,
+            "Enabled": true
+          },
+          {
+            "UserId": "76a003bf-b093-4128-ab9f-bfa5ec97c5d1",
+            "PersonalName": "Repeated account name",
+            "Username": "browse-117",
+            "Role": 1,
+            "Enabled": true
+          },
+          {
+            "UserId": "5b09fe6a-7bbc-469b-8b9e-50422f171cdf",
+            "PersonalName": "Repeated account name",
+            "Username": "browse-118",
+            "Role": 2,
+            "Enabled": true
+          },
+          {
+            "UserId": "1aaf2df0-0eb4-42f0-af54-4aef83e5b330",
+            "PersonalName": "Repeated account name",
+            "Username": "browse-119",
+            "Role": 3,
+            "Enabled": true
+          },
+          {
+            "UserId": "fc7c8ac0-d26e-48b5-baba-ce8ee7c6b967",
+            "PersonalName": "Repeated account name",
+            "Username": "browse-120",
+            "Role": 0,
+            "Enabled": true
+          },
+          {
+            "UserId": "ebba8997-fdae-4773-95ba-6a94b1aa5a36",
+            "PersonalName": "Repeated account name",
+            "Username": "browse-121",
+            "Role": 1,
+            "Enabled": true
+          },
+          {
+            "UserId": "57e67bcc-d748-49a9-9717-84ecd9ef494a",
+            "PersonalName": "Repeated account name",
+            "Username": "browse-122",
+            "Role": 2,
+            "Enabled": true
+          },
+          {
+            "UserId": "aefdc1f2-acd2-493b-adeb-ded01b888068",
+            "PersonalName": "Repeated account name",
+            "Username": "browse-123",
+            "Role": 3,
+            "Enabled": true
+          },
+          {
+            "UserId": "d8abe2e7-574e-4c47-9c7f-940246798403",
+            "PersonalName": "Repeated account name",
+            "Username": "browse-124",
+            "Role": 0,
+            "Enabled": true
+          },
+          {
+            "UserId": "a01038b2-b1b3-4574-91c2-97114fc429f1",
+            "PersonalName": "Repeated account name",
+            "Username": "browse-125",
+            "Role": 1,
+            "Enabled": true
+          },
+          {
+            "UserId": "00306117-7e72-438c-aaa3-6dd7647760c8",
+            "PersonalName": "Repeated account name",
+            "Username": "browse-126",
+            "Role": 2,
+            "Enabled": true
+          },
+          {
+            "UserId": "049f8c85-d0d7-430c-944d-388822b34f73",
+            "PersonalName": "Repeated account name",
+            "Username": "browse-127",
+            "Role": 3,
+            "Enabled": true
+          },
+          {
+            "UserId": "fa9e20c4-7a9c-4bbc-8e0a-23db00744083",
+            "PersonalName": "Repeated account name",
+            "Username": "browse-128",
+            "Role": 0,
+            "Enabled": true
+          },
+          {
+            "UserId": "e84796e3-5ca3-4596-9ea9-03fc2313fb91",
+            "PersonalName": "Repeated account name",
+            "Username": "browse-129",
+            "Role": 1,
+            "Enabled": true
+          },
+          {
+            "UserId": "d185cd0a-dfd9-4fcc-8061-56707a6ce5a4",
+            "PersonalName": "Repeated account name",
+            "Username": "browse-130",
+            "Role": 2,
+            "Enabled": true
+          },
+          {
+            "UserId": "46b15114-df32-4553-bda8-cce119fd6955",
+            "PersonalName": "Repeated account name",
+            "Username": "browse-131",
+            "Role": 3,
+            "Enabled": true
+          },
+          {
+            "UserId": "81c69a8d-c229-43e1-a5f9-a70bd25edfb6",
+            "PersonalName": "Repeated account name",
+            "Username": "browse-132",
+            "Role": 0,
+            "Enabled": true
+          },
+          {
+            "UserId": "a43ae390-7f22-4834-bdc9-94e97dd16607",
+            "PersonalName": "Repeated account name",
+            "Username": "browse-133",
+            "Role": 1,
+            "Enabled": true
+          },
+          {
+            "UserId": "82dd2980-58fd-4956-a2fe-040cecd97e88",
+            "PersonalName": "Repeated account name",
+            "Username": "browse-134",
+            "Role": 2,
+            "Enabled": true
+          },
+          {
+            "UserId": "37dc5201-8e2a-4900-8187-41db9f44a40f",
+            "PersonalName": "Repeated account name",
+            "Username": "browse-135",
+            "Role": 3,
+            "Enabled": true
+          },
+          {
+            "UserId": "b4b493f3-248f-4c5b-9fef-b8f63901a04b",
+            "PersonalName": "Repeated account name",
+            "Username": "browse-136",
+            "Role": 0,
+            "Enabled": true
+          },
+          {
+            "UserId": "dc4a4da5-036f-4a0e-ba5e-a917dba9a884",
+            "PersonalName": "Repeated account name",
+            "Username": "browse-137",
+            "Role": 1,
+            "Enabled": true
+          },
+          {
+            "UserId": "2085489a-0155-47f7-81ea-f39d1e1d484f",
+            "PersonalName": "Repeated account name",
+            "Username": "browse-138",
+            "Role": 2,
+            "Enabled": true
+          },
+          {
+            "UserId": "5f18908d-9472-4199-b318-04722a2673e0",
+            "PersonalName": "Repeated account name",
+            "Username": "browse-139",
+            "Role": 3,
+            "Enabled": true
+          },
+          {
+            "UserId": "37488a84-a3d8-4569-b21d-391bb9693be3",
+            "PersonalName": "Repeated account name",
+            "Username": "browse-140",
+            "Role": 0,
+            "Enabled": true
+          },
+          {
+            "UserId": "35d04391-5c7f-4fef-9d3c-985db6ad8004",
+            "PersonalName": "Repeated account name",
+            "Username": "browse-141",
+            "Role": 1,
+            "Enabled": true
+          },
+          {
+            "UserId": "a8136e48-5cda-4b93-8c54-ec8e6d942139",
+            "PersonalName": "Repeated account name",
+            "Username": "browse-142",
+            "Role": 2,
+            "Enabled": true
+          },
+          {
+            "UserId": "6c4ce38a-1530-47db-bbb8-0022e14843e3",
+            "PersonalName": "Repeated account name",
+            "Username": "browse-143",
+            "Role": 3,
+            "Enabled": true
+          },
+          {
+            "UserId": "f463b1da-24d9-4d8b-be97-c2d2677328ed",
+            "PersonalName": "Repeated account name",
+            "Username": "browse-144",
+            "Role": 0,
+            "Enabled": true
+          },
+          {
+            "UserId": "c9846c4e-b484-4837-bddb-aef488c7c29b",
+            "PersonalName": "Repeated account name",
+            "Username": "browse-145",
+            "Role": 1,
+            "Enabled": true
+          },
+          {
+            "UserId": "0c3a90c3-f76d-4dda-ac43-7cdcf8714d99",
+            "PersonalName": "Repeated account name",
+            "Username": "browse-146",
+            "Role": 2,
+            "Enabled": true
+          },
+          {
+            "UserId": "287327fb-8858-4b81-b962-93a2331f2e1f",
+            "PersonalName": "Repeated account name",
+            "Username": "browse-147",
+            "Role": 3,
+            "Enabled": true
+          },
+          {
+            "UserId": "5f166628-af39-48b2-aad3-8a3aaca2ea69",
+            "PersonalName": "Repeated account name",
+            "Username": "browse-148",
+            "Role": 0,
+            "Enabled": true
+          },
+          {
+            "UserId": "af5c5c9d-f26d-4400-b5e0-421268e4d3f7",
+            "PersonalName": "Repeated account name",
+            "Username": "browse-149",
+            "Role": 1,
+            "Enabled": true
+          },
+          {
+            "UserId": "7dfa0693-04b3-4a99-bc54-44f4ddadafac",
+            "PersonalName": "Repeated account name",
+            "Username": "browse-150",
+            "Role": 2,
+            "Enabled": true
+          },
+          {
+            "UserId": "4eafce2e-98b7-45d2-b3a0-8cb77d4278da",
+            "PersonalName": "Repeated account name",
+            "Username": "browse-151",
+            "Role": 3,
+            "Enabled": true
+          },
+          {
+            "UserId": "e19da732-e7ef-4f22-85e9-729b3ea174c0",
+            "PersonalName": "Repeated account name",
+            "Username": "browse-152",
+            "Role": 0,
+            "Enabled": true
+          },
+          {
+            "UserId": "b6f7e652-9f35-40be-a572-92d44f7e16c7",
+            "PersonalName": "Repeated account name",
+            "Username": "browse-153",
+            "Role": 1,
+            "Enabled": true
+          },
+          {
+            "UserId": "ebe70229-cf2d-4a19-841f-4d511e4f4cef",
+            "PersonalName": "Repeated account name",
+            "Username": "browse-154",
+            "Role": 2,
+            "Enabled": true
+          },
+          {
+            "UserId": "f309cd8d-343e-43d6-96f7-375bd0df0b0e",
+            "PersonalName": "Repeated account name",
+            "Username": "browse-155",
+            "Role": 3,
+            "Enabled": true
+          },
+          {
+            "UserId": "a8b4ef63-25cc-497e-a1ba-d2cdf5771bb0",
+            "PersonalName": "Repeated account name",
+            "Username": "browse-156",
+            "Role": 0,
+            "Enabled": true
+          },
+          {
+            "UserId": "0ef22338-6623-48ca-b47e-a7e09337f0a5",
+            "PersonalName": "Repeated account name",
+            "Username": "browse-157",
+            "Role": 1,
+            "Enabled": true
+          },
+          {
+            "UserId": "7519ed3f-94a7-4ddc-b59a-6070e3b41e8d",
+            "PersonalName": "Repeated account name",
+            "Username": "browse-158",
+            "Role": 2,
+            "Enabled": true
+          },
+          {
+            "UserId": "8869114d-7281-4c53-80db-0a546d1deef8",
+            "PersonalName": "Repeated account name",
+            "Username": "browse-159",
+            "Role": 3,
+            "Enabled": true
+          },
+          {
+            "UserId": "c1bcfea4-fb42-447b-b62d-363d701f6f68",
+            "PersonalName": "Repeated account name",
+            "Username": "browse-160",
+            "Role": 0,
+            "Enabled": true
+          },
+          {
+            "UserId": "46d6aedb-992c-409a-bf82-73408566cf73",
+            "PersonalName": "Repeated account name",
+            "Username": "browse-161",
+            "Role": 1,
+            "Enabled": true
+          },
+          {
+            "UserId": "1e78c909-a1c2-442d-9083-5a865028b015",
+            "PersonalName": "Repeated account name",
+            "Username": "browse-162",
+            "Role": 2,
+            "Enabled": true
+          },
+          {
+            "UserId": "7fb4fe88-b771-4d3e-b0dc-4bf27e0b06bb",
+            "PersonalName": "Repeated account name",
+            "Username": "browse-163",
+            "Role": 3,
+            "Enabled": true
+          },
+          {
+            "UserId": "2dc17f05-7bed-45ef-a6d6-5490f3d25938",
+            "PersonalName": "Repeated account name",
+            "Username": "browse-164",
+            "Role": 0,
+            "Enabled": true
+          },
+          {
+            "UserId": "dd90f22c-9745-4d7a-a63b-43fbd4450982",
+            "PersonalName": "Repeated account name",
+            "Username": "browse-165",
+            "Role": 1,
+            "Enabled": true
+          },
+          {
+            "UserId": "e98defeb-6a10-4b6b-8eec-149f2cd866e2",
+            "PersonalName": "Repeated account name",
+            "Username": "browse-166",
+            "Role": 2,
+            "Enabled": true
+          },
+          {
+            "UserId": "eaf2f181-02c0-4973-b63d-55bf0021cc64",
+            "PersonalName": "Repeated account name",
+            "Username": "browse-167",
+            "Role": 3,
+            "Enabled": true
+          },
+          {
+            "UserId": "fe5b97d9-7d2b-46fc-b186-0ecfbaf71485",
+            "PersonalName": "Repeated account name",
+            "Username": "browse-168",
+            "Role": 0,
+            "Enabled": true
+          },
+          {
+            "UserId": "855e0b3a-cecb-4028-8fa9-15bfc490c284",
+            "PersonalName": "Repeated account name",
+            "Username": "browse-169",
+            "Role": 1,
+            "Enabled": true
+          },
+          {
+            "UserId": "496250bf-3c66-49ef-bc37-8e19c252f4b3",
+            "PersonalName": "Repeated account name",
+            "Username": "browse-170",
+            "Role": 2,
+            "Enabled": true
+          },
+          {
+            "UserId": "0cb8da0d-0e6c-4ed1-8541-5b7c55fa52f2",
+            "PersonalName": "Repeated account name",
+            "Username": "browse-171",
+            "Role": 3,
+            "Enabled": true
+          },
+          {
+            "UserId": "4bcef04c-978a-48cd-a15b-6e66e4ab7777",
+            "PersonalName": "Repeated account name",
+            "Username": "browse-172",
+            "Role": 0,
+            "Enabled": true
+          },
+          {
+            "UserId": "5ac9e660-5dbc-403b-8f0c-3b38dbe4be4b",
+            "PersonalName": "Repeated account name",
+            "Username": "browse-173",
+            "Role": 1,
+            "Enabled": true
+          },
+          {
+            "UserId": "d84f2108-30e8-421d-87ca-031248f964e4",
+            "PersonalName": "Repeated account name",
+            "Username": "browse-174",
+            "Role": 2,
+            "Enabled": true
+          },
+          {
+            "UserId": "7f926822-defb-4c28-99ee-b8adf5dc7120",
+            "PersonalName": "Repeated account name",
+            "Username": "browse-175",
+            "Role": 3,
+            "Enabled": true
+          },
+          {
+            "UserId": "e6a7f04c-b2f3-4699-94c5-0aed197209ea",
+            "PersonalName": "Repeated account name",
+            "Username": "browse-176",
+            "Role": 0,
+            "Enabled": true
+          },
+          {
+            "UserId": "67669277-6ac7-419a-b146-6b3932831ae6",
+            "PersonalName": "Repeated account name",
+            "Username": "browse-177",
+            "Role": 1,
+            "Enabled": true
+          },
+          {
+            "UserId": "87804734-ff10-4ab9-b113-c0391f87e08f",
+            "PersonalName": "Repeated account name",
+            "Username": "browse-178",
+            "Role": 2,
+            "Enabled": true
+          },
+          {
+            "UserId": "c600b502-ab9e-4c80-b3ad-b56a614361b2",
+            "PersonalName": "Repeated account name",
+            "Username": "browse-179",
+            "Role": 3,
+            "Enabled": true
+          },
+          {
+            "UserId": "57755de3-a797-4ddf-a7f4-937c43e83926",
+            "PersonalName": "Repeated account name",
+            "Username": "browse-180",
+            "Role": 0,
+            "Enabled": true
+          },
+          {
+            "UserId": "6e4e0c4e-7319-432a-8c4b-cf06bb09a491",
+            "PersonalName": "Repeated account name",
+            "Username": "browse-181",
+            "Role": 1,
+            "Enabled": true
+          },
+          {
+            "UserId": "1dcc1c5b-6d08-481e-8038-cc307718ad68",
+            "PersonalName": "Repeated account name",
+            "Username": "browse-182",
+            "Role": 2,
+            "Enabled": true
+          },
+          {
+            "UserId": "904b6565-e18d-491b-bf22-45f9d86bdb81",
+            "PersonalName": "Repeated account name",
+            "Username": "browse-183",
+            "Role": 3,
+            "Enabled": true
+          },
+          {
+            "UserId": "59bca1db-338e-47af-9b6f-25ad6f10d28a",
+            "PersonalName": "Repeated account name",
+            "Username": "browse-184",
+            "Role": 0,
+            "Enabled": true
+          },
+          {
+            "UserId": "2f77c804-eced-4bbb-92fe-37f1ecdae1f0",
+            "PersonalName": "Repeated account name",
+            "Username": "browse-185",
+            "Role": 1,
+            "Enabled": true
+          },
+          {
+            "UserId": "4bf7a822-ab99-4420-a477-4d8b2aa8c723",
+            "PersonalName": "Repeated account name",
+            "Username": "browse-186",
+            "Role": 2,
+            "Enabled": true
+          },
+          {
+            "UserId": "324b473c-b51d-4c55-9a3d-6c13e6cf5790",
+            "PersonalName": "Repeated account name",
+            "Username": "browse-187",
+            "Role": 3,
+            "Enabled": true
+          },
+          {
+            "UserId": "02dc36f7-6a7b-473a-9e27-b30607c35c43",
+            "PersonalName": "Repeated account name",
+            "Username": "browse-188",
+            "Role": 0,
+            "Enabled": true
+          },
+          {
+            "UserId": "a8f3e68b-cb60-4207-ab00-18f2d409ab42",
+            "PersonalName": "Repeated account name",
+            "Username": "browse-189",
+            "Role": 1,
+            "Enabled": true
+          },
+          {
+            "UserId": "3af3a400-a560-4958-95c5-c784801787cd",
+            "PersonalName": "Repeated account name",
+            "Username": "browse-190",
+            "Role": 2,
+            "Enabled": true
+          },
+          {
+            "UserId": "eeabac57-6ed7-4a0b-b437-b0ef94133333",
+            "PersonalName": "Repeated account name",
+            "Username": "browse-191",
+            "Role": 3,
+            "Enabled": true
+          },
+          {
+            "UserId": "5fa034ce-a636-4299-9dd9-a543b622930c",
+            "PersonalName": "Repeated account name",
+            "Username": "browse-192",
+            "Role": 0,
+            "Enabled": true
+          },
+          {
+            "UserId": "be88b25d-bb5b-416c-a588-4e4f8a37bca6",
+            "PersonalName": "Repeated account name",
+            "Username": "browse-193",
+            "Role": 1,
+            "Enabled": true
+          },
+          {
+            "UserId": "a574e1e7-b148-4ad6-abf4-5f2e8d18cf9c",
+            "PersonalName": "Repeated account name",
+            "Username": "browse-194",
+            "Role": 2,
+            "Enabled": true
+          },
+          {
+            "UserId": "0491ea08-934e-4c48-8614-cf552758f10c",
+            "PersonalName": "Repeated account name",
+            "Username": "browse-195",
+            "Role": 3,
+            "Enabled": true
+          },
+          {
+            "UserId": "585b791e-94de-41a4-bca7-595ac24e197a",
+            "PersonalName": "Repeated account name",
+            "Username": "browse-196",
+            "Role": 0,
+            "Enabled": true
+          },
+          {
+            "UserId": "e2575fb3-3ef5-4197-bcf9-48eb629c95ed",
+            "PersonalName": "Repeated account name",
+            "Username": "browse-197",
+            "Role": 1,
+            "Enabled": true
+          },
+          {
+            "UserId": "a094ab14-1ef1-4714-a5ad-a2b9e6a06cef",
+            "PersonalName": "Repeated account name",
+            "Username": "browse-198",
+            "Role": 2,
+            "Enabled": true
+          },
+          {
+            "UserId": "6e9ec92f-7b36-488f-86c1-47c021372d58",
+            "PersonalName": "Repeated account name",
+            "Username": "browse-199",
+            "Role": 3,
+            "Enabled": true
+          },
+          {
+            "UserId": "64e87636-b9dd-44ae-8943-dcfd39004f9a",
+            "PersonalName": "Repeated account name",
+            "Username": "browse-200",
+            "Role": 0,
+            "Enabled": true
+          },
+          {
+            "UserId": "44817669-111f-4a48-9e2b-edac089463db",
+            "PersonalName": "Repeated account name",
+            "Username": "browse-201",
+            "Role": 1,
+            "Enabled": true
+          },
+          {
+            "UserId": "81d4a8d4-80d5-4690-b937-40f614e72f30",
+            "PersonalName": "Repeated account name",
+            "Username": "browse-202",
+            "Role": 2,
+            "Enabled": true
+          },
+          {
+            "UserId": "c8833db7-878b-467c-ab47-c94b47b412d6",
+            "PersonalName": "Repeated account name",
+            "Username": "browse-203",
+            "Role": 3,
+            "Enabled": true
+          },
+          {
+            "UserId": "f4e3444c-0bca-4545-b3b6-c0c6560caaec",
+            "PersonalName": "Repeated account name",
+            "Username": "browse-204",
+            "Role": 0,
+            "Enabled": true
+          },
+          {
+            "UserId": "5a9c10e9-6e29-4f8f-8f00-e02f82bbadbc",
+            "PersonalName": "Demo staff",
+            "Username": "neko-adm",
+            "Role": 2,
+            "Enabled": true
+          },
+          {
+            "UserId": "13687f5a-383a-4248-b9e3-39972d39b33f",
+            "PersonalName": "Demo staff",
+            "Username": "neko-op",
+            "Role": 1,
+            "Enabled": true
+          },
+          {
+            "UserId": "34dc0513-1abb-4bbb-b58f-721a8da36079",
+            "PersonalName": "Demo staff",
+            "Username": "neko-su",
+            "Role": 3,
+            "Enabled": true
+          },
+          {
+            "UserId": "722c7606-4170-45e4-80f7-9d2820f44fe1",
+            "PersonalName": "Repeated person",
+            "Username": "popup-customer",
+            "Role": 0,
+            "Enabled": true
+          }
+        ],
+        "Selected": "9e528dad-81e1-4e8b-b3bc-4559af3901ef",
+        "Summary": "209 contas cadastradas"
+      }
+    },
+    {
+      "Id": "accounts-continuous-real-list-beyond200",
+      "Passed": false,
+      "Utc": "2026-11-28T03:45:09.4089646+00:00",
+      "Evidence": {
+        "Accounts": {
+          "Total": 209,
+          "Loaded": 209,
+          "Complete": true,
+          "Accounts": [
+            {
+              "UserId": "9e528dad-81e1-4e8b-b3bc-4559af3901ef",
+              "PersonalName": "Repeated account name",
+              "Username": "browse-000",
+              "Role": 0,
+              "Enabled": true
+            },
+            {
+              "UserId": "3f925864-d4b0-4eb0-807a-0bb3e21677f7",
+              "PersonalName": "Repeated account name",
+              "Username": "browse-001",
+              "Role": 1,
+              "Enabled": true
+            },
+            {
+              "UserId": "fb5bed9e-cf11-4397-8628-7db035e05790",
+              "PersonalName": "Repeated account name",
+              "Username": "browse-002",
+              "Role": 2,
+              "Enabled": true
+            },
+            {
+              "UserId": "27525eb6-a0a1-4b9b-84a8-873f4701545a",
+              "PersonalName": "Repeated account name",
+              "Username": "browse-003",
+              "Role": 3,
+              "Enabled": true
+            },
+            {
+              "UserId": "f071e42d-886f-4466-878b-cee7737cc88c",
+              "PersonalName": "Repeated account name",
+              "Username": "browse-004",
+              "Role": 0,
+              "Enabled": true
+            },
+            {
+              "UserId": "522727c5-b328-4168-aad9-caaaccea69d3",
+              "PersonalName": "Repeated account name",
+              "Username": "browse-005",
+              "Role": 1,
+              "Enabled": true
+            },
+            {
+              "UserId": "e412045e-a3af-43d3-9617-36165d60d6a5",
+              "PersonalName": "Repeated account name",
+              "Username": "browse-006",
+              "Role": 2,
+              "Enabled": true
+            },
+            {
+              "UserId": "e0640394-86a4-4874-b540-ca8c8eea9c23",
+              "PersonalName": "Repeated account name",
+              "Username": "browse-007",
+              "Role": 3,
+              "Enabled": true
+            },
+            {
+              "UserId": "454d7bcb-980b-4ed0-aa70-93b09dd07b47",
+              "PersonalName": "Repeated account name",
+              "Username": "browse-008",
+              "Role": 0,
+              "Enabled": true
+            },
+            {
+              "UserId": "e028cbe5-3281-4f87-8ac3-fed3f23fb7e1",
+              "PersonalName": "Repeated account name",
+              "Username": "browse-009",
+              "Role": 1,
+              "Enabled": true
+            },
+            {
+              "UserId": "38809eb0-5f04-46e8-8d6c-6ec7f9b94e7b",
+              "PersonalName": "Repeated account name",
+              "Username": "browse-010",
+              "Role": 2,
+              "Enabled": true
+            },
+            {
+              "UserId": "22c6c2f0-5505-49be-8724-7eb227188d34",
+              "PersonalName": "Repeated account name",
+              "Username": "browse-011",
+              "Role": 3,
+              "Enabled": true
+            },
+            {
+              "UserId": "b6600ac9-55ad-48c1-bcff-8859b10e0eb9",
+              "PersonalName": "Repeated account name",
+              "Username": "browse-012",
+              "Role": 0,
+              "Enabled": true
+            },
+            {
+              "UserId": "33951bae-7c57-46cc-ac35-2959bec8cc24",
+              "PersonalName": "Repeated account name",
+              "Username": "browse-013",
+              "Role": 1,
+              "Enabled": true
+            },
+            {
+              "UserId": "7040c392-65a1-4051-9384-8f5606091a43",
+              "PersonalName": "Repeated account name",
+              "Username": "browse-014",
+              "Role": 2,
+              "Enabled": true
+            },
+            {
+              "UserId": "2078cc3d-874f-40f6-ab39-984d56a9c16b",
+              "PersonalName": "Repeated account name",
+              "Username": "browse-015",
+              "Role": 3,
+              "Enabled": true
+            },
+            {
+              "UserId": "9f6c6769-7f38-4d91-913f-0a6cb021506f",
+              "PersonalName": "Repeated account name",
+              "Username": "browse-016",
+              "Role": 0,
+              "Enabled": true
+            },
+            {
+              "UserId": "82513575-1243-4265-b2fa-48d23e5b67d1",
+              "PersonalName": "Repeated account name",
+              "Username": "browse-017",
+              "Role": 1,
+              "Enabled": true
+            },
+            {
+              "UserId": "29ab7ae8-c7e8-4f8c-ba8c-486458f9e464",
+              "PersonalName": "Repeated account name",
+              "Username": "browse-018",
+              "Role": 2,
+              "Enabled": true
+            },
+            {
+              "UserId": "3ce33fae-1099-4517-a7de-df7fbdea4105",
+              "PersonalName": "Repeated account name",
+              "Username": "browse-019",
+              "Role": 3,
+              "Enabled": true
+            },
+            {
+              "UserId": "da6a7cbc-6a84-4971-a7bc-ca02a44857ca",
+              "PersonalName": "Repeated account name",
+              "Username": "browse-020",
+              "Role": 0,
+              "Enabled": true
+            },
+            {
+              "UserId": "f23341db-df81-4309-8335-065b6a1a930f",
+              "PersonalName": "Repeated account name",
+              "Username": "browse-021",
+              "Role": 1,
+              "Enabled": true
+            },
+            {
+              "UserId": "6d4ae145-2177-4cc0-83e5-68f94711472e",
+              "PersonalName": "Repeated account name",
+              "Username": "browse-022",
+              "Role": 2,
+              "Enabled": true
+            },
+            {
+              "UserId": "7a1fab89-cfdc-41b7-9506-adedfd16957f",
+              "PersonalName": "Repeated account name",
+              "Username": "browse-023",
+              "Role": 3,
+              "Enabled": true
+            },
+            {
+              "UserId": "0cb07d84-f69d-430f-8ac9-d496d1ec0806",
+              "PersonalName": "Repeated account name",
+              "Username": "browse-024",
+              "Role": 0,
+              "Enabled": true
+            },
+            {
+              "UserId": "965ba491-6d2e-4953-bf7a-9ef13d8d77ff",
+              "PersonalName": "Repeated account name",
+              "Username": "browse-025",
+              "Role": 1,
+              "Enabled": true
+            },
+            {
+              "UserId": "08d50ac8-76fd-481a-9a25-2900d8cec5e7",
+              "PersonalName": "Repeated account name",
+              "Username": "browse-026",
+              "Role": 2,
+              "Enabled": true
+            },
+            {
+              "UserId": "e3b3b4df-3224-40b6-8005-e2e0298df072",
+              "PersonalName": "Repeated account name",
+              "Username": "browse-027",
+              "Role": 3,
+              "Enabled": true
+            },
+            {
+              "UserId": "a85ec51d-99db-4116-8899-8711e4c7c6f9",
+              "PersonalName": "Repeated account name",
+              "Username": "browse-028",
+              "Role": 0,
+              "Enabled": true
+            },
+            {
+              "UserId": "90affbf1-fc62-473f-b5c8-5154ad04ace4",
+              "PersonalName": "Repeated account name",
+              "Username": "browse-029",
+              "Role": 1,
+              "Enabled": true
+            },
+            {
+              "UserId": "9de4feb0-0e2f-4bcf-9b32-4a543f4ba1a3",
+              "PersonalName": "Repeated account name",
+              "Username": "browse-030",
+              "Role": 2,
+              "Enabled": true
+            },
+            {
+              "UserId": "61f31666-5960-4103-a3bb-dec310cf0136",
+              "PersonalName": "Repeated account name",
+              "Username": "browse-031",
+              "Role": 3,
+              "Enabled": true
+            },
+            {
+              "UserId": "9c4904c2-e68f-47a7-b2fc-1e1614c9a565",
+              "PersonalName": "Repeated account name",
+              "Username": "browse-032",
+              "Role": 0,
+              "Enabled": true
+            },
+            {
+              "UserId": "b414be1a-13a0-4fc8-8e06-b2d085bad8f3",
+              "PersonalName": "Repeated account name",
+              "Username": "browse-033",
+              "Role": 1,
+              "Enabled": true
+            },
+            {
+              "UserId": "49e43b6f-9352-40ee-afea-dd415c8933f5",
+              "PersonalName": "Repeated account name",
+              "Username": "browse-034",
+              "Role": 2,
+              "Enabled": true
+            },
+            {
+              "UserId": "83297c21-5957-47ed-8f33-3c18ad9860f8",
+              "PersonalName": "Repeated account name",
+              "Username": "browse-035",
+              "Role": 3,
+              "Enabled": true
+            },
+            {
+              "UserId": "58b4b564-0b8d-4a40-b8f5-ce7d11021a04",
+              "PersonalName": "Repeated account name",
+              "Username": "browse-036",
+              "Role": 0,
+              "Enabled": true
+            },
+            {
+              "UserId": "45fb35cf-7af2-490c-bef1-1399f9cda982",
+              "PersonalName": "Repeated account name",
+              "Username": "browse-037",
+              "Role": 1,
+              "Enabled": true
+            },
+            {
+              "UserId": "49dacb15-2093-422f-abcf-37feb43f4338",
+              "PersonalName": "Repeated account name",
+              "Username": "browse-038",
+              "Role": 2,
+              "Enabled": true
+            },
+            {
+              "UserId": "bc8e6b5a-0224-4d47-9fbc-990cb25de22b",
+              "PersonalName": "Repeated account name",
+              "Username": "browse-039",
+              "Role": 3,
+              "Enabled": true
+            },
+            {
+              "UserId": "ff29d7bf-a398-451d-811f-067c7f3db98b",
+              "PersonalName": "Repeated account name",
+              "Username": "browse-040",
+              "Role": 0,
+              "Enabled": true
+            },
+            {
+              "UserId": "9ed16730-ad5a-491a-988d-bea2e33eb1da",
+              "PersonalName": "Repeated account name",
+              "Username": "browse-041",
+              "Role": 1,
+              "Enabled": true
+            },
+            {
+              "UserId": "5a7bf5f2-82f2-446b-9040-705afac971e7",
+              "PersonalName": "Repeated account name",
+              "Username": "browse-042",
+              "Role": 2,
+              "Enabled": true
+            },
+            {
+              "UserId": "3e5787dc-e412-4ffa-97bf-3d8299121411",
+              "PersonalName": "Repeated account name",
+              "Username": "browse-043",
+              "Role": 3,
+              "Enabled": true
+            },
+            {
+              "UserId": "90fd4a74-5b39-449f-bc64-a65f9660bf74",
+              "PersonalName": "Repeated account name",
+              "Username": "browse-044",
+              "Role": 0,
+              "Enabled": true
+            },
+            {
+              "UserId": "ba0f0d98-3037-4410-9058-09a7d239e7b7",
+              "PersonalName": "Repeated account name",
+              "Username": "browse-045",
+              "Role": 1,
+              "Enabled": true
+            },
+            {
+              "UserId": "a44e310d-9d4a-452d-b030-d16a41c05813",
+              "PersonalName": "Repeated account name",
+              "Username": "browse-046",
+              "Role": 2,
+              "Enabled": true
+            },
+            {
+              "UserId": "e66d5bbf-aa2e-48e3-bb06-7135e446727f",
+              "PersonalName": "Repeated account name",
+              "Username": "browse-047",
+              "Role": 3,
+              "Enabled": true
+            },
+            {
+              "UserId": "b95ad450-0828-43eb-b5d7-158440583175",
+              "PersonalName": "Repeated account name",
+              "Username": "browse-048",
+              "Role": 0,
+              "Enabled": true
+            },
+            {
+              "UserId": "65d310c1-f4e3-4863-8663-d0f8a9892f99",
+              "PersonalName": "Repeated account name",
+              "Username": "browse-049",
+              "Role": 1,
+              "Enabled": true
+            },
+            {
+              "UserId": "227daa57-aed9-4b9e-94f3-24a1444ced06",
+              "PersonalName": "Repeated account name",
+              "Username": "browse-050",
+              "Role": 2,
+              "Enabled": true
+            },
+            {
+              "UserId": "a19b12b7-1c68-4c21-9df6-5fbfc3b07338",
+              "PersonalName": "Repeated account name",
+              "Username": "browse-051",
+              "Role": 3,
+              "Enabled": true
+            },
+            {
+              "UserId": "4a60c71c-deb4-4f04-be53-4a6e9c3f0623",
+              "PersonalName": "Repeated account name",
+              "Username": "browse-052",
+              "Role": 0,
+              "Enabled": true
+            },
+            {
+              "UserId": "1cd26150-3f44-4b12-b3a9-3c869e430a2d",
+              "PersonalName": "Repeated account name",
+              "Username": "browse-053",
+              "Role": 1,
+              "Enabled": true
+            },
+            {
+              "UserId": "3db1d18e-057a-4fc2-a282-203f3e4e7079",
+              "PersonalName": "Repeated account name",
+              "Username": "browse-054",
+              "Role": 2,
+              "Enabled": true
+            },
+            {
+              "UserId": "80b83208-f924-4ab4-b65a-155c1d3a03e0",
+              "PersonalName": "Repeated account name",
+              "Username": "browse-055",
+              "Role": 3,
+              "Enabled": true
+            },
+            {
+              "UserId": "6a49f0a2-cced-46a2-aa65-d2aae5703037",
+              "PersonalName": "Repeated account name",
+              "Username": "browse-056",
+              "Role": 0,
+              "Enabled": true
+            },
+            {
+              "UserId": "498c87c5-7d96-48ae-a023-ee8d8b590e77",
+              "PersonalName": "Repeated account name",
+              "Username": "browse-057",
+              "Role": 1,
+              "Enabled": true
+            },
+            {
+              "UserId": "8f9dfe4e-3cb4-4ffd-8de0-3ec1d396239f",
+              "PersonalName": "Repeated account name",
+              "Username": "browse-058",
+              "Role": 2,
+              "Enabled": true
+            },
+            {
+              "UserId": "53cf785d-0ec6-4a52-bf36-35105ae5c4b7",
+              "PersonalName": "Repeated account name",
+              "Username": "browse-059",
+              "Role": 3,
+              "Enabled": true
+            },
+            {
+              "UserId": "72ddba92-6d8a-4374-aa79-97a8f59d4a54",
+              "PersonalName": "Repeated account name",
+              "Username": "browse-060",
+              "Role": 0,
+              "Enabled": true
+            },
+            {
+              "UserId": "25e63f73-f909-451a-a7f5-b58b8afd02b9",
+              "PersonalName": "Repeated account name",
+              "Username": "browse-061",
+              "Role": 1,
+              "Enabled": true
+            },
+            {
+              "UserId": "6d236019-fef7-464b-a8be-01b635f2a065",
+              "PersonalName": "Repeated account name",
+              "Username": "browse-062",
+              "Role": 2,
+              "Enabled": true
+            },
+            {
+              "UserId": "7725de12-2b4e-48af-97fa-42671fc5d23f",
+              "PersonalName": "Repeated account name",
+              "Username": "browse-063",
+              "Role": 3,
+              "Enabled": true
+            },
+            {
+              "UserId": "5d64a224-401b-4399-aa80-bac2b82ad699",
+              "PersonalName": "Repeated account name",
+              "Username": "browse-064",
+              "Role": 0,
+              "Enabled": true
+            },
+            {
+              "UserId": "ebcc32dc-8608-45a6-8428-d08a4e4b42c2",
+              "PersonalName": "Repeated account name",
+              "Username": "browse-065",
+              "Role": 1,
+              "Enabled": true
+            },
+            {
+              "UserId": "1a6e0cc3-c29b-44a4-a0a1-06943cfe8876",
+              "PersonalName": "Repeated account name",
+              "Username": "browse-066",
+              "Role": 2,
+              "Enabled": true
+            },
+            {
+              "UserId": "bdf28cf7-0695-4550-b406-b6610780915c",
+              "PersonalName": "Repeated account name",
+              "Username": "browse-067",
+              "Role": 3,
+              "Enabled": true
+            },
+            {
+              "UserId": "1bc89040-490b-44fe-afae-9f61d32645f4",
+              "PersonalName": "Repeated account name",
+              "Username": "browse-068",
+              "Role": 0,
+              "Enabled": true
+            },
+            {
+              "UserId": "3098fe5c-a623-4578-a28a-cdf45e8ac0d6",
+              "PersonalName": "Repeated account name",
+              "Username": "browse-069",
+              "Role": 1,
+              "Enabled": true
+            },
+            {
+              "UserId": "9aaca02f-3805-4756-91f5-dafc065c23a7",
+              "PersonalName": "Repeated account name",
+              "Username": "browse-070",
+              "Role": 2,
+              "Enabled": true
+            },
+            {
+              "UserId": "4fb32201-3a21-4a3b-ac00-572a50d781a7",
+              "PersonalName": "Repeated account name",
+              "Username": "browse-071",
+              "Role": 3,
+              "Enabled": true
+            },
+            {
+              "UserId": "3a697ab5-120a-4f2c-be20-55b64035b444",
+              "PersonalName": "Repeated account name",
+              "Username": "browse-072",
+              "Role": 0,
+              "Enabled": true
+            },
+            {
+              "UserId": "f6014bea-7776-4bdd-bd14-4531daad9d3c",
+              "PersonalName": "Repeated account name",
+              "Username": "browse-073",
+              "Role": 1,
+              "Enabled": true
+            },
+            {
+              "UserId": "d9bd2bae-0c8e-470f-b617-c554b2eb3d17",
+              "PersonalName": "Repeated account name",
+              "Username": "browse-074",
+              "Role": 2,
+              "Enabled": true
+            },
+            {
+              "UserId": "f6f77b2d-a9e3-474e-9c59-f98f54db7b6e",
+              "PersonalName": "Repeated account name",
+              "Username": "browse-075",
+              "Role": 3,
+              "Enabled": true
+            },
+            {
+              "UserId": "b800da6c-fea6-41ee-b8f1-6d9757c37511",
+              "PersonalName": "Repeated account name",
+              "Username": "browse-076",
+              "Role": 0,
+              "Enabled": true
+            },
+            {
+              "UserId": "a7aa8caf-b3d8-44ac-9250-63c452fa68d7",
+              "PersonalName": "Repeated account name",
+              "Username": "browse-077",
+              "Role": 1,
+              "Enabled": true
+            },
+            {
+              "UserId": "757002d3-0f04-477c-af17-abeed54e6a32",
+              "PersonalName": "Repeated account name",
+              "Username": "browse-078",
+              "Role": 2,
+              "Enabled": true
+            },
+            {
+              "UserId": "45c5d716-5a67-471e-895e-950714edaa23",
+              "PersonalName": "Repeated account name",
+              "Username": "browse-079",
+              "Role": 3,
+              "Enabled": true
+            },
+            {
+              "UserId": "6ab5a149-d5c8-4b95-8ab1-263ae10cb205",
+              "PersonalName": "Repeated account name",
+              "Username": "browse-080",
+              "Role": 0,
+              "Enabled": true
+            },
+            {
+              "UserId": "7ca53ac7-b976-441e-81be-ee212985bff4",
+              "PersonalName": "Repeated account name",
+              "Username": "browse-081",
+              "Role": 1,
+              "Enabled": true
+            },
+            {
+              "UserId": "b8ebcc3e-5fa7-4237-a4a1-603cb47238a0",
+              "PersonalName": "Repeated account name",
+              "Username": "browse-082",
+              "Role": 2,
+              "Enabled": true
+            },
+            {
+              "UserId": "43098eb4-5767-4b01-962b-6641b9d00786",
+              "PersonalName": "Repeated account name",
+              "Username": "browse-083",
+              "Role": 3,
+              "Enabled": true
+            },
+            {
+              "UserId": "5dc81cff-71dd-439b-abae-4684e289a990",
+              "PersonalName": "Repeated account name",
+              "Username": "browse-084",
+              "Role": 0,
+              "Enabled": true
+            },
+            {
+              "UserId": "f54a621d-c9e1-49b0-9e67-96622176acf2",
+              "PersonalName": "Repeated account name",
+              "Username": "browse-085",
+              "Role": 1,
+              "Enabled": true
+            },
+            {
+              "UserId": "96f8774d-dd4f-4b63-9920-a3716dcc21d8",
+              "PersonalName": "Repeated account name",
+              "Username": "browse-086",
+              "Role": 2,
+              "Enabled": true
+            },
+            {
+              "UserId": "4cb0c4fa-13a0-4275-86a6-5a1f67620000",
+              "PersonalName": "Repeated account name",
+              "Username": "browse-087",
+              "Role": 3,
+              "Enabled": true
+            },
+            {
+              "UserId": "baef1c9e-11bf-4603-81cc-bf013470416d",
+              "PersonalName": "Repeated account name",
+              "Username": "browse-088",
+              "Role": 0,
+              "Enabled": true
+            },
+            {
+              "UserId": "bd00bf6b-e73e-4c03-976a-97ff92ccc6c2",
+              "PersonalName": "Repeated account name",
+              "Username": "browse-089",
+              "Role": 1,
+              "Enabled": true
+            },
+            {
+              "UserId": "1b77bc4f-0bf9-4370-92fe-07b6470a20c3",
+              "PersonalName": "Repeated account name",
+              "Username": "browse-090",
+              "Role": 2,
+              "Enabled": true
+            },
+            {
+              "UserId": "4425d7f3-9fbc-4d70-9c7b-9bd3452d1268",
+              "PersonalName": "Repeated account name",
+              "Username": "browse-091",
+              "Role": 3,
+              "Enabled": true
+            },
+            {
+              "UserId": "15eda4c9-2e53-43c5-ae2f-14f385f29918",
+              "PersonalName": "Repeated account name",
+              "Username": "browse-092",
+              "Role": 0,
+              "Enabled": true
+            },
+            {
+              "UserId": "be90ec60-d59b-45fe-911e-c540b4418ad5",
+              "PersonalName": "Repeated account name",
+              "Username": "browse-093",
+              "Role": 1,
+              "Enabled": true
+            },
+            {
+              "UserId": "152491ed-029a-40e8-ac1d-2fd444cf3d44",
+              "PersonalName": "Repeated account name",
+              "Username": "browse-094",
+              "Role": 2,
+              "Enabled": true
+            },
+            {
+              "UserId": "77ed9eab-bd76-48d8-a5f3-a4bc279171f0",
+              "PersonalName": "Repeated account name",
+              "Username": "browse-095",
+              "Role": 3,
+              "Enabled": true
+            },
+            {
+              "UserId": "07d37c90-b487-4f43-b251-3bcb81909caf",
+              "PersonalName": "Repeated account name",
+              "Username": "browse-096",
+              "Role": 0,
+              "Enabled": true
+            },
+            {
+              "UserId": "7e8b9f0d-0031-49a1-954b-6dc02372aec8",
+              "PersonalName": "Repeated account name",
+              "Username": "browse-097",
+              "Role": 1,
+              "Enabled": true
+            },
+            {
+              "UserId": "ecae9604-c601-4f67-a6fe-6b8444639061",
+              "PersonalName": "Repeated account name",
+              "Username": "browse-098",
+              "Role": 2,
+              "Enabled": true
+            },
+            {
+              "UserId": "eeecfbb9-69f0-4cbb-a97b-62e92cb26fe4",
+              "PersonalName": "Repeated account name",
+              "Username": "browse-099",
+              "Role": 3,
+              "Enabled": true
+            },
+            {
+              "UserId": "985c511c-de3d-4dc4-aaa5-6c1b21011a4a",
+              "PersonalName": "Repeated account name",
+              "Username": "browse-100",
+              "Role": 0,
+              "Enabled": true
+            },
+            {
+              "UserId": "a423af6d-f4e9-4299-a4d1-3c86ffba336d",
+              "PersonalName": "Repeated account name",
+              "Username": "browse-101",
+              "Role": 1,
+              "Enabled": true
+            },
+            {
+              "UserId": "d1a62bbc-9fd2-41c6-8a5b-ae00110c802a",
+              "PersonalName": "Repeated account name",
+              "Username": "browse-102",
+              "Role": 2,
+              "Enabled": true
+            },
+            {
+              "UserId": "eb777f51-3e70-4642-91f0-86e50a385bac",
+              "PersonalName": "Repeated account name",
+              "Username": "browse-103",
+              "Role": 3,
+              "Enabled": true
+            },
+            {
+              "UserId": "b2ee8d96-f091-4245-9630-b6743afccb6e",
+              "PersonalName": "Repeated account name",
+              "Username": "browse-104",
+              "Role": 0,
+              "Enabled": true
+            },
+            {
+              "UserId": "f1230b38-09f9-4479-9f8a-67bd43072ee0",
+              "PersonalName": "Repeated account name",
+              "Username": "browse-105",
+              "Role": 1,
+              "Enabled": true
+            },
+            {
+              "UserId": "7e3082f8-8e52-4762-8fcf-61445c55bb45",
+              "PersonalName": "Repeated account name",
+              "Username": "browse-106",
+              "Role": 2,
+              "Enabled": true
+            },
+            {
+              "UserId": "2fa62ee2-57c5-4a3c-8e88-e868386af862",
+              "PersonalName": "Repeated account name",
+              "Username": "browse-107",
+              "Role": 3,
+              "Enabled": true
+            },
+            {
+              "UserId": "bfc48917-66b3-4d8c-ba18-6c38cc68f306",
+              "PersonalName": "Repeated account name",
+              "Username": "browse-108",
+              "Role": 0,
+              "Enabled": true
+            },
+            {
+              "UserId": "697e812f-62c5-4b44-9c59-e366075c3475",
+              "PersonalName": "Repeated account name",
+              "Username": "browse-109",
+              "Role": 1,
+              "Enabled": true
+            },
+            {
+              "UserId": "2125f90b-c5d7-4717-a28e-1ffecf954713",
+              "PersonalName": "Repeated account name",
+              "Username": "browse-110",
+              "Role": 2,
+              "Enabled": true
+            },
+            {
+              "UserId": "09592f89-f669-4088-8e87-d1a6a9fedf4e",
+              "PersonalName": "Repeated account name",
+              "Username": "browse-111",
+              "Role": 3,
+              "Enabled": true
+            },
+            {
+              "UserId": "f47fcc2f-29f9-4ebf-b23f-ea89d9900bb8",
+              "PersonalName": "Repeated account name",
+              "Username": "browse-112",
+              "Role": 0,
+              "Enabled": true
+            },
+            {
+              "UserId": "1d29d7b0-d250-4d9c-9321-bc711701c5f7",
+              "PersonalName": "Repeated account name",
+              "Username": "browse-113",
+              "Role": 1,
+              "Enabled": true
+            },
+            {
+              "UserId": "667fb874-f4a9-4e14-b4db-59e9f6d0c874",
+              "PersonalName": "Repeated account name",
+              "Username": "browse-114",
+              "Role": 2,
+              "Enabled": true
+            },
+            {
+              "UserId": "82d3a4ee-fcd7-4235-adf4-42d83bc9f6c7",
+              "PersonalName": "Repeated account name",
+              "Username": "browse-115",
+              "Role": 3,
+              "Enabled": true
+            },
+            {
+              "UserId": "e89d59ce-4ec8-4ff8-8eec-a84f08723f7d",
+              "PersonalName": "Repeated account name",
+              "Username": "browse-116",
+              "Role": 0,
+              "Enabled": true
+            },
+            {
+              "UserId": "76a003bf-b093-4128-ab9f-bfa5ec97c5d1",
+              "PersonalName": "Repeated account name",
+              "Username": "browse-117",
+              "Role": 1,
+              "Enabled": true
+            },
+            {
+              "UserId": "5b09fe6a-7bbc-469b-8b9e-50422f171cdf",
+              "PersonalName": "Repeated account name",
+              "Username": "browse-118",
+              "Role": 2,
+              "Enabled": true
+            },
+            {
+              "UserId": "1aaf2df0-0eb4-42f0-af54-4aef83e5b330",
+              "PersonalName": "Repeated account name",
+              "Username": "browse-119",
+              "Role": 3,
+              "Enabled": true
+            },
+            {
+              "UserId": "fc7c8ac0-d26e-48b5-baba-ce8ee7c6b967",
+              "PersonalName": "Repeated account name",
+              "Username": "browse-120",
+              "Role": 0,
+              "Enabled": true
+            },
+            {
+              "UserId": "ebba8997-fdae-4773-95ba-6a94b1aa5a36",
+              "PersonalName": "Repeated account name",
+              "Username": "browse-121",
+              "Role": 1,
+              "Enabled": true
+            },
+            {
+              "UserId": "57e67bcc-d748-49a9-9717-84ecd9ef494a",
+              "PersonalName": "Repeated account name",
+              "Username": "browse-122",
+              "Role": 2,
+              "Enabled": true
+            },
+            {
+              "UserId": "aefdc1f2-acd2-493b-adeb-ded01b888068",
+              "PersonalName": "Repeated account name",
+              "Username": "browse-123",
+              "Role": 3,
+              "Enabled": true
+            },
+            {
+              "UserId": "d8abe2e7-574e-4c47-9c7f-940246798403",
+              "PersonalName": "Repeated account name",
+              "Username": "browse-124",
+              "Role": 0,
+              "Enabled": true
+            },
+            {
+              "UserId": "a01038b2-b1b3-4574-91c2-97114fc429f1",
+              "PersonalName": "Repeated account name",
+              "Username": "browse-125",
+              "Role": 1,
+              "Enabled": true
+            },
+            {
+              "UserId": "00306117-7e72-438c-aaa3-6dd7647760c8",
+              "PersonalName": "Repeated account name",
+              "Username": "browse-126",
+              "Role": 2,
+              "Enabled": true
+            },
+            {
+              "UserId": "049f8c85-d0d7-430c-944d-388822b34f73",
+              "PersonalName": "Repeated account name",
+              "Username": "browse-127",
+              "Role": 3,
+              "Enabled": true
+            },
+            {
+              "UserId": "fa9e20c4-7a9c-4bbc-8e0a-23db00744083",
+              "PersonalName": "Repeated account name",
+              "Username": "browse-128",
+              "Role": 0,
+              "Enabled": true
+            },
+            {
+              "UserId": "e84796e3-5ca3-4596-9ea9-03fc2313fb91",
+              "PersonalName": "Repeated account name",
+              "Username": "browse-129",
+              "Role": 1,
+              "Enabled": true
+            },
+            {
+              "UserId": "d185cd0a-dfd9-4fcc-8061-56707a6ce5a4",
+              "PersonalName": "Repeated account name",
+              "Username": "browse-130",
+              "Role": 2,
+              "Enabled": true
+            },
+            {
+              "UserId": "46b15114-df32-4553-bda8-cce119fd6955",
+              "PersonalName": "Repeated account name",
+              "Username": "browse-131",
+              "Role": 3,
+              "Enabled": true
+            },
+            {
+              "UserId": "81c69a8d-c229-43e1-a5f9-a70bd25edfb6",
+              "PersonalName": "Repeated account name",
+              "Username": "browse-132",
+              "Role": 0,
+              "Enabled": true
+            },
+            {
+              "UserId": "a43ae390-7f22-4834-bdc9-94e97dd16607",
+              "PersonalName": "Repeated account name",
+              "Username": "browse-133",
+              "Role": 1,
+              "Enabled": true
+            },
+            {
+              "UserId": "82dd2980-58fd-4956-a2fe-040cecd97e88",
+              "PersonalName": "Repeated account name",
+              "Username": "browse-134",
+              "Role": 2,
+              "Enabled": true
+            },
+            {
+              "UserId": "37dc5201-8e2a-4900-8187-41db9f44a40f",
+              "PersonalName": "Repeated account name",
+              "Username": "browse-135",
+              "Role": 3,
+              "Enabled": true
+            },
+            {
+              "UserId": "b4b493f3-248f-4c5b-9fef-b8f63901a04b",
+              "PersonalName": "Repeated account name",
+              "Username": "browse-136",
+              "Role": 0,
+              "Enabled": true
+            },
+            {
+              "UserId": "dc4a4da5-036f-4a0e-ba5e-a917dba9a884",
+              "PersonalName": "Repeated account name",
+              "Username": "browse-137",
+              "Role": 1,
+              "Enabled": true
+            },
+            {
+              "UserId": "2085489a-0155-47f7-81ea-f39d1e1d484f",
+              "PersonalName": "Repeated account name",
+              "Username": "browse-138",
+              "Role": 2,
+              "Enabled": true
+            },
+            {
+              "UserId": "5f18908d-9472-4199-b318-04722a2673e0",
+              "PersonalName": "Repeated account name",
+              "Username": "browse-139",
+              "Role": 3,
+              "Enabled": true
+            },
+            {
+              "UserId": "37488a84-a3d8-4569-b21d-391bb9693be3",
+              "PersonalName": "Repeated account name",
+              "Username": "browse-140",
+              "Role": 0,
+              "Enabled": true
+            },
+            {
+              "UserId": "35d04391-5c7f-4fef-9d3c-985db6ad8004",
+              "PersonalName": "Repeated account name",
+              "Username": "browse-141",
+              "Role": 1,
+              "Enabled": true
+            },
+            {
+              "UserId": "a8136e48-5cda-4b93-8c54-ec8e6d942139",
+              "PersonalName": "Repeated account name",
+              "Username": "browse-142",
+              "Role": 2,
+              "Enabled": true
+            },
+            {
+              "UserId": "6c4ce38a-1530-47db-bbb8-0022e14843e3",
+              "PersonalName": "Repeated account name",
+              "Username": "browse-143",
+              "Role": 3,
+              "Enabled": true
+            },
+            {
+              "UserId": "f463b1da-24d9-4d8b-be97-c2d2677328ed",
+              "PersonalName": "Repeated account name",
+              "Username": "browse-144",
+              "Role": 0,
+              "Enabled": true
+            },
+            {
+              "UserId": "c9846c4e-b484-4837-bddb-aef488c7c29b",
+              "PersonalName": "Repeated account name",
+              "Username": "browse-145",
+              "Role": 1,
+              "Enabled": true
+            },
+            {
+              "UserId": "0c3a90c3-f76d-4dda-ac43-7cdcf8714d99",
+              "PersonalName": "Repeated account name",
+              "Username": "browse-146",
+              "Role": 2,
+              "Enabled": true
+            },
+            {
+              "UserId": "287327fb-8858-4b81-b962-93a2331f2e1f",
+              "PersonalName": "Repeated account name",
+              "Username": "browse-147",
+              "Role": 3,
+              "Enabled": true
+            },
+            {
+              "UserId": "5f166628-af39-48b2-aad3-8a3aaca2ea69",
+              "PersonalName": "Repeated account name",
+              "Username": "browse-148",
+              "Role": 0,
+              "Enabled": true
+            },
+            {
+              "UserId": "af5c5c9d-f26d-4400-b5e0-421268e4d3f7",
+              "PersonalName": "Repeated account name",
+              "Username": "browse-149",
+              "Role": 1,
+              "Enabled": true
+            },
+            {
+              "UserId": "7dfa0693-04b3-4a99-bc54-44f4ddadafac",
+              "PersonalName": "Repeated account name",
+              "Username": "browse-150",
+              "Role": 2,
+              "Enabled": true
+            },
+            {
+              "UserId": "4eafce2e-98b7-45d2-b3a0-8cb77d4278da",
+              "PersonalName": "Repeated account name",
+              "Username": "browse-151",
+              "Role": 3,
+              "Enabled": true
+            },
+            {
+              "UserId": "e19da732-e7ef-4f22-85e9-729b3ea174c0",
+              "PersonalName": "Repeated account name",
+              "Username": "browse-152",
+              "Role": 0,
+              "Enabled": true
+            },
+            {
+              "UserId": "b6f7e652-9f35-40be-a572-92d44f7e16c7",
+              "PersonalName": "Repeated account name",
+              "Username": "browse-153",
+              "Role": 1,
+              "Enabled": true
+            },
+            {
+              "UserId": "ebe70229-cf2d-4a19-841f-4d511e4f4cef",
+              "PersonalName": "Repeated account name",
+              "Username": "browse-154",
+              "Role": 2,
+              "Enabled": true
+            },
+            {
+              "UserId": "f309cd8d-343e-43d6-96f7-375bd0df0b0e",
+              "PersonalName": "Repeated account name",
+              "Username": "browse-155",
+              "Role": 3,
+              "Enabled": true
+            },
+            {
+              "UserId": "a8b4ef63-25cc-497e-a1ba-d2cdf5771bb0",
+              "PersonalName": "Repeated account name",
+              "Username": "browse-156",
+              "Role": 0,
+              "Enabled": true
+            },
+            {
+              "UserId": "0ef22338-6623-48ca-b47e-a7e09337f0a5",
+              "PersonalName": "Repeated account name",
+              "Username": "browse-157",
+              "Role": 1,
+              "Enabled": true
+            },
+            {
+              "UserId": "7519ed3f-94a7-4ddc-b59a-6070e3b41e8d",
+              "PersonalName": "Repeated account name",
+              "Username": "browse-158",
+              "Role": 2,
+              "Enabled": true
+            },
+            {
+              "UserId": "8869114d-7281-4c53-80db-0a546d1deef8",
+              "PersonalName": "Repeated account name",
+              "Username": "browse-159",
+              "Role": 3,
+              "Enabled": true
+            },
+            {
+              "UserId": "c1bcfea4-fb42-447b-b62d-363d701f6f68",
+              "PersonalName": "Repeated account name",
+              "Username": "browse-160",
+              "Role": 0,
+              "Enabled": true
+            },
+            {
+              "UserId": "46d6aedb-992c-409a-bf82-73408566cf73",
+              "PersonalName": "Repeated account name",
+              "Username": "browse-161",
+              "Role": 1,
+              "Enabled": true
+            },
+            {
+              "UserId": "1e78c909-a1c2-442d-9083-5a865028b015",
+              "PersonalName": "Repeated account name",
+              "Username": "browse-162",
+              "Role": 2,
+              "Enabled": true
+            },
+            {
+              "UserId": "7fb4fe88-b771-4d3e-b0dc-4bf27e0b06bb",
+              "PersonalName": "Repeated account name",
+              "Username": "browse-163",
+              "Role": 3,
+              "Enabled": true
+            },
+            {
+              "UserId": "2dc17f05-7bed-45ef-a6d6-5490f3d25938",
+              "PersonalName": "Repeated account name",
+              "Username": "browse-164",
+              "Role": 0,
+              "Enabled": true
+            },
+            {
+              "UserId": "dd90f22c-9745-4d7a-a63b-43fbd4450982",
+              "PersonalName": "Repeated account name",
+              "Username": "browse-165",
+              "Role": 1,
+              "Enabled": true
+            },
+            {
+              "UserId": "e98defeb-6a10-4b6b-8eec-149f2cd866e2",
+              "PersonalName": "Repeated account name",
+              "Username": "browse-166",
+              "Role": 2,
+              "Enabled": true
+            },
+            {
+              "UserId": "eaf2f181-02c0-4973-b63d-55bf0021cc64",
+              "PersonalName": "Repeated account name",
+              "Username": "browse-167",
+              "Role": 3,
+              "Enabled": true
+            },
+            {
+              "UserId": "fe5b97d9-7d2b-46fc-b186-0ecfbaf71485",
+              "PersonalName": "Repeated account name",
+              "Username": "browse-168",
+              "Role": 0,
+              "Enabled": true
+            },
+            {
+              "UserId": "855e0b3a-cecb-4028-8fa9-15bfc490c284",
+              "PersonalName": "Repeated account name",
+              "Username": "browse-169",
+              "Role": 1,
+              "Enabled": true
+            },
+            {
+              "UserId": "496250bf-3c66-49ef-bc37-8e19c252f4b3",
+              "PersonalName": "Repeated account name",
+              "Username": "browse-170",
+              "Role": 2,
+              "Enabled": true
+            },
+            {
+              "UserId": "0cb8da0d-0e6c-4ed1-8541-5b7c55fa52f2",
+              "PersonalName": "Repeated account name",
+              "Username": "browse-171",
+              "Role": 3,
+              "Enabled": true
+            },
+            {
+              "UserId": "4bcef04c-978a-48cd-a15b-6e66e4ab7777",
+              "PersonalName": "Repeated account name",
+              "Username": "browse-172",
+              "Role": 0,
+              "Enabled": true
+            },
+            {
+              "UserId": "5ac9e660-5dbc-403b-8f0c-3b38dbe4be4b",
+              "PersonalName": "Repeated account name",
+              "Username": "browse-173",
+              "Role": 1,
+              "Enabled": true
+            },
+            {
+              "UserId": "d84f2108-30e8-421d-87ca-031248f964e4",
+              "PersonalName": "Repeated account name",
+              "Username": "browse-174",
+              "Role": 2,
+              "Enabled": true
+            },
+            {
+              "UserId": "7f926822-defb-4c28-99ee-b8adf5dc7120",
+              "PersonalName": "Repeated account name",
+              "Username": "browse-175",
+              "Role": 3,
+              "Enabled": true
+            },
+            {
+              "UserId": "e6a7f04c-b2f3-4699-94c5-0aed197209ea",
+              "PersonalName": "Repeated account name",
+              "Username": "browse-176",
+              "Role": 0,
+              "Enabled": true
+            },
+            {
+              "UserId": "67669277-6ac7-419a-b146-6b3932831ae6",
+              "PersonalName": "Repeated account name",
+              "Username": "browse-177",
+              "Role": 1,
+              "Enabled": true
+            },
+            {
+              "UserId": "87804734-ff10-4ab9-b113-c0391f87e08f",
+              "PersonalName": "Repeated account name",
+              "Username": "browse-178",
+              "Role": 2,
+              "Enabled": true
+            },
+            {
+              "UserId": "c600b502-ab9e-4c80-b3ad-b56a614361b2",
+              "PersonalName": "Repeated account name",
+              "Username": "browse-179",
+              "Role": 3,
+              "Enabled": true
+            },
+            {
+              "UserId": "57755de3-a797-4ddf-a7f4-937c43e83926",
+              "PersonalName": "Repeated account name",
+              "Username": "browse-180",
+              "Role": 0,
+              "Enabled": true
+            },
+            {
+              "UserId": "6e4e0c4e-7319-432a-8c4b-cf06bb09a491",
+              "PersonalName": "Repeated account name",
+              "Username": "browse-181",
+              "Role": 1,
+              "Enabled": true
+            },
+            {
+              "UserId": "1dcc1c5b-6d08-481e-8038-cc307718ad68",
+              "PersonalName": "Repeated account name",
+              "Username": "browse-182",
+              "Role": 2,
+              "Enabled": true
+            },
+            {
+              "UserId": "904b6565-e18d-491b-bf22-45f9d86bdb81",
+              "PersonalName": "Repeated account name",
+              "Username": "browse-183",
+              "Role": 3,
+              "Enabled": true
+            },
+            {
+              "UserId": "59bca1db-338e-47af-9b6f-25ad6f10d28a",
+              "PersonalName": "Repeated account name",
+              "Username": "browse-184",
+              "Role": 0,
+              "Enabled": true
+            },
+            {
+              "UserId": "2f77c804-eced-4bbb-92fe-37f1ecdae1f0",
+              "PersonalName": "Repeated account name",
+              "Username": "browse-185",
+              "Role": 1,
+              "Enabled": true
+            },
+            {
+              "UserId": "4bf7a822-ab99-4420-a477-4d8b2aa8c723",
+              "PersonalName": "Repeated account name",
+              "Username": "browse-186",
+              "Role": 2,
+              "Enabled": true
+            },
+            {
+              "UserId": "324b473c-b51d-4c55-9a3d-6c13e6cf5790",
+              "PersonalName": "Repeated account name",
+              "Username": "browse-187",
+              "Role": 3,
+              "Enabled": true
+            },
+            {
+              "UserId": "02dc36f7-6a7b-473a-9e27-b30607c35c43",
+              "PersonalName": "Repeated account name",
+              "Username": "browse-188",
+              "Role": 0,
+              "Enabled": true
+            },
+            {
+              "UserId": "a8f3e68b-cb60-4207-ab00-18f2d409ab42",
+              "PersonalName": "Repeated account name",
+              "Username": "browse-189",
+              "Role": 1,
+              "Enabled": true
+            },
+            {
+              "UserId": "3af3a400-a560-4958-95c5-c784801787cd",
+              "PersonalName": "Repeated account name",
+              "Username": "browse-190",
+              "Role": 2,
+              "Enabled": true
+            },
+            {
+              "UserId": "eeabac57-6ed7-4a0b-b437-b0ef94133333",
+              "PersonalName": "Repeated account name",
+              "Username": "browse-191",
+              "Role": 3,
+              "Enabled": true
+            },
+            {
+              "UserId": "5fa034ce-a636-4299-9dd9-a543b622930c",
+              "PersonalName": "Repeated account name",
+              "Username": "browse-192",
+              "Role": 0,
+              "Enabled": true
+            },
+            {
+              "UserId": "be88b25d-bb5b-416c-a588-4e4f8a37bca6",
+              "PersonalName": "Repeated account name",
+              "Username": "browse-193",
+              "Role": 1,
+              "Enabled": true
+            },
+            {
+              "UserId": "a574e1e7-b148-4ad6-abf4-5f2e8d18cf9c",
+              "PersonalName": "Repeated account name",
+              "Username": "browse-194",
+              "Role": 2,
+              "Enabled": true
+            },
+            {
+              "UserId": "0491ea08-934e-4c48-8614-cf552758f10c",
+              "PersonalName": "Repeated account name",
+              "Username": "browse-195",
+              "Role": 3,
+              "Enabled": true
+            },
+            {
+              "UserId": "585b791e-94de-41a4-bca7-595ac24e197a",
+              "PersonalName": "Repeated account name",
+              "Username": "browse-196",
+              "Role": 0,
+              "Enabled": true
+            },
+            {
+              "UserId": "e2575fb3-3ef5-4197-bcf9-48eb629c95ed",
+              "PersonalName": "Repeated account name",
+              "Username": "browse-197",
+              "Role": 1,
+              "Enabled": true
+            },
+            {
+              "UserId": "a094ab14-1ef1-4714-a5ad-a2b9e6a06cef",
+              "PersonalName": "Repeated account name",
+              "Username": "browse-198",
+              "Role": 2,
+              "Enabled": true
+            },
+            {
+              "UserId": "6e9ec92f-7b36-488f-86c1-47c021372d58",
+              "PersonalName": "Repeated account name",
+              "Username": "browse-199",
+              "Role": 3,
+              "Enabled": true
+            },
+            {
+              "UserId": "64e87636-b9dd-44ae-8943-dcfd39004f9a",
+              "PersonalName": "Repeated account name",
+              "Username": "browse-200",
+              "Role": 0,
+              "Enabled": true
+            },
+            {
+              "UserId": "44817669-111f-4a48-9e2b-edac089463db",
+              "PersonalName": "Repeated account name",
+              "Username": "browse-201",
+              "Role": 1,
+              "Enabled": true
+            },
+            {
+              "UserId": "81d4a8d4-80d5-4690-b937-40f614e72f30",
+              "PersonalName": "Repeated account name",
+              "Username": "browse-202",
+              "Role": 2,
+              "Enabled": true
+            },
+            {
+              "UserId": "c8833db7-878b-467c-ab47-c94b47b412d6",
+              "PersonalName": "Repeated account name",
+              "Username": "browse-203",
+              "Role": 3,
+              "Enabled": true
+            },
+            {
+              "UserId": "f4e3444c-0bca-4545-b3b6-c0c6560caaec",
+              "PersonalName": "Repeated account name",
+              "Username": "browse-204",
+              "Role": 0,
+              "Enabled": true
+            },
+            {
+              "UserId": "5a9c10e9-6e29-4f8f-8f00-e02f82bbadbc",
+              "PersonalName": "Demo staff",
+              "Username": "neko-adm",
+              "Role": 2,
+              "Enabled": true
+            },
+            {
+              "UserId": "13687f5a-383a-4248-b9e3-39972d39b33f",
+              "PersonalName": "Demo staff",
+              "Username": "neko-op",
+              "Role": 1,
+              "Enabled": true
+            },
+            {
+              "UserId": "34dc0513-1abb-4bbb-b58f-721a8da36079",
+              "PersonalName": "Demo staff",
+              "Username": "neko-su",
+              "Role": 3,
+              "Enabled": true
+            },
+            {
+              "UserId": "722c7606-4170-45e4-80f7-9d2820f44fe1",
+              "PersonalName": "Repeated person",
+              "Username": "popup-customer",
+              "Role": 0,
+              "Enabled": true
+            }
+          ],
+          "Selected": "9e528dad-81e1-4e8b-b3bc-4559af3901ef",
+          "Summary": "209 contas cadastradas"
+        },
+        "Scroll": {
+          "IsLoaded": true,
+          "IsVisible": true,
+          "Vertical": "Auto",
+          "Horizontal": "Auto",
+          "ComputedVertical": "Visible",
+          "ComputedHorizontal": "Collapsed",
+          "VerticalOffset": 8888,
+          "ScrollableHeight": 8888,
+          "ScrollableWidth": 0
+        },
+        "GridLoaded": true,
+        "CurrentOwnedPage": true,
+        "ActiveViewers": 4,
+        "Bars": [
+          {
+            "Orientation": "Vertical",
+            "Visibility": "Visible",
+            "IsVisible": true
+          },
+          {
+            "Orientation": "Horizontal",
+            "Visibility": "Collapsed",
+            "IsVisible": false
+          }
+        ],
+        "Scope": "Actual209 service rows in one continuous collection after Loaded/Render/ContextIdle; bounded internal batches and programmatic real WPF scroll, no visible pager."
+      }
+    }
+  ]
+}

@@ -1,0 +1,150 @@
+{
+  "Utc": "2026-11-26T06:54:28.0213737+00:00",
+  "Scope": "Frozen final12 static text comparison only. Evaluated Compile/build/provider/native validation is recorded separately.",
+  "LedgerSha256": "106B34F96BD46EDAC41D155EA90F0570065495AD0FF10BFDA40106F255C0597D",
+  "InitialLedgerRows": 108,
+  "InitialPureMoveRows": 83,
+  "SplitOutputRows": 13,
+  "LedgerOldHashMismatches": [],
+  "SplitChecks": [
+    {
+      "OldPath": "src/DungeonMarketplace.Core/Contracts.cs",
+      "NewPaths": [
+        "src/DungeonMarketplace.Core/Common/ApplicationContracts.cs",
+        "src/DungeonMarketplace.Core/Identity/IdentityContracts.cs",
+        "src/DungeonMarketplace.Core/Wallet/WalletContracts.cs",
+        "src/DungeonMarketplace.Core/Catalog/ProductContracts.cs",
+        "src/DungeonMarketplace.Core/Inventory/InventoryContracts.cs",
+        "src/DungeonMarketplace.Core/Fulfillment/FulfillmentContracts.cs",
+        "src/DungeonMarketplace.Core/Devices/BoardContracts.cs",
+        "src/DungeonMarketplace.Core/Sync/EventContracts.cs"
+      ],
+      "Unit": "Top-level declaration blocks, attributes included",
+      "OldCount": 41,
+      "NewCount": 41,
+      "NamespaceMismatches": 0,
+      "OuterDeclarationChanges": 0,
+      "UsingSetChangedFiles": [],
+      "ChangedOrMissing": [],
+      "Extra": [],
+      "ExactBlockEquality": true
+    },
+    {
+      "OldPath": "src/DungeonMarketplace.Desktop/MarketplacePages.cs",
+      "NewPaths": [
+        "src/DungeonMarketplace.Desktop/Presentation/Controls/Ui.cs",
+        "src/DungeonMarketplace.Desktop/Views/Account/WalletPage.cs",
+        "src/DungeonMarketplace.Desktop/Views/Shared/ConfirmDialog.cs"
+      ],
+      "Unit": "Top-level declaration blocks, attributes included",
+      "OldCount": 3,
+      "NewCount": 3,
+      "NamespaceMismatches": 0,
+      "OuterDeclarationChanges": 0,
+      "UsingSetChangedFiles": [],
+      "ChangedOrMissing": [],
+      "Extra": [],
+      "ExactBlockEquality": true
+    },
+    {
+      "OldPath": "src/DungeonMarketplace.Persistence/Marketplace.Inventory.cs",
+      "NewPaths": [
+        "src/DungeonMarketplace.Persistence/Catalog/Marketplace.Catalog.cs",
+        "src/DungeonMarketplace.Persistence/Inventory/Marketplace.Inventory.cs"
+      ],
+      "Unit": "Marketplace member blocks",
+      "OldCount": 19,
+      "NewCount": 19,
+      "NamespaceMismatches": 0,
+      "OuterDeclarationChanges": 0,
+      "UsingSetChangedFiles": [],
+      "ChangedOrMissing": [],
+      "Extra": [],
+      "ExactBlockEquality": true
+    }
+  ],
+  "CapturedSourceIdentities": [
+    {
+      "Root": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\qualification\\desktop\\catalog-stock-followup-20261125-01\\final11\\reviewed-source",
+      "Path": "src/DungeonMarketplace.Core/Contracts.cs",
+      "Sha256": "C7288002C4AF70C57A70D64D12333FC69B7380FB9CA35B3D404FAC0102A89BF7"
+    },
+    {
+      "Root": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace",
+      "Path": "src/DungeonMarketplace.Core/Common/ApplicationContracts.cs",
+      "Sha256": "D1BC2CF0D40D208065B92A2F0C1AFBAB21F26D0F6F46B37F18000466827AD01C"
+    },
+    {
+      "Root": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace",
+      "Path": "src/DungeonMarketplace.Core/Identity/IdentityContracts.cs",
+      "Sha256": "34D8EDCB135937EE2EA883220507CDE7624CD2B357A7BFF4FCD4BDCF27460D08"
+    },
+    {
+      "Root": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace",
+      "Path": "src/DungeonMarketplace.Core/Wallet/WalletContracts.cs",
+      "Sha256": "E0986D837CA90443B02E8D534EC924A70E0D4FBFCBF929DD16F43B90C9BB46F2"
+    },
+    {
+      "Root": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace",
+      "Path": "src/DungeonMarketplace.Core/Catalog/ProductContracts.cs",
+      "Sha256": "30B8912FD0EDEF33407DA51564A3B99F7C091FE1D5EC4DEFA33310C044FDE95D"
+    },
+    {
+      "Root": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace",
+      "Path": "src/DungeonMarketplace.Core/Inventory/InventoryContracts.cs",
+      "Sha256": "CE8F1E4CE894AEB15FC52A366ADC280F20431319D38FFAAAFC9F9547F3DC08EB"
+    },
+    {
+      "Root": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace",
+      "Path": "src/DungeonMarketplace.Core/Fulfillment/FulfillmentContracts.cs",
+      "Sha256": "3D10BF7605064D11E40BC25DDB6397EDAB42C0BE560A0B65D469148722DFDCAD"
+    },
+    {
+      "Root": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace",
+      "Path": "src/DungeonMarketplace.Core/Devices/BoardContracts.cs",
+      "Sha256": "80470822ABAA7D06F03BAB93D60BC406BE07CC79450ECE32CF47E7A35F770212"
+    },
+    {
+      "Root": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace",
+      "Path": "src/DungeonMarketplace.Core/Sync/EventContracts.cs",
+      "Sha256": "7D02F2C9A6C5CE131B71858A9D5D449B24934E71D0C4E1DAC93B9439A8FFC0C6"
+    },
+    {
+      "Root": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\qualification\\desktop\\catalog-stock-followup-20261125-01\\final11\\reviewed-source",
+      "Path": "src/DungeonMarketplace.Desktop/MarketplacePages.cs",
+      "Sha256": "67E8FDFB3E03660282DFC6EEEC20CF9DA35633B420A1030D80C30ABC1A6B0E14"
+    },
+    {
+      "Root": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace",
+      "Path": "src/DungeonMarketplace.Desktop/Presentation/Controls/Ui.cs",
+      "Sha256": "0E258F29421D4AE17731C3E56197D80ADC46B98A51D099232D70E73E800CC642"
+    },
+    {
+      "Root": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace",
+      "Path": "src/DungeonMarketplace.Desktop/Views/Account/WalletPage.cs",
+      "Sha256": "74A3F41877014234469FFA0CF8EE2797E70F4CD973F052252F301C0336C57D2A"
+    },
+    {
+      "Root": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace",
+      "Path": "src/DungeonMarketplace.Desktop/Views/Shared/ConfirmDialog.cs",
+      "Sha256": "201B4B5E76ABBEB1D66D16A41BF378F73EC8F37C7BDEEA19C63B3053F8679C67"
+    },
+    {
+      "Root": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\qualification\\desktop\\catalog-stock-followup-20261125-01\\final11\\reviewed-source",
+      "Path": "src/DungeonMarketplace.Persistence/Marketplace.Inventory.cs",
+      "Sha256": "49A7EEC0A802AF2C8C3813D8FEE58C00973136632ED6A9A50C6549CD6784FDC9"
+    },
+    {
+      "Root": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace",
+      "Path": "src/DungeonMarketplace.Persistence/Catalog/Marketplace.Catalog.cs",
+      "Sha256": "459C49F3F4C14A3011D3154F61E7825CF89AE64FEF8EE99789CB03125F441BC4"
+    },
+    {
+      "Root": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace",
+      "Path": "src/DungeonMarketplace.Persistence/Inventory/Marketplace.Inventory.cs",
+      "Sha256": "F1396D8F774FA8C8A2407DCD6137B1947790DB4487C84D86E173C3FC4CF4E341"
+    }
+  ],
+  "CurrentFilesDifferentFromInitialPureMoveHash": [],
+  "Limit": "Column-aligned text block extraction validates the inspected split form. It is not Roslyn/evaluated-Compile proof. Final freeze, semantic changes and full build remain separate gates; current semantic edits must not be mistaken for failed initial moves."
+}

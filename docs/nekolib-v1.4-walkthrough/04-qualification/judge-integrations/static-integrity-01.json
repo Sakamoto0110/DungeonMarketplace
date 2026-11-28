@@ -1,0 +1,730 @@
+{
+  "ObservedUtc": "2026-11-25T01:35:21.2454307+00:00",
+  "Stage": "Static review only; executable release not received",
+  "BuildId": "integrations-final-20261125-01",
+  "Checks": [
+    {
+      "Manifest": "qualification/integrations/source-manifest.json",
+      "ManifestSha256": "BA9DD49579CD30EDA12114614945F9733DD3230B3980FF9B58B60EDC76F67094",
+      "Count": 67,
+      "AllMatch": true,
+      "Files": [
+        {
+          "Path": "Directory.Build.props",
+          "Bytes": 595,
+          "Sha256": "9E802DBDF3516FF630A7B4E13372E4743F3B754D9D28D6F2B4AD44FBCED60148",
+          "Matches": true
+        },
+        {
+          "Path": "DungeonMarketplace.sln",
+          "Bytes": 8391,
+          "Sha256": "D59B7EC10C69D7B4F519AE9C7755426515F3FCFB0F9CF4122E6D6118869A7AB8",
+          "Matches": true
+        },
+        {
+          "Path": "global.json",
+          "Bytes": 74,
+          "Sha256": "A2FC42903F6116E827B05C71B1944329E1C9D40BBBCE5A9C9B611934A5F64789",
+          "Matches": true
+        },
+        {
+          "Path": "NuGet.Config",
+          "Bytes": 355,
+          "Sha256": "CB93C65E28718AA9075FCE221E9F9CEA9E72D3FE1B30462383448A591F5B3AA1",
+          "Matches": true
+        },
+        {
+          "Path": "src/DungeonMarketplace.Core/CatalogContracts.cs",
+          "Bytes": 2288,
+          "Sha256": "35D506B8CD9DBD4C08C3A5B2563F9273E7FD29A3C32A0FEDC4586BCDBA2ECB8D",
+          "Matches": true
+        },
+        {
+          "Path": "src/DungeonMarketplace.Core/CommitContracts.cs",
+          "Bytes": 3048,
+          "Sha256": "7D0940BCB0EC9AE5C4BC6B57590C66AB442AB125D686B1BD043563B1B7B08AEF",
+          "Matches": true
+        },
+        {
+          "Path": "src/DungeonMarketplace.Core/Contracts.cs",
+          "Bytes": 10452,
+          "Sha256": "4D7B2D68E1C9E6CF5CEEB726D35A23E006F96D5748A58D162945CBCED5EF52A3",
+          "Matches": true
+        },
+        {
+          "Path": "src/DungeonMarketplace.Core/DungeonMarketplace.Core.csproj",
+          "Bytes": 136,
+          "Sha256": "BCE53F73D28A00EB0C148581E67ED15EC97F5712B2A91CDDA2CBD111404A6857",
+          "Matches": true
+        },
+        {
+          "Path": "src/DungeonMarketplace.Core/packages.lock.json",
+          "Bytes": 114,
+          "Sha256": "9C7CDDAC1CBB27BE1AE8DD25F5B540E55F28C56879C06134D191E071B4D3ADE2",
+          "Matches": true
+        },
+        {
+          "Path": "src/DungeonMarketplace.Desktop/App.xaml",
+          "Bytes": 1348,
+          "Sha256": "CA577B3CD9CD0B5CDE92C678B1F431B39F70B29285A56A869819A0FFA845E504",
+          "Matches": true
+        },
+        {
+          "Path": "src/DungeonMarketplace.Desktop/App.xaml.cs",
+          "Bytes": 9542,
+          "Sha256": "0EC72C2EE2C237722A14756BD8071B8218AA68811AD99B4185752AA044DFE92F",
+          "Matches": true
+        },
+        {
+          "Path": "src/DungeonMarketplace.Desktop/DungeonMarketplace.Desktop.csproj",
+          "Bytes": 1890,
+          "Sha256": "C8CB697F495518090CE3B6B7044E25CA39462FE7BB9F54F711251BE1F547D373",
+          "Matches": true
+        },
+        {
+          "Path": "src/DungeonMarketplace.Desktop/MainWindow.xaml",
+          "Bytes": 2696,
+          "Sha256": "64BC516C2396772C9136AED2D3DC36E682FF799AA561F9DAADE8CD42E9CEC32C",
+          "Matches": true
+        },
+        {
+          "Path": "src/DungeonMarketplace.Desktop/MainWindow.xaml.cs",
+          "Bytes": 3197,
+          "Sha256": "0F742A7D6D53DEC97987AFCFAC0262E8C241246DEB6CF4B80D73CFB729FD21CA",
+          "Matches": true
+        },
+        {
+          "Path": "src/DungeonMarketplace.Desktop/packages.lock.json",
+          "Bytes": 26570,
+          "Sha256": "345B1A10418502863EE90933CAD006D68081B7C2863EE53E465330A61030371D",
+          "Matches": true
+        },
+        {
+          "Path": "src/DungeonMarketplace.Integrations/CatalogMediaCache.cs",
+          "Bytes": 9005,
+          "Sha256": "E5400340D9CF870455DDAC2A175431CC53993B544CAF7EE7750265D904E42EF1",
+          "Matches": true
+        },
+        {
+          "Path": "src/DungeonMarketplace.Integrations/DndCatalogSource.cs",
+          "Bytes": 13509,
+          "Sha256": "EF6019B794030CBF3F2838B9B16E3D599F41CA7A75A9E55F2786687F1EDD292D",
+          "Matches": true
+        },
+        {
+          "Path": "src/DungeonMarketplace.Integrations/DungeonMarketplace.Integrations.csproj",
+          "Bytes": 406,
+          "Sha256": "90A937B86DDC0153F46517123038BAC26752BCEDE5D925F8FDBCF85CAE2F8A78",
+          "Matches": true
+        },
+        {
+          "Path": "src/DungeonMarketplace.Integrations/packages.lock.json",
+          "Bytes": 11170,
+          "Sha256": "FAF853A2FE1291F1E6759B0A8E9E2CC662EA7177E3C4FCAA87571DEA18B15ABD",
+          "Matches": true
+        },
+        {
+          "Path": "src/DungeonMarketplace.Integrations/PcbCodecs.cs",
+          "Bytes": 5477,
+          "Sha256": "D9C948010160B769A1EBC0C21A9B64CAD40322A8331AE3CCDC9B829DF4EDC961",
+          "Matches": true
+        },
+        {
+          "Path": "src/DungeonMarketplace.Integrations/SerialControllerAdapter.cs",
+          "Bytes": 16756,
+          "Sha256": "DCFD9907BABEE62ADF97A7C53830461C3967E3A7A78AC17A1FA50FF591C392BA",
+          "Matches": true
+        },
+        {
+          "Path": "src/DungeonMarketplace.Integrations/SerialPairProbe.cs",
+          "Bytes": 2145,
+          "Sha256": "B5C22D4E665A4E1C200BBC005A82045EC38F808A3DC6FBA8EAA1E662621EE40C",
+          "Matches": true
+        },
+        {
+          "Path": "src/DungeonMarketplace.Persistence/AccessStore.cs",
+          "Bytes": 23704,
+          "Sha256": "3C2150850FE4146029E19338C508752BF0AA23807DCE8AFB1B6DA293920EFB60",
+          "Matches": true
+        },
+        {
+          "Path": "src/DungeonMarketplace.Persistence/CatalogPersistence.cs",
+          "Bytes": 6131,
+          "Sha256": "BCD1AC8D9CBAA8E4C59DC57B0012E9F6DEFAF0921B3B664E3715EE367265D5EB",
+          "Matches": true
+        },
+        {
+          "Path": "src/DungeonMarketplace.Persistence/DungeonMarketplace.Persistence.csproj",
+          "Bytes": 535,
+          "Sha256": "A67E1B310F7EC8728B18EC6D0CFFCF9EF02FD0BEFB0E5CB2E8E2E87BC5F8430D",
+          "Matches": true
+        },
+        {
+          "Path": "src/DungeonMarketplace.Persistence/IdentityKeys.cs",
+          "Bytes": 7201,
+          "Sha256": "8C4BF5FAD472E1D3437EA13849C00DB0012026692D5C6610ACDCFD8A36E8242F",
+          "Matches": true
+        },
+        {
+          "Path": "src/DungeonMarketplace.Persistence/Marketplace.Fulfillment.cs",
+          "Bytes": 32087,
+          "Sha256": "49B924B57D06423EAF73A20249E698793B73C6F32B01FB35E806D78C56C4909D",
+          "Matches": true
+        },
+        {
+          "Path": "src/DungeonMarketplace.Persistence/Marketplace.Identity.cs",
+          "Bytes": 12808,
+          "Sha256": "7D2BF3FEE419EDADC8D806AF62082F844AD695D2E3E2BDE25A410BCDBA097D17",
+          "Matches": true
+        },
+        {
+          "Path": "src/DungeonMarketplace.Persistence/Marketplace.Inventory.cs",
+          "Bytes": 18704,
+          "Sha256": "49A7EEC0A802AF2C8C3813D8FEE58C00973136632ED6A9A50C6549CD6784FDC9",
+          "Matches": true
+        },
+        {
+          "Path": "src/DungeonMarketplace.Persistence/Marketplace.SyncControl.cs",
+          "Bytes": 1827,
+          "Sha256": "D57C3C36A3673BDB2E100F3D7AE0BF198A38FE404FEB63E9177920AD8E64908A",
+          "Matches": true
+        },
+        {
+          "Path": "src/DungeonMarketplace.Persistence/Marketplace.Validation.cs",
+          "Bytes": 3943,
+          "Sha256": "59D903D094BC7D297A5F15F029E7730E9821E9894C2D8330698948508E57E614",
+          "Matches": true
+        },
+        {
+          "Path": "src/DungeonMarketplace.Persistence/Marketplace.Wallet.cs",
+          "Bytes": 6652,
+          "Sha256": "8C0835801250AD82A0B3E29FA689112076651A61EC5A7E36090E017900CBE04B",
+          "Matches": true
+        },
+        {
+          "Path": "src/DungeonMarketplace.Persistence/packages.lock.json",
+          "Bytes": 11847,
+          "Sha256": "1CB1D087A38C4B18D8CF891E12D632E4195176FDCFC607F70F7FC3D95DE98D35",
+          "Matches": true
+        },
+        {
+          "Path": "src/DungeonMarketplace.Persistence/Schema/AccessUpgradeV2.sql",
+          "Bytes": 1236,
+          "Sha256": "D879B6131198F1C0B32E3B6A7A9EFBCB2963F1C93B6264320D42D1005699EEF8",
+          "Matches": true
+        },
+        {
+          "Path": "src/DungeonMarketplace.Persistence/Schema/AccessV1.sql",
+          "Bytes": 8455,
+          "Sha256": "A04FF049D8899074F019617E251C2AAA7836A616F66262B676F9535F6B87BC5F",
+          "Matches": true
+        },
+        {
+          "Path": "src/DungeonMarketplace.Persistence/Schema/AccessV2.sql",
+          "Bytes": 9691,
+          "Sha256": "ACF8B4F7A36A62E26CB39B4520B13EFFDC2CC87C81EC240740B263E0FB86408C",
+          "Matches": true
+        },
+        {
+          "Path": "src/DungeonMarketplace.Persistence/Schema/CatalogSchemaRows.cs",
+          "Bytes": 1213,
+          "Sha256": "8FF2DA681AAA98011CEEAB9C6ABBD5BF636ABE7B552854C70094451DFB350C8F",
+          "Matches": true
+        },
+        {
+          "Path": "src/DungeonMarketplace.Persistence/Schema/RowModels.cs",
+          "Bytes": 9817,
+          "Sha256": "2F33246CC4466C7E369B54CE8B46835DA29245AA79799B81A7598B3C339C3510",
+          "Matches": true
+        },
+        {
+          "Path": "src/DungeonMarketplace.Persistence/Schema/SqlUpgradeV2.sql",
+          "Bytes": 1322,
+          "Sha256": "DE41380002AEB4F91D449F8BB2DAB3EC8E367951F68C3CDB23C1242FBF074D5A",
+          "Matches": true
+        },
+        {
+          "Path": "src/DungeonMarketplace.Persistence/Schema/SqlV1.sql",
+          "Bytes": 8017,
+          "Sha256": "BC9F8A6D03F920F282BB7CA625A124F429BD54E695DF444260B1D924C6810100",
+          "Matches": true
+        },
+        {
+          "Path": "src/DungeonMarketplace.Persistence/Schema/SqlV2.sql",
+          "Bytes": 9339,
+          "Sha256": "03DD8A702A9C564C2A6684A9A0FC2598377C86611755F0B46F7C7B3738554DB8",
+          "Matches": true
+        },
+        {
+          "Path": "src/DungeonMarketplace.Persistence/SqlCatalogVariants.cs",
+          "Bytes": 3776,
+          "Sha256": "3383A38EB38984E9934D0B356CF97A9E66E808313984A14863CEE54BD4F915A9",
+          "Matches": true
+        },
+        {
+          "Path": "src/DungeonMarketplace.Persistence/SqlEventSink.cs",
+          "Bytes": 22309,
+          "Sha256": "D841E032ADBF32A99AD46111F6DE6C1D2A9DCB3EEAAA0DF9435826C9D3AD8F3E",
+          "Matches": true
+        },
+        {
+          "Path": "src/DungeonMarketplace.Persistence/SqlSchemaMaintenance.cs",
+          "Bytes": 3017,
+          "Sha256": "0E6A413EF27B1FE7DE2D77A609E695591BB4CE9F010BF9F3B2BC344966A41534",
+          "Matches": true
+        },
+        {
+          "Path": "src/DungeonMarketplace.Persistence/SyncService.cs",
+          "Bytes": 16134,
+          "Sha256": "7D9754E0BA43C4EBFB41911CB1A7FFBE49C4FEE7B695C9C7D0E2EDB8F244636A",
+          "Matches": true
+        },
+        {
+          "Path": "src/DungeonMarketplace.Persistence/TerminalWriterLease.cs",
+          "Bytes": 2166,
+          "Sha256": "C431CCE8E77EAFB2A63BEA49AA6CEC016B87DD0AB4E098C866F03DF6B8B242D2",
+          "Matches": true
+        },
+        {
+          "Path": "tests/DungeonMarketplace.Core.Data.Tests/CodecQualification.cs",
+          "Bytes": 4983,
+          "Sha256": "7DE5DADE76E826B8881ABFEB35D0880C20824F8BC48562B8C2D4A79CF9FE39AC",
+          "Matches": true
+        },
+        {
+          "Path": "tests/DungeonMarketplace.Core.Data.Tests/DungeonMarketplace.Core.Data.Tests.csproj",
+          "Bytes": 402,
+          "Sha256": "2C5D85B0577D68A299AFC4C1C5A294361054C13F3C3E20FCBA3AAB495C167D21",
+          "Matches": true
+        },
+        {
+          "Path": "tests/DungeonMarketplace.Core.Data.Tests/Infrastructure.cs",
+          "Bytes": 16042,
+          "Sha256": "4C89B90D5442D18A22EC8EEB73F6A359F89E9B4A32E947CD49B0B75F1A719AC2",
+          "Matches": true
+        },
+        {
+          "Path": "tests/DungeonMarketplace.Core.Data.Tests/packages.lock.json",
+          "Bytes": 23150,
+          "Sha256": "4108544584A05C812E81AAA873FBDD26156AB7059E6D4F51DE9B0285A3E230AC",
+          "Matches": true
+        },
+        {
+          "Path": "tests/DungeonMarketplace.Core.Data.Tests/Program.cs",
+          "Bytes": 7503,
+          "Sha256": "F6F594A009BC655CD534954A5C47BD1D515EDD5C9567F90983013281CCF3279E",
+          "Matches": true
+        },
+        {
+          "Path": "tests/DungeonMarketplace.Core.Data.Tests/Scenarios.Backlog.cs",
+          "Bytes": 12459,
+          "Sha256": "28FCA946F0D439217E834A54F58644791811149B31481DF559AAC4F47A1AA7EF",
+          "Matches": true
+        },
+        {
+          "Path": "tests/DungeonMarketplace.Core.Data.Tests/Scenarios.CatalogUpgrade.cs",
+          "Bytes": 11611,
+          "Sha256": "212E2F508E3BA5039F111A87BC8E70581AF6E6B6AC62406D433D8906E94D9B87",
+          "Matches": true
+        },
+        {
+          "Path": "tests/DungeonMarketplace.Core.Data.Tests/Scenarios.cs",
+          "Bytes": 9130,
+          "Sha256": "B6916734541E79771561BA8C965D6A2F43A9BA243A505F423B62B48289291E42",
+          "Matches": true
+        },
+        {
+          "Path": "tests/DungeonMarketplace.Core.Data.Tests/Scenarios.Emulator.cs",
+          "Bytes": 13550,
+          "Sha256": "B4B1717401F7EA34DB1CEB99F43F7189D77B7337D0F905CDEEC58B86D9151742",
+          "Matches": true
+        },
+        {
+          "Path": "tests/DungeonMarketplace.Core.Data.Tests/Scenarios.Flow.cs",
+          "Bytes": 30660,
+          "Sha256": "F3DF01B747418E1BD041D825B2B15991B99501DC12AB628E69245BE5530803AB",
+          "Matches": true
+        },
+        {
+          "Path": "tests/DungeonMarketplace.Core.Data.Tests/Scenarios.Http.cs",
+          "Bytes": 16398,
+          "Sha256": "6E657E4E7947AA8D62DA0FFE2E10D08ED7D24DD7DE4A72CB1B2D8F598896348A",
+          "Matches": true
+        },
+        {
+          "Path": "tests/DungeonMarketplace.Core.Data.Tests/Scenarios.Identity.cs",
+          "Bytes": 18415,
+          "Sha256": "70A2D3939C6D5D5742769A896A76703DCEF768DBDBCE36ABCEF9723593CFEB79",
+          "Matches": true
+        },
+        {
+          "Path": "tests/DungeonMarketplace.Core.Data.Tests/Scenarios.Serial.cs",
+          "Bytes": 15330,
+          "Sha256": "A3884731615E776EF66905B676685DD75EBFDE0B71D99FD0926E5D7FB8063D3A",
+          "Matches": true
+        },
+        {
+          "Path": "tests/DungeonMarketplace.Core.Data.Tests/Scenarios.Sync.cs",
+          "Bytes": 28062,
+          "Sha256": "2B28DA2A306B02B15FE721DC2A0EDD4771B902647A49F26CBC5D1A619D144BCB",
+          "Matches": true
+        },
+        {
+          "Path": "tests/DungeonMarketplace.Core.Data.Tests/SerialSubstitutePeer.cs",
+          "Bytes": 3433,
+          "Sha256": "5686EF744C56F437048EFF8150584441AE96549ACBF0C31B6F4EB65138C72C12",
+          "Matches": true
+        },
+        {
+          "Path": "tools/DungeonMarketplace.FoundationProbe/DungeonMarketplace.FoundationProbe.csproj",
+          "Bytes": 414,
+          "Sha256": "2D1406829D907053F02003D9CE566B4539600482D1D6500143B7FEC837A05E07",
+          "Matches": true
+        },
+        {
+          "Path": "tools/DungeonMarketplace.FoundationProbe/packages.lock.json",
+          "Bytes": 11774,
+          "Sha256": "EA11DCC82F76A89750E321E1706806F299852DF810DB8F01B8304133274A1F92",
+          "Matches": true
+        },
+        {
+          "Path": "tools/DungeonMarketplace.FoundationProbe/Program.cs",
+          "Bytes": 1488,
+          "Sha256": "0A6A544A8C2F53A9F4BD1D466115C19717F239E338CDC7DF19AB3BA0F9E8322C",
+          "Matches": true
+        },
+        {
+          "Path": "tools/DungeonMarketplace.FoundationProbe/ProviderChecks.cs",
+          "Bytes": 10960,
+          "Sha256": "D2792384E8341793DA8A7036E1F0C28693979B407C9861F5AE8ABCE248902665",
+          "Matches": true
+        },
+        {
+          "Path": "tools/DungeonMarketplace.FoundationProbe/SqlProvisioner.cs",
+          "Bytes": 5925,
+          "Sha256": "1D66FA8A6857FDD7DA19384B4EFA743782FE3626C83A976ABB7F8001C1F8BAD6",
+          "Matches": true
+        },
+        {
+          "Path": "tools/DungeonMarketplace.FoundationProbe/WpfSmokeRunner.cs",
+          "Bytes": 12584,
+          "Sha256": "5CBF855B5FA3221BD99D9218A6553F7C018EE63A4EA99A11344ED0B6E6506515",
+          "Matches": true
+        }
+      ]
+    },
+    {
+      "Manifest": "qualification/integrations/published-output-manifest.json",
+      "ManifestSha256": "436320A8CC6300134316D93CD7B9F451F8B0CD390654B796787EA86F1A151392",
+      "Count": 50,
+      "AllMatch": true,
+      "Files": [
+        {
+          "Path": "work/core-data-publish/integrations-final-20261125-01/cs/Microsoft.Data.SqlClient.resources.dll",
+          "Bytes": 139672,
+          "Sha256": "B6DD6D3FAB53D5DEEA43D73A82CD06B95BAE3CFBE8723CDF4F347578B7EA0A56",
+          "Matches": true
+        },
+        {
+          "Path": "work/core-data-publish/integrations-final-20261125-01/de/Microsoft.Data.SqlClient.resources.dll",
+          "Bytes": 144792,
+          "Sha256": "BC6B39F38C1B9826C03C4B8442D2375C37D80735717BFEFB295A38EB2C7146B3",
+          "Matches": true
+        },
+        {
+          "Path": "work/core-data-publish/integrations-final-20261125-01/DungeonMarketplace.Core.Data.Tests.deps.json",
+          "Bytes": 34961,
+          "Sha256": "8289F276CB481ABBD34AB6FE3C8A2C9099B4594130044CEA09B4E75F0631E4E8",
+          "Matches": true
+        },
+        {
+          "Path": "work/core-data-publish/integrations-final-20261125-01/DungeonMarketplace.Core.Data.Tests.dll",
+          "Bytes": 538112,
+          "Sha256": "D934C9A709509BC398AB862D0E2791998E1F40FA4BF3F3251762491F3458405A",
+          "Matches": true
+        },
+        {
+          "Path": "work/core-data-publish/integrations-final-20261125-01/DungeonMarketplace.Core.Data.Tests.exe",
+          "Bytes": 156672,
+          "Sha256": "247422B6A9F349364F45C02CB6D9A0CB8B2BD6999863F8514FEF3DA29A995E00",
+          "Matches": true
+        },
+        {
+          "Path": "work/core-data-publish/integrations-final-20261125-01/DungeonMarketplace.Core.Data.Tests.runtimeconfig.json",
+          "Bytes": 516,
+          "Sha256": "05917B409D59AF31BC8D3021BC06302A0C21C7D05B449603D6CC9F0301A2B66C",
+          "Matches": true
+        },
+        {
+          "Path": "work/core-data-publish/integrations-final-20261125-01/DungeonMarketplace.Core.dll",
+          "Bytes": 112640,
+          "Sha256": "B3A4678A12B71B93507E635CBA19932F601CA7B44B123A25AFC96B14336E9589",
+          "Matches": true
+        },
+        {
+          "Path": "work/core-data-publish/integrations-final-20261125-01/DungeonMarketplace.Integrations.dll",
+          "Bytes": 85504,
+          "Sha256": "AB0225D05B59F3EF6B8F53392A0707031CAB42C7B0698EBF8CE839BF948E1556",
+          "Matches": true
+        },
+        {
+          "Path": "work/core-data-publish/integrations-final-20261125-01/DungeonMarketplace.Persistence.dll",
+          "Bytes": 354816,
+          "Sha256": "C5135ABED66EF8E0391463889C0B35823152563988BC874A981DAEB40139D687",
+          "Matches": true
+        },
+        {
+          "Path": "work/core-data-publish/integrations-final-20261125-01/es/Microsoft.Data.SqlClient.resources.dll",
+          "Bytes": 141720,
+          "Sha256": "39334A280C50D93ADD362D72BF5918FEE95A96DBCCBBD8050E9CB118E084C9C9",
+          "Matches": true
+        },
+        {
+          "Path": "work/core-data-publish/integrations-final-20261125-01/fr/Microsoft.Data.SqlClient.resources.dll",
+          "Bytes": 147392,
+          "Sha256": "03DF8C51B3C0183B3E4D85001D821384B3FF5022E14C348645A5F55BD16614DC",
+          "Matches": true
+        },
+        {
+          "Path": "work/core-data-publish/integrations-final-20261125-01/it/Microsoft.Data.SqlClient.resources.dll",
+          "Bytes": 142232,
+          "Sha256": "3349BD32DDD9BE9236C8463D39EEB71B706DECF4E996C9B4E938E3B2DD82812C",
+          "Matches": true
+        },
+        {
+          "Path": "work/core-data-publish/integrations-final-20261125-01/ja/Microsoft.Data.SqlClient.resources.dll",
+          "Bytes": 156568,
+          "Sha256": "70C057A982DB701369D0F7DB6A21C2AE252F0606866B0B859861256F8A684320",
+          "Matches": true
+        },
+        {
+          "Path": "work/core-data-publish/integrations-final-20261125-01/ko/Microsoft.Data.SqlClient.resources.dll",
+          "Bytes": 144272,
+          "Sha256": "042B66940A42784EBD1F670638C9211954731FD02C3B89960D7EDC17E7738487",
+          "Matches": true
+        },
+        {
+          "Path": "work/core-data-publish/integrations-final-20261125-01/Microsoft.Bcl.Cryptography.dll",
+          "Bytes": 16168,
+          "Sha256": "E7C1072A8E23A72529CB98B6918F8CA849338FF6A956B04DF5C2720F5F58189B",
+          "Matches": true
+        },
+        {
+          "Path": "work/core-data-publish/integrations-final-20261125-01/Microsoft.Data.SqlClient.dll",
+          "Bytes": 1676184,
+          "Sha256": "8DC77DB19AE7F65EFC609E8989D4F4B720638529E1AF089B15469A52F019322D",
+          "Matches": true
+        },
+        {
+          "Path": "work/core-data-publish/integrations-final-20261125-01/Microsoft.Data.SqlClient.Extensions.Abstractions.dll",
+          "Bytes": 23488,
+          "Sha256": "335BDF70C3C90EEEAC9A34F703F1F5318FEB53C8BD33E22551E3B12A2AD7DF3E",
+          "Matches": true
+        },
+        {
+          "Path": "work/core-data-publish/integrations-final-20261125-01/Microsoft.Data.SqlClient.Internal.Logging.dll",
+          "Bytes": 53696,
+          "Sha256": "C3B9046D0C2481A4A35DCB9FC93669A0AF9D70586BDD0A00F04249680351C134",
+          "Matches": true
+        },
+        {
+          "Path": "work/core-data-publish/integrations-final-20261125-01/Microsoft.Data.SqlClient.SNI.dll",
+          "Bytes": 555416,
+          "Sha256": "148451836C0D3D5B2076C095140FC770062B93E0969C840C33446FFF6E528DE1",
+          "Matches": true
+        },
+        {
+          "Path": "work/core-data-publish/integrations-final-20261125-01/Microsoft.Extensions.Caching.Abstractions.dll",
+          "Bytes": 36136,
+          "Sha256": "63466921440BDBBFD72807373C83775A7A8C4CB74EA46EB12B7C333F40E9B56C",
+          "Matches": true
+        },
+        {
+          "Path": "work/core-data-publish/integrations-final-20261125-01/Microsoft.Extensions.Caching.Memory.dll",
+          "Bytes": 48464,
+          "Sha256": "2E7315065FD68E8FD5EDB160357C33691958B5CEBCD7D6E0DA53E28934C530F2",
+          "Matches": true
+        },
+        {
+          "Path": "work/core-data-publish/integrations-final-20261125-01/Microsoft.Extensions.DependencyInjection.Abstractions.dll",
+          "Bytes": 65872,
+          "Sha256": "89D5C3E6921ADD4190C1560953050DBD0D319AD928C2B2B7B057B81D7BBD2782",
+          "Matches": true
+        },
+        {
+          "Path": "work/core-data-publish/integrations-final-20261125-01/Microsoft.Extensions.Logging.Abstractions.dll",
+          "Bytes": 66896,
+          "Sha256": "D16C3D50A73A157A224AC6765C485E71A37CA08B0674C831BF78A17699D3E7D7",
+          "Matches": true
+        },
+        {
+          "Path": "work/core-data-publish/integrations-final-20261125-01/Microsoft.Extensions.Options.dll",
+          "Bytes": 65832,
+          "Sha256": "BFA1C470A5326ABD4F51DAC1A3634ADD6D7A084752005B37BB5F4E24EA9FC5DB",
+          "Matches": true
+        },
+        {
+          "Path": "work/core-data-publish/integrations-final-20261125-01/Microsoft.Extensions.Primitives.dll",
+          "Bytes": 44880,
+          "Sha256": "FD3AF3078083BB227526B8F91FC980DCB497002C9927DEE9FDC97034CD6FE782",
+          "Matches": true
+        },
+        {
+          "Path": "work/core-data-publish/integrations-final-20261125-01/Microsoft.IdentityModel.Abstractions.dll",
+          "Bytes": 19488,
+          "Sha256": "621B689A3F3567A7020B0D7EA34E40D5353B0F219831A4F374F397630B867EE0",
+          "Matches": true
+        },
+        {
+          "Path": "work/core-data-publish/integrations-final-20261125-01/Microsoft.IdentityModel.JsonWebTokens.dll",
+          "Bytes": 173088,
+          "Sha256": "3F4DE251B07B2AFB0E96DE356C4AD7030D9F7F73BDF1D13408C9DEC428175F29",
+          "Matches": true
+        },
+        {
+          "Path": "work/core-data-publish/integrations-final-20261125-01/Microsoft.IdentityModel.Logging.dll",
+          "Bytes": 38432,
+          "Sha256": "477EC89CC9F88C5558BC3EEB6CEF854374B5BF6B258B2732EA19DED4BCC98EA2",
+          "Matches": true
+        },
+        {
+          "Path": "work/core-data-publish/integrations-final-20261125-01/Microsoft.IdentityModel.Protocols.dll",
+          "Bytes": 53320,
+          "Sha256": "6A4CA6CCDD4D47150111D651A9EB46963C77D9366F8723C4F903C54885C31DF3",
+          "Matches": true
+        },
+        {
+          "Path": "work/core-data-publish/integrations-final-20261125-01/Microsoft.IdentityModel.Protocols.OpenIdConnect.dll",
+          "Bytes": 137240,
+          "Sha256": "FFBA379B3DA6061D8C8ABFB3F9853D327472FE902F0B8FC81182C65ADD126F5E",
+          "Matches": true
+        },
+        {
+          "Path": "work/core-data-publish/integrations-final-20261125-01/Microsoft.IdentityModel.Tokens.dll",
+          "Bytes": 391240,
+          "Sha256": "9B11ED6D0A0600ACE15F0BD34E830F2EE9326615B8F6592DFB0735B1C1318538",
+          "Matches": true
+        },
+        {
+          "Path": "work/core-data-publish/integrations-final-20261125-01/Microsoft.SqlServer.Server.dll",
+          "Bytes": 23976,
+          "Sha256": "A9DCA1B42BC875F966B78B2C0880E62B838F0ED6567166D7F1F07AE4B76EC4BF",
+          "Matches": true
+        },
+        {
+          "Path": "work/core-data-publish/integrations-final-20261125-01/NekoLib.Data.dll",
+          "Bytes": 171520,
+          "Sha256": "5869E5EA235DE11B2C2BDEAACBFCF3E91BE9B71CC466EDAE993AB83B30BBF027",
+          "Matches": true
+        },
+        {
+          "Path": "work/core-data-publish/integrations-final-20261125-01/NekoLib.Devices.dll",
+          "Bytes": 61952,
+          "Sha256": "755CC05E0A71F84C7333AF3FFB957CF09642C53504FE0BA60F37D9F08C391426",
+          "Matches": true
+        },
+        {
+          "Path": "work/core-data-publish/integrations-final-20261125-01/NekoLib.Http.dll",
+          "Bytes": 26112,
+          "Sha256": "2C543B3703A95CC9C5D853FDF24985F8789BBAC1A1A6EA4FF20604CC904D6343",
+          "Matches": true
+        },
+        {
+          "Path": "work/core-data-publish/integrations-final-20261125-01/Newtonsoft.Json.dll",
+          "Bytes": 712464,
+          "Sha256": "22C649F75FCE5BE7C7CCDA8880473B634EF69ECF33F5D1AB8AD892CAF47D5A07",
+          "Matches": true
+        },
+        {
+          "Path": "work/core-data-publish/integrations-final-20261125-01/pl/Microsoft.Data.SqlClient.resources.dll",
+          "Bytes": 144792,
+          "Sha256": "88FD0A578F7D574832887A669753A7674965F99D3D9133C40D33390256C3DDE5",
+          "Matches": true
+        },
+        {
+          "Path": "work/core-data-publish/integrations-final-20261125-01/pt-BR/Microsoft.Data.SqlClient.resources.dll",
+          "Bytes": 138648,
+          "Sha256": "1E20C81756EDF95C2B491CA2C5197A6284542A9F099FEC794080438A005E0BD6",
+          "Matches": true
+        },
+        {
+          "Path": "work/core-data-publish/integrations-final-20261125-01/ru/Microsoft.Data.SqlClient.resources.dll",
+          "Bytes": 186776,
+          "Sha256": "CE676C909F1A2579406F7B8E3FA4C8EC1A2666D51522618F81B13CC3AF0388EB",
+          "Matches": true
+        },
+        {
+          "Path": "work/core-data-publish/integrations-final-20261125-01/System.Configuration.ConfigurationManager.dll",
+          "Bytes": 442664,
+          "Sha256": "0EA7759736CCFEAC8732DBBAAEDA4D67A18C459B99CA3985E88FBB15FF0DE2A8",
+          "Matches": true
+        },
+        {
+          "Path": "work/core-data-publish/integrations-final-20261125-01/System.Data.OleDb.dll",
+          "Bytes": 388904,
+          "Sha256": "2A7E12AC713CC673EBA7D5DCB55D383BC0E096595BE81AB4B7641C39E6C255BB",
+          "Matches": true
+        },
+        {
+          "Path": "work/core-data-publish/integrations-final-20261125-01/System.Diagnostics.EventLog.dll",
+          "Bytes": 174416,
+          "Sha256": "5562F4DF71A63620A0528ABDA8E245FC0D6391C52941CF87A9379474C38DC7FF",
+          "Matches": true
+        },
+        {
+          "Path": "work/core-data-publish/integrations-final-20261125-01/System.Diagnostics.PerformanceCounter.dll",
+          "Bytes": 138536,
+          "Sha256": "3716AF853E734FC893C8C850A189AD569603E4AACB0B8D729FB64BCE25C3BEFC",
+          "Matches": true
+        },
+        {
+          "Path": "work/core-data-publish/integrations-final-20261125-01/System.IdentityModel.Tokens.Jwt.dll",
+          "Bytes": 92192,
+          "Sha256": "64FD86C2F3A7762B124CE02215E5D00EE106A943E58BA3C01CC591747028283C",
+          "Matches": true
+        },
+        {
+          "Path": "work/core-data-publish/integrations-final-20261125-01/System.IO.Ports.dll",
+          "Bytes": 89392,
+          "Sha256": "A487D82F7293CE45A17DA8D770A65EFF62BA94332B0EFF7D65F53C344DAB01CB",
+          "Matches": true
+        },
+        {
+          "Path": "work/core-data-publish/integrations-final-20261125-01/System.Security.Cryptography.ProtectedData.dll",
+          "Bytes": 38224,
+          "Sha256": "8D96FE5C89305BD9361A84381E74C89C3396C9E0F1D93C24CBA90D0D327EAE40",
+          "Matches": true
+        },
+        {
+          "Path": "work/core-data-publish/integrations-final-20261125-01/System.Threading.RateLimiting.dll",
+          "Bytes": 69408,
+          "Sha256": "E818CF973F40EF47C86BF750BCDFE51EBDCAE5180236B3411540A5E8612810B9",
+          "Matches": true
+        },
+        {
+          "Path": "work/core-data-publish/integrations-final-20261125-01/tr/Microsoft.Data.SqlClient.resources.dll",
+          "Bytes": 135616,
+          "Sha256": "38B87E81E8EEF3E59F388B0F139D499387BB9395F0F1CE0AB55E848A774EC526",
+          "Matches": true
+        },
+        {
+          "Path": "work/core-data-publish/integrations-final-20261125-01/zh-Hans/Microsoft.Data.SqlClient.resources.dll",
+          "Bytes": 122304,
+          "Sha256": "FFE3693804A1F41D7EA47AC05A5E0203A72B7280B94FD880DB369802F696AA30",
+          "Matches": true
+        },
+        {
+          "Path": "work/core-data-publish/integrations-final-20261125-01/zh-Hant/Microsoft.Data.SqlClient.resources.dll",
+          "Bytes": 123800,
+          "Sha256": "01971B0AE675748076095F0210F7828E00C04AC9F48DD4A68D7A21C2EFF1F8FC",
+          "Matches": true
+        }
+      ]
+    }
+  ],
+  "ProductExecuted": false,
+  "ProvidersOpened": false,
+  "SerialOpened": false,
+  "Isolation": "NOT ESTABLISHED",
+  "CompleteIndependentReadAudit": "UNKNOWN"
+}

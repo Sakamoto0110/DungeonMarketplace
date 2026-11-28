@@ -1,0 +1,13 @@
+{
+  "Utc": "2026-11-25T10:42:55.9870335+00:00",
+  "HistoricalBuild": "integrations-final-20261125-01",
+  "Scope": "Read-only file identity verification; no migration or runtime execution",
+  "SourceCount": 67,
+  "PublicationCount": 50,
+  "Mismatches": [],
+  "Snapshot": "qualification/coordination/snapshots/fresh-demo-start-20261125",
+  "OtherAgents": 0,
+  "PriorCoordinatorStatus": "systemError/inactive",
+  "ObservedMarketplaceDotnetEmulatorProcesses": 0,
+  "Isolation": "UNKNOWN"
+}

@@ -1,0 +1,332 @@
+{
+  "Passed": true,
+  "Scenario": "functional-operator-idle300",
+  "Pid": 37612,
+  "ElapsedMs": 390063,
+  "Steps": [
+    {
+      "Id": "idle300-configuration",
+      "Passed": true,
+      "Utc": "2026-11-25T20:03:49.4049717+00:00",
+      "Evidence": {
+        "TerminalIdleTimeoutMs": 300000,
+        "NativeInputMode": "InputOnly",
+        "SqlSyncIntervalMs": 120000,
+        "Scope": "Marked fixture development opt-in only for harmless focus helper; no fault/diagnostic/purchase command"
+      }
+    },
+    {
+      "Id": "login-neko-su-1",
+      "Passed": true,
+      "Utc": "2026-11-25T20:03:49.5478936+00:00",
+      "Evidence": {
+        "LastAuthenticationResult": 0,
+        "User": {
+          "UserId": "729b8958-c06b-4853-8b53-1945da240122",
+          "Username": "neko-su",
+          "Role": 3
+        }
+      }
+    },
+    {
+      "Id": "idle300-modal-input-observed",
+      "Passed": true,
+      "Utc": "2026-11-25T20:04:20.1082787+00:00",
+      "Evidence": {
+        "ExpectedRegion": "Modal",
+        "Input": [
+          {
+            "Utc": "2026-11-25T20:04:17.9435761+00:00",
+            "Timestamp": 910938447906,
+            "Kind": "Key",
+            "Region": "Modal",
+            "ModalDepth": 1
+          }
+        ],
+        "Native": {
+          "Stage": "idle300-modal-inputAfterInput",
+          "Utc": "2026-11-25T20:04:20.1081976+00:00",
+          "Pid": 37612,
+          "Hwnd": 1053870,
+          "Left": 2552,
+          "Top": -356,
+          "Right": 3648,
+          "Bottom": 1532,
+          "ClientWidth": 1080,
+          "ClientHeight": 1849,
+          "Dpi": 96,
+          "Visible": true,
+          "IsZoomed": true,
+          "Monitor": {
+            "Left": 2560,
+            "Top": -348,
+            "Right": 3640,
+            "Bottom": 1572
+          },
+          "WorkArea": {
+            "Left": 2560,
+            "Top": -348,
+            "Right": 3640,
+            "Bottom": 1524
+          },
+          "RestoreLeft": 2700,
+          "RestoreTop": -200
+        },
+        "Mode": "Input source must be documented external native tool; consumer never raises a synthetic routed input event"
+      }
+    },
+    {
+      "Id": "idle300-sensitive-setup",
+      "Passed": true,
+      "Utc": "2026-11-25T20:05:19.0754524+00:00",
+      "Evidence": {
+        "Input": {
+          "Utc": "2026-11-25T20:05:18.8449178+00:00",
+          "Timestamp": 911547461320,
+          "Kind": "Mouse",
+          "Region": "Modal",
+          "ModalDepth": 1
+        },
+        "Generation": 4,
+        "Forms": [
+          {
+            "Kind": "Login",
+            "Width": 720,
+            "Height": 465,
+            "ReviewOnlyUnsentDraft": true,
+            "Fields": [
+              "Username",
+              "Password"
+            ],
+            "PasswordMasked": true,
+            "ChromeBlocked": true,
+            "UnderlyingSlotId": null,
+            "Quantity": 1
+          },
+          {
+            "Kind": "Registration",
+            "Width": 720,
+            "Height": 614,
+            "ReviewOnlyUnsentDraft": true,
+            "Fields": [
+              "PersonalName",
+              "Username",
+              "Email",
+              "Password"
+            ],
+            "PasswordMasked": true,
+            "ChromeBlocked": true,
+            "UnderlyingSlotId": null,
+            "Quantity": 1
+          }
+        ],
+        "StockDraft": {
+          "Kind": "Spring",
+          "Address": 0,
+          "Slot": {
+            "SlotId": "e9f5b9b2-3b63-4185-90e2-38088e608e17",
+            "Kind": 0,
+            "BoardId": "PCB-A",
+            "Address": 0,
+            "Label": "S1",
+            "ProductId": "140b4b38-ae02-4a34-b3c4-ee6072586acf",
+            "ExemplarId": null,
+            "Capacity": 10,
+            "OnHand": 7,
+            "Held": 0,
+            "Enabled": true,
+            "Busy": false,
+            "HasUnknown": false,
+            "Revision": 10
+          },
+          "ProductId": "140b4b38-ae02-4a34-b3c4-ee6072586acf",
+          "Quantity": "1",
+          "Preview": "7 de 10 \u2192 8 de 10",
+          "LockerFieldsVisible": false,
+          "Validation": [],
+          "FirstInvalidField": null,
+          "ServiceSubmissions": 0,
+          "LastAuditReason": null,
+          "DraftValues": {
+            "quantity": "1",
+            "capacity": "10",
+            "name": "",
+            "category": "Oil of Etherealness",
+            "hp": "",
+            "reason": "Unsent synthetic optional observation; erase at Idle"
+          }
+        },
+        "Chrome": {
+          "Depth": 2,
+          "ChromeBlocked": true,
+          "HeaderEnabled": false,
+          "ModesEnabled": false,
+          "NavigationEnabled": false,
+          "FooterEnabled": false,
+          "ScrimZ": 1005,
+          "Surfaces": [
+            {
+              "Type": "LoginDialog",
+              "Z": 1003,
+              "HostedDirectly": true
+            },
+            {
+              "Type": "RegistrationDialog",
+              "Z": 1006,
+              "HostedDirectly": true
+            }
+          ]
+        }
+      }
+    },
+    {
+      "Id": "idle300-not-at-old120",
+      "Passed": true,
+      "Utc": "2026-11-25T20:07:20.2368716+00:00",
+      "Evidence": {
+        "SinceNativeMs": 121391.7323,
+        "BackgroundReads": 79,
+        "Input": [
+          {
+            "Utc": "2026-11-25T20:04:17.9435761+00:00",
+            "Timestamp": 910938447906,
+            "Kind": "Key",
+            "Region": "Modal",
+            "ModalDepth": 1
+          },
+          {
+            "Utc": "2026-11-25T20:05:18.8449178+00:00",
+            "Timestamp": 911547461320,
+            "Kind": "Mouse",
+            "Region": "Modal",
+            "ModalDepth": 1
+          }
+        ],
+        "Generation": 4
+      }
+    },
+    {
+      "Id": "idle300-not-early290",
+      "Passed": true,
+      "Utc": "2026-11-25T20:10:09.665798+00:00",
+      "Evidence": {
+        "SinceNativeMs": 290820.6869,
+        "BackgroundReads": 189,
+        "Generation": 4
+      }
+    },
+    {
+      "Id": "actual300-input-only-sensitive-cleanup",
+      "Passed": true,
+      "Utc": "2026-11-25T20:10:19.044665+00:00",
+      "Evidence": {
+        "ElapsedSinceLatestNativeInputMs": 300198.8853,
+        "LastNativeInput": {
+          "Utc": "2026-11-25T20:05:18.8449178+00:00",
+          "Timestamp": 911547461320,
+          "Kind": "Mouse",
+          "Region": "Modal",
+          "ModalDepth": 1
+        },
+        "AllInput": [
+          {
+            "Utc": "2026-11-25T20:04:17.9435761+00:00",
+            "Timestamp": 910938447906,
+            "Kind": "Key",
+            "Region": "Modal",
+            "ModalDepth": 1
+          },
+          {
+            "Utc": "2026-11-25T20:05:18.8449178+00:00",
+            "Timestamp": 911547461320,
+            "Kind": "Mouse",
+            "Region": "Modal",
+            "ModalDepth": 1
+          }
+        ],
+        "CoreAnonymous": true,
+        "NavigationAnonymous": true,
+        "CoreSessionRemoved": true,
+        "Current": "IdlePage",
+        "HistoryClear": true,
+        "StaffDisposed": true,
+        "AccountDisposed": true,
+        "Forms": [],
+        "Chrome": {
+          "Depth": 0,
+          "ChromeBlocked": false,
+          "HeaderEnabled": true,
+          "ModesEnabled": true,
+          "NavigationEnabled": true,
+          "FooterEnabled": true,
+          "ScrimZ": 1007,
+          "Surfaces": []
+        },
+        "BackgroundReads": 195,
+        "Generation": 6,
+        "Counters": [
+          {
+            "BoardId": "PCB-A",
+            "ActuationCommands": 0,
+            "ReadOnlyProbes": 1,
+            "ActuationTxBytes": 0,
+            "ProbeTxBytes": 7,
+            "ResynchronizationTxBytes": 0,
+            "RxBytes": 56,
+            "Quarantined": false,
+            "StatusCommands": 0,
+            "StatusTxBytes": 0,
+            "DiagnosticCommands": 0,
+            "DiagnosticTxBytes": 0,
+            "TotalLedCommands": 0
+          },
+          {
+            "BoardId": "PCB-B",
+            "ActuationCommands": 0,
+            "ReadOnlyProbes": 1,
+            "ActuationTxBytes": 0,
+            "ProbeTxBytes": 7,
+            "ResynchronizationTxBytes": 0,
+            "RxBytes": 15,
+            "Quarantined": false,
+            "StatusCommands": 0,
+            "StatusTxBytes": 0,
+            "DiagnosticCommands": 0,
+            "DiagnosticTxBytes": 0,
+            "TotalLedCommands": 0
+          }
+        ],
+        "Native": {
+          "Stage": "Actual300Idle",
+          "Utc": "2026-11-25T20:10:19.0445124+00:00",
+          "Pid": 37612,
+          "Hwnd": 1053870,
+          "Left": 2552,
+          "Top": -356,
+          "Right": 3648,
+          "Bottom": 1532,
+          "ClientWidth": 1080,
+          "ClientHeight": 1849,
+          "Dpi": 96,
+          "Visible": true,
+          "IsZoomed": true,
+          "Monitor": {
+            "Left": 2560,
+            "Top": -348,
+            "Right": 3640,
+            "Bottom": 1572
+          },
+          "WorkArea": {
+            "Left": 2560,
+            "Top": -348,
+            "Right": 3640,
+            "Bottom": 1524
+          },
+          "RestoreLeft": 2700,
+          "RestoreTop": -200
+        }
+      }
+    }
+  ],
+  "Mode": "In-process normal WPF actions with explicit synthetic confirmation; not native UI input"
+}

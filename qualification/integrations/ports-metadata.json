@@ -1,0 +1,27 @@
+[
+  {
+    "Name": "Communications Port (COM1)",
+    "PNPDeviceID": "ACPI\\PNP0501\\0",
+    "Status": "OK"
+  },
+  {
+    "Name": "com0com - serial port emulator CNCA1 (COM4)",
+    "PNPDeviceID": "COM0COM\\PORT\\CNCA1",
+    "Status": "OK"
+  },
+  {
+    "Name": "com0com - serial port emulator (COM5)",
+    "PNPDeviceID": "COM0COM\\PORT\\CNCA3",
+    "Status": "OK"
+  },
+  {
+    "Name": "com0com - serial port emulator CNCB1 (COM3)",
+    "PNPDeviceID": "COM0COM\\PORT\\CNCB1",
+    "Status": "OK"
+  },
+  {
+    "Name": "com0com - serial port emulator (COM6)",
+    "PNPDeviceID": "COM0COM\\PORT\\CNCB3",
+    "Status": "OK"
+  }
+]

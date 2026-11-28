@@ -1,0 +1,18 @@
+{
+  "utc": "2026-11-25T20:03:27.323311+00:00",
+  "publication": "fresh-demo-delivery-20261125-05",
+  "checks": [
+    {
+      "manifest": "source-manifest.json",
+      "files": 151,
+      "mismatches": []
+    },
+    {
+      "manifest": "output-manifest.json",
+      "files": 76,
+      "mismatches": []
+    }
+  ],
+  "passed": true,
+  "scope": "Static input/output identity check; implementer retains the runtime slot until300s and captures finish"
+}

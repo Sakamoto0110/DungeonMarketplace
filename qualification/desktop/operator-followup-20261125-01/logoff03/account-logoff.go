@@ -1,0 +1,1 @@
+Observed authenticated account with visible logoff; next documented native coordinateclick targets it.

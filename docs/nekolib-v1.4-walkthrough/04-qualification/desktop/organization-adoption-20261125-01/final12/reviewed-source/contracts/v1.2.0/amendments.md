@@ -1,0 +1,15 @@
+# Candidate amendment chronology
+
+The earlier qualification/core-data/schema-freeze.json is retained unchanged. It records initial candidate hashes, not the final candidate files.
+
+1. Complete command-field and normalized schema definitions were materialized before the first adapter implementation; the first hash record preceded runtime business qualification. It described 21 ACE tables and the initial projections.
+2. Coordinator review added physical board/address uniqueness (terminal-scoped in SQL), purchase quote/original revision fields and safe Attempt/Resolution/Audit projections before any business acceptance.
+3. Real ACE execution exposed unsupported implicit Int64 binding during a stream update. Integral Decimal precision19/scale0 binding corrected the adapter. Failed runs remain; no provider substitution replaced ACE.
+4. The completed candidate adds a durable sync cursor, DDL fingerprints and explicit schemaVersion/shape/defensive-copy checks. Audit/resolution/witness retain observed actor role. Witness contents are rehashed and known contradictory observations retain Unknown.
+5. Campaign-01 passed 23/24. Its staff test prepared stock through an operator after deliberately demoting that account. Fixture ordering was corrected without weakening authorization. Campaign-02 passed 25/25.
+6. The first published runner adds incompatible-schema/durable-corruption startup negatives and persisted-witness-content tamper checking. core-data-final-20261124-01 passed 26/26 with consumer DLLs/executable hashed before execution. That run remains retained but is superseded by the next correction.
+7. Coordinator review raised NEW credential generation from 120000 to 600000 PBKDF2-SHA256 iterations after profiling the former at about 13 ms. The corrected run profiles 61/60/61 ms, verifies and preserves an existing 120000-iteration credential and does not reset credentials or roles. The former profile/output remain separately identified.
+8. The database-path lease was strengthened with a global terminal-identity Windows mutex so a copied path cannot create a second writer. A dedicated synchronous owner thread preserves Mutex thread affinity; abandoned ownership is acquired with mandatory startup recovery. Actual passive child termination, abandonment, copy denial and lease release passed without GUI or ACL changes.
+9. Canonical core-data-final-20261124-02 passed all 26 cases from the newly published exact DLLs/executable. A separate read-only reopen of that output observed native x64 and loaded coreclr 9.0.22, with exit 0. schema-freeze-final.json records the final DTO/DDL identities; source/output/artifact manifests identify this corrected run. The original schema-freeze.json is not overwritten.
+
+These are authorized same-owner pre-acceptance amendments, not a claim that changing files kept initial frozen hashes. Original T00/T01/judge evidence and exact T01 output remain preserved. There is no earlier accepted production business migration baseline; incompatible draft fixtures reject and remain available for inspection.

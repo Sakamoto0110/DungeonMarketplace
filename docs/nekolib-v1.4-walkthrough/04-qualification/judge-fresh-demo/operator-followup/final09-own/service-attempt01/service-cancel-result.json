@@ -1,0 +1,46 @@
+{
+  "Utc": "2026-11-25T20:53:22.7535502+00:00",
+  "Context": {
+    "OperationId": "b778e516-cda1-48c1-b997-e67e36eb9249",
+    "SessionId": "0a5fdd52-10bc-4d51-855f-b132cc0aaf97",
+    "Reason": "Independent real-COM partial cancellation after first accepted pulse"
+  },
+  "Code": "SlotUnavailable",
+  "Value": {
+    "DiagnosticId": "b778e516-cda1-48c1-b997-e67e36eb9249",
+    "Pulses": [
+      {
+        "PulseId": "d13db553-f4a3-49e8-bdb0-52a716895f7b",
+        "Target": {
+          "Kind": 0,
+          "Address": 0,
+          "BoardId": "PCB-A",
+          "Label": "S1",
+          "DurationMs": 5000
+        },
+        "Delivery": 1,
+        "ObservedUtc": "2026-11-25T20:53:22.7034349+00:00",
+        "ReasonCode": "DiagnosticCycleBusy"
+      }
+    ],
+    "Requested": 3,
+    "Completion": 2,
+    "BusyUntilUtc": "2026-11-25T20:53:22.6880082+00:00",
+    "Cancelled": false
+  },
+  "Progress": [
+    {
+      "PulseId": "d13db553-f4a3-49e8-bdb0-52a716895f7b",
+      "Target": {
+        "Kind": 0,
+        "Address": 0,
+        "BoardId": "PCB-A",
+        "Label": "S1",
+        "DurationMs": 5000
+      },
+      "Delivery": 1,
+      "ObservedUtc": "2026-11-25T20:53:22.7034349+00:00",
+      "ReasonCode": "DiagnosticCycleBusy"
+    }
+  ]
+}

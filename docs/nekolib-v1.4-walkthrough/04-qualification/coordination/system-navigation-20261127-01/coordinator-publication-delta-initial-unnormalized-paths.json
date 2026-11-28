@@ -1,0 +1,184 @@
+{
+  "Utc": "2026-11-27T23:21:48.718092-03:00",
+  "BeforeFiles": 76,
+  "AfterFiles": 76,
+  "Same": 47,
+  "Changed": [
+    {
+      "Path": "Assets/Media/neko-idle-amber-4k60.mp4",
+      "Same": false,
+      "Before": null,
+      "After": "6BD37F24391D953C8703F47A7EDA693CD2DA81C0F327BC39F0FEE1C136EFD9CC"
+    },
+    {
+      "Path": "cs/Microsoft.Data.SqlClient.resources.dll",
+      "Same": false,
+      "Before": null,
+      "After": "B6DD6D3FAB53D5DEEA43D73A82CD06B95BAE3CFBE8723CDF4F347578B7EA0A56"
+    },
+    {
+      "Path": "de/Microsoft.Data.SqlClient.resources.dll",
+      "Same": false,
+      "Before": null,
+      "After": "BC6B39F38C1B9826C03C4B8442D2375C37D80735717BFEFB295A38EB2C7146B3"
+    },
+    {
+      "Path": "DungeonMarketplace.Desktop.dll",
+      "Same": false,
+      "Before": "3386DB1F3BE847259EFEB5D77324F3F25C71264EA91000E69F824D1FA8057552",
+      "After": "84C991C03B574AE2078E920FE32C279183E027A2D0F1B085138E3E879DD50C3F"
+    },
+    {
+      "Path": "es/Microsoft.Data.SqlClient.resources.dll",
+      "Same": false,
+      "Before": null,
+      "After": "39334A280C50D93ADD362D72BF5918FEE95A96DBCCBBD8050E9CB118E084C9C9"
+    },
+    {
+      "Path": "fr/Microsoft.Data.SqlClient.resources.dll",
+      "Same": false,
+      "Before": null,
+      "After": "03DF8C51B3C0183B3E4D85001D821384B3FF5022E14C348645A5F55BD16614DC"
+    },
+    {
+      "Path": "it/Microsoft.Data.SqlClient.resources.dll",
+      "Same": false,
+      "Before": null,
+      "After": "3349BD32DDD9BE9236C8463D39EEB71B706DECF4E996C9B4E938E3B2DD82812C"
+    },
+    {
+      "Path": "ja/Microsoft.Data.SqlClient.resources.dll",
+      "Same": false,
+      "Before": null,
+      "After": "70C057A982DB701369D0F7DB6A21C2AE252F0606866B0B859861256F8A684320"
+    },
+    {
+      "Path": "ko/Microsoft.Data.SqlClient.resources.dll",
+      "Same": false,
+      "Before": null,
+      "After": "042B66940A42784EBD1F670638C9211954731FD02C3B89960D7EDC17E7738487"
+    },
+    {
+      "Path": "NekoLib.Watchdog.Host/NekoLib.Core.dll",
+      "Same": false,
+      "Before": null,
+      "After": "821489A17B226AEEBB36F68F1CCC0EC70D5086066C1DB820BBD19DAE4F61F36F"
+    },
+    {
+      "Path": "NekoLib.Watchdog.Host/NekoLib.Core.pdb",
+      "Same": false,
+      "Before": null,
+      "After": "9C7207BB71E52E2FE34682810D4CD7AEA78B754F1EA3B7FDCB6BF42B17AB9A81"
+    },
+    {
+      "Path": "NekoLib.Watchdog.Host/NekoLib.Core.xml",
+      "Same": false,
+      "Before": null,
+      "After": "1064C7DDA0CA72D163BEA951B43EE1AB3CF76A640C90DD5F6972BEF5166E0528"
+    },
+    {
+      "Path": "NekoLib.Watchdog.Host/NekoLib.Pipes.dll",
+      "Same": false,
+      "Before": null,
+      "After": "78B0CF2754352F6EFAAA8E8B433A0C348B9D69B5C5FF8820D1039D3943E51AFD"
+    },
+    {
+      "Path": "NekoLib.Watchdog.Host/NekoLib.Pipes.pdb",
+      "Same": false,
+      "Before": null,
+      "After": "B99C2D18B43EC63CB3DA8B7CE3B59EEC88297946A3CB82A4F57F13F40C72EE23"
+    },
+    {
+      "Path": "NekoLib.Watchdog.Host/NekoLib.Pipes.xml",
+      "Same": false,
+      "Before": null,
+      "After": "52D76EA4CE9F3A97BB42F12DD556A4A7B9E5412868555C292BE7DA58D8D8EFDB"
+    },
+    {
+      "Path": "NekoLib.Watchdog.Host/NekoLib.Watchdog.dll",
+      "Same": false,
+      "Before": null,
+      "After": "D2154167CAF0D4E00807E3B06048199DD99BF6FB7A3EBDA8AE12DAE31971CCFB"
+    },
+    {
+      "Path": "NekoLib.Watchdog.Host/NekoLib.Watchdog.Host.deps.json",
+      "Same": false,
+      "Before": null,
+      "After": "D27A382B2E872755D16A8468F0848F56AB6E3FBC3EFD95CBA05ED957892EC9D0"
+    },
+    {
+      "Path": "NekoLib.Watchdog.Host/NekoLib.Watchdog.Host.dll",
+      "Same": false,
+      "Before": null,
+      "After": "03251383DB827E9A32D751CEE3E153CA6D938882C7DDF9476879955DFAF10817"
+    },
+    {
+      "Path": "NekoLib.Watchdog.Host/NekoLib.Watchdog.Host.exe",
+      "Same": false,
+      "Before": null,
+      "After": "AC57EC26AF7B3D7EDA928952792C53C526C9A3BA6EF474B3DEC0376DF2E934BB"
+    },
+    {
+      "Path": "NekoLib.Watchdog.Host/NekoLib.Watchdog.Host.pdb",
+      "Same": false,
+      "Before": null,
+      "After": "E3AD6287919EB7ECF04228B0E92BC19BF37604CC79BCD84147B21800CB5A1705"
+    },
+    {
+      "Path": "NekoLib.Watchdog.Host/NekoLib.Watchdog.Host.runtimeconfig.json",
+      "Same": false,
+      "Before": null,
+      "After": "E3A9D5D0A25CA066E8B70401B5869B5CFC92D16F5FE89B83077CDFD4B7427711"
+    },
+    {
+      "Path": "NekoLib.Watchdog.Host/NekoLib.Watchdog.pdb",
+      "Same": false,
+      "Before": null,
+      "After": "5B9E57A1F572EDA243B3F9EB5C40E2F34789BDD72502F41134F6E32FE0E580D2"
+    },
+    {
+      "Path": "NekoLib.Watchdog.Host/NekoLib.Watchdog.xml",
+      "Same": false,
+      "Before": null,
+      "After": "DDDD754FAC5DA3ACE1A9E6D8D778674F9803F534C3D6337E056B65D336BB7CA4"
+    },
+    {
+      "Path": "pl/Microsoft.Data.SqlClient.resources.dll",
+      "Same": false,
+      "Before": null,
+      "After": "88FD0A578F7D574832887A669753A7674965F99D3D9133C40D33390256C3DDE5"
+    },
+    {
+      "Path": "pt-BR/Microsoft.Data.SqlClient.resources.dll",
+      "Same": false,
+      "Before": null,
+      "After": "1E20C81756EDF95C2B491CA2C5197A6284542A9F099FEC794080438A005E0BD6"
+    },
+    {
+      "Path": "ru/Microsoft.Data.SqlClient.resources.dll",
+      "Same": false,
+      "Before": null,
+      "After": "CE676C909F1A2579406F7B8E3FA4C8EC1A2666D51522618F81B13CC3AF0388EB"
+    },
+    {
+      "Path": "tr/Microsoft.Data.SqlClient.resources.dll",
+      "Same": false,
+      "Before": null,
+      "After": "38B87E81E8EEF3E59F388B0F139D499387BB9395F0F1CE0AB55E848A774EC526"
+    },
+    {
+      "Path": "zh-Hans/Microsoft.Data.SqlClient.resources.dll",
+      "Same": false,
+      "Before": null,
+      "After": "FFE3693804A1F41D7EA47AC05A5E0203A72B7280B94FD880DB369802F696AA30"
+    },
+    {
+      "Path": "zh-Hant/Microsoft.Data.SqlClient.resources.dll",
+      "Same": false,
+      "Before": null,
+      "After": "01971B0AE675748076095F0210F7828E00C04AC9F48DD4A68D7A21C2EFF1F8FC"
+    }
+  ],
+  "Scope": "Exact per-file manifest delta between accepted12 and frozen13; publication13 itself was independently rehashed separately.",
+  "ValidationStatus": "Invalid utility comparison: old/new manifest path separators were not normalized; superseded by coordinator-publication-delta.json."
+}

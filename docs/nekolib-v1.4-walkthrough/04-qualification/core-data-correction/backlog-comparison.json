@@ -1,0 +1,213 @@
+{
+  "GeneratedUtc": "2026-11-25T00:22:19.901146+00:00",
+  "RunId": "core-sync-fix-attempt-02",
+  "Finding": "CORE-SYNC-001",
+  "ImplementerDisposition": "Corrected; independent replay required",
+  "OldCandidate": {
+    "Evidence": "qualification/judge-core-data/backlog-repro-02.json",
+    "Blocked": {
+      "Name": "blocked-4096",
+      "BlockedDescendants": 4096,
+      "Ticks": 2,
+      "RemoteCalls": 0,
+      "IndependentEventId": "cc889fae-fadd-4216-a0a4-c0653f7ca432",
+      "IndependentStates": [
+        0,
+        0
+      ],
+      "Statuses": [
+        {
+          "PendingCount": 4097,
+          "ConflictCount": 4096,
+          "OldestPendingUtc": "2026-11-24T23:50:49.8766086+00:00",
+          "LastSuccessUtc": null,
+          "Running": false
+        },
+        {
+          "PendingCount": 4097,
+          "ConflictCount": 4096,
+          "OldestPendingUtc": "2026-11-24T23:50:49.8766086+00:00",
+          "LastSuccessUtc": null,
+          "Running": false
+        }
+      ],
+      "TickElapsedMs": [
+        19632,
+        19190
+      ],
+      "QueuedStatusReadElapsedMs": [
+        307,
+        159
+      ],
+      "StoreDegraded": false
+    },
+    "Control": {
+      "Name": "control-4095",
+      "BlockedDescendants": 4095,
+      "Ticks": 1,
+      "RemoteCalls": 1,
+      "IndependentEventId": "63ffe2a7-2624-4d25-87e0-e8deee19a5a2",
+      "IndependentStates": [
+        2
+      ],
+      "Statuses": [
+        {
+          "PendingCount": 4095,
+          "ConflictCount": 4095,
+          "OldestPendingUtc": "2026-11-24T23:51:33.1379825+00:00",
+          "LastSuccessUtc": "2026-11-24T23:51:59.2635936+00:00",
+          "Running": false
+        }
+      ],
+      "TickElapsedMs": [
+        39381
+      ],
+      "QueuedStatusReadElapsedMs": [
+        155
+      ],
+      "StoreDegraded": false
+    },
+    "GateEvidence": {
+      "Utc": "2026-11-24T23:53:29.7254713+00:00",
+      "ActiveTransactionsWhenReadQueued": 1,
+      "ReadQueuedAfterMs": 1000,
+      "QueuedStatusReadElapsedMs": 16976,
+      "TickElapsedMs": 18099,
+      "PendingCount": 4097,
+      "ConflictCount": 4096,
+      "RemoteCalls": 0,
+      "Scope": "One further tick on the existing blocked-4096 judge fixture; no new business event or remote mutation",
+      "SlowTransactionConfirmed": true
+    }
+  },
+  "Corrected": [
+    {
+      "BlockedStreams": 4096,
+      "OriginalEvents": 8193,
+      "IndependentSequence": 8203,
+      "TicksToIndependent": 33,
+      "TickElapsedMs": [
+        4280,
+        4130,
+        4030,
+        4036,
+        3911,
+        4098,
+        4209,
+        4120,
+        4093,
+        4115,
+        4184,
+        4108,
+        4165,
+        4127,
+        4158,
+        3977,
+        3959,
+        3901,
+        3977,
+        3940,
+        3797,
+        3958,
+        3921,
+        3999,
+        3859,
+        3916,
+        3838,
+        3826,
+        3802,
+        3926,
+        3947,
+        4367,
+        159
+      ],
+      "ConcurrentReadMs": 48,
+      "ConcurrentAdmissionMs": 388,
+      "TickBoundMs": 5000,
+      "ReadBoundMs": 2500,
+      "AdmissionBoundMs": 3000,
+      "BlockedOriginalBytesUnchanged": true,
+      "RepairWrap": true,
+      "RepairWrapTicks": 1,
+      "RepairWrapBoundTicks": 3,
+      "ParentAcknowledgedBeforeChild": true,
+      "ContinuousTailEvents": 32,
+      "ActuationCommands": 1,
+      "ReadOnlyProbes": 0,
+      "Remote": "Substitute matching-receipt sink; no SQL backlog apply",
+      "Local": "Real ACE 16 x64"
+    },
+    {
+      "BlockedStreams": 4095,
+      "OriginalEvents": 8191,
+      "IndependentSequence": 8201,
+      "TicksToIndependent": 32,
+      "TickElapsedMs": [
+        4661,
+        4498,
+        4314,
+        4308,
+        4347,
+        4239,
+        4361,
+        4339,
+        4250,
+        4234,
+        4037,
+        4298,
+        4284,
+        4213,
+        4224,
+        4230,
+        4209,
+        4202,
+        4175,
+        4189,
+        4187,
+        4175,
+        4265,
+        4140,
+        3906,
+        4093,
+        4104,
+        4050,
+        4182,
+        4096,
+        4174,
+        4119
+      ],
+      "ConcurrentReadMs": 33,
+      "ConcurrentAdmissionMs": 429,
+      "TickBoundMs": 5000,
+      "ReadBoundMs": 2500,
+      "AdmissionBoundMs": 3000,
+      "BlockedOriginalBytesUnchanged": true,
+      "RepairWrap": true,
+      "RepairWrapTicks": 2,
+      "RepairWrapBoundTicks": 3,
+      "ParentAcknowledgedBeforeChild": true,
+      "ContinuousTailEvents": 31,
+      "ActuationCommands": 1,
+      "ReadOnlyProbes": 0,
+      "Remote": "Substitute matching-receipt sink; no SQL backlog apply",
+      "Local": "Real ACE 16 x64"
+    }
+  ],
+  "LeaseExpiryWrap": true,
+  "SchedulerBackgroundContext": true,
+  "Classifications": {
+    "Access": "Real ACE 16 x64",
+    "Sql": "Real SQL for seed only; backlog remote receipt sink is a substitute",
+    "Board": "Substitute when exercised; no serial",
+    "Catalog": "Substitute source / real SQL master when exercised",
+    "Clock": "Accelerated substitute for cycle/lease time"
+  },
+  "SourceProductSameBetweenAttempts": true,
+  "Notes": [
+    "Attempt01 full26 original cases passed; new regression failed an overstrict one-tick wrap assertion on4095 exact budget boundary.",
+    "Only test harness changed before attempt02: allow documented finite up-to3 tick wrap, explicitly assert parent ACK before child, and mark partial result RunComplete=false/Passed=false. Core and Persistence published hashes identical between attempts.",
+    "No physical DDL, Core DTO, provider, finance, identity or original event bytes changed.",
+    "Cursor/page/partial inspection are in-memory scheduling hints; service reconstruction starts a fresh finite round.",
+    "Production interval remains120s; explicit repeated test ticks do not qualify elapsed120s timing. A bounded budget trades per-tick work for multiple cadences under a deep backlog."
+  ]
+}

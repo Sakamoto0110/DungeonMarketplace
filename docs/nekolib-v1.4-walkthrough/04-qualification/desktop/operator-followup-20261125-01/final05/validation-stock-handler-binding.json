@@ -1,0 +1,409 @@
+{
+  "Utc": "2026-11-25T20:08:57.0822589+00:00",
+  "Scope": "Consumer-only PE metadata/normalized IL; no assemblies executed or dependency implementations read",
+  "PreviousPublication": "fresh-demo-operator-candidate-07",
+  "CurrentPublication": "fresh-demo-delivery-20261125-05",
+  "Methods": [
+    {
+      "Type": "DungeonMarketplace.Desktop.StaffStockPanel",
+      "Method": "get_SelectedSlot",
+      "Signature": "32:g0:DungeonMarketplace.Core.SlotSnapshot():required=0",
+      "PreviousHash": "02F26F35446ADCBAF406F1A2E4D43503006444D59FBFA83A466F01F152485CB3",
+      "FinalHash": "02F26F35446ADCBAF406F1A2E4D43503006444D59FBFA83A466F01F152485CB3",
+      "NormalizedBodyMatch": true
+    },
+    {
+      "Type": "DungeonMarketplace.Desktop.StaffStockPanel",
+      "Method": ".ctor",
+      "Signature": "32:g0:Void(DungeonMarketplace.Desktop.StaffStockSelection,System.Collections.Generic.IReadOnlyList`1<DungeonMarketplace.Core.SlotSnapshot>,System.Collections.Generic.IReadOnlyList`1<DungeonMarketplace.Core.ProductSnapshot>,System.Func`1<Boolean>,System.Func`1<System.Threading.Tasks.Task>):required=5",
+      "PreviousHash": "98530D53D35CC1B758ACAA8730C5BE6A99AD104018FD760C97F7F3849AE7D742",
+      "FinalHash": "98530D53D35CC1B758ACAA8730C5BE6A99AD104018FD760C97F7F3849AE7D742",
+      "NormalizedBodyMatch": true
+    },
+    {
+      "Type": "DungeonMarketplace.Desktop.StaffStockPanel",
+      "Method": "Select",
+      "Signature": "32:g0:Void(DungeonMarketplace.Core.DispensingKind,Int32):required=2",
+      "PreviousHash": "07FA59E7488E08B0A4E80E8EA0C2D1DD8F12A45B11EC8D03AAC9A7AFB3C7CC5C",
+      "FinalHash": "07FA59E7488E08B0A4E80E8EA0C2D1DD8F12A45B11EC8D03AAC9A7AFB3C7CC5C",
+      "NormalizedBodyMatch": true
+    },
+    {
+      "Type": "DungeonMarketplace.Desktop.StaffStockPanel",
+      "Method": "ChooseProduct",
+      "Signature": "32:g0:Void(System.Guid):required=1",
+      "PreviousHash": "37C62620E84D87E2D45E5F01A4EFDC354F2E938223D3DA10028F5F5EA584DA4E",
+      "FinalHash": "37C62620E84D87E2D45E5F01A4EFDC354F2E938223D3DA10028F5F5EA584DA4E",
+      "NormalizedBodyMatch": true
+    },
+    {
+      "Type": "DungeonMarketplace.Desktop.StaffStockPanel",
+      "Method": "SetDraft",
+      "Signature": "32:g0:Void(String,String):required=2",
+      "PreviousHash": "F5CEF337DF589396E6A5C5EAC7537B1355D9031471F21D71A17139F08147120B",
+      "FinalHash": "F5CEF337DF589396E6A5C5EAC7537B1355D9031471F21D71A17139F08147120B",
+      "NormalizedBodyMatch": true
+    },
+    {
+      "Type": "DungeonMarketplace.Desktop.StaffStockPanel",
+      "Method": "SubmitAsync",
+      "Signature": "32:g0:System.Threading.Tasks.Task(Boolean):required=1",
+      "PreviousHash": "CF76E07C23049836B20E273E1FF706AD7C9BCA908738824415B35BD7223F394F",
+      "FinalHash": "CF76E07C23049836B20E273E1FF706AD7C9BCA908738824415B35BD7223F394F",
+      "NormalizedBodyMatch": true
+    },
+    {
+      "Type": "DungeonMarketplace.Desktop.StaffStockPanel",
+      "Method": "Render",
+      "Signature": "32:g0:Void():required=0",
+      "PreviousHash": "333137A077B0AFDD8E1948820380D2DF508D6512B8FA00DDFF44D3359CF7CA57",
+      "FinalHash": "333137A077B0AFDD8E1948820380D2DF508D6512B8FA00DDFF44D3359CF7CA57",
+      "NormalizedBodyMatch": true
+    },
+    {
+      "Type": "DungeonMarketplace.Desktop.StaffStockPanel",
+      "Method": "get_ServiceSubmissions",
+      "Signature": "32:g0:Int32():required=0",
+      "PreviousHash": "1C96C240123824AD6BCFB68D9FE650F17843D60C82F3FDD098D27E2613B9B6D6",
+      "FinalHash": "1C96C240123824AD6BCFB68D9FE650F17843D60C82F3FDD098D27E2613B9B6D6",
+      "NormalizedBodyMatch": true
+    },
+    {
+      "Type": "DungeonMarketplace.Desktop.StaffStockPanel",
+      "Method": "get_Validation",
+      "Signature": "32:g0:String[]():required=0",
+      "PreviousHash": "D67E3C91B7B031786F192C1222ED320CEEFB1B0A711BA1119EBF5BE0CF9B84FB",
+      "FinalHash": "D67E3C91B7B031786F192C1222ED320CEEFB1B0A711BA1119EBF5BE0CF9B84FB",
+      "NormalizedBodyMatch": true
+    },
+    {
+      "Type": "DungeonMarketplace.Desktop.StaffStockPanel",
+      "Method": "Evidence",
+      "Signature": "32:g0:Object():required=0",
+      "PreviousHash": "6192C652FC232554515D4F96F833F23B47B20261038F8D06174CC202CF5F728E",
+      "FinalHash": "6192C652FC232554515D4F96F833F23B47B20261038F8D06174CC202CF5F728E",
+      "NormalizedBodyMatch": true
+    },
+    {
+      "Type": "DungeonMarketplace.Desktop.StaffStockPanel",
+      "Method": "ScrollDetailsForQualification",
+      "Signature": "32:g0:Void():required=0",
+      "PreviousHash": "9F7F6CEDAB217CA9D10EA74D351C9D8B013C2B632EEBC8E82EE7549302E59806",
+      "FinalHash": "9F7F6CEDAB217CA9D10EA74D351C9D8B013C2B632EEBC8E82EE7549302E59806",
+      "NormalizedBodyMatch": true
+    },
+    {
+      "Type": "DungeonMarketplace.Desktop.StaffStockPanel",
+      "Method": "<get_SelectedSlot>b__17_0",
+      "Signature": "32:g0:Boolean(DungeonMarketplace.Core.SlotSnapshot):required=1",
+      "PreviousHash": "635E52C41EAC461559D9DC0420851F9D0DFFEAEB2DCBF8DA373570A1D250AAA0",
+      "FinalHash": "635E52C41EAC461559D9DC0420851F9D0DFFEAEB2DCBF8DA373570A1D250AAA0",
+      "NormalizedBodyMatch": true
+    },
+    {
+      "Type": "DungeonMarketplace.Desktop.StaffStockPanel+<>c",
+      "Method": ".cctor",
+      "Signature": "0:g0:Void():required=0",
+      "PreviousHash": "61EA93724D2461A4F14E60FD9E01E9B48BC177DBC96F016A42682E0121AE00AF",
+      "FinalHash": "61EA93724D2461A4F14E60FD9E01E9B48BC177DBC96F016A42682E0121AE00AF",
+      "NormalizedBodyMatch": true
+    },
+    {
+      "Type": "DungeonMarketplace.Desktop.StaffStockPanel+<>c",
+      "Method": ".ctor",
+      "Signature": "32:g0:Void():required=0",
+      "PreviousHash": "419DA69E5A77E0ED0061E7C1F9B268A4C6068BCCE5EA9DCAC9455271E00FD052",
+      "FinalHash": "419DA69E5A77E0ED0061E7C1F9B268A4C6068BCCE5EA9DCAC9455271E00FD052",
+      "NormalizedBodyMatch": true
+    },
+    {
+      "Type": "DungeonMarketplace.Desktop.StaffStockPanel+<>c",
+      "Method": "<Render>b__23_17",
+      "Signature": "32:g0:System.Collections.Generic.IEnumerable`1<DungeonMarketplace.Core.CatalogAttributeSnapshot>(DungeonMarketplace.Core.CatalogVariantSnapshot):required=1",
+      "PreviousHash": "DFE295C9562E1321084D0F6AE2AE3CAD5934B4AD931CFFAB52213DECB5A78807",
+      "FinalHash": "DFE295C9562E1321084D0F6AE2AE3CAD5934B4AD931CFFAB52213DECB5A78807",
+      "NormalizedBodyMatch": true
+    },
+    {
+      "Type": "DungeonMarketplace.Desktop.StaffStockPanel+<>c",
+      "Method": "<Render>b__23_18",
+      "Signature": "32:g0:String(DungeonMarketplace.Core.CatalogAttributeSnapshot):required=1",
+      "PreviousHash": "728204B83FD7722A3923D2B839D3D906E226B8296D97A82EBDB92D9A1BE79E1E",
+      "FinalHash": "728204B83FD7722A3923D2B839D3D906E226B8296D97A82EBDB92D9A1BE79E1E",
+      "NormalizedBodyMatch": true
+    },
+    {
+      "Type": "DungeonMarketplace.Desktop.StaffStockPanel+<>c",
+      "Method": "<Render>b__23_19",
+      "Signature": "32:g0:String(System.Linq.IGrouping`2<String,DungeonMarketplace.Core.CatalogAttributeSnapshot>):required=1",
+      "PreviousHash": "25761D4434599EBEE9C0C9BC08938AB4E36D53A6E652E2330BA3957B92B1A56F",
+      "FinalHash": "25761D4434599EBEE9C0C9BC08938AB4E36D53A6E652E2330BA3957B92B1A56F",
+      "NormalizedBodyMatch": true
+    },
+    {
+      "Type": "DungeonMarketplace.Desktop.StaffStockPanel+<>c",
+      "Method": "<Render>b__23_20",
+      "Signature": "32:g0:String(System.Linq.IGrouping`2<String,DungeonMarketplace.Core.CatalogAttributeSnapshot>):required=1",
+      "PreviousHash": "BA324D22D4543C9275458E86AC486C5C3C6D8F1D6F15169966607E6BB5317997",
+      "FinalHash": "BA324D22D4543C9275458E86AC486C5C3C6D8F1D6F15169966607E6BB5317997",
+      "NormalizedBodyMatch": true
+    },
+    {
+      "Type": "DungeonMarketplace.Desktop.StaffStockPanel+<>c",
+      "Method": "<Render>b__23_21",
+      "Signature": "32:g0:String(System.ValueTuple`3<String,System.Windows.Controls.Control,String>):required=1",
+      "PreviousHash": "E32BE9826042D65099D549A4526A7DBCA784A33D77F994925C83B5739DEE57BD",
+      "FinalHash": "E32BE9826042D65099D549A4526A7DBCA784A33D77F994925C83B5739DEE57BD",
+      "NormalizedBodyMatch": true
+    },
+    {
+      "Type": "DungeonMarketplace.Desktop.StaffStockPanel+<>c",
+      "Method": "<Render>b__23_22",
+      "Signature": "32:g0:String(String):required=1",
+      "PreviousHash": "BAC542B045798C4CDEB59D68DA599B3CE9794AD8D3664AE20F291EC103E6CCDB",
+      "FinalHash": "BAC542B045798C4CDEB59D68DA599B3CE9794AD8D3664AE20F291EC103E6CCDB",
+      "NormalizedBodyMatch": true
+    },
+    {
+      "Type": "DungeonMarketplace.Desktop.StaffStockPanel+<>c",
+      "Method": "<Evidence>b__28_0",
+      "Signature": "32:g0:String(System.Collections.Generic.KeyValuePair`2<String,System.Windows.Controls.TextBox>):required=1",
+      "PreviousHash": "D5B2ADBDAF7976FBBD6379782AB382C5E2E99503ADCBB1E298407C8527AC1AFA",
+      "FinalHash": "D5B2ADBDAF7976FBBD6379782AB382C5E2E99503ADCBB1E298407C8527AC1AFA",
+      "NormalizedBodyMatch": true
+    },
+    {
+      "Type": "DungeonMarketplace.Desktop.StaffStockPanel+<>c",
+      "Method": "<Evidence>b__28_1",
+      "Signature": "32:g0:String(System.Collections.Generic.KeyValuePair`2<String,System.Windows.Controls.TextBox>):required=1",
+      "PreviousHash": "AA5CE7A053082AF20BFADE94E6A93C7BA513F8F23E15E4CD7848E4AC862D5D9E",
+      "FinalHash": "AA5CE7A053082AF20BFADE94E6A93C7BA513F8F23E15E4CD7848E4AC862D5D9E",
+      "NormalizedBodyMatch": true
+    },
+    {
+      "Type": "DungeonMarketplace.Desktop.StaffStockPanel+<>c__DisplayClass23_0",
+      "Method": ".ctor",
+      "Signature": "32:g0:Void():required=0",
+      "PreviousHash": "419DA69E5A77E0ED0061E7C1F9B268A4C6068BCCE5EA9DCAC9455271E00FD052",
+      "FinalHash": "419DA69E5A77E0ED0061E7C1F9B268A4C6068BCCE5EA9DCAC9455271E00FD052",
+      "NormalizedBodyMatch": true
+    },
+    {
+      "Type": "DungeonMarketplace.Desktop.StaffStockPanel+<>c__DisplayClass23_0",
+      "Method": "<Render>b__0",
+      "Signature": "32:g0:System.Threading.Tasks.Task():required=0",
+      "PreviousHash": "EAB2CEAD3776F9599CEACAE082ABCB32CF4C06303F72309FA35D985FDFBEA905",
+      "FinalHash": "EAB2CEAD3776F9599CEACAE082ABCB32CF4C06303F72309FA35D985FDFBEA905",
+      "NormalizedBodyMatch": true
+    },
+    {
+      "Type": "DungeonMarketplace.Desktop.StaffStockPanel+<>c__DisplayClass23_0",
+      "Method": "<Render>b__1",
+      "Signature": "32:g0:System.Threading.Tasks.Task():required=0",
+      "PreviousHash": "643E1C45279680873D5E00ACF4D06380FBF2FDD873E9B005DF157D7A3E728597",
+      "FinalHash": "643E1C45279680873D5E00ACF4D06380FBF2FDD873E9B005DF157D7A3E728597",
+      "NormalizedBodyMatch": true
+    },
+    {
+      "Type": "DungeonMarketplace.Desktop.StaffStockPanel+<>c__DisplayClass23_0",
+      "Method": "<Render>b__2",
+      "Signature": "32:g0:Boolean(DungeonMarketplace.Core.ProductSnapshot):required=1",
+      "PreviousHash": "DDABF7FB0F7A16819BA007030BB5F97780AD371633E74C0C66EA8FC7A0BBACD3",
+      "FinalHash": "DDABF7FB0F7A16819BA007030BB5F97780AD371633E74C0C66EA8FC7A0BBACD3",
+      "NormalizedBodyMatch": true
+    },
+    {
+      "Type": "DungeonMarketplace.Desktop.StaffStockPanel+<>c__DisplayClass23_0",
+      "Method": "<Render>b__16",
+      "Signature": "32:g0:System.Threading.Tasks.Task`1<DungeonMarketplace.Core.Result`1<DungeonMarketplace.Core.ExemplarSnapshot>>(System.Threading.CancellationToken):required=1",
+      "PreviousHash": "3644183715A4E58A39DB9F7381E660FDF4E8F3541771A2C36AB5C3A9A208977F",
+      "FinalHash": "3644183715A4E58A39DB9F7381E660FDF4E8F3541771A2C36AB5C3A9A208977F",
+      "NormalizedBodyMatch": true
+    },
+    {
+      "Type": "DungeonMarketplace.Desktop.StaffStockPanel+<>c__DisplayClass23_0",
+      "Method": "<Render>b__3",
+      "Signature": "32:g0:Boolean(DungeonMarketplace.Core.ProductSnapshot):required=1",
+      "PreviousHash": "59DA22027ECE20FBEC64CB5729B72BF445F2A219F9542EA14FA7BB599640699D",
+      "FinalHash": "59DA22027ECE20FBEC64CB5729B72BF445F2A219F9542EA14FA7BB599640699D",
+      "NormalizedBodyMatch": true
+    },
+    {
+      "Type": "DungeonMarketplace.Desktop.StaffStockPanel+<>c__DisplayClass23_0",
+      "Method": "<Render>b__4",
+      "Signature": "32:g0:Boolean(DungeonMarketplace.Core.ProductSnapshot):required=1",
+      "PreviousHash": "22D8EB8582EC0D4AAC465A8DAE510C196A1285AE5C1AFA55CBB49F6C1F482865",
+      "FinalHash": "22D8EB8582EC0D4AAC465A8DAE510C196A1285AE5C1AFA55CBB49F6C1F482865",
+      "NormalizedBodyMatch": true
+    },
+    {
+      "Type": "DungeonMarketplace.Desktop.StaffStockPanel+<>c__DisplayClass23_0",
+      "Method": "<Render>b__5",
+      "Signature": "32:g0:Boolean(DungeonMarketplace.Core.ProductSnapshot):required=1",
+      "PreviousHash": "DDABF7FB0F7A16819BA007030BB5F97780AD371633E74C0C66EA8FC7A0BBACD3",
+      "FinalHash": "DDABF7FB0F7A16819BA007030BB5F97780AD371633E74C0C66EA8FC7A0BBACD3",
+      "NormalizedBodyMatch": true
+    },
+    {
+      "Type": "DungeonMarketplace.Desktop.StaffStockPanel+<>c__DisplayClass23_0",
+      "Method": "<Render>g__Prefill|6",
+      "Signature": "32:g0:Void():required=0",
+      "PreviousHash": "7CE79E5C807E5E5F316CA02349BAD27CF535A30E8AF7ABA4C96B4CF78C004052",
+      "FinalHash": "7CE79E5C807E5E5F316CA02349BAD27CF535A30E8AF7ABA4C96B4CF78C004052",
+      "NormalizedBodyMatch": true
+    },
+    {
+      "Type": "DungeonMarketplace.Desktop.StaffStockPanel+<>c__DisplayClass23_0",
+      "Method": "<Render>b__7",
+      "Signature": "32:g0:Void(Object,System.Windows.Controls.SelectionChangedEventArgs):required=2",
+      "PreviousHash": "C14B979AE23363638217CFC58931846D504ABBBEE5A8D3B4D40DB331F6A0A251",
+      "FinalHash": "C14B979AE23363638217CFC58931846D504ABBBEE5A8D3B4D40DB331F6A0A251",
+      "NormalizedBodyMatch": true
+    },
+    {
+      "Type": "DungeonMarketplace.Desktop.StaffStockPanel+<>c__DisplayClass23_0",
+      "Method": "<Render>b__8",
+      "Signature": "32:g0:Void(Object,System.Windows.Controls.TextChangedEventArgs):required=2",
+      "PreviousHash": "E2866D4195EEBF1A3DF5279B34D0FF3FE9C92BCA9337903BACEF185B1147C674",
+      "FinalHash": "E2866D4195EEBF1A3DF5279B34D0FF3FE9C92BCA9337903BACEF185B1147C674",
+      "NormalizedBodyMatch": true
+    },
+    {
+      "Type": "DungeonMarketplace.Desktop.StaffStockPanel+<>c__DisplayClass23_0",
+      "Method": "<Render>g__Execute|9",
+      "Signature": "32:g0:System.Threading.Tasks.Task(Boolean):required=1",
+      "PreviousHash": "4837ECA9FD7C4FBD91625D9541BDC2C2460474F613F19C224BDDFBAE56749775",
+      "FinalHash": "4837ECA9FD7C4FBD91625D9541BDC2C2460474F613F19C224BDDFBAE56749775",
+      "NormalizedBodyMatch": true
+    },
+    {
+      "Type": "DungeonMarketplace.Desktop.StaffStockPanel+<>c__DisplayClass23_0",
+      "Method": "<Render>b__10",
+      "Signature": "32:g0:System.Threading.Tasks.Task():required=0",
+      "PreviousHash": "375F4D019D2989B90B83A6CC25FB9E424868A862A34863CCCD1B5CD8BD81C969",
+      "FinalHash": "375F4D019D2989B90B83A6CC25FB9E424868A862A34863CCCD1B5CD8BD81C969",
+      "NormalizedBodyMatch": true
+    },
+    {
+      "Type": "DungeonMarketplace.Desktop.StaffStockPanel+<>c__DisplayClass23_0",
+      "Method": "<Render>b__11",
+      "Signature": "32:g0:System.Threading.Tasks.Task():required=0",
+      "PreviousHash": "9E4DDC5537B23CCF42B04351E16AD9C563CE661203606F70DB5B033295D95579",
+      "FinalHash": "9E4DDC5537B23CCF42B04351E16AD9C563CE661203606F70DB5B033295D95579",
+      "NormalizedBodyMatch": true
+    },
+    {
+      "Type": "DungeonMarketplace.Desktop.StaffStockPanel+<>c__DisplayClass23_0",
+      "Method": "<Render>b__12",
+      "Signature": "32:g0:Void(Object,System.Windows.Controls.TextChangedEventArgs):required=2",
+      "PreviousHash": "4228CAC75E358EA6328DDF5FF655A987A03C768E781C5F940BA12DCBB2E6F962",
+      "FinalHash": "4228CAC75E358EA6328DDF5FF655A987A03C768E781C5F940BA12DCBB2E6F962",
+      "NormalizedBodyMatch": true
+    },
+    {
+      "Type": "DungeonMarketplace.Desktop.StaffStockPanel+<>c__DisplayClass23_0",
+      "Method": "<Render>g__UpdatePreview|13",
+      "Signature": "32:g0:Void():required=0",
+      "PreviousHash": "F365A2A53F0B6DD0FF88E04C7E20B8DE2D11257336A3603BD64CCE9DB56ED49B",
+      "FinalHash": "F365A2A53F0B6DD0FF88E04C7E20B8DE2D11257336A3603BD64CCE9DB56ED49B",
+      "NormalizedBodyMatch": true
+    },
+    {
+      "Type": "DungeonMarketplace.Desktop.StaffStockPanel+<>c__DisplayClass23_1",
+      "Method": ".ctor",
+      "Signature": "32:g0:Void():required=0",
+      "PreviousHash": "419DA69E5A77E0ED0061E7C1F9B268A4C6068BCCE5EA9DCAC9455271E00FD052",
+      "FinalHash": "419DA69E5A77E0ED0061E7C1F9B268A4C6068BCCE5EA9DCAC9455271E00FD052",
+      "NormalizedBodyMatch": true
+    },
+    {
+      "Type": "DungeonMarketplace.Desktop.StaffStockPanel+<>c__DisplayClass23_1",
+      "Method": "<Render>b__14",
+      "Signature": "32:g0:System.Threading.Tasks.Task():required=0",
+      "PreviousHash": "ADCB963756DF04C17C26723E821473478EA26B27C1AE6C94729C1BBBFB825521",
+      "FinalHash": "ADCB963756DF04C17C26723E821473478EA26B27C1AE6C94729C1BBBFB825521",
+      "NormalizedBodyMatch": true
+    },
+    {
+      "Type": "DungeonMarketplace.Desktop.StaffStockPanel+<>c__DisplayClass23_2",
+      "Method": ".ctor",
+      "Signature": "32:g0:Void():required=0",
+      "PreviousHash": "419DA69E5A77E0ED0061E7C1F9B268A4C6068BCCE5EA9DCAC9455271E00FD052",
+      "FinalHash": "419DA69E5A77E0ED0061E7C1F9B268A4C6068BCCE5EA9DCAC9455271E00FD052",
+      "NormalizedBodyMatch": true
+    },
+    {
+      "Type": "DungeonMarketplace.Desktop.StaffStockPanel+<>c__DisplayClass23_2",
+      "Method": "<Render>g__LoadIdentity|15",
+      "Signature": "32:g0:System.Threading.Tasks.Task():required=0",
+      "PreviousHash": "313ADA2FA0C64D26881FCCDB38DDD2D7A2CC7945179F14AEEE70AE416C350E33",
+      "FinalHash": "313ADA2FA0C64D26881FCCDB38DDD2D7A2CC7945179F14AEEE70AE416C350E33",
+      "NormalizedBodyMatch": true
+    },
+    {
+      "Type": "DungeonMarketplace.Desktop.StaffStockPanel+<>c__DisplayClass23_3",
+      "Method": ".ctor",
+      "Signature": "32:g0:Void():required=0",
+      "PreviousHash": "419DA69E5A77E0ED0061E7C1F9B268A4C6068BCCE5EA9DCAC9455271E00FD052",
+      "FinalHash": "419DA69E5A77E0ED0061E7C1F9B268A4C6068BCCE5EA9DCAC9455271E00FD052",
+      "NormalizedBodyMatch": true
+    },
+    {
+      "Type": "DungeonMarketplace.Desktop.StaffStockPanel+<>c__DisplayClass23_3",
+      "Method": "<Render>b__23",
+      "Signature": "32:g0:System.Threading.Tasks.Task`1<DungeonMarketplace.Core.Result`1<DungeonMarketplace.Core.SlotSnapshot>>(System.Threading.CancellationToken):required=1",
+      "PreviousHash": "717F33CEDA39B3F300C87F39E21A375304EA4431199252B514AD71D09EA944BD",
+      "FinalHash": "717F33CEDA39B3F300C87F39E21A375304EA4431199252B514AD71D09EA944BD",
+      "NormalizedBodyMatch": true
+    },
+    {
+      "Type": "DungeonMarketplace.Desktop.StaffStockPanel+<>c__DisplayClass23_3",
+      "Method": "<Render>b__24",
+      "Signature": "32:g0:System.Threading.Tasks.Task`1<DungeonMarketplace.Core.Result`1<DungeonMarketplace.Core.SlotSnapshot>>(System.Threading.CancellationToken):required=1",
+      "PreviousHash": "192BD71DA747A9F2AFBA72F5D5F9BF32CD530BFE13A579EDF6F456D6FDA93751",
+      "FinalHash": "192BD71DA747A9F2AFBA72F5D5F9BF32CD530BFE13A579EDF6F456D6FDA93751",
+      "NormalizedBodyMatch": true
+    },
+    {
+      "Type": "DungeonMarketplace.Desktop.StaffStockPanel+<>c__DisplayClass23_3",
+      "Method": "<Render>b__25",
+      "Signature": "32:g0:System.Threading.Tasks.Task`1<DungeonMarketplace.Core.Result`1<DungeonMarketplace.Core.SlotSnapshot>>(System.Threading.CancellationToken):required=1",
+      "PreviousHash": "ECFC842CBEA8C30C3686369A4EA3B502F09F2B2847801474452AD565F986D9BF",
+      "FinalHash": "ECFC842CBEA8C30C3686369A4EA3B502F09F2B2847801474452AD565F986D9BF",
+      "NormalizedBodyMatch": true
+    },
+    {
+      "Type": "DungeonMarketplace.Desktop.StaffStockPanel+<>c__DisplayClass23_0+<<Render>g__Execute|9>d",
+      "Method": "MoveNext",
+      "Signature": "32:g0:Void():required=0",
+      "PreviousHash": "C1514A99B5FD85C8A5036E324519BED40DA789F1B059972918AD1E7D965D298D",
+      "FinalHash": "C1514A99B5FD85C8A5036E324519BED40DA789F1B059972918AD1E7D965D298D",
+      "NormalizedBodyMatch": true
+    },
+    {
+      "Type": "DungeonMarketplace.Desktop.StaffStockPanel+<>c__DisplayClass23_0+<<Render>g__Execute|9>d",
+      "Method": "SetStateMachine",
+      "Signature": "32:g0:Void(System.Runtime.CompilerServices.IAsyncStateMachine):required=1",
+      "PreviousHash": "339D592C0DE67612E35978EAEF1253A8A262658AF2AEE63D23DA895F4AFF0A4D",
+      "FinalHash": "339D592C0DE67612E35978EAEF1253A8A262658AF2AEE63D23DA895F4AFF0A4D",
+      "NormalizedBodyMatch": true
+    },
+    {
+      "Type": "DungeonMarketplace.Desktop.StaffStockPanel+<>c__DisplayClass23_2+<<Render>g__LoadIdentity|15>d",
+      "Method": "MoveNext",
+      "Signature": "32:g0:Void():required=0",
+      "PreviousHash": "B78E2075AF1C3100F277DD14F4B047EBBE6D90DF14194779C3442407070EE8F5",
+      "FinalHash": "B78E2075AF1C3100F277DD14F4B047EBBE6D90DF14194779C3442407070EE8F5",
+      "NormalizedBodyMatch": true
+    },
+    {
+      "Type": "DungeonMarketplace.Desktop.StaffStockPanel+<>c__DisplayClass23_2+<<Render>g__LoadIdentity|15>d",
+      "Method": "SetStateMachine",
+      "Signature": "32:g0:Void(System.Runtime.CompilerServices.IAsyncStateMachine):required=1",
+      "PreviousHash": "C2D9F8C1826A5645B3B4672CA0DDFB6EBD107F0A04B44EB6473C15FAB6478263",
+      "FinalHash": "C2D9F8C1826A5645B3B4672CA0DDFB6EBD107F0A04B44EB6473C15FAB6478263",
+      "NormalizedBodyMatch": true
+    }
+  ],
+  "AllMatch": true
+}

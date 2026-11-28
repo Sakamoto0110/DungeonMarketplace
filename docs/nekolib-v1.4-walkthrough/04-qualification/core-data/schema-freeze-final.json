@@ -1,0 +1,69 @@
+{
+  "GeneratedUtc": "2026-11-24T23:34:52.950515+00:00",
+  "RunId": "core-data-final-20261124-02",
+  "Contract": "dmp-contracts/1.2.0",
+  "InitialFreeze": {
+    "Path": "qualification/core-data/schema-freeze.json",
+    "Bytes": 1351,
+    "Sha256": "68B355C707107A9E3EF117CAB5B585018C0445FF6DB274ED262755FFB504C07A"
+  },
+  "Chronology": "contracts/v1.2.0/amendments.md",
+  "Baseline": "Pre-acceptance same-owner candidate amendments. Initial freeze retained; no accepted production business-schema upgrade claimed.",
+  "Files": [
+    {
+      "Path": "contracts/v1.2.0/commit-records.cs.txt",
+      "Bytes": 3048,
+      "Sha256": "7D0940BCB0EC9AE5C4BC6B57590C66AB442AB125D686B1BD043563B1B7B08AEF"
+    },
+    {
+      "Path": "contracts/v1.2.0/delta.md",
+      "Bytes": 3614,
+      "Sha256": "573EEE0DA386F1443C1344A32CA42C83C8EC26E3844AD99B0FF50CE0AE60BE3C"
+    },
+    {
+      "Path": "contracts/v1.2.0/physical-schema.md",
+      "Bytes": 10742,
+      "Sha256": "AC295B7E419E4CB4D4CAECB07F342246B35688068C96C802505B309C5CA68724"
+    },
+    {
+      "Path": "contracts/v1.2.0/public-api.md",
+      "Bytes": 13628,
+      "Sha256": "2CC558BDEB4C07BF1BE3E23929ED6023041F5C60CCFFA3AB688F50560C57F617"
+    },
+    {
+      "Path": "contracts/v1.2.0/transaction-map.md",
+      "Bytes": 8915,
+      "Sha256": "29BE24DCB3BB2AF06452E8647F422223049AC2BFCB482F7A342522559E3BA468"
+    },
+    {
+      "Path": "contracts/v1.2.0/amendments.md",
+      "Bytes": 3069,
+      "Sha256": "7B250815C856B2098748F3F81FDB350BBCAD22D753714EAC09AB1D5E4AC8FB59"
+    },
+    {
+      "Path": "src/DungeonMarketplace.Core/CommitContracts.cs",
+      "Bytes": 3048,
+      "Sha256": "7D0940BCB0EC9AE5C4BC6B57590C66AB442AB125D686B1BD043563B1B7B08AEF"
+    },
+    {
+      "Path": "src/DungeonMarketplace.Core/Contracts.cs",
+      "Bytes": 10179,
+      "Sha256": "96556A06F9B5CC9525A31AD53AAC662F05F2B10733AC9AAACCDA16BB9374D80C"
+    },
+    {
+      "Path": "src/DungeonMarketplace.Persistence/Schema/RowModels.cs",
+      "Bytes": 9817,
+      "Sha256": "2F33246CC4466C7E369B54CE8B46835DA29245AA79799B81A7598B3C339C3510"
+    },
+    {
+      "Path": "src/DungeonMarketplace.Persistence/Schema/AccessV1.sql",
+      "Bytes": 8455,
+      "Sha256": "A04FF049D8899074F019617E251C2AAA7836A616F66262B676F9535F6B87BC5F"
+    },
+    {
+      "Path": "src/DungeonMarketplace.Persistence/Schema/SqlV1.sql",
+      "Bytes": 8017,
+      "Sha256": "BC9F8A6D03F920F282BB7CA625A124F429BD54E695DF444260B1D924C6810100"
+    }
+  ]
+}

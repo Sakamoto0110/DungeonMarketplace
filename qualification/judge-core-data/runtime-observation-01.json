@@ -1,0 +1,15 @@
+{
+  "Utc": "2026-11-24T23:52:11.8432105Z",
+  "Scope": "Separate read-only reopen/runtime observation of the exact published binary after the full suite; this is not the original campaign PID",
+  "ProcessId": 20180,
+  "Executable": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\work\\core-data-publish\\core-data-final-20261124-02\\DungeonMarketplace.Core.Data.Tests.exe",
+  "ActualCoreClrModule": "C:\\Program Files\\dotnet\\shared\\Microsoft.NETCore.App\\9.0.22\\coreclr.dll",
+  "NativeMachine": "0x8664",
+  "ProcessMachine": "0x0000",
+  "NativeX64": true,
+  "ExitCode": 0,
+  "Headless": true,
+  "ReopenedExistingDatabaseWithoutMigration": true,
+  "InfrastructureCredentialRemoved": true,
+  "Passed": true
+}

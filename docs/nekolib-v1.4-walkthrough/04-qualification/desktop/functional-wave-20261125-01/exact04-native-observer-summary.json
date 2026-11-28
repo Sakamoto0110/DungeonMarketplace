@@ -1,0 +1,4 @@
+{
+  "NativeObservation": "04ADFF7391E446A5D327039A69D925C374C37A12C1B6474C76AD4BB639CF5EBE",
+  "Scope": "Two positive exact04 firstSHOW callbacks; max1primary; IdentityResolutionFailures includes repeated global inaccessiblePIDs because Resolve accesses MainModule before exactpath filtering. No attribution of every failure to target."
+}

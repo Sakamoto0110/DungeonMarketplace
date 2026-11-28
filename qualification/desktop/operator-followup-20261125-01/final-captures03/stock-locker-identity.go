@@ -1,0 +1,1 @@
+Observed actual persisted A2Vink identity; no data mutation.

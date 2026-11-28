@@ -1,0 +1,757 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>NekoLib.Devices</name>
+    </assembly>
+    <members>
+        <member name="T:NekoLib.Devices.Core.Abstractions.ControllerModel">
+            <summary>
+            Represents the supported hardware controller types.
+            Each protocol implementation reports one controller model.
+            </summary>
+        </member>
+        <member name="F:NekoLib.Devices.Core.Abstractions.ControllerModel.ControllerRaw">
+            <summary>Raw board with no defined protocol. Used for generic ASCII/Binary devices.</summary>
+        </member>
+        <member name="F:NekoLib.Devices.Core.Abstractions.ControllerModel.Controller2018">
+            <summary>Legacy 2018 motor controller.</summary>
+        </member>
+        <member name="F:NekoLib.Devices.Core.Abstractions.ControllerModel.Controller2023">
+            <summary>Modern 2023 motor controller with DIP addressing.</summary>
+        </member>
+        <member name="F:NekoLib.Devices.Core.Abstractions.ControllerModel.ControllerLocker">
+            <summary>Locker controller (standard AA-EB-22-02 frame structure).</summary>
+        </member>
+        <member name="F:NekoLib.Devices.Core.Abstractions.ControllerModel.ControllerLockerKer">
+            <summary>Locker-Ker controller (framed checksum-based protocol).</summary>
+        </member>
+        <member name="F:NekoLib.Devices.Core.Abstractions.ControllerModel.ControllerBalanca">
+            <summary>Industrial scale / balance protocol.</summary>
+        </member>
+        <member name="F:NekoLib.Devices.Core.Abstractions.ControllerModel.ControllerUpus">
+            <summary>UPUS modular I/O and motor controller.</summary>
+        </member>
+        <member name="T:NekoLib.Devices.Core.Abstractions.LogLevel">
+            <summary>
+            Defines the logging severity for hardware operations.
+            </summary>
+        </member>
+        <member name="F:NekoLib.Devices.Core.Abstractions.LogLevel.Info">
+            <summary>General operation tracing.</summary>
+        </member>
+        <member name="F:NekoLib.Devices.Core.Abstractions.LogLevel.Debug">
+            <summary>Detailed protocol-level information.</summary>
+        </member>
+        <member name="F:NekoLib.Devices.Core.Abstractions.LogLevel.Error">
+            <summary>Fatal errors or communication failures.</summary>
+        </member>
+        <member name="F:NekoLib.Devices.Core.Abstractions.LogLevel.Raw">
+            <summary>Raw frame-level data dump.</summary>
+        </member>
+        <member name="T:NekoLib.Devices.Core.Abstractions.HardwareLogHandler">
+            <summary>
+            Delegate used for capturing hardware protocol and transport logs.
+            </summary>
+            <param name="level">Severity of the log entry.</param>
+            <param name="message">Associated message.</param>
+        </member>
+        <member name="T:NekoLib.Devices.Core.Abstractions.IProtocolWithLogging">
+            <summary>
+            Optional contract indicating a protocol supports injected logging.
+            </summary>
+        </member>
+        <member name="P:NekoLib.Devices.Core.Abstractions.IProtocolWithLogging.Log">
+            <summary>
+            Gets or sets the optional synchronous logger assigned by the
+            composition root or <see cref="T:NekoLib.Devices.Core.Engine.HardwareEngine"/>.
+            </summary>
+        </member>
+        <member name="T:NekoLib.Devices.Core.Abstractions.LogUtil">
+            <summary>
+            Provides helper functions for clean diagnostic output formatting.
+            </summary>
+        </member>
+        <member name="M:NekoLib.Devices.Core.Abstractions.LogUtil.Hex(System.Byte[])">
+            <summary>
+            Converts a byte array into a spaced hex string.
+            </summary>
+            <param name="data">Bytes to format, or <c>null</c> to return the literal <c>&lt;null&gt;</c>.</param>
+            <returns>Uppercase hexadecimal byte pairs separated by spaces.</returns>
+        </member>
+        <member name="M:NekoLib.Devices.Core.Abstractions.LogUtil.Clean(System.String)">
+            <summary>
+            Escapes control characters in string logs.
+            </summary>
+            <param name="s">Text to clean, or <c>null</c> to return the literal <c>&lt;null&gt;</c>.</param>
+            <returns>The text with carriage returns and line feeds escaped.</returns>
+        </member>
+        <member name="T:NekoLib.Devices.Core.Abstractions.Checksum">
+            <summary>
+            Implements common checksum strategies used in hardware protocols.
+            </summary>
+        </member>
+        <member name="M:NekoLib.Devices.Core.Abstractions.Checksum.Sum(System.Byte[])">
+            <summary>
+            Computes additive checksum mod 256.
+            </summary>
+            <param name="bytes">Bytes to include in the checksum.</param>
+            <returns>The low eight bits of the additive sum.</returns>
+            <exception cref="T:System.ArgumentNullException"><paramref name="bytes"/> is <c>null</c>.</exception>
+        </member>
+        <member name="M:NekoLib.Devices.Core.Abstractions.Checksum.Xor(System.Byte[])">
+            <summary>
+            Computes XOR checksum across all bytes.
+            </summary>
+            <param name="bytes">Bytes to include in the checksum.</param>
+            <returns>The XOR of all supplied bytes, or zero for an empty array.</returns>
+            <exception cref="T:System.ArgumentNullException"><paramref name="bytes"/> is <c>null</c>.</exception>
+        </member>
+        <member name="T:NekoLib.Devices.Core.Abstractions.SerialConfig">
+            <summary>
+            Represents communication configuration used by a device.
+            The type retains its serial-shaped fields for API compatibility. A serial
+            transport applies every field; the shipped stream transports apply only the
+            endpoint and newline, and validate, store, and report the remaining fields
+            without acting on them. In particular <see cref="F:NekoLib.Devices.Core.Abstractions.SerialConfig.ReadTimeout"/> and
+            <see cref="F:NekoLib.Devices.Core.Abstractions.SerialConfig.WriteTimeout"/> do not bound a stream transport's reads or writes —
+            each read is bounded by its own <c>timeoutMs</c> argument.
+            </summary>
+        </member>
+        <member name="F:NekoLib.Devices.Core.Abstractions.SerialConfig.BaudRate">
+            <summary>Baud rate used by the serial port.</summary>
+        </member>
+        <member name="F:NekoLib.Devices.Core.Abstractions.SerialConfig.Parity">
+            <summary>Parity mode.</summary>
+        </member>
+        <member name="F:NekoLib.Devices.Core.Abstractions.SerialConfig.DataBits">
+            <summary>Number of data bits.</summary>
+        </member>
+        <member name="F:NekoLib.Devices.Core.Abstractions.SerialConfig.StopBits">
+            <summary>Number of stop bits.</summary>
+        </member>
+        <member name="F:NekoLib.Devices.Core.Abstractions.SerialConfig.Handshake">
+            <summary>Hardware/software flow-control mode.</summary>
+        </member>
+        <member name="F:NekoLib.Devices.Core.Abstractions.SerialConfig.DtrEnable">
+            <summary>Whether the Data Terminal Ready line is enabled.</summary>
+        </member>
+        <member name="F:NekoLib.Devices.Core.Abstractions.SerialConfig.RtsEnable">
+            <summary>Whether the Request To Send line is enabled.</summary>
+        </member>
+        <member name="F:NekoLib.Devices.Core.Abstractions.SerialConfig.ReadTimeout">
+            <summary>Per-read timeout used by SerialPort.</summary>
+        </member>
+        <member name="F:NekoLib.Devices.Core.Abstractions.SerialConfig.WriteTimeout">
+            <summary>Write timeout used by SerialPort.</summary>
+        </member>
+        <member name="F:NekoLib.Devices.Core.Abstractions.SerialConfig.NewLine">
+            <summary>NewLine terminator used for ASCII protocols.</summary>
+        </member>
+        <member name="F:NekoLib.Devices.Core.Abstractions.SerialConfig.PortName">
+            <summary>
+            Optional default transport endpoint (for example, "COM3",
+            "tcp://127.0.0.1:5001", or "\\.\pipe\pcb-a").
+            </summary>
+        </member>
+        <member name="T:NekoLib.Devices.Core.Abstractions.HardwareOperation">
+            <summary>
+            Universal protocol operation object.
+            Each implementation defines its own semantics for "Operation" + "Args".
+            </summary>
+        </member>
+        <member name="F:NekoLib.Devices.Core.Abstractions.HardwareOperation.Operation">
+            <summary>
+            Protocol-defined operation code (textual hex for UPUS, symbolic for others).
+            </summary>
+        </member>
+        <member name="F:NekoLib.Devices.Core.Abstractions.HardwareOperation.Args">
+            <summary>
+            Key-value parameters to be encoded into the protocol frame.
+            </summary>
+        </member>
+        <member name="T:NekoLib.Devices.Core.Abstractions.HardwareResponse">
+            <summary>
+            Represents the outcome of a hardware command execution.
+            </summary>
+        </member>
+        <member name="F:NekoLib.Devices.Core.Abstractions.HardwareResponse.Success">
+            <summary>Indicates whether the protocol considers this a successful response.</summary>
+        </member>
+        <member name="F:NekoLib.Devices.Core.Abstractions.HardwareResponse.Status">
+            <summary>Status string describing the result (e.g., "Ok", "Timeout").</summary>
+        </member>
+        <member name="F:NekoLib.Devices.Core.Abstractions.HardwareResponse.RawText">
+            <summary>
+            Raw reply decoded as text by the protocol. The shipped
+            <see cref="T:NekoLib.Devices.Core.Protocols.ProtocolRaw"/> fills it on every reply using its own
+            text encoding, ASCII by default, so on a binary payload it is lossy and
+            must not be used to reconstruct the reply. Use <see cref="F:NekoLib.Devices.Core.Abstractions.HardwareResponse.RawBytes"/>.
+            </summary>
+        </member>
+        <member name="F:NekoLib.Devices.Core.Abstractions.HardwareResponse.RawBytes">
+            <summary>Raw binary received (binary protocols).</summary>
+        </member>
+        <member name="F:NekoLib.Devices.Core.Abstractions.HardwareResponse.Elapsed">
+            <summary>Elapsed time between send and receive.</summary>
+        </member>
+        <member name="F:NekoLib.Devices.Core.Abstractions.HardwareResponse.Request">
+            <summary>Optional original request.</summary>
+        </member>
+        <member name="F:NekoLib.Devices.Core.Abstractions.HardwareResponse.PrettyText">
+            <summary>User-friendly interpreted representation.</summary>
+        </member>
+        <member name="F:NekoLib.Devices.Core.Abstractions.HardwareResponse.Failure">
+            <summary>
+            Transport or engine exception behind an unsuccessful response, when one
+            occurred. <see cref="F:NekoLib.Devices.Core.Abstractions.HardwareResponse.Status"/> stays the protocol-facing string; this
+            carries the evidence a caller needs to tell a device outcome apart from a
+            programming error. Null for protocol-level failures and for success.
+            </summary>
+        </member>
+        <member name="T:NekoLib.Devices.Core.Abstractions.IHardwareProtocol">
+            <summary>
+            Defines the supported device-specific extension seam used by
+            <see cref="T:NekoLib.Devices.Core.Engine.HardwareEngine"/> to build commands and interpret replies.
+            Implementations own framing, correlation, protocol status semantics, and
+            any device-specific validation; the engine owns transport orchestration.
+            </summary>
+        </member>
+        <member name="P:NekoLib.Devices.Core.Abstractions.IHardwareProtocol.Model">
+            <summary>Gets the controller identity reported by this protocol.</summary>
+        </member>
+        <member name="P:NekoLib.Devices.Core.Abstractions.IHardwareProtocol.PortConfig">
+            <summary>
+            Gets the protocol-owned transport configuration. Consumers and the
+            engine must treat this mutable object as read-only while an operation is in flight.
+            </summary>
+        </member>
+        <member name="M:NekoLib.Devices.Core.Abstractions.IHardwareProtocol.BuildCommand(NekoLib.Devices.Core.Abstractions.HardwareOperation)">
+            <summary>Builds the complete byte frame for one protocol operation.</summary>
+            <param name="op">Caller-owned operation to encode.</param>
+            <returns>The complete frame passed to the configured transport.</returns>
+        </member>
+        <member name="M:NekoLib.Devices.Core.Abstractions.IHardwareProtocol.ParseResponse(System.Byte[],NekoLib.Devices.Core.Abstractions.HardwareOperation)">
+            <summary>
+            Interprets a transport reply. <paramref name="reply"/> is null when the
+            transport received nothing within its budget.
+            </summary>
+            <param name="reply">Complete reply bytes, or <c>null</c> when no bytes arrived before timeout.</param>
+            <param name="op">The original operation associated with the reply.</param>
+            <returns>A protocol-owned response; protocol failures should normally be represented by the response rather than thrown.</returns>
+        </member>
+        <member name="T:NekoLib.Devices.Core.Engine.HardwareEngine">
+             <summary>
+             Coordinates communication between a <see cref="T:NekoLib.Devices.Core.Abstractions.IHardwareProtocol"/> and a 
+             <see cref="T:NekoLib.Devices.Core.Transport.ICommTransport"/> (serial port, TCP stream, named pipe, or test double).
+             
+             This engine handles:
+             <list type="bullet">
+                 <item>Applying the protocol's communication configuration</item>
+                 <item>Opening the transport safely</item>
+                 <item>Sending commands (binary or text)</item>
+                 <item>Receiving raw replies</item>
+                 <item>Delegating parsing to the active protocol</item>
+                 <item>Logging at all stages</item>
+                 <item>Returning a strongly typed <see cref="T:NekoLib.Devices.Core.Abstractions.HardwareResponse"/></item>
+             </list>
+            
+             The engine does not interpret device-specific logic — 
+             that is entirely the protocol's responsibility.
+             The caller retains transport ownership and must dispose a disposable
+             concrete transport; the engine never closes it except when
+             <see cref="P:NekoLib.Devices.Core.Engine.HardwareEngine.CloseTransportOnNoResponse"/> is enabled for an operation boundary.
+             </summary>
+        </member>
+        <member name="P:NekoLib.Devices.Core.Engine.HardwareEngine.CloseTransportOnNoResponse">
+             <summary>
+             When enabled, the engine closes the transport after an operation that
+             received no bytes, so a late reply cannot be delivered as the next
+             operation's response. The next send reopens, and opening clears the
+             receive buffer.
+            
+             Off by default: a protocol with legitimate fire-and-forget commands, or
+             one that receives unsolicited device traffic, would reconnect needlessly.
+             When enabled, a failed reconnection surfaces as the next operation's
+             failure instead of a missing response.
+             </summary>
+        </member>
+        <member name="P:NekoLib.Devices.Core.Engine.HardwareEngine.Log">
+            <summary>
+            Logger for all engine, transport, and protocol operations.
+            When set, applies automatically to transport and any protocol implementing
+            <see cref="T:NekoLib.Devices.Core.Abstractions.IProtocolWithLogging"/>.
+            </summary>
+        </member>
+        <member name="M:NekoLib.Devices.Core.Engine.HardwareEngine.#ctor(NekoLib.Devices.Core.Transport.ICommTransport,NekoLib.Devices.Core.Abstractions.IHardwareProtocol)">
+            <summary>
+            Creates a new hardware engine for a transport+protocol pair.
+            </summary>
+            <param name="transport">Transport layer (serial, TCP, named pipe, or virtual).</param>
+            <param name="protocol">Protocol implementation for the target controller.</param>
+            <exception cref="T:System.ArgumentNullException">A dependency is <c>null</c>.</exception>
+        </member>
+        <member name="M:NekoLib.Devices.Core.Engine.HardwareEngine.SendAsync(NekoLib.Devices.Core.Abstractions.HardwareOperation,System.Int32,System.Threading.CancellationToken)">
+            <summary>
+            Sends a hardware operation using the configured endpoint in the protocol's
+            <see cref="T:NekoLib.Devices.Core.Abstractions.SerialConfig"/>. 
+            </summary>
+            <param name="op">The protocol-defined operation to execute.</param>
+            <param name="timeout">
+            Receive budget in milliseconds. It bounds only the reply read; establishing
+            the connection and writing the frame are bounded by the transport instead.
+            </param>
+            <param name="ct">Cancellation token.</param>
+            <returns>
+            A parsed response. Non-cancellation transport, engine, and protocol
+            failures are converted to an unsuccessful response with
+            <see cref="F:NekoLib.Devices.Core.Abstractions.HardwareResponse.Failure"/> evidence.
+            </returns>
+            <exception cref="T:System.ArgumentNullException"><paramref name="op"/> is <c>null</c>.</exception>
+            <exception cref="T:System.ArgumentOutOfRangeException"><paramref name="timeout"/> is negative.</exception>
+            <exception cref="T:System.OperationCanceledException"><paramref name="ct"/> is cancelled.</exception>
+        </member>
+        <member name="M:NekoLib.Devices.Core.Engine.HardwareEngine.SendAsync(System.String,NekoLib.Devices.Core.Abstractions.HardwareOperation,System.Int32,System.Threading.CancellationToken)">
+            <summary>
+            Sends a hardware operation using a specific transport endpoint
+            instead of relying on the protocol's configured one.
+            </summary>
+            <param name="port">Endpoint to use (for example, "COM7" or "tcp://127.0.0.1:5001").</param>
+            <param name="op">Protocol operation.</param>
+            <param name="timeout">
+            Receive budget in milliseconds. It bounds only the reply read; establishing
+            the connection and writing the frame are bounded by the transport instead.
+            </param>
+            <param name="ct">Cancellation token.</param>
+            <returns>
+            A parsed response. Non-cancellation transport, engine, and protocol
+            failures are converted to an unsuccessful response with
+            <see cref="F:NekoLib.Devices.Core.Abstractions.HardwareResponse.Failure"/> evidence.
+            </returns>
+            <exception cref="T:System.ArgumentException"><paramref name="port"/> is blank.</exception>
+            <exception cref="T:System.ArgumentNullException"><paramref name="op"/> is <c>null</c>.</exception>
+            <exception cref="T:System.ArgumentOutOfRangeException"><paramref name="timeout"/> is negative.</exception>
+            <exception cref="T:System.OperationCanceledException"><paramref name="ct"/> is cancelled.</exception>
+        </member>
+        <member name="T:NekoLib.Devices.Core.Protocols.ProtocolRaw">
+             <summary>
+             Provides a simple "raw" hardware protocol that forwards 
+             binary or ASCII commands directly to the transport layer.
+            
+             This protocol is useful for:
+             <list type="bullet">
+                 <item>New boards under testing</item>
+                 <item>Unspecified/undocumented serial devices</item>
+                 <item>Human-readable ASCII serial interfaces</item>
+                 <item>Debugging binary protocols</item>
+             </list>
+            
+             The protocol expects the user to configure:
+             <list type="bullet">
+                 <item>"RawBytes" → <see cref="T:System.Byte"/> array</item>
+                 <item>"RawText" → <see cref="T:System.String"/></item>
+             </list>
+            
+             It performs no output interpretation and simply wraps the raw response
+             into a <see cref="T:NekoLib.Devices.Core.Abstractions.HardwareResponse"/>.
+            
+             "RawText" uses ASCII by default for compatibility. A different
+             <see cref="T:System.Text.Encoding"/> may be supplied when the device uses another
+             single-byte text encoding; binary payloads should use "RawBytes".
+             </summary>
+        </member>
+        <member name="M:NekoLib.Devices.Core.Protocols.ProtocolRaw.#ctor">
+            <summary>
+            Creates the default raw protocol using 115200/8/N/1 and ASCII text.
+            The endpoint may be supplied by the transport constructor or by the
+            explicit <c>HardwareEngine.SendAsync(endpoint, ...)</c> overload.
+            </summary>
+        </member>
+        <member name="M:NekoLib.Devices.Core.Protocols.ProtocolRaw.#ctor(NekoLib.Devices.Core.Abstractions.SerialConfig)">
+            <summary>
+            Creates a raw protocol with caller-owned transport configuration.
+            </summary>
+            <param name="portConfig">Configuration exposed through <see cref="P:NekoLib.Devices.Core.Protocols.ProtocolRaw.PortConfig"/>; do not mutate it during an operation.</param>
+        </member>
+        <member name="M:NekoLib.Devices.Core.Protocols.ProtocolRaw.#ctor(NekoLib.Devices.Core.Abstractions.SerialConfig,System.Text.Encoding)">
+            <summary>
+            Creates a raw protocol with caller-owned configuration and text encoding.
+            ASCII remains the default for compatibility; use raw bytes for binary data.
+            </summary>
+            <param name="portConfig">Configuration exposed through <see cref="P:NekoLib.Devices.Core.Protocols.ProtocolRaw.PortConfig"/>, or <c>null</c> for defaults.</param>
+            <param name="textEncoding">Encoding for RawText command and response conversion, or <c>null</c> for ASCII.</param>
+        </member>
+        <member name="P:NekoLib.Devices.Core.Protocols.ProtocolRaw.Log">
+            <summary>
+            Optional logger assigned by <see cref="T:NekoLib.Devices.Core.Engine.HardwareEngine"/>.
+            </summary>
+        </member>
+        <member name="P:NekoLib.Devices.Core.Protocols.ProtocolRaw.Model">
+            <inheritdoc/>
+        </member>
+        <member name="P:NekoLib.Devices.Core.Protocols.ProtocolRaw.PortConfig">
+            <inheritdoc/>
+        </member>
+        <member name="P:NekoLib.Devices.Core.Protocols.ProtocolRaw.TextEncoding">
+            <summary>Encoding used for RawText commands and response text.</summary>
+        </member>
+        <member name="M:NekoLib.Devices.Core.Protocols.ProtocolRaw.BuildCommand(NekoLib.Devices.Core.Abstractions.HardwareOperation)">
+             <summary>
+             Builds a raw command based on the presence of arguments:
+            
+             <list type="bullet">
+                 <item>"RawBytes" → sends the byte buffer as-is</item>
+                 <item>"RawText" → sends using <see cref="P:NekoLib.Devices.Core.Protocols.ProtocolRaw.TextEncoding"/></item>
+             </list>
+            
+             Any other configuration results in an exception.
+             </summary>
+             <param name="op">Operation containing raw text or raw bytes.</param>
+             <returns>Raw byte buffer ready for transport.</returns>
+             <exception cref="T:System.InvalidOperationException">
+             Thrown when neither RawBytes nor RawText was provided.
+             </exception>
+             <exception cref="T:System.ArgumentNullException"><paramref name="op"/> is <c>null</c>.</exception>
+             <exception cref="T:System.ArgumentException">Arguments are missing or a selected raw value has the wrong type.</exception>
+        </member>
+        <member name="M:NekoLib.Devices.Core.Protocols.ProtocolRaw.ParseResponse(System.Byte[],NekoLib.Devices.Core.Abstractions.HardwareOperation)">
+            <summary>
+            Wraps the reply in a <see cref="T:NekoLib.Devices.Core.Abstractions.HardwareResponse"/> without attempting
+            to interpret or validate the content.
+            </summary>
+            <param name="reply">Raw bytes returned by the transport.</param>
+            <param name="op">Original operation (unused).</param>
+            <returns>The raw response.</returns>
+        </member>
+        <member name="T:NekoLib.Devices.Core.Transport.ICommTransport">
+            <summary>
+            Represents a hardware-agnostic asynchronous byte-stream transport.
+            This abstraction allows any protocol to be executed over:
+            - Serial ports
+            - TCP streams
+            - Named pipes
+            - Virtual/fake transports for testing
+            The interface does not transfer ownership and does not itself extend
+            <see cref="T:System.IDisposable"/>; callers must dispose a disposable concrete transport.
+            </summary>
+        </member>
+        <member name="P:NekoLib.Devices.Core.Transport.ICommTransport.PortInfo">
+            <summary>
+            Gets a snapshot of the protocol/transport configuration.
+            Serial transports apply every field. Stream transports apply the endpoint
+            and newline, and preserve and report the remaining fields — including the
+            read and write timeouts — without acting on them.
+            </summary>
+        </member>
+        <member name="P:NekoLib.Devices.Core.Transport.ICommTransport.Log">
+            <summary>
+            Optional logger injected by <see cref="T:NekoLib.Devices.Core.Engine.HardwareEngine"/>.
+            </summary>
+        </member>
+        <member name="M:NekoLib.Devices.Core.Transport.ICommTransport.Configure(NekoLib.Devices.Core.Abstractions.SerialConfig)">
+            <summary>
+            Applies the desired communication parameters to the underlying medium.
+            Fields that have no meaning for a transport are preserved but ignored.
+            </summary>
+            <param name="cfg">Caller-owned configuration to copy; implementations must not write back to it.</param>
+        </member>
+        <member name="P:NekoLib.Devices.Core.Transport.ICommTransport.PortName">
+            <summary>
+            Gets the current endpoint (for example, "COM3",
+            "tcp://127.0.0.1:5001", or "\\.\pipe\pcb-a").
+            </summary>
+        </member>
+        <member name="P:NekoLib.Devices.Core.Transport.ICommTransport.IsOpen">
+            <summary>
+            Indicates whether the transport is currently open.
+            </summary>
+        </member>
+        <member name="M:NekoLib.Devices.Core.Transport.ICommTransport.Open(System.String,System.Threading.CancellationToken)">
+            <summary>
+            Opens the specified transport-specific endpoint, applying previous configuration.
+            </summary>
+            <param name="portName">Non-blank serial, TCP, named-pipe, or custom endpoint understood by the implementation.</param>
+            <param name="ct">Cancellation token for connection admission and establishment.</param>
+            <returns>This open transport instance.</returns>
+        </member>
+        <member name="M:NekoLib.Devices.Core.Transport.ICommTransport.Open(System.Threading.CancellationToken)">
+            <summary>
+            Opens using the configured <see cref="F:NekoLib.Devices.Core.Abstractions.SerialConfig.PortName"/>.
+            </summary>
+            <param name="ct">Cancellation token for connection admission and establishment.</param>
+            <returns>This open transport instance.</returns>
+        </member>
+        <member name="M:NekoLib.Devices.Core.Transport.ICommTransport.Close">
+            <summary>
+            Closes the transport.
+            </summary>
+            <returns>A task that completes after connection resources and receive state are released.</returns>
+        </member>
+        <member name="M:NekoLib.Devices.Core.Transport.ICommTransport.Write(System.String,System.Threading.CancellationToken)">
+            <summary>
+            Writes an ASCII text command.
+            </summary>
+            <param name="text">Non-null text encoded as ASCII.</param>
+            <param name="ct">Cancellation token for operation admission and writing.</param>
+            <returns>A task that completes after the bytes are written to the transport.</returns>
+        </member>
+        <member name="M:NekoLib.Devices.Core.Transport.ICommTransport.Write(System.Byte[],System.Int32,System.Int32,System.Threading.CancellationToken)">
+            <summary>
+            Writes a binary command.
+            </summary>
+            <param name="data">Non-null caller-owned byte buffer.</param>
+            <param name="offset">Zero-based starting offset.</param>
+            <param name="count">Bytes to write, or -1 for the remainder of the buffer.</param>
+            <param name="ct">Cancellation token for operation admission and writing.</param>
+            <returns>A task that completes after the selected bytes are written.</returns>
+        </member>
+        <member name="M:NekoLib.Devices.Core.Transport.ICommTransport.ReadLine(System.Int32,System.Threading.CancellationToken)">
+            <summary>
+            Reads a line terminated by <see cref="F:NekoLib.Devices.Core.Abstractions.SerialConfig.NewLine"/>, or returns
+            <c>null</c> if no line was received before <paramref name="timeoutMs"/> elapses.
+            </summary>
+            <param name="timeoutMs">Non-negative receive timeout in milliseconds.</param>
+            <param name="ct">Cancellation token.</param>
+            <returns>The ASCII line without its terminator, or <c>null</c> on timeout.</returns>
+        </member>
+        <member name="M:NekoLib.Devices.Core.Transport.ICommTransport.ReadExact(System.Int32,System.Int32,System.Threading.CancellationToken)">
+            <summary>
+            Reads exactly <paramref name="length"/> bytes, or returns null on timeout.
+            </summary>
+            <param name="length">Non-negative exact byte count.</param>
+            <param name="timeoutMs">Non-negative receive timeout in milliseconds.</param>
+            <param name="ct">Cancellation token.</param>
+            <returns>A complete buffer of the requested length, or <c>null</c>; partial buffers are never returned.</returns>
+        </member>
+        <member name="M:NekoLib.Devices.Core.Transport.ICommTransport.ReadAll(System.Int32,System.Int32,System.Threading.CancellationToken)">
+            <summary>
+            Reads all available bytes until a quiet period or timeout occurs.
+            </summary>
+            <param name="timeoutMs">Non-negative budget for the first byte and total read in milliseconds.</param>
+            <param name="quietPeriodMs">Non-negative silence window that starts only after the first byte arrives.</param>
+            <param name="ct">Cancellation token.</param>
+            <returns>Collected bytes, or <c>null</c> when no byte arrives before timeout.</returns>
+        </member>
+        <member name="T:NekoLib.Devices.Core.Transport.NamedPipeCommTransport">
+            <summary>
+            Byte-stream transport backed by a named-pipe client.
+            Accepts a bare pipe name, <c>\\.\pipe\name</c>, or the emulator's
+            <c>pipe://\\.\pipe\name</c> endpoint form.
+            </summary>
+        </member>
+        <member name="P:NekoLib.Devices.Core.Transport.NamedPipeCommTransport.ConnectTimeout">
+            <summary>
+            Maximum time allowed for establishing a pipe connection.
+            The default is 5000 milliseconds. Zero disables the client-side
+            connect timeout and negative values are rejected when opening.
+            </summary>
+        </member>
+        <member name="M:NekoLib.Devices.Core.Transport.NamedPipeCommTransport.#ctor">
+            <summary>Creates a named-pipe transport without a configured endpoint.</summary>
+        </member>
+        <member name="M:NekoLib.Devices.Core.Transport.NamedPipeCommTransport.#ctor(System.String)">
+            <summary>Creates a named-pipe transport for a pipe name or endpoint.</summary>
+            <param name="pipeNameOrEndpoint">Bare pipe name or supported named-pipe endpoint.</param>
+        </member>
+        <member name="M:NekoLib.Devices.Core.Transport.NamedPipeCommTransport.#ctor(System.String,System.String)">
+            <summary>Creates a named-pipe transport for a server and pipe name.</summary>
+            <param name="serverName">Non-blank server name; use <c>.</c> for the local machine.</param>
+            <param name="pipeName">Non-blank pipe name.</param>
+        </member>
+        <member name="P:NekoLib.Devices.Core.Transport.NamedPipeCommTransport.TransportName">
+            <inheritdoc/>
+        </member>
+        <member name="M:NekoLib.Devices.Core.Transport.NamedPipeCommTransport.NormalizeEndpoint(System.String)">
+            <inheritdoc/>
+        </member>
+        <member name="M:NekoLib.Devices.Core.Transport.NamedPipeCommTransport.ConnectStream(System.String,System.Threading.CancellationToken)">
+            <inheritdoc/>
+        </member>
+        <member name="T:NekoLib.Devices.Core.Transport.SerialCommTransport">
+            <summary>
+            Provides a thread-safe asynchronous wrapper around <see cref="T:System.IO.Ports.SerialPort"/>.
+            All access is serialized via <see cref="T:System.Threading.SemaphoreSlim"/> to prevent:
+            - Mixed reads during Write()
+            - Fragmented responses
+            - Buffer corruption
+            </summary>
+        </member>
+        <member name="P:NekoLib.Devices.Core.Transport.SerialCommTransport.Log">
+            <inheritdoc/>
+        </member>
+        <member name="P:NekoLib.Devices.Core.Transport.SerialCommTransport.PortName">
+            <inheritdoc/>
+        </member>
+        <member name="P:NekoLib.Devices.Core.Transport.SerialCommTransport.IsOpen">
+            <inheritdoc/>
+        </member>
+        <member name="M:NekoLib.Devices.Core.Transport.SerialCommTransport.#ctor(System.String)">
+            <summary>
+            Initializes the transport by optionally providing a default port name.
+            It will not open automatically until <see cref="M:NekoLib.Devices.Core.Transport.SerialCommTransport.Open(System.Threading.CancellationToken)"/> is called.
+            </summary>
+            <param name="portName">Optional non-blank serial port name captured without opening.</param>
+        </member>
+        <member name="P:NekoLib.Devices.Core.Transport.SerialCommTransport.PortInfo">
+            <inheritdoc/>
+        </member>
+        <member name="M:NekoLib.Devices.Core.Transport.SerialCommTransport.Configure(NekoLib.Devices.Core.Abstractions.SerialConfig)">
+            <inheritdoc/>
+        </member>
+        <member name="M:NekoLib.Devices.Core.Transport.SerialCommTransport.Open(System.String,System.Threading.CancellationToken)">
+            <inheritdoc/>
+        </member>
+        <member name="M:NekoLib.Devices.Core.Transport.SerialCommTransport.Open(System.Threading.CancellationToken)">
+            <inheritdoc/>
+        </member>
+        <member name="M:NekoLib.Devices.Core.Transport.SerialCommTransport.Close">
+            <inheritdoc/>
+        </member>
+        <member name="M:NekoLib.Devices.Core.Transport.SerialCommTransport.Write(System.String,System.Threading.CancellationToken)">
+            <inheritdoc/>
+        </member>
+        <member name="M:NekoLib.Devices.Core.Transport.SerialCommTransport.Write(System.Byte[],System.Int32,System.Int32,System.Threading.CancellationToken)">
+            <inheritdoc/>
+        </member>
+        <member name="M:NekoLib.Devices.Core.Transport.SerialCommTransport.ReadAll(System.Int32,System.Int32,System.Threading.CancellationToken)">
+            <inheritdoc/>
+        </member>
+        <member name="M:NekoLib.Devices.Core.Transport.SerialCommTransport.ReadLine(System.Int32,System.Threading.CancellationToken)">
+            <inheritdoc/>
+        </member>
+        <member name="M:NekoLib.Devices.Core.Transport.SerialCommTransport.ReadExact(System.Int32,System.Int32,System.Threading.CancellationToken)">
+            <inheritdoc/>
+        </member>
+        <member name="M:NekoLib.Devices.Core.Transport.SerialCommTransport.DisposeAsync">
+            <summary>
+            Asynchronously closes and disposes the serial port and operation gate.
+            Disposal is terminal and idempotent and waits for in-flight serialized work.
+            </summary>
+        </member>
+        <member name="M:NekoLib.Devices.Core.Transport.SerialCommTransport.Dispose">
+            <summary>
+            Synchronously closes and disposes the serial port and operation gate.
+            Disposal is terminal and idempotent and waits for in-flight serialized work.
+            </summary>
+        </member>
+        <member name="T:NekoLib.Devices.Core.Transport.StreamCommTransport">
+            <summary>
+            Shared implementation for byte-stream transports such as TCP and named pipes.
+            A background receive pump keeps transport reads independent from command timeouts,
+            so a timed-out caller never leaves an orphaned stream read consuming a later reply.
+            </summary>
+        </member>
+        <member name="P:NekoLib.Devices.Core.Transport.StreamCommTransport.Log">
+            <inheritdoc/>
+        </member>
+        <member name="P:NekoLib.Devices.Core.Transport.StreamCommTransport.PortInfo">
+            <inheritdoc/>
+        </member>
+        <member name="P:NekoLib.Devices.Core.Transport.StreamCommTransport.PortName">
+            <inheritdoc/>
+        </member>
+        <member name="P:NekoLib.Devices.Core.Transport.StreamCommTransport.IsOpen">
+            <inheritdoc/>
+        </member>
+        <member name="M:NekoLib.Devices.Core.Transport.StreamCommTransport.#ctor">
+            <summary>
+            Initializes a stream transport without a preconfigured endpoint.
+            Call <see cref="M:NekoLib.Devices.Core.Transport.StreamCommTransport.Open(System.String,System.Threading.CancellationToken)"/> or configure
+            <see cref="F:NekoLib.Devices.Core.Abstractions.SerialConfig.PortName"/> before opening.
+            </summary>
+        </member>
+        <member name="M:NekoLib.Devices.Core.Transport.StreamCommTransport.#ctor(System.String)">
+            <summary>
+            Initializes a stream transport with a transport-specific endpoint.
+            </summary>
+            <param name="endpoint">Endpoint passed to <see cref="M:NekoLib.Devices.Core.Transport.StreamCommTransport.NormalizeEndpoint(System.String)"/> and captured without opening.</param>
+        </member>
+        <member name="P:NekoLib.Devices.Core.Transport.StreamCommTransport.TransportName">
+            <summary>Human-readable transport name used in diagnostics.</summary>
+        </member>
+        <member name="M:NekoLib.Devices.Core.Transport.StreamCommTransport.NormalizeEndpoint(System.String)">
+            <summary>Normalizes and validates a transport-specific endpoint.</summary>
+            <param name="endpoint">Caller-supplied endpoint.</param>
+            <returns>The canonical endpoint stored and passed to <see cref="M:NekoLib.Devices.Core.Transport.StreamCommTransport.ConnectStream(System.String,System.Threading.CancellationToken)"/>.</returns>
+        </member>
+        <member name="M:NekoLib.Devices.Core.Transport.StreamCommTransport.ConnectStream(System.String,System.Threading.CancellationToken)">
+            <summary>Creates and connects the underlying stream.</summary>
+            <param name="normalizedEndpoint">Canonical endpoint returned by <see cref="M:NekoLib.Devices.Core.Transport.StreamCommTransport.NormalizeEndpoint(System.String)"/>.</param>
+            <param name="ct">Cancellation token governing connection.</param>
+            <returns>A connected caller-owned stream that this base class closes and disposes.</returns>
+        </member>
+        <member name="M:NekoLib.Devices.Core.Transport.StreamCommTransport.Configure(NekoLib.Devices.Core.Abstractions.SerialConfig)">
+            <inheritdoc/>
+        </member>
+        <member name="M:NekoLib.Devices.Core.Transport.StreamCommTransport.Open(System.String,System.Threading.CancellationToken)">
+            <inheritdoc/>
+        </member>
+        <member name="M:NekoLib.Devices.Core.Transport.StreamCommTransport.Open(System.Threading.CancellationToken)">
+            <inheritdoc/>
+        </member>
+        <member name="M:NekoLib.Devices.Core.Transport.StreamCommTransport.Close">
+            <inheritdoc/>
+        </member>
+        <member name="M:NekoLib.Devices.Core.Transport.StreamCommTransport.Write(System.String,System.Threading.CancellationToken)">
+            <inheritdoc/>
+        </member>
+        <member name="M:NekoLib.Devices.Core.Transport.StreamCommTransport.Write(System.Byte[],System.Int32,System.Int32,System.Threading.CancellationToken)">
+            <inheritdoc/>
+        </member>
+        <member name="M:NekoLib.Devices.Core.Transport.StreamCommTransport.ReadLine(System.Int32,System.Threading.CancellationToken)">
+            <inheritdoc/>
+        </member>
+        <member name="M:NekoLib.Devices.Core.Transport.StreamCommTransport.ReadExact(System.Int32,System.Int32,System.Threading.CancellationToken)">
+            <inheritdoc/>
+        </member>
+        <member name="M:NekoLib.Devices.Core.Transport.StreamCommTransport.ReadAll(System.Int32,System.Int32,System.Threading.CancellationToken)">
+            <inheritdoc/>
+        </member>
+        <member name="M:NekoLib.Devices.Core.Transport.StreamCommTransport.DisposeAsync">
+            <summary>
+            Closes and disposes the connection and synchronization resources.
+            Disposal is terminal and idempotent and waits for in-flight serialized
+            transport work before releasing state.
+            </summary>
+        </member>
+        <member name="M:NekoLib.Devices.Core.Transport.StreamCommTransport.Dispose">
+            <summary>
+            Synchronously closes and disposes the connection and synchronization
+            resources. Disposal is terminal and idempotent and waits for in-flight work.
+            </summary>
+        </member>
+        <member name="T:NekoLib.Devices.Core.Transport.TcpCommTransport">
+            <summary>
+            Byte-stream transport backed by a TCP client.
+            Endpoints use <c>tcp://host:port</c>; <c>host:port</c> is also accepted.
+            </summary>
+        </member>
+        <member name="P:NekoLib.Devices.Core.Transport.TcpCommTransport.ConnectTimeout">
+            <summary>
+            Maximum time allowed for establishing a TCP connection.
+            The default is 5000 milliseconds. Zero disables the client-side
+            connect timeout and negative values are rejected when opening.
+            </summary>
+        </member>
+        <member name="M:NekoLib.Devices.Core.Transport.TcpCommTransport.#ctor">
+            <summary>Creates a TCP transport without a configured endpoint.</summary>
+        </member>
+        <member name="M:NekoLib.Devices.Core.Transport.TcpCommTransport.#ctor(System.String)">
+            <summary>Creates a TCP transport for an endpoint.</summary>
+            <param name="endpoint"><c>tcp://host:port</c> or <c>host:port</c>.</param>
+        </member>
+        <member name="M:NekoLib.Devices.Core.Transport.TcpCommTransport.#ctor(System.String,System.Int32)">
+            <summary>Creates a TCP transport for a host and port.</summary>
+            <param name="host">Non-blank host name or address.</param>
+            <param name="port">Port from 1 through 65535.</param>
+        </member>
+        <member name="P:NekoLib.Devices.Core.Transport.TcpCommTransport.TransportName">
+            <inheritdoc/>
+        </member>
+        <member name="M:NekoLib.Devices.Core.Transport.TcpCommTransport.NormalizeEndpoint(System.String)">
+            <inheritdoc/>
+        </member>
+        <member name="M:NekoLib.Devices.Core.Transport.TcpCommTransport.ConnectStream(System.String,System.Threading.CancellationToken)">
+            <inheritdoc/>
+        </member>
+    </members>
+</doc>

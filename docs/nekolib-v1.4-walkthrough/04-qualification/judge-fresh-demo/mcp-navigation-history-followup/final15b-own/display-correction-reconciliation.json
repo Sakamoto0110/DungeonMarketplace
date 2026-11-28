@@ -1,0 +1,70 @@
+{
+  "Passed": true,
+  "Checks": [
+    {
+      "Name": "Actual active ListBox binding and complete11 loaded identities",
+      "Passed": true
+    },
+    {
+      "Name": "One-based bound credit label b9fc02d5-93fe-48e2-994e-0b2ea2e2135f",
+      "Passed": true
+    },
+    {
+      "Name": "One-based bound credit label 3c1478cc-d0f7-4025-b42d-76b625662783",
+      "Passed": true
+    },
+    {
+      "Name": "One-based bound detail 492cf19b-0438-476b-99e0-bc44eed7cc81",
+      "Passed": true
+    },
+    {
+      "Name": "No phantom following unit 104014cd-4cef-43fb-a55a-f69c569a98a3",
+      "Passed": true
+    },
+    {
+      "Name": "One-based bound detail 1acdaccd-120c-4918-9b93-8e03c7e66987",
+      "Passed": true
+    },
+    {
+      "Name": "No phantom following unit 6bddf200-5c0c-45e8-a97d-eb8d1d468a5b",
+      "Passed": true
+    },
+    {
+      "Name": "One-based bound detail ef4fc909-8678-46af-9562-ea5573352b7f",
+      "Passed": true
+    },
+    {
+      "Name": "One-based bound detail fbfdb09c-2aac-454d-bf67-c26482411201",
+      "Passed": true
+    },
+    {
+      "Name": "No phantom following unit c50b2f9c-f18d-4f19-b24a-c8976cf10bb8",
+      "Passed": true
+    },
+    {
+      "Name": "One-based bound credit label f56f7327-d1d7-40ea-a335-a02a9d58368c",
+      "Passed": true
+    },
+    {
+      "Name": "One-based bound credit label 1db9155f-c3e7-4aed-b8a1-61f3e9dde38d",
+      "Passed": true
+    },
+    {
+      "Name": "One-based bound detail 0e51c67a-876b-4b22-a228-89c77f7c87c2",
+      "Passed": true
+    },
+    {
+      "Name": "One-based bound detail f98d420e-1a23-400e-9c0f-360debe188d3",
+      "Passed": true
+    },
+    {
+      "Name": "No phantom following unit 3e7ca9e8-6755-4f74-b609-ca233e2a73db",
+      "Passed": true
+    },
+    {
+      "Name": "Fresh persisted-session authorization refuses bound strings after expiry",
+      "Passed": true
+    }
+  ],
+  "Scope": "Own exact15b actual bound display strings compared with own service feed and independently reconciled persisted one-based indices; native corrected frames separately preserved."
+}

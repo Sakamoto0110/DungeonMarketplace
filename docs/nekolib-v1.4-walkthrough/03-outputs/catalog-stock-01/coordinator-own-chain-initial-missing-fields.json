@@ -1,0 +1,151 @@
+{
+  "Utc": "2026-11-25T22:20:18.5700553+00:00",
+  "Checks": {
+    "TargetAbsentFromSentinelBaseline": true,
+    "ImportedUnapprovedAndUnpriced": true,
+    "ImportHasNoMovement": true,
+    "AllocationMatchesTargetAtZero": false,
+    "FinalTargetApprovedAt23": true,
+    "SentinelStillApprovedAt17": true,
+    "SingleExplicitTwoUnitMovement": true,
+    "S4RetainedTwoAtCorrectProduct": false,
+    "FinanceAndPurchaseTablesEmpty": true,
+    "IdentityChainsMatch": true,
+    "All14TablesEqualThroughReopen": true
+  },
+  "Products": [
+    {
+      "SourceKey": "dnd5eapi|2014|magic-items|oil-of-etherealness",
+      "ProductId": "74e123e4-6d89-467c-b28a-5eb16d26645b",
+      "Price": 17,
+      "Approved": 1,
+      "MasterMatches": true,
+      "ReplicaMatches": true
+    },
+    {
+      "SourceKey": "dnd5eapi|2014|equipment|rope-silk-50-feet",
+      "ProductId": "dabd95b9-5bf8-4a4c-ae0e-98a49e4c2121",
+      "Price": 23,
+      "Approved": 1,
+      "MasterMatches": true,
+      "ReplicaMatches": true
+    }
+  ],
+  "S4": {
+    "SlotId": "aa331d25-468f-46cd-a81c-8f30888407b2",
+    "Label": "S4",
+    "OnHand": 2,
+    "Enabled": 1,
+    "Revision": 3,
+    "BusyUntilUtc": ""
+  },
+  "Movement": [
+    {
+      "MovementId": "faa7e872-fe98-4f0f-b289-b0208463106a",
+      "SlotId": "aa331d25-468f-46cd-a81c-8f30888407b2",
+      "Delta": 2,
+      "EffectKey": "replenish:55abaeb7-1d65-4560-8fe7-57bfe133faf4",
+      "UnitId": "",
+      "OperationId": "55abaeb7-1d65-4560-8fe7-57bfe133faf4"
+    }
+  ],
+  "Reopen": [
+    {
+      "Table": "AccountRow",
+      "Count": 3,
+      "Exact": true
+    },
+    {
+      "Table": "LedgerRow",
+      "Count": 0,
+      "Exact": true
+    },
+    {
+      "Table": "SlotRow",
+      "Count": 41,
+      "Exact": true
+    },
+    {
+      "Table": "HoldRow",
+      "Count": 0,
+      "Exact": true
+    },
+    {
+      "Table": "PurchaseRow",
+      "Count": 0,
+      "Exact": true
+    },
+    {
+      "Table": "UnitRow",
+      "Count": 0,
+      "Exact": true
+    },
+    {
+      "Table": "AttemptRow",
+      "Count": 0,
+      "Exact": true
+    },
+    {
+      "Table": "OutboxRow",
+      "Count": 11,
+      "Exact": true
+    },
+    {
+      "Table": "MovementRow",
+      "Count": 1,
+      "Exact": true
+    },
+    {
+      "Table": "ResolutionRow",
+      "Count": 0,
+      "Exact": true
+    },
+    {
+      "Table": "AuditRow",
+      "Count": 11,
+      "Exact": true
+    },
+    {
+      "Table": "OperationRow",
+      "Count": 11,
+      "Exact": true
+    },
+    {
+      "Table": "ProductRow",
+      "Count": 2,
+      "Exact": true
+    },
+    {
+      "Table": "ExemplarRow",
+      "Count": 0,
+      "Exact": true
+    }
+  ],
+  "EmptyFinance": [
+    {
+      "Table": "LedgerRow",
+      "Count": 0
+    },
+    {
+      "Table": "PurchaseRow",
+      "Count": 0
+    },
+    {
+      "Table": "UnitRow",
+      "Count": 0
+    },
+    {
+      "Table": "HoldRow",
+      "Count": 0
+    },
+    {
+      "Table": "AttemptRow",
+      "Count": 0
+    },
+    {
+      "Table": "ResolutionRow",
+      "Count": 0
+    }
+  ],
+  "Passed": false
+}

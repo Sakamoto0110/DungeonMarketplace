@@ -1,0 +1,18 @@
+{
+  "Scenario": "populate",
+  "Passed": false,
+  "Utc": "2026-11-25T11:19:07.7198594+00:00",
+  "ElapsedMs": 4829,
+  "Pid": 31532,
+  "SafeError": "InvalidOperationException",
+  "Assertion": null,
+  "Cases": [
+    {
+      "Id": "WPF-IMPORT",
+      "Passed": true,
+      "RealHttp": true,
+      "RealSqlMaster": true,
+      "RealAccessCache": true
+    }
+  ]
+}

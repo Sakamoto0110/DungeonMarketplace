@@ -1,0 +1,20 @@
+[
+  {
+    "Id": "System.Data.OleDb",
+    "LatestStable": "11.0.0",
+    "ProposedVersion": "9.0.23",
+    "Reason": "Latest stable 9.x metadata aligns with selected .NET 9 consumer",
+    "Nuspec": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\dependencies\\NuGet\\metadata\\System.Data.OleDb\\System.Data.OleDb.9.0.23.nuspec",
+    "Utc": "2026-11-24T21:29:15.0763719Z",
+    "CoordinatorDisposition": "Accepted for future qualified build; runtime unqualified"
+  },
+  {
+    "Id": "Microsoft.Data.SqlClient",
+    "LatestStable": "7.1.2",
+    "ProposedVersion": "7.1.2",
+    "Reason": "Latest stable provider metadata; coordinator must accept pin after TFM closure check",
+    "Nuspec": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\dependencies\\NuGet\\metadata\\Microsoft.Data.SqlClient\\Microsoft.Data.SqlClient.7.1.2.nuspec",
+    "Utc": "2026-11-24T21:29:15.1968878Z",
+    "CoordinatorDisposition": "Accepted for future qualified build; runtime unqualified"
+  }
+]

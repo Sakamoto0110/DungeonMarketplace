@@ -1,0 +1,335 @@
+{
+  "Utc": "2026-11-28T04:47:27.6294205Z",
+  "Disposition": "UNACCEPTED_SUPERSEDED_NATIVE_PARTIAL",
+  "BeforeAccounts": 212,
+  "AfterAccounts": 213,
+  "LedgerCount": 4,
+  "LedgerSum": 3037.0,
+  "Checks": [
+    {
+      "Name": "Unchanged local selected set SlotRow",
+      "Passed": true,
+      "Detail": 41
+    },
+    {
+      "Name": "Unchanged local selected set HoldRow",
+      "Passed": true,
+      "Detail": 0
+    },
+    {
+      "Name": "Unchanged local selected set PurchaseRow",
+      "Passed": true,
+      "Detail": 0
+    },
+    {
+      "Name": "Unchanged local selected set UnitRow",
+      "Passed": true,
+      "Detail": 0
+    },
+    {
+      "Name": "Unchanged local selected set AttemptRow",
+      "Passed": true,
+      "Detail": 0
+    },
+    {
+      "Name": "Unchanged local selected set MovementRow",
+      "Passed": true,
+      "Detail": 16
+    },
+    {
+      "Name": "Unchanged local selected set ResolutionRow",
+      "Passed": true,
+      "Detail": 0
+    },
+    {
+      "Name": "Unchanged local selected set ProductRow",
+      "Passed": true,
+      "Detail": 1
+    },
+    {
+      "Name": "Unchanged local selected set ExemplarRow",
+      "Passed": true,
+      "Detail": 0
+    },
+    {
+      "Name": "Unchanged remote selected set DmpMovementRow",
+      "Passed": true,
+      "Detail": 16
+    },
+    {
+      "Name": "Unchanged remote selected set DmpPurchaseRow",
+      "Passed": true,
+      "Detail": 0
+    },
+    {
+      "Name": "Unchanged remote selected set DmpUnitRow",
+      "Passed": true,
+      "Detail": 0
+    },
+    {
+      "Name": "Unchanged remote selected set DmpHoldRow",
+      "Passed": true,
+      "Detail": 0
+    },
+    {
+      "Name": "Unchanged remote selected set DmpSlotRow",
+      "Passed": true,
+      "Detail": 16
+    },
+    {
+      "Name": "Unchanged remote selected set DmpProductRow",
+      "Passed": true,
+      "Detail": 1
+    },
+    {
+      "Name": "Unchanged remote selected set DmpCatalogMaster",
+      "Passed": true,
+      "Detail": 1
+    },
+    {
+      "Name": "Unchanged remote selected set DmpExemplarRow",
+      "Passed": true,
+      "Detail": 0
+    },
+    {
+      "Name": "Existing local selected rows retained AccountRow",
+      "Passed": true,
+      "Detail": 212
+    },
+    {
+      "Name": "Existing local selected rows retained LedgerRow",
+      "Passed": true,
+      "Detail": 3
+    },
+    {
+      "Name": "Existing local selected rows retained AuditRow",
+      "Passed": true,
+      "Detail": 247
+    },
+    {
+      "Name": "Existing local selected rows retained OperationRow",
+      "Passed": true,
+      "Detail": 247
+    },
+    {
+      "Name": "Existing local selected rows retained OutboxRow",
+      "Passed": true,
+      "Detail": 250
+    },
+    {
+      "Name": "Existing remote selected rows retained DmpAccountProjectionRow",
+      "Passed": true,
+      "Detail": 212
+    },
+    {
+      "Name": "Existing remote selected rows retained DmpLedgerRow",
+      "Passed": true,
+      "Detail": 3
+    },
+    {
+      "Name": "Existing remote selected rows retained DmpAuditRow",
+      "Passed": true,
+      "Detail": 247
+    },
+    {
+      "Name": "Existing remote selected rows retained DmpInbox",
+      "Passed": true,
+      "Detail": 250
+    },
+    {
+      "Name": "Exactly one authorized native account effect",
+      "Passed": true,
+      "Detail": [
+        {
+          "UserId": "6710c3e6-830b-4b68-a253-d48fa1cc02f2",
+          "PersonalName": "Independent account",
+          "Username": "judge14-created-operator-01",
+          "Role": 1,
+          "Enabled": 1,
+          "CreatedUtc": "2026-11-28T01:19:06.1876595-03:00"
+        }
+      ]
+    },
+    {
+      "Name": "Exactly one initial credit of 1000",
+      "Passed": true,
+      "Detail": [
+        {
+          "EntryId": "704f3340-78cd-41a8-b45f-dc6a65af5336",
+          "UserId": "6710c3e6-830b-4b68-a253-d48fa1cc02f2",
+          "Amount": 1000,
+          "Kind": "InitialCredit",
+          "EffectKey": "initial:6710c3e6-830b-4b68-a253-d48fa1cc02f2",
+          "OriginalChargeId": "",
+          "OperationId": "7ab16474-de64-48d4-b152-930590e92255",
+          "UnitId": "",
+          "PostedUtc": "2026-11-28T01:19:06.192125-03:00"
+        }
+      ]
+    },
+    {
+      "Name": "Exactly one actor-bound account audit",
+      "Passed": true,
+      "Detail": [
+        {
+          "AuditId": "fd4cb4e9-6ab5-4f86-a749-d8de04b65e03",
+          "Kind": "CreateAccount",
+          "ActorId": "5a9c10e9-6e29-4f8f-8f00-e02f82bbadbc",
+          "ActorRole": 2,
+          "OperationId": "7ab16474-de64-48d4-b152-930590e92255",
+          "Reason": "Authorized new account; role=Operator; initialCredits=1000",
+          "SubjectId": "6710c3e6-830b-4b68-a253-d48fa1cc02f2",
+          "OccurredUtc": "2026-11-28T01:19:06.1769278-03:00"
+        }
+      ]
+    },
+    {
+      "Name": "Exactly one idempotency operation",
+      "Passed": true,
+      "Detail": [
+        {
+          "OperationKey": "create-account:7ab16474-de64-48d4-b152-930590e92255",
+          "ResultId": "6710c3e6-830b-4b68-a253-d48fa1cc02f2",
+          "Kind": "CreateAccount"
+        }
+      ]
+    },
+    {
+      "Name": "Registration and credit share one transaction and operation",
+      "Passed": true,
+      "Detail": [
+        {
+          "EventId": "b8084bb8-d411-4415-820a-256447998df7",
+          "TransactionId": "28b43bd3-fe20-49c9-b638-42909f6f4b2a",
+          "StreamId": "account:6710c3e6-830b-4b68-a253-d48fa1cc02f2",
+          "StreamVersion": 1,
+          "EventType": "AccountRegistered",
+          "OperationId": "7ab16474-de64-48d4-b152-930590e92255",
+          "PayloadHash": "b3bb4076a8b8e631f233aedc290392c7e138ef5e096c512118b86a1f711927a9",
+          "State": 2,
+          "Attempts": 1
+        },
+        {
+          "EventId": "8731a4d8-383a-4456-8e43-aa0ef285b036",
+          "TransactionId": "28b43bd3-fe20-49c9-b638-42909f6f4b2a",
+          "StreamId": "wallet:6710c3e6-830b-4b68-a253-d48fa1cc02f2",
+          "StreamVersion": 1,
+          "EventType": "InitialCreditGranted",
+          "OperationId": "7ab16474-de64-48d4-b152-930590e92255",
+          "PayloadHash": "0849ad82d10adf638d1636ad645f80ee363251c65150e7b61852e3aa4b9f4b04",
+          "State": 2,
+          "Attempts": 1
+        }
+      ]
+    },
+    {
+      "Name": "252 unique delivered events match 252 exact SQL receipts",
+      "Passed": true,
+      "Detail": []
+    },
+    {
+      "Name": "SQL projection preserves new account role",
+      "Passed": true,
+      "Detail": [
+        {
+          "TerminalId": "DMP-FRESH-e31343fff38a4271",
+          "UserId": "6710c3e6-830b-4b68-a253-d48fa1cc02f2",
+          "PersonalName": "Independent account",
+          "Username": "judge14-created-operator-01",
+          "Role": 1,
+          "Enabled": 1,
+          "CreatedUtc": "2026-11-28T01:19:06.1876595-03:00"
+        }
+      ]
+    },
+    {
+      "Name": "SQL credit preserves amount and actor",
+      "Passed": true,
+      "Detail": [
+        {
+          "TerminalId": "DMP-FRESH-e31343fff38a4271",
+          "EntryId": "704f3340-78cd-41a8-b45f-dc6a65af5336",
+          "UserId": "6710c3e6-830b-4b68-a253-d48fa1cc02f2",
+          "Amount": 1000,
+          "Kind": "InitialCredit",
+          "EffectKey": "initial:6710c3e6-830b-4b68-a253-d48fa1cc02f2",
+          "OriginalChargeId": "",
+          "ActorId": "5a9c10e9-6e29-4f8f-8f00-e02f82bbadbc",
+          "Reason": "Initial credits at authorized account registration",
+          "OperationId": "7ab16474-de64-48d4-b152-930590e92255",
+          "UnitId": "",
+          "PostedUtc": "2026-11-28T01:19:06.192125-03:00"
+        }
+      ]
+    },
+    {
+      "Name": "SQL audit preserves actor and operation",
+      "Passed": true,
+      "Detail": [
+        {
+          "TerminalId": "DMP-FRESH-e31343fff38a4271",
+          "AuditId": "fd4cb4e9-6ab5-4f86-a749-d8de04b65e03",
+          "Kind": "CreateAccount",
+          "ActorId": "5a9c10e9-6e29-4f8f-8f00-e02f82bbadbc",
+          "ActorRole": 2,
+          "OperationId": "7ab16474-de64-48d4-b152-930590e92255",
+          "Reason": "Authorized new account; role=Operator; initialCredits=1000",
+          "SubjectId": "6710c3e6-830b-4b68-a253-d48fa1cc02f2",
+          "OccurredUtc": "2026-11-28T01:19:06.1769278-03:00"
+        }
+      ]
+    },
+    {
+      "Name": "All three protected DPAPI files unchanged",
+      "Passed": true,
+      "Detail": [
+        {
+          "Path": "fresh-demo.dpapi",
+          "Bytes": 790,
+          "Sha256": "6A0E9969B20DA5AF0005CC924FA59EB573D220AB4052DF378C989897FFE3A5B3",
+          "Unchanged": true
+        },
+        {
+          "Path": "identity.dpapi",
+          "Bytes": 422,
+          "Sha256": "7ED695C4BD68450B6FDEB28ED4AFDADDE0CA21EC8BACFF0654F3F54016E4B357",
+          "Unchanged": true
+        },
+        {
+          "Path": "synthetic-account.dpapi",
+          "Bytes": 278,
+          "Sha256": "3B7E415E4198568FB394CD6FCD0D6C6F8DEB015B5ED1C12799F7B3A6031132B0",
+          "Unchanged": true
+        }
+      ]
+    },
+    {
+      "Name": "Access and consumer writer-lock files are exclusively openable",
+      "Passed": true,
+      "Detail": [
+        {
+          "Path": "marketplace.accdb",
+          "ExclusiveOpen": true
+        },
+        {
+          "Path": "marketplace.accdb.writer.lock",
+          "ExclusiveOpen": true
+        }
+      ]
+    },
+    {
+      "Name": "Passive product cleanup completed without worker/provider/scroll watcher leak",
+      "Passed": true,
+      "Detail": {
+        "Utc": "2026-11-28T01:44:17.0058346-03:00",
+        "ConsumerPid": 30304,
+        "CleanupCompletedBeforeWatchdogShutdown": true,
+        "PendingWorkers": 0,
+        "OpenProviderSessions": 0,
+        "ScrollChromeRegistrations": 0
+      }
+    }
+  ],
+  "Passed": true,
+  "Scope": "Read-only selected-column snapshots after the manual interval and observed process exit. Only the confirmed native Admin-to-Operator registration occurred: one account and one initial credit1000. No zero-credit Super registration was attempted. Local LedgerRow export does not include ActorId; actor evidence is SQL ledger plus both audit exports, not an unrecorded local column. Not whole-database equivalence."
+}

@@ -1,0 +1,85 @@
+{
+  "Passed": false,
+  "Scenario": "functional-staff-operations",
+  "Pid": 30696,
+  "ElapsedMs": 1059,
+  "SafeError": "CheckFailure",
+  "Assertion": "Service result Validation",
+  "Steps": [
+    {
+      "Id": "login-adverse-adventurer-0",
+      "Passed": true,
+      "Utc": "2026-11-25T14:54:10.7889504+00:00",
+      "Evidence": {
+        "LastAuthenticationResult": 0,
+        "User": {
+          "UserId": "f361cb83-56d9-4309-8576-963a0c1d9287",
+          "Username": "adverse-adventurer",
+          "Role": 0
+        }
+      }
+    },
+    {
+      "Id": "login-neko-op-1",
+      "Passed": true,
+      "Utc": "2026-11-25T14:54:10.9223982+00:00",
+      "Evidence": {
+        "LastAuthenticationResult": 0,
+        "User": {
+          "UserId": "661cb739-51e9-46f2-80a2-33daabfe9160",
+          "Username": "neko-op",
+          "Role": 1
+        }
+      }
+    },
+    {
+      "Id": "actual-wpf-staff-supervisor-readonly",
+      "Passed": true,
+      "Utc": "2026-11-25T14:54:11.4124848+00:00",
+      "Evidence": {
+        "Supervisor": {
+          "Available": true,
+          "ConsumerPid": 30696,
+          "HostPid": 13232,
+          "ChildPid": 30696,
+          "RestartCount": 0,
+          "State": "Responding",
+          "ElapsedMs": 9,
+          "SafeError": null
+        },
+        "Unavailable": {
+          "Available": false,
+          "ConsumerPid": 30696,
+          "HostPid": null,
+          "ChildPid": null,
+          "RestartCount": 0,
+          "State": "Unavailable",
+          "ElapsedMs": 277,
+          "SafeError": "OperationCanceledException"
+        },
+        "Scope": "Actual normal StaffPage.ReadSupervisorAsync method used by visible button; separate matching Host, Ping/Status only. Missing endpoint is explicit synthetic parameter."
+      }
+    },
+    {
+      "Id": "operator-credit-bypass-denied",
+      "Passed": true,
+      "Utc": "2026-11-25T14:54:11.4293309+00:00",
+      "Evidence": {
+        "Code": 4
+      }
+    },
+    {
+      "Id": "login-neko-adm-4",
+      "Passed": true,
+      "Utc": "2026-11-25T14:54:11.5457525+00:00",
+      "Evidence": {
+        "LastAuthenticationResult": 0,
+        "User": {
+          "UserId": "029f12ad-3087-4325-bdd6-de81a37ef791",
+          "Username": "neko-adm",
+          "Role": 2
+        }
+      }
+    }
+  ]
+}

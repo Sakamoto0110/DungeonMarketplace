@@ -1,0 +1,44 @@
+{
+  "Utc": "2026-11-26T06:56:24.0630255+00:00",
+  "Checks": {
+    "Evidence75Exact": true,
+    "IdentityExact": true,
+    "SealMatchesJudge": true,
+    "TenUniqueRows": true,
+    "TenPass": true,
+    "NoMaterialFailure": true,
+    "VerdictCorrect": true,
+    "DesktopExact": true,
+    "MoveLedgerExact": true,
+    "SqlClosureExact": true,
+    "LoadedReleaseBindings16": true,
+    "RuntimeClosed": true
+  },
+  "IdentityFiles": [
+    {
+      "File": "independent-review.md",
+      "Expected": "1CF4478D69C78875B6DA4C30AE52FA8B6D1DA0AB6094AD294A3B5597D09BA655",
+      "Actual": "1CF4478D69C78875B6DA4C30AE52FA8B6D1DA0AB6094AD294A3B5597D09BA655"
+    },
+    {
+      "File": "disposition10.json",
+      "Expected": "AE3EED465986F39C1FF79B3F5A7C6CEF494F48E4A62F0DA26F58A2BDD9BE4597",
+      "Actual": "AE3EED465986F39C1FF79B3F5A7C6CEF494F48E4A62F0DA26F58A2BDD9BE4597"
+    },
+    {
+      "File": "final-verification.json",
+      "Expected": "8E003DB8C8F873E3A4714C1FBA2FFBE5122370B8AAB90B94361E09B4FF4374B6",
+      "Actual": "8E003DB8C8F873E3A4714C1FBA2FFBE5122370B8AAB90B94361E09B4FF4374B6"
+    },
+    {
+      "File": "evidence-manifest.json",
+      "Expected": "5334862855B4913258FB7B043B47421018A25CC20BA06BA4B7DB50F67DB2353C",
+      "Actual": "5334862855B4913258FB7B043B47421018A25CC20BA06BA4B7DB50F67DB2353C"
+    }
+  ],
+  "EvidenceFailures": [],
+  "ReportIdentitySha256": "CC34039A4A5FD4D526C1FB731E047DF26CF5CE8FF2233AE5249359F1C0E6B65A",
+  "Runtime": [],
+  "Verdict": "ACCEPTED_SCOPED_ORGANIZATION_ADOPTION_FINAL12",
+  "Passed": true
+}

@@ -1,0 +1,71 @@
+{
+  "Id": "reopened-wallet-history",
+  "Passed": true,
+  "Utc": "2026-11-25T13:37:05.2280598+00:00",
+  "Evidence": {
+    "Wallet": {
+      "UserId": "ffa0fae5-6d4c-4edc-a2ac-97ff18e46dcf",
+      "PostedCredits": 945,
+      "HeldCredits": 0,
+      "AvailableCredits": 945
+    },
+    "History": [
+      {
+        "PurchaseId": "9e4e4458-e2c8-497f-8d56-cf4ef7f20e20",
+        "UserId": "ffa0fae5-6d4c-4edc-a2ac-97ff18e46dcf",
+        "SlotId": "cac6ac36-eb15-4119-882d-857561a83bd6",
+        "RequestedQuantity": 3,
+        "State": 2,
+        "Units": [
+          {
+            "UnitId": "6f2b7328-2c66-4d21-8393-c6787c329628",
+            "UnitIndex": 1,
+            "AttemptId": "7aee802b-fac7-47d3-89b4-3856eac9352a",
+            "State": 2,
+            "UnitPriceCredits": 10
+          },
+          {
+            "UnitId": "b1493e63-3906-4047-8f0c-dc5a5ebe04a5",
+            "UnitIndex": 2,
+            "AttemptId": "81053828-8461-441f-a6d8-75a76f78831a",
+            "State": 2,
+            "UnitPriceCredits": 10
+          },
+          {
+            "UnitId": "23fe97d4-67eb-493c-a80f-4938fd3c8436",
+            "UnitIndex": 3,
+            "AttemptId": "188f4c74-99da-430d-a790-9f70ccd07961",
+            "State": 2,
+            "UnitPriceCredits": 10
+          }
+        ],
+        "CreatedUtc": "2026-11-25T13:34:57.3353788+00:00",
+        "UpdatedUtc": "2026-11-25T13:35:02.6895343+00:00",
+        "AuthorizedTotalCredits": 30,
+        "PostedTotalCredits": 30,
+        "HeldTotalCredits": 0
+      },
+      {
+        "PurchaseId": "7ab91c58-e366-4842-bad9-2f483b5d4655",
+        "UserId": "ffa0fae5-6d4c-4edc-a2ac-97ff18e46dcf",
+        "SlotId": "5bc6665a-69f5-4c36-b2b6-83af111dfb7d",
+        "RequestedQuantity": 1,
+        "State": 2,
+        "Units": [
+          {
+            "UnitId": "7374583c-f8e9-4f53-b377-617d519c927b",
+            "UnitIndex": 1,
+            "AttemptId": "1ddfbda1-4649-424f-aa03-85ed0077320f",
+            "State": 2,
+            "UnitPriceCredits": 25
+          }
+        ],
+        "CreatedUtc": "2026-11-25T13:35:06.1476613+00:00",
+        "UpdatedUtc": "2026-11-25T13:35:06.3223819+00:00",
+        "AuthorizedTotalCredits": 25,
+        "PostedTotalCredits": 25,
+        "HeldTotalCredits": 0
+      }
+    ]
+  }
+}

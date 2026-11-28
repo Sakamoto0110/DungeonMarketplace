@@ -1,0 +1,43 @@
+<?xml version='1.0' encoding='utf-8'?>
+<evaluation>
+  <qa_pair>
+    <question>Using only the sealed final09 MCP inventory/accounts/history snapshot for DMP-FRESH-f5b8eebb3d8a4fe7 (captured before the owner handoff; complete six-account and eleven-history-row results), identify the common-profile beneficiary of the explicit37-credit registration entry, distinct from the fixed public welcome. Return only the username.</question>
+    <answer>history-initial</answer>
+  </qa_pair>
+  <qa_pair>
+    <question>Using only the sealed final09 MCP inventory/accounts/history snapshot for DMP-FRESH-f5b8eebb3d8a4fe7 (captured before the owner handoff; complete six-account and eleven-history-row results), follow the partial refund to its original unit charge, then confirm the beneficiary's common account. Return only that beneficiary username.</question>
+    <answer>history-customer</answer>
+  </qa_pair>
+  <qa_pair>
+    <question>Using only the sealed final09 MCP inventory/accounts/history snapshot for DMP-FRESH-f5b8eebb3d8a4fe7 (captured before the owner handoff; complete six-account and eleven-history-row results), compare the two delivered Spring units' original prices with the corresponding catalog price in inventory. How many credits would be overcharged by repricing both units at that later price? Return one integer.</question>
+    <answer>38</answer>
+  </qa_pair>
+  <qa_pair>
+    <question>Using only the sealed final09 MCP inventory/accounts/history snapshot for DMP-FRESH-f5b8eebb3d8a4fe7 (captured before the owner handoff; complete six-account and eleven-history-row results), identify the public-welcome buyer, aggregate their actual posted purchase charges and subtract the linked refund, excluding withdrawal summaries and credit grants. What net purchase cost remains? Return one integer.</question>
+    <answer>96</answer>
+  </qa_pair>
+  <qa_pair>
+    <question>Using only the sealed final09 MCP inventory/accounts/history snapshot for DMP-FRESH-f5b8eebb3d8a4fe7 (captured before the owner handoff; complete six-account and eleven-history-row results), derive the public-welcome buyer's posted balance from ledger movements and then subtract the unresolved original reservation, cross-checking the held physical position. What available credit remains? Return one integer.</question>
+    <answer>919</answer>
+  </qa_pair>
+  <qa_pair>
+    <question>Using only the sealed final09 MCP inventory/accounts/history snapshot for DMP-FRESH-f5b8eebb3d8a4fe7 (captured before the owner handoff; complete six-account and eleven-history-row results), cross-check the buyer account and the Spring withdrawal with known no physical effect. How many posted debit credits belong to its S2 position, excluding zero-amount withdrawal summaries? Return one integer.</question>
+    <answer>0</answer>
+  </qa_pair>
+  <qa_pair>
+    <question>Using only the sealed final09 MCP inventory/accounts/history snapshot for DMP-FRESH-f5b8eebb3d8a4fe7 (captured before the owner handoff; complete six-account and eleven-history-row results), locate the physical Spring with an unresolved reservation and inspect its original multiunit withdrawal. Which one-based unit index was released with neither debit nor held credits? Return one integer.</question>
+    <answer>2</answer>
+  </qa_pair>
+  <qa_pair>
+    <question>Using only the sealed final09 MCP inventory/accounts/history snapshot for DMP-FRESH-f5b8eebb3d8a4fe7 (captured before the owner handoff; complete six-account and eleven-history-row results), find the actor responsible for the manual positive credit adjustment and verify the persisted account has the Administrator role rather than inferring it from a display name. Return only the username.</question>
+    <answer>neko-adm</answer>
+  </qa_pair>
+  <qa_pair>
+    <question>Using only the sealed final09 MCP inventory/accounts/history snapshot for DMP-FRESH-f5b8eebb3d8a4fe7 (captured before the owner handoff; complete six-account and eleven-history-row results), identify the delivered door transaction through the physical Locker inventory and original withdrawal detail, then cross-check its buyer account. What frozen per-unit price was charged? Return one integer.</question>
+    <answer>80</answer>
+  </qa_pair>
+  <qa_pair>
+    <question>Using only the sealed final09 MCP inventory/accounts/history snapshot for DMP-FRESH-f5b8eebb3d8a4fe7 (captured before the owner handoff; complete six-account and eleven-history-row results), compare all Superuser accounts with complete credit history. Which non-seeded Superuser has no ledger event because its manual registration used zero initial credit? Return only the username.</question>
+    <answer>history-zero-super</answer>
+  </qa_pair>
+</evaluation>

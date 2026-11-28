@@ -1,0 +1,921 @@
+{
+  "GeneratedUtc": "2026-11-25T00:22:19.901146+00:00",
+  "RunId": "core-sync-fix-attempt-02",
+  "Scope": "Exact canonical business/queue/receipt/stream proofs; no protected email or credential material.",
+  "Cases": [
+    {
+      "Id": "B02-WELCOME",
+      "Evidence": {
+        "FirstUser": "183676fc-6e63-43fe-bb63-916dc67a54a9",
+        "SecondUser": "51b2be30-cca0-488c-aa3b-eabdc2d8b4cc",
+        "PostedPerUser": 1000,
+        "WelcomeEffects": 2,
+        "SqlReceipts": 7,
+        "DistinctSaltAndVerifier": true,
+        "NoSecretInEvents": true,
+        "Counts": {
+          "Terminal": "DMP-1b7334a2dac7c5c99fb18a64",
+          "Ledger": 2,
+          "Holds": 0,
+          "OnHand": 0,
+          "OutboxPending": 0,
+          "OutboxConflicts": 0,
+          "ActuationCommands": 0,
+          "ReadOnlyProbes": 0
+        }
+      }
+    },
+    {
+      "Id": "X17-PARTIAL",
+      "Evidence": {
+        "Purchase": "df8689ed-7501-4cc1-bc90-f6e828db229c",
+        "UnknownAttempt": "448a6058-e0d2-425a-80b2-0a2a72a00628",
+        "Before": {
+          "UserId": "47f46d4a-10c9-4ead-8673-85dab8de6982",
+          "PostedCredits": 990,
+          "HeldCredits": 10,
+          "AvailableCredits": 980
+        },
+        "After": {
+          "UserId": "47f46d4a-10c9-4ead-8673-85dab8de6982",
+          "PostedCredits": 980,
+          "HeldCredits": 0,
+          "AvailableCredits": 980
+        },
+        "OnHand": 1,
+        "Resolution": "34ac72a2-0a5d-40a2-a9a5-cabd925a9559",
+        "ActuationCommands": 2,
+        "ReadOnlyProbes": 0,
+        "SqlLedgerRows": 3,
+        "Counts": {
+          "Terminal": "DMP-87eb0476b197b67fd726e912",
+          "Ledger": 3,
+          "Holds": 0,
+          "OnHand": 1,
+          "OutboxPending": 0,
+          "OutboxConflicts": 0,
+          "ActuationCommands": 2,
+          "ReadOnlyProbes": 0
+        }
+      }
+    },
+    {
+      "Id": "I02-STAFF",
+      "Evidence": {
+        "SeedPreservedPassword": true,
+        "SeedPreservedRole": "Common",
+        "SnapshotReadMs": 0,
+        "Algorithm": "PBKDF2-SHA256",
+        "Version": 1,
+        "Iterations": 600000,
+        "LegacyVerificationIterations": 120000,
+        "ProfileMs": [
+          59,
+          60,
+          59
+        ],
+        "MedianProfileMs": 59,
+        "WorkFactorScope": "Demo interactive default; actual timing, no test acceleration of password hashing",
+        "WelcomeEntries": 1
+      }
+    },
+    {
+      "Id": "I04-KEYS",
+      "Evidence": {
+        "RotatedVersion": 2,
+        "DatabaseAuthorityVersionAfterFailedCandidate": 2,
+        "MissingKeysFailedClosed": true,
+        "CanonicalCollisionPreserved": true,
+        "PairedBackupRestore": true,
+        "PostedCredits": 1000
+      }
+    },
+    {
+      "Id": "T03-CLAIMS",
+      "Evidence": {
+        "ProviderClaims": [
+          "username",
+          "email-index",
+          "board-address",
+          "welcome-effect",
+          "stream-version",
+          "unit-attempt",
+          "unit-hold"
+        ],
+        "SecondProcessExit": 17,
+        "DifferentPathSameTerminalDenied": true,
+        "AbandonedWriterReacquired": true,
+        "SqlPhysicalAliasRejected": true,
+        "Purchase": "3a83a9aa-c3bb-4a49-9592-bc2a6548e156",
+        "Counts": {
+          "Terminal": "DMP-e144ea3a0ba3658c10c46a0b",
+          "Ledger": 2,
+          "Holds": 0,
+          "OnHand": 2,
+          "OutboxPending": 0,
+          "OutboxConflicts": 0,
+          "ActuationCommands": 1,
+          "ReadOnlyProbes": 0
+        }
+      }
+    },
+    {
+      "Id": "T03-SCHEMA",
+      "Evidence": {
+        "Variants": [
+          {
+            "Kind": "Version",
+            "OpenRejected": true,
+            "WriterLeaseReleased": true,
+            "ActuationCommands": 0
+          },
+          {
+            "Kind": "Fingerprint",
+            "OpenRejected": true,
+            "WriterLeaseReleased": true,
+            "ActuationCommands": 0
+          },
+          {
+            "Kind": "StockMovementDivergence",
+            "StartupRejected": true,
+            "ActuationCommands": 0
+          },
+          {
+            "Kind": "RemoteVersion",
+            "ApplyRejected": true,
+            "RemoteEffects": 0
+          }
+        ]
+      }
+    },
+    {
+      "Id": "B04-INVENTORY",
+      "Evidence": {
+        "ImportedProduct": "03bc1244-07a3-4330-bb33-0bdf04aeb919",
+        "Exemplar": "5a741413-7b7a-40fb-839d-9a6425de6493",
+        "InitialStockAfterImport": 0,
+        "PlacedLocker": "e12cf5ac-f669-43d3-b406-bd2f46cab22e",
+        "ReplenishedOnHand": 5,
+        "Counts": {
+          "Terminal": "DMP-040256854973aaa6b2d57ee8",
+          "Ledger": 1,
+          "Holds": 0,
+          "OnHand": 6,
+          "OutboxPending": 0,
+          "OutboxConflicts": 0,
+          "ActuationCommands": 0,
+          "ReadOnlyProbes": 0
+        }
+      }
+    },
+    {
+      "Id": "B05-CONCURRENT",
+      "Evidence": {
+        "WalletRaceCodes": [
+          "Succeeded",
+          "InsufficientCredit"
+        ],
+        "SlotRaceCodes": [
+          "Succeeded",
+          "InsufficientStock"
+        ],
+        "ReplayPurchase": "e3fe2283-145e-4f1a-a069-7b510cffd590",
+        "ActuationCommands": 3,
+        "BeforeInvalidRequests": {
+          "Terminal": "DMP-275bd88ec1427c36d3a273ea",
+          "Ledger": 2,
+          "Holds": 0,
+          "OnHand": 1,
+          "OutboxPending": 24,
+          "OutboxConflicts": 0,
+          "ActuationCommands": 1,
+          "ReadOnlyProbes": 0
+        },
+        "HealthyAfterInvalidRequests": true
+      }
+    },
+    {
+      "Id": "W01-NUMERIC",
+      "Evidence": {
+        "ExactMaximumPrice": 9223372036854775807,
+        "RejectedAvailableThreeRequestFour": true,
+        "QuoteRevalidation": true,
+        "NoActuation": true,
+        "FinalPrice": 11,
+        "Projection": {
+          "Receipts": 12,
+          "LedgerEntries": 1,
+          "ActiveHeldCredits": 0,
+          "PostedCredits": 1000,
+          "OnHand": 3,
+          "Attempts": 0,
+          "Resolutions": 0,
+          "Audits": 11,
+          "ExactEventBytesAndHashes": true,
+          "StreamVersions": {
+            "account:26cd4bf0-7535-4ae5-854a-6515e1dc1548": 1,
+            "account:2ff43999-152c-4cf8-966b-9eedca8661f1": 1,
+            "account:9a69547d-a8da-498a-a2f9-23b60fa3e00a": 1,
+            "account:d184a92b-16bd-487b-a236-228e811dfba8": 1,
+            "product:03e0e42a-e721-46c1-812d-cb5650a3625f": 5,
+            "slot:6f0e3580-32f5-4eac-8f46-a9cf371e933b": 2,
+            "wallet:9a69547d-a8da-498a-a2f9-23b60fa3e00a": 1
+          },
+          "ActuationCommands": 0,
+          "ReadOnlyProbes": 0
+        }
+      }
+    },
+    {
+      "Id": "W05-REFUND",
+      "Evidence": {
+        "Purchase": "46c1613b-9244-486c-8dcc-ddc86f9e64bd",
+        "OriginalCharge": "5b84428e-c7ca-4353-b2d0-6a0c79e43fe7",
+        "Refund": "65a88045-c866-45be-93ee-a36c7afb4b7d",
+        "Posted": 1000,
+        "OnHand": 2,
+        "HistoricalPostedTotal": 10,
+        "Counts": {
+          "Terminal": "DMP-c4110fe18ff45c17102124d8",
+          "Ledger": 4,
+          "Holds": 0,
+          "OnHand": 2,
+          "OutboxPending": 0,
+          "OutboxConflicts": 0,
+          "ActuationCommands": 1,
+          "ReadOnlyProbes": 0
+        }
+      }
+    },
+    {
+      "Id": "D10-ROLES",
+      "Evidence": {
+        "Branches": [
+          {
+            "Role": "Operator",
+            "Outcome": "Fulfilled",
+            "Kind": "Spring",
+            "PostedCredits": 990,
+            "HeldCredits": 0,
+            "ActuationCommands": 1
+          },
+          {
+            "Role": "Operator",
+            "Outcome": "NoEffect",
+            "Kind": "Spring",
+            "PostedCredits": 1000,
+            "HeldCredits": 0,
+            "ActuationCommands": 1
+          },
+          {
+            "Role": "Administrator",
+            "Outcome": "Fulfilled",
+            "Kind": "Locker",
+            "PostedCredits": 990,
+            "HeldCredits": 0,
+            "ActuationCommands": 1
+          },
+          {
+            "Role": "Administrator",
+            "Outcome": "NoEffect",
+            "Kind": "Locker",
+            "PostedCredits": 1000,
+            "HeldCredits": 0,
+            "ActuationCommands": 1
+          },
+          {
+            "Role": "Superuser",
+            "Outcome": "Fulfilled",
+            "Kind": "Spring",
+            "PostedCredits": 990,
+            "HeldCredits": 0,
+            "ActuationCommands": 1
+          },
+          {
+            "Role": "Superuser",
+            "Outcome": "NoEffect",
+            "Kind": "Spring",
+            "PostedCredits": 1000,
+            "HeldCredits": 0,
+            "ActuationCommands": 1
+          }
+        ],
+        "LockerContentNegative": true,
+        "AcceptedUncollectedLocker": true,
+        "KnownNoSendActuationCount": 0
+      }
+    },
+    {
+      "Id": "X08-LOCAL-FAILURES",
+      "Evidence": {
+        "Variants": [
+          {
+            "Cut": "Admit",
+            "Before": {
+              "Terminal": "DMP-b50c2d31a5bad1d8f3580d70",
+              "Ledger": 1,
+              "Holds": 0,
+              "OnHand": 3,
+              "OutboxPending": 0,
+              "OutboxConflicts": 0,
+              "ActuationCommands": 0,
+              "ReadOnlyProbes": 0
+            },
+            "After": {
+              "Terminal": "DMP-b50c2d31a5bad1d8f3580d70",
+              "Ledger": 1,
+              "Holds": 0,
+              "OnHand": 3,
+              "OutboxPending": 0,
+              "OutboxConflicts": 0,
+              "ActuationCommands": 0,
+              "ReadOnlyProbes": 0
+            },
+            "Wallet": {
+              "UserId": "5c97ee04-847c-4dd6-a462-eb38f727a8fc",
+              "PostedCredits": 1000,
+              "HeldCredits": 0,
+              "AvailableCredits": 1000
+            }
+          },
+          {
+            "Cut": "MarkDispatch",
+            "Before": {
+              "Terminal": "DMP-4c719d96c57db33f57833ef0",
+              "Ledger": 1,
+              "Holds": 0,
+              "OnHand": 3,
+              "OutboxPending": 0,
+              "OutboxConflicts": 0,
+              "ActuationCommands": 0,
+              "ReadOnlyProbes": 0
+            },
+            "After": {
+              "Terminal": "DMP-4c719d96c57db33f57833ef0",
+              "Ledger": 1,
+              "Holds": 0,
+              "OnHand": 3,
+              "OutboxPending": 0,
+              "OutboxConflicts": 0,
+              "ActuationCommands": 0,
+              "ReadOnlyProbes": 0
+            },
+            "Wallet": {
+              "UserId": "4eec9fa1-b9c4-41a3-8803-eb6eb7e15706",
+              "PostedCredits": 1000,
+              "HeldCredits": 0,
+              "AvailableCredits": 1000
+            }
+          },
+          {
+            "Cut": "Disposition",
+            "Before": {
+              "Terminal": "DMP-0cecca2b7b69e3c775c97735",
+              "Ledger": 1,
+              "Holds": 0,
+              "OnHand": 3,
+              "OutboxPending": 0,
+              "OutboxConflicts": 0,
+              "ActuationCommands": 0,
+              "ReadOnlyProbes": 0
+            },
+            "After": {
+              "Terminal": "DMP-0cecca2b7b69e3c775c97735",
+              "Ledger": 1,
+              "Holds": 1,
+              "OnHand": 3,
+              "OutboxPending": 0,
+              "OutboxConflicts": 0,
+              "ActuationCommands": 1,
+              "ReadOnlyProbes": 0
+            },
+            "Wallet": {
+              "UserId": "39df7b55-9a4e-44b6-a4e9-6d448e24ceb1",
+              "PostedCredits": 1000,
+              "HeldCredits": 10,
+              "AvailableCredits": 990
+            }
+          }
+        ]
+      }
+    },
+    {
+      "Id": "O03-LIFETIME",
+      "Evidence": {
+        "UiCancellation": "Detached",
+        "RecoveryDeniedWhileActive": true,
+        "ShutdownMs": 65,
+        "BeforeLate": {
+          "UserId": "64f2242e-6aab-4f40-9500-76140d1bfe2d",
+          "PostedCredits": 980,
+          "HeldCredits": 0,
+          "AvailableCredits": 980
+        },
+        "AfterLate": {
+          "UserId": "64f2242e-6aab-4f40-9500-76140d1bfe2d",
+          "PostedCredits": 980,
+          "HeldCredits": 10,
+          "AvailableCredits": 970
+        },
+        "ActuationCommands": 3,
+        "ReadOnlyProbes": 0
+      }
+    },
+    {
+      "Id": "SY01",
+      "Evidence": {
+        "Purchase": "c2224e9a-54f2-4418-afcb-13f87b50c9fa",
+        "Projection": {
+          "Receipts": 32,
+          "LedgerEntries": 4,
+          "ActiveHeldCredits": 0,
+          "PostedCredits": 970,
+          "OnHand": 0,
+          "Attempts": 3,
+          "Resolutions": 0,
+          "Audits": 17,
+          "ExactEventBytesAndHashes": true,
+          "StreamVersions": {
+            "account:433f0b9c-68ac-4a40-bf10-e7f7300a348f": 1,
+            "account:54a9370b-fa18-4e5b-b34a-079a9781751e": 1,
+            "account:5776c001-f9eb-453d-8af0-876e480acce0": 1,
+            "account:855ebf6e-9a22-45b2-8e5e-9508e0f63449": 1,
+            "product:03e0e42a-e721-46c1-812d-cb5650a3625f": 3,
+            "purchase:c2224e9a-54f2-4418-afcb-13f87b50c9fa": 7,
+            "slot:3689e9e1-d6fe-46c0-9a9f-422849ab8bde": 10,
+            "wallet:54a9370b-fa18-4e5b-b34a-079a9781751e": 8
+          },
+          "ActuationCommands": 3,
+          "ReadOnlyProbes": 0
+        },
+        "DurableLastSuccess": true
+      }
+    },
+    {
+      "Id": "SY02",
+      "Evidence": {
+        "Purchase": "b0472cfe-d75f-4a28-86bd-731874fd7274",
+        "OfflinePending": 10,
+        "RemoteReceiptsBefore": 10,
+        "Projection": {
+          "Receipts": 20,
+          "LedgerEntries": 2,
+          "ActiveHeldCredits": 0,
+          "PostedCredits": 990,
+          "OnHand": 2,
+          "Attempts": 1,
+          "Resolutions": 0,
+          "Audits": 13,
+          "ExactEventBytesAndHashes": true,
+          "StreamVersions": {
+            "account:26dca782-db19-485e-8bf2-af2052cf2698": 1,
+            "account:99cf029b-6cc6-47ed-8dcb-b3cb9f7bead9": 1,
+            "account:c8d6ca78-774f-44f9-8f9e-a99611ca3d59": 1,
+            "account:e35d1fb6-9ea4-453c-a388-0e2cc38b05e5": 1,
+            "product:03e0e42a-e721-46c1-812d-cb5650a3625f": 3,
+            "purchase:b0472cfe-d75f-4a28-86bd-731874fd7274": 3,
+            "slot:c719cd4a-da9a-4f13-b7a0-1c2cfe29ec9d": 6,
+            "wallet:99cf029b-6cc6-47ed-8dcb-b3cb9f7bead9": 4
+          },
+          "ActuationCommands": 1,
+          "ReadOnlyProbes": 0
+        },
+        "FaultBoundary": "Client only; shared SQL kept running"
+      }
+    },
+    {
+      "Id": "SY03",
+      "Evidence": {
+        "PendingAfterInjectedCut": 2,
+        "Group": "2e62c2ed-b79d-4656-9db4-4704774b04b1",
+        "Projection": {
+          "Receipts": 5,
+          "LedgerEntries": 1,
+          "ActiveHeldCredits": 0,
+          "PostedCredits": 1000,
+          "OnHand": 0,
+          "Attempts": 0,
+          "Resolutions": 0,
+          "Audits": 4,
+          "ExactEventBytesAndHashes": true,
+          "StreamVersions": {
+            "account:34f35969-40d8-4c8d-a989-56e956a78f64": 1,
+            "account:767f14cd-543a-4722-9042-b6ff9b55c58c": 1,
+            "account:94bb7813-2afb-47f0-8191-ccb145ac0c0e": 1,
+            "account:fa1fe8ea-369c-4ac0-9c86-7cbdb5c5dd0b": 1,
+            "wallet:94bb7813-2afb-47f0-8191-ccb145ac0c0e": 1
+          },
+          "ActuationCommands": 0,
+          "ReadOnlyProbes": 0
+        }
+      }
+    },
+    {
+      "Id": "SY04",
+      "Evidence": {
+        "Purchase": "b2f714f6-709a-4e8a-9b58-3247ef22e0fb",
+        "PendingAfterLostAck": 4,
+        "ChargeEffects": 1,
+        "Projection": {
+          "Receipts": 20,
+          "LedgerEntries": 2,
+          "ActiveHeldCredits": 0,
+          "PostedCredits": 990,
+          "OnHand": 2,
+          "Attempts": 1,
+          "Resolutions": 0,
+          "Audits": 13,
+          "ExactEventBytesAndHashes": true,
+          "StreamVersions": {
+            "account:13189ce1-bb6c-4f90-bdd3-39ccf3fdc33e": 1,
+            "account:475d632c-5ac6-4aa5-b434-e20ba86932ec": 1,
+            "account:4831950c-29d4-4809-96a1-74c58ae14a38": 1,
+            "account:ceca937c-84a2-4c86-837d-b6079f60b697": 1,
+            "product:03e0e42a-e721-46c1-812d-cb5650a3625f": 3,
+            "purchase:b2f714f6-709a-4e8a-9b58-3247ef22e0fb": 3,
+            "slot:a889b71a-1bfc-4b80-80a9-1bc4f6b710c4": 6,
+            "wallet:13189ce1-bb6c-4f90-bdd3-39ccf3fdc33e": 4
+          },
+          "ActuationCommands": 1,
+          "ReadOnlyProbes": 0
+        }
+      }
+    },
+    {
+      "Id": "SY05",
+      "Evidence": {
+        "LeaseId": "e80f6fb3-2679-4371-a88f-8a729b77e505",
+        "ClaimedEvents": 1,
+        "Projection": {
+          "Receipts": 5,
+          "LedgerEntries": 1,
+          "ActiveHeldCredits": 0,
+          "PostedCredits": 1000,
+          "OnHand": 0,
+          "Attempts": 0,
+          "Resolutions": 0,
+          "Audits": 4,
+          "ExactEventBytesAndHashes": true,
+          "StreamVersions": {
+            "account:195a2f09-7e62-422e-9e87-daae9f8b65c5": 1,
+            "account:47fddebd-da17-49db-b52e-746a965836d1": 1,
+            "account:7bc6b79c-b4c1-439e-b9be-36bc4d64601e": 1,
+            "account:c851baaa-27e3-4405-ac5b-d9a30dc06de6": 1,
+            "wallet:195a2f09-7e62-422e-9e87-daae9f8b65c5": 1
+          },
+          "ActuationCommands": 0,
+          "ReadOnlyProbes": 0
+        }
+      }
+    },
+    {
+      "Id": "SY06",
+      "Evidence": {
+        "Purchase": "82d8d076-e749-4626-94ad-00b22aef532b",
+        "RecoveryExtraActuationCommands": 0,
+        "Projection": {
+          "Receipts": 29,
+          "LedgerEntries": 2,
+          "ActiveHeldCredits": 10,
+          "PostedCredits": 990,
+          "OnHand": 2,
+          "Attempts": 2,
+          "Resolutions": 0,
+          "Audits": 16,
+          "ExactEventBytesAndHashes": true,
+          "StreamVersions": {
+            "account:1d87c5f0-7807-4971-abaf-9633ba1d805e": 1,
+            "account:4a6c1e14-1f26-41fd-b042-02149037dcf9": 1,
+            "account:76462d1d-1e22-4d63-8f06-d7e75a97e74b": 1,
+            "account:f0f37fda-6e85-402e-9bda-723761646728": 1,
+            "product:03e0e42a-e721-46c1-812d-cb5650a3625f": 3,
+            "purchase:82d8d076-e749-4626-94ad-00b22aef532b": 6,
+            "slot:c6b13ff5-7a48-4c6a-b5d3-4fa446a73e9f": 9,
+            "wallet:f0f37fda-6e85-402e-9bda-723761646728": 7
+          },
+          "ActuationCommands": 2,
+          "ReadOnlyProbes": 0
+        }
+      }
+    },
+    {
+      "Id": "SY07",
+      "Evidence": {
+        "DuplicateAlreadyApplied": true,
+        "ChangedPayloadConflict": true,
+        "Projection": {
+          "Receipts": 5,
+          "LedgerEntries": 1,
+          "ActiveHeldCredits": 0,
+          "PostedCredits": 1000,
+          "OnHand": 0,
+          "Attempts": 0,
+          "Resolutions": 0,
+          "Audits": 4,
+          "ExactEventBytesAndHashes": true,
+          "StreamVersions": {
+            "account:05531fe1-d4d2-4d2b-ba6f-795892509ac3": 1,
+            "account:c17a52e1-d729-442f-86da-1fdaa09f84a3": 1,
+            "account:cf729074-de00-4100-8785-ffe0328d8353": 1,
+            "account:ea0f5b90-9b2f-4db8-9b2e-c551888757ff": 1,
+            "wallet:ea0f5b90-9b2f-4db8-9b2e-c551888757ff": 1
+          },
+          "ActuationCommands": 0,
+          "ReadOnlyProbes": 0
+        }
+      }
+    },
+    {
+      "Id": "SY08",
+      "Evidence": {
+        "QuarantinedTransaction": "9bbe2538-e99a-4eaa-9844-5fb595b1aa19",
+        "IndependentUser": "365849ec-f426-4ac9-b61b-40fcc36787f9",
+        "ConflictEvents": 1,
+        "ApprovedRetry": true,
+        "OriginalBytesUnchanged": true,
+        "Projection": {
+          "Receipts": 10,
+          "LedgerEntries": 4,
+          "ActiveHeldCredits": 0,
+          "PostedCredits": 2030,
+          "OnHand": 0,
+          "Attempts": 0,
+          "Resolutions": 0,
+          "Audits": 8,
+          "ExactEventBytesAndHashes": true,
+          "StreamVersions": {
+            "account:365849ec-f426-4ac9-b61b-40fcc36787f9": 1,
+            "account:4c511f5e-53c8-4997-9ab1-9157ddacf007": 1,
+            "account:834979b3-7c60-406a-9d7f-41bd243217be": 1,
+            "account:dd7111d5-2e59-4c85-9f5a-95557b8cc1ce": 1,
+            "account:e488c997-8865-4fab-a148-0bba05793bc4": 1,
+            "audit:27dbdcf1-928c-4c81-883b-3c0ceb684fe8": 1,
+            "wallet:365849ec-f426-4ac9-b61b-40fcc36787f9": 1,
+            "wallet:4c511f5e-53c8-4997-9ab1-9157ddacf007": 3
+          },
+          "ActuationCommands": 0,
+          "ReadOnlyProbes": 0
+        }
+      }
+    },
+    {
+      "Id": "SY09",
+      "Evidence": {
+        "LocalPendingAfterRemoteCommit": 1,
+        "RemotePostedBeforeRetry": 1005,
+        "Projection": {
+          "Receipts": 6,
+          "LedgerEntries": 2,
+          "ActiveHeldCredits": 0,
+          "PostedCredits": 1005,
+          "OnHand": 0,
+          "Attempts": 0,
+          "Resolutions": 0,
+          "Audits": 5,
+          "ExactEventBytesAndHashes": true,
+          "StreamVersions": {
+            "account:39fe170d-ac23-4719-9f23-cf64903ba74a": 1,
+            "account:5354c10b-13d3-4ceb-a3f9-46cabb2123e4": 1,
+            "account:7db9c174-e1cb-42a5-8479-8b159fe72b65": 1,
+            "account:b2940b35-6e74-4f20-a990-6285421f02eb": 1,
+            "wallet:5354c10b-13d3-4ceb-a3f9-46cabb2123e4": 2
+          },
+          "ActuationCommands": 0,
+          "ReadOnlyProbes": 0
+        },
+        "RelatedPhysicalCommitCuts": "X08-LOCAL-FAILURES"
+      }
+    },
+    {
+      "Id": "SY10",
+      "Evidence": {
+        "DeferredEvents": 2,
+        "NoOverlappingSender": true,
+        "TickMaxGroups": 2,
+        "NormalIntervalSeconds": 120,
+        "QualificationTimerOverrideMs": 10,
+        "SchedulerCalls": 2,
+        "Projection": {
+          "Receipts": 7,
+          "LedgerEntries": 2,
+          "ActiveHeldCredits": 0,
+          "PostedCredits": 2000,
+          "OnHand": 0,
+          "Attempts": 0,
+          "Resolutions": 0,
+          "Audits": 5,
+          "ExactEventBytesAndHashes": true,
+          "StreamVersions": {
+            "account:2c7ce207-d8c3-4d80-a0e3-c2dc14851c39": 1,
+            "account:5a02fd48-f06e-481a-b679-759a93e2186f": 1,
+            "account:9ba48dac-602f-4d93-a940-a154ca092455": 1,
+            "account:bb23ae85-9562-4386-b364-13c0bbcf220d": 1,
+            "account:fd81fefb-b748-4454-9fef-1dc590bfae65": 1,
+            "wallet:2c7ce207-d8c3-4d80-a0e3-c2dc14851c39": 1,
+            "wallet:fd81fefb-b748-4454-9fef-1dc590bfae65": 1
+          },
+          "ActuationCommands": 0,
+          "ReadOnlyProbes": 0
+        },
+        "TimerUser": "ae9d77fc-3b41-4ee0-b383-92dc328e91a9"
+      }
+    },
+    {
+      "Id": "SYNC-SCHEMA",
+      "Evidence": {
+        "UnsupportedEnvelopeRejected": true,
+        "UnsupportedPayloadRejected": true,
+        "NullCollectionsRejected": true,
+        "CallerByteAndListMutationIsolated": true,
+        "Projection": {
+          "Receipts": 5,
+          "LedgerEntries": 1,
+          "ActiveHeldCredits": 0,
+          "PostedCredits": 1000,
+          "OnHand": 0,
+          "Attempts": 0,
+          "Resolutions": 0,
+          "Audits": 4,
+          "ExactEventBytesAndHashes": true,
+          "StreamVersions": {
+            "account:23ebe9eb-24f9-4b39-a352-3afea85662b7": 1,
+            "account:2671e001-bc11-4a1f-9db6-4cccb36ac072": 1,
+            "account:7251828b-e018-400e-86d8-018df497b918": 1,
+            "account:8b43613d-7470-4b75-93c4-cda59e8710cd": 1,
+            "wallet:23ebe9eb-24f9-4b39-a352-3afea85662b7": 1
+          },
+          "ActuationCommands": 0,
+          "ReadOnlyProbes": 0
+        }
+      }
+    },
+    {
+      "Id": "SYNC-BACKLOG",
+      "Evidence": {
+        "Cases": [
+          {
+            "BlockedStreams": 4096,
+            "OriginalEvents": 8193,
+            "IndependentSequence": 8203,
+            "TicksToIndependent": 33,
+            "TickElapsedMs": [
+              4280,
+              4130,
+              4030,
+              4036,
+              3911,
+              4098,
+              4209,
+              4120,
+              4093,
+              4115,
+              4184,
+              4108,
+              4165,
+              4127,
+              4158,
+              3977,
+              3959,
+              3901,
+              3977,
+              3940,
+              3797,
+              3958,
+              3921,
+              3999,
+              3859,
+              3916,
+              3838,
+              3826,
+              3802,
+              3926,
+              3947,
+              4367,
+              159
+            ],
+            "ConcurrentReadMs": 48,
+            "ConcurrentAdmissionMs": 388,
+            "TickBoundMs": 5000,
+            "ReadBoundMs": 2500,
+            "AdmissionBoundMs": 3000,
+            "BlockedOriginalBytesUnchanged": true,
+            "RepairWrap": true,
+            "RepairWrapTicks": 1,
+            "RepairWrapBoundTicks": 3,
+            "ParentAcknowledgedBeforeChild": true,
+            "ContinuousTailEvents": 32,
+            "ActuationCommands": 1,
+            "ReadOnlyProbes": 0,
+            "Remote": "Substitute matching-receipt sink; no SQL backlog apply",
+            "Local": "Real ACE 16 x64"
+          },
+          {
+            "BlockedStreams": 4095,
+            "OriginalEvents": 8191,
+            "IndependentSequence": 8201,
+            "TicksToIndependent": 32,
+            "TickElapsedMs": [
+              4661,
+              4498,
+              4314,
+              4308,
+              4347,
+              4239,
+              4361,
+              4339,
+              4250,
+              4234,
+              4037,
+              4298,
+              4284,
+              4213,
+              4224,
+              4230,
+              4209,
+              4202,
+              4175,
+              4189,
+              4187,
+              4175,
+              4265,
+              4140,
+              3906,
+              4093,
+              4104,
+              4050,
+              4182,
+              4096,
+              4174,
+              4119
+            ],
+            "ConcurrentReadMs": 33,
+            "ConcurrentAdmissionMs": 429,
+            "TickBoundMs": 5000,
+            "ReadBoundMs": 2500,
+            "AdmissionBoundMs": 3000,
+            "BlockedOriginalBytesUnchanged": true,
+            "RepairWrap": true,
+            "RepairWrapTicks": 2,
+            "RepairWrapBoundTicks": 3,
+            "ParentAcknowledgedBeforeChild": true,
+            "ContinuousTailEvents": 31,
+            "ActuationCommands": 1,
+            "ReadOnlyProbes": 0,
+            "Remote": "Substitute matching-receipt sink; no SQL backlog apply",
+            "Local": "Real ACE 16 x64"
+          }
+        ],
+        "LeaseExpiryWrap": true,
+        "SchedulerBackgroundContext": true,
+        "SchemaChanged": false,
+        "Scope": "Real ACE fairness/responsiveness; fake receipt sink, synthetic outbox, accelerated lease clock, no GUI/serial"
+      }
+    },
+    {
+      "Id": "CAT-CACHE",
+      "Evidence": {
+        "Product": "03e0e42a-e721-46c1-812d-cb5650a3625f",
+        "PriceCredits": 10,
+        "SourceMasterRefresh": true,
+        "WalletUnchanged": true,
+        "StockUnchanged": true,
+        "Projection": {
+          "Receipts": 22,
+          "LedgerEntries": 2,
+          "ActiveHeldCredits": 0,
+          "PostedCredits": 990,
+          "OnHand": 2,
+          "Attempts": 1,
+          "Resolutions": 0,
+          "Audits": 14,
+          "ExactEventBytesAndHashes": true,
+          "StreamVersions": {
+            "account:1dee500d-a618-4e89-88c9-b98e499e08e8": 1,
+            "account:acb84f17-6b6c-44ec-8c3c-4014102ba586": 1,
+            "account:daa495d1-5509-4c50-addf-e24df1a540a8": 1,
+            "account:f51e06ea-2214-428f-b4cd-1670a43a3c3e": 1,
+            "product:03bc1244-07a3-4330-bb33-0bdf04aeb919": 1,
+            "product:03e0e42a-e721-46c1-812d-cb5650a3625f": 4,
+            "purchase:659df14a-749a-4dd9-9f43-c68af0c99f8f": 3,
+            "slot:18c49bb9-1b99-48d2-93f8-06266fcc3543": 6,
+            "wallet:daa495d1-5509-4c50-addf-e24df1a540a8": 4
+          },
+          "ActuationCommands": 1,
+          "ReadOnlyProbes": 0
+        }
+      }
+    },
+    {
+      "Id": "SQL-PERMISSIONS",
+      "Evidence": {
+        "Sysadmin": 0,
+        "Owner": 0,
+        "CanCreate": 0,
+        "CanUpdateLedger": 0,
+        "CanDeleteLedger": 0,
+        "OverwritePermissionDenied": true,
+        "ImmutableProjectionConflict": true
+      }
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "Id": "validation-normal-composition",
+  "Passed": true,
+  "Utc": "2026-11-25T20:00:24.4418086+00:00",
+  "Evidence": {
+    "DevelopmentToolsEnabled": false,
+    "TerminalIdleTimeoutMs": 300000,
+    "Scope": "Normal stock button handler, programmatic draft entry/submission; no native input claim"
+  }
+}

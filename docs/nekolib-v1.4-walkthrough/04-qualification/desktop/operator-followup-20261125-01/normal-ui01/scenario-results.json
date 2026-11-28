@@ -1,0 +1,2674 @@
+{
+  "Passed": false,
+  "Scenario": "functional-operator-normal",
+  "Pid": 40904,
+  "ElapsedMs": 119923,
+  "SafeError": "TaskCanceledException",
+  "Assertion": null,
+  "Steps": [
+    {
+      "Id": "operator-normal-composition",
+      "Passed": true,
+      "Utc": "2026-11-25T19:38:04.2666581+00:00",
+      "Evidence": {
+        "DevelopmentToolsEnabled": false,
+        "BoardReadiness": [
+          {
+            "BoardId": "PCB-A",
+            "Online": true,
+            "Ready": true,
+            "Protocol": "ASCII/1.1",
+            "AddressCount": 16,
+            "SafeError": null
+          },
+          {
+            "BoardId": "PCB-B",
+            "Online": true,
+            "Ready": true,
+            "Protocol": "PCB-B/1",
+            "AddressCount": 25,
+            "SafeError": null
+          }
+        ],
+        "Scope": "Actual new marked fixture; normal consumer diagnostics with development fault tools OFF"
+      }
+    },
+    {
+      "Id": "login-neko-su-1",
+      "Passed": true,
+      "Utc": "2026-11-25T19:38:04.3874533+00:00",
+      "Evidence": {
+        "LastAuthenticationResult": 0,
+        "User": {
+          "UserId": "729b8958-c06b-4853-8b53-1945da240122",
+          "Username": "neko-su",
+          "Role": 3
+        }
+      }
+    },
+    {
+      "Id": "actual-all41-diagnostic-no-effects",
+      "Passed": true,
+      "Utc": "2026-11-25T19:38:54.7280461+00:00",
+      "Evidence": {
+        "Result": {
+          "Code": 0,
+          "Value": {
+            "DiagnosticId": "be86c11b-9666-4c38-869d-6e5391d9565a",
+            "Pulses": [
+              {
+                "PulseId": "6a7ea23e-343b-4f34-b295-a2d74bea2ab0",
+                "Target": {
+                  "Kind": 0,
+                  "Address": 0,
+                  "BoardId": "PCB-A",
+                  "Label": "S1",
+                  "DurationMs": 5000
+                },
+                "Delivery": 0,
+                "ObservedUtc": "2026-11-25T19:38:52.2634753+00:00",
+                "ReasonCode": "DiagnosticContractAck"
+              },
+              {
+                "PulseId": "ba6194cf-6461-499d-a3a7-fad4dcd6d0b6",
+                "Target": {
+                  "Kind": 0,
+                  "Address": 1,
+                  "BoardId": "PCB-A",
+                  "Label": "S2",
+                  "DurationMs": 5000
+                },
+                "Delivery": 0,
+                "ObservedUtc": "2026-11-25T19:38:52.3255062+00:00",
+                "ReasonCode": "DiagnosticContractAck"
+              },
+              {
+                "PulseId": "47288bc1-54b2-4307-9bb6-9191b5b97a5c",
+                "Target": {
+                  "Kind": 0,
+                  "Address": 2,
+                  "BoardId": "PCB-A",
+                  "Label": "S3",
+                  "DurationMs": 5000
+                },
+                "Delivery": 0,
+                "ObservedUtc": "2026-11-25T19:38:52.3864009+00:00",
+                "ReasonCode": "DiagnosticContractAck"
+              },
+              {
+                "PulseId": "592c35b1-bf5e-448b-beec-1496d335adc5",
+                "Target": {
+                  "Kind": 0,
+                  "Address": 3,
+                  "BoardId": "PCB-A",
+                  "Label": "S4",
+                  "DurationMs": 5000
+                },
+                "Delivery": 0,
+                "ObservedUtc": "2026-11-25T19:38:52.4514509+00:00",
+                "ReasonCode": "DiagnosticContractAck"
+              },
+              {
+                "PulseId": "0e1d3bf2-aee1-45cd-b12f-130763143bef",
+                "Target": {
+                  "Kind": 0,
+                  "Address": 4,
+                  "BoardId": "PCB-A",
+                  "Label": "S5",
+                  "DurationMs": 5000
+                },
+                "Delivery": 0,
+                "ObservedUtc": "2026-11-25T19:38:52.5115458+00:00",
+                "ReasonCode": "DiagnosticContractAck"
+              },
+              {
+                "PulseId": "62475e1c-9e87-4a54-b32d-e3ffad9b4967",
+                "Target": {
+                  "Kind": 0,
+                  "Address": 5,
+                  "BoardId": "PCB-A",
+                  "Label": "S6",
+                  "DurationMs": 5000
+                },
+                "Delivery": 0,
+                "ObservedUtc": "2026-11-25T19:38:52.5606297+00:00",
+                "ReasonCode": "DiagnosticContractAck"
+              },
+              {
+                "PulseId": "9513d494-f999-4bbe-a0b9-52773c97bae7",
+                "Target": {
+                  "Kind": 0,
+                  "Address": 6,
+                  "BoardId": "PCB-A",
+                  "Label": "S7",
+                  "DurationMs": 5000
+                },
+                "Delivery": 0,
+                "ObservedUtc": "2026-11-25T19:38:52.6377076+00:00",
+                "ReasonCode": "DiagnosticContractAck"
+              },
+              {
+                "PulseId": "f6b39cdb-17d6-4c68-8bfc-4f82e1301a91",
+                "Target": {
+                  "Kind": 0,
+                  "Address": 7,
+                  "BoardId": "PCB-A",
+                  "Label": "S8",
+                  "DurationMs": 5000
+                },
+                "Delivery": 0,
+                "ObservedUtc": "2026-11-25T19:38:52.6993932+00:00",
+                "ReasonCode": "DiagnosticContractAck"
+              },
+              {
+                "PulseId": "cbc0ec83-c41d-4232-97cf-b92bc884ec73",
+                "Target": {
+                  "Kind": 0,
+                  "Address": 8,
+                  "BoardId": "PCB-A",
+                  "Label": "S9",
+                  "DurationMs": 5000
+                },
+                "Delivery": 0,
+                "ObservedUtc": "2026-11-25T19:38:52.7612515+00:00",
+                "ReasonCode": "DiagnosticContractAck"
+              },
+              {
+                "PulseId": "7bd66182-031b-48bd-9298-a2989174f7c6",
+                "Target": {
+                  "Kind": 0,
+                  "Address": 9,
+                  "BoardId": "PCB-A",
+                  "Label": "S10",
+                  "DurationMs": 5000
+                },
+                "Delivery": 0,
+                "ObservedUtc": "2026-11-25T19:38:52.8253461+00:00",
+                "ReasonCode": "DiagnosticContractAck"
+              },
+              {
+                "PulseId": "e69d10fd-b543-45ae-b3d1-1438ded882d9",
+                "Target": {
+                  "Kind": 0,
+                  "Address": 10,
+                  "BoardId": "PCB-A",
+                  "Label": "S11",
+                  "DurationMs": 5000
+                },
+                "Delivery": 0,
+                "ObservedUtc": "2026-11-25T19:38:52.8875015+00:00",
+                "ReasonCode": "DiagnosticContractAck"
+              },
+              {
+                "PulseId": "b7c35246-c380-4573-8e57-9a3e6ef8cd9b",
+                "Target": {
+                  "Kind": 0,
+                  "Address": 11,
+                  "BoardId": "PCB-A",
+                  "Label": "S12",
+                  "DurationMs": 5000
+                },
+                "Delivery": 0,
+                "ObservedUtc": "2026-11-25T19:38:52.9340024+00:00",
+                "ReasonCode": "DiagnosticContractAck"
+              },
+              {
+                "PulseId": "d145af64-c67e-4715-82a1-312d45f9c972",
+                "Target": {
+                  "Kind": 0,
+                  "Address": 12,
+                  "BoardId": "PCB-A",
+                  "Label": "S13",
+                  "DurationMs": 5000
+                },
+                "Delivery": 0,
+                "ObservedUtc": "2026-11-25T19:38:52.9965234+00:00",
+                "ReasonCode": "DiagnosticContractAck"
+              },
+              {
+                "PulseId": "7f4f335f-188e-4067-9329-7790cdbaa7d5",
+                "Target": {
+                  "Kind": 0,
+                  "Address": 13,
+                  "BoardId": "PCB-A",
+                  "Label": "S14",
+                  "DurationMs": 5000
+                },
+                "Delivery": 0,
+                "ObservedUtc": "2026-11-25T19:38:53.0577016+00:00",
+                "ReasonCode": "DiagnosticContractAck"
+              },
+              {
+                "PulseId": "2e57bc1e-034e-4b02-965c-245be1bb5127",
+                "Target": {
+                  "Kind": 0,
+                  "Address": 14,
+                  "BoardId": "PCB-A",
+                  "Label": "S15",
+                  "DurationMs": 5000
+                },
+                "Delivery": 0,
+                "ObservedUtc": "2026-11-25T19:38:53.1043772+00:00",
+                "ReasonCode": "DiagnosticContractAck"
+              },
+              {
+                "PulseId": "c7c685e6-2aea-43d3-8d28-18e1be10e0df",
+                "Target": {
+                  "Kind": 0,
+                  "Address": 15,
+                  "BoardId": "PCB-A",
+                  "Label": "S16",
+                  "DurationMs": 5000
+                },
+                "Delivery": 0,
+                "ObservedUtc": "2026-11-25T19:38:53.1662483+00:00",
+                "ReasonCode": "DiagnosticContractAck"
+              },
+              {
+                "PulseId": "7cbe1a6d-e21d-4e4c-89e7-dcac3bd394de",
+                "Target": {
+                  "Kind": 1,
+                  "Address": 0,
+                  "BoardId": "PCB-B",
+                  "Label": "A1",
+                  "DurationMs": 7500
+                },
+                "Delivery": 0,
+                "ObservedUtc": "2026-11-25T19:38:53.2292711+00:00",
+                "ReasonCode": "DiagnosticContractAck"
+              },
+              {
+                "PulseId": "7594596c-c4f6-4532-827c-03d622e55d52",
+                "Target": {
+                  "Kind": 1,
+                  "Address": 1,
+                  "BoardId": "PCB-B",
+                  "Label": "A2",
+                  "DurationMs": 7500
+                },
+                "Delivery": 0,
+                "ObservedUtc": "2026-11-25T19:38:53.291464+00:00",
+                "ReasonCode": "DiagnosticContractAck"
+              },
+              {
+                "PulseId": "7c881c42-f0a2-4577-a7f0-c8d5b4aeca10",
+                "Target": {
+                  "Kind": 1,
+                  "Address": 2,
+                  "BoardId": "PCB-B",
+                  "Label": "A3",
+                  "DurationMs": 7500
+                },
+                "Delivery": 0,
+                "ObservedUtc": "2026-11-25T19:38:53.3513483+00:00",
+                "ReasonCode": "DiagnosticContractAck"
+              },
+              {
+                "PulseId": "4d46c15c-7402-40f4-9247-c6b17cbe73f1",
+                "Target": {
+                  "Kind": 1,
+                  "Address": 3,
+                  "BoardId": "PCB-B",
+                  "Label": "A4",
+                  "DurationMs": 7500
+                },
+                "Delivery": 0,
+                "ObservedUtc": "2026-11-25T19:38:53.3974238+00:00",
+                "ReasonCode": "DiagnosticContractAck"
+              },
+              {
+                "PulseId": "3db47f4b-5e8f-4b36-851b-d3b2d77e1b9d",
+                "Target": {
+                  "Kind": 1,
+                  "Address": 4,
+                  "BoardId": "PCB-B",
+                  "Label": "A5",
+                  "DurationMs": 7500
+                },
+                "Delivery": 0,
+                "ObservedUtc": "2026-11-25T19:38:53.4434192+00:00",
+                "ReasonCode": "DiagnosticContractAck"
+              },
+              {
+                "PulseId": "f2bf8a7c-245a-408f-b6aa-1f1f24a6f49c",
+                "Target": {
+                  "Kind": 1,
+                  "Address": 5,
+                  "BoardId": "PCB-B",
+                  "Label": "B1",
+                  "DurationMs": 7500
+                },
+                "Delivery": 0,
+                "ObservedUtc": "2026-11-25T19:38:53.4903865+00:00",
+                "ReasonCode": "DiagnosticContractAck"
+              },
+              {
+                "PulseId": "f7862cd0-5fd6-4f3f-88f6-f059854152e8",
+                "Target": {
+                  "Kind": 1,
+                  "Address": 6,
+                  "BoardId": "PCB-B",
+                  "Label": "B2",
+                  "DurationMs": 7500
+                },
+                "Delivery": 0,
+                "ObservedUtc": "2026-11-25T19:38:53.5375196+00:00",
+                "ReasonCode": "DiagnosticContractAck"
+              },
+              {
+                "PulseId": "f4cdc86c-dcc6-4516-ab4d-ce21eba2f577",
+                "Target": {
+                  "Kind": 1,
+                  "Address": 7,
+                  "BoardId": "PCB-B",
+                  "Label": "B3",
+                  "DurationMs": 7500
+                },
+                "Delivery": 0,
+                "ObservedUtc": "2026-11-25T19:38:53.601449+00:00",
+                "ReasonCode": "DiagnosticContractAck"
+              },
+              {
+                "PulseId": "c6eab60f-d4e0-4bcc-a581-97f3575cd86d",
+                "Target": {
+                  "Kind": 1,
+                  "Address": 8,
+                  "BoardId": "PCB-B",
+                  "Label": "B4",
+                  "DurationMs": 7500
+                },
+                "Delivery": 0,
+                "ObservedUtc": "2026-11-25T19:38:53.6495281+00:00",
+                "ReasonCode": "DiagnosticContractAck"
+              },
+              {
+                "PulseId": "6b61a860-85c8-4a9b-ae57-10fd9b3c340e",
+                "Target": {
+                  "Kind": 1,
+                  "Address": 9,
+                  "BoardId": "PCB-B",
+                  "Label": "B5",
+                  "DurationMs": 7500
+                },
+                "Delivery": 0,
+                "ObservedUtc": "2026-11-25T19:38:53.6956114+00:00",
+                "ReasonCode": "DiagnosticContractAck"
+              },
+              {
+                "PulseId": "3b8202a0-48e6-4502-a18a-30822e86daff",
+                "Target": {
+                  "Kind": 1,
+                  "Address": 10,
+                  "BoardId": "PCB-B",
+                  "Label": "C1",
+                  "DurationMs": 7500
+                },
+                "Delivery": 0,
+                "ObservedUtc": "2026-11-25T19:38:53.7424653+00:00",
+                "ReasonCode": "DiagnosticContractAck"
+              },
+              {
+                "PulseId": "0fc1a227-8743-4903-94ae-bd113964b465",
+                "Target": {
+                  "Kind": 1,
+                  "Address": 11,
+                  "BoardId": "PCB-B",
+                  "Label": "C2",
+                  "DurationMs": 7500
+                },
+                "Delivery": 0,
+                "ObservedUtc": "2026-11-25T19:38:53.8084283+00:00",
+                "ReasonCode": "DiagnosticContractAck"
+              },
+              {
+                "PulseId": "99a7de82-57c1-44ee-807c-f5110dffa2e4",
+                "Target": {
+                  "Kind": 1,
+                  "Address": 12,
+                  "BoardId": "PCB-B",
+                  "Label": "C3",
+                  "DurationMs": 7500
+                },
+                "Delivery": 0,
+                "ObservedUtc": "2026-11-25T19:38:53.8674839+00:00",
+                "ReasonCode": "DiagnosticContractAck"
+              },
+              {
+                "PulseId": "0c3b69d8-18cd-49ab-9f28-2af065fd5fae",
+                "Target": {
+                  "Kind": 1,
+                  "Address": 13,
+                  "BoardId": "PCB-B",
+                  "Label": "C4",
+                  "DurationMs": 7500
+                },
+                "Delivery": 0,
+                "ObservedUtc": "2026-11-25T19:38:53.9153206+00:00",
+                "ReasonCode": "DiagnosticContractAck"
+              },
+              {
+                "PulseId": "620817e9-31dc-4aa1-bec5-ae500c9487b2",
+                "Target": {
+                  "Kind": 1,
+                  "Address": 14,
+                  "BoardId": "PCB-B",
+                  "Label": "C5",
+                  "DurationMs": 7500
+                },
+                "Delivery": 0,
+                "ObservedUtc": "2026-11-25T19:38:53.9773927+00:00",
+                "ReasonCode": "DiagnosticContractAck"
+              },
+              {
+                "PulseId": "3eb006b8-4edf-43ba-b305-795e8f612a7d",
+                "Target": {
+                  "Kind": 1,
+                  "Address": 15,
+                  "BoardId": "PCB-B",
+                  "Label": "D1",
+                  "DurationMs": 7500
+                },
+                "Delivery": 0,
+                "ObservedUtc": "2026-11-25T19:38:54.0233098+00:00",
+                "ReasonCode": "DiagnosticContractAck"
+              },
+              {
+                "PulseId": "db683d83-3595-4b92-b828-d152cb962859",
+                "Target": {
+                  "Kind": 1,
+                  "Address": 16,
+                  "BoardId": "PCB-B",
+                  "Label": "D2",
+                  "DurationMs": 7500
+                },
+                "Delivery": 0,
+                "ObservedUtc": "2026-11-25T19:38:54.0694632+00:00",
+                "ReasonCode": "DiagnosticContractAck"
+              },
+              {
+                "PulseId": "444ae015-dc90-484c-8f9b-39f096cf19c1",
+                "Target": {
+                  "Kind": 1,
+                  "Address": 17,
+                  "BoardId": "PCB-B",
+                  "Label": "D3",
+                  "DurationMs": 7500
+                },
+                "Delivery": 0,
+                "ObservedUtc": "2026-11-25T19:38:54.1164284+00:00",
+                "ReasonCode": "DiagnosticContractAck"
+              },
+              {
+                "PulseId": "b9a316e9-b9c4-4c42-a986-d4380b144b70",
+                "Target": {
+                  "Kind": 1,
+                  "Address": 18,
+                  "BoardId": "PCB-B",
+                  "Label": "D4",
+                  "DurationMs": 7500
+                },
+                "Delivery": 0,
+                "ObservedUtc": "2026-11-25T19:38:54.1625501+00:00",
+                "ReasonCode": "DiagnosticContractAck"
+              },
+              {
+                "PulseId": "fc16b6bc-bb34-4c8e-bc96-1dfa2a2edc59",
+                "Target": {
+                  "Kind": 1,
+                  "Address": 19,
+                  "BoardId": "PCB-B",
+                  "Label": "D5",
+                  "DurationMs": 7500
+                },
+                "Delivery": 0,
+                "ObservedUtc": "2026-11-25T19:38:54.2082159+00:00",
+                "ReasonCode": "DiagnosticContractAck"
+              },
+              {
+                "PulseId": "1e4aed4c-9897-4bf0-8b37-4564ff13da4f",
+                "Target": {
+                  "Kind": 1,
+                  "Address": 20,
+                  "BoardId": "PCB-B",
+                  "Label": "E1",
+                  "DurationMs": 7500
+                },
+                "Delivery": 0,
+                "ObservedUtc": "2026-11-25T19:38:54.2553584+00:00",
+                "ReasonCode": "DiagnosticContractAck"
+              },
+              {
+                "PulseId": "69a37339-eceb-4345-a86c-cdcf966900f3",
+                "Target": {
+                  "Kind": 1,
+                  "Address": 21,
+                  "BoardId": "PCB-B",
+                  "Label": "E2",
+                  "DurationMs": 7500
+                },
+                "Delivery": 0,
+                "ObservedUtc": "2026-11-25T19:38:54.3003211+00:00",
+                "ReasonCode": "DiagnosticContractAck"
+              },
+              {
+                "PulseId": "c040b8eb-6ce0-43f4-bac6-d92c5e03f508",
+                "Target": {
+                  "Kind": 1,
+                  "Address": 22,
+                  "BoardId": "PCB-B",
+                  "Label": "E3",
+                  "DurationMs": 7500
+                },
+                "Delivery": 0,
+                "ObservedUtc": "2026-11-25T19:38:54.3474312+00:00",
+                "ReasonCode": "DiagnosticContractAck"
+              },
+              {
+                "PulseId": "ae4aa78f-27b6-4a8c-a5c3-dacb2e1fb80b",
+                "Target": {
+                  "Kind": 1,
+                  "Address": 23,
+                  "BoardId": "PCB-B",
+                  "Label": "E4",
+                  "DurationMs": 7500
+                },
+                "Delivery": 0,
+                "ObservedUtc": "2026-11-25T19:38:54.407418+00:00",
+                "ReasonCode": "DiagnosticContractAck"
+              },
+              {
+                "PulseId": "a2f12136-5eb1-4012-9cef-cd249a8a29ec",
+                "Target": {
+                  "Kind": 1,
+                  "Address": 24,
+                  "BoardId": "PCB-B",
+                  "Label": "E5",
+                  "DurationMs": 7500
+                },
+                "Delivery": 0,
+                "ObservedUtc": "2026-11-25T19:38:54.4558117+00:00",
+                "ReasonCode": "DiagnosticContractAck"
+              }
+            ],
+            "Requested": 41,
+            "Completion": 0,
+            "BusyUntilUtc": "2026-11-25T19:39:01.9558117+00:00",
+            "Cancelled": false
+          },
+          "SafeMessage": null
+        },
+        "BeforeSlots": [
+          {
+            "SlotId": "e9f5b9b2-3b63-4185-90e2-38088e608e17",
+            "Kind": 0,
+            "BoardId": "PCB-A",
+            "Address": 0,
+            "Label": "S1",
+            "ProductId": "140b4b38-ae02-4a34-b3c4-ee6072586acf",
+            "ExemplarId": null,
+            "Capacity": 10,
+            "OnHand": 6,
+            "Held": 0,
+            "Enabled": true,
+            "Busy": false,
+            "HasUnknown": false,
+            "Revision": 3
+          },
+          {
+            "SlotId": "22061c0b-396d-444e-8e7d-baa14440a3d2",
+            "Kind": 0,
+            "BoardId": "PCB-A",
+            "Address": 1,
+            "Label": "S2",
+            "ProductId": null,
+            "ExemplarId": null,
+            "Capacity": 10,
+            "OnHand": 0,
+            "Held": 0,
+            "Enabled": true,
+            "Busy": false,
+            "HasUnknown": false,
+            "Revision": 1
+          },
+          {
+            "SlotId": "7aabd39b-a16b-4c9e-b621-e1d273bfc4e3",
+            "Kind": 0,
+            "BoardId": "PCB-A",
+            "Address": 2,
+            "Label": "S3",
+            "ProductId": null,
+            "ExemplarId": null,
+            "Capacity": 10,
+            "OnHand": 0,
+            "Held": 0,
+            "Enabled": true,
+            "Busy": false,
+            "HasUnknown": false,
+            "Revision": 1
+          },
+          {
+            "SlotId": "2a694cbf-a74b-4155-bda1-91547f6806de",
+            "Kind": 1,
+            "BoardId": "PCB-B",
+            "Address": 0,
+            "Label": "A1",
+            "ProductId": "0cfcd136-33ea-4ef8-8163-748bb46abcf8",
+            "ExemplarId": "f6e24f86-0ffd-4e8e-88b6-bd8d102630f9",
+            "Capacity": 1,
+            "OnHand": 1,
+            "Held": 0,
+            "Enabled": true,
+            "Busy": false,
+            "HasUnknown": false,
+            "Revision": 3
+          },
+          {
+            "SlotId": "c7edfd51-3c41-44e7-b3f8-480ded76b461",
+            "Kind": 1,
+            "BoardId": "PCB-B",
+            "Address": 1,
+            "Label": "A2",
+            "ProductId": null,
+            "ExemplarId": null,
+            "Capacity": 1,
+            "OnHand": 0,
+            "Held": 0,
+            "Enabled": true,
+            "Busy": false,
+            "HasUnknown": false,
+            "Revision": 1
+          },
+          {
+            "SlotId": "34669449-bb41-4e98-b3d4-01ff75a130ff",
+            "Kind": 1,
+            "BoardId": "PCB-B",
+            "Address": 2,
+            "Label": "A3",
+            "ProductId": null,
+            "ExemplarId": null,
+            "Capacity": 1,
+            "OnHand": 0,
+            "Held": 0,
+            "Enabled": true,
+            "Busy": false,
+            "HasUnknown": false,
+            "Revision": 1
+          },
+          {
+            "SlotId": "91722d45-4da1-459f-b211-ef6d683623a4",
+            "Kind": 1,
+            "BoardId": "PCB-B",
+            "Address": 3,
+            "Label": "A4",
+            "ProductId": null,
+            "ExemplarId": null,
+            "Capacity": 1,
+            "OnHand": 0,
+            "Held": 0,
+            "Enabled": true,
+            "Busy": false,
+            "HasUnknown": false,
+            "Revision": 1
+          },
+          {
+            "SlotId": "83dcf3c0-97c9-411d-8b7b-d6ab34f55842",
+            "Kind": 1,
+            "BoardId": "PCB-B",
+            "Address": 4,
+            "Label": "A5",
+            "ProductId": null,
+            "ExemplarId": null,
+            "Capacity": 1,
+            "OnHand": 0,
+            "Held": 0,
+            "Enabled": true,
+            "Busy": false,
+            "HasUnknown": false,
+            "Revision": 1
+          },
+          {
+            "SlotId": "2b5afcdf-fb2a-46c2-9054-eeb8fac979b3",
+            "Kind": 1,
+            "BoardId": "PCB-B",
+            "Address": 5,
+            "Label": "B1",
+            "ProductId": null,
+            "ExemplarId": null,
+            "Capacity": 1,
+            "OnHand": 0,
+            "Held": 0,
+            "Enabled": true,
+            "Busy": false,
+            "HasUnknown": false,
+            "Revision": 1
+          },
+          {
+            "SlotId": "b63316ba-55c3-4374-b5d1-467b3e5a73e4",
+            "Kind": 1,
+            "BoardId": "PCB-B",
+            "Address": 6,
+            "Label": "B2",
+            "ProductId": null,
+            "ExemplarId": null,
+            "Capacity": 1,
+            "OnHand": 0,
+            "Held": 0,
+            "Enabled": true,
+            "Busy": false,
+            "HasUnknown": false,
+            "Revision": 1
+          },
+          {
+            "SlotId": "0bb57398-937f-44f0-a1c3-ef984c9ff6c7",
+            "Kind": 1,
+            "BoardId": "PCB-B",
+            "Address": 7,
+            "Label": "B3",
+            "ProductId": null,
+            "ExemplarId": null,
+            "Capacity": 1,
+            "OnHand": 0,
+            "Held": 0,
+            "Enabled": true,
+            "Busy": false,
+            "HasUnknown": false,
+            "Revision": 1
+          },
+          {
+            "SlotId": "aa54d108-4243-444e-9649-081ed2d57211",
+            "Kind": 1,
+            "BoardId": "PCB-B",
+            "Address": 8,
+            "Label": "B4",
+            "ProductId": null,
+            "ExemplarId": null,
+            "Capacity": 1,
+            "OnHand": 0,
+            "Held": 0,
+            "Enabled": true,
+            "Busy": false,
+            "HasUnknown": false,
+            "Revision": 1
+          },
+          {
+            "SlotId": "32787860-b528-4c5b-8e95-a24ee0179348",
+            "Kind": 1,
+            "BoardId": "PCB-B",
+            "Address": 9,
+            "Label": "B5",
+            "ProductId": null,
+            "ExemplarId": null,
+            "Capacity": 1,
+            "OnHand": 0,
+            "Held": 0,
+            "Enabled": true,
+            "Busy": false,
+            "HasUnknown": false,
+            "Revision": 1
+          },
+          {
+            "SlotId": "cff3658e-1072-4480-9fce-247883f1c19a",
+            "Kind": 1,
+            "BoardId": "PCB-B",
+            "Address": 10,
+            "Label": "C1",
+            "ProductId": null,
+            "ExemplarId": null,
+            "Capacity": 1,
+            "OnHand": 0,
+            "Held": 0,
+            "Enabled": true,
+            "Busy": false,
+            "HasUnknown": false,
+            "Revision": 1
+          },
+          {
+            "SlotId": "88b66935-1500-421d-969c-58325cf293c1",
+            "Kind": 1,
+            "BoardId": "PCB-B",
+            "Address": 11,
+            "Label": "C2",
+            "ProductId": null,
+            "ExemplarId": null,
+            "Capacity": 1,
+            "OnHand": 0,
+            "Held": 0,
+            "Enabled": true,
+            "Busy": false,
+            "HasUnknown": false,
+            "Revision": 1
+          },
+          {
+            "SlotId": "a13db94b-020a-45fb-82b5-5c34056da3fb",
+            "Kind": 1,
+            "BoardId": "PCB-B",
+            "Address": 12,
+            "Label": "C3",
+            "ProductId": null,
+            "ExemplarId": null,
+            "Capacity": 1,
+            "OnHand": 0,
+            "Held": 0,
+            "Enabled": true,
+            "Busy": false,
+            "HasUnknown": false,
+            "Revision": 1
+          },
+          {
+            "SlotId": "f955807d-f247-49e3-8c00-cb140ded31b9",
+            "Kind": 1,
+            "BoardId": "PCB-B",
+            "Address": 13,
+            "Label": "C4",
+            "ProductId": null,
+            "ExemplarId": null,
+            "Capacity": 1,
+            "OnHand": 0,
+            "Held": 0,
+            "Enabled": true,
+            "Busy": false,
+            "HasUnknown": false,
+            "Revision": 1
+          },
+          {
+            "SlotId": "a51395da-575f-45c6-8b15-6eb7c1353531",
+            "Kind": 1,
+            "BoardId": "PCB-B",
+            "Address": 14,
+            "Label": "C5",
+            "ProductId": null,
+            "ExemplarId": null,
+            "Capacity": 1,
+            "OnHand": 0,
+            "Held": 0,
+            "Enabled": true,
+            "Busy": false,
+            "HasUnknown": false,
+            "Revision": 1
+          },
+          {
+            "SlotId": "2a5f10d6-725a-41f5-82dc-282cd56b37eb",
+            "Kind": 1,
+            "BoardId": "PCB-B",
+            "Address": 15,
+            "Label": "D1",
+            "ProductId": null,
+            "ExemplarId": null,
+            "Capacity": 1,
+            "OnHand": 0,
+            "Held": 0,
+            "Enabled": true,
+            "Busy": false,
+            "HasUnknown": false,
+            "Revision": 1
+          },
+          {
+            "SlotId": "8c872877-7ec3-4306-a895-ec5aca18b266",
+            "Kind": 1,
+            "BoardId": "PCB-B",
+            "Address": 16,
+            "Label": "D2",
+            "ProductId": null,
+            "ExemplarId": null,
+            "Capacity": 1,
+            "OnHand": 0,
+            "Held": 0,
+            "Enabled": true,
+            "Busy": false,
+            "HasUnknown": false,
+            "Revision": 1
+          },
+          {
+            "SlotId": "e0d11d0d-de53-4b50-90d8-f75c4471fe6e",
+            "Kind": 1,
+            "BoardId": "PCB-B",
+            "Address": 17,
+            "Label": "D3",
+            "ProductId": null,
+            "ExemplarId": null,
+            "Capacity": 1,
+            "OnHand": 0,
+            "Held": 0,
+            "Enabled": true,
+            "Busy": false,
+            "HasUnknown": false,
+            "Revision": 1
+          },
+          {
+            "SlotId": "eea87049-d40d-49b5-9e11-88998cbdf4fc",
+            "Kind": 1,
+            "BoardId": "PCB-B",
+            "Address": 18,
+            "Label": "D4",
+            "ProductId": null,
+            "ExemplarId": null,
+            "Capacity": 1,
+            "OnHand": 0,
+            "Held": 0,
+            "Enabled": true,
+            "Busy": false,
+            "HasUnknown": false,
+            "Revision": 1
+          },
+          {
+            "SlotId": "2abf54e0-85bd-46e8-b69b-8734317a77d7",
+            "Kind": 1,
+            "BoardId": "PCB-B",
+            "Address": 19,
+            "Label": "D5",
+            "ProductId": null,
+            "ExemplarId": null,
+            "Capacity": 1,
+            "OnHand": 0,
+            "Held": 0,
+            "Enabled": true,
+            "Busy": false,
+            "HasUnknown": false,
+            "Revision": 1
+          },
+          {
+            "SlotId": "2db6ef6e-d4c4-43a3-bb7c-7b07ec3a207e",
+            "Kind": 1,
+            "BoardId": "PCB-B",
+            "Address": 20,
+            "Label": "E1",
+            "ProductId": null,
+            "ExemplarId": null,
+            "Capacity": 1,
+            "OnHand": 0,
+            "Held": 0,
+            "Enabled": true,
+            "Busy": false,
+            "HasUnknown": false,
+            "Revision": 1
+          },
+          {
+            "SlotId": "d8611f06-3522-4980-af5c-41ac1de81e85",
+            "Kind": 1,
+            "BoardId": "PCB-B",
+            "Address": 21,
+            "Label": "E2",
+            "ProductId": null,
+            "ExemplarId": null,
+            "Capacity": 1,
+            "OnHand": 0,
+            "Held": 0,
+            "Enabled": true,
+            "Busy": false,
+            "HasUnknown": false,
+            "Revision": 1
+          },
+          {
+            "SlotId": "d9bfac6c-7a3b-4ef7-8224-8a3fbb345462",
+            "Kind": 1,
+            "BoardId": "PCB-B",
+            "Address": 22,
+            "Label": "E3",
+            "ProductId": null,
+            "ExemplarId": null,
+            "Capacity": 1,
+            "OnHand": 0,
+            "Held": 0,
+            "Enabled": true,
+            "Busy": false,
+            "HasUnknown": false,
+            "Revision": 1
+          },
+          {
+            "SlotId": "2a63035d-be5d-4924-a87c-f0e8c28097a0",
+            "Kind": 1,
+            "BoardId": "PCB-B",
+            "Address": 23,
+            "Label": "E4",
+            "ProductId": null,
+            "ExemplarId": null,
+            "Capacity": 1,
+            "OnHand": 0,
+            "Held": 0,
+            "Enabled": true,
+            "Busy": false,
+            "HasUnknown": false,
+            "Revision": 1
+          },
+          {
+            "SlotId": "55b4cbe9-a514-4cab-927f-e3cb424ade07",
+            "Kind": 1,
+            "BoardId": "PCB-B",
+            "Address": 24,
+            "Label": "E5",
+            "ProductId": null,
+            "ExemplarId": null,
+            "Capacity": 1,
+            "OnHand": 0,
+            "Held": 0,
+            "Enabled": true,
+            "Busy": false,
+            "HasUnknown": false,
+            "Revision": 1
+          }
+        ],
+        "AfterSlots": [
+          {
+            "SlotId": "e9f5b9b2-3b63-4185-90e2-38088e608e17",
+            "Kind": 0,
+            "BoardId": "PCB-A",
+            "Address": 0,
+            "Label": "S1",
+            "ProductId": "140b4b38-ae02-4a34-b3c4-ee6072586acf",
+            "ExemplarId": null,
+            "Capacity": 10,
+            "OnHand": 6,
+            "Held": 0,
+            "Enabled": true,
+            "Busy": true,
+            "HasUnknown": false,
+            "Revision": 5
+          },
+          {
+            "SlotId": "22061c0b-396d-444e-8e7d-baa14440a3d2",
+            "Kind": 0,
+            "BoardId": "PCB-A",
+            "Address": 1,
+            "Label": "S2",
+            "ProductId": null,
+            "ExemplarId": null,
+            "Capacity": 10,
+            "OnHand": 0,
+            "Held": 0,
+            "Enabled": true,
+            "Busy": true,
+            "HasUnknown": false,
+            "Revision": 3
+          },
+          {
+            "SlotId": "7aabd39b-a16b-4c9e-b621-e1d273bfc4e3",
+            "Kind": 0,
+            "BoardId": "PCB-A",
+            "Address": 2,
+            "Label": "S3",
+            "ProductId": null,
+            "ExemplarId": null,
+            "Capacity": 10,
+            "OnHand": 0,
+            "Held": 0,
+            "Enabled": true,
+            "Busy": true,
+            "HasUnknown": false,
+            "Revision": 3
+          },
+          {
+            "SlotId": "2a694cbf-a74b-4155-bda1-91547f6806de",
+            "Kind": 1,
+            "BoardId": "PCB-B",
+            "Address": 0,
+            "Label": "A1",
+            "ProductId": "0cfcd136-33ea-4ef8-8163-748bb46abcf8",
+            "ExemplarId": "f6e24f86-0ffd-4e8e-88b6-bd8d102630f9",
+            "Capacity": 1,
+            "OnHand": 1,
+            "Held": 0,
+            "Enabled": true,
+            "Busy": true,
+            "HasUnknown": false,
+            "Revision": 5
+          },
+          {
+            "SlotId": "c7edfd51-3c41-44e7-b3f8-480ded76b461",
+            "Kind": 1,
+            "BoardId": "PCB-B",
+            "Address": 1,
+            "Label": "A2",
+            "ProductId": null,
+            "ExemplarId": null,
+            "Capacity": 1,
+            "OnHand": 0,
+            "Held": 0,
+            "Enabled": true,
+            "Busy": true,
+            "HasUnknown": false,
+            "Revision": 3
+          },
+          {
+            "SlotId": "34669449-bb41-4e98-b3d4-01ff75a130ff",
+            "Kind": 1,
+            "BoardId": "PCB-B",
+            "Address": 2,
+            "Label": "A3",
+            "ProductId": null,
+            "ExemplarId": null,
+            "Capacity": 1,
+            "OnHand": 0,
+            "Held": 0,
+            "Enabled": true,
+            "Busy": true,
+            "HasUnknown": false,
+            "Revision": 3
+          },
+          {
+            "SlotId": "91722d45-4da1-459f-b211-ef6d683623a4",
+            "Kind": 1,
+            "BoardId": "PCB-B",
+            "Address": 3,
+            "Label": "A4",
+            "ProductId": null,
+            "ExemplarId": null,
+            "Capacity": 1,
+            "OnHand": 0,
+            "Held": 0,
+            "Enabled": true,
+            "Busy": true,
+            "HasUnknown": false,
+            "Revision": 3
+          },
+          {
+            "SlotId": "83dcf3c0-97c9-411d-8b7b-d6ab34f55842",
+            "Kind": 1,
+            "BoardId": "PCB-B",
+            "Address": 4,
+            "Label": "A5",
+            "ProductId": null,
+            "ExemplarId": null,
+            "Capacity": 1,
+            "OnHand": 0,
+            "Held": 0,
+            "Enabled": true,
+            "Busy": true,
+            "HasUnknown": false,
+            "Revision": 3
+          },
+          {
+            "SlotId": "2b5afcdf-fb2a-46c2-9054-eeb8fac979b3",
+            "Kind": 1,
+            "BoardId": "PCB-B",
+            "Address": 5,
+            "Label": "B1",
+            "ProductId": null,
+            "ExemplarId": null,
+            "Capacity": 1,
+            "OnHand": 0,
+            "Held": 0,
+            "Enabled": true,
+            "Busy": true,
+            "HasUnknown": false,
+            "Revision": 3
+          },
+          {
+            "SlotId": "b63316ba-55c3-4374-b5d1-467b3e5a73e4",
+            "Kind": 1,
+            "BoardId": "PCB-B",
+            "Address": 6,
+            "Label": "B2",
+            "ProductId": null,
+            "ExemplarId": null,
+            "Capacity": 1,
+            "OnHand": 0,
+            "Held": 0,
+            "Enabled": true,
+            "Busy": true,
+            "HasUnknown": false,
+            "Revision": 3
+          },
+          {
+            "SlotId": "0bb57398-937f-44f0-a1c3-ef984c9ff6c7",
+            "Kind": 1,
+            "BoardId": "PCB-B",
+            "Address": 7,
+            "Label": "B3",
+            "ProductId": null,
+            "ExemplarId": null,
+            "Capacity": 1,
+            "OnHand": 0,
+            "Held": 0,
+            "Enabled": true,
+            "Busy": true,
+            "HasUnknown": false,
+            "Revision": 3
+          },
+          {
+            "SlotId": "aa54d108-4243-444e-9649-081ed2d57211",
+            "Kind": 1,
+            "BoardId": "PCB-B",
+            "Address": 8,
+            "Label": "B4",
+            "ProductId": null,
+            "ExemplarId": null,
+            "Capacity": 1,
+            "OnHand": 0,
+            "Held": 0,
+            "Enabled": true,
+            "Busy": true,
+            "HasUnknown": false,
+            "Revision": 3
+          },
+          {
+            "SlotId": "32787860-b528-4c5b-8e95-a24ee0179348",
+            "Kind": 1,
+            "BoardId": "PCB-B",
+            "Address": 9,
+            "Label": "B5",
+            "ProductId": null,
+            "ExemplarId": null,
+            "Capacity": 1,
+            "OnHand": 0,
+            "Held": 0,
+            "Enabled": true,
+            "Busy": true,
+            "HasUnknown": false,
+            "Revision": 3
+          },
+          {
+            "SlotId": "cff3658e-1072-4480-9fce-247883f1c19a",
+            "Kind": 1,
+            "BoardId": "PCB-B",
+            "Address": 10,
+            "Label": "C1",
+            "ProductId": null,
+            "ExemplarId": null,
+            "Capacity": 1,
+            "OnHand": 0,
+            "Held": 0,
+            "Enabled": true,
+            "Busy": true,
+            "HasUnknown": false,
+            "Revision": 3
+          },
+          {
+            "SlotId": "88b66935-1500-421d-969c-58325cf293c1",
+            "Kind": 1,
+            "BoardId": "PCB-B",
+            "Address": 11,
+            "Label": "C2",
+            "ProductId": null,
+            "ExemplarId": null,
+            "Capacity": 1,
+            "OnHand": 0,
+            "Held": 0,
+            "Enabled": true,
+            "Busy": true,
+            "HasUnknown": false,
+            "Revision": 3
+          },
+          {
+            "SlotId": "a13db94b-020a-45fb-82b5-5c34056da3fb",
+            "Kind": 1,
+            "BoardId": "PCB-B",
+            "Address": 12,
+            "Label": "C3",
+            "ProductId": null,
+            "ExemplarId": null,
+            "Capacity": 1,
+            "OnHand": 0,
+            "Held": 0,
+            "Enabled": true,
+            "Busy": true,
+            "HasUnknown": false,
+            "Revision": 3
+          },
+          {
+            "SlotId": "f955807d-f247-49e3-8c00-cb140ded31b9",
+            "Kind": 1,
+            "BoardId": "PCB-B",
+            "Address": 13,
+            "Label": "C4",
+            "ProductId": null,
+            "ExemplarId": null,
+            "Capacity": 1,
+            "OnHand": 0,
+            "Held": 0,
+            "Enabled": true,
+            "Busy": true,
+            "HasUnknown": false,
+            "Revision": 3
+          },
+          {
+            "SlotId": "a51395da-575f-45c6-8b15-6eb7c1353531",
+            "Kind": 1,
+            "BoardId": "PCB-B",
+            "Address": 14,
+            "Label": "C5",
+            "ProductId": null,
+            "ExemplarId": null,
+            "Capacity": 1,
+            "OnHand": 0,
+            "Held": 0,
+            "Enabled": true,
+            "Busy": true,
+            "HasUnknown": false,
+            "Revision": 3
+          },
+          {
+            "SlotId": "2a5f10d6-725a-41f5-82dc-282cd56b37eb",
+            "Kind": 1,
+            "BoardId": "PCB-B",
+            "Address": 15,
+            "Label": "D1",
+            "ProductId": null,
+            "ExemplarId": null,
+            "Capacity": 1,
+            "OnHand": 0,
+            "Held": 0,
+            "Enabled": true,
+            "Busy": true,
+            "HasUnknown": false,
+            "Revision": 3
+          },
+          {
+            "SlotId": "8c872877-7ec3-4306-a895-ec5aca18b266",
+            "Kind": 1,
+            "BoardId": "PCB-B",
+            "Address": 16,
+            "Label": "D2",
+            "ProductId": null,
+            "ExemplarId": null,
+            "Capacity": 1,
+            "OnHand": 0,
+            "Held": 0,
+            "Enabled": true,
+            "Busy": true,
+            "HasUnknown": false,
+            "Revision": 3
+          },
+          {
+            "SlotId": "e0d11d0d-de53-4b50-90d8-f75c4471fe6e",
+            "Kind": 1,
+            "BoardId": "PCB-B",
+            "Address": 17,
+            "Label": "D3",
+            "ProductId": null,
+            "ExemplarId": null,
+            "Capacity": 1,
+            "OnHand": 0,
+            "Held": 0,
+            "Enabled": true,
+            "Busy": true,
+            "HasUnknown": false,
+            "Revision": 3
+          },
+          {
+            "SlotId": "eea87049-d40d-49b5-9e11-88998cbdf4fc",
+            "Kind": 1,
+            "BoardId": "PCB-B",
+            "Address": 18,
+            "Label": "D4",
+            "ProductId": null,
+            "ExemplarId": null,
+            "Capacity": 1,
+            "OnHand": 0,
+            "Held": 0,
+            "Enabled": true,
+            "Busy": true,
+            "HasUnknown": false,
+            "Revision": 3
+          },
+          {
+            "SlotId": "2abf54e0-85bd-46e8-b69b-8734317a77d7",
+            "Kind": 1,
+            "BoardId": "PCB-B",
+            "Address": 19,
+            "Label": "D5",
+            "ProductId": null,
+            "ExemplarId": null,
+            "Capacity": 1,
+            "OnHand": 0,
+            "Held": 0,
+            "Enabled": true,
+            "Busy": true,
+            "HasUnknown": false,
+            "Revision": 3
+          },
+          {
+            "SlotId": "2db6ef6e-d4c4-43a3-bb7c-7b07ec3a207e",
+            "Kind": 1,
+            "BoardId": "PCB-B",
+            "Address": 20,
+            "Label": "E1",
+            "ProductId": null,
+            "ExemplarId": null,
+            "Capacity": 1,
+            "OnHand": 0,
+            "Held": 0,
+            "Enabled": true,
+            "Busy": true,
+            "HasUnknown": false,
+            "Revision": 3
+          },
+          {
+            "SlotId": "d8611f06-3522-4980-af5c-41ac1de81e85",
+            "Kind": 1,
+            "BoardId": "PCB-B",
+            "Address": 21,
+            "Label": "E2",
+            "ProductId": null,
+            "ExemplarId": null,
+            "Capacity": 1,
+            "OnHand": 0,
+            "Held": 0,
+            "Enabled": true,
+            "Busy": true,
+            "HasUnknown": false,
+            "Revision": 3
+          },
+          {
+            "SlotId": "d9bfac6c-7a3b-4ef7-8224-8a3fbb345462",
+            "Kind": 1,
+            "BoardId": "PCB-B",
+            "Address": 22,
+            "Label": "E3",
+            "ProductId": null,
+            "ExemplarId": null,
+            "Capacity": 1,
+            "OnHand": 0,
+            "Held": 0,
+            "Enabled": true,
+            "Busy": true,
+            "HasUnknown": false,
+            "Revision": 3
+          },
+          {
+            "SlotId": "2a63035d-be5d-4924-a87c-f0e8c28097a0",
+            "Kind": 1,
+            "BoardId": "PCB-B",
+            "Address": 23,
+            "Label": "E4",
+            "ProductId": null,
+            "ExemplarId": null,
+            "Capacity": 1,
+            "OnHand": 0,
+            "Held": 0,
+            "Enabled": true,
+            "Busy": true,
+            "HasUnknown": false,
+            "Revision": 3
+          },
+          {
+            "SlotId": "55b4cbe9-a514-4cab-927f-e3cb424ade07",
+            "Kind": 1,
+            "BoardId": "PCB-B",
+            "Address": 24,
+            "Label": "E5",
+            "ProductId": null,
+            "ExemplarId": null,
+            "Capacity": 1,
+            "OnHand": 0,
+            "Held": 0,
+            "Enabled": true,
+            "Busy": true,
+            "HasUnknown": false,
+            "Revision": 3
+          }
+        ],
+        "BeforeWallet": {
+          "UserId": "729b8958-c06b-4853-8b53-1945da240122",
+          "PostedCredits": 0,
+          "HeldCredits": 0,
+          "AvailableCredits": 0
+        },
+        "AfterWallet": {
+          "UserId": "729b8958-c06b-4853-8b53-1945da240122",
+          "PostedCredits": 0,
+          "HeldCredits": 0,
+          "AvailableCredits": 0
+        },
+        "Counters": [
+          {
+            "BoardId": "PCB-A",
+            "ActuationCommands": 0,
+            "ReadOnlyProbes": 1,
+            "ActuationTxBytes": 0,
+            "ProbeTxBytes": 7,
+            "ResynchronizationTxBytes": 0,
+            "RxBytes": 136,
+            "Quarantined": false,
+            "StatusCommands": 0,
+            "StatusTxBytes": 0,
+            "DiagnosticCommands": 16,
+            "DiagnosticTxBytes": 486,
+            "TotalLedCommands": 16
+          },
+          {
+            "BoardId": "PCB-B",
+            "ActuationCommands": 0,
+            "ReadOnlyProbes": 1,
+            "ActuationTxBytes": 0,
+            "ProbeTxBytes": 7,
+            "ResynchronizationTxBytes": 0,
+            "RxBytes": 215,
+            "Quarantined": false,
+            "StatusCommands": 0,
+            "StatusTxBytes": 0,
+            "DiagnosticCommands": 25,
+            "DiagnosticTxBytes": 350,
+            "TotalLedCommands": 25
+          }
+        ],
+        "Traffic": [
+          {
+            "Utc": "2026-11-25T19:38:52.2278471+00:00",
+            "MonotonicTimestamp": 895681290610,
+            "BoardId": "PCB-A",
+            "Port": "COM6",
+            "Direction": "TX",
+            "Purpose": "EmulatorDiagnostic",
+            "AttemptId": null,
+            "Hex": "4C494748545B305D2030783030464630304646207472756520353030303B",
+            "SignalId": "6a7ea23e-343b-4f34-b295-a2d74bea2ab0"
+          },
+          {
+            "Utc": "2026-11-25T19:38:52.2569224+00:00",
+            "MonotonicTimestamp": 895681581363,
+            "BoardId": "PCB-A",
+            "Port": "COM6",
+            "Direction": "RX",
+            "Purpose": "EmulatorDiagnostic",
+            "AttemptId": null,
+            "Hex": "4F4B3B0D0A",
+            "SignalId": "6a7ea23e-343b-4f34-b295-a2d74bea2ab0"
+          },
+          {
+            "Utc": "2026-11-25T19:38:52.2957199+00:00",
+            "MonotonicTimestamp": 895681969341,
+            "BoardId": "PCB-A",
+            "Port": "COM6",
+            "Direction": "TX",
+            "Purpose": "EmulatorDiagnostic",
+            "AttemptId": null,
+            "Hex": "4C494748545B315D2030783030464630304646207472756520353030303B",
+            "SignalId": "ba6194cf-6461-499d-a3a7-fad4dcd6d0b6"
+          },
+          {
+            "Utc": "2026-11-25T19:38:52.3189608+00:00",
+            "MonotonicTimestamp": 895682201750,
+            "BoardId": "PCB-A",
+            "Port": "COM6",
+            "Direction": "RX",
+            "Purpose": "EmulatorDiagnostic",
+            "AttemptId": null,
+            "Hex": "4F4B3B0D0A",
+            "SignalId": "ba6194cf-6461-499d-a3a7-fad4dcd6d0b6"
+          },
+          {
+            "Utc": "2026-11-25T19:38:52.3538989+00:00",
+            "MonotonicTimestamp": 895682551133,
+            "BoardId": "PCB-A",
+            "Port": "COM6",
+            "Direction": "TX",
+            "Purpose": "EmulatorDiagnostic",
+            "AttemptId": null,
+            "Hex": "4C494748545B325D2030783030464630304646207472756520353030303B",
+            "SignalId": "47288bc1-54b2-4307-9bb6-9191b5b97a5c"
+          },
+          {
+            "Utc": "2026-11-25T19:38:52.3807316+00:00",
+            "MonotonicTimestamp": 895682819456,
+            "BoardId": "PCB-A",
+            "Port": "COM6",
+            "Direction": "RX",
+            "Purpose": "EmulatorDiagnostic",
+            "AttemptId": null,
+            "Hex": "4F4B3B0D0A",
+            "SignalId": "47288bc1-54b2-4307-9bb6-9191b5b97a5c"
+          },
+          {
+            "Utc": "2026-11-25T19:38:52.415573+00:00",
+            "MonotonicTimestamp": 895683167873,
+            "BoardId": "PCB-A",
+            "Port": "COM6",
+            "Direction": "TX",
+            "Purpose": "EmulatorDiagnostic",
+            "AttemptId": null,
+            "Hex": "4C494748545B335D2030783030464630304646207472756520353030303B",
+            "SignalId": "592c35b1-bf5e-448b-beec-1496d335adc5"
+          },
+          {
+            "Utc": "2026-11-25T19:38:52.4426631+00:00",
+            "MonotonicTimestamp": 895683438774,
+            "BoardId": "PCB-A",
+            "Port": "COM6",
+            "Direction": "RX",
+            "Purpose": "EmulatorDiagnostic",
+            "AttemptId": null,
+            "Hex": "4F4B3B0D0A",
+            "SignalId": "592c35b1-bf5e-448b-beec-1496d335adc5"
+          },
+          {
+            "Utc": "2026-11-25T19:38:52.4839064+00:00",
+            "MonotonicTimestamp": 895683851209,
+            "BoardId": "PCB-A",
+            "Port": "COM6",
+            "Direction": "TX",
+            "Purpose": "EmulatorDiagnostic",
+            "AttemptId": null,
+            "Hex": "4C494748545B345D2030783030464630304646207472756520353030303B",
+            "SignalId": "0e1d3bf2-aee1-45cd-b12f-130763143bef"
+          },
+          {
+            "Utc": "2026-11-25T19:38:52.5057311+00:00",
+            "MonotonicTimestamp": 895684069452,
+            "BoardId": "PCB-A",
+            "Port": "COM6",
+            "Direction": "RX",
+            "Purpose": "EmulatorDiagnostic",
+            "AttemptId": null,
+            "Hex": "4F4B3B0D0A",
+            "SignalId": "0e1d3bf2-aee1-45cd-b12f-130763143bef"
+          },
+          {
+            "Utc": "2026-11-25T19:38:52.5458057+00:00",
+            "MonotonicTimestamp": 895684470199,
+            "BoardId": "PCB-A",
+            "Port": "COM6",
+            "Direction": "TX",
+            "Purpose": "EmulatorDiagnostic",
+            "AttemptId": null,
+            "Hex": "4C494748545B355D2030783030464630304646207472756520353030303B",
+            "SignalId": "62475e1c-9e87-4a54-b32d-e3ffad9b4967"
+          },
+          {
+            "Utc": "2026-11-25T19:38:52.5538703+00:00",
+            "MonotonicTimestamp": 895684550842,
+            "BoardId": "PCB-A",
+            "Port": "COM6",
+            "Direction": "RX",
+            "Purpose": "EmulatorDiagnostic",
+            "AttemptId": null,
+            "Hex": "4F4B3B0D0A",
+            "SignalId": "62475e1c-9e87-4a54-b32d-e3ffad9b4967"
+          },
+          {
+            "Utc": "2026-11-25T19:38:52.5959915+00:00",
+            "MonotonicTimestamp": 895684972057,
+            "BoardId": "PCB-A",
+            "Port": "COM6",
+            "Direction": "TX",
+            "Purpose": "EmulatorDiagnostic",
+            "AttemptId": null,
+            "Hex": "4C494748545B365D2030783030464630304646207472756520353030303B",
+            "SignalId": "9513d494-f999-4bbe-a0b9-52773c97bae7"
+          },
+          {
+            "Utc": "2026-11-25T19:38:52.6311123+00:00",
+            "MonotonicTimestamp": 895685323267,
+            "BoardId": "PCB-A",
+            "Port": "COM6",
+            "Direction": "RX",
+            "Purpose": "EmulatorDiagnostic",
+            "AttemptId": null,
+            "Hex": "4F4B3B0D0A",
+            "SignalId": "9513d494-f999-4bbe-a0b9-52773c97bae7"
+          },
+          {
+            "Utc": "2026-11-25T19:38:52.6646744+00:00",
+            "MonotonicTimestamp": 895685658886,
+            "BoardId": "PCB-A",
+            "Port": "COM6",
+            "Direction": "TX",
+            "Purpose": "EmulatorDiagnostic",
+            "AttemptId": null,
+            "Hex": "4C494748545B375D2030783030464630304646207472756520353030303B",
+            "SignalId": "f6b39cdb-17d6-4c68-8bfc-4f82e1301a91"
+          },
+          {
+            "Utc": "2026-11-25T19:38:52.693791+00:00",
+            "MonotonicTimestamp": 895685950054,
+            "BoardId": "PCB-A",
+            "Port": "COM6",
+            "Direction": "RX",
+            "Purpose": "EmulatorDiagnostic",
+            "AttemptId": null,
+            "Hex": "4F4B3B0D0A",
+            "SignalId": "f6b39cdb-17d6-4c68-8bfc-4f82e1301a91"
+          },
+          {
+            "Utc": "2026-11-25T19:38:52.7256176+00:00",
+            "MonotonicTimestamp": 895686268318,
+            "BoardId": "PCB-A",
+            "Port": "COM6",
+            "Direction": "TX",
+            "Purpose": "EmulatorDiagnostic",
+            "AttemptId": null,
+            "Hex": "4C494748545B385D2030783030464630304646207472756520353030303B",
+            "SignalId": "cbc0ec83-c41d-4232-97cf-b92bc884ec73"
+          },
+          {
+            "Utc": "2026-11-25T19:38:52.7557137+00:00",
+            "MonotonicTimestamp": 895686569281,
+            "BoardId": "PCB-A",
+            "Port": "COM6",
+            "Direction": "RX",
+            "Purpose": "EmulatorDiagnostic",
+            "AttemptId": null,
+            "Hex": "4F4B3B0D0A",
+            "SignalId": "cbc0ec83-c41d-4232-97cf-b92bc884ec73"
+          },
+          {
+            "Utc": "2026-11-25T19:38:52.7877607+00:00",
+            "MonotonicTimestamp": 895686889752,
+            "BoardId": "PCB-A",
+            "Port": "COM6",
+            "Direction": "TX",
+            "Purpose": "EmulatorDiagnostic",
+            "AttemptId": null,
+            "Hex": "4C494748545B395D2030783030464630304646207472756520353030303B",
+            "SignalId": "7bd66182-031b-48bd-9298-a2989174f7c6"
+          },
+          {
+            "Utc": "2026-11-25T19:38:52.8194959+00:00",
+            "MonotonicTimestamp": 895687207102,
+            "BoardId": "PCB-A",
+            "Port": "COM6",
+            "Direction": "RX",
+            "Purpose": "EmulatorDiagnostic",
+            "AttemptId": null,
+            "Hex": "4F4B3B0D0A",
+            "SignalId": "7bd66182-031b-48bd-9298-a2989174f7c6"
+          },
+          {
+            "Utc": "2026-11-25T19:38:52.85362+00:00",
+            "MonotonicTimestamp": 895687548339,
+            "BoardId": "PCB-A",
+            "Port": "COM6",
+            "Direction": "TX",
+            "Purpose": "EmulatorDiagnostic",
+            "AttemptId": null,
+            "Hex": "4C494748545B31305D2030783030464630304646207472756520353030303B",
+            "SignalId": "e69d10fd-b543-45ae-b3d1-1438ded882d9"
+          },
+          {
+            "Utc": "2026-11-25T19:38:52.8814193+00:00",
+            "MonotonicTimestamp": 895687826335,
+            "BoardId": "PCB-A",
+            "Port": "COM6",
+            "Direction": "RX",
+            "Purpose": "EmulatorDiagnostic",
+            "AttemptId": null,
+            "Hex": "4F4B3B0D0A",
+            "SignalId": "e69d10fd-b543-45ae-b3d1-1438ded882d9"
+          },
+          {
+            "Utc": "2026-11-25T19:38:52.9186026+00:00",
+            "MonotonicTimestamp": 895688198165,
+            "BoardId": "PCB-A",
+            "Port": "COM6",
+            "Direction": "TX",
+            "Purpose": "EmulatorDiagnostic",
+            "AttemptId": null,
+            "Hex": "4C494748545B31315D2030783030464630304646207472756520353030303B",
+            "SignalId": "b7c35246-c380-4573-8e57-9a3e6ef8cd9b"
+          },
+          {
+            "Utc": "2026-11-25T19:38:52.9281091+00:00",
+            "MonotonicTimestamp": 895688293231,
+            "BoardId": "PCB-A",
+            "Port": "COM6",
+            "Direction": "RX",
+            "Purpose": "EmulatorDiagnostic",
+            "AttemptId": null,
+            "Hex": "4F4B3B0D0A",
+            "SignalId": "b7c35246-c380-4573-8e57-9a3e6ef8cd9b"
+          },
+          {
+            "Utc": "2026-11-25T19:38:52.9644006+00:00",
+            "MonotonicTimestamp": 895688656145,
+            "BoardId": "PCB-A",
+            "Port": "COM6",
+            "Direction": "TX",
+            "Purpose": "EmulatorDiagnostic",
+            "AttemptId": null,
+            "Hex": "4C494748545B31325D2030783030464630304646207472756520353030303B",
+            "SignalId": "d145af64-c67e-4715-82a1-312d45f9c972"
+          },
+          {
+            "Utc": "2026-11-25T19:38:52.9902707+00:00",
+            "MonotonicTimestamp": 895688914845,
+            "BoardId": "PCB-A",
+            "Port": "COM6",
+            "Direction": "RX",
+            "Purpose": "EmulatorDiagnostic",
+            "AttemptId": null,
+            "Hex": "4F4B3B0D0A",
+            "SignalId": "d145af64-c67e-4715-82a1-312d45f9c972"
+          },
+          {
+            "Utc": "2026-11-25T19:38:53.0266225+00:00",
+            "MonotonicTimestamp": 895689278367,
+            "BoardId": "PCB-A",
+            "Port": "COM6",
+            "Direction": "TX",
+            "Purpose": "EmulatorDiagnostic",
+            "AttemptId": null,
+            "Hex": "4C494748545B31335D2030783030464630304646207472756520353030303B",
+            "SignalId": "7f4f335f-188e-4067-9329-7790cdbaa7d5"
+          },
+          {
+            "Utc": "2026-11-25T19:38:53.0517551+00:00",
+            "MonotonicTimestamp": 895689529691,
+            "BoardId": "PCB-A",
+            "Port": "COM6",
+            "Direction": "RX",
+            "Purpose": "EmulatorDiagnostic",
+            "AttemptId": null,
+            "Hex": "4F4B3B0D0A",
+            "SignalId": "7f4f335f-188e-4067-9329-7790cdbaa7d5"
+          },
+          {
+            "Utc": "2026-11-25T19:38:53.091436+00:00",
+            "MonotonicTimestamp": 895689926498,
+            "BoardId": "PCB-A",
+            "Port": "COM6",
+            "Direction": "TX",
+            "Purpose": "EmulatorDiagnostic",
+            "AttemptId": null,
+            "Hex": "4C494748545B31345D2030783030464630304646207472756520353030303B",
+            "SignalId": "2e57bc1e-034e-4b02-965c-245be1bb5127"
+          },
+          {
+            "Utc": "2026-11-25T19:38:53.0989832+00:00",
+            "MonotonicTimestamp": 895690001972,
+            "BoardId": "PCB-A",
+            "Port": "COM6",
+            "Direction": "RX",
+            "Purpose": "EmulatorDiagnostic",
+            "AttemptId": null,
+            "Hex": "4F4B3B0D0A",
+            "SignalId": "2e57bc1e-034e-4b02-965c-245be1bb5127"
+          },
+          {
+            "Utc": "2026-11-25T19:38:53.139756+00:00",
+            "MonotonicTimestamp": 895690409698,
+            "BoardId": "PCB-A",
+            "Port": "COM6",
+            "Direction": "TX",
+            "Purpose": "EmulatorDiagnostic",
+            "AttemptId": null,
+            "Hex": "4C494748545B31355D2030783030464630304646207472756520353030303B",
+            "SignalId": "c7c685e6-2aea-43d3-8d28-18e1be10e0df"
+          },
+          {
+            "Utc": "2026-11-25T19:38:53.1610194+00:00",
+            "MonotonicTimestamp": 895690622336,
+            "BoardId": "PCB-A",
+            "Port": "COM6",
+            "Direction": "RX",
+            "Purpose": "EmulatorDiagnostic",
+            "AttemptId": null,
+            "Hex": "4F4B3B0D0A",
+            "SignalId": "c7c685e6-2aea-43d3-8d28-18e1be10e0df"
+          },
+          {
+            "Utc": "2026-11-25T19:38:53.1976163+00:00",
+            "MonotonicTimestamp": 895690988303,
+            "BoardId": "PCB-B",
+            "Port": "COM3",
+            "Direction": "TX",
+            "Purpose": "EmulatorDiagnostic",
+            "AttemptId": null,
+            "Hex": "A55A0901010000FF00FF1D4C016C",
+            "SignalId": "7cbe1a6d-e21d-4e4c-89e7-dcac3bd394de"
+          },
+          {
+            "Utc": "2026-11-25T19:38:53.223444+00:00",
+            "MonotonicTimestamp": 895691246579,
+            "BoardId": "PCB-B",
+            "Port": "COM3",
+            "Direction": "RX",
+            "Purpose": "EmulatorDiagnostic",
+            "AttemptId": null,
+            "Hex": "A55A030180012395",
+            "SignalId": "7cbe1a6d-e21d-4e4c-89e7-dcac3bd394de"
+          },
+          {
+            "Utc": "2026-11-25T19:38:53.2556299+00:00",
+            "MonotonicTimestamp": 895691568438,
+            "BoardId": "PCB-B",
+            "Port": "COM3",
+            "Direction": "TX",
+            "Purpose": "EmulatorDiagnostic",
+            "AttemptId": null,
+            "Hex": "A55A0902010100FF00FF1D4C9449",
+            "SignalId": "7594596c-c4f6-4532-827c-03d622e55d52"
+          },
+          {
+            "Utc": "2026-11-25T19:38:53.2853535+00:00",
+            "MonotonicTimestamp": 895691865676,
+            "BoardId": "PCB-B",
+            "Port": "COM3",
+            "Direction": "RX",
+            "Purpose": "EmulatorDiagnostic",
+            "AttemptId": null,
+            "Hex": "A55A030280017AC5",
+            "SignalId": "7594596c-c4f6-4532-827c-03d622e55d52"
+          },
+          {
+            "Utc": "2026-11-25T19:38:53.3196998+00:00",
+            "MonotonicTimestamp": 895692209139,
+            "BoardId": "PCB-B",
+            "Port": "COM3",
+            "Direction": "TX",
+            "Purpose": "EmulatorDiagnostic",
+            "AttemptId": null,
+            "Hex": "A55A0903010200FF00FF1D4CA7E8",
+            "SignalId": "7c881c42-f0a2-4577-a7f0-c8d5b4aeca10"
+          },
+          {
+            "Utc": "2026-11-25T19:38:53.3456811+00:00",
+            "MonotonicTimestamp": 895692468950,
+            "BoardId": "PCB-B",
+            "Port": "COM3",
+            "Direction": "RX",
+            "Purpose": "EmulatorDiagnostic",
+            "AttemptId": null,
+            "Hex": "A55A030380014DF5",
+            "SignalId": "7c881c42-f0a2-4577-a7f0-c8d5b4aeca10"
+          },
+          {
+            "Utc": "2026-11-25T19:38:53.3776694+00:00",
+            "MonotonicTimestamp": 895692788833,
+            "BoardId": "PCB-B",
+            "Port": "COM3",
+            "Direction": "TX",
+            "Purpose": "EmulatorDiagnostic",
+            "AttemptId": null,
+            "Hex": "A55A0904010300FF00FF1D4CAE22",
+            "SignalId": "4d46c15c-7402-40f4-9247-c6b17cbe73f1"
+          },
+          {
+            "Utc": "2026-11-25T19:38:53.3918597+00:00",
+            "MonotonicTimestamp": 895692930745,
+            "BoardId": "PCB-B",
+            "Port": "COM3",
+            "Direction": "RX",
+            "Purpose": "EmulatorDiagnostic",
+            "AttemptId": null,
+            "Hex": "A55A03048001C865",
+            "SignalId": "4d46c15c-7402-40f4-9247-c6b17cbe73f1"
+          },
+          {
+            "Utc": "2026-11-25T19:38:53.4266104+00:00",
+            "MonotonicTimestamp": 895693278244,
+            "BoardId": "PCB-B",
+            "Port": "COM3",
+            "Direction": "TX",
+            "Purpose": "EmulatorDiagnostic",
+            "AttemptId": null,
+            "Hex": "A55A0905010400FF00FF1D4C5C45",
+            "SignalId": "3db47f4b-5e8f-4b36-851b-d3b2d77e1b9d"
+          },
+          {
+            "Utc": "2026-11-25T19:38:53.437813+00:00",
+            "MonotonicTimestamp": 895693390269,
+            "BoardId": "PCB-B",
+            "Port": "COM3",
+            "Direction": "RX",
+            "Purpose": "EmulatorDiagnostic",
+            "AttemptId": null,
+            "Hex": "A55A03058001FF55",
+            "SignalId": "3db47f4b-5e8f-4b36-851b-d3b2d77e1b9d"
+          },
+          {
+            "Utc": "2026-11-25T19:38:53.4730328+00:00",
+            "MonotonicTimestamp": 895693742470,
+            "BoardId": "PCB-B",
+            "Port": "COM3",
+            "Direction": "TX",
+            "Purpose": "EmulatorDiagnostic",
+            "AttemptId": null,
+            "Hex": "A55A0906010500FF00FF1D4CC960",
+            "SignalId": "f2bf8a7c-245a-408f-b6aa-1f1f24a6f49c"
+          },
+          {
+            "Utc": "2026-11-25T19:38:53.4845988+00:00",
+            "MonotonicTimestamp": 895693858127,
+            "BoardId": "PCB-B",
+            "Port": "COM3",
+            "Direction": "RX",
+            "Purpose": "EmulatorDiagnostic",
+            "AttemptId": null,
+            "Hex": "A55A03068001A605",
+            "SignalId": "f2bf8a7c-245a-408f-b6aa-1f1f24a6f49c"
+          },
+          {
+            "Utc": "2026-11-25T19:38:53.5238072+00:00",
+            "MonotonicTimestamp": 895694250211,
+            "BoardId": "PCB-B",
+            "Port": "COM3",
+            "Direction": "TX",
+            "Purpose": "EmulatorDiagnostic",
+            "AttemptId": null,
+            "Hex": "A55A0907010600FF00FF1D4CFAC1",
+            "SignalId": "f7862cd0-5fd6-4f3f-88f6-f059854152e8"
+          },
+          {
+            "Utc": "2026-11-25T19:38:53.5318252+00:00",
+            "MonotonicTimestamp": 895694330389,
+            "BoardId": "PCB-B",
+            "Port": "COM3",
+            "Direction": "RX",
+            "Purpose": "EmulatorDiagnostic",
+            "AttemptId": null,
+            "Hex": "A55A030780019135",
+            "SignalId": "f7862cd0-5fd6-4f3f-88f6-f059854152e8"
+          },
+          {
+            "Utc": "2026-11-25T19:38:53.5677679+00:00",
+            "MonotonicTimestamp": 895694689819,
+            "BoardId": "PCB-B",
+            "Port": "COM3",
+            "Direction": "TX",
+            "Purpose": "EmulatorDiagnostic",
+            "AttemptId": null,
+            "Hex": "A55A0908010700FF00FF1D4CDAF4",
+            "SignalId": "f4cdc86c-dcc6-4516-ab4d-ce21eba2f577"
+          },
+          {
+            "Utc": "2026-11-25T19:38:53.595393+00:00",
+            "MonotonicTimestamp": 895694966071,
+            "BoardId": "PCB-B",
+            "Port": "COM3",
+            "Direction": "RX",
+            "Purpose": "EmulatorDiagnostic",
+            "AttemptId": null,
+            "Hex": "A55A03088001BD04",
+            "SignalId": "f4cdc86c-dcc6-4516-ab4d-ce21eba2f577"
+          },
+          {
+            "Utc": "2026-11-25T19:38:53.6305647+00:00",
+            "MonotonicTimestamp": 895695317786,
+            "BoardId": "PCB-B",
+            "Port": "COM3",
+            "Direction": "TX",
+            "Purpose": "EmulatorDiagnostic",
+            "AttemptId": null,
+            "Hex": "A55A0909010800FF00FF1D4CBB3E",
+            "SignalId": "c6eab60f-d4e0-4bcc-a581-97f3575cd86d"
+          },
+          {
+            "Utc": "2026-11-25T19:38:53.6435069+00:00",
+            "MonotonicTimestamp": 895695447211,
+            "BoardId": "PCB-B",
+            "Port": "COM3",
+            "Direction": "RX",
+            "Purpose": "EmulatorDiagnostic",
+            "AttemptId": null,
+            "Hex": "A55A030980018A34",
+            "SignalId": "c6eab60f-d4e0-4bcc-a581-97f3575cd86d"
+          },
+          {
+            "Utc": "2026-11-25T19:38:53.6835909+00:00",
+            "MonotonicTimestamp": 895695848048,
+            "BoardId": "PCB-B",
+            "Port": "COM3",
+            "Direction": "TX",
+            "Purpose": "EmulatorDiagnostic",
+            "AttemptId": null,
+            "Hex": "A55A090A010900FF00FF1D4C2E1B",
+            "SignalId": "6b61a860-85c8-4a9b-ae57-10fd9b3c340e"
+          },
+          {
+            "Utc": "2026-11-25T19:38:53.6895451+00:00",
+            "MonotonicTimestamp": 895695907588,
+            "BoardId": "PCB-B",
+            "Port": "COM3",
+            "Direction": "RX",
+            "Purpose": "EmulatorDiagnostic",
+            "AttemptId": null,
+            "Hex": "A55A030A8001D364",
+            "SignalId": "6b61a860-85c8-4a9b-ae57-10fd9b3c340e"
+          },
+          {
+            "Utc": "2026-11-25T19:38:53.7275576+00:00",
+            "MonotonicTimestamp": 895696287717,
+            "BoardId": "PCB-B",
+            "Port": "COM3",
+            "Direction": "TX",
+            "Purpose": "EmulatorDiagnostic",
+            "AttemptId": null,
+            "Hex": "A55A090B010A00FF00FF1D4C1DBA",
+            "SignalId": "3b8202a0-48e6-4502-a18a-30822e86daff"
+          },
+          {
+            "Utc": "2026-11-25T19:38:53.7362609+00:00",
+            "MonotonicTimestamp": 895696374752,
+            "BoardId": "PCB-B",
+            "Port": "COM3",
+            "Direction": "RX",
+            "Purpose": "EmulatorDiagnostic",
+            "AttemptId": null,
+            "Hex": "A55A030B8001E454",
+            "SignalId": "3b8202a0-48e6-4502-a18a-30822e86daff"
+          },
+          {
+            "Utc": "2026-11-25T19:38:53.7726178+00:00",
+            "MonotonicTimestamp": 895696738318,
+            "BoardId": "PCB-B",
+            "Port": "COM3",
+            "Direction": "TX",
+            "Purpose": "EmulatorDiagnostic",
+            "AttemptId": null,
+            "Hex": "A55A090C010B00FF00FF1D4C1470",
+            "SignalId": "0fc1a227-8743-4903-94ae-bd113964b465"
+          },
+          {
+            "Utc": "2026-11-25T19:38:53.79987+00:00",
+            "MonotonicTimestamp": 895697010841,
+            "BoardId": "PCB-B",
+            "Port": "COM3",
+            "Direction": "RX",
+            "Purpose": "EmulatorDiagnostic",
+            "AttemptId": null,
+            "Hex": "A55A030C800161C4",
+            "SignalId": "0fc1a227-8743-4903-94ae-bd113964b465"
+          },
+          {
+            "Utc": "2026-11-25T19:38:53.8374892+00:00",
+            "MonotonicTimestamp": 895697387032,
+            "BoardId": "PCB-B",
+            "Port": "COM3",
+            "Direction": "TX",
+            "Purpose": "EmulatorDiagnostic",
+            "AttemptId": null,
+            "Hex": "A55A090D010C00FF00FF1D4CE617",
+            "SignalId": "99a7de82-57c1-44ee-807c-f5110dffa2e4"
+          },
+          {
+            "Utc": "2026-11-25T19:38:53.8621409+00:00",
+            "MonotonicTimestamp": 895697633549,
+            "BoardId": "PCB-B",
+            "Port": "COM3",
+            "Direction": "RX",
+            "Purpose": "EmulatorDiagnostic",
+            "AttemptId": null,
+            "Hex": "A55A030D800156F4",
+            "SignalId": "99a7de82-57c1-44ee-807c-f5110dffa2e4"
+          },
+          {
+            "Utc": "2026-11-25T19:38:53.901766+00:00",
+            "MonotonicTimestamp": 895698029800,
+            "BoardId": "PCB-B",
+            "Port": "COM3",
+            "Direction": "TX",
+            "Purpose": "EmulatorDiagnostic",
+            "AttemptId": null,
+            "Hex": "A55A090E010D00FF00FF1D4C7332",
+            "SignalId": "0c3b69d8-18cd-49ab-9f28-2af065fd5fae"
+          },
+          {
+            "Utc": "2026-11-25T19:38:53.9092506+00:00",
+            "MonotonicTimestamp": 895698104647,
+            "BoardId": "PCB-B",
+            "Port": "COM3",
+            "Direction": "RX",
+            "Purpose": "EmulatorDiagnostic",
+            "AttemptId": null,
+            "Hex": "A55A030E80010FA4",
+            "SignalId": "0c3b69d8-18cd-49ab-9f28-2af065fd5fae"
+          },
+          {
+            "Utc": "2026-11-25T19:38:53.9496151+00:00",
+            "MonotonicTimestamp": 895698508294,
+            "BoardId": "PCB-B",
+            "Port": "COM3",
+            "Direction": "TX",
+            "Purpose": "EmulatorDiagnostic",
+            "AttemptId": null,
+            "Hex": "A55A090F010E00FF00FF1D4C4093",
+            "SignalId": "620817e9-31dc-4aa1-bec5-ae500c9487b2"
+          },
+          {
+            "Utc": "2026-11-25T19:38:53.9711939+00:00",
+            "MonotonicTimestamp": 895698724083,
+            "BoardId": "PCB-B",
+            "Port": "COM3",
+            "Direction": "RX",
+            "Purpose": "EmulatorDiagnostic",
+            "AttemptId": null,
+            "Hex": "A55A030F80013894",
+            "SignalId": "620817e9-31dc-4aa1-bec5-ae500c9487b2"
+          },
+          {
+            "Utc": "2026-11-25T19:38:54.0057706+00:00",
+            "MonotonicTimestamp": 895699069845,
+            "BoardId": "PCB-B",
+            "Port": "COM3",
+            "Direction": "TX",
+            "Purpose": "EmulatorDiagnostic",
+            "AttemptId": null,
+            "Hex": "A55A0910010F00FF00FF1D4C3358",
+            "SignalId": "3eb006b8-4edf-43ba-b305-795e8f612a7d"
+          },
+          {
+            "Utc": "2026-11-25T19:38:54.0173139+00:00",
+            "MonotonicTimestamp": 895699185279,
+            "BoardId": "PCB-B",
+            "Port": "COM3",
+            "Direction": "RX",
+            "Purpose": "EmulatorDiagnostic",
+            "AttemptId": null,
+            "Hex": "A55A0310800157C6",
+            "SignalId": "3eb006b8-4edf-43ba-b305-795e8f612a7d"
+          },
+          {
+            "Utc": "2026-11-25T19:38:54.0502721+00:00",
+            "MonotonicTimestamp": 895699514862,
+            "BoardId": "PCB-B",
+            "Port": "COM3",
+            "Direction": "TX",
+            "Purpose": "EmulatorDiagnostic",
+            "AttemptId": null,
+            "Hex": "A55A0911011000FF00FF1D4C65E9",
+            "SignalId": "db683d83-3595-4b92-b828-d152cb962859"
+          },
+          {
+            "Utc": "2026-11-25T19:38:54.0634883+00:00",
+            "MonotonicTimestamp": 895699647024,
+            "BoardId": "PCB-B",
+            "Port": "COM3",
+            "Direction": "RX",
+            "Purpose": "EmulatorDiagnostic",
+            "AttemptId": null,
+            "Hex": "A55A0311800160F6",
+            "SignalId": "db683d83-3595-4b92-b828-d152cb962859"
+          },
+          {
+            "Utc": "2026-11-25T19:38:54.099401+00:00",
+            "MonotonicTimestamp": 895700006150,
+            "BoardId": "PCB-B",
+            "Port": "COM3",
+            "Direction": "TX",
+            "Purpose": "EmulatorDiagnostic",
+            "AttemptId": null,
+            "Hex": "A55A0912011100FF00FF1D4CF0CC",
+            "SignalId": "444ae015-dc90-484c-8f9b-39f096cf19c1"
+          },
+          {
+            "Utc": "2026-11-25T19:38:54.1103595+00:00",
+            "MonotonicTimestamp": 895700115737,
+            "BoardId": "PCB-B",
+            "Port": "COM3",
+            "Direction": "RX",
+            "Purpose": "EmulatorDiagnostic",
+            "AttemptId": null,
+            "Hex": "A55A0312800139A6",
+            "SignalId": "444ae015-dc90-484c-8f9b-39f096cf19c1"
+          },
+          {
+            "Utc": "2026-11-25T19:38:54.1454271+00:00",
+            "MonotonicTimestamp": 895700466410,
+            "BoardId": "PCB-B",
+            "Port": "COM3",
+            "Direction": "TX",
+            "Purpose": "EmulatorDiagnostic",
+            "AttemptId": null,
+            "Hex": "A55A0913011200FF00FF1D4CC36D",
+            "SignalId": "b9a316e9-b9c4-4c42-a986-d4380b144b70"
+          },
+          {
+            "Utc": "2026-11-25T19:38:54.1561663+00:00",
+            "MonotonicTimestamp": 895700573805,
+            "BoardId": "PCB-B",
+            "Port": "COM3",
+            "Direction": "RX",
+            "Purpose": "EmulatorDiagnostic",
+            "AttemptId": null,
+            "Hex": "A55A031380010E96",
+            "SignalId": "b9a316e9-b9c4-4c42-a986-d4380b144b70"
+          },
+          {
+            "Utc": "2026-11-25T19:38:54.1936604+00:00",
+            "MonotonicTimestamp": 895700948744,
+            "BoardId": "PCB-B",
+            "Port": "COM3",
+            "Direction": "TX",
+            "Purpose": "EmulatorDiagnostic",
+            "AttemptId": null,
+            "Hex": "A55A0914011300FF00FF1D4CCAA7",
+            "SignalId": "fc16b6bc-bb34-4c8e-bc96-1dfa2a2edc59"
+          },
+          {
+            "Utc": "2026-11-25T19:38:54.202482+00:00",
+            "MonotonicTimestamp": 895701036967,
+            "BoardId": "PCB-B",
+            "Port": "COM3",
+            "Direction": "RX",
+            "Purpose": "EmulatorDiagnostic",
+            "AttemptId": null,
+            "Hex": "A55A031480018B06",
+            "SignalId": "fc16b6bc-bb34-4c8e-bc96-1dfa2a2edc59"
+          },
+          {
+            "Utc": "2026-11-25T19:38:54.2364557+00:00",
+            "MonotonicTimestamp": 895701376696,
+            "BoardId": "PCB-B",
+            "Port": "COM3",
+            "Direction": "TX",
+            "Purpose": "EmulatorDiagnostic",
+            "AttemptId": null,
+            "Hex": "A55A0915011400FF00FF1D4C38C0",
+            "SignalId": "1e4aed4c-9897-4bf0-8b37-4564ff13da4f"
+          },
+          {
+            "Utc": "2026-11-25T19:38:54.2494219+00:00",
+            "MonotonicTimestamp": 895701506359,
+            "BoardId": "PCB-B",
+            "Port": "COM3",
+            "Direction": "RX",
+            "Purpose": "EmulatorDiagnostic",
+            "AttemptId": null,
+            "Hex": "A55A03158001BC36",
+            "SignalId": "1e4aed4c-9897-4bf0-8b37-4564ff13da4f"
+          },
+          {
+            "Utc": "2026-11-25T19:38:54.2827052+00:00",
+            "MonotonicTimestamp": 895701839192,
+            "BoardId": "PCB-B",
+            "Port": "COM3",
+            "Direction": "TX",
+            "Purpose": "EmulatorDiagnostic",
+            "AttemptId": null,
+            "Hex": "A55A0916011500FF00FF1D4CADE5",
+            "SignalId": "69a37339-eceb-4345-a86c-cdcf966900f3"
+          },
+          {
+            "Utc": "2026-11-25T19:38:54.294086+00:00",
+            "MonotonicTimestamp": 895701953002,
+            "BoardId": "PCB-B",
+            "Port": "COM3",
+            "Direction": "RX",
+            "Purpose": "EmulatorDiagnostic",
+            "AttemptId": null,
+            "Hex": "A55A03168001E566",
+            "SignalId": "69a37339-eceb-4345-a86c-cdcf966900f3"
+          },
+          {
+            "Utc": "2026-11-25T19:38:54.3336109+00:00",
+            "MonotonicTimestamp": 895702348250,
+            "BoardId": "PCB-B",
+            "Port": "COM3",
+            "Direction": "TX",
+            "Purpose": "EmulatorDiagnostic",
+            "AttemptId": null,
+            "Hex": "A55A0917011600FF00FF1D4C9E44",
+            "SignalId": "c040b8eb-6ce0-43f4-bac6-d92c5e03f508"
+          },
+          {
+            "Utc": "2026-11-25T19:38:54.3407415+00:00",
+            "MonotonicTimestamp": 895702419555,
+            "BoardId": "PCB-B",
+            "Port": "COM3",
+            "Direction": "RX",
+            "Purpose": "EmulatorDiagnostic",
+            "AttemptId": null,
+            "Hex": "A55A03178001D256",
+            "SignalId": "c040b8eb-6ce0-43f4-bac6-d92c5e03f508"
+          },
+          {
+            "Utc": "2026-11-25T19:38:54.3775975+00:00",
+            "MonotonicTimestamp": 895702788115,
+            "BoardId": "PCB-B",
+            "Port": "COM3",
+            "Direction": "TX",
+            "Purpose": "EmulatorDiagnostic",
+            "AttemptId": null,
+            "Hex": "A55A0918011700FF00FF1D4CBE71",
+            "SignalId": "ae4aa78f-27b6-4a8c-a5c3-dacb2e1fb80b"
+          },
+          {
+            "Utc": "2026-11-25T19:38:54.4017485+00:00",
+            "MonotonicTimestamp": 895703029626,
+            "BoardId": "PCB-B",
+            "Port": "COM3",
+            "Direction": "RX",
+            "Purpose": "EmulatorDiagnostic",
+            "AttemptId": null,
+            "Hex": "A55A03188001FE67",
+            "SignalId": "ae4aa78f-27b6-4a8c-a5c3-dacb2e1fb80b"
+          },
+          {
+            "Utc": "2026-11-25T19:38:54.4355437+00:00",
+            "MonotonicTimestamp": 895703367576,
+            "BoardId": "PCB-B",
+            "Port": "COM3",
+            "Direction": "TX",
+            "Purpose": "EmulatorDiagnostic",
+            "AttemptId": null,
+            "Hex": "A55A0919011800FF00FF1D4CDFBB",
+            "SignalId": "a2f12136-5eb1-4012-9cef-cd249a8a29ec"
+          },
+          {
+            "Utc": "2026-11-25T19:38:54.4488595+00:00",
+            "MonotonicTimestamp": 895703500737,
+            "BoardId": "PCB-B",
+            "Port": "COM3",
+            "Direction": "RX",
+            "Purpose": "EmulatorDiagnostic",
+            "AttemptId": null,
+            "Hex": "A55A03198001C957",
+            "SignalId": "a2f12136-5eb1-4012-9cef-cd249a8a29ec"
+          }
+        ],
+        "Ui": {
+          "Running": false,
+          "Result": "Teste conclu\u00EDdo \u2022 41 de 41 pulsos aceitos. Nenhum saldo ou estoque alterado.\nS1: pulso aceito \u2022 S2: pulso aceito \u2022 S3: pulso aceito \u2022 S4: pulso aceito \u2022 S5: pulso aceito \u2022 S6: pulso aceito \u2022 S7: pulso aceito \u2022 S8: pulso aceito \u2022 S9: pulso aceito \u2022 S10: pulso aceito \u2022 S11: pulso aceito \u2022 S12: pulso aceito \u2022 S13: pulso aceito \u2022 S14: pulso aceito \u2022 S15: pulso aceito \u2022 S16: pulso aceito \u2022 A1: pulso aceito \u2022 A2: pulso aceito \u2022 A3: pulso aceito \u2022 A4: pulso aceito \u2022 A5: pulso aceito \u2022 B1: pulso aceito \u2022 B2: pulso aceito \u2022 B3: pulso aceito \u2022 B4: pulso aceito \u2022 B5: pulso aceito \u2022 C1: pulso aceito \u2022 C2: pulso aceito \u2022 C3: pulso aceito \u2022 C4: pulso aceito \u2022 C5: pulso aceito \u2022 D1: pulso aceito \u2022 D2: pulso aceito \u2022 D3: pulso aceito \u2022 D4: pulso aceito \u2022 D5: pulso aceito \u2022 E1: pulso aceito \u2022 E2: pulso aceito \u2022 E3: pulso aceito \u2022 E4: pulso aceito \u2022 E5: pulso aceito",
+          "CommandsEnabled": true
+        }
+      }
+    },
+    {
+      "Id": "actual-diagnostic-expiry",
+      "Passed": true,
+      "Utc": "2026-11-25T19:39:02.3475753+00:00",
+      "Evidence": {
+        "B25": {
+          "Address": 24,
+          "On": false,
+          "Rgba": 0,
+          "RemainingMs": 0,
+          "ObservedUtc": "2026-11-25T19:39:02.3413567+00:00"
+        },
+        "Counters": [
+          {
+            "BoardId": "PCB-A",
+            "ActuationCommands": 0,
+            "ReadOnlyProbes": 1,
+            "ActuationTxBytes": 0,
+            "ProbeTxBytes": 7,
+            "ResynchronizationTxBytes": 0,
+            "RxBytes": 136,
+            "Quarantined": false,
+            "StatusCommands": 0,
+            "StatusTxBytes": 0,
+            "DiagnosticCommands": 16,
+            "DiagnosticTxBytes": 486,
+            "TotalLedCommands": 16
+          },
+          {
+            "BoardId": "PCB-B",
+            "ActuationCommands": 0,
+            "ReadOnlyProbes": 2,
+            "ActuationTxBytes": 0,
+            "ProbeTxBytes": 14,
+            "ResynchronizationTxBytes": 0,
+            "RxBytes": 397,
+            "Quarantined": false,
+            "StatusCommands": 0,
+            "StatusTxBytes": 0,
+            "DiagnosticCommands": 25,
+            "DiagnosticTxBytes": 350,
+            "TotalLedCommands": 25
+          }
+        ]
+      }
+    },
+    {
+      "Id": "login-neko-op-4",
+      "Passed": true,
+      "Utc": "2026-11-25T19:39:17.8588212+00:00",
+      "Evidence": {
+        "LastAuthenticationResult": 0,
+        "User": {
+          "UserId": "7787464b-0cfb-48ec-8d6f-2355ba86a3c0",
+          "Username": "neko-op",
+          "Role": 1
+        }
+      }
+    },
+    {
+      "Id": "operator-replenish-current-assignment",
+      "Passed": true,
+      "Utc": "2026-11-25T19:39:38.4147722+00:00",
+      "Evidence": {
+        "Editor": {
+          "Kind": "Spring",
+          "Address": 0,
+          "Slot": {
+            "SlotId": "e9f5b9b2-3b63-4185-90e2-38088e608e17",
+            "Kind": 0,
+            "BoardId": "PCB-A",
+            "Address": 0,
+            "Label": "S1",
+            "ProductId": "140b4b38-ae02-4a34-b3c4-ee6072586acf",
+            "ExemplarId": null,
+            "Capacity": 10,
+            "OnHand": 8,
+            "Held": 0,
+            "Enabled": true,
+            "Busy": false,
+            "HasUnknown": false,
+            "Revision": 6
+          },
+          "ProductId": "140b4b38-ae02-4a34-b3c4-ee6072586acf",
+          "Quantity": "2",
+          "Preview": "8 de 10 \u2192 10 de 10",
+          "LockerFieldsVisible": false,
+          "DraftValues": {
+            "quantity": "2",
+            "capacity": "10",
+            "name": "",
+            "category": "Oil of Etherealness",
+            "hp": "",
+            "reason": "Operator added two actual synthetic fixture units"
+          }
+        },
+        "Status": "S1: reposi\u00E7\u00E3o conclu\u00EDda \u2022 8 de 10 unidades."
+      }
+    },
+    {
+      "Id": "login-neko-adm-6",
+      "Passed": true,
+      "Utc": "2026-11-25T19:39:38.5292164+00:00",
+      "Evidence": {
+        "LastAuthenticationResult": 0,
+        "User": {
+          "UserId": "d98bc5c3-08bf-422b-aaa1-0d7dbcdb19db",
+          "Username": "neko-adm",
+          "Role": 2
+        }
+      }
+    },
+    {
+      "Id": "actual-ui-new-S16-assignment-and-stock",
+      "Passed": true,
+      "Utc": "2026-11-25T19:39:38.9243154+00:00",
+      "Evidence": {
+        "Editor": {
+          "Kind": "Spring",
+          "Address": 15,
+          "Slot": {
+            "SlotId": "a937d696-5b20-4e38-bd52-a5877ecd3aee",
+            "Kind": 0,
+            "BoardId": "PCB-A",
+            "Address": 15,
+            "Label": "S16",
+            "ProductId": "140b4b38-ae02-4a34-b3c4-ee6072586acf",
+            "ExemplarId": null,
+            "Capacity": 10,
+            "OnHand": 4,
+            "Held": 0,
+            "Enabled": true,
+            "Busy": false,
+            "HasUnknown": false,
+            "Revision": 2
+          },
+          "ProductId": "140b4b38-ae02-4a34-b3c4-ee6072586acf",
+          "Quantity": "4",
+          "Preview": "4 de 10 \u2192 8 de 10",
+          "LockerFieldsVisible": false,
+          "DraftValues": {
+            "quantity": "4",
+            "capacity": "10",
+            "name": "",
+            "category": "Oil of Etherealness",
+            "hp": "",
+            "reason": "Four actual synthetic fixture units placed in S16"
+          }
+        },
+        "Status": "S16: reposi\u00E7\u00E3o conclu\u00EDda \u2022 4 de 10 unidades.",
+        "Scope": "Normal chosen-position action, existing S1/S2/S3 preserved; no automatic expansion"
+      }
+    },
+    {
+      "Id": "actual-ui-Locker-numeric-identity",
+      "Passed": true,
+      "Utc": "2026-11-25T19:39:56.2351565+00:00",
+      "Evidence": {
+        "A2": {
+          "SlotId": "c7edfd51-3c41-44e7-b3f8-480ded76b461",
+          "Kind": 1,
+          "BoardId": "PCB-B",
+          "Address": 1,
+          "Label": "A2",
+          "ProductId": "0cfcd136-33ea-4ef8-8163-748bb46abcf8",
+          "ExemplarId": "2117cbf1-1ffa-4fc0-9e19-54e064aec95d",
+          "Capacity": 1,
+          "OnHand": 1,
+          "Held": 0,
+          "Enabled": true,
+          "Busy": false,
+          "HasUnknown": false,
+          "Revision": 5
+        },
+        "Exemplar": {
+          "ExemplarId": "2117cbf1-1ffa-4fc0-9e19-54e064aec95d",
+          "ProductId": "0cfcd136-33ea-4ef8-8163-748bb46abcf8",
+          "Name": "Vink",
+          "Category": "Goblin",
+          "HitPoints": 7,
+          "AttributesJson": "{\u0022strength\u0022:8,\u0022dexterity\u0022:14,\u0022constitution\u0022:10,\u0022intelligence\u0022:10,\u0022wisdom\u0022:8,\u0022charisma\u0022:8}",
+          "Trait": ""
+        },
+        "Editor": {
+          "Kind": "Locker",
+          "Address": 1,
+          "Slot": {
+            "SlotId": "c7edfd51-3c41-44e7-b3f8-480ded76b461",
+            "Kind": 1,
+            "BoardId": "PCB-B",
+            "Address": 1,
+            "Label": "A2",
+            "ProductId": "0cfcd136-33ea-4ef8-8163-748bb46abcf8",
+            "ExemplarId": "2117cbf1-1ffa-4fc0-9e19-54e064aec95d",
+            "Capacity": 1,
+            "OnHand": 1,
+            "Held": 0,
+            "Enabled": true,
+            "Busy": false,
+            "HasUnknown": false,
+            "Revision": 5
+          },
+          "ProductId": "0cfcd136-33ea-4ef8-8163-748bb46abcf8",
+          "Quantity": "1",
+          "Preview": "1 de 1 \u2192 2 de 1 \u2022 acima da capacidade",
+          "LockerFieldsVisible": false,
+          "DraftValues": {
+            "quantity": "1",
+            "capacity": "1",
+            "name": "",
+            "category": "Goblin",
+            "hp": "7",
+            "reason": "Synthetic named exemplar placed in A2 for operator qualification"
+          }
+        },
+        "Scope": "Values prefilled from actual imported goblin attributes; no rawJSON entry"
+      }
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "Utc": "2026-11-28T03:26:33.9195063+00:00",
+  "Scope": "Root review of implementer results, not root execution or final artifact acceptance.",
+  "File": "qualification/core-data/accounts14-core01/results.json",
+  "Sha256": "E24FA35070C022988248EDE45FFAAE0532B8A0B79EBAFE5A44B900BD04DE99D3",
+  "RunId": "accounts14-core01",
+  "RunComplete": true,
+  "ExpectedCases": 2,
+  "Passed": true,
+  "Cases": [
+    {
+      "Id": "B02-WELCOME",
+      "Passed": true,
+      "Properties": [
+        "Id",
+        "Name",
+        "Passed",
+        "ElapsedMs",
+        "Dependencies",
+        "Evidence"
+      ]
+    },
+    {
+      "Id": "B03-ACCOUNT-CREATE",
+      "Passed": true,
+      "Properties": [
+        "Id",
+        "Name",
+        "Passed",
+        "ElapsedMs",
+        "Dependencies",
+        "Evidence"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1 @@
+Captured amber; trigger explicit NEW red status phase before previous phase expires.

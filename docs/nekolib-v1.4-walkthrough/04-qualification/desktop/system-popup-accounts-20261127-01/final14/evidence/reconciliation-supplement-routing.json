@@ -1,0 +1,7 @@
+{
+  "Scope": "Read-only projection routing correction, not a product or data change.",
+  "Original": "before-ui14-external and after-ui14-reopen-external omit local Ledger.ActorId; preserve both.",
+  "FirstSupplement": "after-ui14-accounts-supplement accidentally used older non-x64-output probe binary and also omitted ActorId; preserve it as insufficient.",
+  "Corrected": "after-ui14-accounts-supplement02 uses freshly built tools/DungeonMarketplace.FunctionalProbe/bin/x64/Release/net9.0-windows/win-x64/DungeonMarketplace.FunctionalProbe.exe, accounts mode; selects local ActorId without AccessStore/recovery/business mutation.",
+  "Reconciliation": "expected-ui14-effects-and-sql PASS27, using original baseline columns plus final supplement ActorId;250events/250receipts."
+}

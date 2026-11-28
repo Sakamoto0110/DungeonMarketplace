@@ -1,0 +1,10 @@
+{
+  "Changed": [
+    "src/DungeonMarketplace.Desktop/Qualification/Mcp/QualificationBridge.cs",
+    "src/DungeonMarketplace.Desktop/Views/Staff/Inventory/StockNotePrompt.cs",
+    "tools/start-fresh-demo.ps1"
+  ],
+  "Added": [],
+  "Removed": [],
+  "Scope": "Portuguese instruction only; launcher default16b; qualification publication allowlist admits16b while preserving15/15b/16 and all other security checks."
+}

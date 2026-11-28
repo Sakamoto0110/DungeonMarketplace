@@ -1,0 +1,107 @@
+{
+  "Id": "old-panel-completion-does-not-reset-target",
+  "Passed": true,
+  "Utc": "2026-11-25T21:41:43.8598862+00:00",
+  "Evidence": {
+    "Route": 3,
+    "Language": "pt-BR",
+    "SelectedMember": {
+      "Provider": "dnd5eapi",
+      "Ruleset": "2014",
+      "Collection": "equipment",
+      "Index": "rope-hempen-50-feet"
+    },
+    "SelectedProduct": {
+      "ProductId": "752aecf7-21a9-4292-9f32-cec66beecccf",
+      "Source": {
+        "Provider": "dnd5eapi",
+        "Ruleset": "2014",
+        "Collection": "equipment",
+        "Index": "rope-hempen-50-feet"
+      },
+      "Name": "Rope, hempen (50 feet)",
+      "Description": "Rope, whether made of hemp or silk, has 2 hit points and can be burst with a DC 17 Strength check.",
+      "RequestedLanguage": "pt-BR",
+      "ServedLanguage": "en",
+      "Approved": true,
+      "PriceCredits": 37,
+      "Revision": 3,
+      "CatalogVariants": [
+        {
+          "RequestedLanguage": "pt-BR",
+          "ServedLanguage": "en",
+          "Name": "Rope, hempen (50 feet)",
+          "Description": "Rope, whether made of hemp or silk, has 2 hit points and can be burst with a DC 17 Strength check.",
+          "SourceUrl": "https://www.dnd5eapi.co/api/2014/equipment/rope-hempen-50-feet?lang=pt-BR",
+          "ContentSha256": "b0703a7718e4162a576679c97a036feb8bee8475842408c5411c77640e36adbb",
+          "SourceRevision": "W/\u0022346-3k14NIxkwG01UHj4eXjfyCrIRNQ\u0022",
+          "FetchedUtc": "2026-11-25T21:40:45.9639713+00:00",
+          "Image": {
+            "SourceUrl": "",
+            "Sha256": "",
+            "CacheKey": "",
+            "MediaType": "",
+            "Width": 0,
+            "Height": 0,
+            "Status": 1
+          },
+          "AttributionStatus": "SourceAttributionRecorded_LicenseUnverified",
+          "AttributionNotice": "D\u0026D 5e SRD 2014 via dnd5eapi.co; artwork licensing not independently established.",
+          "Attributes": [
+            {
+              "Name": "contents",
+              "Kind": 3,
+              "Value": "[]"
+            },
+            {
+              "Name": "cost",
+              "Kind": 3,
+              "Value": "{\u0022quantity\u0022:1,\u0022unit\u0022:\u0022gp\u0022}"
+            },
+            {
+              "Name": "equipment_categories",
+              "Kind": 3,
+              "Value": "[{\u0022index\u0022:\u0022adventuring-gear\u0022,\u0022name\u0022:\u0022Adventuring Gear\u0022,\u0022url\u0022:\u0022/api/2014/equipment-categories/adventuring-gear\u0022},{\u0022index\u0022:\u0022standard-gear\u0022,\u0022name\u0022:\u0022Standard Gear\u0022,\u0022url\u0022:\u0022/api/2014/equipment-categories/standard-gear\u0022}]"
+            },
+            {
+              "Name": "equipment_category",
+              "Kind": 3,
+              "Value": "{\u0022index\u0022:\u0022adventuring-gear\u0022,\u0022name\u0022:\u0022Adventuring Gear\u0022,\u0022url\u0022:\u0022/api/2014/equipment-categories/adventuring-gear\u0022}"
+            },
+            {
+              "Name": "gear_category",
+              "Kind": 3,
+              "Value": "{\u0022index\u0022:\u0022standard-gear\u0022,\u0022name\u0022:\u0022Standard Gear\u0022,\u0022url\u0022:\u0022/api/2014/equipment-categories/standard-gear\u0022}"
+            },
+            {
+              "Name": "properties",
+              "Kind": 3,
+              "Value": "[]"
+            },
+            {
+              "Name": "special",
+              "Kind": 3,
+              "Value": "[]"
+            },
+            {
+              "Name": "updated_at",
+              "Kind": 0,
+              "Value": "2026-09-23T20:15:25.117Z"
+            },
+            {
+              "Name": "weight",
+              "Kind": 1,
+              "Value": "10"
+            }
+          ]
+        }
+      ]
+    },
+    "PriceDraft": "37",
+    "Details": "Rope, hempen (50 feet)\nAprovado \u2022 37 cr\u00E9ditos",
+    "Eligibility": "Pronto para uma posi\u00E7\u00E3o vazia compat\u00EDvel em Spring ou Locker.",
+    "Notice": "Cat\u00E1logo atualizado. Confira o produto selecionado; seus campos foram preservados.",
+    "ReadyForStock": true,
+    "Busy": false
+  }
+}

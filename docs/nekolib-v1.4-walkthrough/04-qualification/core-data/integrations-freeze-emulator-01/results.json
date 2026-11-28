@@ -1,0 +1,124 @@
+{
+  "RunId": "integrations-freeze-emulator-01",
+  "GeneratedUtc": "2026-11-25T01:27:06.8317194+00:00",
+  "SqlDatabase": "DungeonMarketplace_CoreData_0a81a02962f8",
+  "LoginName": "dmp_core_0a81a02962f8",
+  "RunComplete": true,
+  "ExpectedCases": 1,
+  "Passed": true,
+  "Cases": [
+    {
+      "Id": "I-EMULATOR",
+      "Name": "Verified real emulator serial Spring/Locker through durable services",
+      "Passed": true,
+      "ElapsedMs": 22144,
+      "Dependencies": {
+        "Access": "Real ACE 16 x64",
+        "Sql": "Real dedicated SQL Server",
+        "Board": "Actual verified v1.2.1 emulator over real paired COM",
+        "Catalog": "Actual anonymous D\u0026D HTTP and verified media where available / real SQL master",
+        "Clock": "Actual monotonic ACK pacing and wall clock"
+      },
+      "Evidence": {
+        "EmulatorPid": 27392,
+        "ExecutableSha256": "6B84A438463833AD76438AC0F63C675B8F6F2945AD9DA16C8B64E922638C5477",
+        "ArchiveSha256": "0A50E2F11C5014AA49D5859F8E6FF0023796BD9191BA8DFCF4CC7E6BA39CDB39",
+        "ActualCoreClr": null,
+        "Ports": [
+          "A:COM6\u003C-\u003ECOM5",
+          "B:COM3\u003C-\u003ECOM4"
+        ],
+        "Baud": 115200,
+        "Settings": "8N1/no handshake",
+        "OwnedWindows": [
+          {
+            "Pid": 27392,
+            "Hwnd": 857966,
+            "Title": "PCB-B \u00B7 Binary  \u2014  serial://COM4@115200  \u2014  1 client(s)",
+            "Left": 1816,
+            "Top": 158,
+            "Right": 2544,
+            "Bottom": 963
+          },
+          {
+            "Pid": 27392,
+            "Hwnd": 1577614,
+            "Title": "PCB-A \u00B7 ASCII  \u2014  serial://COM5@115200  \u2014  1 client(s)",
+            "Left": 1430,
+            "Top": 126,
+            "Right": 2544,
+            "Bottom": 962
+          }
+        ],
+        "RequestedFourFromThreeRejected": true,
+        "SpringPurchase": "f9e798ba-2f72-4dcf-aab3-228ebd9fc798",
+        "SpringOriginalUnitPrice": 10,
+        "LaterPrice": 99,
+        "SpringAckToNextTxMs": [
+          2549.7882,
+          2541.1281
+        ],
+        "LockerPurchase": "27208f15-a236-41a8-b032-cf6e808a41d9",
+        "LockerAtAckSnapshot": {
+          "Utc": "2026-11-25T01:26:57.147184+00:00",
+          "PurchaseId": "27208f15-a236-41a8-b032-cf6e808a41d9",
+          "UnitState": "Fulfilled",
+          "PostedCredits": 945,
+          "HeldCredits": 0,
+          "Busy": true,
+          "SnapshotAfterAckMs": 168
+        },
+        "WalletPosted": 945,
+        "Commands": [
+          {
+            "BoardId": "PCB-A",
+            "ActuationCommands": 3,
+            "ReadOnlyProbes": 1,
+            "ActuationTxBytes": 90,
+            "ProbeTxBytes": 7,
+            "ResynchronizationTxBytes": 0,
+            "RxBytes": 71,
+            "Quarantined": false
+          },
+          {
+            "BoardId": "PCB-B",
+            "ActuationCommands": 1,
+            "ReadOnlyProbes": 1,
+            "ActuationTxBytes": 14,
+            "ProbeTxBytes": 7,
+            "ResynchronizationTxBytes": 0,
+            "RxBytes": 23,
+            "Quarantined": false
+          }
+        ],
+        "Projection": {
+          "Receipts": 50,
+          "LedgerEntries": 5,
+          "ActiveHeldCredits": 0,
+          "PostedCredits": 945,
+          "OnHand": 0,
+          "Attempts": 4,
+          "Resolutions": 0,
+          "Audits": 29,
+          "ExactEventBytesAndHashes": true,
+          "StreamVersions": {
+            "account:791d810a-2a93-424a-8a6d-2402cf23f058": 1,
+            "account:ab47a593-2117-4aa8-84ad-1c2492719840": 1,
+            "account:ec726747-ebd5-4e6b-b366-9c460809181d": 1,
+            "account:fdead20a-89a4-4d57-ad17-6feff11efb3a": 1,
+            "product:b9d35ee1-10d7-4bab-9189-eef932ea5cfa": 3,
+            "product:c8d7e6b0-a709-4004-b7b5-3fd64e7a086f": 6,
+            "purchase:27208f15-a236-41a8-b032-cf6e808a41d9": 3,
+            "purchase:f9e798ba-2f72-4dcf-aab3-228ebd9fc798": 7,
+            "slot:878736a4-a6dd-4d52-95aa-109dbad20d6c": 10,
+            "slot:f7a275d1-9aac-42b7-bdcd-f18fe8c09ecf": 6,
+            "wallet:ec726747-ebd5-4e6b-b366-9c460809181d": 11
+          },
+          "ActuationCommands": 4,
+          "ReadOnlyProbes": 2
+        },
+        "Classification": "Real verified v1.2.1 emulator / paired serial / ACE\u002BSQL / actual HTTP catalog; LED simulation only, no parcel/door sensor or Marketplace GUI"
+      }
+    }
+  ]
+}

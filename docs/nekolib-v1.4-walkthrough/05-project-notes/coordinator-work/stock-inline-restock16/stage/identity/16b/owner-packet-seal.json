@@ -1,0 +1,85 @@
+{
+  "Schema": "DungeonMarketplace.OwnerPacketSeal/1",
+  "Utc": "2026-11-28T09:54:10.192758+00:00",
+  "Status": "OWNER_PACKET_SEALED_FOR_INDEPENDENT_REVIEW",
+  "SourceFiles": 220,
+  "PublicationFiles": 76,
+  "McpToolsFiles": 66,
+  "EvidenceFiles": 35,
+  "ActualSdkCalls": 8,
+  "PassedCalls": 8,
+  "BusinessWrites": 0,
+  "Bindings": [
+    {
+      "Path": "REPORT.md",
+      "Bytes": 5283,
+      "Sha256": "C11C519B62607EEA4FEEEE15EC9EBDD122F948CBF5FCE518C498CFE8DEAECB93"
+    },
+    {
+      "Path": "source-manifest.json",
+      "Bytes": 42696,
+      "Sha256": "AA5EE75B6B8DF982AE7189C88F5D7182FA1D44DCCC2463EBB713CC428F6F4807"
+    },
+    {
+      "Path": "source-delta-from16.json",
+      "Bytes": 423,
+      "Sha256": "6619B794108E7A2235947E072F978C109D7525008EAA2B1CC0977D42A2081111"
+    },
+    {
+      "Path": "source-tree.txt",
+      "Bytes": 14500,
+      "Sha256": "B197E7FA7A6E4B27AC8A00158280A361A982FD8F34833D2B6054AE6A642EEAA8"
+    },
+    {
+      "Path": "reviewed-source.zip",
+      "Bytes": 157670368,
+      "Sha256": "A194D313B6FFA49A00AFB6BD1FA96EBCE056ABF187CB520D573E1A5EFE9B9163"
+    },
+    {
+      "Path": "output-manifest.json",
+      "Bytes": 12708,
+      "Sha256": "33FB11B757FD03E32CD5DB7ECD3156A8B97EC22E641D2E45DEE40846D5B40F0E"
+    },
+    {
+      "Path": "output-delta-from16.json",
+      "Bytes": 147,
+      "Sha256": "AC9234BCB90774E3031891CED77B0D8413E7BFB86ABC7AB9A15315062C3618D7"
+    },
+    {
+      "Path": "mcp-tools-manifest.json",
+      "Bytes": 11728,
+      "Sha256": "530885C1FD7DC054FBC022A62BA0E110A95351181A56D67BDCDD2A239D22C6FE"
+    },
+    {
+      "Path": "freeze.json",
+      "Bytes": 1245,
+      "Sha256": "CBB049D3EB554F44641788AA9FBC5B94EC8DC0F6A5884C2B383F0EAC6D0F04C0"
+    },
+    {
+      "Path": "runtime-handoff.json",
+      "Bytes": 580,
+      "Sha256": "34405D0C93A1E50461E3CA8CD7D392280A5B5E90BA24C713F94739AB17723E3D"
+    },
+    {
+      "Path": "tested-publication-binding.json",
+      "Bytes": 2228,
+      "Sha256": "149F8DC9AEA6F681CEE1CF3097CAD828F4D6D1E8C0CC2D28603622BA176C349D"
+    },
+    {
+      "Path": "qualification-summary.json",
+      "Bytes": 421,
+      "Sha256": "187E98652FA3B5A5A4C6807E4289099EDD543CC40E680523BA971612AD7B57BF"
+    },
+    {
+      "Path": "prior-delivery-reference.json",
+      "Bytes": 1238,
+      "Sha256": "52428196656CE7DD7C2E35C11CCED4F8B809D593B613C6A8145AAB4ADAD8421A"
+    },
+    {
+      "Path": "evidence-manifest.json",
+      "Bytes": 5862,
+      "Sha256": "88D9C51BD291ED4CC109A63D910A32E0F446E2FA2C5852904C576703CB219F3A"
+    }
+  ],
+  "Scope": "Additive minimal16b. Product/source/app/tools frozen and runtime released earlier. Existing16 preserved. Only report/evidence/seal finalized afterward; independent acceptance pending."
+}

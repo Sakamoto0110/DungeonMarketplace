@@ -1,0 +1,5 @@
+{
+  "Passed": false,
+  "Status": "Projection helper corrected",
+  "Reason": "Initial reconciliation expected local Ledger.ActorId, which the original export did not select. Original before/after snapshots are preserved; a read-only accounts supplement adds ActorId. No product/data failure or mutation inferred."
+}

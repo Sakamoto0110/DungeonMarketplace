@@ -1,0 +1,21 @@
+[
+  {
+    "Case": "WrongCapabilityActualMcp",
+    "Passed": true,
+    "Scope": "Actual SDK tools/list and tools/call; expected Unauthorized with no snapshot payload"
+  },
+  {
+    "Case": "WrongmvidAttachment",
+    "Passed": true,
+    "ClientExit": -532462766,
+    "ServerExit": -532462766,
+    "Scope": "Both metadata/process preflights reject before MCP host/tools run; no business operation"
+  },
+  {
+    "Case": "WrongpidAttachment",
+    "Passed": true,
+    "ClientExit": -532462766,
+    "ServerExit": -532462766,
+    "Scope": "Both metadata/process preflights reject before MCP host/tools run; no business operation"
+  }
+]

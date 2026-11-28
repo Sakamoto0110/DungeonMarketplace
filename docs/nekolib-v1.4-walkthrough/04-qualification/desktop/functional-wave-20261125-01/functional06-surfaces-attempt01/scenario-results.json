@@ -1,0 +1,67 @@
+{
+  "Passed": false,
+  "Scenario": "functional-surfaces",
+  "Pid": 37520,
+  "ElapsedMs": 639,
+  "SafeError": "CheckFailure",
+  "Assertion": "popover-focus-loss-dismissal",
+  "Steps": [
+    {
+      "Id": "nested-prompt-top-only-chrome-inert",
+      "Passed": true,
+      "Utc": "2026-11-25T14:44:22.5707174+00:00",
+      "Evidence": {
+        "PromptEnabled": true,
+        "EarlierDialogEnabled": false,
+        "Chrome": {
+          "Depth": 2,
+          "ChromeBlocked": true,
+          "HeaderEnabled": false,
+          "ModesEnabled": false,
+          "NavigationEnabled": false,
+          "FooterEnabled": false,
+          "ScrimZ": 1005,
+          "Surfaces": [
+            {
+              "Type": "ConfirmDialog",
+              "Z": 1003,
+              "HostedDirectly": true
+            },
+            {
+              "Type": "QualificationReasonPrompt",
+              "Z": 1006,
+              "HostedDirectly": true
+            }
+          ]
+        }
+      }
+    },
+    {
+      "Id": "nested-prompt-disposed-chrome-restored",
+      "Passed": true,
+      "Utc": "2026-11-25T14:44:22.5898919+00:00",
+      "Evidence": {
+        "Chrome": {
+          "Depth": 0,
+          "ChromeBlocked": false,
+          "HeaderEnabled": true,
+          "ModesEnabled": true,
+          "NavigationEnabled": true,
+          "FooterEnabled": true,
+          "ScrimZ": 1004,
+          "Surfaces": []
+        }
+      }
+    },
+    {
+      "Id": "popover-focus-loss-dismissal",
+      "Passed": false,
+      "Utc": "2026-11-25T14:44:22.9420943+00:00",
+      "Evidence": {
+        "IsCompleted": false,
+        "IsDisposed": false,
+        "Mode": "Actual WPF focus transition, programmatic, not native keyboard"
+      }
+    }
+  ]
+}

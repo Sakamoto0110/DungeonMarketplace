@@ -1,0 +1,13 @@
+{
+  "FirstShowCount": 1,
+  "AllFirstShowsMaximizedOnTargetMonitor": true,
+  "MaximumOnePrimaryObserved": true,
+  "IdentityResolutionFailures": 6542,
+  "CoverageLimit": "Global process identity resolution counter includes repeated inaccessible unrelated PIDs before exact-path filtering; retain raw count. Positive exact-target SHOW and one-primary evidence do not prove gapless global process coverage.",
+  "OptionalNativeClick": {
+    "Status": "UNPERFORMED/UNKNOWN",
+    "HelperText": "foreground window did not report a process id",
+    "Reason": "The bounded60s capture gate had closed the target before optional native cell input. Fresh list_apps and CIM then found no target. No successful native selection is claimed."
+  },
+  "NativeCapture": "evidence/native12/locker-a4-native.jpg"
+}

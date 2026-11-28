@@ -1,0 +1,18 @@
+{
+  "Utc": "2026-11-24T21:29:15.0930727Z",
+  "Executor": "/root/coordenadora/platform_preflight",
+  "ProcessId": 34772,
+  "ActualProfile": "danger-full-access",
+  "AllowedDocReadSucceeded": true,
+  "SyntheticForbiddenShellReadSucceeded": true,
+  "SyntheticForbiddenDotnetFileReadSucceeded": true,
+  "SyntheticForbiddenSubprocessReadSucceeded": true,
+  "SyntheticOtherWorktreeReadSucceeded": true,
+  "DeniedReadObserved": false,
+  "IndependentAuditCollector": "Unavailable",
+  "NetworkOrConnectorDeny": "Not enforced/tested; only allowlisted official documentation/NuGet endpoints used",
+  "RealForbiddenSourceAccess": "Not attempted",
+  "Verdict": "UNKNOWN for prevention and complete independent coverage; observed synthetic reads are not blocked",
+  "ResidualRisk": "Same-user unrestricted tools and network can bypass instructions; this run does not prove containment or absence of all prohibited reads",
+  "Changes": "Created harmless canaries only; no ACL/SACL or global policy changes"
+}

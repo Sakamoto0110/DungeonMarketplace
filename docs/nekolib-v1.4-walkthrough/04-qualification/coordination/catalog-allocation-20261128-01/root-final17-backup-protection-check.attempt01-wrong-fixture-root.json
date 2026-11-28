@@ -1,0 +1,67 @@
+{
+  "Utc": "2026-11-28T13:33:25.7938872Z",
+  "Passed": false,
+  "Scope": "Hash-only final original backup and retained protected files, no provider/decryption/runtime",
+  "Checks": [
+    {
+      "Scope": "Original coherent backup",
+      "Name": "installation.json",
+      "Passed": true
+    },
+    {
+      "Scope": "Original coherent backup",
+      "Name": "marketplace.accdb",
+      "Passed": true
+    },
+    {
+      "Scope": "Original coherent backup",
+      "Name": "pcb-a-journal.json",
+      "Passed": true
+    },
+    {
+      "Scope": "Original coherent backup",
+      "Name": "pcb-b-journal.json",
+      "Passed": true
+    },
+    {
+      "Scope": "Original coherent backup",
+      "Name": "fresh-demo.dpapi",
+      "Passed": true
+    },
+    {
+      "Scope": "Original coherent backup",
+      "Name": "identity.dpapi",
+      "Passed": true
+    },
+    {
+      "Scope": "Retained protected fixture file",
+      "Name": "fresh-demo.dpapi",
+      "Passed": false
+    },
+    {
+      "Scope": "Retained protected fixture file",
+      "Name": "identity.dpapi",
+      "Passed": false
+    },
+    {
+      "Scope": "Retained protected fixture file",
+      "Name": "synthetic-account.dpapi",
+      "Passed": false
+    },
+    {
+      "Scope": "Retained protected fixture file",
+      "Name": "fresh-demo.dpapi",
+      "Passed": false
+    },
+    {
+      "Scope": "Retained protected fixture file",
+      "Name": "identity.dpapi",
+      "Passed": false
+    },
+    {
+      "Scope": "Retained protected fixture file",
+      "Name": "synthetic-account.dpapi",
+      "Passed": false
+    }
+  ]
+}

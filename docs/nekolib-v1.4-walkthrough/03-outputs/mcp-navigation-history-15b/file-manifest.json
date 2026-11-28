@@ -1,0 +1,237 @@
+[
+  {
+    "Path": "GALLERY.md",
+    "Bytes": 3469,
+    "Sha256": "85333099A393C51ECE3A01BDC206DA37F1B8E363023EB59D7EBB9F84AC709158"
+  },
+  {
+    "Path": "identity/app-manifest.json",
+    "Bytes": 12708,
+    "Sha256": "6F3C168268D07A91B0B9931E8339C0D51B7DE7853323AD37A7E6A7DCA8D1C5E7"
+  },
+  {
+    "Path": "identity/independent-evidence-manifest.json",
+    "Bytes": 17851,
+    "Sha256": "BB5A37A91465EB37DEA4B476A63AD2AA618D3959C5BEE00E731C4B7ABB34EF6F"
+  },
+  {
+    "Path": "identity/independent-report-identity.json",
+    "Bytes": 1606,
+    "Sha256": "C402B0A8A8191D2764C8A914695ABCFDE9A3D62ABD79DDB627D743DAF89B855A"
+  },
+  {
+    "Path": "identity/independent-review-seal.json",
+    "Bytes": 792,
+    "Sha256": "9172A7D85F8AAA4DCE1DC979D276588C2BE164F39F058C5CCBB4B440A7923FD4"
+  },
+  {
+    "Path": "identity/owner-evidence-manifest.json",
+    "Bytes": 3823,
+    "Sha256": "3DE56882FB326531C443604C39EC526C5FF48B717141D558DAC70CE4C0654C17"
+  },
+  {
+    "Path": "identity/owner-seal.json",
+    "Bytes": 2806,
+    "Sha256": "077B52B3BB6245544BF31144079AB20D810D7E584F6BB51EF7329D6F19424F2E"
+  },
+  {
+    "Path": "identity/root-final15b-independent-seal-check.json",
+    "Bytes": 760,
+    "Sha256": "28E0F2D7413D0FCECC5B09F4E8A7F214695FAA349F367D5804CB9B46B8705952"
+  },
+  {
+    "Path": "identity/root-final15b-preservation.json",
+    "Bytes": 2421,
+    "Sha256": "406F3E9CDBAAE396BF853EBDE836A46F82BBEDEF47D672F4A2A319364056F8AB"
+  },
+  {
+    "Path": "identity/root-final15b-runtime.json",
+    "Bytes": 167,
+    "Sha256": "1595B1AF671906A955A609A878505DF5D2CD1BDD06F0EB3B3FE591B54D8F5719"
+  },
+  {
+    "Path": "identity/root-frozen15b-artifacts.json",
+    "Bytes": 833,
+    "Sha256": "D22CDC2A81F883CD600E27D498A5B346957BB2AD7C3066005A2ED14E5287C383"
+  },
+  {
+    "Path": "identity/root-owner-seal15b-check.json",
+    "Bytes": 694,
+    "Sha256": "AE5F6CC89AFFED88207094F82D7FE4659C11924F0D9C47DAC79D03967EEE26A5"
+  },
+  {
+    "Path": "identity/source-manifest.json",
+    "Bytes": 41661,
+    "Sha256": "22EA858C33BA7630389957D98BE7C3A6E220660A71A0C77AD3E04C4F5006FD53"
+  },
+  {
+    "Path": "identity/tools-manifest.json",
+    "Bytes": 11728,
+    "Sha256": "60B21F1D579A1C434C627C1627F1797523AAA6B5A1FC33E56412FDA55CB5FE34"
+  },
+  {
+    "Path": "native/accounts-six-role-browse.jpg",
+    "Bytes": 153818,
+    "Sha256": "D1DE274E595B959E215E3F1299D4682B8950B2625998499ECA65B35F5A9BE242"
+  },
+  {
+    "Path": "native/accounts-six-role-browse.json",
+    "Bytes": 559,
+    "Sha256": "EFC1507B1B0D4CDFF0A49A4EAEED19664CC5EC15BA3ED7B6C1CC654D68D478BE"
+  },
+  {
+    "Path": "native/customer-home-system-disabled.jpg",
+    "Bytes": 98466,
+    "Sha256": "AACC5EA101B0505066D513E6316E3B4415652C98BE1900569EF9CAE619F945B1"
+  },
+  {
+    "Path": "native/customer-home-system-disabled.json",
+    "Bytes": 559,
+    "Sha256": "4F50BEFF4091727EC0EB8C7309BA4397079A6F6B8D6A4DB53AAFB3F2A71D1132"
+  },
+  {
+    "Path": "native/emulator-page-single-title.jpg",
+    "Bytes": 161902,
+    "Sha256": "30E1D6A5DBE883DDE884F32A630A2B1BC0BEDA227B2E9D9C5EC175B08E9AB6D7"
+  },
+  {
+    "Path": "native/emulator-page-single-title.json",
+    "Bytes": 559,
+    "Sha256": "6FFA4C36D390A5E4424398E0A02DB27CC82E58B43E2D457B182BC70082982E02"
+  },
+  {
+    "Path": "native/history-locker-unit1-corrected.jpg",
+    "Bytes": 143170,
+    "Sha256": "8B0EE0008C2EDF12D691ECB3DAE40E99A568E3A619F20B9688B66D9F32ADED16"
+  },
+  {
+    "Path": "native/history-locker-unit1-corrected.json",
+    "Bytes": 557,
+    "Sha256": "9BFEB1B38FB5450BE606E16CEF76C021D4799958B748DB3D566CD7B7F9DD8A2C"
+  },
+  {
+    "Path": "native/history-spring-units1-2-corrected.jpg",
+    "Bytes": 149072,
+    "Sha256": "631F4F4045C293FE2A933BC16FAA1FD5F12E757BC545EC9CE135E630AAC8A0C9"
+  },
+  {
+    "Path": "native/history-spring-units1-2-corrected.json",
+    "Bytes": 559,
+    "Sha256": "A0C5C47C3B6077F32C88382266FD1F5BD02D468D7EE79C44B5AF2299E978F45D"
+  },
+  {
+    "Path": "native/history-system-menu-corrected.jpg",
+    "Bytes": 203272,
+    "Sha256": "48396DA909E5ABD22AEBC085FCF1CFC826B57EC7BF3CEF1CCD28A95D3F70CDA9"
+  },
+  {
+    "Path": "native/history-system-menu-corrected.json",
+    "Bytes": 557,
+    "Sha256": "92DB3A113DB85359CCBAB512F388F8281A9D3C34E951E1BBF2280AD43C76132D"
+  },
+  {
+    "Path": "native/idle-after-input-only-timeout.jpg",
+    "Bytes": 115316,
+    "Sha256": "C75344A71DFF9876BC07FE8CF4B7466FB952043AFB5A109168ACAAD736E7FBDB"
+  },
+  {
+    "Path": "native/idle-after-input-only-timeout.json",
+    "Bytes": 557,
+    "Sha256": "2A0E38326562D290A98D82B543CC175AE08C05AD7448918442E0B88CA23522B8"
+  },
+  {
+    "Path": "native/locker-maintenance-e5.jpg",
+    "Bytes": 158680,
+    "Sha256": "08BA4E824C908211AFF23A55D94486B40B7358138D6786E0DD6A9FAC7E02FD8E"
+  },
+  {
+    "Path": "native/locker-maintenance-e5.json",
+    "Bytes": 559,
+    "Sha256": "8BD655B4CFBF958C7B4BC94BFBE3888CD7C093FD733514888535C80DDBD801EA"
+  },
+  {
+    "Path": "native/rejected15-history-system-dropdown.jpg",
+    "Bytes": 203639,
+    "Sha256": "642EE977F63737E54C7B49F041AB405AA340D8382F4C997EE0CD7C01DC7CF5BE"
+  },
+  {
+    "Path": "native/spring-maintenance-s16.jpg",
+    "Bytes": 150521,
+    "Sha256": "C8BBAA4D2B722B30CCF2377E1413A9D5AC48A160EDDF08179F9192FB6FF66BA4"
+  },
+  {
+    "Path": "native/spring-maintenance-s16.json",
+    "Bytes": 559,
+    "Sha256": "A149E837AB1A1D93895DF5294FD20377FB264681B40F26595EA7EC6F5496A946"
+  },
+  {
+    "Path": "native/supervision-page.jpg",
+    "Bytes": 114749,
+    "Sha256": "E73371D5C86D436187B184E972E1DDB9D46E56E151E378DC6C565272D4FA8CBD"
+  },
+  {
+    "Path": "native/supervision-page.json",
+    "Bytes": 559,
+    "Sha256": "4A457E2A2C5C755EC15372121A54505DBF2D8E4BC3185750F5A26DE16DBEC7D4"
+  },
+  {
+    "Path": "origin-notification.json",
+    "Bytes": 344,
+    "Sha256": "F14183C131582B67FF88890E6A40DF2FB6EBDC35C5F59CB890BEDA1F93803CF6"
+  },
+  {
+    "Path": "package-verification.json",
+    "Bytes": 8552,
+    "Sha256": "3CCEB825224AA1F84C1B3BC40DE5C496B113F1DB88C79F4ACAFF29B836570292"
+  },
+  {
+    "Path": "README.md",
+    "Bytes": 8011,
+    "Sha256": "66CC35662864A8A902127D8B15B6FD24D4B10241F95F14C7705E4B44220531D9"
+  },
+  {
+    "Path": "references/user-emulator-before.png",
+    "Bytes": 91892,
+    "Sha256": "84E6D8F9686FC745B7EF7BCB9FEC9168E6F4FF2D60F84762488FCCED55FB92BC"
+  },
+  {
+    "Path": "references/user-maintenance-before.png",
+    "Bytes": 26643,
+    "Sha256": "DB8CEF313F276640FE8495DB01EDE832F7DF0643E6559CB736FC02F4190B3A87"
+  },
+  {
+    "Path": "references/user-supervision-before.png",
+    "Bytes": 147399,
+    "Sha256": "FBA9667A039E2317EAA1D005D10B6D5D929041F3399EC08B0B40E75FB0F61F1A"
+  },
+  {
+    "Path": "reports/implementation-15-original.md",
+    "Bytes": 17623,
+    "Sha256": "7C5509AE226ED2B44BB130BBA04B2D42A0104DE86C964292267370574B40CC22"
+  },
+  {
+    "Path": "reports/implementation-15b.md",
+    "Bytes": 10913,
+    "Sha256": "2D2B83633DC2B4F7F18F77A4C599A27EF7C947F01ECFBD64A971A166DD6844C5"
+  },
+  {
+    "Path": "reports/independent-review.md",
+    "Bytes": 16758,
+    "Sha256": "2BAD4302FC099B332E214FF13E390B7D5CA55AD65C1DFBEE92C461C509401777"
+  },
+  {
+    "Path": "reports/rejected-15-review.md",
+    "Bytes": 10619,
+    "Sha256": "70162883D9C137E4735A28A35A91D8E915BBEC32D50F34DA79A726EDB2DCD205"
+  },
+  {
+    "Path": "reviewed-source.zip",
+    "Bytes": 157614703,
+    "Sha256": "323C558F0A757E2B882FFECC5585D7E5265E97F28E1888418C648BA80136BCC6"
+  },
+  {
+    "Path": "Start Demo.cmd",
+    "Bytes": 695,
+    "Sha256": "FC336C01A145BB9765D806C0ECC07A0F17E800F87D03DE1E5BFD778A95F07049"
+  }
+]

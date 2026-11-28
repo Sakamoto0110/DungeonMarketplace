@@ -1,0 +1,14 @@
+[
+  {
+    "Path": "src/DungeonMarketplace.Desktop/Qualification/Mcp/QualificationBridge.cs",
+    "Sha256": "6B229062B504DB9AF83B905FD50205A9BEE1E65395CC5343A09B2B4EC13AD79D"
+  },
+  {
+    "Path": "src/DungeonMarketplace.Desktop/Views/Staff/Inventory/StockNotePrompt.cs",
+    "Sha256": "1A363A5196C45A9DC31D76B4D09DE9DF6323BE7E18A9324751A6916A9CDE200B"
+  },
+  {
+    "Path": "tools/start-fresh-demo.ps1",
+    "Sha256": "CEBC73BC8512D8B313496BFE54F4867ACA71118EF1216850B0BE053DA2BDEDBA"
+  }
+]

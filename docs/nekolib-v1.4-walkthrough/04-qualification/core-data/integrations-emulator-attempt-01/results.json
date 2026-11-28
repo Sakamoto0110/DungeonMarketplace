@@ -1,0 +1,23 @@
+{
+  "RunId": "integrations-emulator-attempt-01",
+  "GeneratedUtc": "2026-11-25T01:18:17.5282033+00:00",
+  "SqlDatabase": "DungeonMarketplace_CoreData_01a52d8c6465",
+  "LoginName": "dmp_core_01a52d8c6465",
+  "RunComplete": true,
+  "ExpectedCases": 1,
+  "Passed": false,
+  "Cases": [
+    {
+      "Id": "I-EMULATOR",
+      "Name": "Verified real emulator serial Spring/Locker through durable services",
+      "Passed": false,
+      "ElapsedMs": 4952,
+      "SafeError": "AssertionFailure",
+      "HResult": -2146233088,
+      "Assertion": "Anonymous real-rig purchase denied: expected Unauthenticated, observed Succeeded",
+      "Stage": null,
+      "StoreError": null,
+      "SqlNumber": null
+    }
+  ]
+}

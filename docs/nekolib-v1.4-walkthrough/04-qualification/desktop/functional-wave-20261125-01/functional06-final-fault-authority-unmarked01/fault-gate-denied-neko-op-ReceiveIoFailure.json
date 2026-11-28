@@ -1,0 +1,16 @@
+{
+  "Id": "fault-gate-denied-neko-op-ReceiveIoFailure",
+  "Passed": true,
+  "Utc": "2026-11-25T16:26:31.1913062+00:00",
+  "Evidence": {
+    "Code": 4,
+    "Wallet": {
+      "UserId": "661cb739-51e9-46f2-80a2-33daabfe9160",
+      "PostedCredits": 0,
+      "HeldCredits": 0,
+      "AvailableCredits": 0
+    },
+    "DevelopmentToolsEnabled": false,
+    "Scope": "Admission only; no trigger or unauthorized durable consumption"
+  }
+}

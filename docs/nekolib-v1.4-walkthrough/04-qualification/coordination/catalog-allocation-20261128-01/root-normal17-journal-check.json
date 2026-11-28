@@ -1,0 +1,67 @@
+{
+  "Schema": "DungeonMarketplace.RootProbeJournalComparison/1",
+  "Utc": "2026-11-28T13:28:35.4104560Z",
+  "Passed": true,
+  "Journals": [
+    {
+      "File": "pcb-a-journal.json",
+      "ChangedFields": [
+        "Anchor",
+        "Attempt",
+        "DirtyUtc"
+      ],
+      "Checks": {
+        "SamePropertySet": true,
+        "OnlyProbeMutableFields": true,
+        "CleanOrderedBoundary": true,
+        "AttemptEmpty": true,
+        "NewExactOwnedReleaseAnchor": true,
+        "DirtyTimestampMatchesProbeWindow": true,
+        "OnlyOneProbeTxRx": true
+      },
+      "Passed": true
+    },
+    {
+      "File": "pcb-b-journal.json",
+      "ChangedFields": [
+        "Anchor",
+        "DirtyUtc"
+      ],
+      "Checks": {
+        "SamePropertySet": true,
+        "OnlyProbeMutableFields": true,
+        "CleanOrderedBoundary": true,
+        "AttemptEmpty": true,
+        "NewExactOwnedReleaseAnchor": true,
+        "DirtyTimestampMatchesProbeWindow": true,
+        "OnlyOneProbeTxRx": true
+      },
+      "Passed": true
+    }
+  ],
+  "IdentityAndConfiguration": [
+    {
+      "File": "installation.json",
+      "Unchanged": true
+    },
+    {
+      "File": "fresh-demo.dpapi",
+      "Unchanged": true
+    },
+    {
+      "File": "identity.dpapi",
+      "Unchanged": true
+    }
+  ],
+  "TrafficRecords": 4,
+  "ActuationRecords": 0,
+  "SourceReferences": [
+    "src/DungeonMarketplace.Integrations/Devices/SerialControllerAdapter.cs:36",
+    "src/DungeonMarketplace.Integrations/Devices/SerialControllerAdapter.cs:143",
+    "src/DungeonMarketplace.Integrations/Devices/SerialControllerAdapter.cs:151",
+    "src/DungeonMarketplace.Integrations/Devices/SerialControllerAdapter.cs:270",
+    "src/DungeonMarketplace.Integrations/Devices/SerialControllerAdapter.cs:271",
+    "src/DungeonMarketplace.Desktop/Runtime/Composition/DemoRuntime.cs:112"
+  ],
+  "Conclusion": "Observed deltas exactly match Dirty(Readiness,null) followed by successful Clean after the two identity probes. LastAccepted and diagnostic fields remain equal. Journals are mutable protocol state, distinct from unchanged protected identity/configuration files. Business AttemptRow is independently unchanged. The initial all-nonDB-files-equal expectation remains preserved as overbroad."
+}

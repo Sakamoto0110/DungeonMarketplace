@@ -1,0 +1,1499 @@
+# NEKO MARKETPLACE — REVISÃO ARQUITETURAL E PLANEJAMENTO DE IMPLEMENTAÇÃO
+
+## 0. PAPEL DO ASTRA
+
+Você é o **arquiteto e revisor técnico** desta tarefa.
+
+Sua responsabilidade é analisar a especificação, confrontá-la com os contratos públicos documentados da NekoLib, identificar ambiguidades e produzir um **plano de ação executável por outro agente de desenvolvimento**.
+
+**NÃO IMPLEMENTE O APLICATIVO NESTA ETAPA.**
+
+Não escreva código de produção, não modifique projetos, não crie migrations, não instale pacotes, não altere bancos de dados, não execute o emulador e não faça commits.
+
+Seu entregável é uma especificação consolidada, uma análise de viabilidade e um plano de implementação com tarefas, dependências, critérios de aceitação e instruções de handoff.
+
+O objetivo final do projeto é desenvolver um **aplicativo WPF real, funcional e integrado, que exerça os 14 módulos aplicáveis da NekoLib em um único aplicativo consumidor**. Não é apenas uma demonstração visual, nem uma coleção de exemplos isolados.
+
+---
+
+## 1. RESTRIÇÕES OBRIGATÓRIAS
+
+### R01 — Proibição de leitura do código-fonte da NekoLib
+
+**NÃO LEIA O CÓDIGO-FONTE DA NEKOLIB.**
+
+Utilize exclusivamente:
+
+- README e documentação pública.
+- Referências técnicas de cada módulo.
+- Contratos e exemplos documentados.
+- Documentação da versão publicada.
+- Metadados e dependências dos pacotes NuGet.
+
+Não utilize o código de implementação nem os testes internos como substitutos da documentação.
+
+Exceções só são admitidas quando uma ambiguidade material não puder ser resolvida por documentação ou quando o proprietário autorizar explicitamente a investigação.
+
+**Toda exceção deverá constar no relatório final**, identificando o motivo, o arquivo consultado e o resultado da investigação.
+
+A restrição não impede o agente implementador de ler e modificar o código do **novo aplicativo consumidor**, pois isso será necessário ao desenvolvimento.
+
+### R02 — Consumo exclusivo via NuGet
+
+Todos os módulos NekoLib utilizados deverão ser obtidos via **NuGet**, com uma versão coordenada para toda a família.
+
+Proibido:
+
+- `ProjectReference` para projetos internos da NekoLib.
+- Copiar seus arquivos de implementação.
+- Modificar as bibliotecas para adaptar o consumidor.
+- Usar DLLs copiadas manualmente em substituição aos pacotes.
+- Reimplementar funcionalidades públicas existentes apenas para contornar a documentação.
+
+Permitir dependências transitivas normais do NuGet.
+
+A versão `1.2.1` é a referência inicial de planejamento, sujeita à verificação da versão publicada no início da implementação.
+
+### R03 — Stack
+
+- Linguagem: C#.
+- Interface: WPF.
+- Padrão: MVVM.
+- MVVM deve utilizar prioritariamente `NekoLib.Mvvm`, sem introduzir um toolkit MVVM adicional sem justificativa concreta.
+- Plataforma: Windows.
+- Target inicial proposto: `net9.0-windows`.
+- Arquitetura inicial proposta: x64, considerando o provedor ACE/OleDb.
+- Persistência: SQL Server + Microsoft Access.
+- Comunicação de hardware: serial via com0com e NekoPcbEmulator.
+
+O Astra deverá validar a adequação do target e registrar qualquer requisito externo.
+
+### R04 — Limite de executáveis
+
+A solução deverá possuir **um único aplicativo consumidor WPF**, que concentre as funcionalidades operacionais, administrativas e de diagnóstico.
+
+É permitida uma janela auxiliar de fault injection dentro do mesmo processo do consumidor.
+
+Não fragmentar o produto em vários aplicativos de demonstração.
+
+Exceções arquiteturais já previstas:
+
+- `NekoLib.Watchdog.Host`: supervisor independente fornecido pelo NuGet.
+- `NekoPcbEmulator`: processo externo que simula as controladoras.
+- SQL Server: infraestrutura externa, possivelmente em Docker.
+
+Esses componentes não contam como aplicativos consumidores adicionais.
+
+### R05 — Documentação como autoridade
+
+Não inventar APIs da NekoLib.
+
+Quando uma funcionalidade não existir no contrato público, separar explicitamente:
+
+1. Funcionalidade fornecida pela NekoLib.
+2. Responsabilidade do aplicativo consumidor.
+3. Extensão proposta do consumidor.
+4. Lacuna real da biblioteca, se houver.
+
+Não propor alterações à NekoLib sem apontar a incompatibilidade documentada.
+
+### R06 — Separação entre planejamento e implementação
+
+Nesta etapa o Astra pode investigar, analisar, decompor, revisar e planejar.
+
+Não deve iniciar a implementação nem delegá-la automaticamente.
+
+O plano produzido será posteriormente entregue a um agente implementador separado.
+
+---
+
+## 2. FONTES DE REFERÊNCIA
+
+### Biblioteca principal
+
+https://github.com/Sakamoto0110/NekoLib
+
+Documentação prioritária:
+
+- `README.md`
+- `docs/modules/Navigation/REFERENCE.md`
+- `docs/modules/Data/REFERENCE.md`
+- `docs/modules/Devices/REFERENCE.md`
+- `docs/modules/Mvvm/REFERENCE.md`
+- `docs/modules/Watchdog/REFERENCE.md`
+- `docs/modules/WatchdogHost/REFERENCE.md`
+- `docs/modules/Pipes/REFERENCE.md`
+- `docs/modules/Inspection/REFERENCE.md`
+- `docs/modules/Diagnostics/REFERENCE.md`
+- `docs/desktop-readiness-1.2.0.md`
+- `docs/desktop-readiness-1.2.1.md`
+- `docs/stable-release-1.2.1.md`
+- `runtime_tests/README.md`
+
+Consulte as demais referências dos módulos quando necessário.
+
+### Emulador
+
+https://github.com/Sakamoto0110/NekoPcbEmulator
+
+**Estado atual:** o emulador apresentou falhas e está sendo corrigido separadamente.
+
+O planejamento não deve presumir que o emulador esteja funcional.
+
+A implementação poderá avançar em componentes independentes do emulador, desde que a validação serial real continue explicitamente pendente.
+
+### Referências visuais
+
+Cinco imagens foram fornecidas como referências da interface:
+
+1. Página inicial e escolha entre Spring e Locker.
+2. Grade de lockers e painel de detalhes de um exemplar.
+3. Modal de cadastro.
+4. Modal de login.
+5. Página Spring com canais, produtos e seleção.
+
+Os arquivos podem ser identificados como `Screenshot_37.webp`, `Screenshot_41.webp`, `Screenshot_40.webp`, `Screenshot_39.webp` e `Screenshot_38.webp`, respectivamente.
+
+Caso as imagens não estejam acessíveis no ambiente do Astra, utilize a descrição funcional abaixo, mas registre que a inspeção visual direta ficou pendente.
+
+Há também um **vídeo destinado à Idle Page**, que será disponibilizado separadamente e não está anexado nesta tarefa.
+
+---
+
+## 3. OBJETIVO FUNCIONAL
+
+Construir o NekoMarketplace como um terminal de autoatendimento temático de fantasia, integrando:
+
+- Cadastro e autenticação.
+- Perfis de acesso e autorização.
+- Catálogo de produtos.
+- Seleção de produtos e exemplares.
+- Carteira de créditos.
+- Compra e retirada física simulada.
+- Estoque e reposição.
+- Associação de produtos aos compartimentos.
+- Controladoras simuladas via serial.
+- Persistência local e central.
+- Sincronização offline/online.
+- Navegação complexa em WPF.
+- Observabilidade.
+- Captura de incidentes.
+- Supervisão e recuperação de processo.
+- Injeção controlada de falhas.
+
+A aplicação deve executar operações de negócio reais sobre bancos de dados de desenvolvimento, preservando integridade e permitindo comprovar o comportamento de cada módulo integrado.
+
+---
+
+## 4. PERFIS DE ACESSO
+
+### 4.1 Usuário comum
+
+Permissões:
+
+- Criar conta.
+- Autenticar-se.
+- Consultar produtos e exemplares disponíveis.
+- Consultar seu saldo de créditos.
+- Selecionar produtos.
+- Comprar ou solicitar retirada conforme saldo e estoque.
+- Consultar seu histórico de compras.
+- Encerrar sessão.
+
+### 4.2 Operador
+
+Herda as permissões aplicáveis ao usuário comum.
+
+Permissões adicionais:
+
+- Consultar estoque.
+- Reabastecer compartimentos.
+- Registrar operações de reposição.
+
+Restrições:
+
+- Não pode alterar a alocação dos produtos nos slots.
+- Não pode modificar o catálogo aprovado.
+- Não pode ativar ou desativar slots.
+- Não pode acessar testes físicos de controladora reservados ao superusuário.
+
+### 4.3 Administrador
+
+Herda as permissões do operador.
+
+Permissões adicionais:
+
+- Alterar a alocação de produtos nos slots.
+- Consultar o fluxo de créditos.
+- Gerenciar os produtos disponíveis no catálogo local.
+- Selecionar produtos provenientes do catálogo externo.
+- Consultar informações administrativas de estoque e movimentações.
+
+A autorização para conceder, corrigir ou estornar créditos ainda precisa ser definida.
+
+### 4.4 Superusuário
+
+Herda as permissões do administrador.
+
+Permissões adicionais:
+
+- Ativar e desativar slots.
+- Acessar o painel de testes de slots.
+- Selecionar a controladora.
+- Selecionar o slot ou canal.
+- Enviar comandos de teste de hardware.
+- Consultar o resultado da comunicação.
+
+### 4.5 Credenciais padrão de demonstração
+
+| Perfil | Username | Senha inicial |
+|---|---|---|
+| Operador | `neko-op` | `123456` |
+| Administrador | `neko-adm` | `123456` |
+| Superusuário | `neko-su` | `123456` |
+
+As credenciais são exclusivamente para o ambiente de demonstração.
+
+Requisitos:
+
+- Armazenar senhas com hash criptográfico específico para senhas e salt individual, nunca em texto puro ou criptografia reversível.
+- Não registrar senhas nos logs, snapshots ou crash bundles.
+- Provisionamento inicial idempotente.
+- Não sobrescrever contas já existentes a cada inicialização.
+- Impedir que o cadastro público crie contas administrativas.
+- Verificar autorização também na camada de negócio, não apenas nos comandos da UI.
+
+**PENDENTE:** política de alteração de senha e gestão de contas administrativas.
+
+---
+
+## 5. CADASTRO, LOGIN E SESSÃO
+
+### 5.1 Cadastro
+
+Campos confirmados no prompt:
+
+- Username.
+- Email.
+- Senha.
+
+As imagens mostram os campos:
+
+- Nome.
+- Email.
+- Senha.
+
+**CONFLITO A RESOLVER:** decidir se `Nome` e `Username` são propriedades distintas ou se o campo visual corresponde ao username.
+
+O cadastro deve criar uma conta comum e permitir autenticação imediata após sucesso.
+
+O email deverá receber a proteção adequada para armazenamento, incluindo definição de gestão de chaves caso seja criptografado.
+
+O mecanismo de unicidade e busca de emails protegidos precisa ser especificado.
+
+### 5.2 Login
+
+A interface utiliza email e senha para usuários comuns.
+
+As credenciais administrativas documentadas utilizam username.
+
+**PENDENTE:** definir se o login aceita tanto email quanto username ou se existe um fluxo separado para contas administrativas.
+
+### 5.3 Preservação de contexto
+
+A interface permite selecionar um produto ou exemplar antes da autenticação.
+
+Quando uma compra exigir login:
+
+1. Preservar a seleção.
+2. Abrir o modal de autenticação.
+3. Impedir interação com a página de fundo.
+4. Após autenticação bem-sucedida, retornar ao contexto anterior.
+5. Preservar item, slot e quantidade previamente selecionados.
+6. Revalidar disponibilidade, preço e crédito antes de executar a retirada.
+
+O estado visual anterior não substitui a revalidação das regras de negócio.
+
+### 5.4 Sessão
+
+A sessão deve permitir visualizar:
+
+- Usuário autenticado.
+- Perfil.
+- Créditos disponíveis.
+- Ação de logout.
+
+O botão ou item de navegação **Sessão** deverá estar acessível no shell principal.
+
+### 5.5 Inatividade
+
+Timeout confirmado: **2 minutos**.
+
+Após o período:
+
+- Encerrar a sessão interativa.
+- Limpar dados sensíveis apresentados.
+- Retornar à Idle Page.
+- Impedir que o usuário seguinte reutilize a sessão anterior.
+
+**A aplicação precisa preservar a integridade de operações físicas ou financeiras já iniciadas.** O timeout da sessão não pode simplesmente apagar o registro de uma retirada pendente.
+
+Astra deve propor a política para timeout durante modais, reposição, retirada e sincronização.
+
+---
+
+## 6. CATÁLOGO E MODELOS DE DISPENSAÇÃO
+
+### 6.1 Spring
+
+Características confirmadas:
+
+- Um canal pode conter várias unidades do mesmo produto.
+- O usuário pode selecionar mais de uma unidade por operação.
+- A interface permite selecionar o canal/produto e visualizar disponibilidade.
+- Uma operação de compra deve obedecer saldo e estoque.
+
+A referência mostra três canais, identificados como Canal 01, Canal 02 e Canal 03.
+
+O Astra deverá verificar a topologia efetiva suportada pelo emulador antes de tratar essa quantidade como limite definitivo.
+
+Informações visíveis por produto:
+
+- Canal.
+- Nome.
+- Descrição resumida.
+- Preço unitário.
+- Quantidade disponível.
+- Estado de disponibilidade.
+
+Exemplos visuais:
+
+- Poção de cura.
+- Flechas de caçador.
+- Ração de viagem.
+
+Esses exemplos não são um catálogo definitivo.
+
+### 6.2 Locker
+
+Características confirmadas:
+
+- Cada locker comporta no máximo **uma unidade individual**.
+- Cada slot pode possuir um exemplar próprio.
+- O usuário escolhe o slot e visualiza os detalhes antes da retirada.
+
+A referência apresenta uma grade de **5 linhas por 5 colunas**, com coordenadas A1 até E5.
+
+O Astra deverá validar essa topologia com a documentação da controladora.
+
+Estados mínimos:
+
+- Vazio.
+- Ocupado.
+- Desativado.
+- Selecionado.
+
+**PROPOSTO:** representar adicionalmente estados operacionais como reservado, em acionamento, falha e reconciliação pendente.
+
+### 6.3 Exemplar individual
+
+A referência apresenta:
+
+- Identificador.
+- Nome próprio.
+- Categoria ou espécie.
+- Atributos de personagem.
+- HP.
+- Traço de personalidade.
+- Preço.
+- Slot.
+- Disponibilidade.
+
+Exemplo visual: Goblin `G-017`, chamado Grik.
+
+Os valores mostrados nas imagens são exemplos de conteúdo, não regras fixas para o banco.
+
+O modelo de exemplar deverá ser separado do produto genérico quando for necessário preservar identidade individual.
+
+### 6.4 Catálogo versus estoque
+
+Separar obrigatoriamente:
+
+1. Produto externo.
+2. Produto cadastrado/importado.
+3. Produto aprovado para uso na máquina.
+4. Alocação em compartimento.
+5. Quantidade física.
+6. Exemplar individual, quando aplicável.
+7. Histórico de movimentações.
+
+Selecionar um produto para o catálogo disponível **não deve criar estoque físico automaticamente**.
+
+### 6.5 Reposição
+
+O operador deve poder repor somente produtos compatíveis com as alocações existentes.
+
+O Astra deverá definir uma proposta para:
+
+- Reposição por quantidade adicionada.
+- Capacidade máxima.
+- Controle de ocupação.
+- Auditoria.
+- Correções de lançamento.
+- Estoque físico divergente do registro.
+- Reposição durante operação de retirada.
+- Impedimento de alocação incompatível.
+
+### 6.6 Mudança de alocação
+
+A operação pertence ao administrador.
+
+**PENDENTE:** comportamento quando o slot ainda possui unidades.
+
+Proposta conservadora: não permitir trocar a alocação com estoque remanescente ou retirada pendente sem uma operação administrativa explícita de remoção ou reconciliação.
+
+### 6.7 Desativação
+
+A operação pertence ao superusuário.
+
+Proposta conservadora:
+
+- Slot desativado não admite novas retiradas.
+- Desativação não apaga estoque ou histórico.
+- Reativação exige estado operacional válido.
+- Operação em andamento deve possuir tratamento definido.
+
+---
+
+## 7. CRÉDITOS E RETIRADAS
+
+### 7.1 Regra fundamental
+
+**NÃO PERMITIR RETIRADA SEM CRÉDITOS SUFICIENTES.**
+
+Também não permitir retirada de:
+
+- Slot vazio.
+- Slot desativado.
+- Quantidade superior à disponível.
+- Produto não aprovado.
+- Operação conflitante com outra já em execução.
+
+Essas verificações devem existir no domínio, independentemente do estado de botões WPF.
+
+### 7.2 Pendências de definição
+
+O prompt ainda não informa:
+
+- Como créditos são concedidos.
+- Quem pode concedê-los.
+- Qual o saldo inicial.
+- Como funciona estorno.
+- Se os créditos são exclusivamente fictícios.
+- Como preços são administrados.
+- Se os créditos representam a moeda `PO` exibida nas imagens.
+- Se a carteira pode operar offline.
+
+O Astra deverá classificar esses pontos como decisões de negócio pendentes e apresentar propostas sem declará-las aprovadas.
+
+### 7.3 Modelo de movimentação
+
+Propor um modelo auditável contendo:
+
+- Identificador único da operação.
+- Usuário.
+- Tipo de movimentação.
+- Valor.
+- Saldo anterior e posterior, ou modelo equivalente de razão contábil.
+- Data/hora.
+- Estado.
+- Identificador de compra associado.
+- Identificador de sincronização.
+
+**Invariantes:**
+
+- Saldo disponível nunca negativo.
+- Nenhum débito duplicado.
+- Nenhuma compra confirmada sem identidade rastreável.
+- Preço efetivo da compra preservado historicamente.
+- Operações pendentes não podem desaparecer após reinício.
+
+### 7.4 Contrato da retirada
+
+A implementação deverá distinguir:
+
+- Solicitação.
+- Validação.
+- Reserva de crédito e estoque, caso adotada.
+- Persistência da intenção de retirada.
+- Envio do comando.
+- Resposta da controladora.
+- Confirmação de entrega, de acordo com a evidência possível.
+- Confirmação de débito e baixa.
+- Falha.
+- Resultado desconhecido.
+- Reconciliação.
+
+**Ponto crítico:** um timeout serial não comprova que o item não foi dispensado.
+
+A implementação não pode repetir automaticamente um comando de retirada de resultado desconhecido e provocar possível entrega duplicada.
+
+### 7.5 Múltiplas unidades Spring
+
+Deve existir uma definição de:
+
+- Quantidade solicitada.
+- Quantidade autorizada.
+- Quantidade efetivamente dispensada.
+- Quantidade não dispensada.
+- Débito correspondente.
+- Estado de operação parcialmente concluída.
+
+Uma operação com três unidades não deve ser tratada como indivisível se o mecanismo executa uma unidade por acionamento.
+
+### 7.6 Teste de slot
+
+O teste de hardware pode movimentar o mecanismo físico.
+
+O Astra deverá propor como evitar que testes administrativos alterem a realidade física sem registro de estoque.
+
+Deve definir, como pendência:
+
+- Se o teste requer slot vazio.
+- Se pode executar com estoque.
+- Como registrar eventual retirada de manutenção.
+- Como impedir colisão com uma compra ativa.
+
+---
+
+## 8. PERSISTÊNCIA
+
+### 8.1 SQL Server
+
+Banco principal confirmado.
+
+Responsabilidades iniciais:
+
+- Armazenar dados importados da API.
+- Disponibilizar catálogo global.
+- Receber dados sincronizados do Access.
+- Permitir consultas administrativas correspondentes.
+
+Outras responsabilidades deverão ser definidas na matriz de autoridade dos dados.
+
+SQL Server poderá ser executado por Docker.
+
+### 8.2 Microsoft Access
+
+Banco secundário/local confirmado.
+
+Responsabilidades iniciais:
+
+- Registrar alterações operacionais locais.
+- Armazenar dados necessários ao funcionamento da máquina.
+- Persistir operações pendentes de sincronização.
+- Preservar o estado operacional durante indisponibilidade do SQL Server.
+
+Astra deverá confirmar a arquitetura de acesso e os requisitos de instalação do ACE/OleDb compatível com x64.
+
+### 8.3 Matriz de autoridade
+
+É obrigatório decidir a fonte de verdade para:
+
+- Usuários.
+- Credenciais.
+- Saldo de créditos.
+- Movimentações financeiras.
+- Catálogo externo.
+- Catálogo aprovado.
+- Preços.
+- Alocações.
+- Estoque físico.
+- Reservas.
+- Retiradas.
+- Operações pendentes.
+- Auditoria.
+
+Não assumir que “SQL primário” significa que todos os dados devem ser modificados diretamente nele.
+
+### 8.4 Limite do ambiente
+
+A premissa inicial de planejamento é **um terminal operacional**, com uma instância local de Access.
+
+Suporte a múltiplos terminais compartilhando carteiras ou estoque centralizado depende de requisito adicional.
+
+Registrar como pendência antes de generalizar o modelo.
+
+---
+
+## 9. SINCRONIZAÇÃO OFFLINE/ONLINE
+
+### 9.1 Requisito confirmado
+
+O fluxo estabelecido é:
+
+**Operação local → gravação no Access → sincronização posterior para SQL Server.**
+
+Intervalo normal: **a cada 2 minutos**.
+
+### 9.2 Requisitos derivados de integridade
+
+Planejar:
+
+- Registro durável de alterações pendentes.
+- Identidade estável por evento/operação.
+- Transação local para alteração e registro de pendência.
+- Sincronização sem duplicação de efeitos.
+- Tratamento de indisponibilidade do SQL.
+- Recuperação após reinício.
+- Retentativas controladas.
+- Observação de erros.
+- Prevenção de execução concorrente de sincronizadores.
+- Reprocessamento seguro após confirmação remota sem confirmação local.
+- Reconciliação de divergências.
+- Visibilidade administrativa do estado de sincronização.
+
+### 9.3 Modelo recomendado para avaliação
+
+Avaliar **outbox transacional em Access com processamento idempotente no SQL Server**.
+
+Não tratar a recomendação como aprovação automática.
+
+O Astra deverá comparar essa estratégia com alternativas, identificando os compromissos de complexidade e os casos de falha.
+
+### 9.4 Situações obrigatórias
+
+O planejamento deverá cobrir:
+
+1. SQL disponível e Access disponível.
+2. SQL indisponível ao iniciar.
+3. SQL cai durante sincronização.
+4. SQL recebe a operação, mas a confirmação se perde.
+5. Aplicativo cai durante sincronização.
+6. Aplicativo reinicia com pendências.
+7. Operação duplicada chega ao SQL.
+8. Registro remoto apresenta conflito.
+9. Access apresenta falha de escrita.
+10. Operações novas chegam enquanto existe sincronização em andamento.
+
+O comportamento de negócio em cada cenário deve ser definido ou explicitamente marcado como pendente.
+
+**Não inventar um engine de sincronização como funcionalidade nativa da NekoLib.Data.** Essa responsabilidade pertence ao consumidor.
+
+---
+
+## 10. API E IMPORTAÇÃO DE CATÁLOGO
+
+A escolha anterior para integração simples foi **TheCatAPI**, principalmente como fonte de imagens e identificadores externos.
+
+Entretanto, as referências visuais atuais apresentam suprimentos, equipamentos e criaturas de fantasia.
+
+O Astra deverá analisar esta diferença antes de congelar a implementação.
+
+Não presumir que TheCatAPI forneça atributos de RPG, produtos, preços, itens ou criaturas.
+
+Separar:
+
+- Dados externos realmente fornecidos pela API.
+- Dados comerciais pertencentes ao aplicativo.
+- Dados de demonstração.
+- Informações de exemplares individualizados.
+- Imagens armazenadas localmente.
+
+O objetivo continua sendo manter a integração HTTP simples e concentrar a complexidade nos fluxos do consumidor.
+
+Planejar:
+
+- Busca e importação.
+- Identidade externa.
+- Prevenção de duplicatas.
+- Cache local de imagens.
+- Tratamento de falhas.
+- Atualização do catálogo importado.
+- Aprovação administrativa do catálogo disponível.
+
+**PENDENTE:** validar a fonte definitiva para imagens de itens e criaturas de fantasia e o modelo de geração dos atributos dos exemplares.
+
+---
+
+## 11. INTEGRAÇÃO COM O EMULADOR
+
+### 11.1 Controladoras
+
+Existem duas controladoras simuladas:
+
+- Spring.
+- Locker.
+
+Comunicação por portas seriais virtuais utilizando com0com.
+
+O aplicativo deverá utilizar `NekoLib.Devices`, respeitando os protocolos específicos.
+
+### 11.2 Configuração
+
+Planejar configuração externa para:
+
+- Porta COM de cada controladora.
+- Paridade.
+- Baud rate.
+- Stop bits.
+- Timeouts.
+- Endereçamento de slots.
+- Associação entre controladora e tipo de máquina.
+
+Não fixar portas específicas na implementação sem necessidade.
+
+### 11.3 Contrato de comunicação
+
+Verificar a documentação do emulador para estabelecer:
+
+- Comandos aceitos.
+- Enquadramento.
+- Codificação.
+- Checksums.
+- Códigos de resposta.
+- Confirmações operacionais.
+- Tratamento de timeout.
+- Reconexão.
+- Respostas atrasadas.
+- Falhas parciais.
+
+Não inferir sucesso físico exclusivamente a partir do sucesso de escrita na porta serial.
+
+### 11.4 Dependência bloqueada
+
+O emulador está em correção.
+
+Separar no plano:
+
+- Testes com transportes substitutos e respostas controladas.
+- Testes de protocolo.
+- Testes com com0com.
+- Testes com a versão corrigida do NekoPcbEmulator.
+
+Apenas o último grupo comprova a integração completa solicitada.
+
+---
+
+## 12. NAVEGAÇÃO E INTERFACE WPF
+
+A navegação é um dos maiores objetivos técnicos desta demonstração.
+
+Utilizar `NekoLib.Navigation` com o adaptador `NekoLib.Navigation.Wpf`.
+
+Não substituir o runtime por `Frame`, `NavigationWindow`, roteamento caseiro ou um segundo mecanismo concorrente sem justificativa.
+
+### 12.1 Shell visual
+
+A aplicação terá uma janela principal com:
+
+- Cabeçalho persistente.
+- Identidade NEKO MARKETPLACE.
+- Identificação do terminal.
+- Indicador DEMONSTRAÇÃO.
+- Acesso à autenticação.
+- Área central de páginas.
+- Rodapé de navegação.
+- Indicador de estado do sistema.
+
+As imagens seguem linguagem visual dark fantasy:
+
+- Fundo quase preto ou marrom profundo.
+- Destaques em âmbar, cobre e dourado.
+- Textos claros.
+- Títulos serifados.
+- Rótulos e controles compactos.
+- Cards e contornos discretos.
+- Interface orientada a toque.
+
+Definir recursos compartilhados de tema para cores, tipografia, espaçamentos e estados visuais.
+
+### 12.2 Página inicial
+
+Texto principal de referência:
+
+“**Toda jornada começa com uma escolha.**”
+
+Duas ações de destaque:
+
+- Spring: “Abasteça a mochila.”
+- Locker: “Escolha seu exemplar.”
+
+Ambas conduzem ao fluxo correspondente.
+
+### 12.3 Spring
+
+Página com:
+
+- Seleção de modo Spring/Locker.
+- Lista de canais.
+- Produto e preço por canal.
+- Quantidade disponível.
+- Destaque do canal selecionado.
+- Área de seleção.
+- Quantidade solicitada.
+- Valor total.
+- Ação de compra.
+
+A referência mostra “Comprar unidade”, mas o requisito funcional permite selecionar múltiplas unidades.
+
+O Astra deverá definir como a seleção de quantidade será introduzida preservando a linguagem visual.
+
+### 12.4 Locker
+
+Página com:
+
+- Seletor Spring/Locker.
+- Grade 5×5 como referência inicial.
+- Estados visuais de slots.
+- Contagem de ocupados/desativados.
+- Slot selecionado.
+- Painel de detalhes.
+- Preço.
+- Ação “Retirar exemplar”.
+
+A aparência do slot não é fonte de verdade sobre sua disponibilidade.
+
+### 12.5 Modais
+
+Login e cadastro devem utilizar as superfícies modais documentadas da NekoLib.
+
+Requisitos:
+
+- Bloqueio real da interação de fundo.
+- Preservação das bindings WPF.
+- Foco adequado.
+- Fechamento previsível.
+- Preservação de seleção após autenticação.
+- Limpeza correta durante reset/shutdown.
+- Tratamento de modais aninhados, caso utilizados.
+
+### 12.6 Sessão
+
+A referência contém acesso persistente à sessão no rodapé.
+
+A superfície deve exibir username, saldo e comandos pertinentes à autenticação.
+
+Astra deverá escolher o tipo de superfície conforme os contratos de Navigation, em vez de criar uma janela arbitrária.
+
+### 12.7 Idle Page
+
+Existe vídeo externo destinado à página de repouso.
+
+Planejar a página para:
+
+- Hospedar a mídia.
+- Ser o estado inicial ou de repouso configurado.
+- Ser o destino do timeout de inatividade.
+- Encerrar sessão.
+- Evitar vazamento de estado anterior.
+- Retornar ao fluxo principal mediante interação.
+
+Não inventar o conteúdo do vídeo.
+
+### 12.8 Painéis administrativos
+
+Planejar páginas para:
+
+- Gestão de estoque.
+- Reposição.
+- Alocação.
+- Seleção de catálogo.
+- Fluxo de créditos.
+- Estado de sincronização.
+- Controle de slots.
+- Teste de controladoras.
+
+As referências visuais disponíveis cobrem principalmente o fluxo do usuário. As telas administrativas precisam ser especificadas de maneira coerente, mas não devem ser apresentadas como visuais já aprovados.
+
+### 12.9 Comportamentos de Navigation a exercitar
+
+O plano deverá incluir cenários reais que exercitem:
+
+- Registro de páginas.
+- Lifecycle.
+- `Transient`.
+- `StrongSingleton`.
+- `WeakSingleton`.
+- Preservação e restauração de estado.
+- Histórico.
+- Back navigation.
+- Guards.
+- Redirecionamentos.
+- Sessão.
+- Idle.
+- `ShowImmediately`.
+- `LoadBeforeShow`.
+- `LoadInBackground`.
+- Loading mask.
+- Toast.
+- Dialog.
+- Prompt.
+- Popover.
+- Modal ownership.
+- Reset.
+- Shutdown.
+- Carregamentos tardios.
+- Erros durante transições.
+- Liberação de recursos.
+
+Não utilizar todos esses mecanismos sem necessidade. O plano deve criar **cenários funcionais justificáveis**, inclusive de qualificação, que permitam comprová-los sem transformar a UI em um catálogo artificial de APIs.
+
+---
+
+## 13. WATCHDOG E DIAGNÓSTICO
+
+### 13.1 Supervisão
+
+Utilizar `NekoLib.Watchdog` e o pacote de implantação `NekoLib.Watchdog.Host`, respeitando seus contratos.
+
+O aplicativo deve permitir demonstrar:
+
+- Inicialização supervisionada.
+- Crash fatal.
+- Reinício.
+- Reconstrução da janela principal.
+- Nova identidade de processo.
+- Preservação de dados duráveis.
+- Reabertura limpa da sessão.
+- Coleta de incidentes.
+- Encerramento controlado.
+- Recuperação de operações pendentes.
+
+### 13.2 Limite conhecido
+
+O heartbeat atual do Watchdog informa a existência do processo, **não comprova responsividade da UI**.
+
+Detecção de UI congelada deve ser tratada como capacidade adicional pendente de solução.
+
+O Astra deverá analisar alternativas sem afirmar que a biblioteca já fornece essa funcionalidade.
+
+### 13.3 Diagnostics
+
+Planejar integração de:
+
+- `NekoLib.Diagnostics`.
+- `NekoLib.Diagnostics.Windows`.
+- `NekoLib.Logging`.
+- `NekoLib.Telemetry`.
+- `NekoLib.Inspection`.
+
+Definir composição e ciclo de vida, distinguindo incidentes fatais de erros recuperáveis.
+
+O aplicativo deverá produzir evidências úteis, sem registrar credenciais ou dados sensíveis desnecessários.
+
+---
+
+## 14. FAULT INJECTION
+
+### 14.1 Interface de testes
+
+Criar posteriormente uma janela ou painel de fault injection **dentro do mesmo executável WPF**.
+
+Esse painel é distinto do painel físico de testes de slots.
+
+Astra deverá planejar mecanismos de injeção controlada em pontos definidos.
+
+### 14.2 Falhas candidatas
+
+- Exceção fatal na UI.
+- Exceção fatal em worker.
+- Encerramento forçado.
+- Falha recuperável.
+- Bloqueio da thread de UI.
+- SQL indisponível.
+- Access indisponível.
+- Falha na persistência local.
+- Falha antes do envio serial.
+- Perda de resposta serial.
+- Resposta atrasada.
+- Falha após envio do comando físico.
+- Falha após gravação remota e antes da confirmação local.
+- Erro durante navegação.
+- Erro durante carregamento de página.
+- Falha de sincronização.
+- Reinício com operações pendentes.
+
+### 14.3 Evidência
+
+Cada cenário deverá definir:
+
+- Estado inicial.
+- Ponto exato de injeção.
+- Ação disparadora.
+- Resultado esperado.
+- Efeito no banco local.
+- Efeito no banco remoto.
+- Efeito sobre saldo e estoque.
+- Efeito sobre a controladora.
+- Evidência observável.
+- Procedimento de recuperação.
+
+Falhas de resultado desconhecido não podem ser declaradas recuperadas apenas porque o aplicativo reiniciou.
+
+---
+
+## 15. MATRIZ OBRIGATÓRIA DOS 14 MÓDULOS
+
+Planejar a utilização concreta dos seguintes módulos:
+
+| Módulo | Responsabilidade esperada |
+|---|---|
+| `NekoLib.Core` | Contratos e composição de capacidades |
+| `NekoLib.Logging` | Logs estruturados e persistência limitada |
+| `NekoLib.Telemetry` | Medição e correlação de operações |
+| `NekoLib.Inspection` | Estado diagnóstico e snapshots |
+| `NekoLib.Diagnostics` | Captura de incidentes |
+| `NekoLib.Diagnostics.Windows` | Integração de diagnóstico Windows/WPF |
+| `NekoLib.Http` | Integração com API |
+| `NekoLib.Navigation` | Lifecycle, sessão, guards e superfícies |
+| `NekoLib.Navigation.Wpf` | Adaptador WPF |
+| `NekoLib.Data` | Operações de banco e transações |
+| `NekoLib.Mvvm` | ViewModels e comandos |
+| `NekoLib.Devices` | Comunicação com controladoras |
+| `NekoLib.Pipes` | Comunicação entre processos |
+| `NekoLib.Watchdog` | Supervisão do consumidor |
+
+`NekoLib.Watchdog.Host` será validado adicionalmente como dependência de implantação e execução.
+
+Para cada módulo, o plano deverá apresentar:
+
+1. Caso de uso real.
+2. APIs públicas relevantes, identificadas pela documentação.
+3. Integração com outros módulos.
+4. Cenário de sucesso.
+5. Cenário de falha.
+6. Evidência esperada.
+7. Critério de aceite.
+
+**Uma referência NuGet restaurada ou uma DLL carregada não constitui teste funcional do módulo.**
+
+Não transformar `Inspection` em barramento de comandos ou `Pipes` em mecanismo de autorização sem contrato público que sustente isso.
+
+---
+
+## 16. SEGURANÇA E CONCORRÊNCIA
+
+O plano precisa abordar:
+
+- Validação de permissões fora da UI.
+- Proteção de credenciais.
+- Proteção de connection strings.
+- Redação de logs.
+- Controle de concorrência por slot.
+- Controle de concorrência por carteira.
+- Prevenção de cliques duplicados.
+- Serialização de comandos incompatíveis.
+- Tratamento de cancelamento.
+- Operações parcialmente concluídas.
+- Atomicidade local.
+- Idempotência no destino.
+- Isolamento entre sessão interativa e operações duráveis.
+- Cleanup de eventos, subscriptions e recursos nativos.
+- Segurança de atualização de ViewModels a partir de workers.
+
+Não assumir que `CanExecute`, guards ou estado visual de um botão substituem validações do domínio.
+
+---
+
+## 17. CRITÉRIOS MÍNIMOS DE ACEITAÇÃO END-TO-END
+
+O agente implementador deverá demonstrar, ao final:
+
+**Cenários operacionais**
+
+- Cadastro e login persistidos.
+- Perfis de acesso com permissões corretas.
+- Navegação e modais funcionais.
+- Consulta de catálogo.
+- Seleção Spring.
+- Seleção Locker.
+- Reposição por operador.
+- Alteração de alocação por administrador.
+- Ativação/desativação por superusuário.
+- Bloqueio de retirada sem crédito.
+- Bloqueio de retirada sem estoque.
+- Retirada com atualização auditável.
+- Histórico de compras.
+- Preservação de seleção após login.
+- Retorno à Idle Page por inatividade.
+
+**Cenários de dados**
+
+- Transação local.
+- Sincronização Access → SQL.
+- Continuidade offline dentro das regras estabelecidas.
+- Retentativa.
+- Ausência de duplicidade.
+- Recuperação de pendências.
+- Erro de sincronização com evidência.
+
+**Cenários de hardware**
+
+- Comunicação Spring.
+- Comunicação Locker.
+- Resposta normal.
+- Falha de conexão.
+- Timeout.
+- Recuperação.
+- Tratamento de retirada de resultado desconhecido.
+
+**Cenários de estabilidade**
+
+- Exceção recuperável.
+- Crash fatal.
+- Reinício pelo Watchdog.
+- Limpeza da sessão após reinício.
+- Recuperação de estado durável.
+- Preservação de invariantes de estoque e crédito.
+- Captura de logs e incidentes.
+- Encerramento normal.
+
+O relatório final do implementador deverá separar:
+
+- Implementado e validado com dependências reais.
+- Implementado e validado com substitutos.
+- Compilado, mas não executado.
+- Pendente de ambiente.
+- Falhou com evidência.
+- Não implementado.
+
+Não declarar aprovação integral quando algum cenário obrigatório depender do emulador ainda indisponível.
+
+---
+
+## 18. SUA ANÁLISE DEVERÁ IDENTIFICAR AS DECISÕES EM ABERTO
+
+Utilize esta classificação:
+
+- **CONFIRMADO:** requisito explicitamente estabelecido pelo proprietário ou pelas referências visuais.
+- **DERIVADO:** consequência necessária de um requisito confirmado.
+- **PROPOSTO:** decisão de arquitetura ou negócio recomendada por você.
+- **PENDENTE:** escolha que depende da aprovação do proprietário.
+- **BLOQUEADO:** requisito cujo andamento depende de insumo externo ou correção de dependência.
+
+Não promover uma proposta a requisito confirmado sem autorização.
+
+Priorize ambiguidades que afetem:
+
+1. Integridade de créditos.
+2. Integridade de estoque.
+3. Semântica da entrega física.
+4. Autoridade dos bancos.
+5. Recuperação após falha.
+6. Identidade e autorização.
+7. Compatibilidade de dependências.
+8. Viabilidade de qualificação dos módulos.
+
+Para questões não críticas, apresente defaults justificados que o implementador poderá usar depois de aprovados.
+
+---
+
+## 19. FORMATO OBRIGATÓRIO DA ENTREGA DO ASTRA
+
+Produza os seguintes resultados, nesta ordem.
+
+### A. Parecer arquitetural
+
+- Avaliação de viabilidade.
+- Conflitos encontrados.
+- Capacidades já fornecidas pela NekoLib.
+- Responsabilidades do consumidor.
+- Dependências externas.
+- Riscos técnicos.
+- Limites da documentação consultada.
+
+### B. Especificação revisada
+
+Consolide os requisitos anteriores em um documento organizado e rastreável.
+
+Cada requisito relevante deverá possuir um identificador estável, classificação e critério de aceitação.
+
+Não omitir os requisitos menos triviais para encurtar o documento.
+
+### C. Registro de decisões
+
+Criar uma tabela com:
+
+- ID.
+- Questão.
+- Opções possíveis.
+- Recomendação.
+- Impacto.
+- Estado.
+- Necessidade de aprovação.
+
+Separar claramente decisões bloqueantes de decisões adiáveis.
+
+### D. Arquitetura proposta
+
+Apresentar:
+
+- Limites do executável.
+- Módulos internos do consumidor.
+- Fluxos entre UI, domínio, persistência e hardware.
+- Modelo de dados proposto.
+- Matriz de autoridade SQL/Access.
+- Fluxo de sincronização.
+- Operação de retirada.
+- Estratégia de recuperação.
+- Composição dos 14 módulos NekoLib.
+
+Usar diagramas Mermaid quando ajudarem a comunicar os fluxos e dependências.
+
+Não detalhar implementações privadas da NekoLib.
+
+### E. Plano de ação para o agente implementador
+
+Dividir o trabalho em tarefas numeradas com dependências explícitas.
+
+Cada tarefa deverá conter:
+
+- ID.
+- Objetivo.
+- Escopo exato.
+- Dependências.
+- Documentação que deverá ser consultada.
+- Componentes que serão criados.
+- Limites e exclusões.
+- Resultados esperados.
+- Testes necessários.
+- Critérios de aceite.
+- Evidências a produzir.
+- Riscos e possíveis bloqueios.
+
+Organizar tarefas de forma que seja possível executar partes independentes sem criar versões concorrentes dos mesmos contratos ou arquivos.
+
+Priorizar fundações e invariantes antes de fluxos que dependem delas.
+
+Não planejar somente a ordem das telas. O plano deve considerar dados, hardware, transações, sincronismo, recuperação e qualificação.
+
+### F. Matriz de rastreabilidade
+
+Criar relacionamento entre:
+
+**Requisito → componente → módulo NekoLib → teste → evidência.**
+
+Todos os 14 módulos deverão aparecer com cobertura funcional proposta.
+
+### G. Handoff para o agente implementador
+
+Produzir instruções finais utilizáveis diretamente pelo agente executor, incluindo:
+
+- O que construir.
+- Quais documentos consultar.
+- O que não modificar.
+- Como respeitar o limite de leitura de código-fonte.
+- Qual versão de pacotes utilizar.
+- Como validar cada etapa.
+- Como registrar falhas.
+- Quando interromper para decisão arquitetural.
+- Como relatar resultados sem esconder pendências.
+
+### H. Relatório da própria revisão
+
+Informar:
+
+- Documentos consultados.
+- Versões identificadas.
+- O que foi efetivamente verificado.
+- O que foi inferido.
+- O que permanece desconhecido.
+- Qualquer exceção à restrição de leitura de código-fonte.
+
+---
+
+## 20. INSTRUÇÃO FINAL
+
+**ESTA É UMA TAREFA DE REVISÃO E PLANEJAMENTO, NÃO DE IMPLEMENTAÇÃO.**
+
+Não entregue apenas uma lista genérica de fases.
+
+Não reduza o escopo a um CRUD com duas telas.
+
+Não trate os 14 módulos como dependências decorativas.
+
+Não simplifique o sincronismo para uma cópia periódica de tabelas sem analisar falhas intermediárias.
+
+Não considere uma resposta serial equivalente à entrega física sem examinar o contrato do protocolo.
+
+Não invente comportamento ausente da documentação da NekoLib.
+
+Não faça alterações em repositórios ou bancos.
+
+Entregue uma análise crítica, uma especificação revisada e **um plano suficientemente preciso para outro agente implementar o NekoMarketplace sem precisar inventar unilateralmente regras de negócio críticas**.
+
+
+---
+
+## 21. AVALIAÇÃO DE IMPLEMENTAÇÃO MULTIAGENTE COM SUPERVISÃO INDEPENDENTE
+
+O Astra deverá avaliar a viabilidade de implementar o NekoMarketplace utilizando **múltiplos agentes executores em paralelo, cada um acompanhado por um subagente supervisor dedicado**.
+
+### 21.1 Objetivo
+
+Aumentar o paralelismo da implementação sem comprometer:
+
+- Isolamento entre áreas de trabalho.
+- Integridade dos contratos arquiteturais.
+- Restrições de acesso ao código-fonte da NekoLib.
+- Rastreabilidade das decisões.
+- Qualidade das integrações.
+- Controle de consumo de tokens e recursos.
+
+### 21.2 Modelo proposto
+
+Para cada agente executor, avaliar a atribuição de um subagente supervisor independente.
+
+**Agente executor:**
+- Implementa as tarefas delegadas.
+- Consulta a documentação autorizada.
+- Utiliza os pacotes NuGet.
+- Modifica exclusivamente os arquivos sob sua responsabilidade.
+- Executa testes pertinentes.
+- Produz evidências e relatórios.
+
+**Subagente supervisor:**
+- Monitora as atividades observáveis do executor.
+- Verifica se o executor está respeitando a proibição de leitura do código-fonte da NekoLib.
+- Inspeciona chamadas de ferramentas, comandos, caminhos acessados e registros de execução, quando disponibilizados pelo ambiente.
+- Identifica tentativas de leitura direta ou indireta de código-fonte não autorizado.
+- Verifica violações de isolamento entre worktrees.
+- Registra desvios e encaminha ocorrências ao agente coordenador.
+- Não modifica o código produzido pelo executor.
+
+### 21.3 Supervisão de acesso ao código-fonte
+
+A restrição prioritária é:
+
+**Nenhum agente executor poderá ler, pesquisar, copiar ou descompilar o código-fonte da NekoLib sem autorização explícita.**
+
+O monitoramento deverá distinguir:
+
+**Acessos permitidos:**
+- Documentação pública.
+- Arquivos README e referências técnicas.
+- Documentação XML dos pacotes publicados.
+- Metadados dos pacotes NuGet.
+- Contratos públicos documentados.
+- Código do próprio NekoMarketplace, conforme a responsabilidade do agente.
+
+**Acessos proibidos:**
+- Arquivos de implementação da NekoLib.
+- Inspeção de seus métodos internos.
+- Decompilação de assemblies.
+- Leitura de código-fonte através de ferramentas alternativas.
+- Busca indireta por implementação em arquivos de testes internos.
+- Acesso a worktrees de outros executores sem autorização.
+
+### 21.4 Limites da supervisão
+
+O Astra deverá determinar quais mecanismos de monitoramento o Codex efetivamente disponibiliza.
+
+**Não presumir que um subagente consiga observar automaticamente as ferramentas ou os acessos de outro agente.**
+
+Avaliar:
+
+1. Observabilidade das chamadas de ferramentas.
+2. Acesso aos históricos de comandos.
+3. Possibilidade de auditoria de operações de filesystem.
+4. Monitoramento independente das worktrees.
+5. Isolamento por diretórios e permissões.
+6. Mecanismos preventivos de bloqueio de leitura.
+7. Detecção de acessos que não produzam evidência visível.
+8. Custos operacionais da supervisão contínua.
+
+A ausência de evidência de leitura não constitui prova de que nenhuma leitura ocorreu.
+
+Quando a observabilidade for insuficiente, propor controles preventivos, como restrição de acesso aos diretórios proibidos, em vez de depender exclusivamente da análise posterior dos logs.
+
+### 21.5 Política de violações
+
+Propor uma classificação operacional:
+
+- **COMPLIANT:** nenhuma violação observada dentro da cobertura efetiva do monitoramento.
+- **SUSPECT:** indício de comportamento incompatível, ainda sem comprovação.
+- **VIOLATION:** violação confirmada com evidência verificável.
+- **UNKNOWN:** supervisão insuficiente para estabelecer conformidade.
+
+Uma violação confirmada deverá produzir:
+
+- Identificação do executor.
+- Tarefa em execução.
+- Caminho acessado.
+- Operação realizada.
+- Evidência disponível.
+- Impacto potencial.
+- Medida de contenção recomendada.
+
+**O supervisor deverá recomendar a suspensão do executor diante de uma violação confirmada.** A interrupção automática somente poderá ser prevista quando existir mecanismo suportado, previamente autorizado e com escopo definido.
+
+Não presumir que o supervisor possui autoridade técnica para interromper outros agentes.
+
+### 21.6 Orquestração e paralelismo
+
+O Astra deverá avaliar:
+
+- Quantidade adequada de agentes executores.
+- Quantidade de supervisores necessários.
+- Relação 1:1 entre executor e supervisor.
+- Alternativas de supervisão centralizada.
+- Dependências que impedem paralelismo.
+- Distribuição de responsabilidades.
+- Isolamento por Git worktree.
+- Proibição de alterações cruzadas.
+- Integração e merge das entregas.
+- Resolução de conflitos.
+- Ordem de validação.
+- Coordenação entre módulos.
+- Custo de contexto, tokens e ferramentas.
+
+Não maximizar o número de agentes simplesmente por existir capacidade de paralelismo.
+
+Cada executor deverá possuir escopo, arquivos autorizados, contratos de entrada e saída, critérios de aceitação e regras de handoff definidos.
+
+### 21.7 Comparação arquitetural obrigatória
+
+Comparar pelo menos três estratégias:
+
+| Estratégia | Modelo |
+|---|---|
+| A | Um único executor com revisões periódicas |
+| B | Múltiplos executores com supervisor central |
+| C | Múltiplos executores com supervisor dedicado por executor |
+
+Para cada estratégia, analisar:
+
+- Paralelismo efetivo.
+- Custo operacional.
+- Consumo de tokens.
+- Cobertura de auditoria.
+- Risco de violações não detectadas.
+- Risco de conflitos entre agentes.
+- Complexidade de coordenação.
+- Capacidade de recuperação e handoff.
+
+### 21.8 Entregável adicional obrigatório
+
+Acrescentar ao plano de ação uma seção denominada:
+
+**PLANO DE ORQUESTRAÇÃO MULTIAGENTE E SUPERVISÃO**
+
+Essa seção deverá conter:
+
+1. Arquitetura de agentes proposta.
+2. Justificativa da estratégia escolhida.
+3. Matriz de responsabilidades.
+4. Distribuição das tarefas entre executores.
+5. Definição do papel e dos limites dos supervisores.
+6. Mecanismo verificável de monitoramento de acesso ao código-fonte.
+7. Estratégia de isolamento das worktrees.
+8. Protocolo de incidentes e violações.
+9. Política de integração e merge.
+10. Estimativa relativa de overhead de supervisão.
+11. Critérios de aceitação da própria orquestração.
+12. Alternativa caso a supervisão independente não seja tecnicamente viável.
+
+**O Astra deverá apenas avaliar, projetar e documentar essa arquitetura. Não deverá iniciar agentes executores ou supervisores nesta etapa.**
+
+O objetivo não é confiar na declaração de conformidade dos agentes, mas estabelecer uma arquitetura em que o cumprimento das restrições possa ser observado, auditado e, preferencialmente, imposto tecnicamente.

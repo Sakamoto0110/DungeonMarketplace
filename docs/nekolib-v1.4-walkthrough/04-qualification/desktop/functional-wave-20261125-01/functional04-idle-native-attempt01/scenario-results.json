@@ -1,0 +1,332 @@
+{
+  "Passed": true,
+  "Scenario": "functional-idle-native",
+  "Pid": 28764,
+  "ElapsedMs": 192579,
+  "Steps": [
+    {
+      "Id": "login-functional-adventurer-0",
+      "Passed": true,
+      "Utc": "2026-11-25T13:57:41.2010733+00:00",
+      "Evidence": {
+        "LastAuthenticationResult": 0,
+        "User": {
+          "UserId": "ffa0fae5-6d4c-4edc-a2ac-97ff18e46dcf",
+          "Username": "functional-adventurer",
+          "Role": 0
+        }
+      }
+    },
+    {
+      "Id": "header-input-observed",
+      "Passed": true,
+      "Utc": "2026-11-25T13:58:11.735021+00:00",
+      "Evidence": {
+        "ExpectedRegion": "Header",
+        "Input": [
+          {
+            "Utc": "2026-11-25T13:58:11.1557468+00:00",
+            "Timestamp": 691270569623,
+            "Kind": "Key",
+            "Region": "Header",
+            "ModalDepth": 0
+          }
+        ],
+        "Native": {
+          "Stage": "header-inputAfterInput",
+          "Utc": "2026-11-25T13:58:11.7349128+00:00",
+          "Pid": 28764,
+          "Hwnd": 24777348,
+          "Left": 2552,
+          "Top": -356,
+          "Right": 3648,
+          "Bottom": 1532,
+          "ClientWidth": 1080,
+          "ClientHeight": 1849,
+          "Dpi": 96,
+          "Visible": true,
+          "IsZoomed": true,
+          "Monitor": {
+            "Left": 2560,
+            "Top": -348,
+            "Right": 3640,
+            "Bottom": 1572
+          },
+          "WorkArea": {
+            "Left": 2560,
+            "Top": -348,
+            "Right": 3640,
+            "Bottom": 1524
+          },
+          "RestoreLeft": 2700,
+          "RestoreTop": -200
+        },
+        "Mode": "Input source must be documented external native tool; consumer never raises a synthetic routed input event"
+      }
+    },
+    {
+      "Id": "footer-input-observed",
+      "Passed": true,
+      "Utc": "2026-11-25T13:58:33.1036388+00:00",
+      "Evidence": {
+        "ExpectedRegion": "Footer",
+        "Input": [
+          {
+            "Utc": "2026-11-25T13:58:32.386916+00:00",
+            "Timestamp": 691482881304,
+            "Kind": "Key",
+            "Region": "Footer",
+            "ModalDepth": 0
+          }
+        ],
+        "Native": {
+          "Stage": "footer-inputAfterInput",
+          "Utc": "2026-11-25T13:58:33.1035985+00:00",
+          "Pid": 28764,
+          "Hwnd": 24777348,
+          "Left": 2552,
+          "Top": -356,
+          "Right": 3648,
+          "Bottom": 1532,
+          "ClientWidth": 1080,
+          "ClientHeight": 1849,
+          "Dpi": 96,
+          "Visible": true,
+          "IsZoomed": true,
+          "Monitor": {
+            "Left": 2560,
+            "Top": -348,
+            "Right": 3640,
+            "Bottom": 1572
+          },
+          "WorkArea": {
+            "Left": 2560,
+            "Top": -348,
+            "Right": 3640,
+            "Bottom": 1524
+          },
+          "RestoreLeft": 2700,
+          "RestoreTop": -200
+        },
+        "Mode": "Input source must be documented external native tool; consumer never raises a synthetic routed input event"
+      }
+    },
+    {
+      "Id": "modal-input-observed",
+      "Passed": true,
+      "Utc": "2026-11-25T13:58:53.9293973+00:00",
+      "Evidence": {
+        "ExpectedRegion": "Modal",
+        "Input": [
+          {
+            "Utc": "2026-11-25T13:58:53.2354836+00:00",
+            "Timestamp": 691691366982,
+            "Kind": "Key",
+            "Region": "Modal",
+            "ModalDepth": 1
+          }
+        ],
+        "Native": {
+          "Stage": "modal-inputAfterInput",
+          "Utc": "2026-11-25T13:58:53.9293399+00:00",
+          "Pid": 28764,
+          "Hwnd": 24777348,
+          "Left": 2552,
+          "Top": -356,
+          "Right": 3648,
+          "Bottom": 1532,
+          "ClientWidth": 1080,
+          "ClientHeight": 1849,
+          "Dpi": 96,
+          "Visible": true,
+          "IsZoomed": true,
+          "Monitor": {
+            "Left": 2560,
+            "Top": -348,
+            "Right": 3640,
+            "Bottom": 1572
+          },
+          "WorkArea": {
+            "Left": 2560,
+            "Top": -348,
+            "Right": 3640,
+            "Bottom": 1524
+          },
+          "RestoreLeft": 2700,
+          "RestoreTop": -200
+        },
+        "Mode": "Input source must be documented external native tool; consumer never raises a synthetic routed input event"
+      }
+    },
+    {
+      "Id": "idle-sensitive-setup",
+      "Passed": true,
+      "Utc": "2026-11-25T13:58:54.2586371+00:00",
+      "Evidence": {
+        "Generation": 4,
+        "Forms": [
+          {
+            "Kind": "Login",
+            "Width": 720,
+            "Height": 465,
+            "ReviewOnlyUnsentDraft": true,
+            "Fields": [
+              "Username",
+              "Password"
+            ],
+            "PasswordMasked": true,
+            "ChromeBlocked": true,
+            "UnderlyingSlotId": null,
+            "Quantity": 1
+          },
+          {
+            "Kind": "Registration",
+            "Width": 720,
+            "Height": 614,
+            "ReviewOnlyUnsentDraft": true,
+            "Fields": [
+              "PersonalName",
+              "Username",
+              "Email",
+              "Password"
+            ],
+            "PasswordMasked": true,
+            "ChromeBlocked": true,
+            "UnderlyingSlotId": null,
+            "Quantity": 1
+          }
+        ],
+        "Modal": {
+          "Depth": 2,
+          "ChromeBlocked": true,
+          "HeaderEnabled": false,
+          "ModesEnabled": false,
+          "NavigationEnabled": false,
+          "FooterEnabled": false,
+          "ScrimZ": 1005,
+          "Surfaces": [
+            {
+              "Type": "LoginDialog",
+              "Z": 1003,
+              "HostedDirectly": true
+            },
+            {
+              "Type": "RegistrationDialog",
+              "Z": 1006,
+              "HostedDirectly": true
+            }
+          ]
+        },
+        "Wallet": {
+          "UserId": "ffa0fae5-6d4c-4edc-a2ac-97ff18e46dcf",
+          "PostedCredits": 935,
+          "HeldCredits": 0,
+          "AvailableCredits": 935
+        },
+        "Input": [
+          {
+            "Utc": "2026-11-25T13:58:11.1557468+00:00",
+            "Timestamp": 691270569623,
+            "Kind": "Key",
+            "Region": "Header",
+            "ModalDepth": 0
+          },
+          {
+            "Utc": "2026-11-25T13:58:32.386916+00:00",
+            "Timestamp": 691482881304,
+            "Kind": "Key",
+            "Region": "Footer",
+            "ModalDepth": 0
+          },
+          {
+            "Utc": "2026-11-25T13:58:53.2354836+00:00",
+            "Timestamp": 691691366982,
+            "Kind": "Key",
+            "Region": "Modal",
+            "ModalDepth": 1
+          }
+        ]
+      }
+    },
+    {
+      "Id": "actual-120-second-input-only-cleanup",
+      "Passed": true,
+      "Utc": "2026-11-25T14:00:53.6601681+00:00",
+      "Evidence": {
+        "ElapsedSinceLastNativeInputMs": 120424.2798,
+        "CoreAnonymous": true,
+        "NavigationAnonymous": true,
+        "Current": "IdlePage",
+        "Generation": 6,
+        "HistoryCleared": true,
+        "SensitiveAccountPageDisposed": true,
+        "FormsRemaining": [],
+        "Chrome": {
+          "Depth": 0,
+          "ChromeBlocked": false,
+          "HeaderEnabled": true,
+          "ModesEnabled": true,
+          "NavigationEnabled": true,
+          "FooterEnabled": true,
+          "ScrimZ": 1007,
+          "Surfaces": []
+        },
+        "BackgroundUpdates": 77,
+        "Input": [
+          {
+            "Utc": "2026-11-25T13:58:11.1557468+00:00",
+            "Timestamp": 691270569623,
+            "Kind": "Key",
+            "Region": "Header",
+            "ModalDepth": 0
+          },
+          {
+            "Utc": "2026-11-25T13:58:32.386916+00:00",
+            "Timestamp": 691482881304,
+            "Kind": "Key",
+            "Region": "Footer",
+            "ModalDepth": 0
+          },
+          {
+            "Utc": "2026-11-25T13:58:53.2354836+00:00",
+            "Timestamp": 691691366982,
+            "Kind": "Key",
+            "Region": "Modal",
+            "ModalDepth": 1
+          }
+        ],
+        "Native": {
+          "Stage": "ActualIdleAfterNativeInput",
+          "Utc": "2026-11-25T14:00:53.6599602+00:00",
+          "Pid": 28764,
+          "Hwnd": 24777348,
+          "Left": 2552,
+          "Top": -356,
+          "Right": 3648,
+          "Bottom": 1532,
+          "ClientWidth": 1080,
+          "ClientHeight": 1849,
+          "Dpi": 96,
+          "Visible": true,
+          "IsZoomed": true,
+          "Monitor": {
+            "Left": 2560,
+            "Top": -348,
+            "Right": 3640,
+            "Bottom": 1572
+          },
+          "WorkArea": {
+            "Left": 2560,
+            "Top": -348,
+            "Right": 3640,
+            "Bottom": 1524
+          },
+          "RestoreLeft": 2700,
+          "RestoreTop": -200
+        },
+        "Scope": "Native keyboard gates precede unsent nested forms; subsequent service reads/status/media animation are programmatic and do not renew InputOnly"
+      }
+    }
+  ],
+  "Mode": "In-process normal WPF actions with explicit synthetic confirmation; not native UI input"
+}

@@ -1,0 +1,128 @@
+{
+  "RunId": "platform-preflight-20261124",
+  "Utc": "2026-11-24T21:27:34.8241697Z",
+  "ProcessId": 7336,
+  "ProcessBitness": 64,
+  "OSBitness": 64,
+  "OS": {
+    "Caption": "Microsoft Windows 11 Pro",
+    "Version": "10.0.26300",
+    "BuildNumber": "26300"
+  },
+  "DotnetSdks": [
+    "9.0.319 [C:\\Program Files\\dotnet\\sdk]",
+    "10.0.402 [C:\\Program Files\\dotnet\\sdk]",
+    "10.0.403 [C:\\Program Files\\dotnet\\sdk]"
+  ],
+  "DotnetRuntimes": [
+    "Microsoft.AspNetCore.App 9.0.21 [C:\\Program Files\\dotnet\\shared\\Microsoft.AspNetCore.App]",
+    "Microsoft.AspNetCore.App 9.0.22 [C:\\Program Files\\dotnet\\shared\\Microsoft.AspNetCore.App]",
+    "Microsoft.AspNetCore.App 10.0.13 [C:\\Program Files\\dotnet\\shared\\Microsoft.AspNetCore.App]",
+    "Microsoft.AspNetCore.App 10.0.14 [C:\\Program Files\\dotnet\\shared\\Microsoft.AspNetCore.App]",
+    "Microsoft.NETCore.App 3.1.32 [C:\\Program Files\\dotnet\\shared\\Microsoft.NETCore.App]",
+    "Microsoft.NETCore.App 8.0.23 [C:\\Program Files\\dotnet\\shared\\Microsoft.NETCore.App]",
+    "Microsoft.NETCore.App 9.0.21 [C:\\Program Files\\dotnet\\shared\\Microsoft.NETCore.App]",
+    "Microsoft.NETCore.App 9.0.22 [C:\\Program Files\\dotnet\\shared\\Microsoft.NETCore.App]",
+    "Microsoft.NETCore.App 10.0.13 [C:\\Program Files\\dotnet\\shared\\Microsoft.NETCore.App]",
+    "Microsoft.NETCore.App 10.0.14 [C:\\Program Files\\dotnet\\shared\\Microsoft.NETCore.App]",
+    "Microsoft.WindowsDesktop.App 8.0.23 [C:\\Program Files\\dotnet\\shared\\Microsoft.WindowsDesktop.App]",
+    "Microsoft.WindowsDesktop.App 9.0.21 [C:\\Program Files\\dotnet\\shared\\Microsoft.WindowsDesktop.App]",
+    "Microsoft.WindowsDesktop.App 9.0.22 [C:\\Program Files\\dotnet\\shared\\Microsoft.WindowsDesktop.App]",
+    "Microsoft.WindowsDesktop.App 10.0.13 [C:\\Program Files\\dotnet\\shared\\Microsoft.WindowsDesktop.App]",
+    "Microsoft.WindowsDesktop.App 10.0.14 [C:\\Program Files\\dotnet\\shared\\Microsoft.WindowsDesktop.App]"
+  ],
+  "ACE": [
+    {
+      "ProgId": "Microsoft.ACE.OLEDB.16.0",
+      "View": "Registry64",
+      "Registered": true,
+      "Clsid": "{3BE786A2-0366-4F5C-9434-25CF162E475E}"
+    },
+    {
+      "ProgId": "Microsoft.ACE.OLEDB.12.0",
+      "View": "Registry64",
+      "Registered": true,
+      "Clsid": "{3BE786A0-0366-4F5C-9434-25CF162E475E}"
+    }
+  ],
+  "SerialMap": [
+    {
+      "Name": "\\Device\\Serial0",
+      "Value": "COM1"
+    },
+    {
+      "Name": "\\Device\\com0com10",
+      "Value": "CNCA0"
+    },
+    {
+      "Name": "\\Device\\com0com20",
+      "Value": "CNCB0"
+    },
+    {
+      "Name": "\\Device\\com0com11",
+      "Value": "COM4"
+    },
+    {
+      "Name": "\\Device\\com0com21",
+      "Value": "COM3"
+    },
+    {
+      "Name": "\\Device\\com0com12",
+      "Value": "CNCA2"
+    },
+    {
+      "Name": "\\Device\\com0com22",
+      "Value": "CNCB2"
+    },
+    {
+      "Name": "\\Device\\com0com13",
+      "Value": "COM5"
+    },
+    {
+      "Name": "\\Device\\com0com23",
+      "Value": "COM6"
+    }
+  ],
+  "SerialDevices": [
+    {
+      "Name": "Communications Port (COM1)",
+      "Manufacturer": "(Standard port types)",
+      "PNPDeviceID": "ACPI\\PNP0501\\0",
+      "Status": "OK"
+    },
+    {
+      "Name": "com0com - bus for serial port pair emulator 3 (COM# <-> COM#)",
+      "Manufacturer": "Vyacheslav Frolov",
+      "PNPDeviceID": "ROOT\\COM0COM\\0003",
+      "Status": "OK"
+    },
+    {
+      "Name": "com0com - serial port emulator CNCA1 (COM4)",
+      "Manufacturer": "Vyacheslav Frolov",
+      "PNPDeviceID": "COM0COM\\PORT\\CNCA1",
+      "Status": "OK"
+    },
+    {
+      "Name": "com0com - serial port emulator (COM5)",
+      "Manufacturer": "Vyacheslav Frolov",
+      "PNPDeviceID": "COM0COM\\PORT\\CNCA3",
+      "Status": "OK"
+    },
+    {
+      "Name": "com0com - serial port emulator CNCB1 (COM3)",
+      "Manufacturer": "Vyacheslav Frolov",
+      "PNPDeviceID": "COM0COM\\PORT\\CNCB1",
+      "Status": "OK"
+    },
+    {
+      "Name": "com0com - serial port emulator (COM6)",
+      "Manufacturer": "Vyacheslav Frolov",
+      "PNPDeviceID": "COM0COM\\PORT\\CNCB3",
+      "Status": "OK"
+    }
+  ],
+  "DockerSqlMetadata": "\"running\"|\"mcr.microsoft.com/mssql/server:2022-CU26-ubuntu-22.04\"|{\"1433/tcp\":[{\"HostIp\":\"127.0.0.1\",\"HostPort\":\"1433\"}]}",
+  "SqlAuthenticatedProbe": "Not run: no authorized secret route used",
+  "SandboxProfile": "danger-full-access; approval never; unrestricted filesystem/network according to session",
+  "SourceReadRestriction": "Only new DungeonMarketplace consumer sources; dependencies documentation/metadata/binaries only"
+}

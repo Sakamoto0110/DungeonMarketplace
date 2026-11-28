@@ -1,0 +1,1221 @@
+{
+  "Utc": "2026-11-25T17:08:30.8388954+00:00",
+  "TerminalId": "DMP-FRESH-903d40056cd74f18",
+  "DatabaseName": "DungeonMarketplace_FreshDemo_903d40056cd74f18",
+  "Stages": [
+    {
+      "Snapshot": "after-business-external.json",
+      "Sha256": "7F14BE9B68992C5C99A51B2CF7361D4062C719BF108FF82B3095B100A9293104",
+      "LocalEvents": 56,
+      "RemoteReceipts": 56,
+      "RemoteDistinct": 56,
+      "LedgerRows": 6
+    },
+    {
+      "Snapshot": "after-offline-before-reopen-external.json",
+      "Sha256": "DA59C325499F714E94665EB74E14E6C0B0E41AD4CA7A95803128E3E03480A198",
+      "LocalEvents": 67,
+      "RemoteReceipts": 56,
+      "RemoteDistinct": 56,
+      "LedgerRows": 7
+    },
+    {
+      "Snapshot": "after-reopen-converged-external.json",
+      "Sha256": "62D0321DF7F4A02FC67B23FDEFF21B64CFDF94EFED4C1002D2CE6DA09F11159B",
+      "LocalEvents": 67,
+      "RemoteReceipts": 67,
+      "RemoteDistinct": 67,
+      "LedgerRows": 7
+    },
+    {
+      "Snapshot": "after-d10-pending-external.json",
+      "Sha256": "329C9F983369149931D231920995DAADC9D85D4723C48072894562B1DB4D0948",
+      "LocalEvents": 84,
+      "RemoteReceipts": 67,
+      "RemoteDistinct": 67,
+      "LedgerRows": 9
+    },
+    {
+      "Snapshot": "after-d10-reopen-converged-external.json",
+      "Sha256": "F8D469A4001DBCD167E0D3CE05C5A578733E2D457A8B0710697E58C9D14D74D9",
+      "LocalEvents": 85,
+      "RemoteReceipts": 85,
+      "RemoteDistinct": 85,
+      "LedgerRows": 9
+    },
+    {
+      "Snapshot": "after-final-fatal-converged-external.json",
+      "Sha256": "1EA38676787571452DC66D79EC19CB265F25B1AE48D34FDF8DD0EDE3CD5C60D1",
+      "LocalEvents": 89,
+      "RemoteReceipts": 89,
+      "RemoteDistinct": 89,
+      "LedgerRows": 9
+    }
+  ],
+  "Receipts": {
+    "Local": 89,
+    "Remote": 89,
+    "Distinct": 89,
+    "Mismatches": 0,
+    "Checks": [
+      {
+        "EventId": "1728d026-bf21-4a99-ad65-b1d8b6b76361",
+        "RemoteMatches": 1,
+        "FieldsMatch": true,
+        "DifferentFields": []
+      },
+      {
+        "EventId": "50f07f6a-1d5c-46cf-a7eb-425e3d0c6faf",
+        "RemoteMatches": 1,
+        "FieldsMatch": true,
+        "DifferentFields": []
+      },
+      {
+        "EventId": "553a3bc0-f1dc-4473-82a8-9bd704cfe28c",
+        "RemoteMatches": 1,
+        "FieldsMatch": true,
+        "DifferentFields": []
+      },
+      {
+        "EventId": "9dd63059-d95b-4288-a9ee-cc13958360ee",
+        "RemoteMatches": 1,
+        "FieldsMatch": true,
+        "DifferentFields": []
+      },
+      {
+        "EventId": "ae0b84b2-c74b-4ad5-9068-8820e1b9b052",
+        "RemoteMatches": 1,
+        "FieldsMatch": true,
+        "DifferentFields": []
+      },
+      {
+        "EventId": "08054201-422d-46f0-bd54-4345d2132d1b",
+        "RemoteMatches": 1,
+        "FieldsMatch": true,
+        "DifferentFields": []
+      },
+      {
+        "EventId": "ac4a5d3e-96f4-4950-a60f-b5191f1eea29",
+        "RemoteMatches": 1,
+        "FieldsMatch": true,
+        "DifferentFields": []
+      },
+      {
+        "EventId": "bff8b6db-8034-477a-a9c6-d9161bab1cdb",
+        "RemoteMatches": 1,
+        "FieldsMatch": true,
+        "DifferentFields": []
+      },
+      {
+        "EventId": "1fdf6bf0-8200-4fc9-93bf-1b749ea7bd1a",
+        "RemoteMatches": 1,
+        "FieldsMatch": true,
+        "DifferentFields": []
+      },
+      {
+        "EventId": "242b46c9-2604-436e-8287-f36ffb3b1fa1",
+        "RemoteMatches": 1,
+        "FieldsMatch": true,
+        "DifferentFields": []
+      },
+      {
+        "EventId": "9bd9aafe-2fbe-4dac-ba07-c5d5310ba591",
+        "RemoteMatches": 1,
+        "FieldsMatch": true,
+        "DifferentFields": []
+      },
+      {
+        "EventId": "72d2e590-49ae-4780-a702-f4ec1332d190",
+        "RemoteMatches": 1,
+        "FieldsMatch": true,
+        "DifferentFields": []
+      },
+      {
+        "EventId": "69b3bc97-f76f-4663-b8fc-524d6bad3036",
+        "RemoteMatches": 1,
+        "FieldsMatch": true,
+        "DifferentFields": []
+      },
+      {
+        "EventId": "2837f212-d130-48f2-9362-9f32938b2878",
+        "RemoteMatches": 1,
+        "FieldsMatch": true,
+        "DifferentFields": []
+      },
+      {
+        "EventId": "3dbeaad6-9689-43f9-b641-5ff0f4560ddb",
+        "RemoteMatches": 1,
+        "FieldsMatch": true,
+        "DifferentFields": []
+      },
+      {
+        "EventId": "20d3bea4-75cb-485e-a8c6-ea27c3057032",
+        "RemoteMatches": 1,
+        "FieldsMatch": true,
+        "DifferentFields": []
+      },
+      {
+        "EventId": "a36a4528-6323-49eb-b7ae-dae3a6203275",
+        "RemoteMatches": 1,
+        "FieldsMatch": true,
+        "DifferentFields": []
+      },
+      {
+        "EventId": "7cb7bac0-a298-43b5-9373-34e1488b7a2c",
+        "RemoteMatches": 1,
+        "FieldsMatch": true,
+        "DifferentFields": []
+      },
+      {
+        "EventId": "61e1a2a2-e7d9-48cb-960f-8c4995bbabf0",
+        "RemoteMatches": 1,
+        "FieldsMatch": true,
+        "DifferentFields": []
+      },
+      {
+        "EventId": "eb3e4a76-2260-4629-b01e-e64f0f4595ef",
+        "RemoteMatches": 1,
+        "FieldsMatch": true,
+        "DifferentFields": []
+      },
+      {
+        "EventId": "85855edd-9e47-49b8-adf3-3b225c631684",
+        "RemoteMatches": 1,
+        "FieldsMatch": true,
+        "DifferentFields": []
+      },
+      {
+        "EventId": "560eb470-c417-4982-b854-cecb98facda4",
+        "RemoteMatches": 1,
+        "FieldsMatch": true,
+        "DifferentFields": []
+      },
+      {
+        "EventId": "1787436e-7d32-447d-9179-43e16bed80ee",
+        "RemoteMatches": 1,
+        "FieldsMatch": true,
+        "DifferentFields": []
+      },
+      {
+        "EventId": "61b7ba9d-2b1a-429d-803c-eca1eed38e46",
+        "RemoteMatches": 1,
+        "FieldsMatch": true,
+        "DifferentFields": []
+      },
+      {
+        "EventId": "db0cd953-59a0-411d-acf8-2f22ad9eb10d",
+        "RemoteMatches": 1,
+        "FieldsMatch": true,
+        "DifferentFields": []
+      },
+      {
+        "EventId": "4c75d001-91a7-451c-bace-e56050759b4d",
+        "RemoteMatches": 1,
+        "FieldsMatch": true,
+        "DifferentFields": []
+      },
+      {
+        "EventId": "a6ab9428-e2d2-439f-9f44-23b0ed983398",
+        "RemoteMatches": 1,
+        "FieldsMatch": true,
+        "DifferentFields": []
+      },
+      {
+        "EventId": "8be715bf-629d-48dc-b9e6-d8bdd2f3b590",
+        "RemoteMatches": 1,
+        "FieldsMatch": true,
+        "DifferentFields": []
+      },
+      {
+        "EventId": "2275db8d-16a3-4e1c-91d4-d4b6959a383d",
+        "RemoteMatches": 1,
+        "FieldsMatch": true,
+        "DifferentFields": []
+      },
+      {
+        "EventId": "8ad933ad-4e70-4234-aa6c-27527d5aba73",
+        "RemoteMatches": 1,
+        "FieldsMatch": true,
+        "DifferentFields": []
+      },
+      {
+        "EventId": "e67ee7d5-a123-4ae7-b6d0-28890acf777b",
+        "RemoteMatches": 1,
+        "FieldsMatch": true,
+        "DifferentFields": []
+      },
+      {
+        "EventId": "217087a3-d341-4b26-831b-b9c99a3bbc1c",
+        "RemoteMatches": 1,
+        "FieldsMatch": true,
+        "DifferentFields": []
+      },
+      {
+        "EventId": "69299ec8-2581-482f-988c-6fb7ddee7a79",
+        "RemoteMatches": 1,
+        "FieldsMatch": true,
+        "DifferentFields": []
+      },
+      {
+        "EventId": "4ae421e3-b539-41d1-820a-ef1c18d09561",
+        "RemoteMatches": 1,
+        "FieldsMatch": true,
+        "DifferentFields": []
+      },
+      {
+        "EventId": "307c0aec-b1c6-40f1-a3bc-1a414d246f5d",
+        "RemoteMatches": 1,
+        "FieldsMatch": true,
+        "DifferentFields": []
+      },
+      {
+        "EventId": "39b024df-3dfa-4c0b-931c-4993f50615ef",
+        "RemoteMatches": 1,
+        "FieldsMatch": true,
+        "DifferentFields": []
+      },
+      {
+        "EventId": "c7b1c13e-9429-47fe-b363-cd24561b9eba",
+        "RemoteMatches": 1,
+        "FieldsMatch": true,
+        "DifferentFields": []
+      },
+      {
+        "EventId": "cfcc42d9-2db0-491b-8f96-728262cdaab4",
+        "RemoteMatches": 1,
+        "FieldsMatch": true,
+        "DifferentFields": []
+      },
+      {
+        "EventId": "c5525ec2-4bdc-455f-a9a2-4d76f10dbf83",
+        "RemoteMatches": 1,
+        "FieldsMatch": true,
+        "DifferentFields": []
+      },
+      {
+        "EventId": "8839eb75-9283-4398-aeba-18195fbd557c",
+        "RemoteMatches": 1,
+        "FieldsMatch": true,
+        "DifferentFields": []
+      },
+      {
+        "EventId": "ec401d05-dcd0-4def-bfe4-fdc08d9ab0a9",
+        "RemoteMatches": 1,
+        "FieldsMatch": true,
+        "DifferentFields": []
+      },
+      {
+        "EventId": "e1f4d364-41dc-4808-9953-01337cf07e52",
+        "RemoteMatches": 1,
+        "FieldsMatch": true,
+        "DifferentFields": []
+      },
+      {
+        "EventId": "6be9a3cc-e8a1-461b-bc67-4bb8a55648d4",
+        "RemoteMatches": 1,
+        "FieldsMatch": true,
+        "DifferentFields": []
+      },
+      {
+        "EventId": "c8470c55-05d1-466b-8b6d-58fb7018655f",
+        "RemoteMatches": 1,
+        "FieldsMatch": true,
+        "DifferentFields": []
+      },
+      {
+        "EventId": "3ebd13ab-55aa-442f-bc37-3182d4c87cf8",
+        "RemoteMatches": 1,
+        "FieldsMatch": true,
+        "DifferentFields": []
+      },
+      {
+        "EventId": "12cbe7ea-807b-4fb1-80c9-6328cb3321ab",
+        "RemoteMatches": 1,
+        "FieldsMatch": true,
+        "DifferentFields": []
+      },
+      {
+        "EventId": "5eef2e2b-6c7d-477e-8ed8-e7ba65cf2e7c",
+        "RemoteMatches": 1,
+        "FieldsMatch": true,
+        "DifferentFields": []
+      },
+      {
+        "EventId": "84e36e13-d4a7-400b-b5a0-02fd594b9d71",
+        "RemoteMatches": 1,
+        "FieldsMatch": true,
+        "DifferentFields": []
+      },
+      {
+        "EventId": "01c9029b-4da4-4c88-b862-1be1586a6914",
+        "RemoteMatches": 1,
+        "FieldsMatch": true,
+        "DifferentFields": []
+      },
+      {
+        "EventId": "f62e1bcd-ad5e-4e6b-ac5c-de08629435c7",
+        "RemoteMatches": 1,
+        "FieldsMatch": true,
+        "DifferentFields": []
+      },
+      {
+        "EventId": "4a6da6f0-978d-44f0-8a6b-126e1f803101",
+        "RemoteMatches": 1,
+        "FieldsMatch": true,
+        "DifferentFields": []
+      },
+      {
+        "EventId": "b78bf348-7d44-4b1d-8d20-60a5623af295",
+        "RemoteMatches": 1,
+        "FieldsMatch": true,
+        "DifferentFields": []
+      },
+      {
+        "EventId": "26dc1bf0-0c80-4983-b07d-aaf2ad7340e5",
+        "RemoteMatches": 1,
+        "FieldsMatch": true,
+        "DifferentFields": []
+      },
+      {
+        "EventId": "e639438c-5089-423c-93ea-b9016eb76f1e",
+        "RemoteMatches": 1,
+        "FieldsMatch": true,
+        "DifferentFields": []
+      },
+      {
+        "EventId": "7dc2df1e-9714-41f7-8ceb-48da65550a35",
+        "RemoteMatches": 1,
+        "FieldsMatch": true,
+        "DifferentFields": []
+      },
+      {
+        "EventId": "c4e8b23e-d335-42c1-bfae-58b9184ed50d",
+        "RemoteMatches": 1,
+        "FieldsMatch": true,
+        "DifferentFields": []
+      },
+      {
+        "EventId": "0d8c5165-fea8-41a8-98f6-a87834d52137",
+        "RemoteMatches": 1,
+        "FieldsMatch": true,
+        "DifferentFields": []
+      },
+      {
+        "EventId": "c6748617-c15c-4d85-a955-87bfdf9c52a4",
+        "RemoteMatches": 1,
+        "FieldsMatch": true,
+        "DifferentFields": []
+      },
+      {
+        "EventId": "88b61369-442e-4373-a266-613287e26551",
+        "RemoteMatches": 1,
+        "FieldsMatch": true,
+        "DifferentFields": []
+      },
+      {
+        "EventId": "67eba3c5-fa12-43f6-b7d2-51081f4ffa2e",
+        "RemoteMatches": 1,
+        "FieldsMatch": true,
+        "DifferentFields": []
+      },
+      {
+        "EventId": "41c37d30-eab6-4633-8423-b8dfc41f2cd7",
+        "RemoteMatches": 1,
+        "FieldsMatch": true,
+        "DifferentFields": []
+      },
+      {
+        "EventId": "996f14b7-a8bf-4950-b399-13264329a80b",
+        "RemoteMatches": 1,
+        "FieldsMatch": true,
+        "DifferentFields": []
+      },
+      {
+        "EventId": "88d3f618-dbd8-4327-8e02-9fb1e192e39c",
+        "RemoteMatches": 1,
+        "FieldsMatch": true,
+        "DifferentFields": []
+      },
+      {
+        "EventId": "2acf505f-1a1e-4124-8d40-7379baced047",
+        "RemoteMatches": 1,
+        "FieldsMatch": true,
+        "DifferentFields": []
+      },
+      {
+        "EventId": "dd22bcf8-c454-442f-ae9c-312c48b31990",
+        "RemoteMatches": 1,
+        "FieldsMatch": true,
+        "DifferentFields": []
+      },
+      {
+        "EventId": "11ba29ba-2d1a-4dfe-b52a-090b63020700",
+        "RemoteMatches": 1,
+        "FieldsMatch": true,
+        "DifferentFields": []
+      },
+      {
+        "EventId": "39d64921-4607-4b6f-8127-651d4029f398",
+        "RemoteMatches": 1,
+        "FieldsMatch": true,
+        "DifferentFields": []
+      },
+      {
+        "EventId": "c6f3f865-b0c7-42be-9879-e63f92b3396b",
+        "RemoteMatches": 1,
+        "FieldsMatch": true,
+        "DifferentFields": []
+      },
+      {
+        "EventId": "33c43946-55c4-43ee-8559-b3c65b8c0c00",
+        "RemoteMatches": 1,
+        "FieldsMatch": true,
+        "DifferentFields": []
+      },
+      {
+        "EventId": "47ccc515-91df-47f5-bbb9-2f3fdc5f6cc1",
+        "RemoteMatches": 1,
+        "FieldsMatch": true,
+        "DifferentFields": []
+      },
+      {
+        "EventId": "a30efc2c-f694-4bba-bf10-208759dcb6cf",
+        "RemoteMatches": 1,
+        "FieldsMatch": true,
+        "DifferentFields": []
+      },
+      {
+        "EventId": "84eb20aa-5b26-4a5b-bcf5-686ddea7b7b1",
+        "RemoteMatches": 1,
+        "FieldsMatch": true,
+        "DifferentFields": []
+      },
+      {
+        "EventId": "9539c173-8fa8-4373-ba6f-9e591e2e5595",
+        "RemoteMatches": 1,
+        "FieldsMatch": true,
+        "DifferentFields": []
+      },
+      {
+        "EventId": "6f7d7ef2-da73-4067-a7dc-ccb974ea4a56",
+        "RemoteMatches": 1,
+        "FieldsMatch": true,
+        "DifferentFields": []
+      },
+      {
+        "EventId": "07e9a0cf-7a37-4f2b-a620-4c9ae858a4a1",
+        "RemoteMatches": 1,
+        "FieldsMatch": true,
+        "DifferentFields": []
+      },
+      {
+        "EventId": "336205c3-72a8-4139-b607-a4ed57e0c81d",
+        "RemoteMatches": 1,
+        "FieldsMatch": true,
+        "DifferentFields": []
+      },
+      {
+        "EventId": "5293a166-c1a1-464b-98f1-892fa6824cad",
+        "RemoteMatches": 1,
+        "FieldsMatch": true,
+        "DifferentFields": []
+      },
+      {
+        "EventId": "0c46e8db-600d-4af3-b2ec-f2743f3e8642",
+        "RemoteMatches": 1,
+        "FieldsMatch": true,
+        "DifferentFields": []
+      },
+      {
+        "EventId": "c9144509-bdb7-4af8-b36f-2203a0673f9d",
+        "RemoteMatches": 1,
+        "FieldsMatch": true,
+        "DifferentFields": []
+      },
+      {
+        "EventId": "857ec339-cc91-4ad9-9d6d-0ac0229ffb27",
+        "RemoteMatches": 1,
+        "FieldsMatch": true,
+        "DifferentFields": []
+      },
+      {
+        "EventId": "cd89086b-9c46-44d5-9a64-c40791c28fd3",
+        "RemoteMatches": 1,
+        "FieldsMatch": true,
+        "DifferentFields": []
+      },
+      {
+        "EventId": "60b95a82-9bc1-4d1d-8b4d-4f4616669c4c",
+        "RemoteMatches": 1,
+        "FieldsMatch": true,
+        "DifferentFields": []
+      },
+      {
+        "EventId": "d5db1801-c63a-479f-bcf3-ab5fe1ac10f6",
+        "RemoteMatches": 1,
+        "FieldsMatch": true,
+        "DifferentFields": []
+      },
+      {
+        "EventId": "0e8385e3-e0e8-4f6e-b5af-03b3a89d625f",
+        "RemoteMatches": 1,
+        "FieldsMatch": true,
+        "DifferentFields": []
+      },
+      {
+        "EventId": "2f64d9a3-dd2c-446e-8636-d035023903fe",
+        "RemoteMatches": 1,
+        "FieldsMatch": true,
+        "DifferentFields": []
+      },
+      {
+        "EventId": "a08d1622-40b4-40bf-aa81-5fe58521776e",
+        "RemoteMatches": 1,
+        "FieldsMatch": true,
+        "DifferentFields": []
+      },
+      {
+        "EventId": "f58cfc39-81f0-40f1-b252-d8e2e0bdd043",
+        "RemoteMatches": 1,
+        "FieldsMatch": true,
+        "DifferentFields": []
+      },
+      {
+        "EventId": "d1befa92-443c-4e56-95bf-791140d75183",
+        "RemoteMatches": 1,
+        "FieldsMatch": true,
+        "DifferentFields": []
+      },
+      {
+        "EventId": "800a9316-daf5-4d88-bf8d-c4b1e5ccb75c",
+        "RemoteMatches": 1,
+        "FieldsMatch": true,
+        "DifferentFields": []
+      }
+    ]
+  },
+  "Projections": [
+    {
+      "Table": "LedgerRow",
+      "Compared": 9,
+      "Mismatches": 0,
+      "Details": [
+        {
+          "Key": "286901a1-b544-4d03-9152-479324281b91",
+          "Matches": 1,
+          "DifferentFields": []
+        },
+        {
+          "Key": "929effc1-a407-409c-b4b5-b2b75bcab0e4",
+          "Matches": 1,
+          "DifferentFields": []
+        },
+        {
+          "Key": "0af91520-5e85-47ad-bbe0-714d75733643",
+          "Matches": 1,
+          "DifferentFields": []
+        },
+        {
+          "Key": "23d21247-756a-48db-99cd-87fbf935c4ed",
+          "Matches": 1,
+          "DifferentFields": []
+        },
+        {
+          "Key": "b9b02f20-7afe-4b0d-b220-1431761f362b",
+          "Matches": 1,
+          "DifferentFields": []
+        },
+        {
+          "Key": "66159183-4493-4b12-b228-64b3edfaa44e",
+          "Matches": 1,
+          "DifferentFields": []
+        },
+        {
+          "Key": "90f2c69b-b356-44f6-86ce-7e1f27ae747f",
+          "Matches": 1,
+          "DifferentFields": []
+        },
+        {
+          "Key": "5f638d82-19da-44fd-b064-e2f4b44efd13",
+          "Matches": 1,
+          "DifferentFields": []
+        },
+        {
+          "Key": "9bfd06d5-4cad-4e05-966a-6dc92df8b039",
+          "Matches": 1,
+          "DifferentFields": []
+        }
+      ]
+    },
+    {
+      "Table": "MovementRow",
+      "Compared": 8,
+      "Mismatches": 0,
+      "Details": [
+        {
+          "Key": "7a743a52-c153-472b-bc03-bc71433d700e",
+          "Matches": 1,
+          "DifferentFields": []
+        },
+        {
+          "Key": "3912fa94-2495-4b47-bbf2-d81b3cf7b581",
+          "Matches": 1,
+          "DifferentFields": []
+        },
+        {
+          "Key": "a15a4594-eee2-41ea-85c7-8e71adf0d24d",
+          "Matches": 1,
+          "DifferentFields": []
+        },
+        {
+          "Key": "a71fa08c-86ea-4f78-8b43-8e92fc70f16d",
+          "Matches": 1,
+          "DifferentFields": []
+        },
+        {
+          "Key": "bf30a791-b2bb-4696-8ea0-e1ef492687ad",
+          "Matches": 1,
+          "DifferentFields": []
+        },
+        {
+          "Key": "41331b16-7d6e-42af-98c8-1b950bb72cbf",
+          "Matches": 1,
+          "DifferentFields": []
+        },
+        {
+          "Key": "44738190-2471-4b0b-af3e-4f9e4baf9f4f",
+          "Matches": 1,
+          "DifferentFields": []
+        },
+        {
+          "Key": "ab0fc853-2882-4c64-a9b0-b73bb99445a7",
+          "Matches": 1,
+          "DifferentFields": []
+        }
+      ]
+    },
+    {
+      "Table": "PurchaseRow",
+      "Compared": 4,
+      "Mismatches": 0,
+      "Details": [
+        {
+          "Key": "a8950210-a24b-4af3-a886-24235e113f4e",
+          "Matches": 1,
+          "DifferentFields": []
+        },
+        {
+          "Key": "87dd8db2-d185-4816-a676-922c51feb7e0",
+          "Matches": 1,
+          "DifferentFields": []
+        },
+        {
+          "Key": "a98918b1-77f9-4374-8a46-cae29d396df2",
+          "Matches": 1,
+          "DifferentFields": []
+        },
+        {
+          "Key": "199dedef-326d-4bd5-a269-2bee1ba097cc",
+          "Matches": 1,
+          "DifferentFields": []
+        }
+      ]
+    },
+    {
+      "Table": "UnitRow",
+      "Compared": 6,
+      "Mismatches": 0,
+      "Details": [
+        {
+          "Key": "3781ad28-c0ff-4c87-b506-b2c284f406eb",
+          "Matches": 1,
+          "DifferentFields": []
+        },
+        {
+          "Key": "bed971a2-a439-40d0-984c-3e52e6729fb6",
+          "Matches": 1,
+          "DifferentFields": []
+        },
+        {
+          "Key": "343410e5-2465-4b3e-b2ea-937bf1b2e449",
+          "Matches": 1,
+          "DifferentFields": []
+        },
+        {
+          "Key": "fb1343fa-7002-4792-b611-5c6ab7a4b075",
+          "Matches": 1,
+          "DifferentFields": []
+        },
+        {
+          "Key": "248598dc-d50f-4eda-920c-fa9fcfb99753",
+          "Matches": 1,
+          "DifferentFields": []
+        },
+        {
+          "Key": "d396c683-b11e-4363-b9df-d655479dd36a",
+          "Matches": 1,
+          "DifferentFields": []
+        }
+      ]
+    },
+    {
+      "Table": "HoldRow",
+      "Compared": 6,
+      "Mismatches": 0,
+      "Details": [
+        {
+          "Key": "3781ad28-c0ff-4c87-b506-b2c284f406eb",
+          "Matches": 1,
+          "DifferentFields": []
+        },
+        {
+          "Key": "bed971a2-a439-40d0-984c-3e52e6729fb6",
+          "Matches": 1,
+          "DifferentFields": []
+        },
+        {
+          "Key": "343410e5-2465-4b3e-b2ea-937bf1b2e449",
+          "Matches": 1,
+          "DifferentFields": []
+        },
+        {
+          "Key": "fb1343fa-7002-4792-b611-5c6ab7a4b075",
+          "Matches": 1,
+          "DifferentFields": []
+        },
+        {
+          "Key": "248598dc-d50f-4eda-920c-fa9fcfb99753",
+          "Matches": 1,
+          "DifferentFields": []
+        },
+        {
+          "Key": "d396c683-b11e-4363-b9df-d655479dd36a",
+          "Matches": 1,
+          "DifferentFields": []
+        }
+      ]
+    },
+    {
+      "Table": "SlotRow",
+      "Compared": 2,
+      "Mismatches": 0,
+      "Details": [
+        {
+          "Key": "e2ca880d-eb14-4273-b479-0bd93c0b60ef",
+          "Matches": 1,
+          "DifferentFields": []
+        },
+        {
+          "Key": "0ac8b09d-cad4-4e09-bcc1-c20951d2dc57",
+          "Matches": 1,
+          "DifferentFields": []
+        }
+      ]
+    }
+  ],
+  "UnemittedBootstrapSlots": [
+    {
+      "SlotId": "3123fa49-f78d-4d08-8eb7-3f4ffb198dff",
+      "Label": "S2",
+      "OnHand": 0,
+      "Revision": 1
+    },
+    {
+      "SlotId": "d8d6ff0a-7525-4778-a924-b60dbde61b65",
+      "Label": "S3",
+      "OnHand": 0,
+      "Revision": 1
+    },
+    {
+      "SlotId": "5784bd43-9bea-47d4-9f11-98e855a69495",
+      "Label": "S4",
+      "OnHand": 0,
+      "Revision": 1
+    },
+    {
+      "SlotId": "0bb85ca9-de30-4925-8369-644258266ea8",
+      "Label": "S5",
+      "OnHand": 0,
+      "Revision": 1
+    },
+    {
+      "SlotId": "811548cd-a767-4f84-84bb-351c2ec263c2",
+      "Label": "S6",
+      "OnHand": 0,
+      "Revision": 1
+    },
+    {
+      "SlotId": "995febaa-b933-4539-98b8-2b2ef5349c33",
+      "Label": "S7",
+      "OnHand": 0,
+      "Revision": 1
+    },
+    {
+      "SlotId": "72414aca-1fc8-4bdf-af7a-6fce1089a1d5",
+      "Label": "S8",
+      "OnHand": 0,
+      "Revision": 1
+    },
+    {
+      "SlotId": "03f7abaa-8e03-43f8-b6dc-5fc7bfb4dfd6",
+      "Label": "S9",
+      "OnHand": 0,
+      "Revision": 1
+    },
+    {
+      "SlotId": "b95322c1-a97b-4c51-b0f2-2a08ff0847ea",
+      "Label": "S10",
+      "OnHand": 0,
+      "Revision": 1
+    },
+    {
+      "SlotId": "d133d20c-fac3-4a92-acde-9e8967451d87",
+      "Label": "S11",
+      "OnHand": 0,
+      "Revision": 1
+    },
+    {
+      "SlotId": "30409a20-7a6a-43d9-b836-7d06507ab606",
+      "Label": "S12",
+      "OnHand": 0,
+      "Revision": 1
+    },
+    {
+      "SlotId": "f847075e-baba-434b-ae20-5bcfcd95d736",
+      "Label": "S13",
+      "OnHand": 0,
+      "Revision": 1
+    },
+    {
+      "SlotId": "99661535-02de-40ec-accd-9ba34b02da72",
+      "Label": "S14",
+      "OnHand": 0,
+      "Revision": 1
+    },
+    {
+      "SlotId": "be132a4d-9e7e-486d-b716-c34d34b1248a",
+      "Label": "S15",
+      "OnHand": 0,
+      "Revision": 1
+    },
+    {
+      "SlotId": "1e77e917-fc79-4f3b-ba92-335ba5e19a05",
+      "Label": "S16",
+      "OnHand": 0,
+      "Revision": 1
+    },
+    {
+      "SlotId": "de470b43-41ee-458e-ab2e-d4352973bd9a",
+      "Label": "A2",
+      "OnHand": 0,
+      "Revision": 1
+    },
+    {
+      "SlotId": "bcd1743b-2451-4c1a-a790-ccbc45dca286",
+      "Label": "A3",
+      "OnHand": 0,
+      "Revision": 1
+    },
+    {
+      "SlotId": "047ed57a-b408-4ca5-89fd-e72bb282232e",
+      "Label": "A4",
+      "OnHand": 0,
+      "Revision": 1
+    },
+    {
+      "SlotId": "12915db4-f17e-469a-b924-a3bdcadffc84",
+      "Label": "A5",
+      "OnHand": 0,
+      "Revision": 1
+    },
+    {
+      "SlotId": "a35a70aa-6547-4636-a235-eedfd8a544b3",
+      "Label": "B1",
+      "OnHand": 0,
+      "Revision": 1
+    },
+    {
+      "SlotId": "5bcefc00-095b-4ac7-ac73-7cf0018ef0ce",
+      "Label": "B2",
+      "OnHand": 0,
+      "Revision": 1
+    },
+    {
+      "SlotId": "15ab088b-9e2a-4c14-bb62-61c6eac368b2",
+      "Label": "B3",
+      "OnHand": 0,
+      "Revision": 1
+    },
+    {
+      "SlotId": "2df1a236-bae5-4640-a2b1-16a7a7ec3d70",
+      "Label": "B4",
+      "OnHand": 0,
+      "Revision": 1
+    },
+    {
+      "SlotId": "c4883d78-d65c-4880-bc81-d29b761036b5",
+      "Label": "B5",
+      "OnHand": 0,
+      "Revision": 1
+    },
+    {
+      "SlotId": "770938f0-126e-4842-b7d4-a9c883d0403b",
+      "Label": "C1",
+      "OnHand": 0,
+      "Revision": 1
+    },
+    {
+      "SlotId": "cc96aabd-675a-4c02-b37e-8c9a9357a1db",
+      "Label": "C2",
+      "OnHand": 0,
+      "Revision": 1
+    },
+    {
+      "SlotId": "33d31555-e312-4b05-845f-4816ff77f340",
+      "Label": "C3",
+      "OnHand": 0,
+      "Revision": 1
+    },
+    {
+      "SlotId": "ffcfeb2a-421d-4366-955e-3ca3e056443e",
+      "Label": "C4",
+      "OnHand": 0,
+      "Revision": 1
+    },
+    {
+      "SlotId": "608e1bab-e30d-4803-83ea-9596ef305504",
+      "Label": "C5",
+      "OnHand": 0,
+      "Revision": 1
+    },
+    {
+      "SlotId": "86a9e6c2-8b8d-46f4-a825-4ad158cd7a85",
+      "Label": "D1",
+      "OnHand": 0,
+      "Revision": 1
+    },
+    {
+      "SlotId": "47449b08-195a-490a-8bab-7eb30e9471f9",
+      "Label": "D2",
+      "OnHand": 0,
+      "Revision": 1
+    },
+    {
+      "SlotId": "cd57773e-a612-41c3-a29e-a68f29da5fee",
+      "Label": "D3",
+      "OnHand": 0,
+      "Revision": 1
+    },
+    {
+      "SlotId": "a6029623-349f-4244-b044-1cdb075c1851",
+      "Label": "D4",
+      "OnHand": 0,
+      "Revision": 1
+    },
+    {
+      "SlotId": "daf9afc6-5247-4090-8d76-225202076c5c",
+      "Label": "D5",
+      "OnHand": 0,
+      "Revision": 1
+    },
+    {
+      "SlotId": "ebc9991f-cf6c-47cf-b5c6-8dbced71506d",
+      "Label": "E1",
+      "OnHand": 0,
+      "Revision": 1
+    },
+    {
+      "SlotId": "577066ae-afcd-4133-90a4-80035e6751e2",
+      "Label": "E2",
+      "OnHand": 0,
+      "Revision": 1
+    },
+    {
+      "SlotId": "aa6eb831-b0f8-4f45-885b-0b4901f4be2c",
+      "Label": "E3",
+      "OnHand": 0,
+      "Revision": 1
+    },
+    {
+      "SlotId": "8f618b40-98fc-4088-ba23-26c5cf35b651",
+      "Label": "E4",
+      "OnHand": 0,
+      "Revision": 1
+    },
+    {
+      "SlotId": "1777096c-f2fe-4eff-8e3f-dfe7b8b65c02",
+      "Label": "E5",
+      "OnHand": 0,
+      "Revision": 1
+    }
+  ],
+  "Wallets": [
+    {
+      "UserId": "0bb9b32e-0eea-4b0f-9f9f-04a2a4585ac1",
+      "Username": "adverse-adventurer",
+      "PostedCredits": 990.0,
+      "WelcomeCount": 1,
+      "ChargeCount": 1
+    },
+    {
+      "UserId": "85b8d55a-d81a-4600-add5-1ea6fd766851",
+      "Username": "functional-adventurer-two",
+      "PostedCredits": 1000.0,
+      "WelcomeCount": 1,
+      "ChargeCount": 0
+    },
+    {
+      "UserId": "8941bdb0-fa5e-4b2b-9b65-883e577054a5",
+      "Username": "functional-adventurer",
+      "PostedCredits": 935.0,
+      "WelcomeCount": 1,
+      "ChargeCount": 5
+    }
+  ],
+  "ActiveHolds": 0,
+  "LedgerEffectDuplicates": 0,
+  "MovementEffectDuplicates": 0,
+  "Resolutions": [
+    {
+      "ResolutionId": "4f9c3e48-d92e-4abe-b4a6-2f8c79ba2465",
+      "AttemptId": "87381062-a82b-4fc0-b19b-391aa7f11f2e",
+      "Outcome": 0,
+      "ActorId": "2bba5d85-80bb-44a2-9561-76980a362d4d",
+      "ResolvedUtc": "2026-11-25T13:52:48.7678665-03:00"
+    }
+  ],
+  "Wire": {
+    "TotalRows": 36,
+    "OffDispatcher": true,
+    "WithdrawalTx": 6,
+    "StatusTx": 0,
+    "ProbeTx": 12,
+    "Units": [
+      {
+        "Scene": "business",
+        "BoardId": "PCB-A",
+        "AttemptId": "c2c95945-2338-45c0-86d2-5c92dc134b8b",
+        "DurationMs": 5000,
+        "MatchesAttempt": true,
+        "UnitCount": 1,
+        "FinalUnitState": 2,
+        "ChargeCount": 1,
+        "Charge": -10
+      },
+      {
+        "Scene": "business",
+        "BoardId": "PCB-A",
+        "AttemptId": "95cff5d1-ba91-472c-9f3b-1534acf30fd2",
+        "DurationMs": 5000,
+        "MatchesAttempt": true,
+        "UnitCount": 1,
+        "FinalUnitState": 2,
+        "ChargeCount": 1,
+        "Charge": -10
+      },
+      {
+        "Scene": "business",
+        "BoardId": "PCB-A",
+        "AttemptId": "ba24eccb-59cd-487d-a872-934dcfcb322a",
+        "DurationMs": 5000,
+        "MatchesAttempt": true,
+        "UnitCount": 1,
+        "FinalUnitState": 2,
+        "ChargeCount": 1,
+        "Charge": -10
+      },
+      {
+        "Scene": "business",
+        "BoardId": "PCB-B",
+        "AttemptId": "31e521bb-dce7-46dd-94ab-93ff59134c71",
+        "DurationMs": 7500,
+        "MatchesAttempt": true,
+        "UnitCount": 1,
+        "FinalUnitState": 2,
+        "ChargeCount": 1,
+        "Charge": -25
+      },
+      {
+        "Scene": "offline",
+        "BoardId": "PCB-A",
+        "AttemptId": "78c1dc24-c382-4973-8d30-308f12a65a24",
+        "DurationMs": 5000,
+        "MatchesAttempt": true,
+        "UnitCount": 1,
+        "FinalUnitState": 2,
+        "ChargeCount": 1,
+        "Charge": -10
+      },
+      {
+        "Scene": "receive-no-reply",
+        "BoardId": "PCB-A",
+        "AttemptId": "87381062-a82b-4fc0-b19b-391aa7f11f2e",
+        "DurationMs": 5000,
+        "MatchesAttempt": true,
+        "UnitCount": 1,
+        "FinalUnitState": 2,
+        "ChargeCount": 1,
+        "Charge": -10
+      }
+    ],
+    "SpringPacing": [
+      5055.0571,
+      5045.8083
+    ]
+  },
+  "DuplicateAuthority": {
+    "Processes": [
+      {
+        "Name": "same-path",
+        "Pid": 34336,
+        "DataDirectory": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\work\\fresh-demo\\functional-judge-20261125-01",
+        "StartedUtc": "2026-11-25T13:42:57.8740814-03:00",
+        "ObservedUtc": "2026-11-25T13:42:58.1622134-03:00",
+        "Exited": true,
+        "ExitCode": 2,
+        "RawStreamsPersisted": false,
+        "StdoutCharacters": 0,
+        "StderrCharacters": 229
+      },
+      {
+        "Name": "paired-copy",
+        "Pid": 38236,
+        "DataDirectory": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\work\\fresh-demo\\functional-judge-20261125-01-copy",
+        "StartedUtc": "2026-11-25T13:42:58.2027568-03:00",
+        "ObservedUtc": "2026-11-25T13:42:58.4922171-03:00",
+        "Exited": true,
+        "ExitCode": 2,
+        "RawStreamsPersisted": false,
+        "StdoutCharacters": 0,
+        "StderrCharacters": 229
+      }
+    ],
+    "PairedFiles": [
+      {
+        "Name": "marketplace.accdb",
+        "Unchanged": true
+      },
+      {
+        "Name": "identity.dpapi",
+        "Unchanged": true
+      },
+      {
+        "Name": "fresh-demo.dpapi",
+        "Unchanged": true
+      },
+      {
+        "Name": "synthetic-account.dpapi",
+        "Unchanged": true
+      },
+      {
+        "Name": "functional-fixture.json",
+        "Unchanged": true
+      }
+    ]
+  },
+  "InterruptedScopes": [
+    "Receive WPF case closed at its native gate by judge AutomaticQualificationClose invocation; no complete scenario PASS.",
+    "Initial judge D10 helper local settlement passed, combined result FALSE because omitted SNI dependency left17 pending. Same resolved state then reopened/converged after exact delivered SNI copy; no product change/resend."
+  ],
+  "Scope": "Own exact-final02 replay plus independent external SELECT-only reconciliation. Compared overlapping exported projection fields; omitted allocation/topology columns not inferred. Thirty-nine unchanged zero-stock bootstrap slots have no emitted slot stream and therefore no remote projection; the two emitted slot projections are compared. Initial analysis wrongly assumed bootstrap Revision0; actual initial Revision1 was retained, not a product mismatch."
+}

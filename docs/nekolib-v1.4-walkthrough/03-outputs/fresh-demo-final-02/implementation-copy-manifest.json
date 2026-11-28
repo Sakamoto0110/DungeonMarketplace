@@ -1,0 +1,92 @@
+[
+  {
+    "file": "delivery-report.md",
+    "source": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\qualification\\desktop\\fresh-demo-final-20261125-02\\delivery-report.md",
+    "sha256": "E95DA0284B458BA96B9FECC7BADAE44B3B68FCB6C63D5FDD12B56131F64E8684"
+  },
+  {
+    "file": "disposition-49.md",
+    "source": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\qualification\\desktop\\fresh-demo-final-20261125-02\\disposition-49.md",
+    "sha256": "09B178A81BB116FC47A1C4B14FC79B8651ABDDC12C7797DB8982676B2C008AFA"
+  },
+  {
+    "file": "evidence-reuse.md",
+    "source": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\qualification\\desktop\\fresh-demo-final-20261125-02\\evidence-reuse.md",
+    "sha256": "5037D891E952F4193422DC02F585D317AE2214A950AB5F9018640E37800BF382"
+  },
+  {
+    "file": "native-capture-notes.md",
+    "source": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\qualification\\desktop\\fresh-demo-final-20261125-02\\native-capture-notes.md",
+    "sha256": "6B384FC192A556C2F145F19E120CC9FFC9C9D7E9026C3A0EE3E10DF39E95CEB2"
+  },
+  {
+    "file": "access-boundary-and-residuals.md",
+    "source": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\qualification\\desktop\\fresh-demo-final-20261125-02\\access-boundary-and-residuals.md",
+    "sha256": "46B59402A958FD8C8C96C57B82EF684AE6297BB05423194F7185AF965F8B216D"
+  },
+  {
+    "file": "runtime-closure.json",
+    "source": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\qualification\\desktop\\fresh-demo-final-20261125-02\\runtime-closure.json",
+    "sha256": "61CAD6CBE7A79C218738C6FA2DCFD54627902F49D847DEAA16F6F630B59B0EB1"
+  },
+  {
+    "file": "packet-identity.json",
+    "source": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\qualification\\desktop\\fresh-demo-final-20261125-02\\packet-identity.json",
+    "sha256": "E57A8365F243CCCB892EB399667F7F74CCBA08B19A824C531766FF138A719BF7"
+  },
+  {
+    "file": "source-manifest.json",
+    "source": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\qualification\\desktop\\fresh-demo-final-20261125-02\\source-manifest.json",
+    "sha256": "467D8A6D0D591E1D3371C1CC923A06DD4F47D7ED94EC48F6B2B0621A636D762F"
+  },
+  {
+    "file": "publication-manifest.json",
+    "source": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\qualification\\desktop\\fresh-demo-final-20261125-02\\publication-manifest.json",
+    "sha256": "CF8E71FFF1B05A6ADCDCD10DB7BB0AB3CD5E963FC515FF47CF1D5B19EBD1A4B9"
+  },
+  {
+    "file": "evidence-manifest.json",
+    "source": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\qualification\\desktop\\fresh-demo-final-20261125-02\\evidence-manifest.json",
+    "sha256": "4E72356D2B15F788DE07F55DB2D5F0DF536F3952CD510676C819E7CAD26DFB8E"
+  },
+  {
+    "file": "native-capture-manifest.json",
+    "source": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\qualification\\desktop\\fresh-demo-final-20261125-02\\native-capture-manifest.json",
+    "sha256": "4DA4908FADDB63934BD2F64136F31EB1014B12FDF2AF6A70B72D1A03F587DD70"
+  },
+  {
+    "file": "backend-source-applicability.json",
+    "source": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\qualification\\desktop\\fresh-demo-final-20261125-02\\backend-source-applicability.json",
+    "sha256": "50ACCC6869C7F6E8F06A1C628B9B529CC8074A8F80E9E0892E6BCDC35A0A1B06"
+  },
+  {
+    "file": "backend-binary-applicability.json",
+    "source": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\qualification\\desktop\\fresh-demo-final-20261125-02\\backend-binary-applicability.json",
+    "sha256": "CC6AC219CD9FC20F676CE8B6F56F52CDD6E55B2934A591B10B77BD4C036C8DBC"
+  },
+  {
+    "file": "campaign-result-index.json",
+    "source": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\qualification\\desktop\\fresh-demo-final-20261125-02\\campaign-result-index.json",
+    "sha256": "756AD485180E486E9198DEE62474C8E589252CB18B81358E4A0E4D2DB0706A55"
+  },
+  {
+    "file": "final-focused-test-inputs.json",
+    "source": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\qualification\\desktop\\fresh-demo-final-20261125-02\\final-focused-test-inputs.json",
+    "sha256": "32CA3E9DE0F6B903BDD1288A073322CF68392DD21F1C95D250B72669D36F0B53"
+  },
+  {
+    "file": "source-freeze.json",
+    "source": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\qualification\\desktop\\fresh-demo-final-20261125-02\\source-freeze.json",
+    "sha256": "17486E2524A253C3F80882181264620B32B353AC7FADDBC8E32BB390C8FF9C3B"
+  },
+  {
+    "file": "media-asset.json",
+    "source": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\qualification\\desktop\\fresh-demo-final-20261125-02\\media-asset.json",
+    "sha256": "EFC5B67D1D7EAFA1E5B6D0A77A6571E43C91E6D820EAFBF5CAA40F92BA4AC299"
+  },
+  {
+    "file": "run-demo-and-scope.md",
+    "source": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\README.md",
+    "sha256": "725BFEF1F89329A8A1DF151EBA8D0155F661DE61BA7EBF90DC90A3747604FC5F"
+  }
+]

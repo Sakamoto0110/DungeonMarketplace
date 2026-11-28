@@ -1,0 +1,36 @@
+{
+  "Id": "actual-quarantine-no-status-bypass",
+  "Passed": true,
+  "Utc": "2026-11-25T16:21:30.8221328+00:00",
+  "Evidence": {
+    "Code": 12,
+    "Counters": [
+      {
+        "BoardId": "PCB-A",
+        "ActuationCommands": 1,
+        "ReadOnlyProbes": 1,
+        "ActuationTxBytes": 30,
+        "ProbeTxBytes": 7,
+        "ResynchronizationTxBytes": 0,
+        "RxBytes": 61,
+        "Quarantined": true,
+        "StatusCommands": 0,
+        "StatusTxBytes": 0,
+        "TotalLedCommands": 1
+      },
+      {
+        "BoardId": "PCB-B",
+        "ActuationCommands": 0,
+        "ReadOnlyProbes": 1,
+        "ActuationTxBytes": 0,
+        "ProbeTxBytes": 7,
+        "ResynchronizationTxBytes": 0,
+        "RxBytes": 15,
+        "Quarantined": false,
+        "StatusCommands": 0,
+        "StatusTxBytes": 0,
+        "TotalLedCommands": 0
+      }
+    ]
+  }
+}

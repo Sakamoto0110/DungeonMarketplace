@@ -1,0 +1,120 @@
+
+Verifying NekoLib.Core.1.4.0
+Content hash: LClfSiYbTIqShTHfeby7AucLmMMPdrHSzH1lWh7tDcbiQ05K66vuYU91eCr8JKXpOoU7VLHhEEYC9+ad/jQBvw==
+
+Signature type: Repository
+  Subject Name: CN=NuGet.org Repository by Microsoft, O=NuGet.org Repository by Microsoft, L=Redmond, S=Washington, C=US
+  SHA256 hash: 1F4B311D9ACC115C8DC8018B5A49E00FCE6DA8E2855F9F014CA6F34570BC482D
+  Valid from: 22/02/2024 21:00:00 to 18/05/2027 20:59:59
+
+Verifying NekoLib.Data.1.4.0
+Content hash: ll2w+otN94FxfvSimhspxCriJGaZ50NXV/3Zb0ocfi8WfWhqp7FkY9WO/gXgo8UWczpscmEMeF9m4DVugZr+fw==
+
+Signature type: Repository
+  Subject Name: CN=NuGet.org Repository by Microsoft, O=NuGet.org Repository by Microsoft, L=Redmond, S=Washington, C=US
+  SHA256 hash: 1F4B311D9ACC115C8DC8018B5A49E00FCE6DA8E2855F9F014CA6F34570BC482D
+  Valid from: 22/02/2024 21:00:00 to 18/05/2027 20:59:59
+
+Verifying NekoLib.Devices.1.4.0
+Content hash: Xx6dUlEZyPhVaNzCQCZw/U2zZNvpZeJpk9muHKZOQs/CojyL8speQFQR6gXFOgRoQSAcTMeFtj95zBqpnEKnVg==
+
+Signature type: Repository
+  Subject Name: CN=NuGet.org Repository by Microsoft, O=NuGet.org Repository by Microsoft, L=Redmond, S=Washington, C=US
+  SHA256 hash: 1F4B311D9ACC115C8DC8018B5A49E00FCE6DA8E2855F9F014CA6F34570BC482D
+  Valid from: 22/02/2024 21:00:00 to 18/05/2027 20:59:59
+
+Verifying NekoLib.Diagnostics.1.4.0
+Content hash: n/WD2TLnvSImKey7p9tMk5+OXpalP6j/Hr9slkesaSCBkiEVMwF/jmKyUMlNnKzLV42sbcCH0pOWaD0v1xTBkA==
+
+Signature type: Repository
+  Subject Name: CN=NuGet.org Repository by Microsoft, O=NuGet.org Repository by Microsoft, L=Redmond, S=Washington, C=US
+  SHA256 hash: 1F4B311D9ACC115C8DC8018B5A49E00FCE6DA8E2855F9F014CA6F34570BC482D
+  Valid from: 22/02/2024 21:00:00 to 18/05/2027 20:59:59
+
+Verifying NekoLib.Diagnostics.Windows.1.4.0
+Content hash: AN0k+g7tROx2YkbmLGiRNBwaSjLC39DubI+lKUF6A5pLRJmBmIYeJFGK6xG/tX5O/dxF3b+rOvIUy31IReJdjw==
+
+Signature type: Repository
+  Subject Name: CN=NuGet.org Repository by Microsoft, O=NuGet.org Repository by Microsoft, L=Redmond, S=Washington, C=US
+  SHA256 hash: 1F4B311D9ACC115C8DC8018B5A49E00FCE6DA8E2855F9F014CA6F34570BC482D
+  Valid from: 22/02/2024 21:00:00 to 18/05/2027 20:59:59
+
+Verifying NekoLib.Http.1.4.0
+Content hash: fBdwu9sp68fL54mdzi33gfUUZtp/+txZf/ECTcBf4M6oMjTf1btcdf3bPVsCkDLrTUTEBbZUr3Du8WMYW9k3Aw==
+
+Signature type: Repository
+  Subject Name: CN=NuGet.org Repository by Microsoft, O=NuGet.org Repository by Microsoft, L=Redmond, S=Washington, C=US
+  SHA256 hash: 1F4B311D9ACC115C8DC8018B5A49E00FCE6DA8E2855F9F014CA6F34570BC482D
+  Valid from: 22/02/2024 21:00:00 to 18/05/2027 20:59:59
+
+Verifying NekoLib.Inspection.1.4.0
+Content hash: utWvVHj+mxBkz3HW41bOjjLuIKPQ9h6xDQWgq6FrRmBb3ByuRRB2MHcw2Covxygyox28r/MpfdLkriMnFggQpQ==
+
+Signature type: Repository
+  Subject Name: CN=NuGet.org Repository by Microsoft, O=NuGet.org Repository by Microsoft, L=Redmond, S=Washington, C=US
+  SHA256 hash: 1F4B311D9ACC115C8DC8018B5A49E00FCE6DA8E2855F9F014CA6F34570BC482D
+  Valid from: 22/02/2024 21:00:00 to 18/05/2027 20:59:59
+
+Verifying NekoLib.Logging.1.4.0
+Content hash: I+bWjMG8xJq8gVWNGKRG7ql4dRxLCC32RvXoFf9QpEUpDUWwOAoR29U7R614HOay8ojH+PhSXRcJskbLq6ysvw==
+
+Signature type: Repository
+  Subject Name: CN=NuGet.org Repository by Microsoft, O=NuGet.org Repository by Microsoft, L=Redmond, S=Washington, C=US
+  SHA256 hash: 1F4B311D9ACC115C8DC8018B5A49E00FCE6DA8E2855F9F014CA6F34570BC482D
+  Valid from: 22/02/2024 21:00:00 to 18/05/2027 20:59:59
+
+Verifying NekoLib.Mvvm.1.4.0
+Content hash: yk/kAQQwJWytCLjRMEMjTT86QxkxiLHW32wThfBzxIp3e5DbianXO0SnzYZnjWt2A2apsHWMHzDLy2MzBJeF/g==
+
+Signature type: Repository
+  Subject Name: CN=NuGet.org Repository by Microsoft, O=NuGet.org Repository by Microsoft, L=Redmond, S=Washington, C=US
+  SHA256 hash: 1F4B311D9ACC115C8DC8018B5A49E00FCE6DA8E2855F9F014CA6F34570BC482D
+  Valid from: 22/02/2024 21:00:00 to 18/05/2027 20:59:59
+
+Verifying NekoLib.Navigation.1.4.0
+Content hash: IJuZIx4UzLL608SjJrEoZBBNrCrY0D4DGZATuwnNDIceguB1qtWJx/yTZVDvNuOgCZctbt4GAP20rzHFWTOYkA==
+
+Signature type: Repository
+  Subject Name: CN=NuGet.org Repository by Microsoft, O=NuGet.org Repository by Microsoft, L=Redmond, S=Washington, C=US
+  SHA256 hash: 1F4B311D9ACC115C8DC8018B5A49E00FCE6DA8E2855F9F014CA6F34570BC482D
+  Valid from: 22/02/2024 21:00:00 to 18/05/2027 20:59:59
+
+Verifying NekoLib.Navigation.Wpf.1.4.0
+Content hash: wfY6a9VHf/ysvAqL8Pdh4AujSS4DJ8lyWCntIXz3X3bBvQdQUpiomKjuuHwia/Vg6WplyVsk3tNE+3XvWu89Ag==
+
+Signature type: Repository
+  Subject Name: CN=NuGet.org Repository by Microsoft, O=NuGet.org Repository by Microsoft, L=Redmond, S=Washington, C=US
+  SHA256 hash: 1F4B311D9ACC115C8DC8018B5A49E00FCE6DA8E2855F9F014CA6F34570BC482D
+  Valid from: 22/02/2024 21:00:00 to 18/05/2027 20:59:59
+
+Verifying NekoLib.Pipes.1.4.0
+Content hash: /C6eXcSmB4vrfkQqQPAGaHvNrqC2Jng6LHrIC0XVy9m2KUCZ4bdQ9RuLeuEEiMceoLmj9nDUbMP9qxPvDmuDlg==
+
+Signature type: Repository
+  Subject Name: CN=NuGet.org Repository by Microsoft, O=NuGet.org Repository by Microsoft, L=Redmond, S=Washington, C=US
+  SHA256 hash: 1F4B311D9ACC115C8DC8018B5A49E00FCE6DA8E2855F9F014CA6F34570BC482D
+  Valid from: 22/02/2024 21:00:00 to 18/05/2027 20:59:59
+
+Verifying NekoLib.Telemetry.1.4.0
+Content hash: cGQWn6rpsiy+TqYqnpLRuPbOzTCs3HIJlqaRGCpFzX8Gd0kONEXdeLKyWu2phOq+8Ch/x40fzzJfdhup9H7Ngw==
+
+Signature type: Repository
+  Subject Name: CN=NuGet.org Repository by Microsoft, O=NuGet.org Repository by Microsoft, L=Redmond, S=Washington, C=US
+  SHA256 hash: 1F4B311D9ACC115C8DC8018B5A49E00FCE6DA8E2855F9F014CA6F34570BC482D
+  Valid from: 22/02/2024 21:00:00 to 18/05/2027 20:59:59
+
+Verifying NekoLib.Watchdog.1.4.0
+Content hash: prBBNCElcn+ZqHkiiSg17hKVSEQT87Dt0QZ67mHhvepjUtrC70VLDQmWWkWHdC2YwDFDNm6GlEyeedMyX7i2qA==
+
+Signature type: Repository
+  Subject Name: CN=NuGet.org Repository by Microsoft, O=NuGet.org Repository by Microsoft, L=Redmond, S=Washington, C=US
+  SHA256 hash: 1F4B311D9ACC115C8DC8018B5A49E00FCE6DA8E2855F9F014CA6F34570BC482D
+  Valid from: 22/02/2024 21:00:00 to 18/05/2027 20:59:59
+
+Verifying NekoLib.Watchdog.Host.1.4.0
+Content hash: SnXDdszLzQ14MzEifr5mQ+w9V3WF7muipYs/xcPR5n+ZCyec3t0FhFL4znvF+lUdwW/fDrcy8NkDOExZWbpjdQ==
+
+Signature type: Repository
+  Subject Name: CN=NuGet.org Repository by Microsoft, O=NuGet.org Repository by Microsoft, L=Redmond, S=Washington, C=US
+  SHA256 hash: 1F4B311D9ACC115C8DC8018B5A49E00FCE6DA8E2855F9F014CA6F34570BC482D
+  Valid from: 22/02/2024 21:00:00 to 18/05/2027 20:59:59

@@ -1,0 +1,13 @@
+# Integration schema design review
+
+Status: direction accepted for the sole consumer_owner to materialize; executable schema/upgrade checkpoint pending. This is not acceptance of implemented migration, live HTTP, cache or serial behavior.
+
+Product identity remains provider/ruleset/collection/index. ProductSnapshot gains immutable locale-variant and typed attribute snapshots. CatalogVariantRow has a stable primary identity and unique ProductId/requested locale; CatalogAttributeRow has stable identity and unique variant/name. The SQL master owns these global imported records. Source URL/hash/revision/time, requested versus actual served locale, media provenance/status and bounded normalized attributes are separate from local approval/price/stock/ledger and exemplar overrides. A refresh of one locale preserves sibling variants. Missing Content-Language is unknown, not assumed Portuguese or English. Import and approval still add zero stock.
+
+Image references are relative and content-addressed. Validate containment against the consumer cache root, verified bytes/hash/type/dimensions and complete file availability before activating a local record; never trust a SQL-supplied path. Missing/unusable artwork uses an explicit placeholder/status and does not imply license approval.
+
+The explicit v1-to-v2 route preserves existing v1 DDL/fingerprint bytes. Opening v1 without the migration option rejects without reset. ACE copies to a same-directory candidate, validates and closes it, atomically replaces with a retained v1 backup, and keeps a single TerminalId authority through the whole maintenance interval. The candidate cannot acquire a second normal writer lease for the same terminal. Preserve compatible protected keys and prove interruption/failure behavior with nonempty v1 wallet/hold/unknown/outbox fixtures, not only an empty database. SQL migration uses the dedicated provisioner and transactional DDL/marker; runtime retains no DDL authority.
+
+Proposed technical bounds: at most 64 normalized attributes, 32 KiB per value, JSON 1 MiB, media 5 MiB, dimension 4096 and total 16 million pixels. Record exact implemented bounds and failed-response/cache behavior. These are technical defaults, not an owner signoff of final retail data/artwork/capacities or physical spell representation.
+
+The transport packet remains separate. ASCII overflow/readiness must not complete a pending LIGHT. A prior inconclusive fence or crash cannot be cleared merely by an old typed identity reply; persist or conservatively retain quarantine until an independently established readiness anchor. A readiness probe never resolves a financial Unknown. No fabricated nonce/reset is authorized by this design.

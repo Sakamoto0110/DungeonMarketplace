@@ -1,0 +1,118 @@
+{
+  "Utc": "2026-11-28T10:07:29.0537311Z",
+  "Passed": true,
+  "Output": "C:\\Users\\Nekovih\\Documents\\Codex\\2026-11-25\\dungeonmarketplace-demo-coordination\\outputs\\stock-inline-restock-16b",
+  "Checks": [
+    {
+      "Scope": "Frozen report/archive copy",
+      "Path": "reports\\independent-original16.md",
+      "Passed": true
+    },
+    {
+      "Scope": "Frozen report/archive copy",
+      "Path": "reports\\independent-review.md",
+      "Passed": true
+    },
+    {
+      "Scope": "Frozen report/archive copy",
+      "Path": "reports\\implementation-16b.md",
+      "Passed": true
+    },
+    {
+      "Scope": "Frozen report/archive copy",
+      "Path": "reports\\implementation-16.md",
+      "Passed": true
+    },
+    {
+      "Scope": "Frozen report/archive copy",
+      "Path": "reviewed-source.zip",
+      "Passed": true
+    },
+    {
+      "Scope": "Original native bytes",
+      "Path": "administrator-account-modal-default1000.jpg",
+      "Passed": true
+    },
+    {
+      "Scope": "Original native bytes",
+      "Path": "administrator-allocation-position-open.jpg",
+      "Passed": true
+    },
+    {
+      "Scope": "Original native bytes",
+      "Path": "administrator-allocation-product-open.jpg",
+      "Passed": true
+    },
+    {
+      "Scope": "Original native bytes",
+      "Path": "administrator-locker-A2-entry-save-cancel.jpg",
+      "Passed": true
+    },
+    {
+      "Scope": "Original native bytes",
+      "Path": "administrator-supervision.jpg",
+      "Passed": true
+    },
+    {
+      "Scope": "Original native bytes",
+      "Path": "corrected-stock-note-native-1080x1872.jpg",
+      "Passed": true
+    },
+    {
+      "Scope": "Original native bytes",
+      "Path": "operator-spring-save-cancel-round-controls.jpg",
+      "Passed": true
+    },
+    {
+      "Scope": "Original native bytes",
+      "Path": "retained-stock-scroll-S16-draft-preserved.jpg",
+      "Passed": true
+    },
+    {
+      "Scope": "Original native bytes",
+      "Path": "superuser-account-modal-four-roles.jpg",
+      "Passed": true
+    },
+    {
+      "Scope": "Reference original bytes",
+      "Path": "print1.png",
+      "Passed": true
+    },
+    {
+      "Scope": "Reference original bytes",
+      "Path": "print2.png",
+      "Passed": true
+    },
+    {
+      "Scope": "Reference original bytes",
+      "Path": "print3.png",
+      "Passed": true
+    },
+    {
+      "Scope": "Reference original bytes",
+      "Path": "print4.png",
+      "Passed": true
+    },
+    {
+      "Scope": "Reference original bytes",
+      "Path": "print5.png",
+      "Passed": true
+    },
+    {
+      "Scope": "Reference original bytes",
+      "Path": "print6.png",
+      "Passed": true
+    },
+    {
+      "Scope": "Normal launcher inspected, not executed",
+      "Path": "Start Demo.cmd",
+      "Passed": true
+    }
+  ],
+  "UniqueGuideAndGalleryLinks": 20,
+  "MissingLinks": [],
+  "PrivateDataFiles": 0,
+  "LauncherExecuted": false,
+  "IndependentDisposition": "ACCEPTED_SCOPED_FOCUSED16B_WITH_IMMUTABLE16_FUNCTIONAL_EVIDENCE",
+  "EvidenceScope": "Original16 functional/native execution plus additive focused16b readonly correction; no historical score aggregation."
+}

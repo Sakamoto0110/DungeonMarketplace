@@ -1,0 +1,93 @@
+{
+  "Utc": "2026-11-25T22:00:38.6226561+00:00",
+  "OwnedRuntime": [],
+  "Runs": [
+    {
+      "Run": "import-fence11",
+      "Application": {
+        "Utc": "2026-11-25T18:59:03.0296549-03:00",
+        "ConsumerPid": 9644,
+        "CleanupCompletedBeforeWatchdogShutdown": true,
+        "PendingWorkers": 0,
+        "OpenProviderSessions": 0
+      },
+      "Launcher": {
+        "Utc": "2026-11-25T18:59:05.9280008-03:00",
+        "InitialPid": 9644,
+        "InitialExitCode": 0,
+        "ObservedTargetPids": [
+          9644
+        ],
+        "ObservedHostPids": [
+          23032
+        ],
+        "EmulatorPid": null,
+        "FamilyClosed": true,
+        "EmulatorStoppedAfterFamilyClosed": false,
+        "RemainingExactFamily": [],
+        "RawClrStreamsPersisted": false,
+        "SafeStreams": [
+          {
+            "Pid": 9644,
+            "Stream": "stdout",
+            "Complete": true,
+            "RawContentSuppressed": true,
+            "CharacterCount": 0
+          },
+          {
+            "Pid": 9644,
+            "Stream": "stderr",
+            "Complete": true,
+            "RawContentSuppressed": true,
+            "CharacterCount": 0
+          }
+        ]
+      }
+    },
+    {
+      "Run": "import-valid11",
+      "Application": {
+        "Utc": "2026-11-25T18:59:08.456954-03:00",
+        "ConsumerPid": 28492,
+        "CleanupCompletedBeforeWatchdogShutdown": true,
+        "PendingWorkers": 0,
+        "OpenProviderSessions": 0
+      },
+      "Launcher": {
+        "Utc": "2026-11-25T18:59:11.0219683-03:00",
+        "InitialPid": 28492,
+        "InitialExitCode": 0,
+        "ObservedTargetPids": [
+          28492
+        ],
+        "ObservedHostPids": [
+          32840
+        ],
+        "EmulatorPid": null,
+        "FamilyClosed": true,
+        "EmulatorStoppedAfterFamilyClosed": false,
+        "RemainingExactFamily": [],
+        "RawClrStreamsPersisted": false,
+        "SafeStreams": [
+          {
+            "Pid": 28492,
+            "Stream": "stdout",
+            "Complete": true,
+            "RawContentSuppressed": true,
+            "CharacterCount": 0
+          },
+          {
+            "Pid": 28492,
+            "Stream": "stderr",
+            "Complete": true,
+            "RawContentSuppressed": true,
+            "CharacterCount": 0
+          }
+        ]
+      }
+    }
+  ],
+  "ProductToolsTestsContractsFrozen": true,
+  "RuntimeReleasedToRootAndJudge": true,
+  "Scope": "Implementer runtime/provider/UI work complete; source/publication immutable. Independent judge receives sole runtime; implementer additive evidence only."
+}

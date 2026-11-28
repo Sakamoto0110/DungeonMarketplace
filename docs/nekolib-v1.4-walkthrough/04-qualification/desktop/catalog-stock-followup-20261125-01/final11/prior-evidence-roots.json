@@ -1,0 +1,26 @@
+[
+  {
+    "Path": "qualification/desktop/catalog-stock-followup-20261125-01/final10/packet-seal.json",
+    "Sha256": "AFB9A3CDACF94AAAF59A908A06BBF2B9D74DD22E7FDE2B34B3E121FC7E885D96"
+  },
+  {
+    "Path": "qualification/desktop/catalog-stock-followup-20261125-01/final10/evidence-manifest.json",
+    "Sha256": "BECB717A51FD13DADD81299B3BD6351AC685CF7829E19D5C760640859F6B7196"
+  },
+  {
+    "Path": "qualification/desktop/catalog-stock-followup-20261125-01/final10/source-manifest.json",
+    "Sha256": "D10DCCCC7B27D52985A051991656117EB4786E25CF397CB6D4344E1ABCE29633"
+  },
+  {
+    "Path": "qualification/desktop/catalog-stock-followup-20261125-01/final10/output-manifest.json",
+    "Sha256": "F96DA94629F7EDDCA908F2DD05C806CE4C89E66DB35183E2649190ADBF494DB3"
+  },
+  {
+    "Path": "qualification/desktop/catalog-stock-followup-20261125-01/normal01/scenario-results.json",
+    "Sha256": "D8976AA976A785771F50B726B69DAD5655C82274621B8DB04F7CA60CA3A1CC59"
+  },
+  {
+    "Path": "qualification/desktop/catalog-stock-followup-20261125-01/final10-captures/scenario-results.json",
+    "Sha256": "FB3B060F953EFBF8B76224957E1F801E559084337A3FE0E1AF175D11662D7BD9"
+  }
+]

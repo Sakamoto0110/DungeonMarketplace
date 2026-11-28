@@ -1,0 +1,27 @@
+{
+  "Passed": true,
+  "Before": "39FE32D3530E373D50EA48E9F31326C1F8E774E3BA8D1AA62FCA218FA46A5B30",
+  "After": "39FE32D3530E373D50EA48E9F31326C1F8E774E3BA8D1AA62FCA218FA46A5B30",
+  "Result": {
+    "Passed": true,
+    "Cells": 25,
+    "SharedCommandInstances": 1,
+    "RuntimeParameterType": "DungeonMarketplace.Core.SlotSnapshot",
+    "NullWrongTypeAndClonedStaleNoEffect": true,
+    "ValidSelectedIdentity": {
+      "SlotId": "61501834-f9b4-4175-adeb-16899acda5ed",
+      "Label": "A4",
+      "ProductId": "049a5fe2-d0dd-4769-b453-28abc56d24dc",
+      "ExemplarId": "656093cd-59be-4619-ba18-4f98a734c4e8"
+    },
+    "ValidTarget": true,
+    "InactiveNoEffect": true,
+    "PreviousLoadSnapshotNoEffect": true,
+    "ReenteredCurrentTarget": true,
+    "Input": "Programmatic actual WPF ICommand.Execute; native capture is separate",
+    "BusinessCommands": 0
+  },
+  "DevelopmentTools": false,
+  "ActuationTx": 0,
+  "Scope": "Normal DevOFF application, existing separate functional fixture, actual WPF command/Back/reentry paths; programmatic selection, native screenshot separately attributed."
+}

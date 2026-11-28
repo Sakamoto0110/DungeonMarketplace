@@ -1,0 +1,55 @@
+{
+  "Utc": "2026-11-26T00:20:42.4076427+00:00",
+  "RuntimeReleased": true,
+  "ProductToolsTestsFrozen": true,
+  "OwnedRuntime": [],
+  "ApplicationCleanup": {
+    "Utc": "2026-11-25T21:16:59.4416391-03:00",
+    "ConsumerPid": 41268,
+    "CleanupCompletedBeforeWatchdogShutdown": true,
+    "PendingWorkers": 0,
+    "OpenProviderSessions": 0
+  },
+  "LauncherClosure": {
+    "Utc": "2026-11-25T21:17:02.1891887-03:00",
+    "InitialPid": 41268,
+    "InitialExitCode": 0,
+    "ObservedTargetPids": [
+      41268
+    ],
+    "ObservedHostPids": [
+      36156
+    ],
+    "EmulatorPid": null,
+    "FamilyClosed": true,
+    "EmulatorStoppedAfterFamilyClosed": false,
+    "RemainingExactFamily": [],
+    "RawClrStreamsPersisted": false,
+    "SafeStreams": [
+      {
+        "Pid": 41268,
+        "Stream": "stdout",
+        "Complete": true,
+        "RawContentSuppressed": true,
+        "CharacterCount": 0
+      },
+      {
+        "Pid": 41268,
+        "Stream": "stderr",
+        "Complete": true,
+        "RawContentSuppressed": true,
+        "CharacterCount": 0
+      }
+    ]
+  },
+  "EngineExperimentClosure": {
+    "Utc": "2026-11-25T21:11:56.1701378-03:00",
+    "OwnedEmulatorPid": 44648,
+    "Closed": true,
+    "ProbeExit": 0,
+    "Remaining": []
+  },
+  "AccessLockFiles": [],
+  "SharedSqlStopped": false,
+  "NoFurtherProviderOrRuntimeUse": true
+}

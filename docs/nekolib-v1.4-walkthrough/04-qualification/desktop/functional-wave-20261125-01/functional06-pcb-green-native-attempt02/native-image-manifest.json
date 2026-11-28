@@ -1,0 +1,32 @@
+[
+  {
+    "File": "pcb-a-after-expiry.jpg",
+    "Bytes": 123341,
+    "Sha256": "2EA728AF71F725F0F5207E692F17E9766E2052659023B9C4B54BD43299E749CB"
+  },
+  {
+    "File": "pcb-a-before.jpg",
+    "Bytes": 123331,
+    "Sha256": "6DC69873F8462823C9A5CB9AED4E71F7031FD5132A8698820B782F0E38E12727"
+  },
+  {
+    "File": "pcb-a-during.jpg",
+    "Bytes": 123511,
+    "Sha256": "949A34E055BE2735B599DBCF4055075900A67171F79AA03B63858C43FB41D6A6"
+  },
+  {
+    "File": "pcb-b-after-expiry.jpg",
+    "Bytes": 65204,
+    "Sha256": "0B38A17689CAD8C5F08AD3EE6FE6FF9D068FC57B70552B4C7548805248CE029B"
+  },
+  {
+    "File": "pcb-b-before.jpg",
+    "Bytes": 65241,
+    "Sha256": "3A1517A2D5117EA7A2AF42C84743BEF401888DB194E2529B74A3213655BD0B0C"
+  },
+  {
+    "File": "pcb-b-during.jpg",
+    "Bytes": 70791,
+    "Sha256": "423DF4A89708494F18F9C919B4FC9FB0F2F8CD610C1562EF7864E6BF04C20753"
+  }
+]

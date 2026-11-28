@@ -1,0 +1,230 @@
+[
+  {
+    "Attempt": "exact04-populate-attempt01",
+    "Passed": true,
+    "Cases": 0,
+    "Assertion": null
+  },
+  {
+    "Attempt": "exact04-purchase-attempt01",
+    "Passed": false,
+    "Cases": 0,
+    "Assertion": "Three Spring units fulfilled"
+  },
+  {
+    "Attempt": "functional01-business-attempt01",
+    "Passed": false,
+    "Cases": 8,
+    "Assertion": "spring-three-real-units"
+  },
+  {
+    "Attempt": "functional02-business-attempt01",
+    "Passed": true,
+    "Cases": 22,
+    "Assertion": null
+  },
+  {
+    "Attempt": "functional02-offline-attempt01",
+    "Passed": true,
+    "Cases": 6,
+    "Assertion": null
+  },
+  {
+    "Attempt": "functional02-reopen-sync-attempt01",
+    "Passed": true,
+    "Cases": 4,
+    "Assertion": null
+  },
+  {
+    "Attempt": "functional03-stocked-ui-attempt01",
+    "Passed": true,
+    "Cases": 9,
+    "Assertion": null
+  },
+  {
+    "Attempt": "functional04-idle-native-attempt01",
+    "Passed": true,
+    "Cases": 6,
+    "Assertion": null
+  },
+  {
+    "Attempt": "functional06-actual-ack-crash-attempt01",
+    "Passed": true,
+    "Cases": 9,
+    "Assertion": null
+  },
+  {
+    "Attempt": "functional06-adverse-populate-attempt01",
+    "Passed": true,
+    "Cases": 0,
+    "Assertion": null
+  },
+  {
+    "Attempt": "functional06-auth-races-attempt01",
+    "Passed": true,
+    "Cases": 2,
+    "Assertion": null
+  },
+  {
+    "Attempt": "functional06-empty-test-attempt01",
+    "Passed": true,
+    "Cases": 9,
+    "Assertion": null
+  },
+  {
+    "Attempt": "functional06-failed-incident-output-attempt01",
+    "Passed": false,
+    "Cases": 2,
+    "Assertion": "failed-incident-output-observed-safely"
+  },
+  {
+    "Attempt": "functional06-failed-incident-output-attempt02",
+    "Passed": true,
+    "Cases": 2,
+    "Assertion": null
+  },
+  {
+    "Attempt": "functional06-fault-gates-enabled-attempt01",
+    "Passed": true,
+    "Cases": 12,
+    "Assertion": null
+  },
+  {
+    "Attempt": "functional06-fault-gates-unmarked-attempt01",
+    "Passed": true,
+    "Cases": 12,
+    "Assertion": null
+  },
+  {
+    "Attempt": "functional06-final-fault-authority-enabled01",
+    "Passed": true,
+    "Cases": 24,
+    "Assertion": null
+  },
+  {
+    "Attempt": "functional06-final-fault-authority-unmarked01",
+    "Passed": true,
+    "Cases": 24,
+    "Assertion": null
+  },
+  {
+    "Attempt": "functional06-idle-staff-unknown-attempt01",
+    "Passed": true,
+    "Cases": 8,
+    "Assertion": null
+  },
+  {
+    "Attempt": "functional06-late-purchase-attempt01",
+    "Passed": true,
+    "Cases": 9,
+    "Assertion": null
+  },
+  {
+    "Attempt": "functional06-modal-negative-attempt01",
+    "Passed": true,
+    "Cases": 1,
+    "Assertion": null
+  },
+  {
+    "Attempt": "functional06-navigation-errors-attempt01",
+    "Passed": true,
+    "Cases": 9,
+    "Assertion": null
+  },
+  {
+    "Attempt": "functional06-observers-absent-attempt01",
+    "Passed": true,
+    "Cases": 4,
+    "Assertion": null
+  },
+  {
+    "Attempt": "functional06-observers-enabled-attempt01",
+    "Passed": true,
+    "Cases": 6,
+    "Assertion": null
+  },
+  {
+    "Attempt": "functional06-pcb-green-native-attempt01",
+    "Passed": false,
+    "Cases": 1,
+    "Assertion": "Native board capture gate not released"
+  },
+  {
+    "Attempt": "functional06-pcb-green-native-attempt02",
+    "Passed": true,
+    "Cases": 6,
+    "Assertion": null
+  },
+  {
+    "Attempt": "functional06-pending-external-kill-attempt01",
+    "Passed": true,
+    "Cases": 5,
+    "Assertion": null
+  },
+  {
+    "Attempt": "functional06-pending-ui-fatal-attempt01",
+    "Passed": true,
+    "Cases": 5,
+    "Assertion": null
+  },
+  {
+    "Attempt": "functional06-pending-ui-fatal-telemetry-attempt03",
+    "Passed": true,
+    "Cases": 5,
+    "Assertion": null
+  },
+  {
+    "Attempt": "functional06-receive-io-error01",
+    "Passed": true,
+    "Cases": 13,
+    "Assertion": null
+  },
+  {
+    "Attempt": "functional06-receive-no-reply01",
+    "Passed": true,
+    "Cases": 13,
+    "Assertion": null
+  },
+  {
+    "Attempt": "functional06-staff-operations-attempt01",
+    "Passed": false,
+    "Cases": 5,
+    "Assertion": "Service result Validation"
+  },
+  {
+    "Attempt": "functional06-staff-operations-attempt02",
+    "Passed": true,
+    "Cases": 8,
+    "Assertion": null
+  },
+  {
+    "Attempt": "functional06-status5000-native-attempt01",
+    "Passed": false,
+    "Cases": 5,
+    "Assertion": "Native capture gate not released: auto-red"
+  },
+  {
+    "Attempt": "functional06-status5000-native-attempt02",
+    "Passed": true,
+    "Cases": 17,
+    "Assertion": null
+  },
+  {
+    "Attempt": "functional06-status5000-observers-absent01",
+    "Passed": true,
+    "Cases": 9,
+    "Assertion": null
+  },
+  {
+    "Attempt": "functional06-surfaces-attempt01",
+    "Passed": false,
+    "Cases": 3,
+    "Assertion": "popover-focus-loss-dismissal"
+  },
+  {
+    "Attempt": "functional06-surfaces-attempt02",
+    "Passed": true,
+    "Cases": 6,
+    "Assertion": null
+  }
+]

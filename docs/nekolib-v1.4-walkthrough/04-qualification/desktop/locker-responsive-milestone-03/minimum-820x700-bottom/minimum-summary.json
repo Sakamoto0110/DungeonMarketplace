@@ -1,0 +1,66 @@
+{
+  "Utc": "2026-11-25T12:26:36.1627868+00:00",
+  "OuterSize": "820x700",
+  "ClientWidth": 804,
+  "ClientHeight": 661,
+  "Native": {
+    "Stage": "LockerSelectedBeforeNativeScreenshot",
+    "Utc": "2026-11-25T09:24:50.1869032-03:00",
+    "Pid": 37864,
+    "Hwnd": 1052228,
+    "Left": 2700,
+    "Top": -200,
+    "Right": 3520,
+    "Bottom": 500,
+    "ClientWidth": 804,
+    "ClientHeight": 661,
+    "Dpi": 96,
+    "Visible": true,
+    "IsZoomed": false,
+    "Monitor": {
+      "Left": 2560,
+      "Top": -348,
+      "Right": 3640,
+      "Bottom": 1572
+    },
+    "WorkArea": {
+      "Left": 2560,
+      "Top": -348,
+      "Right": 3640,
+      "Bottom": 1524
+    },
+    "RestoreLeft": 2700,
+    "RestoreTop": -200
+  },
+  "Grid": {
+    "Left": 24,
+    "Top": -184,
+    "Width": 739,
+    "Height": 220,
+    "FullyInPage": false
+  },
+  "Sheet": {
+    "Left": 28,
+    "Top": 71,
+    "Width": 731,
+    "Height": 201,
+    "FullyInPage": true
+  },
+  "Action": {
+    "Left": 559,
+    "Top": 288,
+    "Width": 200,
+    "Height": 57,
+    "FullyInPage": true
+  },
+  "ScrollOffset": 271,
+  "ScrollableHeight": 271,
+  "AllStringButtonLabelsFit": true,
+  "ButtonCount": 32,
+  "CapturePixels": {
+    "Width": 806,
+    "Height": 693
+  },
+  "CaptureSha256": "D6F62522A057860487DDDEAFE7A48486B8F74E37228AFD3B836E30B2BAF09068",
+  "Scope": "Review-only resize and programmatic ScrollToEnd on the actual native window; no user-input scrolling equivalence claimed"
+}

@@ -1,0 +1,155 @@
+{
+  "Utc": "2026-11-28T06:26:39.9621975Z",
+  "HistoryBusiness": [
+    {
+      "Name": "AccountRow",
+      "Unchanged": true,
+      "Rows": 6
+    },
+    {
+      "Name": "LedgerRow",
+      "Unchanged": true,
+      "Rows": 7
+    },
+    {
+      "Name": "HoldRow",
+      "Unchanged": true,
+      "Rows": 6
+    },
+    {
+      "Name": "PurchaseRow",
+      "Unchanged": true,
+      "Rows": 4
+    },
+    {
+      "Name": "UnitRow",
+      "Unchanged": true,
+      "Rows": 6
+    },
+    {
+      "Name": "AttemptRow",
+      "Unchanged": true,
+      "Rows": 5
+    },
+    {
+      "Name": "MovementRow",
+      "Unchanged": true,
+      "Rows": 7
+    },
+    {
+      "Name": "ResolutionRow",
+      "Unchanged": true,
+      "Rows": 0
+    },
+    {
+      "Name": "ProductRow",
+      "Unchanged": true,
+      "Rows": 2
+    },
+    {
+      "Name": "ExemplarRow",
+      "Unchanged": true,
+      "Rows": 1
+    }
+  ],
+  "HistoryAccounts": 6,
+  "HistoryLedger": 7,
+  "HistoryLedgerSum": 966.0,
+  "HistoryOutboxBefore": 84,
+  "HistoryOutboxAfter": 86,
+  "HistorySqlReceiptsBefore": 76,
+  "HistorySqlReceiptsAfter": 86,
+  "HistoryPending": 0,
+  "NewNormalEvents": [
+    {
+      "EventId": "5db204a1-2273-46c2-aeb3-2d7275173423",
+      "TransactionId": "dfe592ff-bc8a-4409-b3cd-bbdfa4d9e406",
+      "StreamId": "slot:0aa4dcd4-21bc-4338-a349-4a7ba4ed78cd",
+      "StreamVersion": 10,
+      "EventType": "ConservativeReuseDeadline",
+      "OperationId": "df4ad5ad-6dff-4387-b4a2-fe732eb4d911",
+      "PayloadHash": "6592927c8de65750d5da71e44ae09a50d5460e16eebe51a7041a069d42f01939",
+      "State": 2,
+      "Attempts": 1
+    },
+    {
+      "EventId": "a09dbfcb-f088-4f60-9cd2-e1b1cdbf67e1",
+      "TransactionId": "dfe592ff-bc8a-4409-b3cd-bbdfa4d9e406",
+      "StreamId": "slot:a0712b0c-ab3f-4e55-bea8-310c4085aaea",
+      "StreamVersion": 11,
+      "EventType": "ConservativeReuseDeadline",
+      "OperationId": "df4ad5ad-6dff-4387-b4a2-fe732eb4d911",
+      "PayloadHash": "cac8cb938c828c5b22a8dec3359c02d1156f8fcb5c7f6d95712102117dcab504",
+      "State": 2,
+      "Attempts": 1
+    }
+  ],
+  "ReceiptMismatches": [],
+  "RetainedSelectedSetsUnchanged": true,
+  "RetainedAccounts": 213,
+  "RetainedOutbox": 342,
+  "RetainedReceipts": 342,
+  "ProtectedFiles": [
+    {
+      "Fixture": "functional-history-20261128-01",
+      "Path": "fresh-demo.dpapi",
+      "Sha256": "5D1AC15D444427818EB8ACFD9FFEC1A24A9C325E997D646DBC930948328D168B",
+      "Unchanged": true
+    },
+    {
+      "Fixture": "functional-history-20261128-01",
+      "Path": "identity.dpapi",
+      "Sha256": "44C4DB896791C25493C6C72667B1D5DA14CF43EDE50C664098043A45C83A5C82",
+      "Unchanged": true
+    },
+    {
+      "Fixture": "functional-history-20261128-01",
+      "Path": "synthetic-account.dpapi",
+      "Sha256": "7E21F960A5AF8B1BA50FACDDAEA126A8619B1E5FD6569D5660774445CE02D5BA",
+      "Unchanged": true
+    },
+    {
+      "Fixture": "functional-popup-accounts-20261128-01",
+      "Path": "fresh-demo.dpapi",
+      "Sha256": "6A0E9969B20DA5AF0005CC924FA59EB573D220AB4052DF378C989897FFE3A5B3",
+      "Unchanged": true
+    },
+    {
+      "Fixture": "functional-popup-accounts-20261128-01",
+      "Path": "identity.dpapi",
+      "Sha256": "7ED695C4BD68450B6FDEB28ED4AFDADDE0CA21EC8BACFF0654F3F54016E4B357",
+      "Unchanged": true
+    },
+    {
+      "Fixture": "functional-popup-accounts-20261128-01",
+      "Path": "synthetic-account.dpapi",
+      "Sha256": "3B7E415E4198568FB394CD6FCD0D6C6F8DEB015B5ED1C12799F7B3A6031132B0",
+      "Unchanged": true
+    }
+  ],
+  "ExclusiveFiles": [
+    {
+      "Fixture": "functional-history-20261128-01",
+      "File": "marketplace.accdb",
+      "ExclusiveOpen": true
+    },
+    {
+      "Fixture": "functional-history-20261128-01",
+      "File": "marketplace.accdb.writer.lock",
+      "ExclusiveOpen": true
+    },
+    {
+      "Fixture": "functional-popup-accounts-20261128-01",
+      "File": "marketplace.accdb",
+      "ExclusiveOpen": true
+    },
+    {
+      "Fixture": "functional-popup-accounts-20261128-01",
+      "File": "marketplace.accdb.writer.lock",
+      "ExclusiveOpen": true
+    }
+  ],
+  "BridgeLeaseDeleted": true,
+  "Runtime": [],
+  "Scope": "Own97MCP calls:45role/navigation+28History+10readonly supplementary+10protocol/expiry+3sync+1close. UI display bug stops affected acceptance. No new finance/stock/toggle/actuation; one normal sync and normal startup conservative lease events reconciled."
+}

@@ -1,0 +1,976 @@
+{
+  "Utc": "2026-11-25T14:31:29.3588046+00:00",
+  "Scope": "Read-only saved basic dispatcher/worker/forced-exit evidence and finalized external observer review; excludes all ongoing hang/negative/adverse cases, moving product, app/build/UI/providers",
+  "Cases": [
+    {
+      "Scene": "functional05-dispatcher-fatal-attempt01",
+      "Kind": "DispatcherFatal",
+      "OperationId": "d9aa025c-759d-4873-b4b0-6d8a4ed14243",
+      "OldPid": 13112,
+      "ReplacementPid": 40112,
+      "HostBefore": [
+        16704
+      ],
+      "HostAfter": [
+        16704
+      ],
+      "EmulatorPid": 38472,
+      "TargetPath": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\work\\desktop-publish\\fresh-demo-functional-candidate-05\\DungeonMarketplace.Desktop.exe",
+      "TargetPathUnchanged": true,
+      "OwnershipTargetPidsMatch": true,
+      "RuntimeAndBitness": {
+        "OldRuntime": ".NET 9.0.22",
+        "NewRuntime": ".NET 9.0.22",
+        "OldArchitecture": "X64",
+        "NewArchitecture": "X64"
+      },
+      "OldHostChild": 13112,
+      "NewHostChild": 40112,
+      "AttachedInitialPid": 13112,
+      "RestartCountBefore": 0,
+      "RestartCountAfter": 1,
+      "RawRestartReason": "startup",
+      "HostLastExitCode": -532462766,
+      "LauncherInitialExitCode": null,
+      "Anonymous": true,
+      "FaultReplayed": false,
+      "OldActuationCommands": 0.0,
+      "ReplacementActuationCommands": 0.0,
+      "ReplacementProbes": 2.0,
+      "ReplacementSerialRows": 4,
+      "NonProbeReplacementRows": 0,
+      "MarkerOperationMatches": true,
+      "MarkerPidMatches": true,
+      "MarkerOrder": true,
+      "DurableAdmissionAudit": "Not present in currently assigned marker/runtime files; persisted authorization/atomicity remains pending",
+      "NativeObserver": {
+        "Path": "observer-tool\\functional05-fault-dispatcher\\native-observation.json",
+        "Sha256": "B31394D9154F678E6F9BA94FE5AC726288809F267759DB369A337919607AD410",
+        "HookInstalled": true,
+        "DpiContext": true,
+        "ShowCount": 2,
+        "ObservedShowPids": [
+          13112,
+          40112
+        ],
+        "PidsMatch": true,
+        "OldHwndMatches": true,
+        "NewHwndMatches": true,
+        "AllShowMaximizedOnTarget": true,
+        "FrameWorkAreaMatches": true,
+        "MaxOneObserved": true,
+        "IdentityResolutionFailures": 3023,
+        "SampleCount": 2699,
+        "NativeApplicationWmShowCount": 0,
+        "ReplacementContentRendered": {
+          "Stage": "ContentRendered",
+          "Utc": "2026-11-25T11:06:59.3919307-03:00",
+          "Pid": 40112,
+          "Hwnd": 3870690,
+          "Left": 2552,
+          "Top": -356,
+          "Right": 3648,
+          "Bottom": 1532,
+          "ClientWidth": 1080,
+          "ClientHeight": 1849,
+          "Dpi": 96,
+          "Visible": true,
+          "IsZoomed": true,
+          "Monitor": {
+            "Left": 2560,
+            "Top": -348,
+            "Right": 3640,
+            "Bottom": 1572
+          },
+          "WorkArea": {
+            "Left": 2560,
+            "Top": -348,
+            "Right": 3640,
+            "Bottom": 1524
+          },
+          "RestoreLeft": 2700,
+          "RestoreTop": -200
+        },
+        "FirstShows": [
+          {
+            "Utc": "2026-11-25T11:06:49.0260898-03:00",
+            "NativeEventTimeMs": 69644859,
+            "Event": "SHOW",
+            "IsRootWindow": true,
+            "IsUnowned": true,
+            "Visible": true,
+            "Pid": 13112,
+            "ProcessStartUtc": "2026-11-25T14:06:46.6495267Z",
+            "Executable": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\work\\desktop-publish\\fresh-demo-functional-candidate-05\\DungeonMarketplace.Desktop.exe",
+            "Hwnd": 3083764,
+            "RectRead": true,
+            "Left": 2552,
+            "Top": -356,
+            "Right": 3648,
+            "Bottom": 1532,
+            "Dpi": 96,
+            "IsZoomed": true,
+            "MonitorHandle": 131073,
+            "IsTargetMonitor": true,
+            "MonitorInfoRead": true,
+            "MonitorBounds": {
+              "Left": 2560,
+              "Top": -348,
+              "Right": 3640,
+              "Bottom": 1572
+            },
+            "WorkArea": {
+              "Left": 2560,
+              "Top": -348,
+              "Right": 3640,
+              "Bottom": 1524
+            },
+            "ExtendedFrameRead": true,
+            "ExtendedFrameBounds": {
+              "Left": 2560,
+              "Top": -348,
+              "Right": 3640,
+              "Bottom": 1524
+            },
+            "NativeRectCoversWorkArea": true,
+            "ExtendedFrameMatchesWorkArea": true,
+            "WindowPlacementRead": true,
+            "WindowPlacementShowCommand": 3,
+            "NormalPlacementWorkspaceRaw": {
+              "Left": 2700,
+              "Top": -200,
+              "Right": 3800,
+              "Bottom": 700
+            }
+          },
+          {
+            "Utc": "2026-11-25T11:06:59.1384549-03:00",
+            "NativeEventTimeMs": 69654968,
+            "Event": "SHOW",
+            "IsRootWindow": true,
+            "IsUnowned": true,
+            "Visible": true,
+            "Pid": 40112,
+            "ProcessStartUtc": "2026-11-25T14:06:58.1116305Z",
+            "Executable": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\work\\desktop-publish\\fresh-demo-functional-candidate-05\\DungeonMarketplace.Desktop.exe",
+            "Hwnd": 3870690,
+            "RectRead": true,
+            "Left": 2552,
+            "Top": -356,
+            "Right": 3648,
+            "Bottom": 1532,
+            "Dpi": 96,
+            "IsZoomed": true,
+            "MonitorHandle": 131073,
+            "IsTargetMonitor": true,
+            "MonitorInfoRead": true,
+            "MonitorBounds": {
+              "Left": 2560,
+              "Top": -348,
+              "Right": 3640,
+              "Bottom": 1572
+            },
+            "WorkArea": {
+              "Left": 2560,
+              "Top": -348,
+              "Right": 3640,
+              "Bottom": 1524
+            },
+            "ExtendedFrameRead": true,
+            "ExtendedFrameBounds": {
+              "Left": 2560,
+              "Top": -348,
+              "Right": 3640,
+              "Bottom": 1524
+            },
+            "NativeRectCoversWorkArea": true,
+            "ExtendedFrameMatchesWorkArea": true,
+            "WindowPlacementRead": true,
+            "WindowPlacementShowCommand": 3,
+            "NormalPlacementWorkspaceRaw": {
+              "Left": 2700,
+              "Top": -200,
+              "Right": 3800,
+              "Bottom": 700
+            }
+          }
+        ]
+      },
+      "Closure": {
+        "FamilyClosed": true,
+        "EmulatorStoppedAfterFamilyClosed": true,
+        "RemainingExactFamilyCount": 0,
+        "CleanupPidMatches": true,
+        "CleanupBeforeWatchdog": true,
+        "PendingWorkers": 0,
+        "OpenProviderSessions": 0
+      },
+      "Redaction": {
+        "ScanPassed": true,
+        "SeedCount": 3,
+        "FilesScanned": 23,
+        "LeakPaths": [],
+        "DumpPaths": [],
+        "ReportedRedactionPaths": [
+          "work\\fresh-demo\\functional-20261125-01\\operations\\crashes\\crash-2026-11-25_14-06-49-751Z\\crash.txt"
+        ],
+        "ScanScope": "Random synthetic seed values decrypted only in memory; values not printed or persisted here; runtime text roots only",
+        "RawClrStreamsPersisted": false,
+        "SafeStreamRecords": 4,
+        "UnsuppressedSafeStreams": 0,
+        "IncompleteSafeStreams": 0,
+        "OldStderrCharacterCount": 2905,
+        "SeedBlobDecryptedByJudge": false
+      },
+      "IdentityLimit": "Declared candidate05 path and process associations; final source/output freeze and own runtime replay remain pending"
+    },
+    {
+      "Scene": "functional05-worker-fatal-attempt01",
+      "Kind": "WorkerFatal",
+      "OperationId": "3d6f4e3e-05c0-4e18-ba92-e95df0539c10",
+      "OldPid": 33848,
+      "ReplacementPid": 39952,
+      "HostBefore": [
+        40808
+      ],
+      "HostAfter": [
+        40808
+      ],
+      "EmulatorPid": 38648,
+      "TargetPath": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\work\\desktop-publish\\fresh-demo-functional-candidate-05\\DungeonMarketplace.Desktop.exe",
+      "TargetPathUnchanged": true,
+      "OwnershipTargetPidsMatch": true,
+      "RuntimeAndBitness": {
+        "OldRuntime": ".NET 9.0.22",
+        "NewRuntime": ".NET 9.0.22",
+        "OldArchitecture": "X64",
+        "NewArchitecture": "X64"
+      },
+      "OldHostChild": 33848,
+      "NewHostChild": 39952,
+      "AttachedInitialPid": 33848,
+      "RestartCountBefore": 0,
+      "RestartCountAfter": 1,
+      "RawRestartReason": "startup",
+      "HostLastExitCode": -532462766,
+      "LauncherInitialExitCode": -532462766,
+      "Anonymous": true,
+      "FaultReplayed": false,
+      "OldActuationCommands": 0.0,
+      "ReplacementActuationCommands": 0.0,
+      "ReplacementProbes": 2.0,
+      "ReplacementSerialRows": 4,
+      "NonProbeReplacementRows": 0,
+      "MarkerOperationMatches": true,
+      "MarkerPidMatches": true,
+      "MarkerOrder": true,
+      "DurableAdmissionAudit": "Not present in currently assigned marker/runtime files; persisted authorization/atomicity remains pending",
+      "NativeObserver": {
+        "Path": "observer-tool\\functional05-worker-fatal-attempt01\\native-observation.json",
+        "Sha256": "74531FA684C088445167C010CFF571306C5E6BF13A1E1F6E29C6FD7FA45A1558",
+        "HookInstalled": true,
+        "DpiContext": true,
+        "ShowCount": 2,
+        "ObservedShowPids": [
+          33848,
+          39952
+        ],
+        "PidsMatch": true,
+        "OldHwndMatches": true,
+        "NewHwndMatches": true,
+        "AllShowMaximizedOnTarget": true,
+        "FrameWorkAreaMatches": true,
+        "MaxOneObserved": true,
+        "IdentityResolutionFailures": 736,
+        "SampleCount": 504,
+        "NativeApplicationWmShowCount": 0,
+        "ReplacementContentRendered": {
+          "Stage": "ContentRendered",
+          "Utc": "2026-11-25T11:12:06.6776434-03:00",
+          "Pid": 39952,
+          "Hwnd": 9310056,
+          "Left": 2552,
+          "Top": -356,
+          "Right": 3648,
+          "Bottom": 1532,
+          "ClientWidth": 1080,
+          "ClientHeight": 1849,
+          "Dpi": 96,
+          "Visible": true,
+          "IsZoomed": true,
+          "Monitor": {
+            "Left": 2560,
+            "Top": -348,
+            "Right": 3640,
+            "Bottom": 1572
+          },
+          "WorkArea": {
+            "Left": 2560,
+            "Top": -348,
+            "Right": 3640,
+            "Bottom": 1524
+          },
+          "RestoreLeft": 2700,
+          "RestoreTop": -200
+        },
+        "FirstShows": [
+          {
+            "Utc": "2026-11-25T11:11:58.902108-03:00",
+            "NativeEventTimeMs": 69954734,
+            "Event": "SHOW",
+            "IsRootWindow": true,
+            "IsUnowned": true,
+            "Visible": true,
+            "Pid": 33848,
+            "ProcessStartUtc": "2026-11-25T14:11:57.9395318Z",
+            "Executable": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\work\\desktop-publish\\fresh-demo-functional-candidate-05\\DungeonMarketplace.Desktop.exe",
+            "Hwnd": 6625062,
+            "RectRead": true,
+            "Left": 2552,
+            "Top": -356,
+            "Right": 3648,
+            "Bottom": 1532,
+            "Dpi": 96,
+            "IsZoomed": true,
+            "MonitorHandle": 131073,
+            "IsTargetMonitor": true,
+            "MonitorInfoRead": true,
+            "MonitorBounds": {
+              "Left": 2560,
+              "Top": -348,
+              "Right": 3640,
+              "Bottom": 1572
+            },
+            "WorkArea": {
+              "Left": 2560,
+              "Top": -348,
+              "Right": 3640,
+              "Bottom": 1524
+            },
+            "ExtendedFrameRead": true,
+            "ExtendedFrameBounds": {
+              "Left": 2560,
+              "Top": -348,
+              "Right": 3640,
+              "Bottom": 1524
+            },
+            "NativeRectCoversWorkArea": true,
+            "ExtendedFrameMatchesWorkArea": true,
+            "WindowPlacementRead": true,
+            "WindowPlacementShowCommand": 3,
+            "NormalPlacementWorkspaceRaw": {
+              "Left": 2700,
+              "Top": -200,
+              "Right": 3800,
+              "Bottom": 700
+            }
+          },
+          {
+            "Utc": "2026-11-25T11:12:06.5363648-03:00",
+            "NativeEventTimeMs": 69962390,
+            "Event": "SHOW",
+            "IsRootWindow": true,
+            "IsUnowned": true,
+            "Visible": true,
+            "Pid": 39952,
+            "ProcessStartUtc": "2026-11-25T14:12:05.6357021Z",
+            "Executable": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\work\\desktop-publish\\fresh-demo-functional-candidate-05\\DungeonMarketplace.Desktop.exe",
+            "Hwnd": 9310056,
+            "RectRead": true,
+            "Left": 2552,
+            "Top": -356,
+            "Right": 3648,
+            "Bottom": 1532,
+            "Dpi": 96,
+            "IsZoomed": true,
+            "MonitorHandle": 131073,
+            "IsTargetMonitor": true,
+            "MonitorInfoRead": true,
+            "MonitorBounds": {
+              "Left": 2560,
+              "Top": -348,
+              "Right": 3640,
+              "Bottom": 1572
+            },
+            "WorkArea": {
+              "Left": 2560,
+              "Top": -348,
+              "Right": 3640,
+              "Bottom": 1524
+            },
+            "ExtendedFrameRead": true,
+            "ExtendedFrameBounds": {
+              "Left": 2560,
+              "Top": -348,
+              "Right": 3640,
+              "Bottom": 1524
+            },
+            "NativeRectCoversWorkArea": true,
+            "ExtendedFrameMatchesWorkArea": true,
+            "WindowPlacementRead": true,
+            "WindowPlacementShowCommand": 3,
+            "NormalPlacementWorkspaceRaw": {
+              "Left": 2700,
+              "Top": -200,
+              "Right": 3800,
+              "Bottom": 700
+            }
+          }
+        ]
+      },
+      "Closure": {
+        "FamilyClosed": true,
+        "EmulatorStoppedAfterFamilyClosed": true,
+        "RemainingExactFamilyCount": 0,
+        "CleanupPidMatches": true,
+        "CleanupBeforeWatchdog": true,
+        "PendingWorkers": 0,
+        "OpenProviderSessions": 0
+      },
+      "Redaction": {
+        "ScanPassed": true,
+        "SeedCount": 3,
+        "FilesScanned": 25,
+        "LeakPaths": [],
+        "DumpPaths": [],
+        "ReportedRedactionPaths": [
+          "work\\fresh-demo\\functional-20261125-01\\operations\\crashes\\crash-2026-11-25_14-06-49-751Z\\crash.txt",
+          "work\\fresh-demo\\functional-20261125-01\\operations\\crashes\\crash-2026-11-25_14-11-59-496Z\\crash.txt"
+        ],
+        "ScanScope": "Random synthetic seed values decrypted only in memory; values not printed or persisted here; runtime text roots only",
+        "RawClrStreamsPersisted": false,
+        "SafeStreamRecords": 4,
+        "UnsuppressedSafeStreams": 0,
+        "IncompleteSafeStreams": 0,
+        "OldStderrCharacterCount": 657,
+        "SeedBlobDecryptedByJudge": false
+      },
+      "IdentityLimit": "Declared candidate05 path and process associations; final source/output freeze and own runtime replay remain pending"
+    },
+    {
+      "Scene": "functional05-forced-exit-attempt01",
+      "Kind": "ForcedExit",
+      "OperationId": "b5e56041-e156-432c-914d-e107a198e471",
+      "OldPid": 25612,
+      "ReplacementPid": 41860,
+      "HostBefore": [
+        5984
+      ],
+      "HostAfter": [
+        5984
+      ],
+      "EmulatorPid": 2540,
+      "TargetPath": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\work\\desktop-publish\\fresh-demo-functional-candidate-05\\DungeonMarketplace.Desktop.exe",
+      "TargetPathUnchanged": true,
+      "OwnershipTargetPidsMatch": true,
+      "RuntimeAndBitness": {
+        "OldRuntime": ".NET 9.0.22",
+        "NewRuntime": ".NET 9.0.22",
+        "OldArchitecture": "X64",
+        "NewArchitecture": "X64"
+      },
+      "OldHostChild": 25612,
+      "NewHostChild": 41860,
+      "AttachedInitialPid": 25612,
+      "RestartCountBefore": 0,
+      "RestartCountAfter": 1,
+      "RawRestartReason": "startup",
+      "HostLastExitCode": -2146232797,
+      "LauncherInitialExitCode": -2146232797,
+      "Anonymous": true,
+      "FaultReplayed": false,
+      "OldActuationCommands": 0.0,
+      "ReplacementActuationCommands": 0.0,
+      "ReplacementProbes": 2.0,
+      "ReplacementSerialRows": 4,
+      "NonProbeReplacementRows": 0,
+      "MarkerOperationMatches": true,
+      "MarkerPidMatches": true,
+      "MarkerOrder": true,
+      "DurableAdmissionAudit": "Not present in currently assigned marker/runtime files; persisted authorization/atomicity remains pending",
+      "NativeObserver": {
+        "Path": "observer-tool\\functional05-forced-exit-attempt01\\native-observation.json",
+        "Sha256": "5E9A4191214E78AA71754D43BB0CB919ABD78AC8497F9447B9AED4209A5AE636",
+        "HookInstalled": true,
+        "DpiContext": true,
+        "ShowCount": 2,
+        "ObservedShowPids": [
+          25612,
+          41860
+        ],
+        "PidsMatch": true,
+        "OldHwndMatches": true,
+        "NewHwndMatches": true,
+        "AllShowMaximizedOnTarget": true,
+        "FrameWorkAreaMatches": true,
+        "MaxOneObserved": true,
+        "IdentityResolutionFailures": 733,
+        "SampleCount": 525,
+        "NativeApplicationWmShowCount": 0,
+        "ReplacementContentRendered": {
+          "Stage": "ContentRendered",
+          "Utc": "2026-11-25T11:13:19.1588234-03:00",
+          "Pid": 41860,
+          "Hwnd": 4525142,
+          "Left": 2552,
+          "Top": -356,
+          "Right": 3648,
+          "Bottom": 1532,
+          "ClientWidth": 1080,
+          "ClientHeight": 1849,
+          "Dpi": 96,
+          "Visible": true,
+          "IsZoomed": true,
+          "Monitor": {
+            "Left": 2560,
+            "Top": -348,
+            "Right": 3640,
+            "Bottom": 1572
+          },
+          "WorkArea": {
+            "Left": 2560,
+            "Top": -348,
+            "Right": 3640,
+            "Bottom": 1524
+          },
+          "RestoreLeft": 2700,
+          "RestoreTop": -200
+        },
+        "FirstShows": [
+          {
+            "Utc": "2026-11-25T11:13:10.7867093-03:00",
+            "NativeEventTimeMs": 70026656,
+            "Event": "SHOW",
+            "IsRootWindow": true,
+            "IsUnowned": true,
+            "Visible": true,
+            "Pid": 25612,
+            "ProcessStartUtc": "2026-11-25T14:13:09.8676421Z",
+            "Executable": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\work\\desktop-publish\\fresh-demo-functional-candidate-05\\DungeonMarketplace.Desktop.exe",
+            "Hwnd": 7672462,
+            "RectRead": true,
+            "Left": 2552,
+            "Top": -356,
+            "Right": 3648,
+            "Bottom": 1532,
+            "Dpi": 96,
+            "IsZoomed": true,
+            "MonitorHandle": 131073,
+            "IsTargetMonitor": true,
+            "MonitorInfoRead": true,
+            "MonitorBounds": {
+              "Left": 2560,
+              "Top": -348,
+              "Right": 3640,
+              "Bottom": 1572
+            },
+            "WorkArea": {
+              "Left": 2560,
+              "Top": -348,
+              "Right": 3640,
+              "Bottom": 1524
+            },
+            "ExtendedFrameRead": true,
+            "ExtendedFrameBounds": {
+              "Left": 2560,
+              "Top": -348,
+              "Right": 3640,
+              "Bottom": 1524
+            },
+            "NativeRectCoversWorkArea": true,
+            "ExtendedFrameMatchesWorkArea": true,
+            "WindowPlacementRead": true,
+            "WindowPlacementShowCommand": 3,
+            "NormalPlacementWorkspaceRaw": {
+              "Left": 2700,
+              "Top": -200,
+              "Right": 3800,
+              "Bottom": 700
+            }
+          },
+          {
+            "Utc": "2026-11-25T11:13:19.0151311-03:00",
+            "NativeEventTimeMs": 70034859,
+            "Event": "SHOW",
+            "IsRootWindow": true,
+            "IsUnowned": true,
+            "Visible": true,
+            "Pid": 41860,
+            "ProcessStartUtc": "2026-11-25T14:13:18.0397673Z",
+            "Executable": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\work\\desktop-publish\\fresh-demo-functional-candidate-05\\DungeonMarketplace.Desktop.exe",
+            "Hwnd": 4525142,
+            "RectRead": true,
+            "Left": 2552,
+            "Top": -356,
+            "Right": 3648,
+            "Bottom": 1532,
+            "Dpi": 96,
+            "IsZoomed": true,
+            "MonitorHandle": 131073,
+            "IsTargetMonitor": true,
+            "MonitorInfoRead": true,
+            "MonitorBounds": {
+              "Left": 2560,
+              "Top": -348,
+              "Right": 3640,
+              "Bottom": 1572
+            },
+            "WorkArea": {
+              "Left": 2560,
+              "Top": -348,
+              "Right": 3640,
+              "Bottom": 1524
+            },
+            "ExtendedFrameRead": true,
+            "ExtendedFrameBounds": {
+              "Left": 2560,
+              "Top": -348,
+              "Right": 3640,
+              "Bottom": 1524
+            },
+            "NativeRectCoversWorkArea": true,
+            "ExtendedFrameMatchesWorkArea": true,
+            "WindowPlacementRead": true,
+            "WindowPlacementShowCommand": 3,
+            "NormalPlacementWorkspaceRaw": {
+              "Left": 2700,
+              "Top": -200,
+              "Right": 3800,
+              "Bottom": 700
+            }
+          }
+        ]
+      },
+      "Closure": {
+        "FamilyClosed": true,
+        "EmulatorStoppedAfterFamilyClosed": true,
+        "RemainingExactFamilyCount": 0,
+        "CleanupPidMatches": true,
+        "CleanupBeforeWatchdog": true,
+        "PendingWorkers": 0,
+        "OpenProviderSessions": 0
+      },
+      "Redaction": {
+        "ScanPassed": true,
+        "SeedCount": 3,
+        "FilesScanned": 25,
+        "LeakPaths": [],
+        "DumpPaths": [],
+        "ReportedRedactionPaths": [
+          "work\\fresh-demo\\functional-20261125-01\\operations\\crashes\\crash-2026-11-25_14-06-49-751Z\\crash.txt",
+          "work\\fresh-demo\\functional-20261125-01\\operations\\crashes\\crash-2026-11-25_14-11-59-496Z\\crash.txt"
+        ],
+        "ScanScope": "Random synthetic seed values decrypted only in memory; values not printed or persisted here; runtime text roots only",
+        "RawClrStreamsPersisted": false,
+        "SafeStreamRecords": 4,
+        "UnsuppressedSafeStreams": 0,
+        "IncompleteSafeStreams": 0,
+        "OldStderrCharacterCount": 4470,
+        "SeedBlobDecryptedByJudge": false
+      },
+      "IdentityLimit": "Declared candidate05 path and process associations; final source/output freeze and own runtime replay remain pending"
+    }
+  ],
+  "Inputs": [
+    {
+      "Path": "functional05-dispatcher-fatal-attempt01\\application-cleanup.40112.json",
+      "Bytes": 180,
+      "Sha256": "CBE7B7168D930D69B1E773CCA381C1F30FFD22F6FE2BC9846B990EA7546F41CA"
+    },
+    {
+      "Path": "functional05-dispatcher-fatal-attempt01\\application-cleanup.json",
+      "Bytes": 180,
+      "Sha256": "CBE7B7168D930D69B1E773CCA381C1F30FFD22F6FE2BC9846B990EA7546F41CA"
+    },
+    {
+      "Path": "functional05-dispatcher-fatal-attempt01\\application-smoke.13112.json",
+      "Bytes": 5099,
+      "Sha256": "6659A8EDEEE9E20A90E72B6A5A0D18A17C5E586A97E278DE71F0EAF5CAC93F8E"
+    },
+    {
+      "Path": "functional05-dispatcher-fatal-attempt01\\application-smoke.40112.json",
+      "Bytes": 5117,
+      "Sha256": "87EC6CEC1D34CD5908F4E20953A14E9E3554A322D6CB04DADBBD12C23BDC5D13"
+    },
+    {
+      "Path": "functional05-dispatcher-fatal-attempt01\\application-smoke.json",
+      "Bytes": 5099,
+      "Sha256": "6659A8EDEEE9E20A90E72B6A5A0D18A17C5E586A97E278DE71F0EAF5CAC93F8E"
+    },
+    {
+      "Path": "functional05-dispatcher-fatal-attempt01\\fault-consumed.json",
+      "Bytes": 136,
+      "Sha256": "667030DA1355D3C98FC8EC61EE15B7C5F6A01D058FF88A8400058A21AAD5898D"
+    },
+    {
+      "Path": "functional05-dispatcher-fatal-attempt01\\fault-prepared.json",
+      "Bytes": 191,
+      "Sha256": "CF7C5527ED14BF4096A118499AC41134BF839DC57865DBB1E48E738BAD1621FE"
+    },
+    {
+      "Path": "functional05-dispatcher-fatal-attempt01\\idle-media-lifecycle.40112.json",
+      "Bytes": 5358,
+      "Sha256": "568C37DB577E206E15AB3044D6112D25C8BD7BBADB32957D14E48B1B448F822B"
+    },
+    {
+      "Path": "functional05-dispatcher-fatal-attempt01\\idle-media-lifecycle.json",
+      "Bytes": 5358,
+      "Sha256": "568C37DB577E206E15AB3044D6112D25C8BD7BBADB32957D14E48B1B448F822B"
+    },
+    {
+      "Path": "functional05-dispatcher-fatal-attempt01\\launcher-ownership.json",
+      "Bytes": 971,
+      "Sha256": "BE1C1375394125FF71EBDE323EFF32341F26707147160A7A6596746C8941B4A1"
+    },
+    {
+      "Path": "functional05-dispatcher-fatal-attempt01\\old-runtime-before-fault.json",
+      "Bytes": 3286,
+      "Sha256": "8CA970A9DA070DEDF1E456626607C30455E14E942E8746F27BDB133EA8FDAE46"
+    },
+    {
+      "Path": "functional05-dispatcher-fatal-attempt01\\redaction-seeds.dpapi",
+      "Bytes": 390,
+      "Sha256": "D94D9BF8B33AA679C386E67CBCD5854367003A1DD79484B40BB9CF967BA70B8D"
+    },
+    {
+      "Path": "functional05-dispatcher-fatal-attempt01\\replacement.json",
+      "Bytes": 3948,
+      "Sha256": "3E7F8C6DDD0EA4F6B432CAF7DDDC7523D4D38CCEEA83B0E481573AF3405D4BC6"
+    },
+    {
+      "Path": "functional05-dispatcher-fatal-attempt01\\runtime-redaction-scan.json",
+      "Bytes": 427,
+      "Sha256": "1825E9FC66AECD5DF55C03F9782774B84D88D78A5F8233E7611CC2BBB8523F42"
+    },
+    {
+      "Path": "functional05-dispatcher-fatal-attempt01\\serial-lifecycle.40112.json",
+      "Bytes": 1472,
+      "Sha256": "5289EC663AED48F4F29C64CA40D494C1008399412EB0E099785F9D65C855A478"
+    },
+    {
+      "Path": "functional05-dispatcher-fatal-attempt01\\serial-lifecycle.json",
+      "Bytes": 1472,
+      "Sha256": "5289EC663AED48F4F29C64CA40D494C1008399412EB0E099785F9D65C855A478"
+    },
+    {
+      "Path": "functional05-dispatcher-fatal-attempt01\\ui-completions.40112.json",
+      "Bytes": 2,
+      "Sha256": "4F53CDA18C2BAA0C0354BB5F9A3ECBE5ED12AB4D8E11BA873C2F11161202B945"
+    },
+    {
+      "Path": "functional05-dispatcher-fatal-attempt01\\ui-completions.json",
+      "Bytes": 2,
+      "Sha256": "4F53CDA18C2BAA0C0354BB5F9A3ECBE5ED12AB4D8E11BA873C2F11161202B945"
+    },
+    {
+      "Path": "observer-tool\\functional05-fault-dispatcher\\native-observation.json",
+      "Bytes": 8518,
+      "Sha256": "B31394D9154F678E6F9BA94FE5AC726288809F267759DB369A337919607AD410"
+    },
+    {
+      "Path": "observer-tool\\functional05-fault-dispatcher\\ready.json",
+      "Bytes": 556,
+      "Sha256": "4D9A37DA7724D323981B4CE7548309057CE2FF36CB2564DE32182B0942B3CE3B"
+    },
+    {
+      "Path": "functional05-worker-fatal-attempt01\\application-cleanup.39952.json",
+      "Bytes": 178,
+      "Sha256": "9A55727AFCBB4418AF66349D8BDB9E36FEE276E034298FDC998AB3409438F80A"
+    },
+    {
+      "Path": "functional05-worker-fatal-attempt01\\application-cleanup.json",
+      "Bytes": 178,
+      "Sha256": "9A55727AFCBB4418AF66349D8BDB9E36FEE276E034298FDC998AB3409438F80A"
+    },
+    {
+      "Path": "functional05-worker-fatal-attempt01\\application-smoke.33848.json",
+      "Bytes": 5101,
+      "Sha256": "7C364F6BE3FC79ABE062738C23D7AC3886103D4C2A2AEE658940D0978E2BB286"
+    },
+    {
+      "Path": "functional05-worker-fatal-attempt01\\application-smoke.39952.json",
+      "Bytes": 5113,
+      "Sha256": "81EF7F8DDD9AB28B35EC6354CFED4A8EC7BA1DDF5009937F95D4AEC6C54462A9"
+    },
+    {
+      "Path": "functional05-worker-fatal-attempt01\\application-smoke.json",
+      "Bytes": 5101,
+      "Sha256": "7C364F6BE3FC79ABE062738C23D7AC3886103D4C2A2AEE658940D0978E2BB286"
+    },
+    {
+      "Path": "functional05-worker-fatal-attempt01\\fault-consumed.json",
+      "Bytes": 132,
+      "Sha256": "B42889652EF85C98A35C1A72194F4E909ADC04465EFB463BABD56E60155740EC"
+    },
+    {
+      "Path": "functional05-worker-fatal-attempt01\\fault-prepared.json",
+      "Bytes": 187,
+      "Sha256": "41D4081965CE78CB7981CD67939855D97C483483D108D070DDFBD3489E3CBA9C"
+    },
+    {
+      "Path": "functional05-worker-fatal-attempt01\\idle-media-lifecycle.39952.json",
+      "Bytes": 5034,
+      "Sha256": "8730B594D2FB3EF5991DFDD7BBF9DD04D4F9B755355DCE77CB4986D764001F87"
+    },
+    {
+      "Path": "functional05-worker-fatal-attempt01\\idle-media-lifecycle.json",
+      "Bytes": 5034,
+      "Sha256": "8730B594D2FB3EF5991DFDD7BBF9DD04D4F9B755355DCE77CB4986D764001F87"
+    },
+    {
+      "Path": "functional05-worker-fatal-attempt01\\launcher-ownership.json",
+      "Bytes": 1005,
+      "Sha256": "47AFD393A41892DD06031983A595567944057318845AEA4CD03D2D968FA0A9F2"
+    },
+    {
+      "Path": "functional05-worker-fatal-attempt01\\old-runtime-before-fault.json",
+      "Bytes": 3280,
+      "Sha256": "3C3DD4EB2C2D1FDFB18A377718F5048E04170141EB1E9B8ACB145787B601738B"
+    },
+    {
+      "Path": "functional05-worker-fatal-attempt01\\redaction-seeds.dpapi",
+      "Bytes": 390,
+      "Sha256": "E5ACC0A1E60658D0B1104E4A7D62B1A9BFCF537CA0202F752655705E658CBD20"
+    },
+    {
+      "Path": "functional05-worker-fatal-attempt01\\replacement.json",
+      "Bytes": 3947,
+      "Sha256": "7EC39C50E522913EE4812773B57E4C94F9C5F5FB737F3245796C9FC00C4BB668"
+    },
+    {
+      "Path": "functional05-worker-fatal-attempt01\\runtime-redaction-scan.json",
+      "Bytes": 540,
+      "Sha256": "71EA0EF599E45859CEAA3CF63D9D74F0F9BA616B48BD6ECD673636D882F12982"
+    },
+    {
+      "Path": "functional05-worker-fatal-attempt01\\serial-lifecycle.39952.json",
+      "Bytes": 1471,
+      "Sha256": "E663C432B4E13CA5B78235DC2F795FC354AA325BB619727819797342212C7522"
+    },
+    {
+      "Path": "functional05-worker-fatal-attempt01\\serial-lifecycle.json",
+      "Bytes": 1471,
+      "Sha256": "E663C432B4E13CA5B78235DC2F795FC354AA325BB619727819797342212C7522"
+    },
+    {
+      "Path": "functional05-worker-fatal-attempt01\\ui-completions.39952.json",
+      "Bytes": 2,
+      "Sha256": "4F53CDA18C2BAA0C0354BB5F9A3ECBE5ED12AB4D8E11BA873C2F11161202B945"
+    },
+    {
+      "Path": "functional05-worker-fatal-attempt01\\ui-completions.json",
+      "Bytes": 2,
+      "Sha256": "4F53CDA18C2BAA0C0354BB5F9A3ECBE5ED12AB4D8E11BA873C2F11161202B945"
+    },
+    {
+      "Path": "observer-tool\\functional05-worker-fatal-attempt01\\native-observation.json",
+      "Bytes": 8516,
+      "Sha256": "74531FA684C088445167C010CFF571306C5E6BF13A1E1F6E29C6FD7FA45A1558"
+    },
+    {
+      "Path": "observer-tool\\functional05-worker-fatal-attempt01\\ready.json",
+      "Bytes": 562,
+      "Sha256": "3FA50E758D15DC0CC0143E7B63952F3D3F56992387E4A95D94FD21E90A7A10A9"
+    },
+    {
+      "Path": "functional05-forced-exit-attempt01\\application-cleanup.41860.json",
+      "Bytes": 180,
+      "Sha256": "52CF329926579B830DDC7A004CDC8E024235B3C99E00D8809CA193DAE2F0EA52"
+    },
+    {
+      "Path": "functional05-forced-exit-attempt01\\application-cleanup.json",
+      "Bytes": 180,
+      "Sha256": "52CF329926579B830DDC7A004CDC8E024235B3C99E00D8809CA193DAE2F0EA52"
+    },
+    {
+      "Path": "functional05-forced-exit-attempt01\\application-smoke.25612.json",
+      "Bytes": 5101,
+      "Sha256": "83304D005FACC6F6519D0ED2E9B68D3BCFAEFD63C336592FB918CAE4AA1EF52F"
+    },
+    {
+      "Path": "functional05-forced-exit-attempt01\\application-smoke.41860.json",
+      "Bytes": 5109,
+      "Sha256": "1E16A4BAAB32B67CB0D209E4B83894152F4B51A34EAB201A26A2FA27E94ED42A"
+    },
+    {
+      "Path": "functional05-forced-exit-attempt01\\application-smoke.json",
+      "Bytes": 5101,
+      "Sha256": "83304D005FACC6F6519D0ED2E9B68D3BCFAEFD63C336592FB918CAE4AA1EF52F"
+    },
+    {
+      "Path": "functional05-forced-exit-attempt01\\fault-consumed.json",
+      "Bytes": 131,
+      "Sha256": "EE77A0EA8E6E1ED4C85A5574EC74B64EC2E0322CAD6A701FE269B8513A33DA57"
+    },
+    {
+      "Path": "functional05-forced-exit-attempt01\\fault-prepared.json",
+      "Bytes": 186,
+      "Sha256": "30FBD0A3597544A164DC9B88C40F57192A5A84C2CE5046C1BA9B2FAE4473BD48"
+    },
+    {
+      "Path": "functional05-forced-exit-attempt01\\idle-media-lifecycle.41860.json",
+      "Bytes": 5032,
+      "Sha256": "83731DB0FCB8499689351B846086897354A15285D621B057797FC33AD3CFA562"
+    },
+    {
+      "Path": "functional05-forced-exit-attempt01\\idle-media-lifecycle.json",
+      "Bytes": 5032,
+      "Sha256": "83731DB0FCB8499689351B846086897354A15285D621B057797FC33AD3CFA562"
+    },
+    {
+      "Path": "functional05-forced-exit-attempt01\\launcher-ownership.json",
+      "Bytes": 1003,
+      "Sha256": "11C173BA750E05F30609B2C201E6F02F703C57E6D90C48186678661AEB0CFA61"
+    },
+    {
+      "Path": "functional05-forced-exit-attempt01\\old-runtime-before-fault.json",
+      "Bytes": 3280,
+      "Sha256": "87F7B20921E0D65568A77A5AAEEE454B231490661FEFB755E4C38E74591F3F59"
+    },
+    {
+      "Path": "functional05-forced-exit-attempt01\\redaction-seeds.dpapi",
+      "Bytes": 390,
+      "Sha256": "276612C7140042D9BA6ADC233E641B4AFC2DA79B3F5BEE6FF032444808ED8155"
+    },
+    {
+      "Path": "functional05-forced-exit-attempt01\\replacement.json",
+      "Bytes": 3948,
+      "Sha256": "F238776BA0B604C9C143E9387B54DAA1E8B2D8901AE013279B49284F80F4259F"
+    },
+    {
+      "Path": "functional05-forced-exit-attempt01\\runtime-redaction-scan.json",
+      "Bytes": 540,
+      "Sha256": "410729DCC0E9507B18AC43B9D4AE4BC873A436FB3EB253C9A1BE251899E4F79F"
+    },
+    {
+      "Path": "functional05-forced-exit-attempt01\\serial-lifecycle.41860.json",
+      "Bytes": 1472,
+      "Sha256": "41300178B8088FFE9AE92F89C09F80C990B4E5C1F513F8D6DC1D5AB871BDB778"
+    },
+    {
+      "Path": "functional05-forced-exit-attempt01\\serial-lifecycle.json",
+      "Bytes": 1472,
+      "Sha256": "41300178B8088FFE9AE92F89C09F80C990B4E5C1F513F8D6DC1D5AB871BDB778"
+    },
+    {
+      "Path": "functional05-forced-exit-attempt01\\ui-completions.41860.json",
+      "Bytes": 2,
+      "Sha256": "4F53CDA18C2BAA0C0354BB5F9A3ECBE5ED12AB4D8E11BA873C2F11161202B945"
+    },
+    {
+      "Path": "functional05-forced-exit-attempt01\\ui-completions.json",
+      "Bytes": 2,
+      "Sha256": "4F53CDA18C2BAA0C0354BB5F9A3ECBE5ED12AB4D8E11BA873C2F11161202B945"
+    },
+    {
+      "Path": "observer-tool\\functional05-forced-exit-attempt01\\native-observation.json",
+      "Bytes": 8518,
+      "Sha256": "5E9A4191214E78AA71754D43BB0CB919ABD78AC8497F9447B9AED4209A5AE636"
+    },
+    {
+      "Path": "observer-tool\\functional05-forced-exit-attempt01\\ready.json",
+      "Bytes": 561,
+      "Sha256": "111C01674F02F37378089D58EA00E59E0BFBD0CF11A6403FFD3741F88F3CE6EB"
+    }
+  ]
+}

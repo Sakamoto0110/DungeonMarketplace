@@ -1,0 +1,18 @@
+{
+  "SourceFiles": 189,
+  "AuthoredCsFiles": 131,
+  "Added": 18,
+  "Changed": 22,
+  "OutputChanges": [
+    {
+      "Path": "DungeonMarketplace.Desktop.dll",
+      "Equal": false,
+      "BeforeSha256": "3386DB1F3BE847259EFEB5D77324F3F25C71264EA91000E69F824D1FA8057552",
+      "AfterSha256": "84C991C03B574AE2078E920FE32C279183E027A2D0F1B085138E3E879DD50C3F"
+    }
+  ],
+  "SelectedDataSets": 24,
+  "FinalSteps": 56,
+  "Runtime": [],
+  "SealHelperIssue": "Initial packet script stopped after copying evidence because Select-Object could not expand an OrderedDictionary key. Existing exact manifests/archive/freeze were preserved. Source-tree/summary were completed from those existing manifests, with no product changes or runtime."
+}

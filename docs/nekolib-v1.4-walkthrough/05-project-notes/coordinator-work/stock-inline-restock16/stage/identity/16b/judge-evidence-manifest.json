@@ -1,0 +1,177 @@
+[
+  {
+    "Path": "01-focused-note-open-transcript.json",
+    "Bytes": 403005,
+    "SHA256": "8FDE200F21CD53297DB64DBEED5831CFB05C2D722B5C6AFDD7542ED22864DBEA"
+  },
+  {
+    "Path": "02-focused-cancel-close-transcript.json",
+    "Bytes": 147501,
+    "SHA256": "A59019F733B8CA028026233ED8C96248CC84E54CBCF389A4AC6CB1169D94D5B1"
+  },
+  {
+    "Path": "acceptance-matrix.json",
+    "Bytes": 1715,
+    "SHA256": "7FD1A80C8BEEA14876F75E476C1AD8862153674E6318FFB48C828448E8DF334C"
+  },
+  {
+    "Path": "after-artifact.json",
+    "Bytes": 321,
+    "SHA256": "A2D24E6764E0237748D6BE928F5F161374903FE1E004CC905C45C162B11A905C"
+  },
+  {
+    "Path": "after-retained-external.json",
+    "Bytes": 807021,
+    "SHA256": "AB89437A042E5D10899D4ABA36CECEEAE6D7CFD89A2198D5CA39727F7A0434BE"
+  },
+  {
+    "Path": "before-artifact.json",
+    "Bytes": 322,
+    "SHA256": "05D6F05E73C40E2CA771B873D7FE61C3738A2328849C8DD5856DBDDC95074A31"
+  },
+  {
+    "Path": "before-protected-files.json",
+    "Bytes": 1470,
+    "SHA256": "DD6FABED82B20F49A781CE5E8790C21202A776356DA5290ED137F829542C9CC4"
+  },
+  {
+    "Path": "before-retained-external.json",
+    "Bytes": 807021,
+    "SHA256": "3DCED3D9AC1A874A46DF103358DC0C9654EDB447776D8B0A421E7A899C62C7D6"
+  },
+  {
+    "Path": "before-runtime-after-probe.json",
+    "Bytes": 243,
+    "SHA256": "AA95416528C152216BBF2F5540370765F5FDE3760159DEA4BAB659E8330C3FBA"
+  },
+  {
+    "Path": "before-runtime.json",
+    "Bytes": 287,
+    "SHA256": "72C6C6418E9133706DBBD2A4CEA96F1C0BAA5A777261A9D266B086F79C3E408E"
+  },
+  {
+    "Path": "calls/01-focused-note-open.calls.json",
+    "Bytes": 3114,
+    "SHA256": "4C1518AB9EB7BAE7A805D1412A2412AB895F7067B19068C30642153648F441DB"
+  },
+  {
+    "Path": "calls/02-focused-cancel-close.calls.json",
+    "Bytes": 1083,
+    "SHA256": "C1942574076EE1AD35767A63E970BC5D020C85BD8F71D0076693BF5D5DFBB56C"
+  },
+  {
+    "Path": "Check-SecretRedaction.ps1",
+    "Bytes": 2666,
+    "SHA256": "CFD18BD96B4C26238F4B6C5604B4D3C4756390F880796617DAD4A460E6CFA706"
+  },
+  {
+    "Path": "focused-closure.json",
+    "Bytes": 8240,
+    "SHA256": "916361C26076BB179CF51E0B22AAD4EB776B04C1EC4A63B359BBB00BDEAB187E"
+  },
+  {
+    "Path": "independent-review.md",
+    "Bytes": 7386,
+    "SHA256": "4D499B1081984573CB7B4B577C0102F96884043C52611EAC0DCF4AD3F2AB2E24"
+  },
+  {
+    "Path": "Invoke-McpScript.ps1",
+    "Bytes": 1207,
+    "SHA256": "355C2145AF02BD0AAEF86EA82E101463B4DBF0BA702F4C73380CF7FB0B623085"
+  },
+  {
+    "Path": "native-frame-index.json",
+    "Bytes": 246,
+    "SHA256": "EBC01A374C162173F85D137C027D7EB59052209CA64AF84AA8E94827EBB43CF6"
+  },
+  {
+    "Path": "native/corrected-stock-note-native-1080x1872.geometry.json",
+    "Bytes": 593,
+    "SHA256": "08FD6B5712D5CA993ACE3DE0BD73265BEBB2A0967EF62FB6DE176464A7300B54"
+  },
+  {
+    "Path": "native/corrected-stock-note-native-1080x1872.jpg",
+    "Bytes": 131671,
+    "SHA256": "88167C292C49A8E1338DAB79EC11D41FE5EEF93F6218234AF4897F2964AE65B1"
+  },
+  {
+    "Path": "output-delta-from16.json",
+    "Bytes": 145,
+    "SHA256": "48A1A40E587CBD94505990F1F0F5ED5197CEF9103B927AE5841A78B8AEFA94C1"
+  },
+  {
+    "Path": "own-loaded-module-bindings.json",
+    "Bytes": 1627,
+    "SHA256": "4EC3E9A13D29762785074A50068210E0E458A255D858E2C6C3E5812AE6044D42"
+  },
+  {
+    "Path": "probe-bindings.json",
+    "Bytes": 444,
+    "SHA256": "2FF18B73466735F0622E318FE5F450DAEF65965B7A37CC848700542B95A27BA5"
+  },
+  {
+    "Path": "prompt-instruction-diff.json",
+    "Bytes": 625,
+    "SHA256": "7CAAA6F8335281DB1830602574320C82F6F1479120917E55B8C9AA1536C80C1E"
+  },
+  {
+    "Path": "redaction-check.json",
+    "Bytes": 452,
+    "SHA256": "5C087171BA7E8FB566F3AEAFAA44F3F0958E074CCAA8F698DB635354AB741610"
+  },
+  {
+    "Path": "runtime-session1/application-cleanup.json",
+    "Bytes": 214,
+    "SHA256": "AB58AB14E8AFE65C9C565D0572B910C7C2F2857512493B6039DB7C99A41B1145"
+  },
+  {
+    "Path": "runtime-session1/application-smoke.json",
+    "Bytes": 5090,
+    "SHA256": "D87DCEC34BDD336C576155F61CC060062C41DCE97FAE390BA25E206F32FD5A72"
+  },
+  {
+    "Path": "runtime-session1/idle-media-lifecycle.json",
+    "Bytes": 5002,
+    "SHA256": "AA91C47EF41FB81C0F4F8DA7F31B2FD5BD03D3C2C12A3501FA69F8DA0404D695"
+  },
+  {
+    "Path": "runtime-session1/launcher-ownership.json",
+    "Bytes": 674,
+    "SHA256": "2EE9A0D99EF5DDD6CEF1A6B38B759595F26DC5A93D6D2A444020348BC30E262A"
+  },
+  {
+    "Path": "runtime-session1/operations-cleanup.json",
+    "Bytes": 324,
+    "SHA256": "023475F517B5D7F3FD5BE7262E586FAF40402660CE95C79BF43968CAE948DFD8"
+  },
+  {
+    "Path": "runtime-session1/serial-lifecycle.json",
+    "Bytes": 2,
+    "SHA256": "4F53CDA18C2BAA0C0354BB5F9A3ECBE5ED12AB4D8E11BA873C2F11161202B945"
+  },
+  {
+    "Path": "runtime-session1/ui-completions.json",
+    "Bytes": 2,
+    "SHA256": "4F53CDA18C2BAA0C0354BB5F9A3ECBE5ED12AB4D8E11BA873C2F11161202B945"
+  },
+  {
+    "Path": "source-delta-from16.json",
+    "Bytes": 503,
+    "SHA256": "8771CB4660BABC1A983C84E82062EEBF21CEEA86AA1554D0D68E0AD6C8A4BB97"
+  },
+  {
+    "Path": "sql-retained-closure.json",
+    "Bytes": 570,
+    "SHA256": "226FB679945CD10A2B1FEDFB4E98DAB43564B5C9F453A07AF8754B6D51F5641D"
+  },
+  {
+    "Path": "Verify-Artifact.ps1",
+    "Bytes": 3056,
+    "SHA256": "48C0B44A0B9AF0D4EC5C06D75406E8049E7844C024EBC175CFDA9194F1658485"
+  },
+  {
+    "Path": "Verify-FocusedClosure.ps1",
+    "Bytes": 7280,
+    "SHA256": "B6C87CB4D5ED515D6D8606CB7CEB512F68719E06E122FFA18F47B2230464669B"
+  }
+]

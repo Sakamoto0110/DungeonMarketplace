@@ -1,0 +1,22 @@
+{
+  "Utc": "2026-11-28T04:51:48.7627621Z",
+  "Disposition": "UNACCEPTED_SUPERSEDED_NATIVE_PARTIAL",
+  "Report": "independent-partial-review.md",
+  "ReportSha256": "16542B19CA1435C0B0D909BA165AA6D00DC8AC0AFCE02BD2B01FF5CA37912C09",
+  "OwnCoreCases": 1,
+  "OwnCoreSelector": "B03-ACCOUNT-CREATE",
+  "NativeInputLogEntries": 71,
+  "OwnClosureAssertions": 38,
+  "ProtectedFileHashes": 3,
+  "SourceEntries": 196,
+  "ArchiveEntries": 196,
+  "PublicationEntries": 76,
+  "OwnerEvidenceEntries": 429,
+  "NativeAccountsBefore": 212,
+  "NativeAccountsAfter": 213,
+  "NativeLedgerCountAfter": 4,
+  "NativeLedgerSumAfter": 3037,
+  "NativeOutboxReceiptsAfter": 252,
+  "RuntimeReleased": true,
+  "SupersededBy": "Authorized MCP-first navigation, maintenance and History scope"
+}

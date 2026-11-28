@@ -1,0 +1,168 @@
+Window: "NEKO MARKETPLACE — Demonstração", App: DungeonMarketplace.Desktop.exe.
+	0 window NEKO MARKETPLACE — Demonstração Secondary Actions: Raise
+		115 window Secondary Actions: Raise
+			116 tooltip (tool tip) Compartimento vazio
+				117 text Compartimento vazio
+		1 title bar (settable, string) Value: NEKO MARKETPLACE — Demonstração
+			2 menu bar System ID: MenuBar
+				3 menu item System
+			4 button Minimize
+			5 button Restore
+			6 button Close
+		7 text N
+		8 text NEKO
+		9 text MARKETPLACE
+		10 button ♙ Entrar ID: AccountButton
+			11 text ♙ Entrar
+		12 text POSTO DA GUILDA · TERMINAL 01
+		13 text DEMONSTRAÇÃO
+		14 button ID: SpringModeButton
+			15 text ♧
+			16 text Spring
+			17 text Suprimentos
+		18 button ID: LockerModeButton
+			19 text ▦
+			20 text Locker
+			21 text Exemplares
+		22 custom ID: LockerPage
+			23 pane
+				37 text CRIATURAS & EQUIPAMENTOS
+				38 text Locker 01
+				39 text Encontre seu exemplar.
+				40 button Compartimento A1 selecionado ocupado Description: Goblin
+					41 text A1 ♙
+				42 button Compartimento A2 vazio Description: Compartimento vazio
+					43 text A2
+				44 button Compartimento A3 vazio Description: Compartimento vazio
+					45 text A3
+				46 button Compartimento A4 vazio Description: Compartimento vazio
+					47 text A4
+				48 button Compartimento A5 vazio Description: Compartimento vazio
+					49 text A5
+				50 button Compartimento B1 vazio Description: Compartimento vazio
+					51 text B1
+				52 button Compartimento B2 vazio Description: Compartimento vazio
+					53 text B2
+				54 button Compartimento B3 vazio Description: Compartimento vazio
+					55 text B3
+				56 button Compartimento B4 vazio Description: Compartimento vazio
+					57 text B4
+				58 button Compartimento B5 vazio Description: Compartimento vazio
+					59 text B5
+				60 button Compartimento C1 vazio Description: Compartimento vazio
+					61 text C1
+				62 button Compartimento C2 vazio Description: Compartimento vazio
+					63 text C2
+				64 button Compartimento C3 vazio Description: Compartimento vazio
+					65 text C3
+				66 button Compartimento C4 vazio Description: Compartimento vazio
+					67 text C4
+				68 button Compartimento C5 vazio Description: Compartimento vazio
+					69 text C5
+				70 button Compartimento D1 vazio Description: Compartimento vazio
+					71 text D1
+				72 button Compartimento D2 vazio Description: Compartimento vazio
+					73 text D2
+				74 button Compartimento D3 vazio Description: Compartimento vazio
+					75 text D3
+				76 button Compartimento D4 vazio Description: Compartimento vazio
+					77 text D4
+				78 button Compartimento D5 vazio Description: Compartimento vazio
+					79 text D5
+				80 button Compartimento E1 vazio Description: Compartimento vazio
+					81 text E1
+				82 button Compartimento E2 vazio Description: Compartimento vazio
+					83 text E2
+				84 button Compartimento E3 vazio Description: Compartimento vazio
+					85 text E3
+				86 button Compartimento E4 vazio Description: Compartimento vazio
+					87 text E4
+				88 button Compartimento E5 vazio Description: Compartimento vazio
+					89 text E5
+				90 text Selecionado: A1
+				91 text 1 ocupado · 0 desativados
+				92 image
+				93 text GOBLIN
+				94 text Grik
+				95 text Exemplar FD4A92 · Compartimento A1
+				96 text 7 pontos de vida · Disponível
+				97 text A1
+				98 text Força
+				99 text 8
+				100 text Destreza
+				101 text 14
+				102 text Constituição
+				103 text 10
+				104 text Inteligência
+				105 text 10
+				106 text Sabedoria
+				107 text 8
+				108 text Carisma
+				109 text 8
+				110 text Observação: Exemplar sintético de demonstração
+				111 text Valor do exemplar
+				112 text 25 créditos
+				113 button Retirar exemplar →
+					114 text Retirar exemplar →
+		26 button ← Voltar ID: BackButton
+			27 text ← Voltar
+		28 button ⌂ Início
+			29 text ⌂ Início
+		30 button ♙ Minha conta
+			31 text ♙ Minha conta
+		32 text AMBIENTE DE DEMONSTRAÇÃO
+		33 button ↓
+			34 text ↓
+		35 button (disabled) ⌁ Sistema ID: StaffButton
+			36 text (disabled) ⌁ Sistema
+
+Document text: ```
+CRIATURAS & EQUIPAMENTOS
+Locker 01
+Encontre seu exemplar.
+A1  ♙
+A2
+A3
+A4
+A5
+B1
+B2
+B3
+B4
+B5
+C1
+C2
+C3
+C4
+C5
+D1
+D2
+D3
+D4
+D5
+E1
+E2
+E3
+E4
+E5
+Selecionado: A1
+1 ocupado · 0 desativados
+GOBLIN
+Grik
+Exemplar FD4A92 · Compartimento A1
+7 pontos de vida  ·  Disponível
+A1
+Força
+8
+Destreza
+14
+Constituição
+10
+Inteligência
+Sabedoria
+Carisma
+Observação: Exemplar sintético de demonstração
+Valor do exemplar
+25 créditos
+Retirar exemplar  →
+```

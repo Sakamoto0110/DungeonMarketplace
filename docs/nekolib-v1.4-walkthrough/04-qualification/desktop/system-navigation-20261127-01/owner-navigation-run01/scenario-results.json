@@ -1,0 +1,298 @@
+{
+  "Passed": false,
+  "Scenario": "functional-operator-system-navigation",
+  "Pid": 35616,
+  "ElapsedMs": 662,
+  "SafeError": "CheckFailure",
+  "Assertion": "system-area-Operator-StaffStockPage",
+  "ConsumerFrames": [
+    "\u003CCheck\u003Ed__30.MoveNext",
+    "\u003CSystemNavigationAsync\u003Ed__52.MoveNext",
+    "\u003CRunAsync\u003Ed__29.MoveNext"
+  ],
+  "Steps": [
+    {
+      "Id": "system-effective-attribute-policies",
+      "Passed": true,
+      "Utc": "2026-11-28T02:07:16.8081817+00:00",
+      "Evidence": {
+        "Descriptors": [
+          {
+            "Page": "IdlePage",
+            "Name": "IdlePage",
+            "Role": "Idle",
+            "Reuse": "StrongSingleton",
+            "Load": "ShowImmediately",
+            "IdleTimeoutSeconds": 300,
+            "Guard": null
+          },
+          {
+            "Page": "StaffHelpPopover",
+            "Name": "StaffHelpPopover",
+            "Role": "Normal",
+            "Reuse": "Transient",
+            "Load": "ShowImmediately",
+            "IdleTimeoutSeconds": null,
+            "Guard": null
+          },
+          {
+            "Page": "ConfirmDialog",
+            "Name": "ConfirmDialog",
+            "Role": "Normal",
+            "Reuse": "Transient",
+            "Load": "ShowImmediately",
+            "IdleTimeoutSeconds": null,
+            "Guard": null
+          },
+          {
+            "Page": "StaffStockPage",
+            "Name": "StaffStockPage",
+            "Role": "Normal",
+            "Reuse": "Transient",
+            "Load": "ShowImmediately",
+            "IdleTimeoutSeconds": null,
+            "Guard": "RequireRoleGuard"
+          },
+          {
+            "Page": "ReasonPrompt",
+            "Name": "ReasonPrompt",
+            "Role": "Normal",
+            "Reuse": "Transient",
+            "Load": "ShowImmediately",
+            "IdleTimeoutSeconds": null,
+            "Guard": null
+          },
+          {
+            "Page": "StaffUncertainPage",
+            "Name": "StaffUncertainPage",
+            "Role": "Normal",
+            "Reuse": "Transient",
+            "Load": "ShowImmediately",
+            "IdleTimeoutSeconds": null,
+            "Guard": "RequireRoleGuard"
+          },
+          {
+            "Page": "WalletPage",
+            "Name": "WalletPage",
+            "Role": "Normal",
+            "Reuse": "Transient",
+            "Load": "ShowImmediately",
+            "IdleTimeoutSeconds": null,
+            "Guard": "RequireAuthenticatedGuard"
+          },
+          {
+            "Page": "HomePage",
+            "Name": "HomePage",
+            "Role": "Normal",
+            "Reuse": "StrongSingleton",
+            "Load": "ShowImmediately",
+            "IdleTimeoutSeconds": null,
+            "Guard": null
+          },
+          {
+            "Page": "SpringPage",
+            "Name": "SpringPage",
+            "Role": "Normal",
+            "Reuse": "WeakSingleton",
+            "Load": "LoadBeforeShow",
+            "IdleTimeoutSeconds": null,
+            "Guard": null
+          },
+          {
+            "Page": "StaffSyncPage",
+            "Name": "StaffSyncPage",
+            "Role": "Normal",
+            "Reuse": "Transient",
+            "Load": "ShowImmediately",
+            "IdleTimeoutSeconds": null,
+            "Guard": "RequireRoleGuard"
+          },
+          {
+            "Page": "LoginDialog",
+            "Name": "LoginDialog",
+            "Role": "Normal",
+            "Reuse": "Transient",
+            "Load": "ShowImmediately",
+            "IdleTimeoutSeconds": null,
+            "Guard": null
+          },
+          {
+            "Page": "StaffEmulatorPage",
+            "Name": "StaffEmulatorPage",
+            "Role": "Normal",
+            "Reuse": "Transient",
+            "Load": "ShowImmediately",
+            "IdleTimeoutSeconds": null,
+            "Guard": "RequireRoleGuard"
+          },
+          {
+            "Page": "StaffPage",
+            "Name": "StaffPage",
+            "Role": "Normal",
+            "Reuse": "Transient",
+            "Load": "ShowImmediately",
+            "IdleTimeoutSeconds": null,
+            "Guard": "RequireRoleGuard"
+          },
+          {
+            "Page": "OperationToast",
+            "Name": "OperationToast",
+            "Role": "Normal",
+            "Reuse": "Transient",
+            "Load": "ShowImmediately",
+            "IdleTimeoutSeconds": null,
+            "Guard": null
+          },
+          {
+            "Page": "StaffSupervisionPage",
+            "Name": "StaffSupervisionPage",
+            "Role": "Normal",
+            "Reuse": "Transient",
+            "Load": "ShowImmediately",
+            "IdleTimeoutSeconds": null,
+            "Guard": "RequireRoleGuard"
+          },
+          {
+            "Page": "StaffCatalogPage",
+            "Name": "StaffCatalogPage",
+            "Role": "Normal",
+            "Reuse": "Transient",
+            "Load": "ShowImmediately",
+            "IdleTimeoutSeconds": null,
+            "Guard": "RequireRoleGuard"
+          },
+          {
+            "Page": "LockerPage",
+            "Name": "LockerPage",
+            "Role": "Normal",
+            "Reuse": "WeakSingleton",
+            "Load": "LoadInBackground",
+            "IdleTimeoutSeconds": null,
+            "Guard": null
+          },
+          {
+            "Page": "StaffQualificationPage",
+            "Name": "StaffQualificationPage",
+            "Role": "Normal",
+            "Reuse": "Transient",
+            "Load": "ShowImmediately",
+            "IdleTimeoutSeconds": null,
+            "Guard": "RequireRoleGuard"
+          },
+          {
+            "Page": "DefaultLoadingMask",
+            "Name": "DefaultLoadingMask",
+            "Role": "Normal",
+            "Reuse": "Transient",
+            "Load": "ShowImmediately",
+            "IdleTimeoutSeconds": null,
+            "Guard": null
+          },
+          {
+            "Page": "RegistrationDialog",
+            "Name": "RegistrationDialog",
+            "Role": "Normal",
+            "Reuse": "Transient",
+            "Load": "ShowImmediately",
+            "IdleTimeoutSeconds": null,
+            "Guard": null
+          },
+          {
+            "Page": "StaffAccountsPage",
+            "Name": "StaffAccountsPage",
+            "Role": "Normal",
+            "Reuse": "Transient",
+            "Load": "ShowImmediately",
+            "IdleTimeoutSeconds": null,
+            "Guard": "RequireRoleGuard"
+          }
+        ],
+        "GlobalInputOnlyTimeoutMs": 300000,
+        "Scope": "Actual running registry descriptors built from public attributes; no ConfigurePages overrides."
+      }
+    },
+    {
+      "Id": "system-anonymous-disabled-and-route-denied",
+      "Passed": true,
+      "Utc": "2026-11-28T02:07:16.8921357+00:00",
+      "Evidence": {
+        "FooterVisible": true,
+        "IsEnabled": false,
+        "Current": "HomePage"
+      }
+    },
+    {
+      "Id": "system-customer-disabled-and-routes-denied",
+      "Passed": true,
+      "Utc": "2026-11-28T02:07:17.0167181+00:00",
+      "Evidence": {
+        "FooterVisible": true,
+        "IsEnabled": false,
+        "Current": "HomePage",
+        "Wallet": {
+          "UserId": "21eb6bb4-479a-4f45-8316-59629bbd4ea7",
+          "PostedCredits": 1000,
+          "HeldCredits": 0,
+          "AvailableCredits": 1000
+        }
+      }
+    },
+    {
+      "Id": "login-neko-op-3",
+      "Passed": true,
+      "Utc": "2026-11-28T02:07:17.1220565+00:00",
+      "Evidence": {
+        "LastAuthenticationResult": 0,
+        "User": {
+          "UserId": "a6089699-18d0-42b7-b678-ef8e1320acef",
+          "Username": "neko-op",
+          "Role": 1
+        }
+      }
+    },
+    {
+      "Id": "system-menu-Operator",
+      "Passed": true,
+      "Utc": "2026-11-28T02:07:17.2773722+00:00",
+      "Evidence": {
+        "Role": "Operator",
+        "Expected": [
+          "Estoque",
+          "Sincroniza\u00E7\u00E3o",
+          "Retiradas incertas",
+          "Supervis\u00E3o"
+        ],
+        "Buttons": [
+          "Estoque",
+          "Sincroniza\u00E7\u00E3o",
+          "Retiradas incertas",
+          "Supervis\u00E3o",
+          "Ajuda sobre retiradas e reconcilia\u00E7\u00E3o"
+        ],
+        "Page": "StaffPage",
+        "Scope": "Actual lightweight menu and control tree; no hidden area forms."
+      }
+    },
+    {
+      "Id": "system-operator-admin-routes-denied",
+      "Passed": true,
+      "Utc": "2026-11-28T02:07:17.287388+00:00",
+      "Evidence": {
+        "Current": "StaffPage"
+      }
+    },
+    {
+      "Id": "system-area-Operator-StaffStockPage",
+      "Passed": false,
+      "Utc": "2026-11-28T02:07:17.45688+00:00",
+      "Evidence": {
+        "Area": "Estoque",
+        "Page": "StaffStockPage",
+        "PreviousMenuDisposed": false,
+        "StockPanels": 1,
+        "CatalogPanels": 0,
+        "Input": "Programmatic actual WPF command/event, not native input"
+      }
+    }
+  ]
+}

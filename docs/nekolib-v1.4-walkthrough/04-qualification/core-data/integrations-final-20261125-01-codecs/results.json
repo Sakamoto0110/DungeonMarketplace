@@ -1,0 +1,26 @@
+{
+  "RunId": "integrations-final-20261125-01-codecs",
+  "GeneratedUtc": "2026-11-25T01:28:36.0252146+00:00",
+  "RunComplete": true,
+  "ExpectedCases": 1,
+  "Passed": true,
+  "Cases": [
+    {
+      "Id": "I-CODECS",
+      "Passed": true,
+      "Evidence": {
+        "GoldenVectors": 5,
+        "SplitBoundaries": 73,
+        "Coalesced": true,
+        "NoiseCrcLengthBounds": true,
+        "WrongSequenceOpcodeRejected": true,
+        "SequenceWrap": true,
+        "FramingNakNotNoEffect": true,
+        "AsciiOverflowCases": 3,
+        "Hardware": "None",
+        "Provider": "None",
+        "Classification": "Consumer codec logic; ASCII parser safety model is a substitute, not emulator execution"
+      }
+    }
+  ]
+}

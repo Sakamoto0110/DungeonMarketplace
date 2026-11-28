@@ -1,0 +1,13 @@
+{
+  "Id": "superuser-fault-gate-ReceiveIoFailure",
+  "Passed": true,
+  "Utc": "2026-11-25T16:26:13.4938914+00:00",
+  "Evidence": {
+    "OperationId": "22aed30f-ea97-4966-ab95-a93aa37e9685",
+    "First": 0,
+    "Replay": 17,
+    "DevelopmentToolsEnabled": true,
+    "ExpectedDisabled": false,
+    "Scope": "Persisted role checked by service; immutable constructor fault scope; explicit flag and validated synthetic fixture required; no trigger"
+  }
+}

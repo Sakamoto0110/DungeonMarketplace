@@ -1,0 +1,537 @@
+[
+  {
+    "Path": "qualification\\desktop\\catalog-stock-followup-20261125-01\\after-normal01-selectonly.json",
+    "Bytes": 42337,
+    "Sha256": "C6B867E809979FA515E0A6B8CA7A76C5F30A839A4DC7D95D4CF141C1EAC0E2BD"
+  },
+  {
+    "Path": "qualification\\desktop\\catalog-stock-followup-20261125-01\\final10-captures\\application-cleanup.24428.json",
+    "Bytes": 180,
+    "Sha256": "2E324C2DEE7249CC64EB692A69AE1C85885E4EBD76F65D43EDBF72BACDA0FB7C"
+  },
+  {
+    "Path": "qualification\\desktop\\catalog-stock-followup-20261125-01\\final10-captures\\application-cleanup.json",
+    "Bytes": 180,
+    "Sha256": "2E324C2DEE7249CC64EB692A69AE1C85885E4EBD76F65D43EDBF72BACDA0FB7C"
+  },
+  {
+    "Path": "qualification\\desktop\\catalog-stock-followup-20261125-01\\final10-captures\\application-smoke.24428.json",
+    "Bytes": 5095,
+    "Sha256": "12F653129442054A902274BDB654637FE27C4803F4CD34F586790DBA395945E2"
+  },
+  {
+    "Path": "qualification\\desktop\\catalog-stock-followup-20261125-01\\final10-captures\\application-smoke.json",
+    "Bytes": 5095,
+    "Sha256": "12F653129442054A902274BDB654637FE27C4803F4CD34F586790DBA395945E2"
+  },
+  {
+    "Path": "qualification\\desktop\\catalog-stock-followup-20261125-01\\final10-captures\\campaign-traffic.json",
+    "Bytes": 2,
+    "Sha256": "4F53CDA18C2BAA0C0354BB5F9A3ECBE5ED12AB4D8E11BA873C2F11161202B945"
+  },
+  {
+    "Path": "qualification\\desktop\\catalog-stock-followup-20261125-01\\final10-captures\\catalog-final-views-no-domain-effects.json",
+    "Bytes": 19047,
+    "Sha256": "21A6DD62C5B627AD97DFC12A95D26D01FF92D551972D394775A8EBE2B3540A72"
+  },
+  {
+    "Path": "qualification\\desktop\\catalog-stock-followup-20261125-01\\final10-captures\\catalog-http-observations.json",
+    "Bytes": 339,
+    "Sha256": "15F7D1CBDB3BCE9F2399E6121BDE2327FDC7006B92233191733E4DA5235B6547"
+  },
+  {
+    "Path": "qualification\\desktop\\catalog-stock-followup-20261125-01\\final10-captures\\catalog-Locker-final.go",
+    "Bytes": 0,
+    "Sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "Path": "qualification\\desktop\\catalog-stock-followup-20261125-01\\final10-captures\\catalog-Locker-final.ready.json",
+    "Bytes": 1957,
+    "Sha256": "A50E4F1177699BDA82644432F93C2F49D7DF2DB5CAACA0FFFA9226E1452957DB"
+  },
+  {
+    "Path": "qualification\\desktop\\catalog-stock-followup-20261125-01\\final10-captures\\catalog-normal-no-hardware.json",
+    "Bytes": 297,
+    "Sha256": "8EAC8C684A7E2737B491027EB39754A4F307D27FE78C481843DEAE359AA3F120"
+  },
+  {
+    "Path": "qualification\\desktop\\catalog-stock-followup-20261125-01\\final10-captures\\catalog-ready-final.go",
+    "Bytes": 0,
+    "Sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "Path": "qualification\\desktop\\catalog-stock-followup-20261125-01\\final10-captures\\catalog-ready-final.ready.json",
+    "Bytes": 4769,
+    "Sha256": "E79C77E13025E3A2A5ACFD05397FE3DEFAF3E221718C400A39D339DD496105F9"
+  },
+  {
+    "Path": "qualification\\desktop\\catalog-stock-followup-20261125-01\\final10-captures\\catalog-ready-selected-rope.jpg",
+    "Bytes": 201831,
+    "Sha256": "192A6CA1CE5EC05CD94130094170EBC35AAF98060998B0E144C517B7A75894A1"
+  },
+  {
+    "Path": "qualification\\desktop\\catalog-stock-followup-20261125-01\\final10-captures\\catalog-ready-selected-rope.jpg.json",
+    "Bytes": 597,
+    "Sha256": "2080B8425E59B47BC47A80A3D9818CA4EEECCA93C19D5D5EB446F33CD0EDF5F8"
+  },
+  {
+    "Path": "qualification\\desktop\\catalog-stock-followup-20261125-01\\final10-captures\\catalog-same-store-reopen.json",
+    "Bytes": 18945,
+    "Sha256": "AEECCF54C0E7F7301871DF745383CB4E8EAD9E5B5C83E063444647A070BC6C6A"
+  },
+  {
+    "Path": "qualification\\desktop\\catalog-stock-followup-20261125-01\\final10-captures\\catalog-stock-final.go",
+    "Bytes": 0,
+    "Sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "Path": "qualification\\desktop\\catalog-stock-followup-20261125-01\\final10-captures\\catalog-stock-final.ready.json",
+    "Bytes": 2048,
+    "Sha256": "688EF87697B8EB44BF0DC3F384A53DD4A47720DF53FBC9028B277DE0E7004D94"
+  },
+  {
+    "Path": "qualification\\desktop\\catalog-stock-followup-20261125-01\\final10-captures\\idle-media-lifecycle.24428.json",
+    "Bytes": 3054,
+    "Sha256": "6251BF36926598C9E943ED87164692948C36294AAD04CD2A9C15F25A1D427C10"
+  },
+  {
+    "Path": "qualification\\desktop\\catalog-stock-followup-20261125-01\\final10-captures\\idle-media-lifecycle.json",
+    "Bytes": 3054,
+    "Sha256": "6251BF36926598C9E943ED87164692948C36294AAD04CD2A9C15F25A1D427C10"
+  },
+  {
+    "Path": "qualification\\desktop\\catalog-stock-followup-20261125-01\\final10-captures\\launcher-ownership.json",
+    "Bytes": 678,
+    "Sha256": "327E9D680EA0C5A1A106AB4A55D2A6830DF6446EE4BC7CDF345608C0AB4EBB14"
+  },
+  {
+    "Path": "qualification\\desktop\\catalog-stock-followup-20261125-01\\final10-captures\\login-neko-adm-1.json",
+    "Bytes": 284,
+    "Sha256": "DEFC5254359E4FE8F4650D16D9A262C409A986BB60B8D143C692A1AC9D0B4822"
+  },
+  {
+    "Path": "qualification\\desktop\\catalog-stock-followup-20261125-01\\final10-captures\\missing-local-product-feedback.json",
+    "Bytes": 515,
+    "Sha256": "9C689F04D32BF595B5EC703953D86E34068AA3C49267D067966517B9FECF66F6"
+  },
+  {
+    "Path": "qualification\\desktop\\catalog-stock-followup-20261125-01\\final10-captures\\missing-product-and-price-feedback.json",
+    "Bytes": 583,
+    "Sha256": "83842B80FE4133F3C1D47A7129F788A138B167B9BF2952CED673BDA9A2F35AF4"
+  },
+  {
+    "Path": "qualification\\desktop\\catalog-stock-followup-20261125-01\\final10-captures\\new-Locker-current-optional-empty.jpg",
+    "Bytes": 188233,
+    "Sha256": "0174CCE5841A7B4D9554D3ED44139FB8C7941C8B6C84446E5DC16BD2DF7C5925"
+  },
+  {
+    "Path": "qualification\\desktop\\catalog-stock-followup-20261125-01\\final10-captures\\new-Locker-current-optional-empty.jpg.json",
+    "Bytes": 597,
+    "Sha256": "1B4A775C28719FAAA7E49AB52D8CF0A584E339D4E5207CDF84A5461499A8EBC1"
+  },
+  {
+    "Path": "qualification\\desktop\\catalog-stock-followup-20261125-01\\final10-captures\\new-rope-stock-current-scrolled.jpg",
+    "Bytes": 183669,
+    "Sha256": "00BDEE1AFD2833DF11990D8485EBDB191ADD645F646C76F3BF5640F068689A22"
+  },
+  {
+    "Path": "qualification\\desktop\\catalog-stock-followup-20261125-01\\final10-captures\\new-rope-stock-current-scrolled.jpg.json",
+    "Bytes": 597,
+    "Sha256": "431A2EC607A90EDED86EF7649F84230857DD5ECECAB92091B0A70B8D9C59C3BE"
+  },
+  {
+    "Path": "qualification\\desktop\\catalog-stock-followup-20261125-01\\final10-captures\\operations-cleanup.json",
+    "Bytes": 324,
+    "Sha256": "023475F517B5D7F3FD5BE7262E586FAF40402660CE95C79BF43968CAE948DFD8"
+  },
+  {
+    "Path": "qualification\\desktop\\catalog-stock-followup-20261125-01\\final10-captures\\real-sql-convergence.json",
+    "Bytes": 287,
+    "Sha256": "042985AEC7649400DEBA34A95398280A698765EF3B9DE331E84794158A04F6D9"
+  },
+  {
+    "Path": "qualification\\desktop\\catalog-stock-followup-20261125-01\\final10-captures\\reopened-catalog-sql-identities.json",
+    "Bytes": 564,
+    "Sha256": "8EFC72D18FBCEA16B890C3063A46242F2D1FFA9D72AE5DD7D8BF23E34AA63496"
+  },
+  {
+    "Path": "qualification\\desktop\\catalog-stock-followup-20261125-01\\final10-captures\\scenario-progress.json",
+    "Bytes": 44395,
+    "Sha256": "024DEC7058BE5CF14BF2DB8D65AFB8E330629F0290D62156F345396AF853C530"
+  },
+  {
+    "Path": "qualification\\desktop\\catalog-stock-followup-20261125-01\\final10-captures\\scenario-results.json",
+    "Bytes": 47763,
+    "Sha256": "FB3B060F953EFBF8B76224957E1F801E559084337A3FE0E1AF175D11662D7BD9"
+  },
+  {
+    "Path": "qualification\\desktop\\catalog-stock-followup-20261125-01\\final10-captures\\serial-lifecycle.24428.json",
+    "Bytes": 2,
+    "Sha256": "4F53CDA18C2BAA0C0354BB5F9A3ECBE5ED12AB4D8E11BA873C2F11161202B945"
+  },
+  {
+    "Path": "qualification\\desktop\\catalog-stock-followup-20261125-01\\final10-captures\\serial-lifecycle.json",
+    "Bytes": 2,
+    "Sha256": "4F53CDA18C2BAA0C0354BB5F9A3ECBE5ED12AB4D8E11BA873C2F11161202B945"
+  },
+  {
+    "Path": "qualification\\desktop\\catalog-stock-followup-20261125-01\\final10-captures\\spell-remains-catalog-only-view.json",
+    "Bytes": 1278,
+    "Sha256": "3CB7996E4FE2D9E271E3CD7AA546C5E90641F2ABB8E90E510D1BD6120E66E7D6"
+  },
+  {
+    "Path": "qualification\\desktop\\catalog-stock-followup-20261125-01\\final10-captures\\startup-and-serial.json",
+    "Bytes": 78,
+    "Sha256": "085C292E56AD0BD8E6E740C9E965884FEEBA5E7B2645C0BF9EF73F86CAA6409F"
+  },
+  {
+    "Path": "qualification\\desktop\\catalog-stock-followup-20261125-01\\final10-captures\\ui-completions.24428.json",
+    "Bytes": 2,
+    "Sha256": "4F53CDA18C2BAA0C0354BB5F9A3ECBE5ED12AB4D8E11BA873C2F11161202B945"
+  },
+  {
+    "Path": "qualification\\desktop\\catalog-stock-followup-20261125-01\\final10-captures\\ui-completions.json",
+    "Bytes": 2,
+    "Sha256": "4F53CDA18C2BAA0C0354BB5F9A3ECBE5ED12AB4D8E11BA873C2F11161202B945"
+  },
+  {
+    "Path": "qualification\\desktop\\catalog-stock-followup-20261125-01\\final10\\archive-verification.json",
+    "Bytes": 178,
+    "Sha256": "35349E5A197B79590058A83E2C5DFCCFBFC424F4E583ECB0734971F43F905E77"
+  },
+  {
+    "Path": "qualification\\desktop\\catalog-stock-followup-20261125-01\\final10\\delta-from-final09.json",
+    "Bytes": 1814,
+    "Sha256": "DDE572733F9F7CA2F351C95D7FED5840A03EA46322ED7DA5917BB5E10B4C34D9"
+  },
+  {
+    "Path": "qualification\\desktop\\catalog-stock-followup-20261125-01\\final10\\freeze.json",
+    "Bytes": 844,
+    "Sha256": "11DCB314649BDC5ADCA73BC0E3E1B332197A4DC7B02C8B003D097DCD0C6D64A3"
+  },
+  {
+    "Path": "qualification\\desktop\\catalog-stock-followup-20261125-01\\final10\\output-manifest.json",
+    "Bytes": 12737,
+    "Sha256": "F96DA94629F7EDDCA908F2DD05C806CE4C89E66DB35183E2649190ADBF494DB3"
+  },
+  {
+    "Path": "qualification\\desktop\\catalog-stock-followup-20261125-01\\final10\\reconciliation.json",
+    "Bytes": 2799,
+    "Sha256": "09C91EE88954F88A7C99CC6BAE2FC8C9361A6A3963CF716BA35BBD2230FFC325"
+  },
+  {
+    "Path": "qualification\\desktop\\catalog-stock-followup-20261125-01\\final10\\REPORT.md",
+    "Bytes": 12830,
+    "Sha256": "705FBD12FBC437DB80E6D268C2937C3005EBD44D02180C3D3B8FEDE4C94D2CD3"
+  },
+  {
+    "Path": "qualification\\desktop\\catalog-stock-followup-20261125-01\\final10\\retained-state-selectonly.json",
+    "Bytes": 42336,
+    "Sha256": "AFC3F49004E3757DD5197E4CEB922CE8DFE5B6722E44F3174E33403AEA105695"
+  },
+  {
+    "Path": "qualification\\desktop\\catalog-stock-followup-20261125-01\\final10\\reviewed-source.zip",
+    "Bytes": 156280223,
+    "Sha256": "415B44AD8E1F60AB3E43BB77CE2E5664C4562259B9669B32FC5191ED14C1BB79"
+  },
+  {
+    "Path": "qualification\\desktop\\catalog-stock-followup-20261125-01\\final10\\runtime-handoff.json",
+    "Bytes": 3809,
+    "Sha256": "9A3C8B591FA9EBB94C5C882C76652DE27B3ABAB68245CFC351CCB45B360B37DF"
+  },
+  {
+    "Path": "qualification\\desktop\\catalog-stock-followup-20261125-01\\final10\\source-manifest.json",
+    "Bytes": 28177,
+    "Sha256": "D10DCCCC7B27D52985A051991656117EB4786E25CF397CB6D4344E1ABCE29633"
+  },
+  {
+    "Path": "qualification\\desktop\\catalog-stock-followup-20261125-01\\final10\\unchanged-input-binding.json",
+    "Bytes": 2979,
+    "Sha256": "0D58856403CAE5C86254F1B6B3F3816BBA43F5ADB295FF4C3CEBD991183358EF"
+  },
+  {
+    "Path": "qualification\\desktop\\catalog-stock-followup-20261125-01\\http-preflight.json",
+    "Bytes": 1890,
+    "Sha256": "60774ACB212DCBC15929FDE57E16B6F4B75AF59EAFE2BF81B664CB4EEC3E27CE"
+  },
+  {
+    "Path": "qualification\\desktop\\catalog-stock-followup-20261125-01\\initialize\\launcher-ownership.json",
+    "Bytes": 670,
+    "Sha256": "BBE91DC4F29FE327C053ACC7984506939B55580BE89FB4A6A69726FFEA3484D8"
+  },
+  {
+    "Path": "qualification\\desktop\\catalog-stock-followup-20261125-01\\normal01\\application-cleanup.30148.json",
+    "Bytes": 180,
+    "Sha256": "AE25E9591162181CC9E34D125052C903B0904F2B4ED37BDA7EB31971F236097B"
+  },
+  {
+    "Path": "qualification\\desktop\\catalog-stock-followup-20261125-01\\normal01\\application-cleanup.json",
+    "Bytes": 180,
+    "Sha256": "AE25E9591162181CC9E34D125052C903B0904F2B4ED37BDA7EB31971F236097B"
+  },
+  {
+    "Path": "qualification\\desktop\\catalog-stock-followup-20261125-01\\normal01\\application-smoke.30148.json",
+    "Bytes": 5094,
+    "Sha256": "EC5D4A092D3504DD80B5068A9441899C5904BDC8FDC0F5CA501CBC276DD4D69E"
+  },
+  {
+    "Path": "qualification\\desktop\\catalog-stock-followup-20261125-01\\normal01\\application-smoke.json",
+    "Bytes": 5094,
+    "Sha256": "EC5D4A092D3504DD80B5068A9441899C5904BDC8FDC0F5CA501CBC276DD4D69E"
+  },
+  {
+    "Path": "qualification\\desktop\\catalog-stock-followup-20261125-01\\normal01\\campaign-traffic.json",
+    "Bytes": 2,
+    "Sha256": "4F53CDA18C2BAA0C0354BB5F9A3ECBE5ED12AB4D8E11BA873C2F11161202B945"
+  },
+  {
+    "Path": "qualification\\desktop\\catalog-stock-followup-20261125-01\\normal01\\catalog-finance-and-hardware-unchanged.json",
+    "Bytes": 19269,
+    "Sha256": "18F0EC2B1DE7A6B98A45A2BCFE273AC7A92267A81F31C0149F785636DDE162DB"
+  },
+  {
+    "Path": "qualification\\desktop\\catalog-stock-followup-20261125-01\\normal01\\catalog-http-observations.json",
+    "Bytes": 3112,
+    "Sha256": "39E9C1ADF165E7154E40D46B75DFCC55CCFC63BB34C6A7CD0A4339441495ACD9"
+  },
+  {
+    "Path": "qualification\\desktop\\catalog-stock-followup-20261125-01\\normal01\\catalog-imported-selected.go",
+    "Bytes": 0,
+    "Sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "Path": "qualification\\desktop\\catalog-stock-followup-20261125-01\\normal01\\catalog-imported-selected.ready.json",
+    "Bytes": 4902,
+    "Sha256": "CAC0D85367B38DD90833ACE274220A72681CDB80466A364190C5E311D9A544A1"
+  },
+  {
+    "Path": "qualification\\desktop\\catalog-stock-followup-20261125-01\\normal01\\catalog-new-import-selected.jpg",
+    "Bytes": 209193,
+    "Sha256": "7C49A0629AAA88129297A1338139253B9CF325DAC467F7E4FBCB9BF8F6AE2868"
+  },
+  {
+    "Path": "qualification\\desktop\\catalog-stock-followup-20261125-01\\normal01\\catalog-new-import-selected.jpg.json",
+    "Bytes": 597,
+    "Sha256": "9975C70B42D956E1E4336B68EF5DB656DF658F014CDDD7E11EEE2EE73BCE3D90"
+  },
+  {
+    "Path": "qualification\\desktop\\catalog-stock-followup-20261125-01\\normal01\\catalog-normal-no-hardware.json",
+    "Bytes": 297,
+    "Sha256": "7FFE9B3DD4752AEED990BD2433F8EF1803373A069D7E23C0E0E86EA180868835"
+  },
+  {
+    "Path": "qualification\\desktop\\catalog-stock-followup-20261125-01\\normal01\\catalog-stock-preview.go",
+    "Bytes": 0,
+    "Sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "Path": "qualification\\desktop\\catalog-stock-followup-20261125-01\\normal01\\catalog-stock-preview.ready.json",
+    "Bytes": 1930,
+    "Sha256": "18E65857628B1BC6C968D31EC4DA6CEBAD39682BB47905769CC4360864070CD6"
+  },
+  {
+    "Path": "qualification\\desktop\\catalog-stock-followup-20261125-01\\normal01\\concurrent-parent-reads-keep-current-target.json",
+    "Bytes": 4552,
+    "Sha256": "760DF30A53B006BB99350DEA4BB774DEB1C294DB914AB6C724A38B9CBD8AF61F"
+  },
+  {
+    "Path": "qualification\\desktop\\catalog-stock-followup-20261125-01\\normal01\\distinct-live-Locker-product-position.json",
+    "Bytes": 1539,
+    "Sha256": "D071C5DA17C2B8C348E93F5B28A287246165F3C1EACD87881294494B93ACEE99"
+  },
+  {
+    "Path": "qualification\\desktop\\catalog-stock-followup-20261125-01\\normal01\\explicit-new-product-replenishment.json",
+    "Bytes": 1395,
+    "Sha256": "9BE1D06168D034DA0068FA16B0514F5D22062A31ED010EEE26A7EA9397D7EAF3"
+  },
+  {
+    "Path": "qualification\\desktop\\catalog-stock-followup-20261125-01\\normal01\\final-catalog-sql-identities.json",
+    "Bytes": 564,
+    "Sha256": "8EFC72D18FBCEA16B890C3063A46242F2D1FFA9D72AE5DD7D8BF23E34AA63496"
+  },
+  {
+    "Path": "qualification\\desktop\\catalog-stock-followup-20261125-01\\normal01\\first-cached-sentinel-prepared.json",
+    "Bytes": 2054,
+    "Sha256": "9D19C491E761A1CD4BEB8B09F60BDA0127C3438B407A9CA7D9AE29A582159C9F"
+  },
+  {
+    "Path": "qualification\\desktop\\catalog-stock-followup-20261125-01\\normal01\\idle-media-lifecycle.30148.json",
+    "Bytes": 5196,
+    "Sha256": "05AB758FC8123A70D058B8FC9739F76CC438D54ECF99F14538EE399A4B4E529D"
+  },
+  {
+    "Path": "qualification\\desktop\\catalog-stock-followup-20261125-01\\normal01\\idle-media-lifecycle.json",
+    "Bytes": 5196,
+    "Sha256": "05AB758FC8123A70D058B8FC9739F76CC438D54ECF99F14538EE399A4B4E529D"
+  },
+  {
+    "Path": "qualification\\desktop\\catalog-stock-followup-20261125-01\\normal01\\invalid-price--1.json",
+    "Bytes": 4476,
+    "Sha256": "84F1B5033B50F3D5BED757C15361AE7682946D78E235865A2678C1C221BF29FF"
+  },
+  {
+    "Path": "qualification\\desktop\\catalog-stock-followup-20261125-01\\normal01\\invalid-price-0.json",
+    "Bytes": 4473,
+    "Sha256": "266EDFC3F3D6F0F0B2639B7965CBC89361CDB97E3F45E8C1A9832349A3811709"
+  },
+  {
+    "Path": "qualification\\desktop\\catalog-stock-followup-20261125-01\\normal01\\invalid-price-1.5.json",
+    "Bytes": 4479,
+    "Sha256": "62E03D685B32CE9E6E2E6339643F3416363F495C327E5AB70DBDDEDF9210123C"
+  },
+  {
+    "Path": "qualification\\desktop\\catalog-stock-followup-20261125-01\\normal01\\invalid-price-empty.json",
+    "Bytes": 4462,
+    "Sha256": "7E45C6890B3D5A619A89D45F750CCAACCB685E6DF43EB62E787ABA8A0F1D8360"
+  },
+  {
+    "Path": "qualification\\desktop\\catalog-stock-followup-20261125-01\\normal01\\invalid-price-text.json",
+    "Bytes": 4482,
+    "Sha256": "46C00846746E7225E9582448C4B2FB9C147BEB75415A3AE02EE68E8C24DDBAA1"
+  },
+  {
+    "Path": "qualification\\desktop\\catalog-stock-followup-20261125-01\\normal01\\late-query-cannot-replace-new-route.json",
+    "Bytes": 4084,
+    "Sha256": "D7879C7B1C6CCA5D7D5524BD0C96BFD31137655DED9238BC56DA022A010DBE58"
+  },
+  {
+    "Path": "qualification\\desktop\\catalog-stock-followup-20261125-01\\normal01\\launcher-ownership.json",
+    "Bytes": 677,
+    "Sha256": "C950EE15E2DDA4BFD290F288BD2E9D03409285D5FA3C8A3331C2662C88E3F0CD"
+  },
+  {
+    "Path": "qualification\\desktop\\catalog-stock-followup-20261125-01\\normal01\\live-Locker-name-only-optional-empty.json",
+    "Bytes": 1464,
+    "Sha256": "AD80385F9C6EC6B6AA367B8208A601EDBAEA5E26B4C1929A0EE56F911BCD18C9"
+  },
+  {
+    "Path": "qualification\\desktop\\catalog-stock-followup-20261125-01\\normal01\\login-neko-adm-1.json",
+    "Bytes": 284,
+    "Sha256": "3DD622624D8D617A94BF27B947BA8893CE4436706F6BC60B2379D16D520E86F4"
+  },
+  {
+    "Path": "qualification\\desktop\\catalog-stock-followup-20261125-01\\normal01\\login-neko-adm-25.json",
+    "Bytes": 285,
+    "Sha256": "DE1DD0FF6E3DBDC8770FDCE45C4EE4E61CFED8F93E8B507F15FE8A0BF92D4F09"
+  },
+  {
+    "Path": "qualification\\desktop\\catalog-stock-followup-20261125-01\\normal01\\login-neko-op-23.json",
+    "Bytes": 283,
+    "Sha256": "80911B1840EFDB9927DDB88D8EEF0034D9A70797CEC0A7A16CDC495A6AA74B4D"
+  },
+  {
+    "Path": "qualification\\desktop\\catalog-stock-followup-20261125-01\\normal01\\missing-api-selection-visible-zero-import.json",
+    "Bytes": 1456,
+    "Sha256": "12FB70DFBBABA324CFF2BFAC6E7A2D19CB13F14A708464A2C9EFFEC1F9A848CF"
+  },
+  {
+    "Path": "qualification\\desktop\\catalog-stock-followup-20261125-01\\normal01\\new-catalog-fixture-baseline.json",
+    "Bytes": 16620,
+    "Sha256": "BFEC402BB8F6E72D9305FF2F57244960C8152881EF210DED3164538CD88F58F2"
+  },
+  {
+    "Path": "qualification\\desktop\\catalog-stock-followup-20261125-01\\normal01\\new-live-resource-retained-after-import.json",
+    "Bytes": 6848,
+    "Sha256": "C02E113DD0FBAFA3A7253671729184351EB15B0502A388887D8F19F4DEC55772"
+  },
+  {
+    "Path": "qualification\\desktop\\catalog-stock-followup-20261125-01\\normal01\\new-product-zero-stock-allocation.json",
+    "Bytes": 1368,
+    "Sha256": "E91A770F5AB99644CDFDDCB76C8E38A71B444CA0D670885AC232C7770288F879"
+  },
+  {
+    "Path": "qualification\\desktop\\catalog-stock-followup-20261125-01\\normal01\\new-rope-stock-preview.jpg",
+    "Bytes": 180812,
+    "Sha256": "62FE14A42ECCA8EEED31FA2AFC96C6D8B29DBF279CCE50BCAFB2BAAFC8546532"
+  },
+  {
+    "Path": "qualification\\desktop\\catalog-stock-followup-20261125-01\\normal01\\new-rope-stock-preview.jpg.json",
+    "Bytes": 597,
+    "Sha256": "253F3F9EA5D3990697E98751A16238032FD8A57451AFF7F11C0C37D8137F4A2A"
+  },
+  {
+    "Path": "qualification\\desktop\\catalog-stock-followup-20261125-01\\normal01\\old-panel-completion-does-not-reset-target.json",
+    "Bytes": 4234,
+    "Sha256": "2AE55E35616529091687E8364AAA81C01604E29DB61FC916E6789CF1DF3AD259"
+  },
+  {
+    "Path": "qualification\\desktop\\catalog-stock-followup-20261125-01\\normal01\\old-product-shortcut-cannot-offer-after-selection-change.json",
+    "Bytes": 5212,
+    "Sha256": "B30095FA3BF2F481A70F95D7D140EE7DF21CE5CF5977864CE7BBBD0007077C92"
+  },
+  {
+    "Path": "qualification\\desktop\\catalog-stock-followup-20261125-01\\normal01\\operations-cleanup.json",
+    "Bytes": 324,
+    "Sha256": "023475F517B5D7F3FD5BE7262E586FAF40402660CE95C79BF43968CAE948DFD8"
+  },
+  {
+    "Path": "qualification\\desktop\\catalog-stock-followup-20261125-01\\normal01\\operator-cannot-prepare-new-catalog.json",
+    "Bytes": 2319,
+    "Sha256": "8CAD5F6D0AA991945168F160A52A853244F3CF6841FB3AEA8068D3E1F9AF40FF"
+  },
+  {
+    "Path": "qualification\\desktop\\catalog-stock-followup-20261125-01\\normal01\\prepared-product-preserves-physical-position.json",
+    "Bytes": 1319,
+    "Sha256": "645CB4D03FE57042726E4833A7D60BAC84C84179E68B1AF8BEF067F5B37B83E3"
+  },
+  {
+    "Path": "qualification\\desktop\\catalog-stock-followup-20261125-01\\normal01\\price-draft-belongs-to-product.json",
+    "Bytes": 1585,
+    "Sha256": "6EBAED4CF8DC344F4A79AC2629CEE3D721F917E24D742491209C2FC759E0D207"
+  },
+  {
+    "Path": "qualification\\desktop\\catalog-stock-followup-20261125-01\\normal01\\real-sql-convergence.json",
+    "Bytes": 287,
+    "Sha256": "7A350D7B9B462758A662E50A6275B9E639600AD0A574E87A5FA2A45811AA1480"
+  },
+  {
+    "Path": "qualification\\desktop\\catalog-stock-followup-20261125-01\\normal01\\reimport-single-resource-preserves-target-and-sentinel.json",
+    "Bytes": 6435,
+    "Sha256": "DBD55377A77BACC6CDAD3FEAB73E5F4BF3111775CEAE02625EA7DD24FF0035D9"
+  },
+  {
+    "Path": "qualification\\desktop\\catalog-stock-followup-20261125-01\\normal01\\same-new-id-approval-and-price.json",
+    "Bytes": 1791,
+    "Sha256": "D5135F17EE859B576236963DFCAFA56BA7C1032C8496758B0EB5D8BFC8ECE1A6"
+  },
+  {
+    "Path": "qualification\\desktop\\catalog-stock-followup-20261125-01\\normal01\\scenario-progress.json",
+    "Bytes": 114117,
+    "Sha256": "ABD7E70FB83C76768A70F91A8BF120E97416A013898081CDBBC3D13D1BCB60A5"
+  },
+  {
+    "Path": "qualification\\desktop\\catalog-stock-followup-20261125-01\\normal01\\scenario-results.json",
+    "Bytes": 121022,
+    "Sha256": "D8976AA976A785771F50B726B69DAD5655C82274621B8DB04F7CA60CA3A1CC59"
+  },
+  {
+    "Path": "qualification\\desktop\\catalog-stock-followup-20261125-01\\normal01\\serial-lifecycle.30148.json",
+    "Bytes": 2,
+    "Sha256": "4F53CDA18C2BAA0C0354BB5F9A3ECBE5ED12AB4D8E11BA873C2F11161202B945"
+  },
+  {
+    "Path": "qualification\\desktop\\catalog-stock-followup-20261125-01\\normal01\\serial-lifecycle.json",
+    "Bytes": 2,
+    "Sha256": "4F53CDA18C2BAA0C0354BB5F9A3ECBE5ED12AB4D8E11BA873C2F11161202B945"
+  },
+  {
+    "Path": "qualification\\desktop\\catalog-stock-followup-20261125-01\\normal01\\startup-and-serial.json",
+    "Bytes": 78,
+    "Sha256": "085C292E56AD0BD8E6E740C9E965884FEEBA5E7B2645C0BF9EF73F86CAA6409F"
+  },
+  {
+    "Path": "qualification\\desktop\\catalog-stock-followup-20261125-01\\normal01\\sync-progress.json",
+    "Bytes": 156,
+    "Sha256": "698C2075A5E9F4E21B18AFA9273D969A639E0A17ED22D565828B116DF69019A9"
+  },
+  {
+    "Path": "qualification\\desktop\\catalog-stock-followup-20261125-01\\normal01\\ui-completions.30148.json",
+    "Bytes": 2,
+    "Sha256": "4F53CDA18C2BAA0C0354BB5F9A3ECBE5ED12AB4D8E11BA873C2F11161202B945"
+  },
+  {
+    "Path": "qualification\\desktop\\catalog-stock-followup-20261125-01\\normal01\\ui-completions.json",
+    "Bytes": 2,
+    "Sha256": "4F53CDA18C2BAA0C0354BB5F9A3ECBE5ED12AB4D8E11BA873C2F11161202B945"
+  }
+]

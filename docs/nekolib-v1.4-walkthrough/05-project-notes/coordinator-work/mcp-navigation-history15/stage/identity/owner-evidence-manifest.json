@@ -1,0 +1,117 @@
+[
+  {
+    "Path": "evidence/after-display-fix-external.json",
+    "Bytes": 179095,
+    "Sha256": "5DD5A696A73EF6351D21E2BDE31AF734CBAEC52DABEF1BEBE6ADB56CB95E40D4"
+  },
+  {
+    "Path": "evidence/before-display-fix-external.json",
+    "Bytes": 176408,
+    "Sha256": "2A1370CFF7A70B586A04DA6E4D0A4A1E4870AEDA6D8A22602275E67DD76B578D"
+  },
+  {
+    "Path": "evidence/build15b-comment.log",
+    "Bytes": 862,
+    "Sha256": "FB027A587A0D161479C01F08723FD1856460F39CB2A4A995C930A2C30B56A630"
+  },
+  {
+    "Path": "evidence/build15b.log",
+    "Bytes": 1996,
+    "Sha256": "A42FD0869FE966086CC18C37D6EAA01ADD484BF8DD197656D23682F72AEEC54E"
+  },
+  {
+    "Path": "evidence/check-declared-parity.py",
+    "Bytes": 4764,
+    "Sha256": "BF915DDCB7A0F32024B12AF3B86387D41A22502CEB3968B259C62733A380322E"
+  },
+  {
+    "Path": "evidence/declared-lifecycle-and-business-parity.json",
+    "Bytes": 8796,
+    "Sha256": "D69390F09FB6C987F07B0D12FA9E1262D68F8B66BAE4A534758127413BEB53E6"
+  },
+  {
+    "Path": "evidence/prepare-freeze.py",
+    "Bytes": 4701,
+    "Sha256": "3814347623638DD064EC0D1A317F053A8F17ADD32557E9019BF92202B334AED8"
+  },
+  {
+    "Path": "evidence/retained-display-parity.json",
+    "Bytes": 3941,
+    "Sha256": "C302DAD76ADC7D51931ADBFAA4D408D7DF9A19AB07B60985FC57332269416296"
+  },
+  {
+    "Path": "evidence/run01/application-cleanup.21800.json",
+    "Bytes": 215,
+    "Sha256": "A33474F80B3EB916EB5EDA7D8820B95AF5D22FE99A8D1A0B0684E4E089A57C8F"
+  },
+  {
+    "Path": "evidence/run01/application-cleanup.json",
+    "Bytes": 215,
+    "Sha256": "A33474F80B3EB916EB5EDA7D8820B95AF5D22FE99A8D1A0B0684E4E089A57C8F"
+  },
+  {
+    "Path": "evidence/run01/application-smoke.21800.json",
+    "Bytes": 5101,
+    "Sha256": "9E5AD4838E279785C3C10C6EC4FD7395EA05A1CE096964B06F8F7515581AE196"
+  },
+  {
+    "Path": "evidence/run01/application-smoke.json",
+    "Bytes": 5101,
+    "Sha256": "9E5AD4838E279785C3C10C6EC4FD7395EA05A1CE096964B06F8F7515581AE196"
+  },
+  {
+    "Path": "evidence/run01/calls.json",
+    "Bytes": 6668,
+    "Sha256": "72B81ECD191580B8528E3521791A2425FD798450639A7F3514339DF0692CB123"
+  },
+  {
+    "Path": "evidence/run01/idle-media-lifecycle.21800.json",
+    "Bytes": 5919,
+    "Sha256": "386E3CD9980EDB0124DCBE41D35DFBBBFC0D1363C4C0D98F50E3AAC5C13260F3"
+  },
+  {
+    "Path": "evidence/run01/idle-media-lifecycle.json",
+    "Bytes": 5919,
+    "Sha256": "386E3CD9980EDB0124DCBE41D35DFBBBFC0D1363C4C0D98F50E3AAC5C13260F3"
+  },
+  {
+    "Path": "evidence/run01/launcher-ownership.json",
+    "Bytes": 678,
+    "Sha256": "0242EAE8E51AF3B7A3E91AEF749F7FD46FAA37461587C75C51BF24F9908B931E"
+  },
+  {
+    "Path": "evidence/run01/mcp-transcript.json",
+    "Bytes": 624752,
+    "Sha256": "8B136EA674671D2E8A5A69DDD696FE9009EBE0881D0C15FCCB9B4354FA869196"
+  },
+  {
+    "Path": "evidence/run01/operations-cleanup.json",
+    "Bytes": 324,
+    "Sha256": "023475F517B5D7F3FD5BE7262E586FAF40402660CE95C79BF43968CAE948DFD8"
+  },
+  {
+    "Path": "evidence/run01/serial-lifecycle.21800.json",
+    "Bytes": 2,
+    "Sha256": "4F53CDA18C2BAA0C0354BB5F9A3ECBE5ED12AB4D8E11BA873C2F11161202B945"
+  },
+  {
+    "Path": "evidence/run01/serial-lifecycle.json",
+    "Bytes": 2,
+    "Sha256": "4F53CDA18C2BAA0C0354BB5F9A3ECBE5ED12AB4D8E11BA873C2F11161202B945"
+  },
+  {
+    "Path": "evidence/run01/ui-completions.21800.json",
+    "Bytes": 2,
+    "Sha256": "4F53CDA18C2BAA0C0354BB5F9A3ECBE5ED12AB4D8E11BA873C2F11161202B945"
+  },
+  {
+    "Path": "evidence/run01/ui-completions.json",
+    "Bytes": 2,
+    "Sha256": "4F53CDA18C2BAA0C0354BB5F9A3ECBE5ED12AB4D8E11BA873C2F11161202B945"
+  },
+  {
+    "Path": "evidence/seal-packet.py",
+    "Bytes": 7161,
+    "Sha256": "850C2D588CDB81C4A65B72833266F564D1D4C2FD135E5C673BCA5D8088FF198A"
+  }
+]

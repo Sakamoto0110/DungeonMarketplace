@@ -1,0 +1,73 @@
+{
+  "Utc": "2026-11-25T01:18:11.374890+00:00",
+  "Stage": "Executable schema/HTTP/codec/paired-port/substitute/deadline gates before real emulator actuation",
+  "EvidenceRuns": [
+    "integrations-data-attempt-03",
+    "integrations-http-attempt-02",
+    "integrations-codec-attempt-01",
+    "integrations-pairs-attempt-01",
+    "integrations-serial-sub-attempt-01"
+  ],
+  "Files": [
+    {
+      "Path": "contracts/v1.3.0/delta.md",
+      "Bytes": 5479,
+      "Sha256": "5908211EB58DEBD58AA5069517D8D73B1F5A46A58DC0CA285A4FBE64E8B17FF0"
+    },
+    {
+      "Path": "contracts/v1.3.0/wire-boundary.md",
+      "Bytes": 2907,
+      "Sha256": "3C5CC925B4F9B4392F86C04689D3733D8A13E285295E9935CF5626D08F2C661B"
+    },
+    {
+      "Path": "src/DungeonMarketplace.Core/CatalogContracts.cs",
+      "Bytes": 2288,
+      "Sha256": "35D506B8CD9DBD4C08C3A5B2563F9273E7FD29A3C32A0FEDC4586BCDBA2ECB8D"
+    },
+    {
+      "Path": "src/DungeonMarketplace.Persistence/AccessStore.cs",
+      "Bytes": 23704,
+      "Sha256": "3C2150850FE4146029E19338C508752BF0AA23807DCE8AFB1B6DA293920EFB60"
+    },
+    {
+      "Path": "src/DungeonMarketplace.Persistence/SqlSchemaMaintenance.cs",
+      "Bytes": 3017,
+      "Sha256": "0E6A413EF27B1FE7DE2D77A609E695591BB4CE9F010BF9F3B2BC344966A41534"
+    },
+    {
+      "Path": "src/DungeonMarketplace.Persistence/CatalogPersistence.cs",
+      "Bytes": 6131,
+      "Sha256": "BCD1AC8D9CBAA8E4C59DC57B0012E9F6DEFAF0921B3B664E3715EE367265D5EB"
+    },
+    {
+      "Path": "src/DungeonMarketplace.Persistence/Schema/AccessV1.sql",
+      "Bytes": 8455,
+      "Sha256": "A04FF049D8899074F019617E251C2AAA7836A616F66262B676F9535F6B87BC5F"
+    },
+    {
+      "Path": "src/DungeonMarketplace.Persistence/Schema/SqlV1.sql",
+      "Bytes": 8017,
+      "Sha256": "BC9F8A6D03F920F282BB7CA625A124F429BD54E695DF444260B1D924C6810100"
+    },
+    {
+      "Path": "src/DungeonMarketplace.Persistence/Schema/AccessV2.sql",
+      "Bytes": 9691,
+      "Sha256": "ACF8B4F7A36A62E26CB39B4520B13EFFDC2CC87C81EC240740B263E0FB86408C"
+    },
+    {
+      "Path": "src/DungeonMarketplace.Persistence/Schema/SqlV2.sql",
+      "Bytes": 9339,
+      "Sha256": "03DD8A702A9C564C2A6684A9A0FC2598377C86611755F0B46F7C7B3738554DB8"
+    },
+    {
+      "Path": "src/DungeonMarketplace.Integrations/PcbCodecs.cs",
+      "Bytes": 5477,
+      "Sha256": "D9C948010160B769A1EBC0C21A9B64CAD40322A8331AE3CCDC9B829DF4EDC961"
+    },
+    {
+      "Path": "src/DungeonMarketplace.Integrations/SerialControllerAdapter.cs",
+      "Bytes": 16756,
+      "Sha256": "DCFD9907BABEE62ADF97A7C53830461C3967E3A7A78AC17A1FA50FF591C392BA"
+    }
+  ]
+}

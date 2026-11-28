@@ -1,0 +1,10 @@
+{
+  "Utc": "2026-11-26T00:25:34.0059733+00:00",
+  "OwnedEmulatorPid": 21856,
+  "EmulatorPath": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\work\\integrations\\emulator-v1.2.1\\NekoPcbEmulator.App.exe",
+  "EmulatorSha256": "6B84A438463833AD76438AC0F63C675B8F6F2945AD9DA16C8B64E922638C5477",
+  "ProbeExit": 0,
+  "OwnedEmulatorClosed": true,
+  "Remaining": [],
+  "Scope": "Own exact release emulator, documented COM identification only; no Marketplace WPF or business command"
+}

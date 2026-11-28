@@ -1,0 +1,26 @@
+[
+  {
+    "Path": "qualification/desktop/catalog-stock-followup-20261125-01/final10/packet-seal.json",
+    "Match": true
+  },
+  {
+    "Path": "qualification/desktop/catalog-stock-followup-20261125-01/final10/evidence-manifest.json",
+    "Match": true
+  },
+  {
+    "Path": "qualification/desktop/catalog-stock-followup-20261125-01/final10/source-manifest.json",
+    "Match": true
+  },
+  {
+    "Path": "qualification/desktop/catalog-stock-followup-20261125-01/final10/output-manifest.json",
+    "Match": true
+  },
+  {
+    "Path": "qualification/desktop/catalog-stock-followup-20261125-01/normal01/scenario-results.json",
+    "Match": true
+  },
+  {
+    "Path": "qualification/desktop/catalog-stock-followup-20261125-01/final10-captures/scenario-results.json",
+    "Match": true
+  }
+]

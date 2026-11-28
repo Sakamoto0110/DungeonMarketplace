@@ -1,0 +1,35 @@
+{
+  "Stage": "BEFORE_APP",
+  "BoundReader": true,
+  "Fixture": "functional-position-offer17-20261128-01",
+  "Summary": {
+    "Accounts": 4,
+    "Products": 3,
+    "Offers": 4,
+    "Purchases": 2,
+    "LedgerRows": 5,
+    "LedgerSum": 800,
+    "Movements": 7,
+    "LocalEvents": 72,
+    "SqlReceipts": 72,
+    "Customer": "position-customer",
+    "Balance": 800,
+    "S2Price": 50,
+    "S2OnHand": 0,
+    "A1Price": 80,
+    "A1OnHand": 1
+  },
+  "Tokens": {
+    "__FIXTURE_CUSTOMER_USERNAME__": "position-customer",
+    "__S2_PRICE_TEXT__": "50",
+    "__S2_PRICE_CREDITS__": 50,
+    "__A1_PRICE_CREDITS__": 80,
+    "__S2_PRODUCT_ID__": "3f65233d-4ec5-4d9a-bf1c-328eb453eef6",
+    "__API_MEMBER_A__": "bagpipes",
+    "__API_MEMBER_B__": "ball-bearings-bag-of-1000",
+    "__API_RESOURCE_KEY_A__": "dnd5eapi|2014|equipment|bagpipes",
+    "__API_RESOURCE_KEY_B__": "dnd5eapi|2014|equipment|ball-bearings-bag-of-1000"
+  },
+  "OwnPlannedAdmissions": 0,
+  "DefaultNoStockOrFinancialDml": true
+}

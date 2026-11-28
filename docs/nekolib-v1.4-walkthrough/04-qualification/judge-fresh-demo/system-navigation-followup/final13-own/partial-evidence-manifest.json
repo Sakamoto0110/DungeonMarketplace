@@ -1,0 +1,611 @@
+{
+  "Utc": "2026-11-28T02:42:47.2514943+00:00",
+  "Root": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\qualification\\judge-fresh-demo\\system-navigation-followup\\final13-own",
+  "Status": "UNACCEPTED_SUPERSEDED_NATIVE_PARTIAL",
+  "Excludes": [
+    "partial-evidence-manifest.json",
+    "partial-report-identity.json"
+  ],
+  "Files": [
+    {
+      "Path": "after-partial-native-external.json",
+      "Bytes": 24030,
+      "Sha256": "001AE1F1889C6F69F9955E7DCE83414EDF8DCD1EB7D408E5FE0CD33E1AE0A0D3"
+    },
+    {
+      "Path": "before-external.json",
+      "Bytes": 24030,
+      "Sha256": "861B4AD0A275288C4EE81AD5691E928023582B14F4A7E6CF95F83B9F9B5CD5AC"
+    },
+    {
+      "Path": "fixture-selection.json",
+      "Bytes": 860,
+      "Sha256": "95C1FDB931A3CC65045826EEF89D775DF067A62F27B1C7BCD6CB592912209712"
+    },
+    {
+      "Path": "native/administrator-accounts-page.json",
+      "Bytes": 3108,
+      "Sha256": "F53130C9C569E495E1D0A0405ED7545FB4040BD91016B7C2498C83C7E3733F00"
+    },
+    {
+      "Path": "native/administrator-back-from-accounts.json",
+      "Bytes": 2631,
+      "Sha256": "8400D19E168FAC0DC659F626733EBBC4280910A74FE557231DA398CFB1074BC6"
+    },
+    {
+      "Path": "native/administrator-back-from-supervision.json",
+      "Bytes": 2631,
+      "Sha256": "A5881454E207950EDBA2906985F5188A40CFB1D0032968583863A2BD5B121A1C"
+    },
+    {
+      "Path": "native/administrator-back-from-sync.json",
+      "Bytes": 2631,
+      "Sha256": "154D436995FCC7150CB9760E31313ED52EF68D67C9273D7BF7479BD22DDDBB2B"
+    },
+    {
+      "Path": "native/administrator-back-from-uncertain.json",
+      "Bytes": 2631,
+      "Sha256": "C94DF6FFB2F59DAB09678DF689D727EFCEC301A8A0BAD67ED3CE30A3ED91AC83"
+    },
+    {
+      "Path": "native/administrator-catalog-page.jpg",
+      "Bytes": 179882,
+      "Sha256": "E2DD2401F4BFAFAD16961911396064E08CD7D9EA30D50C0777F344348B252822"
+    },
+    {
+      "Path": "native/administrator-catalog-page.json",
+      "Bytes": 5782,
+      "Sha256": "DE34FDE440FD4060BD4960299AAD08F12461A935696AF270BEA5D994AC15EED1"
+    },
+    {
+      "Path": "native/administrator-stock-page.json",
+      "Bytes": 4816,
+      "Sha256": "081607EED5C31C03659030D779C1CEF80806C40AD7F344D14C1D3053C784EFC6"
+    },
+    {
+      "Path": "native/administrator-stock-s4-before-shortcut.json",
+      "Bytes": 4816,
+      "Sha256": "DD2DD085F9A086C3C461F7395EBD8B259956CAB3D7BED1574B58AD0002C745F7"
+    },
+    {
+      "Path": "native/administrator-supervision-page.jpg",
+      "Bytes": 98897,
+      "Sha256": "66662D0DC5524EB04AC4FCFC3456F1856996B134E94096BA78A0E4F493C109C5"
+    },
+    {
+      "Path": "native/administrator-supervision-page.json",
+      "Bytes": 3062,
+      "Sha256": "0864A62B8B857F4D04E482679722C7AF59E0589E09DE9C594A255802CEE76244"
+    },
+    {
+      "Path": "native/administrator-sync-page.json",
+      "Bytes": 2824,
+      "Sha256": "4F017CE61B8F6883C2CC7DB253BC15967114645486C78F4B1061B0057821EDC0"
+    },
+    {
+      "Path": "native/administrator-system-menu.jpg",
+      "Bytes": 86622,
+      "Sha256": "09FA04734AD1CFE7D4B4E9F4D9D241FAC3A184F87E1206188129232FB6160814"
+    },
+    {
+      "Path": "native/administrator-system-menu.json",
+      "Bytes": 2854,
+      "Sha256": "3486EF8F7C5DF638CE1B22025973D5C1AEEF91C884D62C4EF88BE615569F45B3"
+    },
+    {
+      "Path": "native/administrator-uncertain-page.json",
+      "Bytes": 3189,
+      "Sha256": "A57D769C16450B456BFBFD5F85E6511CBAD640F63C36449EA547674D02AB342F"
+    },
+    {
+      "Path": "native/catalog-rope-selected.jpg",
+      "Bytes": 176401,
+      "Sha256": "9025C166EB713169623DDBED4F7D6419DF7E122CFD79563C517A61478ACDD954"
+    },
+    {
+      "Path": "native/catalog-rope-selected.json",
+      "Bytes": 3856,
+      "Sha256": "B580AF0813830242E799234386BA1F87514B4213EB722E28E8F9F1D4EFE07733"
+    },
+    {
+      "Path": "native/catalog-to-stock-s4-rope.jpg",
+      "Bytes": 188145,
+      "Sha256": "C8D7E19B5C413B0957DCC9E4EFB170C44CDB7B2FCB634CCF296DC3EC4715B375"
+    },
+    {
+      "Path": "native/catalog-to-stock-s4-rope.json",
+      "Bytes": 5153,
+      "Sha256": "613ED83430B69D8C1B3A61F835AD6ED628DD36545666B774660D6D44C1DF8645"
+    },
+    {
+      "Path": "native/closure-prestate.json",
+      "Bytes": 3540,
+      "Sha256": "96D7D693C456744E8F3AAD93448CF63B3B53F638549F8FE44065B33C2FCB90EF"
+    },
+    {
+      "Path": "native/customer-home-disabled.jpg",
+      "Bytes": 107436,
+      "Sha256": "66234C4181CB67C762D28788EF28DD13F98D6DFCAD0C4E082A8383993853FD8B"
+    },
+    {
+      "Path": "native/customer-home-disabled.json",
+      "Bytes": 3031,
+      "Sha256": "1747BED14AF2F0165FD1C38D43F90257E6437B8D6366C501230F3FCDD6C2798E"
+    },
+    {
+      "Path": "native/initial-helper-restored.jpg",
+      "Bytes": 52841,
+      "Sha256": "1723F2BC9524012A82D87D3011797D3DD579F177ED8014DC0121B48B89BF1493"
+    },
+    {
+      "Path": "native/initial-helper-restored.json",
+      "Bytes": 1996,
+      "Sha256": "69D438142F7707A1085E845E8E21A2597B053D3E8E131CB5B99D908F4364183E"
+    },
+    {
+      "Path": "native/native-input-log.json",
+      "Bytes": 53147,
+      "Sha256": "F04DBE2512BCC34796A3E021D2B85B991D477D7CADFF5BBA64C09450A348B0AA"
+    },
+    {
+      "Path": "native/operator-back-home.jpg",
+      "Bytes": 98005,
+      "Sha256": "087B980FB5810DDC4C4886E6492DA14518A415EC04E54A66656B96F04F9498BC"
+    },
+    {
+      "Path": "native/operator-back-home.json",
+      "Bytes": 2941,
+      "Sha256": "39E0B2FD19F6232C69D96B2FCF0B89A3DE2E78AA36991B53399D777412866792"
+    },
+    {
+      "Path": "native/operator-stock-page.jpg",
+      "Bytes": 168714,
+      "Sha256": "6F989BC4BEDABAE144D56ED5E62FB1E13E33E28B569490B67C1F3DFB9F8A14F0"
+    },
+    {
+      "Path": "native/operator-stock-page.json",
+      "Bytes": 4321,
+      "Sha256": "9B470F598986DF2AF197D2FC2B347273A25DE78D0792A603574C95027264D36D"
+    },
+    {
+      "Path": "native/operator-system-menu.jpg",
+      "Bytes": 82750,
+      "Sha256": "7813BFF7BFA64BC7D08A80AEBFEB98DC505D973DC61072719F95CF3FDDFFA80E"
+    },
+    {
+      "Path": "native/operator-system-menu.json",
+      "Bytes": 2652,
+      "Sha256": "5A13A69E84AEF09EE2AA93E2A47BC6097CCD6CDBDE515348D3161F03C7D7B050"
+    },
+    {
+      "Path": "native/staff-help-closed.json",
+      "Bytes": 2894,
+      "Sha256": "1583C29672E876CC3D4E4BC41D8A78AE18D6019C87E0EE483A88F709945CB58A"
+    },
+    {
+      "Path": "native/staff-help-open.jpg",
+      "Bytes": 81649,
+      "Sha256": "6C8CD4E019C9BDF8442C7934A86D90D25A2C56D249C3F43B19A470B1971246C0"
+    },
+    {
+      "Path": "native/staff-help-open.json",
+      "Bytes": 3065,
+      "Sha256": "2B76E4DF73AA78E191DF8C21A740F9E221D326C17297E200B88023D49F4395AA"
+    },
+    {
+      "Path": "native/visitor-home-disabled.jpg",
+      "Bytes": 98378,
+      "Sha256": "DF1CFE2E89658BD4E53AA6ACAF91104CC516080886A52686A0E4EBFB8B2D6919"
+    },
+    {
+      "Path": "native/visitor-home-disabled.json",
+      "Bytes": 2875,
+      "Sha256": "0E32E1CFDCEEBE719EBBA03DB74C429ACF690BA555C31C01A1DCB4B530CDD5E6"
+    },
+    {
+      "Path": "native/visitor-idle-maximized.jpg",
+      "Bytes": 115827,
+      "Sha256": "D88A407E81DCD9F93AE5A511D5A044DA02380A232AB5379CDFA6ACFA93EE4C81"
+    },
+    {
+      "Path": "native/visitor-idle-maximized.json",
+      "Bytes": 1997,
+      "Sha256": "A8D7F4B40F815707FCADAA8AED6CEEA21D79C00E2B7CE43527153C4151115BD8"
+    },
+    {
+      "Path": "own-programmatic/application-cleanup.25828.json",
+      "Bytes": 179,
+      "Sha256": "2698CEF1776932357C17E3293AFBD18BEA5B1C8A64F282BA368CCC2710D9AC65"
+    },
+    {
+      "Path": "own-programmatic/application-cleanup.json",
+      "Bytes": 179,
+      "Sha256": "2698CEF1776932357C17E3293AFBD18BEA5B1C8A64F282BA368CCC2710D9AC65"
+    },
+    {
+      "Path": "own-programmatic/application-smoke.25828.json",
+      "Bytes": 5095,
+      "Sha256": "F4A7749023C7C5FEB860AB22206552E81A1D47257DD3CCB2C5BF6615D20D4918"
+    },
+    {
+      "Path": "own-programmatic/application-smoke.json",
+      "Bytes": 5095,
+      "Sha256": "F4A7749023C7C5FEB860AB22206552E81A1D47257DD3CCB2C5BF6615D20D4918"
+    },
+    {
+      "Path": "own-programmatic/campaign-traffic.json",
+      "Bytes": 2,
+      "Sha256": "4F53CDA18C2BAA0C0354BB5F9A3ECBE5ED12AB4D8E11BA873C2F11161202B945"
+    },
+    {
+      "Path": "own-programmatic/idle-media-lifecycle.25828.json",
+      "Bytes": 8544,
+      "Sha256": "2DD8066B09E53F693666F3DC5D3649C70D1B1283E2550BDD1666A6A226A5532E"
+    },
+    {
+      "Path": "own-programmatic/idle-media-lifecycle.json",
+      "Bytes": 8544,
+      "Sha256": "2DD8066B09E53F693666F3DC5D3649C70D1B1283E2550BDD1666A6A226A5532E"
+    },
+    {
+      "Path": "own-programmatic/launcher-ownership.json",
+      "Bytes": 678,
+      "Sha256": "2C4CC1298BBA647E9ED1F043B157AFBD52ABF20B9E4A298E918A634240C9B86F"
+    },
+    {
+      "Path": "own-programmatic/login-neko-adm-15.json",
+      "Bytes": 285,
+      "Sha256": "6D43065E626EC614E1FE46E500C80B9BE45A116DB813917B1089DBF1E81CBECF"
+    },
+    {
+      "Path": "own-programmatic/login-neko-adm-47.json",
+      "Bytes": 285,
+      "Sha256": "76710B1538B25308945F1C5B0F0BC5F76D677AADBDA0A7F5DE088E9B14DC9A9C"
+    },
+    {
+      "Path": "own-programmatic/login-neko-op-3.json",
+      "Bytes": 282,
+      "Sha256": "8CD86D03A77D8FBF6EDEE474C206CEEB8EA0B54B9D3C2244B2AA36C6AFB9D26D"
+    },
+    {
+      "Path": "own-programmatic/login-neko-su-30.json",
+      "Bytes": 283,
+      "Sha256": "612E6DDE7F058296B2CC75CF8463D7FA56E46710114F86F62D7671933088C674"
+    },
+    {
+      "Path": "own-programmatic/operations-cleanup.json",
+      "Bytes": 324,
+      "Sha256": "023475F517B5D7F3FD5BE7262E586FAF40402660CE95C79BF43968CAE948DFD8"
+    },
+    {
+      "Path": "own-programmatic/real-sql-convergence.json",
+      "Bytes": 287,
+      "Sha256": "4D5DC9EF9C311955BBA1055D5CB4A157228F7C6C318820943E4EF3AF5F85FFB3"
+    },
+    {
+      "Path": "own-programmatic/scenario-progress.json",
+      "Bytes": 29427,
+      "Sha256": "8222F07CE30638BF202FB42CF79E748682C1CEA7BBDEBC8C3C5C770510ED680E"
+    },
+    {
+      "Path": "own-programmatic/scenario-results.json",
+      "Bytes": 31634,
+      "Sha256": "134FBC8601C52D443700C56503327073A851872577D3F2673E1334E093401980"
+    },
+    {
+      "Path": "own-programmatic/serial-lifecycle.25828.json",
+      "Bytes": 2,
+      "Sha256": "4F53CDA18C2BAA0C0354BB5F9A3ECBE5ED12AB4D8E11BA873C2F11161202B945"
+    },
+    {
+      "Path": "own-programmatic/serial-lifecycle.json",
+      "Bytes": 2,
+      "Sha256": "4F53CDA18C2BAA0C0354BB5F9A3ECBE5ED12AB4D8E11BA873C2F11161202B945"
+    },
+    {
+      "Path": "own-programmatic/startup-and-serial.json",
+      "Bytes": 78,
+      "Sha256": "085C292E56AD0BD8E6E740C9E965884FEEBA5E7B2645C0BF9EF73F86CAA6409F"
+    },
+    {
+      "Path": "own-programmatic/system-anonymous-disabled-and-route-denied.json",
+      "Bytes": 227,
+      "Sha256": "EA9582F47866CE09871AE381B67584EEDF872AAFB18507E3CDB83381FF178B3A"
+    },
+    {
+      "Path": "own-programmatic/system-area-Administrator-StaffAccountsPage.json",
+      "Bytes": 376,
+      "Sha256": "B0A3FF928A7FA99514C438B3FA4CF85992E553B8D7DA66A31B022D3C21B9255E"
+    },
+    {
+      "Path": "own-programmatic/system-area-Administrator-StaffCatalogPage.json",
+      "Bytes": 364,
+      "Sha256": "042BD3D938DA3407F5FC100F3B5AA14B64192DBE1BE0C690D6CFCA5D2C4F7B73"
+    },
+    {
+      "Path": "own-programmatic/system-area-Administrator-StaffStockPage.json",
+      "Bytes": 355,
+      "Sha256": "15B9EA5E460837C8448B8961D1A5558A83A3842A7F75BA5C522C95FD17289C32"
+    },
+    {
+      "Path": "own-programmatic/system-area-Administrator-StaffSupervisionPage.json",
+      "Bytes": 375,
+      "Sha256": "F470F7FE057BAF6C223C4D94896F0AB190E059E4F435EC597D232BDDFA2323D7"
+    },
+    {
+      "Path": "own-programmatic/system-area-Administrator-StaffSyncPage.json",
+      "Bytes": 369,
+      "Sha256": "4C8320524843A54C7C8E591125A7300A9F2F34C897A9274DD7FED4D32CD42AC3"
+    },
+    {
+      "Path": "own-programmatic/system-area-Administrator-StaffUncertainPage.json",
+      "Bytes": 373,
+      "Sha256": "80E284A296294FDAF1AEA03ADACD2D672A248D638F8025C55E7761F36573F59D"
+    },
+    {
+      "Path": "own-programmatic/system-area-Operator-StaffStockPage.json",
+      "Bytes": 350,
+      "Sha256": "06B727B51F1666A7FDF52F1CB82E4B10D8F529D74327F2DE70ADE8135353C50C"
+    },
+    {
+      "Path": "own-programmatic/system-area-Operator-StaffSupervisionPage.json",
+      "Bytes": 370,
+      "Sha256": "4F75DE2218EA80BBC46E13871D03B92BE9D17FFCC9617931D68C1F68CCB5FAED"
+    },
+    {
+      "Path": "own-programmatic/system-area-Operator-StaffSyncPage.json",
+      "Bytes": 364,
+      "Sha256": "0EF2A8CE2BCF9198A55C033B413DB2C0B2FF9F1311AD11505E3D47411235C0F6"
+    },
+    {
+      "Path": "own-programmatic/system-area-Operator-StaffUncertainPage.json",
+      "Bytes": 369,
+      "Sha256": "6C65151519DDDA944427858040487C250F82DA9EADCDF13B87D1B35CE69454F7"
+    },
+    {
+      "Path": "own-programmatic/system-area-Superuser-StaffAccountsPage.json",
+      "Bytes": 372,
+      "Sha256": "0E70472CE79DB08EFCD09C51C93CA009645568C60505174A42F10B9A63991877"
+    },
+    {
+      "Path": "own-programmatic/system-area-Superuser-StaffCatalogPage.json",
+      "Bytes": 361,
+      "Sha256": "814DCA2E15194B9798E840594B95F5954016354EF6E7518D7E2A85DC50807391"
+    },
+    {
+      "Path": "own-programmatic/system-area-Superuser-StaffStockPage.json",
+      "Bytes": 351,
+      "Sha256": "97DFA4C5B44EDE949C29EA83BFCFC54D7CB12A04B84AF71E53780F0E0103D944"
+    },
+    {
+      "Path": "own-programmatic/system-area-Superuser-StaffSupervisionPage.json",
+      "Bytes": 371,
+      "Sha256": "37A7A4011AFC2B5FFF89CA7F363FC2BE4CF7188C691EB12ECF7E061EDB05CAED"
+    },
+    {
+      "Path": "own-programmatic/system-area-Superuser-StaffSyncPage.json",
+      "Bytes": 365,
+      "Sha256": "0B95BB4A457E44A9A769BF464F1EE4ED949ED1C9CF09B40D76D60234BF75DDF2"
+    },
+    {
+      "Path": "own-programmatic/system-area-Superuser-StaffUncertainPage.json",
+      "Bytes": 370,
+      "Sha256": "9E14D09C61E4A893A315CE64D2C606E12C3F1DCB9B720F662FD378D872A81000"
+    },
+    {
+      "Path": "own-programmatic/system-back-menu-Administrator-StaffAccountsPage.json",
+      "Bytes": 216,
+      "Sha256": "E9708414F801FE9F3C0710942E1A23CC4B483062DC94CE9CE03CD88EEE8AA442"
+    },
+    {
+      "Path": "own-programmatic/system-back-menu-Administrator-StaffCatalogPage.json",
+      "Bytes": 215,
+      "Sha256": "48774B26BC5E4C81A00B7F2A4FC77E3FC41D1578FE2C6BBD93F2E94723B56524"
+    },
+    {
+      "Path": "own-programmatic/system-back-menu-Administrator-StaffStockPage.json",
+      "Bytes": 213,
+      "Sha256": "FB2A0723132A72E58FFFBCD3239AB3954CDA9C85879DA32AA65B824AA19BC8DE"
+    },
+    {
+      "Path": "own-programmatic/system-back-menu-Administrator-StaffSupervisionPage.json",
+      "Bytes": 219,
+      "Sha256": "F0C58792F46E50F0A9948D37A6EA2A7F0BAEAF63541B6446803A872255BDE703"
+    },
+    {
+      "Path": "own-programmatic/system-back-menu-Administrator-StaffSyncPage.json",
+      "Bytes": 212,
+      "Sha256": "A5561AE3478575ADAFCB5830F0A4D9BBB08A057234E7C9310DBA522199A4752E"
+    },
+    {
+      "Path": "own-programmatic/system-back-menu-Administrator-StaffUncertainPage.json",
+      "Bytes": 217,
+      "Sha256": "BD5EC4D0791131B34E8AC627EDFB6E44E35F10869745F11CD8F56F02422FF398"
+    },
+    {
+      "Path": "own-programmatic/system-back-menu-Operator-StaffStockPage.json",
+      "Bytes": 208,
+      "Sha256": "553650E393452529BC609883AC40C0EB3795DA57EBA9752B71119AF1C06EEF7B"
+    },
+    {
+      "Path": "own-programmatic/system-back-menu-Operator-StaffSupervisionPage.json",
+      "Bytes": 214,
+      "Sha256": "38E460BE2E49F2BB96ED359FAC5751C23C7A935A9DDF2CE732070D21D15E09E6"
+    },
+    {
+      "Path": "own-programmatic/system-back-menu-Operator-StaffSyncPage.json",
+      "Bytes": 207,
+      "Sha256": "FBC21F7C86B959E137758E9BD89FA250F6A326B99DFDFADDED81C7E27AA541B5"
+    },
+    {
+      "Path": "own-programmatic/system-back-menu-Operator-StaffUncertainPage.json",
+      "Bytes": 212,
+      "Sha256": "A04B8728F0437B6C34D8FE460004E7E971877A8C11632A16B41A82C0089272A4"
+    },
+    {
+      "Path": "own-programmatic/system-back-menu-Superuser-StaffAccountsPage.json",
+      "Bytes": 212,
+      "Sha256": "B6D5F2C8364288C0CD5516EC32305C9D6ADF59881BB7F0F0ECC376CC1DAE22F3"
+    },
+    {
+      "Path": "own-programmatic/system-back-menu-Superuser-StaffCatalogPage.json",
+      "Bytes": 211,
+      "Sha256": "40A78134429BF04F88CFA0A9FF0E67F625402DB0F5FE147FC2068167BFEC652B"
+    },
+    {
+      "Path": "own-programmatic/system-back-menu-Superuser-StaffStockPage.json",
+      "Bytes": 209,
+      "Sha256": "CDADB721F6CAC067AE977FB21CDBC5DA9133B8A2E14F82A6C83F95DF6AF89C73"
+    },
+    {
+      "Path": "own-programmatic/system-back-menu-Superuser-StaffSupervisionPage.json",
+      "Bytes": 215,
+      "Sha256": "029634CF2E1812F7A3FFA40A3E913E45FEE7C2D6E85CF1E3F777A1C545C5B983"
+    },
+    {
+      "Path": "own-programmatic/system-back-menu-Superuser-StaffSyncPage.json",
+      "Bytes": 208,
+      "Sha256": "005763ED27257EE3462390AA3954333D950DCF26105882A518B4002DB9CFCEA1"
+    },
+    {
+      "Path": "own-programmatic/system-back-menu-Superuser-StaffUncertainPage.json",
+      "Bytes": 213,
+      "Sha256": "2716D8A9D62958228B1E054AEEB6415F7D3D9ECE59F9899646CDB3327278B182"
+    },
+    {
+      "Path": "own-programmatic/system-catalog-stock-exact-context.json",
+      "Bytes": 1782,
+      "Sha256": "183FB7FE24BFA9045A7A7D1BBA7BE2181128AED85FA4B7B897DE3CFBF1C632E0"
+    },
+    {
+      "Path": "own-programmatic/system-customer-disabled-and-routes-denied.json",
+      "Bytes": 396,
+      "Sha256": "5D2575EFC5E45DA8F3EB024C403136627C4362EB8750D4416362CAE0B312B25A"
+    },
+    {
+      "Path": "own-programmatic/system-effective-attribute-policies.json",
+      "Bytes": 5593,
+      "Sha256": "3360D525A6BA7E652D02898F3486483AB403A9AF6451A3334CCBE0DDE0BFEBC1"
+    },
+    {
+      "Path": "own-programmatic/system-emulator-route-preserved-without-actuation.json",
+      "Bytes": 291,
+      "Sha256": "A79EF7D3D3E9249E47476E43025352F2314B7403BF8AD8D3A0F99D69E4EB354B"
+    },
+    {
+      "Path": "own-programmatic/system-footer-from-area-opens-menu.json",
+      "Bytes": 202,
+      "Sha256": "5800DE317053CEA4E69EBE95E5D9BD777080D46DBB0E9C227F26CF18B1F5EEDE"
+    },
+    {
+      "Path": "own-programmatic/system-footer-logoff-clears-context.json",
+      "Bytes": 223,
+      "Sha256": "731BABDD071556F813308F4046103C22CBACB88E51D29F11B5AEDD0D8DF0F042"
+    },
+    {
+      "Path": "own-programmatic/system-menu-Administrator.json",
+      "Bytes": 703,
+      "Sha256": "28B9F3E51BBDE89E45DB9A72E19241DD8C6C329F75906E0FC9947F9DF7876A6B"
+    },
+    {
+      "Path": "own-programmatic/system-menu-back-home-no-cycle-Administrator.json",
+      "Bytes": 175,
+      "Sha256": "2F3AE9918FF5DAE8FE03FFD978205ACD02CD380941117AD5359F1AFACCAAC446"
+    },
+    {
+      "Path": "own-programmatic/system-menu-back-home-no-cycle-Operator.json",
+      "Bytes": 170,
+      "Sha256": "1131B1009C111F16EB116602E32550A5D62807FB4152EF66BD41EBB57B409B20"
+    },
+    {
+      "Path": "own-programmatic/system-menu-back-home-no-cycle-Superuser.json",
+      "Bytes": 172,
+      "Sha256": "D5081896FF0A2EB2B406E5B3C2D8A3C68F2C08861B403B85EE3C242BF0AB2282"
+    },
+    {
+      "Path": "own-programmatic/system-menu-Operator.json",
+      "Bytes": 579,
+      "Sha256": "67983FF18E11F9598C58D1AD82B57B5D7FD9104FDFCC071017A9A31A227D107F"
+    },
+    {
+      "Path": "own-programmatic/system-menu-Superuser.json",
+      "Bytes": 695,
+      "Sha256": "CB5A8EA80ABEA8092B4156882272473FB035F08C79F577C7495B65C24CF9DE51"
+    },
+    {
+      "Path": "own-programmatic/system-no-hardware-opened.json",
+      "Bytes": 306,
+      "Sha256": "A69921838010AFA3614231804E4AA5653EF1B8834DC4AA9AF4BAA1C3860AABD8"
+    },
+    {
+      "Path": "own-programmatic/system-operator-admin-routes-denied.json",
+      "Bytes": 168,
+      "Sha256": "4DF5771459E0F9FB49DF5754C064C7A593A2471D65401C6F42FDB3C509EB43F0"
+    },
+    {
+      "Path": "own-programmatic/system-orphan-catalog-cannot-navigate-or-publish.json",
+      "Bytes": 216,
+      "Sha256": "A87C98C38F5219B773C683397AC2ACFC0DF63CE0D54F973B7731E801773904D8"
+    },
+    {
+      "Path": "own-programmatic/system-orphan-stock-draft-rejected.json",
+      "Bytes": 192,
+      "Sha256": "108DE1D44A16CD5566B8EE922A754906FF6736CEBF35BDA85F21EAD9A9B37ADA"
+    },
+    {
+      "Path": "own-programmatic/system-shortcut-back-menu-home.json",
+      "Bytes": 162,
+      "Sha256": "DBB00D11E381440DEF953A7AE78862CC22813BAC78205C1B24BAFD92D0827B91"
+    },
+    {
+      "Path": "own-programmatic/system-stock-catalog-selection-and-draft.json",
+      "Bytes": 4354,
+      "Sha256": "6ECC770AF8FFAB5DEED3E324BBFCA6B03504CB52A2972F9EAE1814C073D4A4CC"
+    },
+    {
+      "Path": "own-programmatic/ui-completions.25828.json",
+      "Bytes": 2,
+      "Sha256": "4F53CDA18C2BAA0C0354BB5F9A3ECBE5ED12AB4D8E11BA873C2F11161202B945"
+    },
+    {
+      "Path": "own-programmatic/ui-completions.json",
+      "Bytes": 2,
+      "Sha256": "4F53CDA18C2BAA0C0354BB5F9A3ECBE5ED12AB4D8E11BA873C2F11161202B945"
+    },
+    {
+      "Path": "partial-preservation-closure-initial-helper-invalid.json",
+      "Bytes": 4366,
+      "Sha256": "A810AC4B0B7890B52EBBBDC17E8ED3864AF65756B83172B8C986C059BE785519"
+    },
+    {
+      "Path": "partial-preservation-closure.json",
+      "Bytes": 4541,
+      "Sha256": "23C12EFFB78D3D0B3AB64321B8B0092F1BFE0150678C4368D27DCF8F54815884"
+    },
+    {
+      "Path": "partial-review.md",
+      "Bytes": 6999,
+      "Sha256": "6BCDCA9E9B7B983F001E8B9C9A6A7698A3B44B3B83D85EF49C8B671EECDBBD3F"
+    },
+    {
+      "Path": "partial-sql-closure.json",
+      "Bytes": 463,
+      "Sha256": "113A15C4CFED9162BFCE3DDB9D16C0330294BE1D0D447867BB644519993902FB"
+    },
+    {
+      "Path": "post-partial-artifact-check.json",
+      "Bytes": 1347,
+      "Sha256": "9206C022D62624BACE266A343460E52E390919DAC080F6DD9F637071AE0679B6"
+    },
+    {
+      "Path": "pre-artifact-check.json",
+      "Bytes": 1347,
+      "Sha256": "8A28D33CBB17277D12670BCAC850596E995CD4D2B3714D74CF2E1322C9EF31A4"
+    },
+    {
+      "Path": "Read-ProtectedTestCredential.ps1",
+      "Bytes": 586,
+      "Sha256": "146C7CCFB0EAC250BFC5E69A2488B7013C8E0FF18016157988C55A9AC917D9ED"
+    }
+  ]
+}

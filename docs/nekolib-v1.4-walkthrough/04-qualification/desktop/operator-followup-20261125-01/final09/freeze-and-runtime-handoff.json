@@ -1,0 +1,18 @@
+{
+  "Utc": "2026-11-25T20:39:52.3711813+00:00",
+  "Publication": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\work\\desktop-publish\\fresh-demo-delivery-20261125-09",
+  "SourceFiles": 152,
+  "OutputFiles": 76,
+  "ChangedSourceFiles": 8,
+  "ExeSha256": "05D0ED9FC26EDE382F502D49C0268AB1056FD920916C8241E5F14F882189D322",
+  "DllSha256": "D4C2A64E56A9C03C4D436E0290BC2AF2EB802932B3DFA1A4EFB065CF9936ABCA",
+  "SourceManifestSha256": "5C1D54C00E64C41102313AB628165D706B637F8BC0AADFACE4D9F278AFEA2298",
+  "OutputManifestSha256": "2C48F0599F326F6C8748BEB978D2DE18CFB480C8BED0A5A7936F989F5433136B",
+  "UnchangedInputsAllExact": true,
+  "FocusedCasePassed": true,
+  "SavedChecks": 9,
+  "OwnedRuntime": [],
+  "ProductToolsTestsContractsFrozen": true,
+  "RuntimeReleasedToIndependentJudge": true,
+  "Scope": "No further product/tools/tests/contracts/UI/runtime writes; additive evidence only. Native09 original complete image independently viewed by root; misleading reduced preview is not a product rendering failure."
+}

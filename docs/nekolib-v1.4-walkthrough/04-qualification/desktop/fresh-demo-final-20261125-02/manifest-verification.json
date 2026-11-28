@@ -1,0 +1,31 @@
+{
+  "Utc": "2026-11-25T16:38:33.0628884+00:00",
+  "SourceCount": 143,
+  "SourceMismatches": [],
+  "PublicationCount": 76,
+  "PublicationMismatches": [],
+  "Focused9Complete": true,
+  "Focused9Passed": true,
+  "Focused9Count": 9,
+  "BackendBinding": [
+    {
+      "Name": "DungeonMarketplace.Core.dll",
+      "FinalSha256": "1E71510F936992015CC0C712730B8D2B78F3EE31A220C69E7F08F9D503F03A31",
+      "PreRunSha256": "1E71510F936992015CC0C712730B8D2B78F3EE31A220C69E7F08F9D503F03A31",
+      "Matches": true
+    },
+    {
+      "Name": "DungeonMarketplace.Persistence.dll",
+      "FinalSha256": "79CA809144500DCE8AE2A54BE358B0CFF73F45FE9A5CBE2898881C7A9323E420",
+      "PreRunSha256": "79CA809144500DCE8AE2A54BE358B0CFF73F45FE9A5CBE2898881C7A9323E420",
+      "Matches": true
+    },
+    {
+      "Name": "DungeonMarketplace.Integrations.dll",
+      "FinalSha256": "81D8A3B02F60DF133E383D1D4BD30E7164FE7A480ACD74F95F250DC9952AD0F6",
+      "PreRunSha256": "81D8A3B02F60DF133E383D1D4BD30E7164FE7A480ACD74F95F250DC9952AD0F6",
+      "Matches": true
+    }
+  ],
+  "Pass": true
+}

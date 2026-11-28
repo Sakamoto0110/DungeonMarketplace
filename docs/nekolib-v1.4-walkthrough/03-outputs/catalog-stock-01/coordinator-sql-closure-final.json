@@ -1,0 +1,12 @@
+{
+  "Utc": "2026-11-25T22:22:19.4054814+00:00",
+  "Sql": {
+    "DatabaseName": "DungeonMarketplace_FreshDemo_87a8be0b82e2421d",
+    "DatabaseState": "ONLINE",
+    "ScopedSessions": 0
+  },
+  "SharedContainer": "running",
+  "Runtime": [],
+  "Passed": true,
+  "Scope": "SELECT-only sys.databases/sys.dm_exec_sessions and container status inspection. Existing credential environment restored. No server/container stop, database reset or product input."
+}

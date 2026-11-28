@@ -1,0 +1,78 @@
+Window: "NEKO MARKETPLACE — Demonstração", App: DungeonMarketplace.Desktop.exe.
+	0 window NEKO MARKETPLACE — Demonstração Secondary Actions: Raise
+		1 title bar (settable, string) Value: NEKO MARKETPLACE — Demonstração
+			2 menu bar System ID: MenuBar
+				3 menu item System
+			4 button Minimize
+			5 button Restore
+			6 button Close
+		7 text N
+		8 text NEKO
+		9 text MARKETPLACE
+		10 button functional-adventurer ID: AccountButton
+			11 text functional-adventurer
+		12 text POSTO DA GUILDA · TERMINAL 01
+		13 text DEMONSTRAÇÃO
+		14 button ID: SpringModeButton
+			15 text ♧
+			16 text Spring
+			17 text Suprimentos
+		18 button ID: LockerModeButton
+			19 text ▦
+			20 text Locker
+			21 text Exemplares
+		22 custom ID: WalletPage
+			23 pane
+				24 text Minha conta
+				25 text Ana • functional-adventurer
+				26 text 935 créditos disponíveis
+				27 text 935 créditos de saldo • 0 reservados
+				28 button Atualizar retiradas
+					29 text Atualizar retiradas
+				30 text Retirada confirmada
+				31 text 25/11/2026 10:37 • 1 unidade(s) Debitado: 10 • reservado: 0 créditos
+				32 text Compra aebdcb7a-c1ec-4b36-95a0-65e76c60596c
+				33 text Unidade 1: Retirada confirmada • 10 créditos (preço original)
+				34 text Retirada confirmada
+				35 text 25/11/2026 10:35 • 1 unidade(s) Debitado: 25 • reservado: 0 créditos
+				36 text Compra 7ab91c58-e366-4842-bad9-2f483b5d4655
+				37 text Unidade 1: Retirada confirmada • 25 créditos (preço original)
+				38 text Retirada confirmada
+				39 text 25/11/2026 10:34 • 3 unidade(s) Debitado: 30 • reservado: 0 créditos
+				40 text Compra 9e4e4458-e2c8-497f-8d56-cf4ef7f20e20
+				41 text Unidade 1: Retirada confirmada • 10 créditos (preço original)
+				42 text Unidade 2: Retirada confirmada • 10 créditos (preço original)
+				43 text Unidade 3: Retirada confirmada • 10 créditos (preço original)
+		44 button ← Voltar ID: BackButton
+			45 text ← Voltar
+		46 button ⌂ Início
+			47 text ⌂ Início
+		48 button ♙ Minha conta
+			49 text ♙ Minha conta
+		50 text AMBIENTE DE DEMONSTRAÇÃO
+		51 button ↓
+			52 text ↓
+		53 button (disabled) ⌁ Sistema ID: StaffButton
+			54 text (disabled) ⌁ Sistema
+
+Document text: ```
+Minha conta
+Ana • functional-adventurer
+935 créditos disponíveis
+935 créditos de saldo • 0 reservados
+Atualizar retiradas
+Retirada confirmada
+25/11/2026 10:37 • 1 unidade(s)
+Debitado: 10 • reservado: 0 créditos
+Compra aebdcb7a-c1ec-4b36-95a0-65e76c60596c
+Unidade 1: Retirada confirmada • 10 créditos (preço original)
+25/11/2026 10:35 • 1 unidade(s)
+Debitado: 25 • reservado: 0 créditos
+Compra 7ab91c58-e366-4842-bad9-2f483b5d4655
+Unidade 1: Retirada confirmada • 25 créditos (preço original)
+25/11/2026 10:34 • 3 unidade(s)
+Debitado: 30 • reservado: 0 créditos
+Compra 9e4e4458-e2c8-497f-8d56-cf4ef7f20e20
+Unidade 2: Retirada confirmada • 10 créditos (preço original)
+Unidade 3: Retirada confirmada • 10 créditos (preço original)
+```

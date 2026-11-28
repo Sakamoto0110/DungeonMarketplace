@@ -1,0 +1,23 @@
+{
+  "Utc": "2026-11-28T02:39:02.816Z",
+  "Window": {
+    "app": "process:C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\work\\desktop-publish\\fresh-demo-delivery-20261127-13\\DungeonMarketplace.Desktop.exe",
+    "id": 22417608,
+    "title": "NEKO MARKETPLACE — Demonstração"
+  },
+  "Accessibility": {
+    "document_text": "Contas e créditos\nAjuda sobre retiradas e reconciliação\nBuscar por nome ou usuário\nBuscar contas\nConsultar saldo e extrato • 30 dias\nCréditos (ajuste aceita valor negativo)\nMotivo obrigatório\nAjustar créditos\nEstornar débito selecionado",
+    "focused_element": "29 text field (edit) (settable, string)",
+    "tree": "Window: \"NEKO MARKETPLACE — Demonstração\", App: DungeonMarketplace.Desktop.exe.\n\t0 window NEKO MARKETPLACE — Demonstração Secondary Actions: Raise\n\t\t1 title bar (settable, string) Value: NEKO MARKETPLACE — Demonstração\n\t\t\t2 menu bar System ID: MenuBar\n\t\t\t\t3 menu item System\n\t\t\t4 button Minimize\n\t\t\t5 button Maximize\n\t\t\t6 button Close\n\t\t7 text N\n\t\t8 text NEKO\n\t\t9 text MARKETPLACE\n\t\t10 button neko-adm ID: AccountButton\n\t\t\t11 text neko-adm\n\t\t12 text POSTO DA GUILDA · TERMINAL 01\n\t\t13 text DEMONSTRAÇÃO\n\t\t14 button ID: SpringModeButton\n\t\t\t15 text ♧\n\t\t\t16 text Spring\n\t\t\t17 text Suprimentos\n\t\t18 button ID: LockerModeButton\n\t\t\t19 text ▦\n\t\t\t20 text Locker\n\t\t\t21 text Exemplares\n\t\t22 custom ID: StaffAccountsPage\n\t\t\t23 pane\n\t\t\t\t24 text Contas e créditos\n\t\t\t\t25 button Ajuda sobre retiradas e reconciliação\n\t\t\t\t\t26 text Ajuda sobre retiradas e reconciliação\n\t\t\t\t27 text Contas e créditos\n\t\t\t\t28 text Buscar por nome ou usuário\n\t\t\t\t29 text field (edit) (settable, string)\n\t\t\t\t30 combo box\n\t\t\t\t31 text\n\t\t\t\t32 button Buscar contas\n\t\t\t\t\t33 text Buscar contas\n\t\t\t\t34 button Consultar saldo e extrato • 30 dias\n\t\t\t\t\t35 text Consultar saldo e extrato • 30 dias\n\t\t\t\t36 text Créditos (ajuste aceita valor negativo)\n\t\t\t\t37 text field (edit) (settable, string)\n\t\t\t\t38 text Motivo obrigatório\n\t\t\t\t39 text field (edit) (settable, string)\n\t\t\t\t40 button Ajustar créditos\n\t\t\t\t\t41 text Ajustar créditos\n\t\t\t\t42 combo box\n\t\t\t\t43 button Estornar débito selecionado\n\t\t\t\t\t44 text Estornar débito selecionado\n\t\t\t\t45 scroll bar (settable, float) Value: 0 ID: VerticalScrollBar\n\t\t\t\t\t46 button (disabled) ID: PART_LineUpButton\n\t\t\t\t\t47 button (disabled) ID: PageUp\n\t\t\t\t\t48 button (disabled) ID: PageDown\n\t\t\t\t\t49 thumb (disabled)\n\t\t\t\t\t50 button (disabled) ID: PART_LineDownButton\n\t\t51 button ← Voltar ID: BackButton\n\t\t\t52 text ← Voltar\n\t\t53 button ⌂ Início\n\t\t\t54 text ⌂ Início\n\t\t55 button ♙ Minha conta\n\t\t\t56 text ♙ Minha conta\n\t\t57 text AMBIENTE DE DEMONSTRAÇÃO\n\t\t58 button ↓\n\t\t\t59 text ↓\n\t\t60 button Sair da conta ID: SignOutButton\n\t\t\t61 text Sair da conta\n\t\t62 button ⌁ Sistema ID: StaffButton\n\t\t\t63 text ⌁ Sistema\n\nDocument text: ```\nContas e créditos\nAjuda sobre retiradas e reconciliação\nBuscar por nome ou usuário\nBuscar contas\nConsultar saldo e extrato • 30 dias\nCréditos (ajuste aceita valor negativo)\nMotivo obrigatório\nAjustar créditos\nEstornar débito selecionado\n```"
+  },
+  "Geometry": [
+    {
+      "height": 893,
+      "id": "screenshot-0",
+      "originX": 2707,
+      "originY": -200,
+      "width": 933,
+      "zIndex": 0
+    }
+  ]
+}

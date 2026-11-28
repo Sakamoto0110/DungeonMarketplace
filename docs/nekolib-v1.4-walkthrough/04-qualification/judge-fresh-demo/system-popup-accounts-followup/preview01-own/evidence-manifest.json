@@ -1,0 +1,117 @@
+{
+  "Utc": "2026-11-28T02:59:56.8936741+00:00",
+  "Root": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\qualification\\judge-fresh-demo\\system-popup-accounts-followup\\preview01-own",
+  "Scope": "Bounded14-preview01 composition; not final acceptance",
+  "Files": [
+    {
+      "Path": "after-external.json",
+      "Bytes": 24030,
+      "Sha256": "4D8A5C69EC8AB75966A8EC50A40ECC04763F09CA0C02C92BC4D2096C112F0AAA"
+    },
+    {
+      "Path": "before-external.json",
+      "Bytes": 24030,
+      "Sha256": "3B52731CEA7499EBDBB9F4D2AD379C6F20887F2024CA13E647ECFD37B0681475"
+    },
+    {
+      "Path": "before-preview-identity.json",
+      "Bytes": 1000,
+      "Sha256": "658FC744E25E6886932A42506170AF6D3167A8F626794ADF3379382973B19AFB"
+    },
+    {
+      "Path": "native/accounts-initial-browse.jpg",
+      "Bytes": 151130,
+      "Sha256": "A93F545A87C7CEF5E05D630E78ADC05F0FD1D72CEFFD7072927D4CF8664976F9"
+    },
+    {
+      "Path": "native/accounts-initial-browse.json",
+      "Bytes": 9123,
+      "Sha256": "42E6672DA74C63A6C077A255C853D2B1530D66FDF8127736128DD02597BF27E1"
+    },
+    {
+      "Path": "native/administrator-registration-default.jpg",
+      "Bytes": 117092,
+      "Sha256": "2A5AD927497304A5008AB1A2F39D45182CFB3711D46EA6959BD553E07196548B"
+    },
+    {
+      "Path": "native/administrator-registration-default.json",
+      "Bytes": 5981,
+      "Sha256": "61F633350F5A8714C5F4F9FAF9465B5CDF6252E44E5910975C0F978B5B34D7C5"
+    },
+    {
+      "Path": "native/administrator-registration-role-choices.jpg",
+      "Bytes": 117210,
+      "Sha256": "D5EF52BF1DFACB7DB1F5C69CEAF5CA45F41F504581C532E4217B93EC3D94DAF3"
+    },
+    {
+      "Path": "native/administrator-registration-role-choices.json",
+      "Bytes": 6833,
+      "Sha256": "D465EA8997369EC4ABBFBE0F836B5032238DC4C1B215C69FD5EFC466343544B3"
+    },
+    {
+      "Path": "native/administrator-system-dropdown.jpg",
+      "Bytes": 115099,
+      "Sha256": "D920228BAE6CE3C52AD56025AFC35BE0BED145A0764D3B17D962FB7437724F44"
+    },
+    {
+      "Path": "native/administrator-system-dropdown.json",
+      "Bytes": 3422,
+      "Sha256": "8F14AA0047E2FAEA3012DD0E23B70AFA80765172F748E47AA84CD8F5162F5713"
+    },
+    {
+      "Path": "native/cancel-attempt01-dismissed-role-list-only.jpg",
+      "Bytes": 116444,
+      "Sha256": "A8F0EB6537180D0DF5FFA9F96851A7A6FF9516A28585558E43EF38D2B52A7406"
+    },
+    {
+      "Path": "native/cancel-attempt01-dismissed-role-list-only.json",
+      "Bytes": 5981,
+      "Sha256": "D4FD031A984F9489E345644F41D009B0079EA9151B9A1135703022A6D564E869"
+    },
+    {
+      "Path": "native/initial-idle-maximized.jpg",
+      "Bytes": 115918,
+      "Sha256": "107DF795C34DA2DAD75800A78DF5C72839191E20F7AA3FD808C7B40AA5A04458"
+    },
+    {
+      "Path": "native/initial-idle-maximized.json",
+      "Bytes": 2007,
+      "Sha256": "713E3E3766700AF7A2C20EFD60DE43B53B525699C0140BC28091CF715C170548"
+    },
+    {
+      "Path": "native/native-input-log.json",
+      "Bytes": 46959,
+      "Sha256": "9CCA65F6323E64F1B8131055765A46B7FC9227F00BBC8030CB89C00D687D3FF0"
+    },
+    {
+      "Path": "native/registration-cancelled.jpg",
+      "Bytes": 151025,
+      "Sha256": "90ABBB3D464791B5E3414E47D1474A0AECA582942B301DFEFE7A434F78C01E25"
+    },
+    {
+      "Path": "native/registration-cancelled.json",
+      "Bytes": 5315,
+      "Sha256": "935732ACD3D7781894394840563B8C02FA791196512B91AFBC5496DE9B483F93"
+    },
+    {
+      "Path": "post-artifact-check.json",
+      "Bytes": 1014,
+      "Sha256": "0378CAAEA1DA6B2638DEC9A048AF80198D7BF174F32560680BEE10D0F87DBB25"
+    },
+    {
+      "Path": "preservation-closure.json",
+      "Bytes": 4285,
+      "Sha256": "C427537F0FC0D6DD365D58E8293C2101712D26509B727489CC5B80990EE5966D"
+    },
+    {
+      "Path": "sql-closure.json",
+      "Bytes": 463,
+      "Sha256": "E1446B793A05889243DA5B1D484935B8D6B233BE8D9B4B212E4A26B26D50F0DC"
+    },
+    {
+      "Path": "visual-preview.md",
+      "Bytes": 5490,
+      "Sha256": "97120216A06A75AD38B1EE5CED2962A7B08793340D34ED07D8E33267A759883C"
+    }
+  ]
+}

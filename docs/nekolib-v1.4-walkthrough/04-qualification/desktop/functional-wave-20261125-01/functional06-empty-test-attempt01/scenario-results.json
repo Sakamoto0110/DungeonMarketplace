@@ -1,0 +1,362 @@
+{
+  "Passed": true,
+  "Scenario": "functional-empty-test",
+  "Pid": 41288,
+  "ElapsedMs": 1421,
+  "Steps": [
+    {
+      "Id": "login-adverse-adventurer-0",
+      "Passed": true,
+      "Utc": "2026-11-25T14:37:19.7773614+00:00",
+      "Evidence": {
+        "LastAuthenticationResult": 0,
+        "User": {
+          "UserId": "f361cb83-56d9-4309-8576-963a0c1d9287",
+          "Username": "adverse-adventurer",
+          "Role": 0
+        }
+      }
+    },
+    {
+      "Id": "empty-test-denied-adverse-adventurer",
+      "Passed": true,
+      "Utc": "2026-11-25T14:37:19.8118813+00:00",
+      "Evidence": {
+        "Code": 4,
+        "Counters": [
+          {
+            "BoardId": "PCB-A",
+            "ActuationCommands": 0,
+            "ReadOnlyProbes": 1,
+            "ActuationTxBytes": 0,
+            "ProbeTxBytes": 7,
+            "ResynchronizationTxBytes": 0,
+            "RxBytes": 56,
+            "Quarantined": false
+          },
+          {
+            "BoardId": "PCB-B",
+            "ActuationCommands": 0,
+            "ReadOnlyProbes": 1,
+            "ActuationTxBytes": 0,
+            "ProbeTxBytes": 7,
+            "ResynchronizationTxBytes": 0,
+            "RxBytes": 15,
+            "Quarantined": false
+          }
+        ]
+      }
+    },
+    {
+      "Id": "login-neko-op-2",
+      "Passed": true,
+      "Utc": "2026-11-25T14:37:19.9469684+00:00",
+      "Evidence": {
+        "LastAuthenticationResult": 0,
+        "User": {
+          "UserId": "661cb739-51e9-46f2-80a2-33daabfe9160",
+          "Username": "neko-op",
+          "Role": 1
+        }
+      }
+    },
+    {
+      "Id": "empty-test-denied-neko-op",
+      "Passed": true,
+      "Utc": "2026-11-25T14:37:19.9613721+00:00",
+      "Evidence": {
+        "Code": 4,
+        "Counters": [
+          {
+            "BoardId": "PCB-A",
+            "ActuationCommands": 0,
+            "ReadOnlyProbes": 1,
+            "ActuationTxBytes": 0,
+            "ProbeTxBytes": 7,
+            "ResynchronizationTxBytes": 0,
+            "RxBytes": 56,
+            "Quarantined": false
+          },
+          {
+            "BoardId": "PCB-B",
+            "ActuationCommands": 0,
+            "ReadOnlyProbes": 1,
+            "ActuationTxBytes": 0,
+            "ProbeTxBytes": 7,
+            "ResynchronizationTxBytes": 0,
+            "RxBytes": 15,
+            "Quarantined": false
+          }
+        ]
+      }
+    },
+    {
+      "Id": "login-neko-adm-4",
+      "Passed": true,
+      "Utc": "2026-11-25T14:37:20.0889894+00:00",
+      "Evidence": {
+        "LastAuthenticationResult": 0,
+        "User": {
+          "UserId": "029f12ad-3087-4325-bdd6-de81a37ef791",
+          "Username": "neko-adm",
+          "Role": 2
+        }
+      }
+    },
+    {
+      "Id": "empty-test-denied-neko-adm",
+      "Passed": true,
+      "Utc": "2026-11-25T14:37:20.1033241+00:00",
+      "Evidence": {
+        "Code": 4,
+        "Counters": [
+          {
+            "BoardId": "PCB-A",
+            "ActuationCommands": 0,
+            "ReadOnlyProbes": 1,
+            "ActuationTxBytes": 0,
+            "ProbeTxBytes": 7,
+            "ResynchronizationTxBytes": 0,
+            "RxBytes": 56,
+            "Quarantined": false
+          },
+          {
+            "BoardId": "PCB-B",
+            "ActuationCommands": 0,
+            "ReadOnlyProbes": 1,
+            "ActuationTxBytes": 0,
+            "ProbeTxBytes": 7,
+            "ResynchronizationTxBytes": 0,
+            "RxBytes": 15,
+            "Quarantined": false
+          }
+        ]
+      }
+    },
+    {
+      "Id": "login-neko-su-6",
+      "Passed": true,
+      "Utc": "2026-11-25T14:37:20.2313625+00:00",
+      "Evidence": {
+        "LastAuthenticationResult": 0,
+        "User": {
+          "UserId": "08534f75-1d37-417b-a446-2b1cf52eceed",
+          "Username": "neko-su",
+          "Role": 3
+        }
+      }
+    },
+    {
+      "Id": "empty-test-one-pulse-durable-disable",
+      "Passed": true,
+      "Utc": "2026-11-25T14:37:20.4712128+00:00",
+      "Evidence": {
+        "Before": {
+          "SlotId": "53be5946-f3d9-4056-8641-aa79799b18cb",
+          "Kind": 0,
+          "BoardId": "PCB-A",
+          "Address": 1,
+          "Label": "S2",
+          "ProductId": null,
+          "ExemplarId": null,
+          "Capacity": 10,
+          "OnHand": 0,
+          "Held": 0,
+          "Enabled": true,
+          "Busy": false,
+          "HasUnknown": false,
+          "Revision": 1
+        },
+        "After": {
+          "SlotId": "53be5946-f3d9-4056-8641-aa79799b18cb",
+          "Kind": 0,
+          "BoardId": "PCB-A",
+          "Address": 1,
+          "Label": "S2",
+          "ProductId": null,
+          "ExemplarId": null,
+          "Capacity": 10,
+          "OnHand": 0,
+          "Held": 0,
+          "Enabled": false,
+          "Busy": true,
+          "HasUnknown": false,
+          "Revision": 2
+        },
+        "Accepted": {
+          "Code": 0,
+          "Value": {
+            "Outcome": 0,
+            "AttemptId": "c4cb006e-70af-4053-8df9-884b5d56dda7",
+            "ObservedUtc": "2026-11-25T14:37:20.3521862+00:00",
+            "Evidence": [
+              {
+                "Kind": "AcceptedResponse",
+                "Reference": "serial:PCB-A:c4cb006e-70af-4053-8df9-884b5d56dda7",
+                "Sha256": "0bfcafaa1193be7e8198391e4a89a8e05f59b9fbcd1cf7ee6ff76d931d92825f",
+                "Summary": "ContractAck"
+              }
+            ],
+            "ReasonCode": "ContractAck"
+          },
+          "SafeMessage": null
+        },
+        "Replay": {
+          "Code": 17,
+          "Value": null,
+          "SafeMessage": null
+        },
+        "OperationId": "c4cb006e-70af-4053-8df9-884b5d56dda7",
+        "Counters": [
+          {
+            "BoardId": "PCB-A",
+            "ActuationCommands": 1,
+            "ReadOnlyProbes": 2,
+            "ActuationTxBytes": 30,
+            "ProbeTxBytes": 14,
+            "ResynchronizationTxBytes": 0,
+            "RxBytes": 117,
+            "Quarantined": false
+          },
+          {
+            "BoardId": "PCB-B",
+            "ActuationCommands": 0,
+            "ReadOnlyProbes": 1,
+            "ActuationTxBytes": 0,
+            "ProbeTxBytes": 7,
+            "ResynchronizationTxBytes": 0,
+            "RxBytes": 15,
+            "Quarantined": false
+          }
+        ],
+        "SerialObservations": [
+          {
+            "Traffic": {
+              "Utc": "2026-11-25T14:37:18.9496364+00:00",
+              "MonotonicTimestamp": 714748508504,
+              "BoardId": "PCB-A",
+              "Port": "COM6",
+              "Direction": "TX",
+              "Purpose": "Probe",
+              "AttemptId": null,
+              "Hex": "5359532049443B"
+            },
+            "OnDispatcher": false,
+            "ThreadId": 13
+          },
+          {
+            "Traffic": {
+              "Utc": "2026-11-25T14:37:18.9850553+00:00",
+              "MonotonicTimestamp": 714748862692,
+              "BoardId": "PCB-A",
+              "Port": "COM6",
+              "Direction": "RX",
+              "Purpose": "Probe",
+              "AttemptId": null,
+              "Hex": "4F4B205043422D412041534349492F312E31204C49474854533D3136204C43443D3230783478352050414E454C3D333630783132303B0D0A"
+            },
+            "OnDispatcher": false,
+            "ThreadId": 13
+          },
+          {
+            "Traffic": {
+              "Utc": "2026-11-25T14:37:18.9989677+00:00",
+              "MonotonicTimestamp": 714749001817,
+              "BoardId": "PCB-B",
+              "Port": "COM3",
+              "Direction": "TX",
+              "Purpose": "Probe",
+              "AttemptId": null,
+              "Hex": "A55A020012908F"
+            },
+            "OnDispatcher": false,
+            "ThreadId": 6
+          },
+          {
+            "Traffic": {
+              "Utc": "2026-11-25T14:37:19.0316165+00:00",
+              "MonotonicTimestamp": 714749328304,
+              "BoardId": "PCB-B",
+              "Port": "COM3",
+              "Direction": "RX",
+              "Purpose": "Probe",
+              "AttemptId": null,
+              "Hex": "A55A0A00920105055043422D420AEF"
+            },
+            "OnDispatcher": false,
+            "ThreadId": 6
+          },
+          {
+            "Traffic": {
+              "Utc": "2026-11-25T14:37:20.2769339+00:00",
+              "MonotonicTimestamp": 714761781482,
+              "BoardId": "PCB-A",
+              "Port": "COM6",
+              "Direction": "TX",
+              "Purpose": "Probe",
+              "AttemptId": null,
+              "Hex": "5359532049443B"
+            },
+            "OnDispatcher": false,
+            "ThreadId": 13
+          },
+          {
+            "Traffic": {
+              "Utc": "2026-11-25T14:37:20.2993966+00:00",
+              "MonotonicTimestamp": 714762006108,
+              "BoardId": "PCB-A",
+              "Port": "COM6",
+              "Direction": "RX",
+              "Purpose": "Probe",
+              "AttemptId": null,
+              "Hex": "4F4B205043422D412041534349492F312E31204C49474854533D3136204C43443D3230783478352050414E454C3D333630783132303B0D0A"
+            },
+            "OnDispatcher": false,
+            "ThreadId": 6
+          },
+          {
+            "Traffic": {
+              "Utc": "2026-11-25T14:37:20.316133+00:00",
+              "MonotonicTimestamp": 714762173477,
+              "BoardId": "PCB-A",
+              "Port": "COM6",
+              "Direction": "TX",
+              "Purpose": "Actuation",
+              "AttemptId": "c4cb006e-70af-4053-8df9-884b5d56dda7",
+              "Hex": "4C494748545B315D2030784646423834444646207472756520323530303B"
+            },
+            "OnDispatcher": false,
+            "ThreadId": 6
+          },
+          {
+            "Traffic": {
+              "Utc": "2026-11-25T14:37:20.3445803+00:00",
+              "MonotonicTimestamp": 714762457947,
+              "BoardId": "PCB-A",
+              "Port": "COM6",
+              "Direction": "RX",
+              "Purpose": "Actuation",
+              "AttemptId": "c4cb006e-70af-4053-8df9-884b5d56dda7",
+              "Hex": "4F4B3B0D0A"
+            },
+            "OnDispatcher": false,
+            "ThreadId": 16
+          }
+        ]
+      }
+    },
+    {
+      "Id": "real-sql-convergence",
+      "Passed": true,
+      "Utc": "2026-11-25T14:37:21.0258825+00:00",
+      "Evidence": {
+        "PendingCount": 0,
+        "ConflictCount": 0,
+        "OldestPendingUtc": null,
+        "LastSuccessUtc": "2026-11-25T14:37:20.9967953+00:00",
+        "Running": false
+      }
+    }
+  ],
+  "Mode": "In-process normal WPF actions with explicit synthetic confirmation; not native UI input"
+}

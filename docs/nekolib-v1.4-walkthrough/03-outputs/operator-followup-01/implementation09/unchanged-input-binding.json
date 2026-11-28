@@ -1,0 +1,58 @@
+[
+  {
+    "Path": "DungeonMarketplace.Core.dll",
+    "Kind": "Whole release binary",
+    "Final05": "1D78503EAC4E190CAB050371DC10A5FFCC8FBEA6764D6B71100E5AD84DC25187",
+    "Final09": "1D78503EAC4E190CAB050371DC10A5FFCC8FBEA6764D6B71100E5AD84DC25187",
+    "ExactMatch": true
+  },
+  {
+    "Path": "DungeonMarketplace.Persistence.dll",
+    "Kind": "Whole release binary",
+    "Final05": "325AA8FCAD2D9B6438AD7F7FC85A7428416C2902D8E878914221FBC6951FC785",
+    "Final09": "325AA8FCAD2D9B6438AD7F7FC85A7428416C2902D8E878914221FBC6951FC785",
+    "ExactMatch": true
+  },
+  {
+    "Path": "DungeonMarketplace.Integrations.dll",
+    "Kind": "Whole release binary",
+    "Final05": "1BB4EFCA257806884EDA78035CD4942646EB7AA606D24BAFF05ECE09708BC73D",
+    "Final09": "1BB4EFCA257806884EDA78035CD4942646EB7AA606D24BAFF05ECE09708BC73D",
+    "ExactMatch": true
+  },
+  {
+    "Path": "src\\DungeonMarketplace.Desktop\\MainWindow.xaml.cs",
+    "Kind": "Exact source including InputOnly300000 and cleanup/supervision composition",
+    "Final05": "23D2FAB5D968C843A081CEBB8B933A551D8518F922676E5909BFED1BE8279CD3",
+    "Final09": "23D2FAB5D968C843A081CEBB8B933A551D8518F922676E5909BFED1BE8279CD3",
+    "ExactMatch": true
+  },
+  {
+    "Path": "src\\DungeonMarketplace.Desktop\\MainWindow.xaml",
+    "Kind": "Exact source including InputOnly300000 and cleanup/supervision composition",
+    "Final05": "AC9B9FD37EBB874C1AE282A4701789C326E947DF4237844811B00587C06223E2",
+    "Final09": "AC9B9FD37EBB874C1AE282A4701789C326E947DF4237844811B00587C06223E2",
+    "ExactMatch": true
+  },
+  {
+    "Path": "src\\DungeonMarketplace.Desktop\\IdlePage.cs",
+    "Kind": "Exact source including InputOnly300000 and cleanup/supervision composition",
+    "Final05": "3EED3B65FA2CCF146874B775D6A99C1C0E22331895BB3E2AE6667451CA56AA2D",
+    "Final09": "3EED3B65FA2CCF146874B775D6A99C1C0E22331895BB3E2AE6667451CA56AA2D",
+    "ExactMatch": true
+  },
+  {
+    "Path": "src\\DungeonMarketplace.Desktop\\MarketplaceViewModel.cs",
+    "Kind": "Exact source including InputOnly300000 and cleanup/supervision composition",
+    "Final05": "521B3348EFAB3A48AA186B1E2A6945A174BDE895E2ECD60984A20F423312C47B",
+    "Final09": "521B3348EFAB3A48AA186B1E2A6945A174BDE895E2ECD60984A20F423312C47B",
+    "ExactMatch": true
+  },
+  {
+    "Path": "src\\DungeonMarketplace.Desktop\\App.xaml.cs",
+    "Kind": "Exact source including InputOnly300000 and cleanup/supervision composition",
+    "Final05": "6A0A3AF6BAD04775052356C92F8A8D0674AC984A57079EFF2211FC5E1DDDF950",
+    "Final09": "6A0A3AF6BAD04775052356C92F8A8D0674AC984A57079EFF2211FC5E1DDDF950",
+    "ExactMatch": true
+  }
+]

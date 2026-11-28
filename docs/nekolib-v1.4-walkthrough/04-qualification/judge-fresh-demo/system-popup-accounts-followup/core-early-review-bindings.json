@@ -1,0 +1,31 @@
+{
+  "Utc": "2026-11-28T03:16:06.5753420+00:00",
+  "Status": "Pre-freeze read-only review, not final artifact binding",
+  "Files": [
+    {
+      "Path": "src/DungeonMarketplace.Persistence/Administration/Marketplace.Accounts.cs",
+      "Bytes": 7226,
+      "Sha256": "E2790CB8D2DCB4DB7F3D5C1DE4ED6EA7F573C1038C155DEEFB47E5A7546FBC37"
+    },
+    {
+      "Path": "src/DungeonMarketplace.Core/Identity/IdentityContracts.cs",
+      "Bytes": 1493,
+      "Sha256": "9141F5CA2CD8F56CA7BDBD78F68D0A016CFA8F87625ABA11AE9F790B060EEC51"
+    },
+    {
+      "Path": "src/DungeonMarketplace.Core/Wallet/WalletContracts.cs",
+      "Bytes": 1853,
+      "Sha256": "4AA3F98EF9E00D2920BA5D788258CDBAC07CA070DCEF7E735938BE71692FE202"
+    },
+    {
+      "Path": "tests/DungeonMarketplace.Core.Data.Tests/Scenarios/Identity/Scenarios.AccountCreation.cs",
+      "Bytes": 14852,
+      "Sha256": "139537CF4EB0968245CC6FA4BE7984D1AF543832C259AA8A93D850835F860870"
+    },
+    {
+      "Path": "qualification/core-data/accounts14-core01/results.json",
+      "Bytes": 4863,
+      "Sha256": "E24FA35070C022988248EDE45FFAAE0532B8A0B79EBAFE5A44B900BD04DE99D3"
+    }
+  ]
+}

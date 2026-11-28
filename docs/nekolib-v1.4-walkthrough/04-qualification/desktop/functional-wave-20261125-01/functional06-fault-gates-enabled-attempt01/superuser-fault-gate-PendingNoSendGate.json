@@ -1,0 +1,13 @@
+{
+  "Id": "superuser-fault-gate-PendingNoSendGate",
+  "Passed": true,
+  "Utc": "2026-11-25T15:05:19.581674+00:00",
+  "Evidence": {
+    "OperationId": "20a087ad-492e-4c2b-bf8d-7af199b64bfc",
+    "First": 0,
+    "Replay": 17,
+    "DevelopmentToolsEnabled": true,
+    "ExpectedDisabled": false,
+    "Scope": "Persisted role checked by service; immutable constructor fault scope; explicit flag and validated synthetic fixture required; no trigger"
+  }
+}

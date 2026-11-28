@@ -1,0 +1,42 @@
+[
+  {
+    "Path": "build.json",
+    "Bytes": 883,
+    "Sha256": "C5AC9EAC9332217F3BE905002C4CAD12990024F42AE79FDDBCAD8D01B4C231EE"
+  },
+  {
+    "Path": "focused-checks.json",
+    "Bytes": 2562,
+    "Sha256": "D19B5E49862C32DD8DCA21005A7645B93A904D4E17AB3D7FD6FF2B2342BA8176"
+  },
+  {
+    "Path": "native/api-cached-image.jpg",
+    "Bytes": 132302,
+    "Sha256": "A0930FB4E794C919A80495F5C5A285E6384E8DF098493F82F24DEAFACF5D54FA"
+  },
+  {
+    "Path": "native/system-menu.jpg",
+    "Bytes": 161231,
+    "Sha256": "5560FD2055BE63A3466BDF55198FE56989EA7D710803AE132BF9CAF7645ACEE7"
+  },
+  {
+    "Path": "native/system-menu.json",
+    "Bytes": 143,
+    "Sha256": "C5C3BD539A476B1B07781E46F1D3A263A7BA5EFB93C181030BF92A0FF7F973CE"
+  },
+  {
+    "Path": "origin-notification.json",
+    "Bytes": 291,
+    "Sha256": "3793F69E76FD3CA97A27FC53D4DE27353A969D70436C45D1B330DC010C626539"
+  },
+  {
+    "Path": "README.md",
+    "Bytes": 3705,
+    "Sha256": "54552BDBE91E6ED2BBAFDBA23644BE291E9C06CB5BD1FA3D62DBE913E613CC1B"
+  },
+  {
+    "Path": "Start Demo.cmd",
+    "Bytes": 694,
+    "Sha256": "D0508616A95AA3CC32D4E35AD07B197DDF93BC9C8EE1268C12768EBDA3500A12"
+  }
+]

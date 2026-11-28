@@ -1,0 +1,1941 @@
+{
+  "Utc": "2026-11-28T11:09:18.7300421+00:00",
+  "TerminalId": "DMP-FRESH-b86e2056eaa24aa8",
+  "DatabaseName": "DungeonMarketplace_FreshDemo_b86e2056eaa24aa8",
+  "Local": {
+    "AccountRow": [
+      {
+        "UserId": "e0ee4b0f-dc70-48a2-a79d-a93721c7a2ca",
+        "PersonalName": "Demo staff",
+        "Username": "neko-op",
+        "Role": 1,
+        "Enabled": 1,
+        "CreatedUtc": "2026-11-28T11:05:03.7575160\u002B00:00"
+      },
+      {
+        "UserId": "3b44597f-f439-433c-934f-ade2de33d392",
+        "PersonalName": "Demo staff",
+        "Username": "neko-adm",
+        "Role": 2,
+        "Enabled": 1,
+        "CreatedUtc": "2026-11-28T11:05:03.8563413\u002B00:00"
+      },
+      {
+        "UserId": "acfb5696-2ee4-435b-acf2-eabe2f591f99",
+        "PersonalName": "Demo staff",
+        "Username": "neko-su",
+        "Role": 3,
+        "Enabled": 1,
+        "CreatedUtc": "2026-11-28T11:05:03.9357164\u002B00:00"
+      },
+      {
+        "UserId": "cd13394a-06fc-4355-90ef-2cecb165380c",
+        "PersonalName": "Synthetic position offer customer",
+        "Username": "position-customer",
+        "Role": 0,
+        "Enabled": 1,
+        "CreatedUtc": "2026-11-28T11:06:54.5556131\u002B00:00"
+      }
+    ],
+    "LedgerRow": [
+      {
+        "EntryId": "84dc638e-12bd-4da4-863a-687d3062c337",
+        "UserId": "cd13394a-06fc-4355-90ef-2cecb165380c",
+        "Amount": 1000,
+        "Kind": "Welcome",
+        "EffectKey": "welcome:cd13394a-06fc-4355-90ef-2cecb165380c",
+        "OriginalChargeId": "",
+        "OperationId": "d94b179a-2309-49cb-94f0-d500582ecf86",
+        "UnitId": "",
+        "PostedUtc": "2026-11-28T11:06:54.5556131\u002B00:00",
+        "ActorId": "cd13394a-06fc-4355-90ef-2cecb165380c"
+      }
+    ],
+    "SlotRow": [
+      {
+        "SlotId": "faa799c0-62be-4512-a91c-896c00e843fd",
+        "Label": "S1",
+        "OnHand": 1,
+        "Enabled": 1,
+        "Revision": 6,
+        "BusyUntilUtc": "2026-11-28T11:07:00.0745288\u002B00:00",
+        "Kind": 0,
+        "BoardId": "PCB-A",
+        "Address": 0,
+        "ProductId": "fcc8f4d6-c28b-474f-9702-da35171adae5",
+        "ExemplarId": "",
+        "Capacity": 10,
+        "PendingDisable": 0,
+        "LastDurationMs": 5000
+      },
+      {
+        "SlotId": "1944c661-728d-4be4-b06f-1355c98d03c6",
+        "Label": "S2",
+        "OnHand": 0,
+        "Enabled": 1,
+        "Revision": 1,
+        "BusyUntilUtc": "",
+        "Kind": 0,
+        "BoardId": "PCB-A",
+        "Address": 1,
+        "ProductId": "",
+        "ExemplarId": "",
+        "Capacity": 10,
+        "PendingDisable": 0,
+        "LastDurationMs": 0
+      },
+      {
+        "SlotId": "d5da7dcf-d2b2-4103-864c-357dc79f9131",
+        "Label": "S3",
+        "OnHand": 0,
+        "Enabled": 1,
+        "Revision": 1,
+        "BusyUntilUtc": "",
+        "Kind": 0,
+        "BoardId": "PCB-A",
+        "Address": 2,
+        "ProductId": "",
+        "ExemplarId": "",
+        "Capacity": 10,
+        "PendingDisable": 0,
+        "LastDurationMs": 0
+      },
+      {
+        "SlotId": "575ee2e7-bcca-4b2e-9f0d-f026ee6780f9",
+        "Label": "S4",
+        "OnHand": 0,
+        "Enabled": 1,
+        "Revision": 1,
+        "BusyUntilUtc": "",
+        "Kind": 0,
+        "BoardId": "PCB-A",
+        "Address": 3,
+        "ProductId": "",
+        "ExemplarId": "",
+        "Capacity": 10,
+        "PendingDisable": 0,
+        "LastDurationMs": 0
+      },
+      {
+        "SlotId": "2c7621d1-2d4c-446e-86de-a948a76424a8",
+        "Label": "S5",
+        "OnHand": 0,
+        "Enabled": 1,
+        "Revision": 1,
+        "BusyUntilUtc": "",
+        "Kind": 0,
+        "BoardId": "PCB-A",
+        "Address": 4,
+        "ProductId": "",
+        "ExemplarId": "",
+        "Capacity": 10,
+        "PendingDisable": 0,
+        "LastDurationMs": 0
+      },
+      {
+        "SlotId": "29f18ffd-a127-430b-918b-a85b5e7922b2",
+        "Label": "S6",
+        "OnHand": 0,
+        "Enabled": 1,
+        "Revision": 1,
+        "BusyUntilUtc": "",
+        "Kind": 0,
+        "BoardId": "PCB-A",
+        "Address": 5,
+        "ProductId": "",
+        "ExemplarId": "",
+        "Capacity": 10,
+        "PendingDisable": 0,
+        "LastDurationMs": 0
+      },
+      {
+        "SlotId": "478752bc-f6b0-4c95-a8dd-14949a85270c",
+        "Label": "S7",
+        "OnHand": 0,
+        "Enabled": 1,
+        "Revision": 1,
+        "BusyUntilUtc": "",
+        "Kind": 0,
+        "BoardId": "PCB-A",
+        "Address": 6,
+        "ProductId": "",
+        "ExemplarId": "",
+        "Capacity": 10,
+        "PendingDisable": 0,
+        "LastDurationMs": 0
+      },
+      {
+        "SlotId": "4496158c-2f68-46cf-92e2-232a11bf2834",
+        "Label": "S8",
+        "OnHand": 0,
+        "Enabled": 1,
+        "Revision": 1,
+        "BusyUntilUtc": "",
+        "Kind": 0,
+        "BoardId": "PCB-A",
+        "Address": 7,
+        "ProductId": "",
+        "ExemplarId": "",
+        "Capacity": 10,
+        "PendingDisable": 0,
+        "LastDurationMs": 0
+      },
+      {
+        "SlotId": "b6d93ed3-7062-4a0a-a857-40395b156566",
+        "Label": "S9",
+        "OnHand": 0,
+        "Enabled": 1,
+        "Revision": 1,
+        "BusyUntilUtc": "",
+        "Kind": 0,
+        "BoardId": "PCB-A",
+        "Address": 8,
+        "ProductId": "",
+        "ExemplarId": "",
+        "Capacity": 10,
+        "PendingDisable": 0,
+        "LastDurationMs": 0
+      },
+      {
+        "SlotId": "96d2addf-499f-43ed-add7-bcb78691528a",
+        "Label": "S10",
+        "OnHand": 0,
+        "Enabled": 1,
+        "Revision": 1,
+        "BusyUntilUtc": "",
+        "Kind": 0,
+        "BoardId": "PCB-A",
+        "Address": 9,
+        "ProductId": "",
+        "ExemplarId": "",
+        "Capacity": 10,
+        "PendingDisable": 0,
+        "LastDurationMs": 0
+      },
+      {
+        "SlotId": "1209ba75-2e2c-4eb6-bcb0-25225ac6496c",
+        "Label": "S11",
+        "OnHand": 0,
+        "Enabled": 1,
+        "Revision": 1,
+        "BusyUntilUtc": "",
+        "Kind": 0,
+        "BoardId": "PCB-A",
+        "Address": 10,
+        "ProductId": "",
+        "ExemplarId": "",
+        "Capacity": 10,
+        "PendingDisable": 0,
+        "LastDurationMs": 0
+      },
+      {
+        "SlotId": "c1d2f280-b5a0-430d-a123-440ffee90103",
+        "Label": "S12",
+        "OnHand": 0,
+        "Enabled": 1,
+        "Revision": 1,
+        "BusyUntilUtc": "",
+        "Kind": 0,
+        "BoardId": "PCB-A",
+        "Address": 11,
+        "ProductId": "",
+        "ExemplarId": "",
+        "Capacity": 10,
+        "PendingDisable": 0,
+        "LastDurationMs": 0
+      },
+      {
+        "SlotId": "2f0417b1-f210-46b4-bd2b-3ff6d4835ba7",
+        "Label": "S13",
+        "OnHand": 0,
+        "Enabled": 1,
+        "Revision": 1,
+        "BusyUntilUtc": "",
+        "Kind": 0,
+        "BoardId": "PCB-A",
+        "Address": 12,
+        "ProductId": "",
+        "ExemplarId": "",
+        "Capacity": 10,
+        "PendingDisable": 0,
+        "LastDurationMs": 0
+      },
+      {
+        "SlotId": "45ca05ca-25d2-484c-a01d-cf8e9df5eed9",
+        "Label": "S14",
+        "OnHand": 0,
+        "Enabled": 1,
+        "Revision": 1,
+        "BusyUntilUtc": "",
+        "Kind": 0,
+        "BoardId": "PCB-A",
+        "Address": 13,
+        "ProductId": "",
+        "ExemplarId": "",
+        "Capacity": 10,
+        "PendingDisable": 0,
+        "LastDurationMs": 0
+      },
+      {
+        "SlotId": "4bf2f4f2-8062-4bc0-8dec-6427875d96d2",
+        "Label": "S15",
+        "OnHand": 0,
+        "Enabled": 1,
+        "Revision": 1,
+        "BusyUntilUtc": "",
+        "Kind": 0,
+        "BoardId": "PCB-A",
+        "Address": 14,
+        "ProductId": "",
+        "ExemplarId": "",
+        "Capacity": 10,
+        "PendingDisable": 0,
+        "LastDurationMs": 0
+      },
+      {
+        "SlotId": "ebbb9777-7094-43ea-8b08-48d1bc764b53",
+        "Label": "S16",
+        "OnHand": 0,
+        "Enabled": 1,
+        "Revision": 1,
+        "BusyUntilUtc": "",
+        "Kind": 0,
+        "BoardId": "PCB-A",
+        "Address": 15,
+        "ProductId": "",
+        "ExemplarId": "",
+        "Capacity": 10,
+        "PendingDisable": 0,
+        "LastDurationMs": 0
+      },
+      {
+        "SlotId": "b533682e-f383-42bf-9189-b3a63e9fe924",
+        "Label": "A1",
+        "OnHand": 0,
+        "Enabled": 1,
+        "Revision": 1,
+        "BusyUntilUtc": "",
+        "Kind": 1,
+        "BoardId": "PCB-B",
+        "Address": 0,
+        "ProductId": "",
+        "ExemplarId": "",
+        "Capacity": 1,
+        "PendingDisable": 0,
+        "LastDurationMs": 0
+      },
+      {
+        "SlotId": "25ad5fab-821a-440a-bc42-6ac6910c0850",
+        "Label": "A2",
+        "OnHand": 0,
+        "Enabled": 1,
+        "Revision": 1,
+        "BusyUntilUtc": "",
+        "Kind": 1,
+        "BoardId": "PCB-B",
+        "Address": 1,
+        "ProductId": "",
+        "ExemplarId": "",
+        "Capacity": 1,
+        "PendingDisable": 0,
+        "LastDurationMs": 0
+      },
+      {
+        "SlotId": "2c76c480-4fa6-4ae0-aec3-3f697e34868a",
+        "Label": "A3",
+        "OnHand": 0,
+        "Enabled": 1,
+        "Revision": 1,
+        "BusyUntilUtc": "",
+        "Kind": 1,
+        "BoardId": "PCB-B",
+        "Address": 2,
+        "ProductId": "",
+        "ExemplarId": "",
+        "Capacity": 1,
+        "PendingDisable": 0,
+        "LastDurationMs": 0
+      },
+      {
+        "SlotId": "1cee9ded-2944-409e-8d66-7611227d0c33",
+        "Label": "A4",
+        "OnHand": 0,
+        "Enabled": 1,
+        "Revision": 1,
+        "BusyUntilUtc": "",
+        "Kind": 1,
+        "BoardId": "PCB-B",
+        "Address": 3,
+        "ProductId": "",
+        "ExemplarId": "",
+        "Capacity": 1,
+        "PendingDisable": 0,
+        "LastDurationMs": 0
+      },
+      {
+        "SlotId": "cfebdf46-34bf-4ce8-957f-3deceb910529",
+        "Label": "A5",
+        "OnHand": 0,
+        "Enabled": 1,
+        "Revision": 1,
+        "BusyUntilUtc": "",
+        "Kind": 1,
+        "BoardId": "PCB-B",
+        "Address": 4,
+        "ProductId": "",
+        "ExemplarId": "",
+        "Capacity": 1,
+        "PendingDisable": 0,
+        "LastDurationMs": 0
+      },
+      {
+        "SlotId": "7aa8c2b0-aab5-4973-9dbb-fa9796b7c375",
+        "Label": "B1",
+        "OnHand": 0,
+        "Enabled": 1,
+        "Revision": 1,
+        "BusyUntilUtc": "",
+        "Kind": 1,
+        "BoardId": "PCB-B",
+        "Address": 5,
+        "ProductId": "",
+        "ExemplarId": "",
+        "Capacity": 1,
+        "PendingDisable": 0,
+        "LastDurationMs": 0
+      },
+      {
+        "SlotId": "f4fd2e09-76db-4a82-a946-75980a9bb098",
+        "Label": "B2",
+        "OnHand": 0,
+        "Enabled": 1,
+        "Revision": 1,
+        "BusyUntilUtc": "",
+        "Kind": 1,
+        "BoardId": "PCB-B",
+        "Address": 6,
+        "ProductId": "",
+        "ExemplarId": "",
+        "Capacity": 1,
+        "PendingDisable": 0,
+        "LastDurationMs": 0
+      },
+      {
+        "SlotId": "bf011dfe-c6b5-441d-8724-3fa0d15b0444",
+        "Label": "B3",
+        "OnHand": 0,
+        "Enabled": 1,
+        "Revision": 1,
+        "BusyUntilUtc": "",
+        "Kind": 1,
+        "BoardId": "PCB-B",
+        "Address": 7,
+        "ProductId": "",
+        "ExemplarId": "",
+        "Capacity": 1,
+        "PendingDisable": 0,
+        "LastDurationMs": 0
+      },
+      {
+        "SlotId": "130f203c-195e-46ef-8ea7-a2c26571d5f6",
+        "Label": "B4",
+        "OnHand": 0,
+        "Enabled": 1,
+        "Revision": 1,
+        "BusyUntilUtc": "",
+        "Kind": 1,
+        "BoardId": "PCB-B",
+        "Address": 8,
+        "ProductId": "",
+        "ExemplarId": "",
+        "Capacity": 1,
+        "PendingDisable": 0,
+        "LastDurationMs": 0
+      },
+      {
+        "SlotId": "79e4d339-c6cc-4f8d-8fc7-4bccd140b9ae",
+        "Label": "B5",
+        "OnHand": 0,
+        "Enabled": 1,
+        "Revision": 1,
+        "BusyUntilUtc": "",
+        "Kind": 1,
+        "BoardId": "PCB-B",
+        "Address": 9,
+        "ProductId": "",
+        "ExemplarId": "",
+        "Capacity": 1,
+        "PendingDisable": 0,
+        "LastDurationMs": 0
+      },
+      {
+        "SlotId": "c7143901-3589-490e-904f-f511cbc2fc16",
+        "Label": "C1",
+        "OnHand": 0,
+        "Enabled": 1,
+        "Revision": 1,
+        "BusyUntilUtc": "",
+        "Kind": 1,
+        "BoardId": "PCB-B",
+        "Address": 10,
+        "ProductId": "",
+        "ExemplarId": "",
+        "Capacity": 1,
+        "PendingDisable": 0,
+        "LastDurationMs": 0
+      },
+      {
+        "SlotId": "dcb6034b-21cc-427c-884f-929ffeabd98e",
+        "Label": "C2",
+        "OnHand": 0,
+        "Enabled": 1,
+        "Revision": 1,
+        "BusyUntilUtc": "",
+        "Kind": 1,
+        "BoardId": "PCB-B",
+        "Address": 11,
+        "ProductId": "",
+        "ExemplarId": "",
+        "Capacity": 1,
+        "PendingDisable": 0,
+        "LastDurationMs": 0
+      },
+      {
+        "SlotId": "ab255bdf-d9c9-449b-a27d-4b2fc46079bd",
+        "Label": "C3",
+        "OnHand": 0,
+        "Enabled": 1,
+        "Revision": 1,
+        "BusyUntilUtc": "",
+        "Kind": 1,
+        "BoardId": "PCB-B",
+        "Address": 12,
+        "ProductId": "",
+        "ExemplarId": "",
+        "Capacity": 1,
+        "PendingDisable": 0,
+        "LastDurationMs": 0
+      },
+      {
+        "SlotId": "ac1f2455-de81-43af-bd00-291ac8dd7a53",
+        "Label": "C4",
+        "OnHand": 0,
+        "Enabled": 1,
+        "Revision": 1,
+        "BusyUntilUtc": "",
+        "Kind": 1,
+        "BoardId": "PCB-B",
+        "Address": 13,
+        "ProductId": "",
+        "ExemplarId": "",
+        "Capacity": 1,
+        "PendingDisable": 0,
+        "LastDurationMs": 0
+      },
+      {
+        "SlotId": "c9716fe6-3c53-486c-905b-c25693134831",
+        "Label": "C5",
+        "OnHand": 0,
+        "Enabled": 1,
+        "Revision": 1,
+        "BusyUntilUtc": "",
+        "Kind": 1,
+        "BoardId": "PCB-B",
+        "Address": 14,
+        "ProductId": "",
+        "ExemplarId": "",
+        "Capacity": 1,
+        "PendingDisable": 0,
+        "LastDurationMs": 0
+      },
+      {
+        "SlotId": "92e6ab7d-2816-44ab-8a0a-79f97b9d3339",
+        "Label": "D1",
+        "OnHand": 0,
+        "Enabled": 1,
+        "Revision": 1,
+        "BusyUntilUtc": "",
+        "Kind": 1,
+        "BoardId": "PCB-B",
+        "Address": 15,
+        "ProductId": "",
+        "ExemplarId": "",
+        "Capacity": 1,
+        "PendingDisable": 0,
+        "LastDurationMs": 0
+      },
+      {
+        "SlotId": "9916d466-87a5-4ba6-9cbc-0d0497a01079",
+        "Label": "D2",
+        "OnHand": 0,
+        "Enabled": 1,
+        "Revision": 1,
+        "BusyUntilUtc": "",
+        "Kind": 1,
+        "BoardId": "PCB-B",
+        "Address": 16,
+        "ProductId": "",
+        "ExemplarId": "",
+        "Capacity": 1,
+        "PendingDisable": 0,
+        "LastDurationMs": 0
+      },
+      {
+        "SlotId": "8a38a9ef-f111-474d-a557-608044a7e5cb",
+        "Label": "D3",
+        "OnHand": 0,
+        "Enabled": 1,
+        "Revision": 1,
+        "BusyUntilUtc": "",
+        "Kind": 1,
+        "BoardId": "PCB-B",
+        "Address": 17,
+        "ProductId": "",
+        "ExemplarId": "",
+        "Capacity": 1,
+        "PendingDisable": 0,
+        "LastDurationMs": 0
+      },
+      {
+        "SlotId": "bd348329-f35a-4898-b9d8-6b4000acae63",
+        "Label": "D4",
+        "OnHand": 0,
+        "Enabled": 1,
+        "Revision": 1,
+        "BusyUntilUtc": "",
+        "Kind": 1,
+        "BoardId": "PCB-B",
+        "Address": 18,
+        "ProductId": "",
+        "ExemplarId": "",
+        "Capacity": 1,
+        "PendingDisable": 0,
+        "LastDurationMs": 0
+      },
+      {
+        "SlotId": "295bc75e-fb84-44c3-b3e1-b1d49a1f0816",
+        "Label": "D5",
+        "OnHand": 0,
+        "Enabled": 1,
+        "Revision": 1,
+        "BusyUntilUtc": "",
+        "Kind": 1,
+        "BoardId": "PCB-B",
+        "Address": 19,
+        "ProductId": "",
+        "ExemplarId": "",
+        "Capacity": 1,
+        "PendingDisable": 0,
+        "LastDurationMs": 0
+      },
+      {
+        "SlotId": "2b0e5e57-f3a8-47e6-a7d4-615239f06add",
+        "Label": "E1",
+        "OnHand": 0,
+        "Enabled": 1,
+        "Revision": 1,
+        "BusyUntilUtc": "",
+        "Kind": 1,
+        "BoardId": "PCB-B",
+        "Address": 20,
+        "ProductId": "",
+        "ExemplarId": "",
+        "Capacity": 1,
+        "PendingDisable": 0,
+        "LastDurationMs": 0
+      },
+      {
+        "SlotId": "7e2e9b5b-6719-474d-a08e-02730c8d80fb",
+        "Label": "E2",
+        "OnHand": 0,
+        "Enabled": 1,
+        "Revision": 1,
+        "BusyUntilUtc": "",
+        "Kind": 1,
+        "BoardId": "PCB-B",
+        "Address": 21,
+        "ProductId": "",
+        "ExemplarId": "",
+        "Capacity": 1,
+        "PendingDisable": 0,
+        "LastDurationMs": 0
+      },
+      {
+        "SlotId": "ce7d62ab-b2f1-4c10-a5fd-f6b90e070a65",
+        "Label": "E3",
+        "OnHand": 0,
+        "Enabled": 1,
+        "Revision": 1,
+        "BusyUntilUtc": "",
+        "Kind": 1,
+        "BoardId": "PCB-B",
+        "Address": 22,
+        "ProductId": "",
+        "ExemplarId": "",
+        "Capacity": 1,
+        "PendingDisable": 0,
+        "LastDurationMs": 0
+      },
+      {
+        "SlotId": "2b7ba376-1c42-4a4c-baf5-66a5dc512215",
+        "Label": "E4",
+        "OnHand": 0,
+        "Enabled": 1,
+        "Revision": 1,
+        "BusyUntilUtc": "",
+        "Kind": 1,
+        "BoardId": "PCB-B",
+        "Address": 23,
+        "ProductId": "",
+        "ExemplarId": "",
+        "Capacity": 1,
+        "PendingDisable": 0,
+        "LastDurationMs": 0
+      },
+      {
+        "SlotId": "cb7eaa75-d9f0-4950-badd-be77effd3be9",
+        "Label": "E5",
+        "OnHand": 0,
+        "Enabled": 1,
+        "Revision": 1,
+        "BusyUntilUtc": "",
+        "Kind": 1,
+        "BoardId": "PCB-B",
+        "Address": 24,
+        "ProductId": "",
+        "ExemplarId": "",
+        "Capacity": 1,
+        "PendingDisable": 0,
+        "LastDurationMs": 0
+      }
+    ],
+    "HoldRow": [
+      {
+        "UnitId": "b59d1892-f59f-4404-bf2d-410d034d5626",
+        "UserId": "cd13394a-06fc-4355-90ef-2cecb165380c",
+        "SlotId": "faa799c0-62be-4512-a91c-896c00e843fd",
+        "Credits": 50,
+        "Quantity": 1,
+        "Status": 0
+      }
+    ],
+    "PurchaseRow": [
+      {
+        "PurchaseId": "389655ad-2662-48ba-99ea-b36ef1c7edc0",
+        "UserId": "cd13394a-06fc-4355-90ef-2cecb165380c",
+        "SlotId": "faa799c0-62be-4512-a91c-896c00e843fd",
+        "OperationId": "7f205d14-01de-4b4f-b065-e46e914d548a",
+        "RequestedQuantity": 1,
+        "UnitPrice": 50,
+        "State": 6,
+        "CreatedUtc": "2026-11-28T11:06:54.9961908\u002B00:00",
+        "UpdatedUtc": "2026-11-28T11:06:55.0969079\u002B00:00"
+      }
+    ],
+    "UnitRow": [
+      {
+        "UnitId": "b59d1892-f59f-4404-bf2d-410d034d5626",
+        "PurchaseId": "389655ad-2662-48ba-99ea-b36ef1c7edc0",
+        "UnitIndex": 1,
+        "AttemptId": "20ea8f42-f551-4826-a141-959af99790dc",
+        "State": 5,
+        "UnitPrice": 50
+      }
+    ],
+    "AttemptRow": [
+      {
+        "AttemptId": "20ea8f42-f551-4826-a141-959af99790dc",
+        "UnitId": "b59d1892-f59f-4404-bf2d-410d034d5626",
+        "BoardId": "PCB-A",
+        "Address": 0,
+        "DurationMs": 5000,
+        "StartedUtc": "2026-11-28T11:06:55.0480539\u002B00:00",
+        "Outcome": 2,
+        "ReasonCode": "SyntheticUnknown",
+        "ObservedUtc": "2026-11-28T11:06:55.0745288\u002B00:00"
+      }
+    ],
+    "OutboxRow": [
+      {
+        "EventId": "b800e694-4f53-43d6-a160-9f6b8831192d",
+        "TransactionId": "8335ee25-2216-48cb-b00a-9849d8fc7e4f",
+        "StreamId": "account:e0ee4b0f-dc70-48a2-a79d-a93721c7a2ca",
+        "StreamVersion": 1,
+        "EventType": "AccountRegistered",
+        "OperationId": "ae6ca0af-5a7c-4d56-916f-dccd1105911d",
+        "PayloadHash": "8f3d4b39627c46ddd5fc2d0c4b8f863bcfb88dd969eca3bfe3800f514eccc117",
+        "State": 2,
+        "Attempts": 1
+      },
+      {
+        "EventId": "893c64b2-918e-442e-a028-e3659de19fbf",
+        "TransactionId": "40e9bd48-b57b-4404-b294-4de911025787",
+        "StreamId": "account:3b44597f-f439-433c-934f-ade2de33d392",
+        "StreamVersion": 1,
+        "EventType": "AccountRegistered",
+        "OperationId": "6edab258-ff5a-4f23-918e-313b0b1827ff",
+        "PayloadHash": "89d2169a53ac64319e327f5e5d049bffd16c4d12ab270d9180e0b22448e28832",
+        "State": 2,
+        "Attempts": 1
+      },
+      {
+        "EventId": "fe7acc60-ca4d-4051-bf94-80cfcf080cd7",
+        "TransactionId": "03766066-5280-423f-a42f-f1e571e33301",
+        "StreamId": "account:acfb5696-2ee4-435b-acf2-eabe2f591f99",
+        "StreamVersion": 1,
+        "EventType": "AccountRegistered",
+        "OperationId": "9e88e256-526e-43f6-8784-9fc489e3bad3",
+        "PayloadHash": "618a28961eeb1db221741797bf55dc91d3e4a313550545b10504608608412099",
+        "State": 2,
+        "Attempts": 1
+      },
+      {
+        "EventId": "0d0138e8-1c30-446a-9c9b-05ffe8d2959d",
+        "TransactionId": "30deb79f-94f1-47d6-a3f2-8ce69d524ff7",
+        "StreamId": "account:cd13394a-06fc-4355-90ef-2cecb165380c",
+        "StreamVersion": 1,
+        "EventType": "AccountRegistered",
+        "OperationId": "d94b179a-2309-49cb-94f0-d500582ecf86",
+        "PayloadHash": "9e26bc58e8df5553311a1e5cb3d56fbb0c1e7f2591fe3e7a8fd3e1ddca6ecdf3",
+        "State": 2,
+        "Attempts": 1
+      },
+      {
+        "EventId": "501e8f2b-10c0-44a2-bd27-cf730f425c27",
+        "TransactionId": "30deb79f-94f1-47d6-a3f2-8ce69d524ff7",
+        "StreamId": "wallet:cd13394a-06fc-4355-90ef-2cecb165380c",
+        "StreamVersion": 1,
+        "EventType": "WelcomeCreditGranted",
+        "OperationId": "d94b179a-2309-49cb-94f0-d500582ecf86",
+        "PayloadHash": "f765d450ecc1f91f1d76916d078504a6c198d3b72385521071ff5f54018b0fdb",
+        "State": 2,
+        "Attempts": 1
+      },
+      {
+        "EventId": "08f80d28-324d-403a-95b0-36b1e0fecfff",
+        "TransactionId": "14f9265f-01c5-425c-966f-73622acd8080",
+        "StreamId": "product:fcc8f4d6-c28b-474f-9702-da35171adae5",
+        "StreamVersion": 1,
+        "EventType": "CatalogCached",
+        "OperationId": "5c7a5aa5-9f2a-487e-a053-13fce6a4c202",
+        "PayloadHash": "a20f53536d8144cde5c3cf7246df0113fcbf7c9ac8891fb354e3f53bee318a15",
+        "State": 2,
+        "Attempts": 1
+      },
+      {
+        "EventId": "dc4408c3-0232-4768-8c1f-7a78bb1ad2a9",
+        "TransactionId": "b2a724a8-4104-44e2-9030-f934e73593e3",
+        "StreamId": "product:fcc8f4d6-c28b-474f-9702-da35171adae5",
+        "StreamVersion": 2,
+        "EventType": "ProductApproved",
+        "OperationId": "d00b04b3-9f2b-414c-b194-df8f2e51301d",
+        "PayloadHash": "6a541884be01fbd7118f712a22a96ae2e4b20bc7f5d7c802a00462b7a46aa1f9",
+        "State": 2,
+        "Attempts": 1
+      },
+      {
+        "EventId": "4ad4c907-91df-4e27-9a20-04a57f9c234a",
+        "TransactionId": "c8d5f653-050d-4b25-bc59-cc641e44a7d3",
+        "StreamId": "product:fcc8f4d6-c28b-474f-9702-da35171adae5",
+        "StreamVersion": 3,
+        "EventType": "PriceChanged",
+        "OperationId": "17e1984e-99a2-43ac-9f56-fc63bf5cd2a6",
+        "PayloadHash": "7b696fa6a7c399884651f4d65b1eca84bdabfec9a21c3d22d464a083782d332c",
+        "State": 2,
+        "Attempts": 1
+      },
+      {
+        "EventId": "9a6de37a-b5a4-4604-ae37-874112f9b71d",
+        "TransactionId": "5ef9a869-f62a-4b3e-9156-5189b221ae14",
+        "StreamId": "slot:faa799c0-62be-4512-a91c-896c00e843fd",
+        "StreamVersion": 1,
+        "EventType": "AllocationChanged",
+        "OperationId": "aa5358b9-7bba-4a6d-8667-b29f24186ca3",
+        "PayloadHash": "3f37dab98d37679f5a087a382a7a6132920764b4e3297bcbddf2ee93992b18de",
+        "State": 2,
+        "Attempts": 1
+      },
+      {
+        "EventId": "ceb9493b-c387-4c23-b777-5a4888bb2d46",
+        "TransactionId": "b82e666a-e87a-4f15-b904-bda7a748eb56",
+        "StreamId": "slot:faa799c0-62be-4512-a91c-896c00e843fd",
+        "StreamVersion": 2,
+        "EventType": "StockReplenished",
+        "OperationId": "1b3a68d6-1774-4e66-b54a-2425346753fa",
+        "PayloadHash": "7ef2501688536803137c6344c61dda560facb48f7dc1d6056b19a8e7f42dab1c",
+        "State": 2,
+        "Attempts": 1
+      },
+      {
+        "EventId": "db65e7d4-0499-4114-a9ee-41399e574256",
+        "TransactionId": "f4e9f783-1ba9-4f7c-91de-4d06c02f8bcc",
+        "StreamId": "purchase:389655ad-2662-48ba-99ea-b36ef1c7edc0",
+        "StreamVersion": 1,
+        "EventType": "PurchaseReserved",
+        "OperationId": "7f205d14-01de-4b4f-b065-e46e914d548a",
+        "PayloadHash": "acd939c25312a2d1b49f4af802c3f3d06e6c448e26e836cef80d1b07481c1297",
+        "State": 2,
+        "Attempts": 1
+      },
+      {
+        "EventId": "0e3910c2-faaf-440d-920d-df5ae820520d",
+        "TransactionId": "f4e9f783-1ba9-4f7c-91de-4d06c02f8bcc",
+        "StreamId": "slot:faa799c0-62be-4512-a91c-896c00e843fd",
+        "StreamVersion": 3,
+        "EventType": "PurchaseReserved",
+        "OperationId": "7f205d14-01de-4b4f-b065-e46e914d548a",
+        "PayloadHash": "1e3cda15fb71fd68c8eb5b5bf11a1a31668dedcbaa18291757e20a7b1762ef37",
+        "State": 2,
+        "Attempts": 1
+      },
+      {
+        "EventId": "ac375000-cbd4-4e88-b8ff-48a1d28b8489",
+        "TransactionId": "f4e9f783-1ba9-4f7c-91de-4d06c02f8bcc",
+        "StreamId": "wallet:cd13394a-06fc-4355-90ef-2cecb165380c",
+        "StreamVersion": 2,
+        "EventType": "PurchaseReserved",
+        "OperationId": "7f205d14-01de-4b4f-b065-e46e914d548a",
+        "PayloadHash": "cc55108fc9fea1c7cedf7e34c5a0dbc56db86c80ecdbc81278a1fd884ad57a04",
+        "State": 2,
+        "Attempts": 1
+      },
+      {
+        "EventId": "8216839e-440b-4314-8d8a-41c9f5e74b35",
+        "TransactionId": "43146bb3-47d6-42b5-b50f-0d0f9972e8e4",
+        "StreamId": "purchase:389655ad-2662-48ba-99ea-b36ef1c7edc0",
+        "StreamVersion": 2,
+        "EventType": "UnitDispatchStarted",
+        "OperationId": "7f205d14-01de-4b4f-b065-e46e914d548a",
+        "PayloadHash": "2c0ae1ada658f3aed2b1ac7878b4d2af053eada72bbfbf019cd99ff8dd4fc9c0",
+        "State": 2,
+        "Attempts": 1
+      },
+      {
+        "EventId": "7db6fd96-06be-4504-bf73-acc3b12e4b8c",
+        "TransactionId": "43146bb3-47d6-42b5-b50f-0d0f9972e8e4",
+        "StreamId": "slot:faa799c0-62be-4512-a91c-896c00e843fd",
+        "StreamVersion": 4,
+        "EventType": "UnitDispatchStarted",
+        "OperationId": "7f205d14-01de-4b4f-b065-e46e914d548a",
+        "PayloadHash": "80df066f995cbfd7816b5f234c106ab0f9e94682c1b6d228b2982e281b478569",
+        "State": 2,
+        "Attempts": 1
+      },
+      {
+        "EventId": "8b251a09-08d1-4ff1-8c57-5ac5d2ec9268",
+        "TransactionId": "43146bb3-47d6-42b5-b50f-0d0f9972e8e4",
+        "StreamId": "wallet:cd13394a-06fc-4355-90ef-2cecb165380c",
+        "StreamVersion": 3,
+        "EventType": "UnitDispatchStarted",
+        "OperationId": "7f205d14-01de-4b4f-b065-e46e914d548a",
+        "PayloadHash": "5b6cb30664868ce3fbae2684724c8e8c37d3b399992acecaf250b1e726c416f4",
+        "State": 2,
+        "Attempts": 1
+      },
+      {
+        "EventId": "fbe09104-c55a-4dc4-9e31-5d892c4ad19c",
+        "TransactionId": "83c276a0-040c-4acb-95c3-ce26aa700a16",
+        "StreamId": "purchase:389655ad-2662-48ba-99ea-b36ef1c7edc0",
+        "StreamVersion": 3,
+        "EventType": "UnitUnknown",
+        "OperationId": "7f205d14-01de-4b4f-b065-e46e914d548a",
+        "PayloadHash": "c5e02d5f23c9f659809360eb1d518a5decbd61cc721fc99cf537af5f577dc5f3",
+        "State": 2,
+        "Attempts": 1
+      },
+      {
+        "EventId": "21302aa7-1760-4a0a-8c80-07bacdb1f774",
+        "TransactionId": "83c276a0-040c-4acb-95c3-ce26aa700a16",
+        "StreamId": "slot:faa799c0-62be-4512-a91c-896c00e843fd",
+        "StreamVersion": 5,
+        "EventType": "UnitUnknown",
+        "OperationId": "7f205d14-01de-4b4f-b065-e46e914d548a",
+        "PayloadHash": "ff41bef791ed75b32627cb98355c8ded53fa5a7c1d2b8c8082a35d27ff452c1f",
+        "State": 2,
+        "Attempts": 1
+      },
+      {
+        "EventId": "1ffae438-2481-4765-837f-28f77b0a10f8",
+        "TransactionId": "83c276a0-040c-4acb-95c3-ce26aa700a16",
+        "StreamId": "wallet:cd13394a-06fc-4355-90ef-2cecb165380c",
+        "StreamVersion": 4,
+        "EventType": "UnitUnknown",
+        "OperationId": "7f205d14-01de-4b4f-b065-e46e914d548a",
+        "PayloadHash": "5937640b5f4921bc4974258bf94cec8222cc1cef9d9a7a53c4869855a8987fbf",
+        "State": 2,
+        "Attempts": 1
+      },
+      {
+        "EventId": "371349a5-286f-4d0d-919a-7b2e2f04265d",
+        "TransactionId": "ac9c9a62-a890-4045-847a-59dcb44a55c7",
+        "StreamId": "product:fcc8f4d6-c28b-474f-9702-da35171adae5",
+        "StreamVersion": 4,
+        "EventType": "PriceChanged",
+        "OperationId": "d8732134-3f82-4bfd-a423-b2c1b9197526",
+        "PayloadHash": "f0b3ea583b51551511991aef91aa3dd8fb180277db649f2b2a95fc995b8452c0",
+        "State": 2,
+        "Attempts": 1
+      }
+    ],
+    "MovementRow": [
+      {
+        "MovementId": "ba29e7d9-3947-4150-b551-406ebf007586",
+        "SlotId": "faa799c0-62be-4512-a91c-896c00e843fd",
+        "Delta": 1,
+        "EffectKey": "replenish:1b3a68d6-1774-4e66-b54a-2425346753fa",
+        "UnitId": "",
+        "OperationId": "1b3a68d6-1774-4e66-b54a-2425346753fa",
+        "ProductId": "fcc8f4d6-c28b-474f-9702-da35171adae5",
+        "ExemplarId": "",
+        "ActorId": "e0ee4b0f-dc70-48a2-a79d-a93721c7a2ca",
+        "Reason": "Synthetic pre-feature S1 one-unit replenishment",
+        "OccurredUtc": "2026-11-28T11:06:54.9599741\u002B00:00"
+      }
+    ],
+    "ResolutionRow": [],
+    "AuditRow": [
+      {
+        "AuditId": "430a6fcf-1c51-49db-8944-3cafd10a5277",
+        "Kind": "ProvisionStaff",
+        "ActorId": "",
+        "ActorRole": -1,
+        "OperationId": "ae6ca0af-5a7c-4d56-916f-dccd1105911d",
+        "Reason": "Account registration",
+        "SubjectId": "e0ee4b0f-dc70-48a2-a79d-a93721c7a2ca",
+        "OccurredUtc": "2026-11-28T11:05:03.7491295\u002B00:00"
+      },
+      {
+        "AuditId": "94de7c1f-b6e0-4796-ada0-1ec9d3a5fda6",
+        "Kind": "ProvisionStaff",
+        "ActorId": "",
+        "ActorRole": -1,
+        "OperationId": "6edab258-ff5a-4f23-918e-313b0b1827ff",
+        "Reason": "Account registration",
+        "SubjectId": "3b44597f-f439-433c-934f-ade2de33d392",
+        "OccurredUtc": "2026-11-28T11:05:03.8517224\u002B00:00"
+      },
+      {
+        "AuditId": "9786cacb-a34c-4a41-83f3-8da1bd3c372a",
+        "Kind": "ProvisionStaff",
+        "ActorId": "",
+        "ActorRole": -1,
+        "OperationId": "9e88e256-526e-43f6-8784-9fc489e3bad3",
+        "Reason": "Account registration",
+        "SubjectId": "acfb5696-2ee4-435b-acf2-eabe2f591f99",
+        "OccurredUtc": "2026-11-28T11:05:03.9314421\u002B00:00"
+      },
+      {
+        "AuditId": "f5769871-b69c-4e04-8a9c-27b85182957d",
+        "Kind": "Register",
+        "ActorId": "cd13394a-06fc-4355-90ef-2cecb165380c",
+        "ActorRole": 0,
+        "OperationId": "d94b179a-2309-49cb-94f0-d500582ecf86",
+        "Reason": "Account registration",
+        "SubjectId": "cd13394a-06fc-4355-90ef-2cecb165380c",
+        "OccurredUtc": "2026-11-28T11:06:54.5443698\u002B00:00"
+      },
+      {
+        "AuditId": "c30eb040-04ee-44e7-a996-c2d21118f601",
+        "Kind": "Import",
+        "ActorId": "3b44597f-f439-433c-934f-ade2de33d392",
+        "ActorRole": 2,
+        "OperationId": "5c7a5aa5-9f2a-487e-a053-13fce6a4c202",
+        "Reason": "Synthetic pre-feature catalog import",
+        "SubjectId": "fcc8f4d6-c28b-474f-9702-da35171adae5",
+        "OccurredUtc": "2026-11-28T11:06:54.8063360\u002B00:00"
+      },
+      {
+        "AuditId": "f2884a1c-8705-4a94-b632-5aad5cbecfe8",
+        "Kind": "Approve",
+        "ActorId": "3b44597f-f439-433c-934f-ade2de33d392",
+        "ActorRole": 2,
+        "OperationId": "d00b04b3-9f2b-414c-b194-df8f2e51301d",
+        "Reason": "Synthetic pre-feature approval",
+        "SubjectId": "fcc8f4d6-c28b-474f-9702-da35171adae5",
+        "OccurredUtc": "2026-11-28T11:06:54.8259622\u002B00:00"
+      },
+      {
+        "AuditId": "e4f86e52-e5fa-49b5-a2f8-3877bf1de0df",
+        "Kind": "SetPrice",
+        "ActorId": "3b44597f-f439-433c-934f-ade2de33d392",
+        "ActorRole": 2,
+        "OperationId": "17e1984e-99a2-43ac-9f56-fc63bf5cd2a6",
+        "Reason": "Synthetic original product price50",
+        "SubjectId": "fcc8f4d6-c28b-474f-9702-da35171adae5",
+        "OccurredUtc": "2026-11-28T11:06:54.8505357\u002B00:00"
+      },
+      {
+        "AuditId": "69f74f9c-574b-4420-a8a7-cdc71e1af7bc",
+        "Kind": "Allocate",
+        "ActorId": "3b44597f-f439-433c-934f-ade2de33d392",
+        "ActorRole": 2,
+        "OperationId": "aa5358b9-7bba-4a6d-8667-b29f24186ca3",
+        "Reason": "Synthetic pre-feature S1 allocation",
+        "SubjectId": "faa799c0-62be-4512-a91c-896c00e843fd",
+        "OccurredUtc": "2026-11-28T11:06:54.9224481\u002B00:00"
+      },
+      {
+        "AuditId": "bf495871-cf5d-4784-af94-abb619326a0c",
+        "Kind": "Replenish",
+        "ActorId": "e0ee4b0f-dc70-48a2-a79d-a93721c7a2ca",
+        "ActorRole": 1,
+        "OperationId": "1b3a68d6-1774-4e66-b54a-2425346753fa",
+        "Reason": "Synthetic pre-feature S1 one-unit replenishment",
+        "SubjectId": "faa799c0-62be-4512-a91c-896c00e843fd",
+        "OccurredUtc": "2026-11-28T11:06:54.9499890\u002B00:00"
+      },
+      {
+        "AuditId": "dd930305-fbee-4f4b-85c8-2b73be452519",
+        "Kind": "Admit",
+        "ActorId": "cd13394a-06fc-4355-90ef-2cecb165380c",
+        "ActorRole": 0,
+        "OperationId": "7f205d14-01de-4b4f-b065-e46e914d548a",
+        "Reason": "Synthetic pre-feature Unknown50 purchase",
+        "SubjectId": "389655ad-2662-48ba-99ea-b36ef1c7edc0",
+        "OccurredUtc": "2026-11-28T11:06:54.9863673\u002B00:00"
+      },
+      {
+        "AuditId": "d5cf4852-20a3-43a1-8746-4a21cf73d913",
+        "Kind": "MarkDispatch",
+        "ActorId": "",
+        "ActorRole": -1,
+        "OperationId": "7f205d14-01de-4b4f-b065-e46e914d548a",
+        "Reason": "System transaction",
+        "SubjectId": "389655ad-2662-48ba-99ea-b36ef1c7edc0",
+        "OccurredUtc": "2026-11-28T11:06:55.0431805\u002B00:00"
+      },
+      {
+        "AuditId": "e6561828-81d1-430a-9073-7389697c6696",
+        "Kind": "Disposition",
+        "ActorId": "",
+        "ActorRole": -1,
+        "OperationId": "7f205d14-01de-4b4f-b065-e46e914d548a",
+        "Reason": "System transaction",
+        "SubjectId": "389655ad-2662-48ba-99ea-b36ef1c7edc0",
+        "OccurredUtc": "2026-11-28T11:06:55.0748840\u002B00:00"
+      },
+      {
+        "AuditId": "b9c41969-3995-4e2d-86f7-7991ed49918f",
+        "Kind": "SetPrice",
+        "ActorId": "3b44597f-f439-433c-934f-ade2de33d392",
+        "ActorRole": 2,
+        "OperationId": "d8732134-3f82-4bfd-a423-b2c1b9197526",
+        "Reason": "Synthetic current global price75 after original Unknown50 hold",
+        "SubjectId": "fcc8f4d6-c28b-474f-9702-da35171adae5",
+        "OccurredUtc": "2026-11-28T11:06:55.1348836\u002B00:00"
+      }
+    ],
+    "OperationRow": [
+      {
+        "OperationKey": "register:f069fc97-95c4-4cec-9e0b-18d2a5f9c4e0",
+        "ResultId": "e0ee4b0f-dc70-48a2-a79d-a93721c7a2ca",
+        "Kind": "Register"
+      },
+      {
+        "OperationKey": "register:6f5a4e64-f241-4b4e-8375-e101823361fc",
+        "ResultId": "3b44597f-f439-433c-934f-ade2de33d392",
+        "Kind": "Register"
+      },
+      {
+        "OperationKey": "register:456a1514-82bf-4e97-a42e-0dda480778fa",
+        "ResultId": "acfb5696-2ee4-435b-acf2-eabe2f591f99",
+        "Kind": "Register"
+      },
+      {
+        "OperationKey": "register:d94b179a-2309-49cb-94f0-d500582ecf86",
+        "ResultId": "cd13394a-06fc-4355-90ef-2cecb165380c",
+        "Kind": "Register"
+      },
+      {
+        "OperationKey": "import:5c7a5aa5-9f2a-487e-a053-13fce6a4c202",
+        "ResultId": "fcc8f4d6-c28b-474f-9702-da35171adae5",
+        "Kind": "Import"
+      },
+      {
+        "OperationKey": "catalog:d00b04b3-9f2b-414c-b194-df8f2e51301d",
+        "ResultId": "fcc8f4d6-c28b-474f-9702-da35171adae5",
+        "Kind": "Catalog"
+      },
+      {
+        "OperationKey": "catalog:17e1984e-99a2-43ac-9f56-fc63bf5cd2a6",
+        "ResultId": "fcc8f4d6-c28b-474f-9702-da35171adae5",
+        "Kind": "Catalog"
+      },
+      {
+        "OperationKey": "stock:aa5358b9-7bba-4a6d-8667-b29f24186ca3",
+        "ResultId": "faa799c0-62be-4512-a91c-896c00e843fd",
+        "Kind": "Allocate"
+      },
+      {
+        "OperationKey": "stock:1b3a68d6-1774-4e66-b54a-2425346753fa",
+        "ResultId": "faa799c0-62be-4512-a91c-896c00e843fd",
+        "Kind": "Replenish"
+      },
+      {
+        "OperationKey": "purchase:7f205d14-01de-4b4f-b065-e46e914d548a",
+        "ResultId": "389655ad-2662-48ba-99ea-b36ef1c7edc0",
+        "Kind": "Purchase"
+      },
+      {
+        "OperationKey": "catalog:d8732134-3f82-4bfd-a423-b2c1b9197526",
+        "ResultId": "fcc8f4d6-c28b-474f-9702-da35171adae5",
+        "Kind": "Catalog"
+      }
+    ],
+    "ProductRow": [
+      {
+        "ProductId": "fcc8f4d6-c28b-474f-9702-da35171adae5",
+        "SourceKey": "dnd5eapi|2014|equipment|wave17-synthetic-rope",
+        "Provider": "dnd5eapi",
+        "Ruleset": "2014",
+        "Collection": "equipment",
+        "ResourceIndex": "wave17-synthetic-rope",
+        "Name": "Synthetic qualification rope \u2022 pre-feature",
+        "Approved": 1,
+        "Price": 75,
+        "Revision": 4,
+        "MasterRevision": 1
+      }
+    ],
+    "ExemplarRow": [],
+    "SchemaRow": [
+      {
+        "SchemaId": 1,
+        "Version": 2,
+        "IdentityKeyVersion": 1,
+        "TerminalId": "DMP-FRESH-b86e2056eaa24aa8",
+        "SchemaHash": "3d2a113c7ec7e22d5d702d8c27cddf957a0e26bc0c0f216059bb7acfe4f9cb7d"
+      }
+    ],
+    "PriceRow": [
+      {
+        "PriceId": "25c8ac1f-dd1c-4f59-8a1d-60a0155a0b06",
+        "ProductId": "fcc8f4d6-c28b-474f-9702-da35171adae5",
+        "Price": 50,
+        "ActorId": "3b44597f-f439-433c-934f-ade2de33d392",
+        "EffectiveUtc": "2026-11-28T11:06:54.8589097\u002B00:00"
+      },
+      {
+        "PriceId": "0844cff7-e01b-4521-87b6-96b6a3afa0de",
+        "ProductId": "fcc8f4d6-c28b-474f-9702-da35171adae5",
+        "Price": 75,
+        "ActorId": "3b44597f-f439-433c-934f-ade2de33d392",
+        "EffectiveUtc": "2026-11-28T11:06:55.1402108\u002B00:00"
+      }
+    ],
+    "EvidenceRow": [],
+    "SlotOfferRow": [],
+    "CurrentFreshFeatureRow": []
+  },
+  "Remote": {
+    "DmpInbox": [
+      {
+        "TerminalId": "DMP-FRESH-b86e2056eaa24aa8",
+        "EventId": "08f80d28-324d-403a-95b0-36b1e0fecfff",
+        "TransactionId": "14f9265f-01c5-425c-966f-73622acd8080",
+        "StreamId": "product:fcc8f4d6-c28b-474f-9702-da35171adae5",
+        "StreamVersion": 1,
+        "PayloadHash": "a20f53536d8144cde5c3cf7246df0113fcbf7c9ac8891fb354e3f53bee318a15",
+        "EventType": "CatalogCached"
+      },
+      {
+        "TerminalId": "DMP-FRESH-b86e2056eaa24aa8",
+        "EventId": "0d0138e8-1c30-446a-9c9b-05ffe8d2959d",
+        "TransactionId": "30deb79f-94f1-47d6-a3f2-8ce69d524ff7",
+        "StreamId": "account:cd13394a-06fc-4355-90ef-2cecb165380c",
+        "StreamVersion": 1,
+        "PayloadHash": "9e26bc58e8df5553311a1e5cb3d56fbb0c1e7f2591fe3e7a8fd3e1ddca6ecdf3",
+        "EventType": "AccountRegistered"
+      },
+      {
+        "TerminalId": "DMP-FRESH-b86e2056eaa24aa8",
+        "EventId": "0e3910c2-faaf-440d-920d-df5ae820520d",
+        "TransactionId": "f4e9f783-1ba9-4f7c-91de-4d06c02f8bcc",
+        "StreamId": "slot:faa799c0-62be-4512-a91c-896c00e843fd",
+        "StreamVersion": 3,
+        "PayloadHash": "1e3cda15fb71fd68c8eb5b5bf11a1a31668dedcbaa18291757e20a7b1762ef37",
+        "EventType": "PurchaseReserved"
+      },
+      {
+        "TerminalId": "DMP-FRESH-b86e2056eaa24aa8",
+        "EventId": "1ffae438-2481-4765-837f-28f77b0a10f8",
+        "TransactionId": "83c276a0-040c-4acb-95c3-ce26aa700a16",
+        "StreamId": "wallet:cd13394a-06fc-4355-90ef-2cecb165380c",
+        "StreamVersion": 4,
+        "PayloadHash": "5937640b5f4921bc4974258bf94cec8222cc1cef9d9a7a53c4869855a8987fbf",
+        "EventType": "UnitUnknown"
+      },
+      {
+        "TerminalId": "DMP-FRESH-b86e2056eaa24aa8",
+        "EventId": "21302aa7-1760-4a0a-8c80-07bacdb1f774",
+        "TransactionId": "83c276a0-040c-4acb-95c3-ce26aa700a16",
+        "StreamId": "slot:faa799c0-62be-4512-a91c-896c00e843fd",
+        "StreamVersion": 5,
+        "PayloadHash": "ff41bef791ed75b32627cb98355c8ded53fa5a7c1d2b8c8082a35d27ff452c1f",
+        "EventType": "UnitUnknown"
+      },
+      {
+        "TerminalId": "DMP-FRESH-b86e2056eaa24aa8",
+        "EventId": "371349a5-286f-4d0d-919a-7b2e2f04265d",
+        "TransactionId": "ac9c9a62-a890-4045-847a-59dcb44a55c7",
+        "StreamId": "product:fcc8f4d6-c28b-474f-9702-da35171adae5",
+        "StreamVersion": 4,
+        "PayloadHash": "f0b3ea583b51551511991aef91aa3dd8fb180277db649f2b2a95fc995b8452c0",
+        "EventType": "PriceChanged"
+      },
+      {
+        "TerminalId": "DMP-FRESH-b86e2056eaa24aa8",
+        "EventId": "4ad4c907-91df-4e27-9a20-04a57f9c234a",
+        "TransactionId": "c8d5f653-050d-4b25-bc59-cc641e44a7d3",
+        "StreamId": "product:fcc8f4d6-c28b-474f-9702-da35171adae5",
+        "StreamVersion": 3,
+        "PayloadHash": "7b696fa6a7c399884651f4d65b1eca84bdabfec9a21c3d22d464a083782d332c",
+        "EventType": "PriceChanged"
+      },
+      {
+        "TerminalId": "DMP-FRESH-b86e2056eaa24aa8",
+        "EventId": "501e8f2b-10c0-44a2-bd27-cf730f425c27",
+        "TransactionId": "30deb79f-94f1-47d6-a3f2-8ce69d524ff7",
+        "StreamId": "wallet:cd13394a-06fc-4355-90ef-2cecb165380c",
+        "StreamVersion": 1,
+        "PayloadHash": "f765d450ecc1f91f1d76916d078504a6c198d3b72385521071ff5f54018b0fdb",
+        "EventType": "WelcomeCreditGranted"
+      },
+      {
+        "TerminalId": "DMP-FRESH-b86e2056eaa24aa8",
+        "EventId": "7db6fd96-06be-4504-bf73-acc3b12e4b8c",
+        "TransactionId": "43146bb3-47d6-42b5-b50f-0d0f9972e8e4",
+        "StreamId": "slot:faa799c0-62be-4512-a91c-896c00e843fd",
+        "StreamVersion": 4,
+        "PayloadHash": "80df066f995cbfd7816b5f234c106ab0f9e94682c1b6d228b2982e281b478569",
+        "EventType": "UnitDispatchStarted"
+      },
+      {
+        "TerminalId": "DMP-FRESH-b86e2056eaa24aa8",
+        "EventId": "8216839e-440b-4314-8d8a-41c9f5e74b35",
+        "TransactionId": "43146bb3-47d6-42b5-b50f-0d0f9972e8e4",
+        "StreamId": "purchase:389655ad-2662-48ba-99ea-b36ef1c7edc0",
+        "StreamVersion": 2,
+        "PayloadHash": "2c0ae1ada658f3aed2b1ac7878b4d2af053eada72bbfbf019cd99ff8dd4fc9c0",
+        "EventType": "UnitDispatchStarted"
+      },
+      {
+        "TerminalId": "DMP-FRESH-b86e2056eaa24aa8",
+        "EventId": "893c64b2-918e-442e-a028-e3659de19fbf",
+        "TransactionId": "40e9bd48-b57b-4404-b294-4de911025787",
+        "StreamId": "account:3b44597f-f439-433c-934f-ade2de33d392",
+        "StreamVersion": 1,
+        "PayloadHash": "89d2169a53ac64319e327f5e5d049bffd16c4d12ab270d9180e0b22448e28832",
+        "EventType": "AccountRegistered"
+      },
+      {
+        "TerminalId": "DMP-FRESH-b86e2056eaa24aa8",
+        "EventId": "8b251a09-08d1-4ff1-8c57-5ac5d2ec9268",
+        "TransactionId": "43146bb3-47d6-42b5-b50f-0d0f9972e8e4",
+        "StreamId": "wallet:cd13394a-06fc-4355-90ef-2cecb165380c",
+        "StreamVersion": 3,
+        "PayloadHash": "5b6cb30664868ce3fbae2684724c8e8c37d3b399992acecaf250b1e726c416f4",
+        "EventType": "UnitDispatchStarted"
+      },
+      {
+        "TerminalId": "DMP-FRESH-b86e2056eaa24aa8",
+        "EventId": "9a6de37a-b5a4-4604-ae37-874112f9b71d",
+        "TransactionId": "5ef9a869-f62a-4b3e-9156-5189b221ae14",
+        "StreamId": "slot:faa799c0-62be-4512-a91c-896c00e843fd",
+        "StreamVersion": 1,
+        "PayloadHash": "3f37dab98d37679f5a087a382a7a6132920764b4e3297bcbddf2ee93992b18de",
+        "EventType": "AllocationChanged"
+      },
+      {
+        "TerminalId": "DMP-FRESH-b86e2056eaa24aa8",
+        "EventId": "ac375000-cbd4-4e88-b8ff-48a1d28b8489",
+        "TransactionId": "f4e9f783-1ba9-4f7c-91de-4d06c02f8bcc",
+        "StreamId": "wallet:cd13394a-06fc-4355-90ef-2cecb165380c",
+        "StreamVersion": 2,
+        "PayloadHash": "cc55108fc9fea1c7cedf7e34c5a0dbc56db86c80ecdbc81278a1fd884ad57a04",
+        "EventType": "PurchaseReserved"
+      },
+      {
+        "TerminalId": "DMP-FRESH-b86e2056eaa24aa8",
+        "EventId": "b800e694-4f53-43d6-a160-9f6b8831192d",
+        "TransactionId": "8335ee25-2216-48cb-b00a-9849d8fc7e4f",
+        "StreamId": "account:e0ee4b0f-dc70-48a2-a79d-a93721c7a2ca",
+        "StreamVersion": 1,
+        "PayloadHash": "8f3d4b39627c46ddd5fc2d0c4b8f863bcfb88dd969eca3bfe3800f514eccc117",
+        "EventType": "AccountRegistered"
+      },
+      {
+        "TerminalId": "DMP-FRESH-b86e2056eaa24aa8",
+        "EventId": "ceb9493b-c387-4c23-b777-5a4888bb2d46",
+        "TransactionId": "b82e666a-e87a-4f15-b904-bda7a748eb56",
+        "StreamId": "slot:faa799c0-62be-4512-a91c-896c00e843fd",
+        "StreamVersion": 2,
+        "PayloadHash": "7ef2501688536803137c6344c61dda560facb48f7dc1d6056b19a8e7f42dab1c",
+        "EventType": "StockReplenished"
+      },
+      {
+        "TerminalId": "DMP-FRESH-b86e2056eaa24aa8",
+        "EventId": "db65e7d4-0499-4114-a9ee-41399e574256",
+        "TransactionId": "f4e9f783-1ba9-4f7c-91de-4d06c02f8bcc",
+        "StreamId": "purchase:389655ad-2662-48ba-99ea-b36ef1c7edc0",
+        "StreamVersion": 1,
+        "PayloadHash": "acd939c25312a2d1b49f4af802c3f3d06e6c448e26e836cef80d1b07481c1297",
+        "EventType": "PurchaseReserved"
+      },
+      {
+        "TerminalId": "DMP-FRESH-b86e2056eaa24aa8",
+        "EventId": "dc4408c3-0232-4768-8c1f-7a78bb1ad2a9",
+        "TransactionId": "b2a724a8-4104-44e2-9030-f934e73593e3",
+        "StreamId": "product:fcc8f4d6-c28b-474f-9702-da35171adae5",
+        "StreamVersion": 2,
+        "PayloadHash": "6a541884be01fbd7118f712a22a96ae2e4b20bc7f5d7c802a00462b7a46aa1f9",
+        "EventType": "ProductApproved"
+      },
+      {
+        "TerminalId": "DMP-FRESH-b86e2056eaa24aa8",
+        "EventId": "fbe09104-c55a-4dc4-9e31-5d892c4ad19c",
+        "TransactionId": "83c276a0-040c-4acb-95c3-ce26aa700a16",
+        "StreamId": "purchase:389655ad-2662-48ba-99ea-b36ef1c7edc0",
+        "StreamVersion": 3,
+        "PayloadHash": "c5e02d5f23c9f659809360eb1d518a5decbd61cc721fc99cf537af5f577dc5f3",
+        "EventType": "UnitUnknown"
+      },
+      {
+        "TerminalId": "DMP-FRESH-b86e2056eaa24aa8",
+        "EventId": "fe7acc60-ca4d-4051-bf94-80cfcf080cd7",
+        "TransactionId": "03766066-5280-423f-a42f-f1e571e33301",
+        "StreamId": "account:acfb5696-2ee4-435b-acf2-eabe2f591f99",
+        "StreamVersion": 1,
+        "PayloadHash": "618a28961eeb1db221741797bf55dc91d3e4a313550545b10504608608412099",
+        "EventType": "AccountRegistered"
+      }
+    ],
+    "DmpLedgerRow": [
+      {
+        "TerminalId": "DMP-FRESH-b86e2056eaa24aa8",
+        "EntryId": "84dc638e-12bd-4da4-863a-687d3062c337",
+        "UserId": "cd13394a-06fc-4355-90ef-2cecb165380c",
+        "Amount": 1000,
+        "Kind": "Welcome",
+        "EffectKey": "welcome:cd13394a-06fc-4355-90ef-2cecb165380c",
+        "OriginalChargeId": "",
+        "ActorId": "cd13394a-06fc-4355-90ef-2cecb165380c",
+        "Reason": "Public registration welcome grant",
+        "OperationId": "d94b179a-2309-49cb-94f0-d500582ecf86",
+        "UnitId": "",
+        "PostedUtc": "2026-11-28T11:06:54.5556131\u002B00:00"
+      }
+    ],
+    "DmpMovementRow": [
+      {
+        "TerminalId": "DMP-FRESH-b86e2056eaa24aa8",
+        "MovementId": "ba29e7d9-3947-4150-b551-406ebf007586",
+        "SlotId": "faa799c0-62be-4512-a91c-896c00e843fd",
+        "ProductId": "fcc8f4d6-c28b-474f-9702-da35171adae5",
+        "ExemplarId": "",
+        "Delta": 1,
+        "EffectKey": "replenish:1b3a68d6-1774-4e66-b54a-2425346753fa",
+        "ActorId": "e0ee4b0f-dc70-48a2-a79d-a93721c7a2ca",
+        "Reason": "Synthetic pre-feature S1 one-unit replenishment",
+        "OperationId": "1b3a68d6-1774-4e66-b54a-2425346753fa",
+        "UnitId": "",
+        "OccurredUtc": "2026-11-28T11:06:54.9599741\u002B00:00"
+      }
+    ],
+    "DmpPurchaseRow": [
+      {
+        "TerminalId": "DMP-FRESH-b86e2056eaa24aa8",
+        "PurchaseId": "389655ad-2662-48ba-99ea-b36ef1c7edc0",
+        "UserId": "cd13394a-06fc-4355-90ef-2cecb165380c",
+        "SlotId": "faa799c0-62be-4512-a91c-896c00e843fd",
+        "OperationId": "7f205d14-01de-4b4f-b065-e46e914d548a",
+        "RequestHash": "23aa3a7b5f9577245670bb5ef3e548e6c9449fcabff6ab1d8d98bc841b05f342",
+        "RequestedQuantity": 1,
+        "UnitPrice": 50,
+        "ProductId": "fcc8f4d6-c28b-474f-9702-da35171adae5",
+        "ExemplarId": "",
+        "QuoteId": "be7e1ca8-e319-4fd1-b63d-c04298d8c4c7",
+        "SlotRevision": 3,
+        "ProductRevision": 3,
+        "CreatedUtc": "2026-11-28T11:06:54.9961908\u002B00:00",
+        "UpdatedUtc": "2026-11-28T11:06:55.0969079\u002B00:00",
+        "State": 6
+      }
+    ],
+    "DmpUnitRow": [
+      {
+        "TerminalId": "DMP-FRESH-b86e2056eaa24aa8",
+        "UnitId": "b59d1892-f59f-4404-bf2d-410d034d5626",
+        "PurchaseId": "389655ad-2662-48ba-99ea-b36ef1c7edc0",
+        "UnitIndex": 1,
+        "AttemptId": "20ea8f42-f551-4826-a141-959af99790dc",
+        "State": 5,
+        "UnitPrice": 50
+      }
+    ],
+    "DmpHoldRow": [
+      {
+        "TerminalId": "DMP-FRESH-b86e2056eaa24aa8",
+        "UnitId": "b59d1892-f59f-4404-bf2d-410d034d5626",
+        "UserId": "cd13394a-06fc-4355-90ef-2cecb165380c",
+        "SlotId": "faa799c0-62be-4512-a91c-896c00e843fd",
+        "Credits": 50,
+        "Quantity": 1,
+        "Status": 0
+      }
+    ],
+    "DmpSlotRow": [
+      {
+        "TerminalId": "DMP-FRESH-b86e2056eaa24aa8",
+        "SlotId": "faa799c0-62be-4512-a91c-896c00e843fd",
+        "Kind": 0,
+        "BoardId": "PCB-A",
+        "Address": 0,
+        "Label": "S1",
+        "ProductId": "fcc8f4d6-c28b-474f-9702-da35171adae5",
+        "ExemplarId": "",
+        "Capacity": 10,
+        "OnHand": 1,
+        "Enabled": 1,
+        "PendingDisable": 0,
+        "Revision": 6,
+        "BusyUntilUtc": "2026-11-28T11:07:00.0745288\u002B00:00",
+        "LastDurationMs": 5000
+      }
+    ],
+    "DmpAccountProjectionRow": [
+      {
+        "TerminalId": "DMP-FRESH-b86e2056eaa24aa8",
+        "UserId": "3b44597f-f439-433c-934f-ade2de33d392",
+        "PersonalName": "Demo staff",
+        "Username": "neko-adm",
+        "Role": 2,
+        "Enabled": 1,
+        "CreatedUtc": "2026-11-28T11:05:03.8563413\u002B00:00"
+      },
+      {
+        "TerminalId": "DMP-FRESH-b86e2056eaa24aa8",
+        "UserId": "acfb5696-2ee4-435b-acf2-eabe2f591f99",
+        "PersonalName": "Demo staff",
+        "Username": "neko-su",
+        "Role": 3,
+        "Enabled": 1,
+        "CreatedUtc": "2026-11-28T11:05:03.9357164\u002B00:00"
+      },
+      {
+        "TerminalId": "DMP-FRESH-b86e2056eaa24aa8",
+        "UserId": "cd13394a-06fc-4355-90ef-2cecb165380c",
+        "PersonalName": "Synthetic position offer customer",
+        "Username": "position-customer",
+        "Role": 0,
+        "Enabled": 1,
+        "CreatedUtc": "2026-11-28T11:06:54.5556131\u002B00:00"
+      },
+      {
+        "TerminalId": "DMP-FRESH-b86e2056eaa24aa8",
+        "UserId": "e0ee4b0f-dc70-48a2-a79d-a93721c7a2ca",
+        "PersonalName": "Demo staff",
+        "Username": "neko-op",
+        "Role": 1,
+        "Enabled": 1,
+        "CreatedUtc": "2026-11-28T11:05:03.7575160\u002B00:00"
+      }
+    ],
+    "DmpAuditRow": [
+      {
+        "TerminalId": "DMP-FRESH-b86e2056eaa24aa8",
+        "AuditId": "430a6fcf-1c51-49db-8944-3cafd10a5277",
+        "Kind": "ProvisionStaff",
+        "ActorId": "",
+        "ActorRole": -1,
+        "OperationId": "ae6ca0af-5a7c-4d56-916f-dccd1105911d",
+        "Reason": "Account registration",
+        "SubjectId": "e0ee4b0f-dc70-48a2-a79d-a93721c7a2ca",
+        "OccurredUtc": "2026-11-28T11:05:03.7491295\u002B00:00"
+      },
+      {
+        "TerminalId": "DMP-FRESH-b86e2056eaa24aa8",
+        "AuditId": "69f74f9c-574b-4420-a8a7-cdc71e1af7bc",
+        "Kind": "Allocate",
+        "ActorId": "3b44597f-f439-433c-934f-ade2de33d392",
+        "ActorRole": 2,
+        "OperationId": "aa5358b9-7bba-4a6d-8667-b29f24186ca3",
+        "Reason": "Synthetic pre-feature S1 allocation",
+        "SubjectId": "faa799c0-62be-4512-a91c-896c00e843fd",
+        "OccurredUtc": "2026-11-28T11:06:54.9224481\u002B00:00"
+      },
+      {
+        "TerminalId": "DMP-FRESH-b86e2056eaa24aa8",
+        "AuditId": "94de7c1f-b6e0-4796-ada0-1ec9d3a5fda6",
+        "Kind": "ProvisionStaff",
+        "ActorId": "",
+        "ActorRole": -1,
+        "OperationId": "6edab258-ff5a-4f23-918e-313b0b1827ff",
+        "Reason": "Account registration",
+        "SubjectId": "3b44597f-f439-433c-934f-ade2de33d392",
+        "OccurredUtc": "2026-11-28T11:05:03.8517224\u002B00:00"
+      },
+      {
+        "TerminalId": "DMP-FRESH-b86e2056eaa24aa8",
+        "AuditId": "9786cacb-a34c-4a41-83f3-8da1bd3c372a",
+        "Kind": "ProvisionStaff",
+        "ActorId": "",
+        "ActorRole": -1,
+        "OperationId": "9e88e256-526e-43f6-8784-9fc489e3bad3",
+        "Reason": "Account registration",
+        "SubjectId": "acfb5696-2ee4-435b-acf2-eabe2f591f99",
+        "OccurredUtc": "2026-11-28T11:05:03.9314421\u002B00:00"
+      },
+      {
+        "TerminalId": "DMP-FRESH-b86e2056eaa24aa8",
+        "AuditId": "b9c41969-3995-4e2d-86f7-7991ed49918f",
+        "Kind": "SetPrice",
+        "ActorId": "3b44597f-f439-433c-934f-ade2de33d392",
+        "ActorRole": 2,
+        "OperationId": "d8732134-3f82-4bfd-a423-b2c1b9197526",
+        "Reason": "Synthetic current global price75 after original Unknown50 hold",
+        "SubjectId": "fcc8f4d6-c28b-474f-9702-da35171adae5",
+        "OccurredUtc": "2026-11-28T11:06:55.1348836\u002B00:00"
+      },
+      {
+        "TerminalId": "DMP-FRESH-b86e2056eaa24aa8",
+        "AuditId": "bf495871-cf5d-4784-af94-abb619326a0c",
+        "Kind": "Replenish",
+        "ActorId": "e0ee4b0f-dc70-48a2-a79d-a93721c7a2ca",
+        "ActorRole": 1,
+        "OperationId": "1b3a68d6-1774-4e66-b54a-2425346753fa",
+        "Reason": "Synthetic pre-feature S1 one-unit replenishment",
+        "SubjectId": "faa799c0-62be-4512-a91c-896c00e843fd",
+        "OccurredUtc": "2026-11-28T11:06:54.9499890\u002B00:00"
+      },
+      {
+        "TerminalId": "DMP-FRESH-b86e2056eaa24aa8",
+        "AuditId": "c30eb040-04ee-44e7-a996-c2d21118f601",
+        "Kind": "Import",
+        "ActorId": "3b44597f-f439-433c-934f-ade2de33d392",
+        "ActorRole": 2,
+        "OperationId": "5c7a5aa5-9f2a-487e-a053-13fce6a4c202",
+        "Reason": "Synthetic pre-feature catalog import",
+        "SubjectId": "fcc8f4d6-c28b-474f-9702-da35171adae5",
+        "OccurredUtc": "2026-11-28T11:06:54.8063360\u002B00:00"
+      },
+      {
+        "TerminalId": "DMP-FRESH-b86e2056eaa24aa8",
+        "AuditId": "d5cf4852-20a3-43a1-8746-4a21cf73d913",
+        "Kind": "MarkDispatch",
+        "ActorId": "",
+        "ActorRole": -1,
+        "OperationId": "7f205d14-01de-4b4f-b065-e46e914d548a",
+        "Reason": "System transaction",
+        "SubjectId": "389655ad-2662-48ba-99ea-b36ef1c7edc0",
+        "OccurredUtc": "2026-11-28T11:06:55.0431805\u002B00:00"
+      },
+      {
+        "TerminalId": "DMP-FRESH-b86e2056eaa24aa8",
+        "AuditId": "dd930305-fbee-4f4b-85c8-2b73be452519",
+        "Kind": "Admit",
+        "ActorId": "cd13394a-06fc-4355-90ef-2cecb165380c",
+        "ActorRole": 0,
+        "OperationId": "7f205d14-01de-4b4f-b065-e46e914d548a",
+        "Reason": "Synthetic pre-feature Unknown50 purchase",
+        "SubjectId": "389655ad-2662-48ba-99ea-b36ef1c7edc0",
+        "OccurredUtc": "2026-11-28T11:06:54.9863673\u002B00:00"
+      },
+      {
+        "TerminalId": "DMP-FRESH-b86e2056eaa24aa8",
+        "AuditId": "e4f86e52-e5fa-49b5-a2f8-3877bf1de0df",
+        "Kind": "SetPrice",
+        "ActorId": "3b44597f-f439-433c-934f-ade2de33d392",
+        "ActorRole": 2,
+        "OperationId": "17e1984e-99a2-43ac-9f56-fc63bf5cd2a6",
+        "Reason": "Synthetic original product price50",
+        "SubjectId": "fcc8f4d6-c28b-474f-9702-da35171adae5",
+        "OccurredUtc": "2026-11-28T11:06:54.8505357\u002B00:00"
+      },
+      {
+        "TerminalId": "DMP-FRESH-b86e2056eaa24aa8",
+        "AuditId": "e6561828-81d1-430a-9073-7389697c6696",
+        "Kind": "Disposition",
+        "ActorId": "",
+        "ActorRole": -1,
+        "OperationId": "7f205d14-01de-4b4f-b065-e46e914d548a",
+        "Reason": "System transaction",
+        "SubjectId": "389655ad-2662-48ba-99ea-b36ef1c7edc0",
+        "OccurredUtc": "2026-11-28T11:06:55.0748840\u002B00:00"
+      },
+      {
+        "TerminalId": "DMP-FRESH-b86e2056eaa24aa8",
+        "AuditId": "f2884a1c-8705-4a94-b632-5aad5cbecfe8",
+        "Kind": "Approve",
+        "ActorId": "3b44597f-f439-433c-934f-ade2de33d392",
+        "ActorRole": 2,
+        "OperationId": "d00b04b3-9f2b-414c-b194-df8f2e51301d",
+        "Reason": "Synthetic pre-feature approval",
+        "SubjectId": "fcc8f4d6-c28b-474f-9702-da35171adae5",
+        "OccurredUtc": "2026-11-28T11:06:54.8259622\u002B00:00"
+      },
+      {
+        "TerminalId": "DMP-FRESH-b86e2056eaa24aa8",
+        "AuditId": "f5769871-b69c-4e04-8a9c-27b85182957d",
+        "Kind": "Register",
+        "ActorId": "cd13394a-06fc-4355-90ef-2cecb165380c",
+        "ActorRole": 0,
+        "OperationId": "d94b179a-2309-49cb-94f0-d500582ecf86",
+        "Reason": "Account registration",
+        "SubjectId": "cd13394a-06fc-4355-90ef-2cecb165380c",
+        "OccurredUtc": "2026-11-28T11:06:54.5443698\u002B00:00"
+      }
+    ],
+    "DmpProductRow": [
+      {
+        "TerminalId": "DMP-FRESH-b86e2056eaa24aa8",
+        "ProductId": "fcc8f4d6-c28b-474f-9702-da35171adae5",
+        "SourceKey": "dnd5eapi|2014|equipment|wave17-synthetic-rope",
+        "Provider": "dnd5eapi",
+        "Ruleset": "2014",
+        "Collection": "equipment",
+        "ResourceIndex": "wave17-synthetic-rope",
+        "Name": "Synthetic qualification rope \u2022 pre-feature",
+        "Approved": 1,
+        "Price": 75,
+        "Revision": 4,
+        "MasterRevision": 1
+      }
+    ],
+    "DmpCatalogMaster": [
+      {
+        "ProductId": "fcc8f4d6-c28b-474f-9702-da35171adae5",
+        "SourceKey": "dnd5eapi|2014|equipment|wave17-synthetic-rope",
+        "Provider": "dnd5eapi",
+        "Ruleset": "2014",
+        "Collection": "equipment",
+        "ResourceIndex": "wave17-synthetic-rope",
+        "Name": "Synthetic qualification rope \u2022 pre-feature"
+      }
+    ],
+    "DmpExemplarRow": [],
+    "DmpSchema": [
+      {
+        "Marker": "DungeonMarketplace.CoreData.v2",
+        "Version": 2,
+        "SchemaHash": "9f1fa457982d517a85b28342e512bbb731f7569837791b23ce7bda9fcbc8f274"
+      }
+    ],
+    "DmpSlotOfferRow": [],
+    "DmpCurrentFreshFeature": [
+      {
+        "FeatureKey": "PositionOffers.v1",
+        "Version": 1,
+        "DdlHash": "634f6be5d7aa4366c484d25bd6c652d3f9fcbba16eaed7a0a6a49fc96f858418",
+        "AppliedUtc": "2026-11-28T11:08:16.4966929\u002B00:00"
+      }
+    ]
+  },
+  "FeatureMetadata": {
+    "AccessColumns:CurrentFreshFeatureRow": [
+      {
+        "COLUMN_NAME": "AppliedUtc",
+        "ORDINAL_POSITION": 6,
+        "DATA_TYPE": 130,
+        "CHARACTER_MAXIMUM_LENGTH": 40,
+        "NUMERIC_PRECISION": null,
+        "NUMERIC_SCALE": null,
+        "IS_NULLABLE": false
+      },
+      {
+        "COLUMN_NAME": "BindingHash",
+        "ORDINAL_POSITION": 5,
+        "DATA_TYPE": 130,
+        "CHARACTER_MAXIMUM_LENGTH": 64,
+        "NUMERIC_PRECISION": null,
+        "NUMERIC_SCALE": null,
+        "IS_NULLABLE": false
+      },
+      {
+        "COLUMN_NAME": "DdlHash",
+        "ORDINAL_POSITION": 3,
+        "DATA_TYPE": 130,
+        "CHARACTER_MAXIMUM_LENGTH": 64,
+        "NUMERIC_PRECISION": null,
+        "NUMERIC_SCALE": null,
+        "IS_NULLABLE": false
+      },
+      {
+        "COLUMN_NAME": "FeatureKey",
+        "ORDINAL_POSITION": 1,
+        "DATA_TYPE": 130,
+        "CHARACTER_MAXIMUM_LENGTH": 100,
+        "NUMERIC_PRECISION": null,
+        "NUMERIC_SCALE": null,
+        "IS_NULLABLE": false
+      },
+      {
+        "COLUMN_NAME": "RemoteDigest",
+        "ORDINAL_POSITION": 4,
+        "DATA_TYPE": 130,
+        "CHARACTER_MAXIMUM_LENGTH": 64,
+        "NUMERIC_PRECISION": null,
+        "NUMERIC_SCALE": null,
+        "IS_NULLABLE": false
+      },
+      {
+        "COLUMN_NAME": "Version",
+        "ORDINAL_POSITION": 2,
+        "DATA_TYPE": 3,
+        "CHARACTER_MAXIMUM_LENGTH": null,
+        "NUMERIC_PRECISION": 10,
+        "NUMERIC_SCALE": null,
+        "IS_NULLABLE": false
+      }
+    ],
+    "AccessIndexes:CurrentFreshFeatureRow": [
+      {
+        "INDEX_NAME": "PK_CurrentFreshFeatureRow",
+        "PRIMARY_KEY": true,
+        "UNIQUE": true,
+        "COLUMN_NAME": "FeatureKey",
+        "ORDINAL_POSITION": 1
+      }
+    ],
+    "AccessColumns:SlotOfferRow": [
+      {
+        "COLUMN_NAME": "ProductId",
+        "ORDINAL_POSITION": 2,
+        "DATA_TYPE": 130,
+        "CHARACTER_MAXIMUM_LENGTH": 36,
+        "NUMERIC_PRECISION": null,
+        "NUMERIC_SCALE": null,
+        "IS_NULLABLE": false
+      },
+      {
+        "COLUMN_NAME": "Revision",
+        "ORDINAL_POSITION": 4,
+        "DATA_TYPE": 131,
+        "CHARACTER_MAXIMUM_LENGTH": null,
+        "NUMERIC_PRECISION": 19,
+        "NUMERIC_SCALE": 0,
+        "IS_NULLABLE": false
+      },
+      {
+        "COLUMN_NAME": "SlotId",
+        "ORDINAL_POSITION": 1,
+        "DATA_TYPE": 130,
+        "CHARACTER_MAXIMUM_LENGTH": 36,
+        "NUMERIC_PRECISION": null,
+        "NUMERIC_SCALE": null,
+        "IS_NULLABLE": false
+      },
+      {
+        "COLUMN_NAME": "UnitPrice",
+        "ORDINAL_POSITION": 3,
+        "DATA_TYPE": 131,
+        "CHARACTER_MAXIMUM_LENGTH": null,
+        "NUMERIC_PRECISION": 19,
+        "NUMERIC_SCALE": 0,
+        "IS_NULLABLE": false
+      }
+    ],
+    "AccessIndexes:SlotOfferRow": [
+      {
+        "INDEX_NAME": "PK_SlotOfferRow",
+        "PRIMARY_KEY": true,
+        "UNIQUE": true,
+        "COLUMN_NAME": "SlotId",
+        "ORDINAL_POSITION": 1
+      }
+    ],
+    "SqlColumns": [
+      {
+        "TableName": "DmpCurrentFreshFeature",
+        "ColumnName": "FeatureKey",
+        "Ordinal": 1,
+        "TypeName": "nvarchar",
+        "MaxLength": 200,
+        "NumericPrecision": 0,
+        "NumericScale": 0,
+        "Nullable": false
+      },
+      {
+        "TableName": "DmpCurrentFreshFeature",
+        "ColumnName": "Version",
+        "Ordinal": 2,
+        "TypeName": "int",
+        "MaxLength": 4,
+        "NumericPrecision": 10,
+        "NumericScale": 0,
+        "Nullable": false
+      },
+      {
+        "TableName": "DmpCurrentFreshFeature",
+        "ColumnName": "DdlHash",
+        "Ordinal": 3,
+        "TypeName": "nvarchar",
+        "MaxLength": 128,
+        "NumericPrecision": 0,
+        "NumericScale": 0,
+        "Nullable": false
+      },
+      {
+        "TableName": "DmpCurrentFreshFeature",
+        "ColumnName": "AppliedUtc",
+        "Ordinal": 4,
+        "TypeName": "nvarchar",
+        "MaxLength": 80,
+        "NumericPrecision": 0,
+        "NumericScale": 0,
+        "Nullable": false
+      },
+      {
+        "TableName": "DmpSlotOfferRow",
+        "ColumnName": "TerminalId",
+        "Ordinal": 1,
+        "TypeName": "nvarchar",
+        "MaxLength": 128,
+        "NumericPrecision": 0,
+        "NumericScale": 0,
+        "Nullable": false
+      },
+      {
+        "TableName": "DmpSlotOfferRow",
+        "ColumnName": "SlotId",
+        "Ordinal": 2,
+        "TypeName": "nvarchar",
+        "MaxLength": 72,
+        "NumericPrecision": 0,
+        "NumericScale": 0,
+        "Nullable": false
+      },
+      {
+        "TableName": "DmpSlotOfferRow",
+        "ColumnName": "ProductId",
+        "Ordinal": 3,
+        "TypeName": "nvarchar",
+        "MaxLength": 72,
+        "NumericPrecision": 0,
+        "NumericScale": 0,
+        "Nullable": false
+      },
+      {
+        "TableName": "DmpSlotOfferRow",
+        "ColumnName": "UnitPrice",
+        "Ordinal": 4,
+        "TypeName": "bigint",
+        "MaxLength": 8,
+        "NumericPrecision": 19,
+        "NumericScale": 0,
+        "Nullable": false
+      },
+      {
+        "TableName": "DmpSlotOfferRow",
+        "ColumnName": "Revision",
+        "Ordinal": 5,
+        "TypeName": "bigint",
+        "MaxLength": 8,
+        "NumericPrecision": 19,
+        "NumericScale": 0,
+        "Nullable": false
+      }
+    ]
+  },
+  "Scope": "External SELECT-only actual ACE/SQL snapshot and bounded feature metadata; no AccessStore open, recovery, commands or credentials/email/verifiers selected"
+}

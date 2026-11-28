@@ -1,0 +1,200 @@
+Window: "NEKO MARKETPLACE — Demonstração", App: DungeonMarketplace.Desktop.exe.
+	0 window NEKO MARKETPLACE — Demonstração Secondary Actions: Raise
+		1 title bar (settable, string) Value: NEKO MARKETPLACE — Demonstração
+			2 menu bar System ID: MenuBar
+				26 menu item System
+			4 button Minimize
+			5 button Restore
+			6 button Close
+		7 text N
+		8 text NEKO
+		9 text MARKETPLACE
+		10 button neko-su ID: AccountButton
+			11 text neko-su
+		12 text POSTO DA GUILDA · TERMINAL 01
+		13 text DEMONSTRAÇÃO
+		53 button ID: SpringModeButton
+			54 text ♧
+			55 text Spring
+			56 text Suprimentos
+		57 button ID: LockerModeButton
+			58 text ▦
+			59 text Locker
+			60 text Exemplares
+		290 custom ID: StaffPage
+			291 pane
+				363 text Sistema
+				364 button Sair da conta
+					365 text Sair da conta
+				366 button Estoque
+					367 text Estoque
+				368 button Testes do emulador
+					369 text Testes do emulador
+				370 button Catálogo
+					371 text Catálogo
+				372 button Sincronização
+					373 text Sincronização
+				374 button Retiradas incertas
+					375 text Retiradas incertas
+				376 button Supervisão
+					377 text Supervisão
+				378 button Contas e créditos
+					379 text Contas e créditos
+				380 button Ajuda sobre retiradas e reconciliação
+					381 text Ajuda sobre retiradas e reconciliação
+				382 text Estoque e preços são configurados pela equipe. As ações disponíveis dependem do perfil da sua conta.
+				383 custom
+					433 text Estoque
+					434 text 1. Catálogo: atualize ou importe, aprove e defina o preço. 2. Estoque: toque em um canal ou porta e aloque o produto se estiver vazio. 3. Adicione as unidades realmente colocadas no terminal. Importar ou alocar não adiciona unidades.
+					435 button Spring
+						436 text Spring
+					437 button Locker
+						438 text Locker
+					439 button S1
+						440 text S1
+					441 button S2
+						442 text S2
+					443 button S3
+						444 text S3
+					445 button S4
+						446 text S4
+					447 button S5
+						448 text S5
+					449 button S6
+						450 text S6
+					451 button S7
+						452 text S7
+					453 button S8
+						454 text S8
+					455 button S9
+						456 text S9
+					457 button S10
+						458 text S10
+					459 button S11
+						460 text S11
+					461 button S12
+						462 text S12
+					463 button S13
+						464 text S13
+					465 button S14
+						466 text S14
+					467 button S15
+						468 text S15
+					469 button S16
+						470 text S16
+					471 text Posição ainda não configurada. Administrador/Superuser: escolha um produto, a capacidade e aloque esta posição. Isso cria somente esta posição, sem adicionar unidades. Operador não pode realizar a alocação.
+					472 text S4 • Sem produto alocado
+					473 text Produto aprovado e com preço • compatível com esta posição
+					474 combo box Description: Selecione um produto aprovado e com preço.
+					486 text Selecione um produto aprovado e com preço.
+					475 text Capacidade para a alocação vazia • máximo de unidades
+					476 text field (edit) (settable, string) Description: Informe a capacidade da Spring.
+					487 text Informe a capacidade da Spring.
+					477 text Primeiro aloque o produto; depois adicione as unidades.
+					478 text Observação (opcional)
+					479 text field (edit) (settable, string)
+					480 text • Selecione um produto aprovado e com preço. • Informe a capacidade da Spring.
+					481 button Alocar produto na posição vazia
+						482 text Alocar produto na posição vazia
+					483 button (disabled) Adicionar unidades ao estoque
+						484 text (disabled) Adicionar unidades ao estoque
+					485 text Operador repõe apenas o produto já alocado. Administrador/Superuser prepara Catálogo e alocação. Retirada pendente, reserva ou posição ocupada bloqueiam alterações. A remoção de conteúdo continua fora desta operação.
+				488 scroll bar (settable, float) Value: 0 ID: VerticalScrollBar
+					489 button (disabled) ID: PART_LineUpButton
+					490 button (disabled) ID: PageUp
+					491 button (disabled) ID: PageDown
+					492 thumb (disabled)
+					493 button (disabled) ID: PART_LineDownButton
+		63 button ← Voltar ID: BackButton
+			64 text ← Voltar
+		17 button ⌂ Início
+			18 text ⌂ Início
+		19 button ♙ Minha conta
+			20 text ♙ Minha conta
+		21 text AMBIENTE DE DEMONSTRAÇÃO
+		22 button ↓
+			23 text ↓
+		51 button Sair da conta ID: SignOutButton
+			52 text Sair da conta
+		24 button ⌁ Sistema ID: StaffButton
+			25 text ⌁ Sistema
+
+Document text: ```
+Sistema
+Sair da conta
+Estoque
+Testes do emulador
+Catálogo
+Sincronização
+Retiradas incertas
+Supervisão
+Contas e créditos
+Ajuda sobre retiradas e reconciliação
+Supervisão • consulte o estado do processo.
+Estoque e preços são configurados pela equipe. As ações disponíveis dependem do perfil da sua conta.
+Pendentes: 141 • conflitos: 0
+Último envio: 25/11/2026 17:22
+ID da transação em conflito
+Motivo da nova tentativa
+Controladores
+Emulador de release • controladores prontos
+1. Catálogo: atualize ou importe, aprove e defina o preço.
+2. Estoque: toque em um canal ou porta e aloque o produto se estiver vazio.
+3. Adicione as unidades realmente colocadas no terminal. Importar ou alocar não adiciona unidades.
+Spring
+Locker
+S1
+S2
+S3
+S4
+S5
+S6
+S7
+S8
+S9
+S10
+S11
+S12
+S13
+S14
+S15
+S16
+Posição ainda não configurada. Administrador/Superuser: escolha um produto, a capacidade e aloque esta posição. Isso cria somente esta posição, sem adicionar unidades. Operador não pode realizar a alocação.
+S4 • Sem produto alocado
+Produto aprovado e com preço • compatível com esta posição
+Oil of Etherealness
+Selecione um produto aprovado e com preço.
+Capacidade para a alocação vazia • máximo de unidades
+Informe a capacidade da Spring.
+Primeiro aloque o produto; depois adicione as unidades.
+Identidade da unidade que será colocada no Locker
+Nome do exemplar
+Categoria (opcional)
+Pontos de vida (opcional)
+Força (opcional)
+Destreza (opcional)
+Constituição (opcional)
+Inteligência (opcional)
+Sabedoria (opcional)
+Carisma (opcional)
+Observação individual (opcional)
+Observação (opcional)
+• Selecione um produto aprovado e com preço.
+• Informe a capacidade da Spring.
+Alocar produto na posição vazia
+Adicionar unidades ao estoque
+Operador repõe apenas o produto já alocado. Administrador/Superuser prepara Catálogo e alocação. Retirada pendente, reserva ou posição ocupada bloqueiam alterações. A remoção de conteúdo continua fora desta operação.
+Manutenção física • escolha a posição em Estoque. Política separada dos testes do emulador.
+Motivo da manutenção física
+Catálogo SRD 2014
+Atualizar ou importar traz produtos sem adicionar unidades. Depois aprove, defina o preço e volte a Estoque para alocar e repor.
+Preço local em créditos inteiros
+10
+Buscar por nome ou usuário
+Créditos (ajuste aceita valor negativo)
+Motivo obrigatório
+Retiradas incertas • D10
+Descreva a evidência observada
+Motivo da conciliação
+A evidência deve corresponder à tentativa. Conteúdo ainda presente no Locker não prova falha de abertura. A conciliação usa somente reserva e preço originais.
+```

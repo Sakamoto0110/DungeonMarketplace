@@ -1,0 +1,19 @@
+{
+  "Schema": "DungeonMarketplace.RootNormalReadinessSealCheck/1",
+  "Utc": "2026-11-28T13:33:00.1548822Z",
+  "Passed": true,
+  "SealedFiles": 33,
+  "EarlierPhaseSeals": 2,
+  "PrivateExportHashesVerifiedOnly": 4,
+  "AnnouncedHashes": 4,
+  "ReportedPrepareChecks": 102,
+  "VerifiedSmokeChecks": 204,
+  "VerifiedJournalChecks": 27,
+  "ExplicitRuntimeRelease": true,
+  "OriginalPairedBackupFiles": 6,
+  "ProtectedFeatureBackupFiles": 3,
+  "ReportSha256": "53EB2D5B3BABC050ED7E72F235E04300220163E346F3A0603433AE48DEC1C16B",
+  "NormalSealSha256": "FD1A869DEDE5A6A9EA6B79E658FB385260B9E53AE4BE8F298AB8F17BAAD583FB",
+  "PrivateRowsCopied": false,
+  "Failures": []
+}

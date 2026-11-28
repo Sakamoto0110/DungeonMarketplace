@@ -1,0 +1,85 @@
+Window: "NEKO MARKETPLACE — Demonstração", App: DungeonMarketplace.Desktop.exe.
+	0 window NEKO MARKETPLACE — Demonstração Secondary Actions: Raise
+		1 title bar (settable, string) Value: NEKO MARKETPLACE — Demonstração
+			2 menu bar System ID: MenuBar
+				3 menu item System
+			4 button Minimize
+			5 button Restore
+			6 button Close
+		7 text (disabled) N
+		8 text (disabled) NEKO
+		9 text (disabled) MARKETPLACE
+		10 button (disabled) functional-adventurer ID: AccountButton
+			11 text (disabled) functional-adventurer
+		12 text (disabled) POSTO DA GUILDA · TERMINAL 01
+		13 text (disabled) DEMONSTRAÇÃO
+		14 button (disabled) ID: SpringModeButton
+			15 text (disabled) ♧
+			16 text (disabled) Spring
+			17 text (disabled) Suprimentos
+		18 button (disabled) ID: LockerModeButton
+			19 text (disabled) ▦
+			20 text (disabled) Locker
+			21 text (disabled) Exemplares
+		44 button (disabled) ← Voltar ID: BackButton
+			45 text (disabled) ← Voltar
+		46 button (disabled) ⌂ Início
+			47 text (disabled) ⌂ Início
+		48 button (disabled) ♙ Minha conta
+			49 text (disabled) ♙ Minha conta
+		50 text (disabled) AMBIENTE DE DEMONSTRAÇÃO
+		51 button (disabled) ↓
+			52 text (disabled) ↓
+		53 button (disabled) ⌁ Sistema ID: StaffButton
+			54 text (disabled) ⌁ Sistema
+		22 custom (disabled) ID: WalletPage
+			23 pane (disabled)
+				24 text (disabled) Minha conta
+				25 text (disabled) Ana • functional-adventurer
+				26 text (disabled) 935 créditos disponíveis
+				27 text (disabled) 935 créditos de saldo • 0 reservados
+				28 button (disabled) Atualizar retiradas
+					29 text (disabled) Atualizar retiradas
+				30 text (disabled) Retirada confirmada
+				31 text (disabled) 25/11/2026 10:37 • 1 unidade(s) Debitado: 10 • reservado: 0 créditos
+				32 text (disabled) Compra aebdcb7a-c1ec-4b36-95a0-65e76c60596c
+				33 text (disabled) Unidade 1: Retirada confirmada • 10 créditos (preço original)
+				34 text (disabled) Retirada confirmada
+				35 text (disabled) 25/11/2026 10:35 • 1 unidade(s) Debitado: 25 • reservado: 0 créditos
+				36 text (disabled) Compra 7ab91c58-e366-4842-bad9-2f483b5d4655
+				37 text (disabled) Unidade 1: Retirada confirmada • 25 créditos (preço original)
+				38 text (disabled) Retirada confirmada
+				39 text (disabled) 25/11/2026 10:34 • 3 unidade(s) Debitado: 30 • reservado: 0 créditos
+				40 text (disabled) Compra 9e4e4458-e2c8-497f-8d56-cf4ef7f20e20
+				41 text (disabled) Unidade 1: Retirada confirmada • 10 créditos (preço original)
+				42 text (disabled) Unidade 2: Retirada confirmada • 10 créditos (preço original)
+				43 text (disabled) Unidade 3: Retirada confirmada • 10 créditos (preço original)
+		55 custom ID: ConfirmDialog
+			56 text Confirmar
+			57 text Verificação sintética de inatividade. Nenhuma compra será realizada.
+			58 button Confirmar
+				59 text Confirmar
+			60 button Cancelar
+				61 text Cancelar
+
+Document text: ```
+Minha conta
+Ana • functional-adventurer
+935 créditos disponíveis
+935 créditos de saldo • 0 reservados
+Atualizar retiradas
+Retirada confirmada
+25/11/2026 10:37 • 1 unidade(s)
+Debitado: 10 • reservado: 0 créditos
+Compra aebdcb7a-c1ec-4b36-95a0-65e76c60596c
+Unidade 1: Retirada confirmada • 10 créditos (preço original)
+25/11/2026 10:35 • 1 unidade(s)
+Debitado: 25 • reservado: 0 créditos
+Compra 7ab91c58-e366-4842-bad9-2f483b5d4655
+Unidade 1: Retirada confirmada • 25 créditos (preço original)
+25/11/2026 10:34 • 3 unidade(s)
+Debitado: 30 • reservado: 0 créditos
+Compra 9e4e4458-e2c8-497f-8d56-cf4ef7f20e20
+Unidade 2: Retirada confirmada • 10 créditos (preço original)
+Unidade 3: Retirada confirmada • 10 créditos (preço original)
+```

@@ -1,0 +1,58 @@
+{
+  "Passed": false,
+  "Checks": {
+    "protocol-calls-completed": true,
+    "picker-has-real-scroll-range": true,
+    "picker-wheel-moved": true,
+    "picker-reached-end": true,
+    "current-system-area-highlighted": true,
+    "system-help-entry-removed": true,
+    "all-live-equipment-results-rendered": true,
+    "api-list-has-real-scroll-range": true,
+    "api-wheel-moved": true,
+    "api-reached-last-result": false,
+    "page-offset-preserved-on-inner-wheel": true,
+    "supervision-help-button-removed": true,
+    "no-UI-help-entry-in-source": true
+  },
+  "Calls": 35,
+  "Picker": {
+    "Before": {
+      "VerticalOffset": 0,
+      "ScrollableHeight": 92,
+      "ViewportHeight": 88
+    },
+    "AfterWheel": {
+      "VerticalOffset": 48,
+      "ScrollableHeight": 92,
+      "ViewportHeight": 88
+    },
+    "End": 92
+  },
+  "ApiList": {
+    "Before": {
+      "VerticalOffset": 0,
+      "ScrollableHeight": 12350,
+      "ViewportHeight": 480,
+      "Rows": 237
+    },
+    "AfterWheel": {
+      "VerticalOffset": 61.952232326906234,
+      "ScrollableHeight": 12350,
+      "ViewportHeight": 480,
+      "Rows": 237
+    },
+    "End": {
+      "VerticalOffset": 97.39385033497761,
+      "ScrollableHeight": 12350,
+      "ViewportHeight": 480,
+      "Rows": 237
+    }
+  },
+  "Limits": [
+    "Dropdown viewport temporarily88px to exercise overflow with the existing four choices; restored360px before visual capture.",
+    "Wheel checks use actual routed WPF events via the disposable MCP, not physical touch/native wheel injection.",
+    "First monsters discovery did not return members; retained without business writes. Equipment discovery returned237 live results.",
+    "No independent judge/new purchases/imports/stock/credit/actuation campaign."
+  ]
+}

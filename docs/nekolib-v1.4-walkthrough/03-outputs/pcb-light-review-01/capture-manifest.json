@@ -1,0 +1,30 @@
+[
+  {
+    "File": "pcb-a-during.jpg",
+    "SHA256": "949A34E055BE2735B599DBCF4055075900A67171F79AA03B63858C43FB41D6A6",
+    "Source": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\qualification\\desktop\\functional-wave-20261125-01\\functional06-pcb-green-native-attempt02\\pcb-a-during.jpg",
+    "PixelsAltered": false,
+    "Scope": "Native verified release-emulator screenshot; marked functional adverse fixture; PCB-B during capture contains unrelated notification partially occluding lower-right, active LED remains visible"
+  },
+  {
+    "File": "pcb-a-after-expiry.jpg",
+    "SHA256": "2EA728AF71F725F0F5207E692F17E9766E2052659023B9C4B54BD43299E749CB",
+    "Source": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\qualification\\desktop\\functional-wave-20261125-01\\functional06-pcb-green-native-attempt02\\pcb-a-after-expiry.jpg",
+    "PixelsAltered": false,
+    "Scope": "Native verified release-emulator screenshot; marked functional adverse fixture; PCB-B during capture contains unrelated notification partially occluding lower-right, active LED remains visible"
+  },
+  {
+    "File": "pcb-b-during.jpg",
+    "SHA256": "423DF4A89708494F18F9C919B4FC9FB0F2F8CD610C1562EF7864E6BF04C20753",
+    "Source": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\qualification\\desktop\\functional-wave-20261125-01\\functional06-pcb-green-native-attempt02\\pcb-b-during.jpg",
+    "PixelsAltered": false,
+    "Scope": "Native verified release-emulator screenshot; marked functional adverse fixture; PCB-B during capture contains unrelated notification partially occluding lower-right, active LED remains visible"
+  },
+  {
+    "File": "pcb-b-after-expiry.jpg",
+    "SHA256": "0B38A17689CAD8C5F08AD3EE6FE6FF9D068FC57B70552B4C7548805248CE029B",
+    "Source": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\qualification\\desktop\\functional-wave-20261125-01\\functional06-pcb-green-native-attempt02\\pcb-b-after-expiry.jpg",
+    "PixelsAltered": false,
+    "Scope": "Native verified release-emulator screenshot; marked functional adverse fixture; PCB-B during capture contains unrelated notification partially occluding lower-right, active LED remains visible"
+  }
+]

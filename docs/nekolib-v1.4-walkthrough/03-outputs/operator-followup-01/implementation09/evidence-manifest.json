@@ -1,0 +1,562 @@
+[
+  {
+    "Path": "qualification\\desktop\\operator-followup-20261125-01\\final09\\archive-verification.json",
+    "Bytes": 178,
+    "Sha256": "046C9C52D267774C178CF00A9D7277C4F4C10A123B2CFD137B39E73D805CD459"
+  },
+  {
+    "Path": "qualification\\desktop\\operator-followup-20261125-01\\final09\\delta-from-final05.json",
+    "Bytes": 1898,
+    "Sha256": "BA562761CD456679B1BA68433781FA9D016251C532838F07B58C59CCC7C260A8"
+  },
+  {
+    "Path": "qualification\\desktop\\operator-followup-20261125-01\\final09\\freeze-and-runtime-handoff.json",
+    "Bytes": 1030,
+    "Sha256": "86646EC37436181665B3F00B262CF71E5AA21625813638F7C98E9047F1B4FEE9"
+  },
+  {
+    "Path": "qualification\\desktop\\operator-followup-20261125-01\\final09\\output-manifest.json",
+    "Bytes": 12736,
+    "Sha256": "2C48F0599F326F6C8748BEB978D2DE18CFB480C8BED0A5A7936F989F5433136B"
+  },
+  {
+    "Path": "qualification\\desktop\\operator-followup-20261125-01\\final09\\REPORT.md",
+    "Bytes": 8718,
+    "Sha256": "F02783A8812FFF304FB36C771B0765BF76649ECAF31E0933B3CED8A3D91FE21C"
+  },
+  {
+    "Path": "qualification\\desktop\\operator-followup-20261125-01\\final09\\reviewed-source.zip",
+    "Bytes": 156270516,
+    "Sha256": "0F120BA8ED3F9464C9570743D87D21BBE3AA72E29677BA020270AC2E0072ECC0"
+  },
+  {
+    "Path": "qualification\\desktop\\operator-followup-20261125-01\\final09\\run-closure.json",
+    "Bytes": 5791,
+    "Sha256": "43F00BF67D19B72F2BEB48E82334233C965C590812619F18BB6CEABCFB3E4E64"
+  },
+  {
+    "Path": "qualification\\desktop\\operator-followup-20261125-01\\final09\\source-manifest.json",
+    "Bytes": 27788,
+    "Sha256": "5C1D54C00E64C41102313AB628165D706B637F8BC0AADFACE4D9F278AFEA2298"
+  },
+  {
+    "Path": "qualification\\desktop\\operator-followup-20261125-01\\final09\\unchanged-input-binding.json",
+    "Bytes": 2670,
+    "Sha256": "EB1BF0093FF5A8D65E29270A72F731234DEEA340546EE7A14427460CEFFDED9E"
+  },
+  {
+    "Path": "qualification\\desktop\\operator-followup-20261125-01\\stock-freshness06\\application-cleanup.7156.json",
+    "Bytes": 179,
+    "Sha256": "220CE3F3856A37BAAFD883DA5E5E92545905D6B703DDC04C4FA3E9497AE003A3"
+  },
+  {
+    "Path": "qualification\\desktop\\operator-followup-20261125-01\\stock-freshness06\\application-cleanup.json",
+    "Bytes": 179,
+    "Sha256": "220CE3F3856A37BAAFD883DA5E5E92545905D6B703DDC04C4FA3E9497AE003A3"
+  },
+  {
+    "Path": "qualification\\desktop\\operator-followup-20261125-01\\stock-freshness06\\application-smoke.7156.json",
+    "Bytes": 5087,
+    "Sha256": "1B101410CF5C8F4320FA0E833526B229794C31D203EC2B8AE158C25424DC9756"
+  },
+  {
+    "Path": "qualification\\desktop\\operator-followup-20261125-01\\stock-freshness06\\application-smoke.json",
+    "Bytes": 5087,
+    "Sha256": "1B101410CF5C8F4320FA0E833526B229794C31D203EC2B8AE158C25424DC9756"
+  },
+  {
+    "Path": "qualification\\desktop\\operator-followup-20261125-01\\stock-freshness06\\campaign-traffic.json",
+    "Bytes": 2,
+    "Sha256": "4F53CDA18C2BAA0C0354BB5F9A3ECBE5ED12AB4D8E11BA873C2F11161202B945"
+  },
+  {
+    "Path": "qualification\\desktop\\operator-followup-20261125-01\\stock-freshness06\\idle-media-lifecycle.7156.json",
+    "Bytes": 3042,
+    "Sha256": "77E7E28A05476F547605C287451FE3A136B701F707B2DFC6D91DC1D474DCE5F9"
+  },
+  {
+    "Path": "qualification\\desktop\\operator-followup-20261125-01\\stock-freshness06\\idle-media-lifecycle.json",
+    "Bytes": 3042,
+    "Sha256": "77E7E28A05476F547605C287451FE3A136B701F707B2DFC6D91DC1D474DCE5F9"
+  },
+  {
+    "Path": "qualification\\desktop\\operator-followup-20261125-01\\stock-freshness06\\launcher-ownership.json",
+    "Bytes": 978,
+    "Sha256": "773931C09D9700AA1AF718CA2BBB5FC9862FDC3854EB7DC745B9D12B0D532A45"
+  },
+  {
+    "Path": "qualification\\desktop\\operator-followup-20261125-01\\stock-freshness06\\login-neko-su-1.json",
+    "Bytes": 282,
+    "Sha256": "E90D1BBAA96720D7250A1BE3763BE56A90A4541EC4C1E2BA5F00A186153130D4"
+  },
+  {
+    "Path": "qualification\\desktop\\operator-followup-20261125-01\\stock-freshness06\\operations-cleanup.json",
+    "Bytes": 324,
+    "Sha256": "023475F517B5D7F3FD5BE7262E586FAF40402660CE95C79BF43968CAE948DFD8"
+  },
+  {
+    "Path": "qualification\\desktop\\operator-followup-20261125-01\\stock-freshness06\\scenario-progress.json",
+    "Bytes": 3229,
+    "Sha256": "87BA3D120B02189D48ABB6881DFCAE60593A1CCD3DB004EBD23A97E71712ADDE"
+  },
+  {
+    "Path": "qualification\\desktop\\operator-followup-20261125-01\\stock-freshness06\\scenario-results.json",
+    "Bytes": 3834,
+    "Sha256": "4E93848125E28C7FC38F37182CFFDA33387219C2E533A04F83602C0A098D3A13"
+  },
+  {
+    "Path": "qualification\\desktop\\operator-followup-20261125-01\\stock-freshness06\\serial-lifecycle.7156.json",
+    "Bytes": 1571,
+    "Sha256": "042CFAD528B3F6FCFDF14D39281D31804BC0D23ACD271881057B7FE44145A4CB"
+  },
+  {
+    "Path": "qualification\\desktop\\operator-followup-20261125-01\\stock-freshness06\\serial-lifecycle.json",
+    "Bytes": 1571,
+    "Sha256": "042CFAD528B3F6FCFDF14D39281D31804BC0D23ACD271881057B7FE44145A4CB"
+  },
+  {
+    "Path": "qualification\\desktop\\operator-followup-20261125-01\\stock-freshness06\\startup-and-serial.json",
+    "Bytes": 2899,
+    "Sha256": "44BEF9B3C4284B6D14021BFD98C69B769E61034AC741264DD21E9C0F6CAE9091"
+  },
+  {
+    "Path": "qualification\\desktop\\operator-followup-20261125-01\\stock-freshness06\\stock-freshness-before.json",
+    "Bytes": 12322,
+    "Sha256": "3B93305E07A6E3866D6A73335F0C0B2BA7DD345968B5765610D9377CB356C410"
+  },
+  {
+    "Path": "qualification\\desktop\\operator-followup-20261125-01\\stock-freshness06\\stock-freshness-normal-composition.json",
+    "Bytes": 736,
+    "Sha256": "C72F35F9AB645BE596FA10610937F627165E9814B6763E047A5B331ADA902AC8"
+  },
+  {
+    "Path": "qualification\\desktop\\operator-followup-20261125-01\\stock-freshness06\\stock-freshness-one-diagnostic.json",
+    "Bytes": 1979,
+    "Sha256": "C14F61AEB855764B6B5988E2C2576297F27E070157EED07BC746BC941BC0F51A"
+  },
+  {
+    "Path": "qualification\\desktop\\operator-followup-20261125-01\\stock-freshness06\\ui-completions.7156.json",
+    "Bytes": 2,
+    "Sha256": "4F53CDA18C2BAA0C0354BB5F9A3ECBE5ED12AB4D8E11BA873C2F11161202B945"
+  },
+  {
+    "Path": "qualification\\desktop\\operator-followup-20261125-01\\stock-freshness06\\ui-completions.json",
+    "Bytes": 2,
+    "Sha256": "4F53CDA18C2BAA0C0354BB5F9A3ECBE5ED12AB4D8E11BA873C2F11161202B945"
+  },
+  {
+    "Path": "qualification\\desktop\\operator-followup-20261125-01\\stock-freshness07\\application-cleanup.14248.json",
+    "Bytes": 180,
+    "Sha256": "5DD02CFBB7AAADAF67204E82726F009EE3C66907E16EDC8D1BD63D62C425809E"
+  },
+  {
+    "Path": "qualification\\desktop\\operator-followup-20261125-01\\stock-freshness07\\application-cleanup.json",
+    "Bytes": 180,
+    "Sha256": "5DD02CFBB7AAADAF67204E82726F009EE3C66907E16EDC8D1BD63D62C425809E"
+  },
+  {
+    "Path": "qualification\\desktop\\operator-followup-20261125-01\\stock-freshness07\\application-smoke.14248.json",
+    "Bytes": 5094,
+    "Sha256": "40B70883F30D989602E1608518FD4AE35295383B0E300BE7BB23B63508EE8C89"
+  },
+  {
+    "Path": "qualification\\desktop\\operator-followup-20261125-01\\stock-freshness07\\application-smoke.json",
+    "Bytes": 5094,
+    "Sha256": "40B70883F30D989602E1608518FD4AE35295383B0E300BE7BB23B63508EE8C89"
+  },
+  {
+    "Path": "qualification\\desktop\\operator-followup-20261125-01\\stock-freshness07\\campaign-traffic.json",
+    "Bytes": 2,
+    "Sha256": "4F53CDA18C2BAA0C0354BB5F9A3ECBE5ED12AB4D8E11BA873C2F11161202B945"
+  },
+  {
+    "Path": "qualification\\desktop\\operator-followup-20261125-01\\stock-freshness07\\direct-tab-refresh-preserves-latest-drafts.json",
+    "Bytes": 1696,
+    "Sha256": "01AFA24FF0E580E9F8875AC5F6C0D5D3DF4558B1C000692E53A095996C73F5A8"
+  },
+  {
+    "Path": "qualification\\desktop\\operator-followup-20261125-01\\stock-freshness07\\finite-phase-expiry-refreshes-controls.json",
+    "Bytes": 1770,
+    "Sha256": "61AB9233DEFFB2ADB4E634178F70F6A7E6A20B578F53F0051207669F0C960801"
+  },
+  {
+    "Path": "qualification\\desktop\\operator-followup-20261125-01\\stock-freshness07\\idle-media-lifecycle.14248.json",
+    "Bytes": 3053,
+    "Sha256": "F2EE558916D04EAA3AEDE7937AEADA27A33175EFC6DB7F5B223653777341CC69"
+  },
+  {
+    "Path": "qualification\\desktop\\operator-followup-20261125-01\\stock-freshness07\\idle-media-lifecycle.json",
+    "Bytes": 3053,
+    "Sha256": "F2EE558916D04EAA3AEDE7937AEADA27A33175EFC6DB7F5B223653777341CC69"
+  },
+  {
+    "Path": "qualification\\desktop\\operator-followup-20261125-01\\stock-freshness07\\launcher-ownership.json",
+    "Bytes": 982,
+    "Sha256": "C3B8F0A339B11BF3F39814F9F6224B75F83F8D5947F41EB1EE01D94A22D95D7B"
+  },
+  {
+    "Path": "qualification\\desktop\\operator-followup-20261125-01\\stock-freshness07\\login-neko-su-1.json",
+    "Bytes": 282,
+    "Sha256": "DF9E309F4324172CAC0914F0CA370D7DA36ED9C301EDBE3DDAD9324E79873F91"
+  },
+  {
+    "Path": "qualification\\desktop\\operator-followup-20261125-01\\stock-freshness07\\operations-cleanup.json",
+    "Bytes": 324,
+    "Sha256": "023475F517B5D7F3FD5BE7262E586FAF40402660CE95C79BF43968CAE948DFD8"
+  },
+  {
+    "Path": "qualification\\desktop\\operator-followup-20261125-01\\stock-freshness07\\quote-changed-refresh-no-auto-retry.json",
+    "Bytes": 1594,
+    "Sha256": "72879B07A50C1B95A7012F1812CDBAC1D42B37ABC7257D3498D7D110585D6740"
+  },
+  {
+    "Path": "qualification\\desktop\\operator-followup-20261125-01\\stock-freshness07\\scenario-progress.json",
+    "Bytes": 36300,
+    "Sha256": "D197A24CF62D739B70088507BDD7510EE954FFC15899E5296E97B2F37E197EB4"
+  },
+  {
+    "Path": "qualification\\desktop\\operator-followup-20261125-01\\stock-freshness07\\scenario-results.json",
+    "Bytes": 39080,
+    "Sha256": "B4D13FECB1CBC084E9FBD1132ED11D54FCC64BB3D39CF9E19823952F76CAFA5C"
+  },
+  {
+    "Path": "qualification\\desktop\\operator-followup-20261125-01\\stock-freshness07\\serial-lifecycle.14248.json",
+    "Bytes": 2434,
+    "Sha256": "F3B917130A3F47D3AA0BBA9679528BEB733457ACD24A294D1A25693B9F9E07A5"
+  },
+  {
+    "Path": "qualification\\desktop\\operator-followup-20261125-01\\stock-freshness07\\serial-lifecycle.json",
+    "Bytes": 2434,
+    "Sha256": "F3B917130A3F47D3AA0BBA9679528BEB733457ACD24A294D1A25693B9F9E07A5"
+  },
+  {
+    "Path": "qualification\\desktop\\operator-followup-20261125-01\\stock-freshness07\\startup-and-serial.json",
+    "Bytes": 3823,
+    "Sha256": "27E62077046C0CA0418EB889EAC3A4326A36B694FFEDE172646E9E4A4C264605"
+  },
+  {
+    "Path": "qualification\\desktop\\operator-followup-20261125-01\\stock-freshness07\\stock-current-after-diagnostics.jpg",
+    "Bytes": 189884,
+    "Sha256": "B73AEF8A009EAC6FD8024F6A40D1BDA400DD3266DC98687DEBBD7AB75770085D"
+  },
+  {
+    "Path": "qualification\\desktop\\operator-followup-20261125-01\\stock-freshness07\\stock-current-after-diagnostics.jpg.json",
+    "Bytes": 597,
+    "Sha256": "D38730A97866CD01FA61056FE57B502E04D562A6DA80E8F874DCF874DE7110A1"
+  },
+  {
+    "Path": "qualification\\desktop\\operator-followup-20261125-01\\stock-freshness07\\stock-freshness-before.json",
+    "Bytes": 12321,
+    "Sha256": "A8EAA1E91631F3B1EB7836507B8B2C4EF6C6E260BBDF0A0A15BA3991784B7B56"
+  },
+  {
+    "Path": "qualification\\desktop\\operator-followup-20261125-01\\stock-freshness07\\stock-freshness-current.go",
+    "Bytes": 0,
+    "Sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "Path": "qualification\\desktop\\operator-followup-20261125-01\\stock-freshness07\\stock-freshness-current.ready.json",
+    "Bytes": 2481,
+    "Sha256": "2A9FA8BC72C617A462FBE512B3BE5B32453167E5D41E0C2A9CD1D6F072B99FEF"
+  },
+  {
+    "Path": "qualification\\desktop\\operator-followup-20261125-01\\stock-freshness07\\stock-freshness-no-business-effect.json",
+    "Bytes": 25350,
+    "Sha256": "08ACB5355B1504043CF54926DC0D2333E3D801C2392DBC8BD6C3EBABE775A4E9"
+  },
+  {
+    "Path": "qualification\\desktop\\operator-followup-20261125-01\\stock-freshness07\\stock-freshness-normal-composition.json",
+    "Bytes": 736,
+    "Sha256": "E704F938D4AC99E6F340E305ABD16B84A5CBABE36553579494F8E52578B60B54"
+  },
+  {
+    "Path": "qualification\\desktop\\operator-followup-20261125-01\\stock-freshness07\\stock-freshness-one-diagnostic.json",
+    "Bytes": 1978,
+    "Sha256": "1B5D9A6D4D0AE39EF2A4B142E2BD676A9BC0D2F74C8C862B59FCCC3A6F35F883"
+  },
+  {
+    "Path": "qualification\\desktop\\operator-followup-20261125-01\\stock-freshness07\\stock-freshness-real-startup-cooldown.json",
+    "Bytes": 321,
+    "Sha256": "ABBA316E712FDA575B6AAA63699ECD626BC85849290691959AF101C89E7827FE"
+  },
+  {
+    "Path": "qualification\\desktop\\operator-followup-20261125-01\\stock-freshness07\\ui-completions.14248.json",
+    "Bytes": 2,
+    "Sha256": "4F53CDA18C2BAA0C0354BB5F9A3ECBE5ED12AB4D8E11BA873C2F11161202B945"
+  },
+  {
+    "Path": "qualification\\desktop\\operator-followup-20261125-01\\stock-freshness07\\ui-completions.json",
+    "Bytes": 2,
+    "Sha256": "4F53CDA18C2BAA0C0354BB5F9A3ECBE5ED12AB4D8E11BA873C2F11161202B945"
+  },
+  {
+    "Path": "qualification\\desktop\\operator-followup-20261125-01\\stock-freshness08\\application-cleanup.28236.json",
+    "Bytes": 180,
+    "Sha256": "95AA3D4FE59600568516D6CF5753FCD9D44DEB78D22271B2A8EF2519C49FD442"
+  },
+  {
+    "Path": "qualification\\desktop\\operator-followup-20261125-01\\stock-freshness08\\application-cleanup.json",
+    "Bytes": 180,
+    "Sha256": "95AA3D4FE59600568516D6CF5753FCD9D44DEB78D22271B2A8EF2519C49FD442"
+  },
+  {
+    "Path": "qualification\\desktop\\operator-followup-20261125-01\\stock-freshness08\\application-smoke.28236.json",
+    "Bytes": 5095,
+    "Sha256": "D9E3A51D0B0E014B28E05AE265586807585F396FA20A004B0C57A7884174A522"
+  },
+  {
+    "Path": "qualification\\desktop\\operator-followup-20261125-01\\stock-freshness08\\application-smoke.json",
+    "Bytes": 5095,
+    "Sha256": "D9E3A51D0B0E014B28E05AE265586807585F396FA20A004B0C57A7884174A522"
+  },
+  {
+    "Path": "qualification\\desktop\\operator-followup-20261125-01\\stock-freshness08\\busy-rejection-retains-existing-phase-deadline.json",
+    "Bytes": 1161,
+    "Sha256": "B0A9D9543D78EB5D13F12BC3AE506014C8E1C4B0BCB83F9809ADF6152AF4869F"
+  },
+  {
+    "Path": "qualification\\desktop\\operator-followup-20261125-01\\stock-freshness08\\campaign-traffic.json",
+    "Bytes": 2,
+    "Sha256": "4F53CDA18C2BAA0C0354BB5F9A3ECBE5ED12AB4D8E11BA873C2F11161202B945"
+  },
+  {
+    "Path": "qualification\\desktop\\operator-followup-20261125-01\\stock-freshness08\\idle-media-lifecycle.28236.json",
+    "Bytes": 3054,
+    "Sha256": "70978CBFF32D50CD04D02BC77EC9EE27EE2155CE973138D8F922874AA24757ED"
+  },
+  {
+    "Path": "qualification\\desktop\\operator-followup-20261125-01\\stock-freshness08\\idle-media-lifecycle.json",
+    "Bytes": 3054,
+    "Sha256": "70978CBFF32D50CD04D02BC77EC9EE27EE2155CE973138D8F922874AA24757ED"
+  },
+  {
+    "Path": "qualification\\desktop\\operator-followup-20261125-01\\stock-freshness08\\launcher-ownership.json",
+    "Bytes": 982,
+    "Sha256": "B111F2013ED8EE6B2218140CCD46D86A4CF78208D17CE70267A34EE750855585"
+  },
+  {
+    "Path": "qualification\\desktop\\operator-followup-20261125-01\\stock-freshness08\\login-neko-su-1.json",
+    "Bytes": 282,
+    "Sha256": "1617E00E30EEEF56EA25956963282714879659E36757D710594A5014E2A39783"
+  },
+  {
+    "Path": "qualification\\desktop\\operator-followup-20261125-01\\stock-freshness08\\operations-cleanup.json",
+    "Bytes": 324,
+    "Sha256": "023475F517B5D7F3FD5BE7262E586FAF40402660CE95C79BF43968CAE948DFD8"
+  },
+  {
+    "Path": "qualification\\desktop\\operator-followup-20261125-01\\stock-freshness08\\scenario-progress.json",
+    "Bytes": 4814,
+    "Sha256": "98AF0417B381C408456D7E2129CAA32E95A406C1597F8906ABAE18297A854C93"
+  },
+  {
+    "Path": "qualification\\desktop\\operator-followup-20261125-01\\stock-freshness08\\scenario-results.json",
+    "Bytes": 5537,
+    "Sha256": "95437C3E88C37778A633B48DAA51865AB9506E9C9AA5D2C7F260319852E5686B"
+  },
+  {
+    "Path": "qualification\\desktop\\operator-followup-20261125-01\\stock-freshness08\\serial-lifecycle.28236.json",
+    "Bytes": 2432,
+    "Sha256": "012C4AAD83282209FEFABC815135040D7C800FAAA8A724D853E83273473A9AC6"
+  },
+  {
+    "Path": "qualification\\desktop\\operator-followup-20261125-01\\stock-freshness08\\serial-lifecycle.json",
+    "Bytes": 2432,
+    "Sha256": "012C4AAD83282209FEFABC815135040D7C800FAAA8A724D853E83273473A9AC6"
+  },
+  {
+    "Path": "qualification\\desktop\\operator-followup-20261125-01\\stock-freshness08\\startup-and-serial.json",
+    "Bytes": 3821,
+    "Sha256": "1BC61D329619B10CBAB53CB8872E62572EB06A755DFB4B0CCAAFF6328818B278"
+  },
+  {
+    "Path": "qualification\\desktop\\operator-followup-20261125-01\\stock-freshness08\\stock-freshness-before.json",
+    "Bytes": 12321,
+    "Sha256": "232BB7B46047A48CF3288CC2C1CD6E3617BEF4FC011CE7D4F006B0815C506A3C"
+  },
+  {
+    "Path": "qualification\\desktop\\operator-followup-20261125-01\\stock-freshness08\\stock-freshness-normal-composition.json",
+    "Bytes": 736,
+    "Sha256": "048ED56BD5430A0954FFF319CB5A8E9275371E6D655C0CCC4BB8DB84C9A5A9B7"
+  },
+  {
+    "Path": "qualification\\desktop\\operator-followup-20261125-01\\stock-freshness08\\stock-freshness-one-diagnostic.json",
+    "Bytes": 1977,
+    "Sha256": "EAF57313E8E84418D708C51EB7AE305702E47701AC36ED84C8336A5309CEF47E"
+  },
+  {
+    "Path": "qualification\\desktop\\operator-followup-20261125-01\\stock-freshness08\\stock-freshness-real-startup-cooldown.json",
+    "Bytes": 320,
+    "Sha256": "CA40C7D887ECE7288018D69822D0BCA60264EC91629324DD824148377E2E7089"
+  },
+  {
+    "Path": "qualification\\desktop\\operator-followup-20261125-01\\stock-freshness08\\ui-completions.28236.json",
+    "Bytes": 2,
+    "Sha256": "4F53CDA18C2BAA0C0354BB5F9A3ECBE5ED12AB4D8E11BA873C2F11161202B945"
+  },
+  {
+    "Path": "qualification\\desktop\\operator-followup-20261125-01\\stock-freshness08\\ui-completions.json",
+    "Bytes": 2,
+    "Sha256": "4F53CDA18C2BAA0C0354BB5F9A3ECBE5ED12AB4D8E11BA873C2F11161202B945"
+  },
+  {
+    "Path": "qualification\\desktop\\operator-followup-20261125-01\\stock-freshness09\\application-cleanup.31952.json",
+    "Bytes": 179,
+    "Sha256": "596589AFC9383F23C8C28CC4DCB7A7860A9A967CDC8415C81238121512589F71"
+  },
+  {
+    "Path": "qualification\\desktop\\operator-followup-20261125-01\\stock-freshness09\\application-cleanup.json",
+    "Bytes": 179,
+    "Sha256": "596589AFC9383F23C8C28CC4DCB7A7860A9A967CDC8415C81238121512589F71"
+  },
+  {
+    "Path": "qualification\\desktop\\operator-followup-20261125-01\\stock-freshness09\\application-smoke.31952.json",
+    "Bytes": 5093,
+    "Sha256": "930D614DEAE7140D27A27D45F5823870A014FE71BFA8F4427ACE67D5DFE3634B"
+  },
+  {
+    "Path": "qualification\\desktop\\operator-followup-20261125-01\\stock-freshness09\\application-smoke.json",
+    "Bytes": 5093,
+    "Sha256": "930D614DEAE7140D27A27D45F5823870A014FE71BFA8F4427ACE67D5DFE3634B"
+  },
+  {
+    "Path": "qualification\\desktop\\operator-followup-20261125-01\\stock-freshness09\\busy-rejection-retains-existing-phase-deadline.json",
+    "Bytes": 1286,
+    "Sha256": "B71814D27B405B8AE2E16FA5800DAFFDE6910C2224840F0AE2565D9C7480EB98"
+  },
+  {
+    "Path": "qualification\\desktop\\operator-followup-20261125-01\\stock-freshness09\\campaign-traffic.json",
+    "Bytes": 2,
+    "Sha256": "4F53CDA18C2BAA0C0354BB5F9A3ECBE5ED12AB4D8E11BA873C2F11161202B945"
+  },
+  {
+    "Path": "qualification\\desktop\\operator-followup-20261125-01\\stock-freshness09\\direct-tab-refresh-preserves-latest-drafts.json",
+    "Bytes": 1696,
+    "Sha256": "A2F6435EE23D56689EF150ECEEB9332EC82C8E060A104D3DFEF1FC29CC67E0F5"
+  },
+  {
+    "Path": "qualification\\desktop\\operator-followup-20261125-01\\stock-freshness09\\finite-phase-expiry-refreshes-controls.json",
+    "Bytes": 1731,
+    "Sha256": "12CA86B07241818AAB9E8C50A5CDD914960668CF64CFC41CE32F31E56F914D28"
+  },
+  {
+    "Path": "qualification\\desktop\\operator-followup-20261125-01\\stock-freshness09\\idle-media-lifecycle.31952.json",
+    "Bytes": 3052,
+    "Sha256": "A61367BED1F133816C08BA9C6C8D91B5EDE18B17923644B97C118E67A1ACF212"
+  },
+  {
+    "Path": "qualification\\desktop\\operator-followup-20261125-01\\stock-freshness09\\idle-media-lifecycle.json",
+    "Bytes": 3052,
+    "Sha256": "A61367BED1F133816C08BA9C6C8D91B5EDE18B17923644B97C118E67A1ACF212"
+  },
+  {
+    "Path": "qualification\\desktop\\operator-followup-20261125-01\\stock-freshness09\\launcher-ownership.json",
+    "Bytes": 982,
+    "Sha256": "24C54CA3F46BAFA5600E703D0663C896FA1BB1641DA59B67E5D4843F1DF57AC9"
+  },
+  {
+    "Path": "qualification\\desktop\\operator-followup-20261125-01\\stock-freshness09\\login-neko-su-1.json",
+    "Bytes": 282,
+    "Sha256": "FC7F14D4654225BB05FCEA6055B2B2359DC970B22DF5C5645733D30E40DB3EB9"
+  },
+  {
+    "Path": "qualification\\desktop\\operator-followup-20261125-01\\stock-freshness09\\operations-cleanup.json",
+    "Bytes": 324,
+    "Sha256": "023475F517B5D7F3FD5BE7262E586FAF40402660CE95C79BF43968CAE948DFD8"
+  },
+  {
+    "Path": "qualification\\desktop\\operator-followup-20261125-01\\stock-freshness09\\quote-changed-refresh-no-auto-retry.json",
+    "Bytes": 1594,
+    "Sha256": "6B4197B64AAC8570DAFF2BBE176210F85CE32DF15AF06588074162D3F27870DB"
+  },
+  {
+    "Path": "qualification\\desktop\\operator-followup-20261125-01\\stock-freshness09\\scenario-progress.json",
+    "Bytes": 37635,
+    "Sha256": "7A5F1A2C0A2896DABE87D26E55CEAB632367F831572D9342EEE0B7C6EDC30E6C"
+  },
+  {
+    "Path": "qualification\\desktop\\operator-followup-20261125-01\\stock-freshness09\\scenario-results.json",
+    "Bytes": 40497,
+    "Sha256": "390A0D3B8CE212C5B41D573A0441F43A020E94E1C6AB7BADFDE04DB54214A75C"
+  },
+  {
+    "Path": "qualification\\desktop\\operator-followup-20261125-01\\stock-freshness09\\serial-lifecycle.31952.json",
+    "Bytes": 2436,
+    "Sha256": "1DC641CF1B4CC76338FC035598A944EAE0568714080A06B51D0F46AE66D5B84C"
+  },
+  {
+    "Path": "qualification\\desktop\\operator-followup-20261125-01\\stock-freshness09\\serial-lifecycle.json",
+    "Bytes": 2436,
+    "Sha256": "1DC641CF1B4CC76338FC035598A944EAE0568714080A06B51D0F46AE66D5B84C"
+  },
+  {
+    "Path": "qualification\\desktop\\operator-followup-20261125-01\\stock-freshness09\\startup-and-serial.json",
+    "Bytes": 3825,
+    "Sha256": "640C3EDAA1EE673723A7D79D7D96E9A23A1377866073A66842D1BA274FD78A46"
+  },
+  {
+    "Path": "qualification\\desktop\\operator-followup-20261125-01\\stock-freshness09\\stock-current-after-diagnostics-recheck.jpg",
+    "Bytes": 189884,
+    "Sha256": "B73AEF8A009EAC6FD8024F6A40D1BDA400DD3266DC98687DEBBD7AB75770085D"
+  },
+  {
+    "Path": "qualification\\desktop\\operator-followup-20261125-01\\stock-freshness09\\stock-current-after-diagnostics-recheck.jpg.json",
+    "Bytes": 597,
+    "Sha256": "09A4CD2FA59763F695291CF105EA29783E4B1CC6645ED1F41B8459B9C3E67FA2"
+  },
+  {
+    "Path": "qualification\\desktop\\operator-followup-20261125-01\\stock-freshness09\\stock-current-after-diagnostics.jpg",
+    "Bytes": 189884,
+    "Sha256": "B73AEF8A009EAC6FD8024F6A40D1BDA400DD3266DC98687DEBBD7AB75770085D"
+  },
+  {
+    "Path": "qualification\\desktop\\operator-followup-20261125-01\\stock-freshness09\\stock-current-after-diagnostics.jpg.json",
+    "Bytes": 597,
+    "Sha256": "85BB4A033B6E43B10A05ACD13BA5BC492E6DE44DC02978EC1FC54FC2AB1EC1A8"
+  },
+  {
+    "Path": "qualification\\desktop\\operator-followup-20261125-01\\stock-freshness09\\stock-freshness-before.json",
+    "Bytes": 12321,
+    "Sha256": "15CD61BEF0E0D01A9CE34AF27CBB93B79EED9E7F76D1F91B0564959C13F59620"
+  },
+  {
+    "Path": "qualification\\desktop\\operator-followup-20261125-01\\stock-freshness09\\stock-freshness-current.go",
+    "Bytes": 0,
+    "Sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "Path": "qualification\\desktop\\operator-followup-20261125-01\\stock-freshness09\\stock-freshness-current.ready.json",
+    "Bytes": 2442,
+    "Sha256": "2F73B711CD3AC465C6E15F11DCB78BFF8CFB5F539A9F83AC605572C91BCEB711"
+  },
+  {
+    "Path": "qualification\\desktop\\operator-followup-20261125-01\\stock-freshness09\\stock-freshness-no-business-effect.json",
+    "Bytes": 25353,
+    "Sha256": "3F1974DAAA101DC2E44A74FFE417953BA1BFF4B92F7CBE65EF112CBC4EC8858F"
+  },
+  {
+    "Path": "qualification\\desktop\\operator-followup-20261125-01\\stock-freshness09\\stock-freshness-normal-composition.json",
+    "Bytes": 736,
+    "Sha256": "C7605F4A78B2B7336A967416A8FAC3C15566B1A6934BDA587F65761D8BA15497"
+  },
+  {
+    "Path": "qualification\\desktop\\operator-followup-20261125-01\\stock-freshness09\\stock-freshness-one-diagnostic.json",
+    "Bytes": 1978,
+    "Sha256": "D9BF85E7F00D5179603DAE440701B79824D839D5447860285E006A207D15D739"
+  },
+  {
+    "Path": "qualification\\desktop\\operator-followup-20261125-01\\stock-freshness09\\stock-freshness-real-startup-cooldown.json",
+    "Bytes": 321,
+    "Sha256": "CC942F7BF1B5869F46EA064197109E62DA4CB1F2BCC598C33E13AD250E1A479D"
+  },
+  {
+    "Path": "qualification\\desktop\\operator-followup-20261125-01\\stock-freshness09\\ui-completions.31952.json",
+    "Bytes": 2,
+    "Sha256": "4F53CDA18C2BAA0C0354BB5F9A3ECBE5ED12AB4D8E11BA873C2F11161202B945"
+  },
+  {
+    "Path": "qualification\\desktop\\operator-followup-20261125-01\\stock-freshness09\\ui-completions.json",
+    "Bytes": 2,
+    "Sha256": "4F53CDA18C2BAA0C0354BB5F9A3ECBE5ED12AB4D8E11BA873C2F11161202B945"
+  }
+]

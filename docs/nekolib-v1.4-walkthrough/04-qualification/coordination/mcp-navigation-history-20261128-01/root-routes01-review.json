@@ -1,0 +1,71 @@
+{
+  "Scope": "Root read-only review of owner routes01 MCP transcript, not independent protocol execution or final acceptance",
+  "Transcript": "qualification/desktop/mcp-navigation-history-20261128-01/routes01/mcp-transcript.json",
+  "Sha256": "2586652BDD51C76135FEFD60B89E00312A3A54B32B91FDA7E17FE0C0EF5CE6B9",
+  "OwnerOverallPassed": false,
+  "OwnerComplete": true,
+  "ToolCount": 15,
+  "CallCount": 31,
+  "BackTransitions": [
+    {
+      "Id": "operator-top-back",
+      "Page": "HomePage",
+      "Navigation": {
+        "From": "StaffSupervisionPage",
+        "To": "HomePage",
+        "IsBackNavigation": true,
+        "LifecycleCompleted": true
+      }
+    },
+    {
+      "Id": "child-back-StaffEmulatorPage",
+      "Page": "StaffSupervisionPage",
+      "Navigation": {
+        "From": "StaffEmulatorPage",
+        "To": "StaffSupervisionPage",
+        "IsBackNavigation": true,
+        "LifecycleCompleted": true
+      }
+    },
+    {
+      "Id": "child-back-StaffSpringMaintenancePage",
+      "Page": "StaffSupervisionPage",
+      "Navigation": {
+        "From": "StaffSpringMaintenancePage",
+        "To": "StaffSupervisionPage",
+        "IsBackNavigation": true,
+        "LifecycleCompleted": true
+      }
+    },
+    {
+      "Id": "child-back-StaffLockerMaintenancePage",
+      "Page": "StaffSupervisionPage",
+      "Navigation": {
+        "From": "StaffLockerMaintenancePage",
+        "To": "StaffSupervisionPage",
+        "IsBackNavigation": true,
+        "LifecycleCompleted": true
+      }
+    },
+    {
+      "Id": "child-back-StaffHistoryPage",
+      "Page": "StaffSupervisionPage",
+      "Navigation": {
+        "From": "StaffHistoryPage",
+        "To": "StaffSupervisionPage",
+        "IsBackNavigation": true,
+        "LifecycleCompleted": true
+      }
+    },
+    {
+      "Id": "supervision-top-back",
+      "Page": "HomePage",
+      "Navigation": {
+        "From": "StaffSupervisionPage",
+        "To": "HomePage",
+        "IsBackNavigation": true,
+        "LifecycleCompleted": true
+      }
+    }
+  ]
+}

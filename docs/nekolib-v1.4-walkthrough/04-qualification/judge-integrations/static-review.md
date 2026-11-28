@@ -1,0 +1,23 @@
+# Integration static review
+
+Status: static review complete; executable replay and final acceptance pending coordinator release. No product, provider, COM, emulator, compiler or GUI process was executed during this review stage.
+
+The frozen input/output manifests independently matched 67/67 and 50/50 files (static-integrity-01.json). The scope is consumer source and compiled output; preventive isolation is NOT ESTABLISHED and complete independent read-audit coverage remains UNKNOWN.
+
+Reviewed boundaries include AccessStore explicit v1/v2 upgrade and same-path/TerminalId leases, SQL additive transactional maintenance, normalized catalog identity/locale/attributes, local image verification, NekoLib.Http request admission/body budgets and object-lifetime Retry-After suppression, strict consumer codecs, serial persistent dirty-before-write quarantine and external-anchor admission, Core attempt cancellation, and the new qualification cases.
+
+The migration preservation assertions compare actual populated v1 account/unit/attempt/purchase fields, ledger/holds and complete outbox rows before and after replacement; they retain pre-replacement and post-replacement failure cuts. The SQL rollback cut exercises additive DDL and marker transactionally. Candidate provider contexts close before File.Replace.
+
+Catalog records use stable product/requested-locale and variant/attribute identities with real uniqueness. Sibling locale variants are retained. SQL master import and local activation are separate transactions; local approval, price and stock are preserved. Missing or corrupt media must be repaired and verified before activation, and same-master-revision image availability can be repaired without manufacturing a source revision.
+
+HTTP fixtures exercise injected NekoLib.Http handlers, actual ACE/SQL persistence, synthetic image bytes and a substituted provider UTC clock. Live HTTP and actual image evidence must be classified separately. Retry-After suppression persists between calls to the same long-lived source object; it is not a durable cross-process cooldown. Caller cancellation propagates through the Core deadline to the adapter, and pre-write pacing checks cancellation before handoff.
+
+Serial peer cases use real COM pairs and explicitly scripted substitute peers/anchors. They are distinct from the owned verified release emulator. The consumer rejects partial/noisy/multiple response batches and wrong binary sequence/opcode; uncertain channels retain dirty quarantine and never resend. Readiness/fences cannot resolve a financial Unknown. External-anchor correctness requires the caller to establish that the fresh/reset session actually serves the configured pair; executable PID/hash alone does not prove that binding. The current emulator fixture launches the configured peer endpoints and records owned process/window identity; replay setup must confirm prior ownership is closed.
+
+One scope limit: OpenUpgradedAsync checks that identityKeyPath exists and retains those exact protected bytes. It does not independently decrypt/validate key versions or test their compatibility with encrypted database rows before replacement. I-V2-UPGRADE supplies a known matching historical pair and proves byte retention, not rejection of a wrong pair. A maintenance caller must supply the compatible paired key input. This limit was sent to the coordinator; do not describe it as automatic compatibility validation.
+
+No static blocking finding has been confirmed. The native WPF flow, WPF F07, physical devices/parcel sensors and native crash/hang/watchdog campaign remain open. The ASCII overflow parser model remains a substitute even when consumer codec vectors pass. Do not infer full business-row acceptance from primitives or import/adapter tests.
+
+## Subsequent concrete finding
+
+INTEG-KEY-001 supersedes the earlier provisional nonblocking treatment of key compatibility. Static inspection confirms the maintenance route checks only file existence; a decryptable unrelated KeyRing with the same numeric version is accepted by IdentityKeys, and registration checks only HasVersion before computing the uniqueness index with that unrelated search key. Recovery does not validate existing encrypted identity rows. Thus an existing canonical email can acquire a second index under a new username, with the welcome effect, instead of failing closed. No executable reproduction has run: the coordinator retained the static-only restriction. See static-finding-key-001.json. The earlier known-pair preservation evidence remains valid; the new missing case is a wrong but decryptable pair.

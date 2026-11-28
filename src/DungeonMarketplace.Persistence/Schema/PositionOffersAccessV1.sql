@@ -1,0 +1,2 @@
+CREATE TABLE [CurrentFreshFeatureRow] ([FeatureKey] TEXT(100) NOT NULL, [Version] INTEGER NOT NULL, [DdlHash] TEXT(64) NOT NULL, [RemoteDigest] TEXT(64) NOT NULL, [BindingHash] TEXT(64) NOT NULL, [AppliedUtc] TEXT(40) NOT NULL, CONSTRAINT [PK_CurrentFreshFeatureRow] PRIMARY KEY ([FeatureKey]));
+CREATE TABLE [SlotOfferRow] ([SlotId] TEXT(36) NOT NULL, [ProductId] TEXT(36) NOT NULL, [UnitPrice] DECIMAL(19,0) NOT NULL, [Revision] DECIMAL(19,0) NOT NULL, CONSTRAINT [PK_SlotOfferRow] PRIMARY KEY ([SlotId]));

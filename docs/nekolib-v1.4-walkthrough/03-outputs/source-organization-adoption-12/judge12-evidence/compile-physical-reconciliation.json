@@ -1,0 +1,16 @@
+{
+  "Evaluated": 113,
+  "Physical": 113,
+  "Differences": [],
+  "ResourceSourceMismatches": 0,
+  "AllSolutionProjectNames": [
+    "Project(\"{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}\") = \"DungeonMarketplace.Core\", \"src\\DungeonMarketplace.Core\\DungeonMarketplace.Core.csproj\", \"{50EE57FC-B2AE-4AF2-B6F0-81A8943C3A7A}\"",
+    "Project(\"{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}\") = \"DungeonMarketplace.Desktop\", \"src\\DungeonMarketplace.Desktop\\DungeonMarketplace.Desktop.csproj\", \"{84465B60-2308-4CD8-85E7-B6156900B10A}\"",
+    "Project(\"{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}\") = \"DungeonMarketplace.FoundationProbe\", \"tools\\DungeonMarketplace.FoundationProbe\\DungeonMarketplace.FoundationProbe.csproj\", \"{B2F5BC82-71EE-46F2-AEE7-35EB109D9EFF}\"",
+    "Project(\"{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}\") = \"DungeonMarketplace.Persistence\", \"src\\DungeonMarketplace.Persistence\\DungeonMarketplace.Persistence.csproj\", \"{1239D324-EE1F-4132-A97B-240001C7ACF7}\"",
+    "Project(\"{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}\") = \"DungeonMarketplace.Core.Data.Tests\", \"tests\\DungeonMarketplace.Core.Data.Tests\\DungeonMarketplace.Core.Data.Tests.csproj\", \"{99E9449E-B8FF-4DF6-8633-8FBCB582A0A0}\"",
+    "Project(\"{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}\") = \"DungeonMarketplace.Integrations\", \"src\\DungeonMarketplace.Integrations\\DungeonMarketplace.Integrations.csproj\", \"{F2D5CDDD-ECCD-48F2-9E3C-68F4187FA58B}\"",
+    "Project(\"{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}\") = \"DungeonMarketplace.FunctionalProbe\", \"tools\\DungeonMarketplace.FunctionalProbe\\DungeonMarketplace.FunctionalProbe.csproj\", \"{DAF46F3A-05DD-4CCA-9468-A2F93DFC6F4B}\"",
+    "Project(\"{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}\") = \"DungeonMarketplace.AdoptionProbe\", \"tools\\DungeonMarketplace.AdoptionProbe\\DungeonMarketplace.AdoptionProbe.csproj\", \"{4EE9A16F-BF01-47E3-B700-F9502A9CFB50}\""
+  ]
+}

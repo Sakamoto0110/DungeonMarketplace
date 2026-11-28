@@ -1,0 +1,130 @@
+{
+  "Utc": "2026-11-25T16:53:34.7061901+00:00",
+  "Passed": false,
+  "Mode": "Original D10",
+  "OriginalAttempt": "87381062-a82b-4fc0-b19b-391aa7f11f2e",
+  "BeforeWallet": {
+    "UserId": "0bb9b32e-0eea-4b0f-9f9f-04a2a4585ac1",
+    "PostedCredits": 1000,
+    "HeldCredits": 10,
+    "AvailableCredits": 990
+  },
+  "BeforeSlot": {
+    "SlotId": "e2ca880d-eb14-4273-b479-0bd93c0b60ef",
+    "Kind": 0,
+    "BoardId": "PCB-A",
+    "Address": 0,
+    "Label": "S1",
+    "ProductId": "ed04d803-c495-41eb-bb9e-15e853acdcd5",
+    "ExemplarId": null,
+    "Capacity": 10,
+    "OnHand": 2,
+    "Held": 1,
+    "Enabled": true,
+    "Busy": true,
+    "HasUnknown": true,
+    "Revision": 19
+  },
+  "AfterWallet": {
+    "UserId": "0bb9b32e-0eea-4b0f-9f9f-04a2a4585ac1",
+    "PostedCredits": 990,
+    "HeldCredits": 0,
+    "AvailableCredits": 990
+  },
+  "AfterSlot": {
+    "SlotId": "e2ca880d-eb14-4273-b479-0bd93c0b60ef",
+    "Kind": 0,
+    "BoardId": "PCB-A",
+    "Address": 0,
+    "Label": "S1",
+    "ProductId": "ed04d803-c495-41eb-bb9e-15e853acdcd5",
+    "ExemplarId": null,
+    "Capacity": 10,
+    "OnHand": 1,
+    "Held": 0,
+    "Enabled": true,
+    "Busy": true,
+    "HasUnknown": false,
+    "Revision": 20
+  },
+  "AfterHistory": [
+    {
+      "PurchaseId": "199dedef-326d-4bd5-a269-2bee1ba097cc",
+      "UserId": "0bb9b32e-0eea-4b0f-9f9f-04a2a4585ac1",
+      "SlotId": "e2ca880d-eb14-4273-b479-0bd93c0b60ef",
+      "RequestedQuantity": 1,
+      "State": 2,
+      "Units": [
+        {
+          "UnitId": "d396c683-b11e-4363-b9df-d655479dd36a",
+          "UnitIndex": 1,
+          "AttemptId": "87381062-a82b-4fc0-b19b-391aa7f11f2e",
+          "State": 2,
+          "UnitPriceCredits": 10,
+          "HardwareReasonCode": "NoReplyTimeout"
+        }
+      ],
+      "CreatedUtc": "2026-11-25T16:49:37.1165888+00:00",
+      "UpdatedUtc": "2026-11-25T16:52:48.7822777+00:00",
+      "AuthorizedTotalCredits": 10,
+      "PostedTotalCredits": 10,
+      "HeldTotalCredits": 0
+    }
+  ],
+  "Reconciliation": {
+    "Actor": {
+      "UserId": "2bba5d85-80bb-44a2-9561-76980a362d4d",
+      "Role": 1
+    },
+    "CommonDenied": 4,
+    "MissingEvidence": 16,
+    "Witness": {
+      "Kind": "OperatorWitness",
+      "Reference": "evidence:a40a5f53-c6f2-4e9d-89c4-4cdc1e458a63",
+      "Sha256": "add52c56165d8966d1035d9fe74406ff6b6e2d81f8a1db1b3b1153d9332ada30",
+      "Summary": "Persisted contractual-event witness"
+    },
+    "Context": {
+      "OperationId": "210e517f-280e-4254-bb40-4a7ed8657dcf",
+      "SessionId": "0bb37846-f0fc-4f77-bbe1-f6961538f798",
+      "Reason": "Independent judge resolve original10 hold from retained ACK, never colour or resend"
+    },
+    "First": {
+      "Code": 0,
+      "Value": {
+        "ResolutionId": "4f9c3e48-d92e-4abe-b4a6-2f8c79ba2465",
+        "AttemptId": "87381062-a82b-4fc0-b19b-391aa7f11f2e",
+        "Outcome": 0,
+        "ActorId": "2bba5d85-80bb-44a2-9561-76980a362d4d",
+        "Reason": "Independent judge resolve original10 hold from retained ACK, never colour or resend",
+        "ResolvedUtc": "2026-11-25T16:52:48.7678665+00:00"
+      },
+      "SafeMessage": null
+    },
+    "Replay": {
+      "Code": 0,
+      "Value": {
+        "ResolutionId": "4f9c3e48-d92e-4abe-b4a6-2f8c79ba2465",
+        "AttemptId": "87381062-a82b-4fc0-b19b-391aa7f11f2e",
+        "Outcome": 0,
+        "ActorId": "2bba5d85-80bb-44a2-9561-76980a362d4d",
+        "Reason": "Independent judge resolve original10 hold from retained ACK, never colour or resend",
+        "ResolvedUtc": "2026-11-25T16:52:48.7678665+00:00"
+      },
+      "SafeMessage": null
+    },
+    "Identical": true,
+    "RawTrafficSha256": "BA3C7D70F1607C5EF75D2F3A5576159AD082025896765CBFDB4829A4FFCBF024"
+  },
+  "Sync": {
+    "PendingCount": 17,
+    "ConflictCount": 0,
+    "OldestPendingUtc": "2026-11-25T16:49:17.9355397+00:00",
+    "LastSuccessUtc": "2026-11-25T16:41:40.8970006+00:00",
+    "Running": false
+  },
+  "JournalBefore": "FBE8F6FC5824E4D1A1D1E7E39ED5B98BFDE70DFB25AE3B7D4E07AC18A67543EF",
+  "JournalAfter": "FBE8F6FC5824E4D1A1D1E7E39ED5B98BFDE70DFB25AE3B7D4E07AC18A67543EF",
+  "JournalUnchanged": true,
+  "Scope": "Headless frozen normal consumer services; no configured serial adapter/emulator, no purchase, probe, status, resend or journal reset. Original persisted role/evidence/reason/price only. Existing users/effects retained."
+}

@@ -1,0 +1,40 @@
+{
+  "Utc": "2026-11-25T01:38:07.540545+00:00",
+  "BuildId": "integrations-final-20261125-01",
+  "Campaign": {
+    "RunComplete": true,
+    "PassedExistingCases": 36,
+    "ExpectedCases": 36,
+    "ProcessExitCode": 0,
+    "Results": "qualification/core-data/integrations-final-20261125-01/results.json"
+  },
+  "Disposition": "HOLD: known keyring/database binding gap; current36PASS scope does not qualify wrong-keyring behavior. Product/source/DDL/binaries remain frozen for independent minimal reproduction. No Desktop work released.",
+  "KnownGap": "A valid DPAPI keyring from another demo with the same version may pass availability/version checks; existing ciphertext and HMAC indexes are not authenticated against that ring before identity mutations. No worker runtime reproduction was executed after coordinator hold.",
+  "SourceFilesVerified": 67,
+  "PublishedFilesVerified": 50,
+  "Closure": {
+    "Utc": "2026-11-25T01:38:07.3933717Z",
+    "RunId": "integrations-final-20261125-01",
+    "Passed": true,
+    "Scope": "Read-only owned-process, all CoreData runtime login sessions, ACE lock files, shared-server running metadata and exact-secret text scan",
+    "OwnedProcesses": [],
+    "AccessLockFiles": [],
+    "Sql": {
+      "WaveRuntimeSessions": 0,
+      "CanonicalDatabaseState": "ONLINE"
+    },
+    "SharedSqlContainerRunning": [
+      "nekolib-sqlserver|Up 6 hours|127.0.0.1:1433->1433/tcp"
+    ],
+    "SecretScan": {
+      "FilesScanned": 255,
+      "ScopedApplicationCredentialsChecked": 27,
+      "InfrastructureCredentialChecked": true,
+      "MatchedPaths": [],
+      "SecretsPrinted": false,
+      "Scope": "Exact authorized infrastructure/generated app values; not a general independent audit"
+    }
+  },
+  "RuntimeObservation": "qualification/core-data/integrations-final-20261125-01/runtime-observation-01.json",
+  "NextAction": "Independent judge reproduces only the binding case; coordinator then explicitly releases correction to the same sole owner."
+}

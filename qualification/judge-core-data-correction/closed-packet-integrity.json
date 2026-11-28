@@ -1,0 +1,44 @@
+{
+  "Utc": "2026-11-25T00:27:00.5527452+00:00",
+  "ManifestChecks": [
+    {
+      "Manifest": "source-manifest.json",
+      "Count": 45,
+      "AllMatch": true,
+      "Mismatches": []
+    },
+    {
+      "Manifest": "published-output-manifest.json",
+      "Count": 47,
+      "AllMatch": true,
+      "Mismatches": []
+    },
+    {
+      "Manifest": "artifact-manifest.json",
+      "Count": 32,
+      "AllMatch": true,
+      "Mismatches": []
+    },
+    {
+      "Manifest": "schema-contract-freeze.json",
+      "Count": 0,
+      "AllMatch": true,
+      "Mismatches": []
+    }
+  ],
+  "DeliveryHashes": [
+    {
+      "Path": "artifact-manifest.json",
+      "Matches": true
+    },
+    {
+      "Path": "schema-contract-freeze.json",
+      "Matches": true
+    },
+    {
+      "Path": "final-report.md",
+      "Matches": true
+    }
+  ],
+  "AllMatch": true
+}

@@ -1,0 +1,12 @@
+{
+  "Schema": "DungeonMarketplace.OriginNotification/1",
+  "Utc": "2026-11-28T13:36:16.3978501Z",
+  "Tool": "mcp__codex_app__send_message_to_thread",
+  "HostId": "local",
+  "RequestedThreadId": "01a20f2b-4f8e-73c0-99e8-c6c6c42916ba",
+  "ReturnedThreadId": "01a20f2b-4f8e-73c0-99e8-c6c6c42916ba",
+  "IsError": false,
+  "Authorization": "Previously verified direct owner instruction to report this coordinated delivery to the source chat, persisting across the authorized round",
+  "Subject": "Accepted delivery17, API/physical Allocation, normal125/125 readiness, native gallery, independent verdict and retained-data launcher",
+  "Note": "Successful tool response returned the matching threadId. No private normal exports, credentials or database files were sent."
+}

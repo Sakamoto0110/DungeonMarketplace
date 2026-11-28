@@ -1,0 +1,34 @@
+**/bin/
+**/obj/
+.vs/
+/work/
+*.user
+*.accdb
+*.laccdb
+*.secret
+*.dpapi
+*.accdb.writer.lock
+.env
+.env.*
+!.env.example
+/crash/
+/dependencies/NuGet/packages/
+
+# The raw qualification runs contain local databases, exports and captured state.
+# Keep the authored reports and harnesses. The walkthrough holds the curated evidence.
+/qualification/**/*
+!/qualification/**/
+!/qualification/**/*.md
+!/qualification/**/*.cs
+!/qualification/**/*.csproj
+!/qualification/**/*.ps1
+!/qualification/**/*.py
+!/qualification/**/*.go
+!/qualification/**/*.sql
+!/qualification/**/*.xaml
+!/qualification/*/*.json
+/qualification/**/reviewed-source*/
+/qualification/**/reviewed-inputs*/
+/qualification/**/snapshots/
+/qualification/**/bin/
+/qualification/**/obj/

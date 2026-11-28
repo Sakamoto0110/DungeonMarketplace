@@ -1,0 +1,177 @@
+{
+  "Utc": "2026-11-26T06:49:34.1809175+00:00",
+  "TerminalId": "DMP-FRESH-87a8be0b82e2421d",
+  "DatabaseName": "DungeonMarketplace_FreshDemo_87a8be0b82e2421d",
+  "Scope": "Coordinator comparison of independent selected-column snapshots before QueryBuilder through native resume and normal closure; no full-database byte-equivalence claim",
+  "Rows": [
+    {
+      "Side": "Local",
+      "Table": "AccountRow",
+      "BeforeCount": 3,
+      "AfterCount": 3,
+      "Equal": true
+    },
+    {
+      "Side": "Local",
+      "Table": "LedgerRow",
+      "BeforeCount": 0,
+      "AfterCount": 0,
+      "Equal": true
+    },
+    {
+      "Side": "Local",
+      "Table": "SlotRow",
+      "BeforeCount": 41,
+      "AfterCount": 41,
+      "Equal": true
+    },
+    {
+      "Side": "Local",
+      "Table": "HoldRow",
+      "BeforeCount": 0,
+      "AfterCount": 0,
+      "Equal": true
+    },
+    {
+      "Side": "Local",
+      "Table": "PurchaseRow",
+      "BeforeCount": 0,
+      "AfterCount": 0,
+      "Equal": true
+    },
+    {
+      "Side": "Local",
+      "Table": "UnitRow",
+      "BeforeCount": 0,
+      "AfterCount": 0,
+      "Equal": true
+    },
+    {
+      "Side": "Local",
+      "Table": "AttemptRow",
+      "BeforeCount": 0,
+      "AfterCount": 0,
+      "Equal": true
+    },
+    {
+      "Side": "Local",
+      "Table": "OutboxRow",
+      "BeforeCount": 11,
+      "AfterCount": 11,
+      "Equal": true
+    },
+    {
+      "Side": "Local",
+      "Table": "MovementRow",
+      "BeforeCount": 1,
+      "AfterCount": 1,
+      "Equal": true
+    },
+    {
+      "Side": "Local",
+      "Table": "ResolutionRow",
+      "BeforeCount": 0,
+      "AfterCount": 0,
+      "Equal": true
+    },
+    {
+      "Side": "Local",
+      "Table": "AuditRow",
+      "BeforeCount": 11,
+      "AfterCount": 11,
+      "Equal": true
+    },
+    {
+      "Side": "Local",
+      "Table": "OperationRow",
+      "BeforeCount": 11,
+      "AfterCount": 11,
+      "Equal": true
+    },
+    {
+      "Side": "Local",
+      "Table": "ProductRow",
+      "BeforeCount": 2,
+      "AfterCount": 2,
+      "Equal": true
+    },
+    {
+      "Side": "Local",
+      "Table": "ExemplarRow",
+      "BeforeCount": 0,
+      "AfterCount": 0,
+      "Equal": true
+    },
+    {
+      "Side": "Remote",
+      "Table": "DmpInbox",
+      "BeforeCount": 11,
+      "AfterCount": 11,
+      "Equal": true
+    },
+    {
+      "Side": "Remote",
+      "Table": "DmpLedgerRow",
+      "BeforeCount": 0,
+      "AfterCount": 0,
+      "Equal": true
+    },
+    {
+      "Side": "Remote",
+      "Table": "DmpMovementRow",
+      "BeforeCount": 1,
+      "AfterCount": 1,
+      "Equal": true
+    },
+    {
+      "Side": "Remote",
+      "Table": "DmpPurchaseRow",
+      "BeforeCount": 0,
+      "AfterCount": 0,
+      "Equal": true
+    },
+    {
+      "Side": "Remote",
+      "Table": "DmpUnitRow",
+      "BeforeCount": 0,
+      "AfterCount": 0,
+      "Equal": true
+    },
+    {
+      "Side": "Remote",
+      "Table": "DmpHoldRow",
+      "BeforeCount": 0,
+      "AfterCount": 0,
+      "Equal": true
+    },
+    {
+      "Side": "Remote",
+      "Table": "DmpSlotRow",
+      "BeforeCount": 1,
+      "AfterCount": 1,
+      "Equal": true
+    },
+    {
+      "Side": "Remote",
+      "Table": "DmpProductRow",
+      "BeforeCount": 2,
+      "AfterCount": 2,
+      "Equal": true
+    },
+    {
+      "Side": "Remote",
+      "Table": "DmpCatalogMaster",
+      "BeforeCount": 2,
+      "AfterCount": 2,
+      "Equal": true
+    },
+    {
+      "Side": "Remote",
+      "Table": "DmpExemplarRow",
+      "BeforeCount": 0,
+      "AfterCount": 0,
+      "Equal": true
+    }
+  ],
+  "Passed": true
+}

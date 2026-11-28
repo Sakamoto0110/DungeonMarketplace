@@ -1,0 +1,19 @@
+{
+  "utc": "2026-11-25T16:36:58.782244+00:00",
+  "publication": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\work\\desktop-publish\\fresh-demo-delivery-20261125-02",
+  "checks": [
+    {
+      "kind": "consumerInputs",
+      "files": 143,
+      "mismatches": [],
+      "manifestSha256": "467D8A6D0D591E1D3371C1CC923A06DD4F47D7ED94EC48F6B2B0621A636D762F"
+    },
+    {
+      "kind": "publication",
+      "files": 76,
+      "mismatches": [],
+      "manifestSha256": "CF8E71FFF1B05A6ADCDCD10DB7BB0AB3CD5E963FC515FF47CF1D5B19EBD1A4B9"
+    }
+  ],
+  "passed": true
+}

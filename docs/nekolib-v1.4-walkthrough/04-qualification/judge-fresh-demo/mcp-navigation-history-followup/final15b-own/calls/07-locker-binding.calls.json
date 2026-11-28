@@ -1,0 +1,59 @@
+[
+  {
+    "Id": "B01-close-current-popup",
+    "Tool": "market_system_menu",
+    "Arguments": {
+      "correlation": "1bb8aa51-b2bb-414e-9d72-b3030134eee9"
+    },
+    "ExpectOk": true,
+    "Expected": {
+      "data.Menu.Open": false
+    }
+  },
+  {
+    "Id": "B02-withdrawal-kind",
+    "Tool": "market_set_field",
+    "Arguments": {
+      "value": "Withdrawal",
+      "correlation": "b3d25c53-fa73-46d6-83e1-a41a26515efb",
+      "target": "history",
+      "field": "kind"
+    },
+    "ExpectOk": true,
+    "Expected": {}
+  },
+  {
+    "Id": "B03-A1-only",
+    "Tool": "market_set_field",
+    "Arguments": {
+      "value": "A1",
+      "correlation": "c1ddeb06-9bad-4309-a059-2177326a9eca",
+      "target": "history",
+      "field": "search"
+    },
+    "ExpectOk": true,
+    "Expected": {}
+  },
+  {
+    "Id": "B04-apply-actual-filter",
+    "Tool": "market_invoke",
+    "Arguments": {
+      "correlation": "199cfca5-9f03-4db1-bdbc-d2d8b8f2ce6f",
+      "command": "history.apply"
+    },
+    "ExpectOk": true,
+    "Expected": {
+      "data.History.Total": 1
+    }
+  },
+  {
+    "Id": "B05-actual-single-unit-binding",
+    "Tool": "market_snapshot",
+    "Arguments": {},
+    "ExpectOk": true,
+    "Expected": {
+      "data.HistoryDisplayBindings.Rows.0.Detail": "Unidade 1: Entregue • preço original 80 • débito 80 • reserva 0 créditos",
+      "data.HistoryDisplayBindings.BoundToActualList": true
+    }
+  }
+]

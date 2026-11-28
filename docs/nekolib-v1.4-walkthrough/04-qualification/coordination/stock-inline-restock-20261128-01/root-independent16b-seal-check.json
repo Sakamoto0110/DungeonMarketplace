@@ -1,0 +1,10 @@
+{
+  "Utc": "2026-11-28T10:06:17.7239979Z",
+  "Passed": true,
+  "Packet": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\qualification\\judge-fresh-demo\\stock-inline-restock-followup\\final16b-own",
+  "Status": "ACCEPTED_SCOPED_FOCUSED16B_WITH_IMMUTABLE16_FUNCTIONAL_EVIDENCE",
+  "EvidenceFiles": 35,
+  "Bindings": 13,
+  "AnnouncedHashes": 3,
+  "Failures": []
+}

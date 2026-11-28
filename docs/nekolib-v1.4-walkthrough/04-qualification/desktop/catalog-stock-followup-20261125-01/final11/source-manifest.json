@@ -1,0 +1,772 @@
+[
+  {
+    "Path": ".gitignore",
+    "Bytes": 60,
+    "Sha256": "794093466C4B609A61F033836BBE672AD14AE060CBBDB83B24005F18B7BC9E28"
+  },
+  {
+    "Path": "contracts\\CURRENT.md",
+    "Bytes": 1811,
+    "Sha256": "449E5340E27B1F353DCA98F497E082C1989C484A4449332F6727559F7287B0F1"
+  },
+  {
+    "Path": "contracts\\decisions-and-roles.md",
+    "Bytes": 5714,
+    "Sha256": "78CC927F8D2C4CEA946337C97B2623CF538AF4334414337FC89470744DEDF32F"
+  },
+  {
+    "Path": "contracts\\domain-and-events.md",
+    "Bytes": 9348,
+    "Sha256": "46CC41054415B25B3F892C053B70CF48E2EBE2FF70E6EF76A27BEFF8BA94D1D9"
+  },
+  {
+    "Path": "contracts\\fixtures\\three-traces.json",
+    "Bytes": 5656,
+    "Sha256": "7EB72A6D69C856FCED81CFF734A2024FB98DF6A052DD2AC5CB65E78ACA575E43"
+  },
+  {
+    "Path": "contracts\\fresh-demo-20261125.md",
+    "Bytes": 3093,
+    "Sha256": "CEF025191C190D79A64359EDB553AC78832EE007D7E4BD71CA0B527F012A636D"
+  },
+  {
+    "Path": "contracts\\public-api.md",
+    "Bytes": 11487,
+    "Sha256": "BDF98AEB413545228A9BB4BFC2E3E10B76ADDBABF54F4CD5741F03CA8B9A8C30"
+  },
+  {
+    "Path": "contracts\\README.md",
+    "Bytes": 4065,
+    "Sha256": "4307DFE842E5C48AE5FFE3E8F728614565C47F72E8536E4BC8CD1DD14E32F68D"
+  },
+  {
+    "Path": "contracts\\v1.1.0\\delta.md",
+    "Bytes": 3371,
+    "Sha256": "BBF784C7F133F2151731D849ADF601C67D5BD952A73A835609549F54C11C3A88"
+  },
+  {
+    "Path": "contracts\\v1.1.0\\persistence-seam.md",
+    "Bytes": 6019,
+    "Sha256": "B10FFA472917397BFD1DB88C72FAD371A51862B5D81201CB97A45A2E3A9DA8F6"
+  },
+  {
+    "Path": "contracts\\v1.1.0\\public-api.md",
+    "Bytes": 9307,
+    "Sha256": "7ECD136C1029D55B80795525AA33F8015DF8DE2F9618535058DC7CBF4925AB95"
+  },
+  {
+    "Path": "contracts\\v1.2.0\\amendments.md",
+    "Bytes": 3069,
+    "Sha256": "7B250815C856B2098748F3F81FDB350BBCAD22D753714EAC09AB1D5E4AC8FB59"
+  },
+  {
+    "Path": "contracts\\v1.2.0\\commit-records.cs.txt",
+    "Bytes": 3048,
+    "Sha256": "7D0940BCB0EC9AE5C4BC6B57590C66AB442AB125D686B1BD043563B1B7B08AEF"
+  },
+  {
+    "Path": "contracts\\v1.2.0\\delta.md",
+    "Bytes": 3614,
+    "Sha256": "573EEE0DA386F1443C1344A32CA42C83C8EC26E3844AD99B0FF50CE0AE60BE3C"
+  },
+  {
+    "Path": "contracts\\v1.2.0\\physical-schema.md",
+    "Bytes": 10742,
+    "Sha256": "AC295B7E419E4CB4D4CAECB07F342246B35688068C96C802505B309C5CA68724"
+  },
+  {
+    "Path": "contracts\\v1.2.0\\public-api.md",
+    "Bytes": 13628,
+    "Sha256": "2CC558BDEB4C07BF1BE3E23929ED6023041F5C60CCFFA3AB688F50560C57F617"
+  },
+  {
+    "Path": "contracts\\v1.2.0\\transaction-map.md",
+    "Bytes": 8915,
+    "Sha256": "29BE24DCB3BB2AF06452E8647F422223049AC2BFCB482F7A342522559E3BA468"
+  },
+  {
+    "Path": "contracts\\v1.2.1\\delta.md",
+    "Bytes": 4555,
+    "Sha256": "5616CA47B5B050341FC2902A792C511E7F62DEAF7192C40F69B91D4460557571"
+  },
+  {
+    "Path": "contracts\\v1.3.0\\amendments.md",
+    "Bytes": 3867,
+    "Sha256": "84563B678E09BAD985977B84AEC2A14268E7D9AF738F4F5DCF9EBB21A51D697C"
+  },
+  {
+    "Path": "contracts\\v1.3.0\\delta.md",
+    "Bytes": 5479,
+    "Sha256": "5908211EB58DEBD58AA5069517D8D73B1F5A46A58DC0CA285A4FBE64E8B17FF0"
+  },
+  {
+    "Path": "contracts\\v1.3.0\\wire-boundary.md",
+    "Bytes": 2907,
+    "Sha256": "3C5CC925B4F9B4392F86C04689D3733D8A13E285295E9935CF5626D08F2C661B"
+  },
+  {
+    "Path": "Directory.Build.props",
+    "Bytes": 595,
+    "Sha256": "9E802DBDF3516FF630A7B4E13372E4743F3B754D9D28D6F2B4AD44FBCED60148"
+  },
+  {
+    "Path": "DungeonMarketplace.sln",
+    "Bytes": 8391,
+    "Sha256": "D59B7EC10C69D7B4F519AE9C7755426515F3FCFB0F9CF4122E6D6118869A7AB8"
+  },
+  {
+    "Path": "global.json",
+    "Bytes": 74,
+    "Sha256": "A2FC42903F6116E827B05C71B1944329E1C9D40BBBCE5A9C9B611934A5F64789"
+  },
+  {
+    "Path": "NuGet.Config",
+    "Bytes": 355,
+    "Sha256": "CB93C65E28718AA9075FCE221E9F9CEA9E72D3FE1B30462383448A591F5B3AA1"
+  },
+  {
+    "Path": "README.md",
+    "Bytes": 10756,
+    "Sha256": "D566485BC499B515F26C9D4AF24FEAB1170E754E894CEC10871CBC3BC28B74CC"
+  },
+  {
+    "Path": "src\\DungeonMarketplace.Core\\CatalogContracts.cs",
+    "Bytes": 2288,
+    "Sha256": "35D506B8CD9DBD4C08C3A5B2563F9273E7FD29A3C32A0FEDC4586BCDBA2ECB8D"
+  },
+  {
+    "Path": "src\\DungeonMarketplace.Core\\CommitContracts.cs",
+    "Bytes": 3048,
+    "Sha256": "7D0940BCB0EC9AE5C4BC6B57590C66AB442AB125D686B1BD043563B1B7B08AEF"
+  },
+  {
+    "Path": "src\\DungeonMarketplace.Core\\Contracts.cs",
+    "Bytes": 10533,
+    "Sha256": "C7288002C4AF70C57A70D64D12333FC69B7380FB9CA35B3D404FAC0102A89BF7"
+  },
+  {
+    "Path": "src\\DungeonMarketplace.Core\\DungeonMarketplace.Core.csproj",
+    "Bytes": 136,
+    "Sha256": "BCE53F73D28A00EB0C148581E67ED15EC97F5712B2A91CDDA2CBD111404A6857"
+  },
+  {
+    "Path": "src\\DungeonMarketplace.Core\\EmulatorDiagnostics.cs",
+    "Bytes": 1439,
+    "Sha256": "CB8816C1586F687438CBDFD88C8DD9A4B18A0859C34A158F472EE742D06BE4CF"
+  },
+  {
+    "Path": "src\\DungeonMarketplace.Core\\IndicatorSignals.cs",
+    "Bytes": 1923,
+    "Sha256": "BC1EEA0793FC0E149DD27544971C4BDEF01459FE253ECF8A31E3BE1AC306F5FF"
+  },
+  {
+    "Path": "src\\DungeonMarketplace.Core\\packages.lock.json",
+    "Bytes": 114,
+    "Sha256": "9C7CDDAC1CBB27BE1AE8DD25F5B540E55F28C56879C06134D191E071B4D3ADE2"
+  },
+  {
+    "Path": "src\\DungeonMarketplace.Desktop\\app.manifest",
+    "Bytes": 727,
+    "Sha256": "F5137F4DD9B2F7D39211947C889B33C9383C05FC9E5AF9A23D3542940965E18D"
+  },
+  {
+    "Path": "src\\DungeonMarketplace.Desktop\\App.xaml",
+    "Bytes": 3963,
+    "Sha256": "08B7F4D676C8F3F1ED4804F9E7CBAC58EFEB244528819173E6AF987B8D16D4A6"
+  },
+  {
+    "Path": "src\\DungeonMarketplace.Desktop\\App.xaml.cs",
+    "Bytes": 25301,
+    "Sha256": "6A0A3AF6BAD04775052356C92F8A8D0674AC984A57079EFF2211FC5E1DDDF950"
+  },
+  {
+    "Path": "src\\DungeonMarketplace.Desktop\\Assets\\Media\\neko-idle-amber-4k60.mp4",
+    "Bytes": 155966270,
+    "Sha256": "6BD37F24391D953C8703F47A7EDA693CD2DA81C0F327BC39F0FEE1C136EFD9CC"
+  },
+  {
+    "Path": "src\\DungeonMarketplace.Desktop\\AuthenticationDialogs.cs",
+    "Bytes": 8041,
+    "Sha256": "8496CA33B680286D779C52447557026423045B9F8ECB0720E48B1CCA2C20D443"
+  },
+  {
+    "Path": "src\\DungeonMarketplace.Desktop\\DemoRuntime.cs",
+    "Bytes": 10493,
+    "Sha256": "DABB2C29EAE56FC622A0904F6F02AFE17D543F76C77F1968E6BAB4E750E0CA08"
+  },
+  {
+    "Path": "src\\DungeonMarketplace.Desktop\\DesktopCampaign.cs",
+    "Bytes": 25571,
+    "Sha256": "767876EEE456E536FC96E3A61C977120239E94650C9E1DDFFD17A93950C049B8"
+  },
+  {
+    "Path": "src\\DungeonMarketplace.Desktop\\DevelopmentFaults.cs",
+    "Bytes": 1029,
+    "Sha256": "68CA276A3444CF7BACA576F3C7E5C282F890888F4187ECCE9787C9B6B8A34E5C"
+  },
+  {
+    "Path": "src\\DungeonMarketplace.Desktop\\DevelopmentPendingBoard.cs",
+    "Bytes": 1028,
+    "Sha256": "3FE3A02E18450DA6E69444611BD878B223162DDAF8A3E020F109CA9791EE57A5"
+  },
+  {
+    "Path": "src\\DungeonMarketplace.Desktop\\DungeonMarketplace.Desktop.csproj",
+    "Bytes": 2249,
+    "Sha256": "1174404982B2F11B2DF30D3BD05871E31808E6CDE794CBA4BA123E1E53ECBCA4"
+  },
+  {
+    "Path": "src\\DungeonMarketplace.Desktop\\EmulatorDiagnosticPanel.cs",
+    "Bytes": 5857,
+    "Sha256": "6E0C07E87EED4AA2189D9E74F047BB3C40A8263084F47332A28B5CCCE32D1D3A"
+  },
+  {
+    "Path": "src\\DungeonMarketplace.Desktop\\FunctionalCampaign.Adverse.cs",
+    "Bytes": 7899,
+    "Sha256": "DAC7F75EF6B5A3D42C2E60AD9BD7F4D901499C53942AE635F96644D58A11CE7E"
+  },
+  {
+    "Path": "src\\DungeonMarketplace.Desktop\\FunctionalCampaign.Authentication.cs",
+    "Bytes": 1629,
+    "Sha256": "0BDAF680077ACF7087FB0A7D1C7CA11C1E920CE4CAA71154CFAFB361730049C0"
+  },
+  {
+    "Path": "src\\DungeonMarketplace.Desktop\\FunctionalCampaign.CatalogPreparation.cs",
+    "Bytes": 21429,
+    "Sha256": "D97E3A6FAA6986E42F214494F9B4F492DBE7BABE3E613EA4A4799529E0D7140B"
+  },
+  {
+    "Path": "src\\DungeonMarketplace.Desktop\\FunctionalCampaign.cs",
+    "Bytes": 21438,
+    "Sha256": "9739EDEBF8FEBCDDF33094EAC2076EF67FC8A41C87AA927C81EBE3AD1EB1DC9F"
+  },
+  {
+    "Path": "src\\DungeonMarketplace.Desktop\\FunctionalCampaign.FaultGates.cs",
+    "Bytes": 2165,
+    "Sha256": "74C3E47F7E53589D230EA68927ACEECEDF0E7DF88A1C6F8C9EB04BD2DC737F96"
+  },
+  {
+    "Path": "src\\DungeonMarketplace.Desktop\\FunctionalCampaign.Idle.cs",
+    "Bytes": 5023,
+    "Sha256": "7BA4067E38483E2064F35026390F08A9E893ACB35BCC5084987E5410BD56E7B2"
+  },
+  {
+    "Path": "src\\DungeonMarketplace.Desktop\\FunctionalCampaign.IdleStaff.cs",
+    "Bytes": 4957,
+    "Sha256": "E68CC7539E7D1578ECB08539EE844F7064B168F38D8174CEC191FE05C195A2B3"
+  },
+  {
+    "Path": "src\\DungeonMarketplace.Desktop\\FunctionalCampaign.LatePurchase.cs",
+    "Bytes": 4866,
+    "Sha256": "C1C08EED94B21BEB3FC02ACCD1BB5691BEFBD3154E721B60C4C844CDE10C9BFF"
+  },
+  {
+    "Path": "src\\DungeonMarketplace.Desktop\\FunctionalCampaign.NavigationErrors.cs",
+    "Bytes": 4370,
+    "Sha256": "F208C456CDBDF56BA0C3EBFCF290E5E52A71614549C9BBFAFD05F6D2ABFE0AD2"
+  },
+  {
+    "Path": "src\\DungeonMarketplace.Desktop\\FunctionalCampaign.Operations.cs",
+    "Bytes": 6448,
+    "Sha256": "E69777D4C31474124FDEB276652633991FC49090ECCEB8B69E1563FBEBF1C2CE"
+  },
+  {
+    "Path": "src\\DungeonMarketplace.Desktop\\FunctionalCampaign.OperatorFollowup.cs",
+    "Bytes": 14343,
+    "Sha256": "B16E06DB73376249B543B1100B47362810017D7F9916C46569CA1E637F1300F5"
+  },
+  {
+    "Path": "src\\DungeonMarketplace.Desktop\\FunctionalCampaign.OperatorValidation.cs",
+    "Bytes": 9653,
+    "Sha256": "700FD148887D4BE463BE0F046642199FF46F7EBB68CFA6D6F677599362A8E5D4"
+  },
+  {
+    "Path": "src\\DungeonMarketplace.Desktop\\FunctionalCampaign.PcbVisual.cs",
+    "Bytes": 3092,
+    "Sha256": "72E9795A5DB95EB604187D87F58D6FCB9BB489A17FDDF9D1B9302D469AF3CFE5"
+  },
+  {
+    "Path": "src\\DungeonMarketplace.Desktop\\FunctionalCampaign.PendingCrash.cs",
+    "Bytes": 4961,
+    "Sha256": "EA2482EF762250C9D8769A2ECB8EDD40D71929CEE100B368CBD93340FE517E17"
+  },
+  {
+    "Path": "src\\DungeonMarketplace.Desktop\\FunctionalCampaign.Process.cs",
+    "Bytes": 2142,
+    "Sha256": "78A862439327CD9B01C6AD6D2810F26628AE0ABF5FEAE082E308A09069C552F4"
+  },
+  {
+    "Path": "src\\DungeonMarketplace.Desktop\\FunctionalCampaign.ReceiveClassification.cs",
+    "Bytes": 5672,
+    "Sha256": "FA7587EF58B492A590DFA33F73F4D446747FAFD3D41410E8746D97A76EE7F1F0"
+  },
+  {
+    "Path": "src\\DungeonMarketplace.Desktop\\FunctionalCampaign.Staff.cs",
+    "Bytes": 3552,
+    "Sha256": "22F340EA17F2BE82AD335B4E45FEDD449C9D63E57E9D11E068754D335BD7C474"
+  },
+  {
+    "Path": "src\\DungeonMarketplace.Desktop\\FunctionalCampaign.StatusNative.cs",
+    "Bytes": 9594,
+    "Sha256": "F208911377ADE01599D4FCCD1F7C881465B7D4CAFBCC8593821D44C80A223112"
+  },
+  {
+    "Path": "src\\DungeonMarketplace.Desktop\\FunctionalCampaign.StockFreshness.cs",
+    "Bytes": 6572,
+    "Sha256": "60ED037FAB5562FE4405E48690A15C3BA9A6211288C64EBDAF6DB941CBB4D4D0"
+  },
+  {
+    "Path": "src\\DungeonMarketplace.Desktop\\FunctionalCampaign.Surfaces.cs",
+    "Bytes": 4466,
+    "Sha256": "5782C8ACA8A3F029F5E319A3104072223CD432A2996EAC8C9E951E29E039C6D4"
+  },
+  {
+    "Path": "src\\DungeonMarketplace.Desktop\\FunctionalCampaign.Ui.cs",
+    "Bytes": 8624,
+    "Sha256": "AFA2142CF61DFF0CCCFA0DA5CE9F9487E2AFB0B43469786A8BA3F2C938811D97"
+  },
+  {
+    "Path": "src\\DungeonMarketplace.Desktop\\HomePage.cs",
+    "Bytes": 2526,
+    "Sha256": "EF84AD7809FB7DD2E2B3476D07869B9E8D193A5501AD68D2BD447ECBA537C253"
+  },
+  {
+    "Path": "src\\DungeonMarketplace.Desktop\\IdlePage.cs",
+    "Bytes": 8314,
+    "Sha256": "3EED3B65FA2CCF146874B775D6A99C1C0E22331895BB3E2AE6667451CA56AA2D"
+  },
+  {
+    "Path": "src\\DungeonMarketplace.Desktop\\IdleWakeReview.cs",
+    "Bytes": 2804,
+    "Sha256": "88410C92E248563A26D1F436726B9EB1AE0C1AA8A0622B00DF923B0DD5FE2166"
+  },
+  {
+    "Path": "src\\DungeonMarketplace.Desktop\\InteractionDesign.cs",
+    "Bytes": 3618,
+    "Sha256": "6EB11FE9EFE92203CFD77306CE7C1D75ED7E09066CC32BFAED00A348ACB2D4E8"
+  },
+  {
+    "Path": "src\\DungeonMarketplace.Desktop\\LockerPage.cs",
+    "Bytes": 23570,
+    "Sha256": "A90007A529A74186EB0EE172EDF8322C6235E5B708BB8A8303D656815EAF182D"
+  },
+  {
+    "Path": "src\\DungeonMarketplace.Desktop\\MainWindow.xaml",
+    "Bytes": 6225,
+    "Sha256": "AC9B9FD37EBB874C1AE282A4701789C326E947DF4237844811B00587C06223E2"
+  },
+  {
+    "Path": "src\\DungeonMarketplace.Desktop\\MainWindow.xaml.cs",
+    "Bytes": 17598,
+    "Sha256": "23D2FAB5D968C843A081CEBB8B933A551D8518F922676E5909BFED1BE8279CD3"
+  },
+  {
+    "Path": "src\\DungeonMarketplace.Desktop\\MarketplacePages.cs",
+    "Bytes": 7635,
+    "Sha256": "67E8FDFB3E03660282DFC6EEEC20CF9DA35633B420A1030D80C30ABC1A6B0E14"
+  },
+  {
+    "Path": "src\\DungeonMarketplace.Desktop\\MarketplaceViewModel.cs",
+    "Bytes": 8518,
+    "Sha256": "521B3348EFAB3A48AA186B1E2A6945A174BDE895E2ECD60984A20F423312C47B"
+  },
+  {
+    "Path": "src\\DungeonMarketplace.Desktop\\OperationsRuntime.cs",
+    "Bytes": 14911,
+    "Sha256": "8F420D07EB598055ADF34E6E0526AF02227C1850DB7BB5540EA3B04F57EACDBF"
+  },
+  {
+    "Path": "src\\DungeonMarketplace.Desktop\\packages.lock.json",
+    "Bytes": 27156,
+    "Sha256": "5318B23EC4D87D6360C96ED285BB39614902371A016A19C1D2E432ECD82102D5"
+  },
+  {
+    "Path": "src\\DungeonMarketplace.Desktop\\QualificationSurfaces.cs",
+    "Bytes": 2298,
+    "Sha256": "FBAB2ADB38E8AE45DF081C6DE0BDEBD3D106AFD03E3FD1E94FC9A867193E0A5C"
+  },
+  {
+    "Path": "src\\DungeonMarketplace.Desktop\\ReadOnlyFinalViews.cs",
+    "Bytes": 3223,
+    "Sha256": "C69381C4BE0A18B050C0BD864BBD5E142DB79046BA9511FFC79CE2E1183142FA"
+  },
+  {
+    "Path": "src\\DungeonMarketplace.Desktop\\SpringPage.cs",
+    "Bytes": 23141,
+    "Sha256": "16531CA9A7915BFCE2F9A4108BBEBD8653C182619A6408D00E4602BAEC2D8DC8"
+  },
+  {
+    "Path": "src\\DungeonMarketplace.Desktop\\StaffCatalogPanel.cs",
+    "Bytes": 16462,
+    "Sha256": "014E57768DBEAA93715405A2C2146BD73D880D63FA5E4B57FD54DA365D49522E"
+  },
+  {
+    "Path": "src\\DungeonMarketplace.Desktop\\StaffPage.cs",
+    "Bytes": 23741,
+    "Sha256": "4D80521A5855F0A511BA734BF502E6558E95E1C6904793B5D45A29F254457450"
+  },
+  {
+    "Path": "src\\DungeonMarketplace.Desktop\\StaffStockPanel.cs",
+    "Bytes": 20440,
+    "Sha256": "435CEA640E896491947A18D0C1D3C39480F813A24AC8D78546689CAECADF322B"
+  },
+  {
+    "Path": "src\\DungeonMarketplace.Desktop\\SupervisorStatusReader.cs",
+    "Bytes": 2543,
+    "Sha256": "863396DE066D7B4952E0EE8A8E26A6B3159F22BE95D6CB0F2A67A2D65806B622"
+  },
+  {
+    "Path": "src\\DungeonMarketplace.Desktop\\TerminalDesign.cs",
+    "Bytes": 2199,
+    "Sha256": "82356D9AF666F5FFFD37956647D3FCB58C334FDD26E167D6F341ABEFDB96CA7D"
+  },
+  {
+    "Path": "src\\DungeonMarketplace.Desktop\\VisualMediaCampaign.cs",
+    "Bytes": 6206,
+    "Sha256": "B89400D6525C59DE9B62CB3408310E10A924DE4C82F311B8BDE3342B1A4BFF30"
+  },
+  {
+    "Path": "src\\DungeonMarketplace.Integrations\\CatalogMediaCache.cs",
+    "Bytes": 9005,
+    "Sha256": "E5400340D9CF870455DDAC2A175431CC53993B544CAF7EE7750265D904E42EF1"
+  },
+  {
+    "Path": "src\\DungeonMarketplace.Integrations\\DndCatalogSource.cs",
+    "Bytes": 13509,
+    "Sha256": "EF6019B794030CBF3F2838B9B16E3D599F41CA7A75A9E55F2786687F1EDD292D"
+  },
+  {
+    "Path": "src\\DungeonMarketplace.Integrations\\DungeonMarketplace.Integrations.csproj",
+    "Bytes": 406,
+    "Sha256": "90A937B86DDC0153F46517123038BAC26752BCEDE5D925F8FDBCF85CAE2F8A78"
+  },
+  {
+    "Path": "src\\DungeonMarketplace.Integrations\\packages.lock.json",
+    "Bytes": 11170,
+    "Sha256": "FAF853A2FE1291F1E6759B0A8E9E2CC662EA7177E3C4FCAA87571DEA18B15ABD"
+  },
+  {
+    "Path": "src\\DungeonMarketplace.Integrations\\PcbCodecs.cs",
+    "Bytes": 5649,
+    "Sha256": "939E2A66FA832C4EF1CF3D98D5EFFA0B17254B69F92FEB9E556E4603F36AFBFB"
+  },
+  {
+    "Path": "src\\DungeonMarketplace.Integrations\\SerialControllerAdapter.cs",
+    "Bytes": 29371,
+    "Sha256": "38937DB50BA5CBDC2F8C642CCA966FFB1B776C1C9C9FA1525C155BC8645BA75C"
+  },
+  {
+    "Path": "src\\DungeonMarketplace.Integrations\\SerialPairProbe.cs",
+    "Bytes": 2145,
+    "Sha256": "B5C22D4E665A4E1C200BBC005A82045EC38F808A3DC6FBA8EAA1E662621EE40C"
+  },
+  {
+    "Path": "src\\DungeonMarketplace.Persistence\\AccessStore.cs",
+    "Bytes": 25180,
+    "Sha256": "22C83B94BAB5D8A8E8DC899C304FB755E6471D0BDF2027E1DE0409C6728F2F35"
+  },
+  {
+    "Path": "src\\DungeonMarketplace.Persistence\\CatalogPersistence.cs",
+    "Bytes": 6131,
+    "Sha256": "BCD1AC8D9CBAA8E4C59DC57B0012E9F6DEFAF0921B3B664E3715EE367265D5EB"
+  },
+  {
+    "Path": "src\\DungeonMarketplace.Persistence\\DungeonMarketplace.Persistence.csproj",
+    "Bytes": 535,
+    "Sha256": "A67E1B310F7EC8728B18EC6D0CFFCF9EF02FD0BEFB0E5CB2E8E2E87BC5F8430D"
+  },
+  {
+    "Path": "src\\DungeonMarketplace.Persistence\\FreshDemoProvisioner.cs",
+    "Bytes": 5477,
+    "Sha256": "C80E9447CA0F89FA364A6E2D57D08F23226943AFAA48789015AB3E068A1FBE44"
+  },
+  {
+    "Path": "src\\DungeonMarketplace.Persistence\\IdentityKeys.cs",
+    "Bytes": 7201,
+    "Sha256": "8C4BF5FAD472E1D3437EA13849C00DB0012026692D5C6610ACDCFD8A36E8242F"
+  },
+  {
+    "Path": "src\\DungeonMarketplace.Persistence\\Marketplace.EmulatorDiagnostics.cs",
+    "Bytes": 11647,
+    "Sha256": "9075AEFEFBCA7870A24C70FD86559935F567B9F5923838099FBDA9FD802CCEFC"
+  },
+  {
+    "Path": "src\\DungeonMarketplace.Persistence\\Marketplace.Fulfillment.cs",
+    "Bytes": 33133,
+    "Sha256": "25632C897F7031B974259852391A17DBD36270FD24384C0550FAD464E741AE52"
+  },
+  {
+    "Path": "src\\DungeonMarketplace.Persistence\\Marketplace.Identity.cs",
+    "Bytes": 13405,
+    "Sha256": "45C50B9906AE30FAB4920CCD877899DE4251B6770FA287BC88537C81CF4722D0"
+  },
+  {
+    "Path": "src\\DungeonMarketplace.Persistence\\Marketplace.IndicatorSignals.cs",
+    "Bytes": 10280,
+    "Sha256": "5C4290658DB527A74EF61BF5552993C9F2545A784C7D27857332723C4796B98C"
+  },
+  {
+    "Path": "src\\DungeonMarketplace.Persistence\\Marketplace.Inventory.cs",
+    "Bytes": 18704,
+    "Sha256": "49A7EEC0A802AF2C8C3813D8FEE58C00973136632ED6A9A50C6549CD6784FDC9"
+  },
+  {
+    "Path": "src\\DungeonMarketplace.Persistence\\Marketplace.Operations.cs",
+    "Bytes": 4902,
+    "Sha256": "85EBE418F4589B20166D7E5E69FFF5DF9C177E79EA5CC134CCC3582C15DBDEC9"
+  },
+  {
+    "Path": "src\\DungeonMarketplace.Persistence\\Marketplace.PhysicalPositions.cs",
+    "Bytes": 2992,
+    "Sha256": "D683C94E10D5C57413B931252C96E863080ECCDFA5A065DFFD19993B97E0BB50"
+  },
+  {
+    "Path": "src\\DungeonMarketplace.Persistence\\Marketplace.SyncControl.cs",
+    "Bytes": 1827,
+    "Sha256": "D57C3C36A3673BDB2E100F3D7AE0BF198A38FE404FEB63E9177920AD8E64908A"
+  },
+  {
+    "Path": "src\\DungeonMarketplace.Persistence\\Marketplace.Validation.cs",
+    "Bytes": 3943,
+    "Sha256": "59D903D094BC7D297A5F15F029E7730E9821E9894C2D8330698948508E57E614"
+  },
+  {
+    "Path": "src\\DungeonMarketplace.Persistence\\Marketplace.Wallet.cs",
+    "Bytes": 6652,
+    "Sha256": "8C0835801250AD82A0B3E29FA689112076651A61EC5A7E36090E017900CBE04B"
+  },
+  {
+    "Path": "src\\DungeonMarketplace.Persistence\\packages.lock.json",
+    "Bytes": 11847,
+    "Sha256": "1CB1D087A38C4B18D8CF891E12D632E4195176FDCFC607F70F7FC3D95DE98D35"
+  },
+  {
+    "Path": "src\\DungeonMarketplace.Persistence\\Schema\\AccessUpgradeV2.sql",
+    "Bytes": 1236,
+    "Sha256": "D879B6131198F1C0B32E3B6A7A9EFBCB2963F1C93B6264320D42D1005699EEF8"
+  },
+  {
+    "Path": "src\\DungeonMarketplace.Persistence\\Schema\\AccessV1.sql",
+    "Bytes": 8455,
+    "Sha256": "A04FF049D8899074F019617E251C2AAA7836A616F66262B676F9535F6B87BC5F"
+  },
+  {
+    "Path": "src\\DungeonMarketplace.Persistence\\Schema\\AccessV2.sql",
+    "Bytes": 9691,
+    "Sha256": "ACF8B4F7A36A62E26CB39B4520B13EFFDC2CC87C81EC240740B263E0FB86408C"
+  },
+  {
+    "Path": "src\\DungeonMarketplace.Persistence\\Schema\\CatalogSchemaRows.cs",
+    "Bytes": 1213,
+    "Sha256": "8FF2DA681AAA98011CEEAB9C6ABBD5BF636ABE7B552854C70094451DFB350C8F"
+  },
+  {
+    "Path": "src\\DungeonMarketplace.Persistence\\Schema\\RowModels.cs",
+    "Bytes": 9817,
+    "Sha256": "2F33246CC4466C7E369B54CE8B46835DA29245AA79799B81A7598B3C339C3510"
+  },
+  {
+    "Path": "src\\DungeonMarketplace.Persistence\\Schema\\SqlUpgradeV2.sql",
+    "Bytes": 1322,
+    "Sha256": "DE41380002AEB4F91D449F8BB2DAB3EC8E367951F68C3CDB23C1242FBF074D5A"
+  },
+  {
+    "Path": "src\\DungeonMarketplace.Persistence\\Schema\\SqlV1.sql",
+    "Bytes": 8017,
+    "Sha256": "BC9F8A6D03F920F282BB7CA625A124F429BD54E695DF444260B1D924C6810100"
+  },
+  {
+    "Path": "src\\DungeonMarketplace.Persistence\\Schema\\SqlV2.sql",
+    "Bytes": 9339,
+    "Sha256": "03DD8A702A9C564C2A6684A9A0FC2598377C86611755F0B46F7C7B3738554DB8"
+  },
+  {
+    "Path": "src\\DungeonMarketplace.Persistence\\SqlCatalogVariants.cs",
+    "Bytes": 3776,
+    "Sha256": "3383A38EB38984E9934D0B356CF97A9E66E808313984A14863CEE54BD4F915A9"
+  },
+  {
+    "Path": "src\\DungeonMarketplace.Persistence\\SqlEventSink.cs",
+    "Bytes": 22309,
+    "Sha256": "D841E032ADBF32A99AD46111F6DE6C1D2A9DCB3EEAAA0DF9435826C9D3AD8F3E"
+  },
+  {
+    "Path": "src\\DungeonMarketplace.Persistence\\SqlSchemaMaintenance.cs",
+    "Bytes": 3017,
+    "Sha256": "0E6A413EF27B1FE7DE2D77A609E695591BB4CE9F010BF9F3B2BC344966A41534"
+  },
+  {
+    "Path": "src\\DungeonMarketplace.Persistence\\SyncService.cs",
+    "Bytes": 16484,
+    "Sha256": "A68BEC508F98CDCF025BE3C80E29F939EC79199CE4DBC1754AE07B33C29974DA"
+  },
+  {
+    "Path": "src\\DungeonMarketplace.Persistence\\TerminalWriterLease.cs",
+    "Bytes": 2375,
+    "Sha256": "706E39E20AF8B2929F1C399BE6A57C5809E231C27A53C463B9CD4B6AEF76020E"
+  },
+  {
+    "Path": "tests\\DungeonMarketplace.Core.Data.Tests\\CodecQualification.cs",
+    "Bytes": 5388,
+    "Sha256": "5287E6CBC24D73A68A2968A3F1D2CEFD240B59B6A62FBCFCFEF3AF1B0DBBE1DF"
+  },
+  {
+    "Path": "tests\\DungeonMarketplace.Core.Data.Tests\\DungeonMarketplace.Core.Data.Tests.csproj",
+    "Bytes": 402,
+    "Sha256": "2C5D85B0577D68A299AFC4C1C5A294361054C13F3C3E20FCBA3AAB495C167D21"
+  },
+  {
+    "Path": "tests\\DungeonMarketplace.Core.Data.Tests\\Infrastructure.cs",
+    "Bytes": 16199,
+    "Sha256": "192F07939B1A7C23D0A5E4AB7F5EBAEC5BE81A16ED2B218835CF1BD5F4226E9C"
+  },
+  {
+    "Path": "tests\\DungeonMarketplace.Core.Data.Tests\\packages.lock.json",
+    "Bytes": 23150,
+    "Sha256": "4108544584A05C812E81AAA873FBDD26156AB7059E6D4F51DE9B0285A3E230AC"
+  },
+  {
+    "Path": "tests\\DungeonMarketplace.Core.Data.Tests\\Program.cs",
+    "Bytes": 8241,
+    "Sha256": "89EC030D8DCF0C1EEAED869A496C38502F6C3C40BA83862228D514B23CE81E26"
+  },
+  {
+    "Path": "tests\\DungeonMarketplace.Core.Data.Tests\\Scenarios.Backlog.cs",
+    "Bytes": 12459,
+    "Sha256": "28FCA946F0D439217E834A54F58644791811149B31481DF559AAC4F47A1AA7EF"
+  },
+  {
+    "Path": "tests\\DungeonMarketplace.Core.Data.Tests\\Scenarios.CatalogUpgrade.cs",
+    "Bytes": 11611,
+    "Sha256": "212E2F508E3BA5039F111A87BC8E70581AF6E6B6AC62406D433D8906E94D9B87"
+  },
+  {
+    "Path": "tests\\DungeonMarketplace.Core.Data.Tests\\Scenarios.cs",
+    "Bytes": 9153,
+    "Sha256": "AB721F96A3043C109F746254910BC632804631F5AF7A4F79E1007CA6F43B5518"
+  },
+  {
+    "Path": "tests\\DungeonMarketplace.Core.Data.Tests\\Scenarios.Emulator.cs",
+    "Bytes": 13573,
+    "Sha256": "C2648E833101156997C883EEDC2FD6D1E620142AAC12CDB2F82F1446C172C8D3"
+  },
+  {
+    "Path": "tests\\DungeonMarketplace.Core.Data.Tests\\Scenarios.EmulatorDiagnostics.cs",
+    "Bytes": 15947,
+    "Sha256": "5CAE6037C5C28F1453F81EC2FD94093CC8FDA4752D30B6F326928BACAC61D1FA"
+  },
+  {
+    "Path": "tests\\DungeonMarketplace.Core.Data.Tests\\Scenarios.Flow.cs",
+    "Bytes": 31078,
+    "Sha256": "706CC1BCD1DEC451176BCBFB64DDF8D7D122705F3DD2684984F3C96779ABC128"
+  },
+  {
+    "Path": "tests\\DungeonMarketplace.Core.Data.Tests\\Scenarios.Http.cs",
+    "Bytes": 16398,
+    "Sha256": "6E657E4E7947AA8D62DA0FFE2E10D08ED7D24DD7DE4A72CB1B2D8F598896348A"
+  },
+  {
+    "Path": "tests\\DungeonMarketplace.Core.Data.Tests\\Scenarios.Identity.cs",
+    "Bytes": 18415,
+    "Sha256": "70A2D3939C6D5D5742769A896A76703DCEF768DBDBCE36ABCEF9723593CFEB79"
+  },
+  {
+    "Path": "tests\\DungeonMarketplace.Core.Data.Tests\\Scenarios.Indicator.cs",
+    "Bytes": 10840,
+    "Sha256": "78D47F52A72820EAE4416D7A1C4D2EA531837EA77F01CFF46D19EB15F2A45560"
+  },
+  {
+    "Path": "tests\\DungeonMarketplace.Core.Data.Tests\\Scenarios.Serial.cs",
+    "Bytes": 15496,
+    "Sha256": "05758533839818395601934CCEF4A2F81398CBE50B2FCDC187041A11607BF857"
+  },
+  {
+    "Path": "tests\\DungeonMarketplace.Core.Data.Tests\\Scenarios.SerialState.cs",
+    "Bytes": 2935,
+    "Sha256": "A0E067A3C4E0C312C8289964750B71792E4A7B77AE49B17151A67E72F1A5B42D"
+  },
+  {
+    "Path": "tests\\DungeonMarketplace.Core.Data.Tests\\Scenarios.Sync.cs",
+    "Bytes": 28062,
+    "Sha256": "2B28DA2A306B02B15FE721DC2A0EDD4771B902647A49F26CBC5D1A619D144BCB"
+  },
+  {
+    "Path": "tests\\DungeonMarketplace.Core.Data.Tests\\SerialSubstitutePeer.cs",
+    "Bytes": 4247,
+    "Sha256": "BBB49F2A7158FB9158DD5BB2D61B40060338D62B9C143E16189FF960FBA7D073"
+  },
+  {
+    "Path": "tools\\DungeonMarketplace.FoundationProbe\\DungeonMarketplace.FoundationProbe.csproj",
+    "Bytes": 414,
+    "Sha256": "2D1406829D907053F02003D9CE566B4539600482D1D6500143B7FEC837A05E07"
+  },
+  {
+    "Path": "tools\\DungeonMarketplace.FoundationProbe\\packages.lock.json",
+    "Bytes": 11774,
+    "Sha256": "EA11DCC82F76A89750E321E1706806F299852DF810DB8F01B8304133274A1F92"
+  },
+  {
+    "Path": "tools\\DungeonMarketplace.FoundationProbe\\Program.cs",
+    "Bytes": 1488,
+    "Sha256": "0A6A544A8C2F53A9F4BD1D466115C19717F239E338CDC7DF19AB3BA0F9E8322C"
+  },
+  {
+    "Path": "tools\\DungeonMarketplace.FoundationProbe\\ProviderChecks.cs",
+    "Bytes": 10960,
+    "Sha256": "D2792384E8341793DA8A7036E1F0C28693979B407C9861F5AE8ABCE248902665"
+  },
+  {
+    "Path": "tools\\DungeonMarketplace.FoundationProbe\\SqlProvisioner.cs",
+    "Bytes": 5925,
+    "Sha256": "1D66FA8A6857FDD7DA19384B4EFA743782FE3626C83A976ABB7F8001C1F8BAD6"
+  },
+  {
+    "Path": "tools\\DungeonMarketplace.FoundationProbe\\WpfSmokeRunner.cs",
+    "Bytes": 12584,
+    "Sha256": "5CBF855B5FA3221BD99D9218A6553F7C018EE63A4EA99A11344ED0B6E6506515"
+  },
+  {
+    "Path": "tools\\DungeonMarketplace.FunctionalProbe\\DungeonMarketplace.FunctionalProbe.csproj",
+    "Bytes": 444,
+    "Sha256": "B3688795B0359E1954B3C67F30E6A873C7DAE0A703D5C2407757429454BF0223"
+  },
+  {
+    "Path": "tools\\DungeonMarketplace.FunctionalProbe\\packages.lock.json",
+    "Bytes": 12807,
+    "Sha256": "8F1A0BC11870710FE31FEF97DD0AC1F5BFA5503457B92581DA231A033D29B522"
+  },
+  {
+    "Path": "tools\\DungeonMarketplace.FunctionalProbe\\Program.cs",
+    "Bytes": 8046,
+    "Sha256": "0BA04DDE2424CC04DE884A8E769CDFBCD1B0999F7B10BD318303A0723D6D301C"
+  },
+  {
+    "Path": "tools\\inspect-core-data-closure.ps1",
+    "Bytes": 4931,
+    "Sha256": "C8A98B5237A6D3E4414177A4C9318283F030C8BB8485B2B12292E7D2DDEBA03F"
+  },
+  {
+    "Path": "tools\\observe-core-data-runtime.ps1",
+    "Bytes": 3786,
+    "Sha256": "17727DFC74D326D6A12A3959914EE1F31CCA632A860C3832BBD444E24A97AA4A"
+  },
+  {
+    "Path": "tools\\publish-integrations.ps1",
+    "Bytes": 2103,
+    "Sha256": "4E1E9E35FB242C37909F6540D0EBC8E9B33C0B14F0A81941BE9D737AEFC51F22"
+  },
+  {
+    "Path": "tools\\qualify-core-data.ps1",
+    "Bytes": 2733,
+    "Sha256": "654224AA66531BC9321006EA0AEE047BF5097271B46F2C60F0BEE712AB6E77F3"
+  },
+  {
+    "Path": "tools\\qualify-foundation.ps1",
+    "Bytes": 1963,
+    "Sha256": "3CD124B0DD403F3CD01C268FA4D1A55802B469C97B0A03FBE2B291CA8F34E3A6"
+  },
+  {
+    "Path": "tools\\start-fresh-demo.ps1",
+    "Bytes": 8969,
+    "Sha256": "54CDE6B2537F681DD96CD0C3968B6E6F935CE4A8EFBFCB7829730D95D4C10B82"
+  }
+]

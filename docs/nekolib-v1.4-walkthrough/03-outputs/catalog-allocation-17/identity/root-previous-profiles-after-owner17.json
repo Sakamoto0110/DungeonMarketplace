@@ -1,0 +1,67 @@
+{
+  "Utc": "2026-11-28T12:08:11.2981197Z",
+  "Passed": true,
+  "Scope": "Root hash-only untouched original/protected-file check after owner17 QA; no provider, decryption, app or SQL query.",
+  "Checks": [
+    {
+      "Scope": "Original prepared current-before17 baseline",
+      "Path": "installation.json",
+      "Passed": true
+    },
+    {
+      "Scope": "Original prepared current-before17 baseline",
+      "Path": "marketplace.accdb",
+      "Passed": true
+    },
+    {
+      "Scope": "Original prepared current-before17 baseline",
+      "Path": "pcb-a-journal.json",
+      "Passed": true
+    },
+    {
+      "Scope": "Original prepared current-before17 baseline",
+      "Path": "pcb-b-journal.json",
+      "Passed": true
+    },
+    {
+      "Scope": "Original prepared current-before17 baseline",
+      "Path": "fresh-demo.dpapi",
+      "Passed": true
+    },
+    {
+      "Scope": "Original prepared current-before17 baseline",
+      "Path": "identity.dpapi",
+      "Passed": true
+    },
+    {
+      "Scope": "functional-history-20261128-01",
+      "Path": "fresh-demo.dpapi",
+      "Passed": true
+    },
+    {
+      "Scope": "functional-history-20261128-01",
+      "Path": "identity.dpapi",
+      "Passed": true
+    },
+    {
+      "Scope": "functional-history-20261128-01",
+      "Path": "synthetic-account.dpapi",
+      "Passed": true
+    },
+    {
+      "Scope": "functional-popup-accounts-20261128-01",
+      "Path": "fresh-demo.dpapi",
+      "Passed": true
+    },
+    {
+      "Scope": "functional-popup-accounts-20261128-01",
+      "Path": "identity.dpapi",
+      "Passed": true
+    },
+    {
+      "Scope": "functional-popup-accounts-20261128-01",
+      "Path": "synthetic-account.dpapi",
+      "Passed": true
+    }
+  ]
+}

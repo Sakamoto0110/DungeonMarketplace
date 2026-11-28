@@ -1,0 +1,14 @@
+{
+  "Scenario": "purchase",
+  "Passed": false,
+  "Utc": "2026-11-25T13:23:42.112129+00:00",
+  "ElapsedMs": 1066,
+  "Pid": 32260,
+  "SafeError": "CampaignAssertion",
+  "Assertion": "Three Spring units fulfilled",
+  "ConsumerFrames": [
+    "DesktopCampaign.Require",
+    "\u003CRunAsync\u003Ed__0.MoveNext"
+  ],
+  "Cases": []
+}
