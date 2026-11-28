@@ -85,7 +85,8 @@ public sealed class DemoRuntime : IAsyncDisposable
                 var pathFile = Path.Combine(directory, "emulator-release-path.txt");
                 if (File.Exists(pathFile)) executable = (await File.ReadAllTextAsync(pathFile)).Trim();
                 var anchor = new ProcessSerialAnchor(emulatorPid.Value, executable, "6B84A438463833AD76438AC0F63C675B8F6F2945AD9DA16C8B64E922638C5477");
-                serial = new SerialControllerAdapter([new("PCB-A", "COM6", Path.Combine(directory, "pcb-a-journal.json")), new("PCB-B", "COM3", Path.Combine(directory, "pcb-b-journal.json"))], anchor);
+                var connections = await ControllerConnectionSettings.LoadAsync(directory);
+                serial = new SerialControllerAdapter(connections.Boards(directory), anchor);
                 serial.OutsideLocalTransaction = () => store.ActiveTransactions == 0;
                 serial.Observe = transportObserver;
             }

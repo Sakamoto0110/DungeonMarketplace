@@ -25,9 +25,10 @@ internal static class Program
         var serialSubstitutes=args.Length==2&&args[1]=="--serial-substitutes";
         var emulator=args.Length==3&&args[1]=="--emulator";
         var integrations=args.Length==3&&args[1]=="--integrations";
+        var controllerConnections=args.Length==3&&args[1]=="--controller-connections";
         var freshCases=args.Length==3&&args[1]=="--fresh-cases";
         var freshDemo=args.Length==2&&args[1]=="--fresh-demo"||freshCases;
-        var runName=args.Length==1||integrationData||httpFixtures||codecs||pairs||serialSubstitutes||emulator||integrations||freshDemo?args[0]:"";
+        var runName=args.Length==1||integrationData||httpFixtures||codecs||pairs||serialSubstitutes||emulator||integrations||freshDemo||controllerConnections?args[0]:"";
         if(!Regex.IsMatch(runName,"^[a-zA-Z0-9-]{1,48}$")){Console.WriteLine("Pass one fresh run identifier.");return 2;}
         var project=Path.GetFullPath(Directory.GetCurrentDirectory());
         var output=Path.Combine(project,"qualification","core-data",runName);var work=Path.Combine(project,"work","core-data",runName);
@@ -42,6 +43,11 @@ internal static class Program
         {
             try{var evidence=CodecQualification.Run();await File.WriteAllTextAsync(Path.Combine(output,"results.json"),JsonSerializer.Serialize(new{RunId=runName,GeneratedUtc=DateTimeOffset.UtcNow,RunComplete=true,ExpectedCases=1,Passed=true,Cases=new[]{new{Id="I-CODECS",Passed=true,Evidence=evidence}}},new JsonSerializerOptions{WriteIndented=true}));Console.WriteLine("I-CODECS PASS");return 0;}
             catch(Exception exception){await File.WriteAllTextAsync(Path.Combine(output,"results.json"),JsonSerializer.Serialize(new{RunId=runName,RunComplete=true,Passed=false,SafeError=exception.GetType().Name,Assertion=exception is AssertionFailure?exception.Message:null}));Console.WriteLine("I-CODECS FAIL "+exception.GetType().Name);return 1;}
+        }
+        if(controllerConnections)
+        {
+            try { var evidence=await ControllerConfigurationQualification.RunAsync(work,Path.GetFullPath(args[2]));await File.WriteAllTextAsync(Path.Combine(output,"results.json"),JsonSerializer.Serialize(evidence,new JsonSerializerOptions{WriteIndented=true}));Console.WriteLine("CONTROLLER-CONNECTIONS PASS");return 0; }
+            catch(Exception exception) { await File.WriteAllTextAsync(Path.Combine(output,"results.json"),JsonSerializer.Serialize(new{Passed=false,Stage=ControllerConfigurationQualification.Stage,SafeError=exception.GetType().Name,Assertion=exception is AssertionFailure?exception.Message:null}));Console.WriteLine("CONTROLLER-CONNECTIONS FAIL "+ControllerConfigurationQualification.Stage+" "+exception.GetType().Name);Console.WriteLine(exception.StackTrace);return 1; }
         }
         var reports=new List<object>();var failed=0;
         try

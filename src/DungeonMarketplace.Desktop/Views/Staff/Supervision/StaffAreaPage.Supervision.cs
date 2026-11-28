@@ -23,7 +23,7 @@ public abstract partial class StaffAreaPage
         var supervisor = Ui.Text("Consulte o estado do processo.", 15); actions.Children.Add(supervisor);
         Add("Verificar supervisão", async () => { var result = await ReadSupervisorAsync(); if (Current) supervisor.Text = result.Available ? "Supervisor ativo • processo " + result.HostPid + " • terminal " + result.ChildPid + " • reinícios " + result.RestartCount : "Supervisão indisponível. Feche e reabra o terminal pela rota preparada."; });
         actions.Children.Add(Ui.Text(model.Runtime.HardwareStatus, 15));
-        Add("Verificar conexão dos controladores", async () => { var readiness = await model.Work(token => model.Runtime.RefreshHardwareAsync(token)); if (Current) { model.Status = readiness.Count == 2 && readiness.All(board => board.Ready) ? "Controladores prontos para retiradas." : "Controlador indisponível. Verifique a conexão e tente novamente."; await RefreshAsync(); } });
+        Add("Configurar controladores", () => SelectSectionAsync("Configurar controladores"));
         Add("Abrir posição selecionada no Estoque", () => SelectSectionAsync("Estoque"));
         if (session.Role >= Role.Administrator) Add("Histórico", () => SelectSectionAsync("Histórico"));
         if (session.Role == Role.Superuser)

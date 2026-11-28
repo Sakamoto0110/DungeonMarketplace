@@ -3,3 +3,5 @@ src/DungeonMarketplace.Desktop/Assets/Media/neko-idle-amber-4k60.mp4 filter=lfs 
 
 # Preserve the byte identities recorded in the walkthrough inventory.
 docs/nekolib-v1.4-walkthrough/** -text
+
+tools/distribution/*.cmd text eol=crlf

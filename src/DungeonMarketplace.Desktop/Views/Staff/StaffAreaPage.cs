@@ -16,7 +16,7 @@ public abstract partial class StaffAreaPage : PageView
     internal string SystemMenuArea => Area switch
     {
         "API do catálogo" => "Alocação",
-        "Histórico" or "Testes do emulador" or "Manutenção de Springs" or "Manutenção de Lockers" or "Qualificação" => "Supervisão",
+        "Histórico" or "Testes do emulador" or "Manutenção de Springs" or "Manutenção de Lockers" or "Qualificação" or "Configurar controladores" => "Supervisão",
         _ => Area
     };
     private readonly StackPanel _body = new();
@@ -191,6 +191,10 @@ public abstract partial class StaffAreaPage : PageView
                 if (!Current || version != _fullRefreshVersion) return;
                 BeginArea(); RenderUnknown(unknown); break;
             case "Supervisão": BeginArea(); RenderSupervision(); break;
+            case "Configurar controladores":
+                var connections = await model.Work(token => DungeonMarketplace.Integrations.ControllerConnectionSettings.LoadAsync(model.Runtime.DirectoryPath, token));
+                if (!Current || version != _fullRefreshVersion) return;
+                BeginArea(); RenderControllerConfiguration(connections); break;
             case "Contas e créditos": BeginArea(); await RenderAccountsAsync(); break;
             case "Testes do emulador":
                 BeginArea(); _diagnostics = new EmulatorDiagnosticPanel(() => Current, DiagnosticFinished); AddSection(Area, _diagnostics); break;

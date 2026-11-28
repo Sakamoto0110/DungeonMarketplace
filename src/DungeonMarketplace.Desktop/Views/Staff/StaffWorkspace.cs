@@ -21,7 +21,7 @@ internal static class StaffNavigation
         "API do catálogo" => role == Role.Superuser,
         "Testes do emulador" or "Manutenção de Springs" or "Manutenção de Lockers" => role == Role.Superuser,
         "Qualificação" => role == Role.Superuser && development,
-        "Estoque" or "Sincronização" or "Retiradas incertas" or "Supervisão" => role >= Role.Operator,
+        "Estoque" or "Sincronização" or "Retiradas incertas" or "Supervisão" or "Configurar controladores" => role >= Role.Operator,
         _ => false
     };
 
@@ -35,7 +35,7 @@ internal static class StaffNavigation
         await model.WaitForIdleCleanupAsync();
         if (!CanOpen(area, model.Session?.Role, model.Runtime.DevelopmentToolsEnabled))
         { model.Status = "Acesso restrito. Entre com uma conta autorizada para continuar."; return; }
-        if (area is "Testes do emulador" or "Manutenção de Springs" or "Manutenção de Lockers" or "Histórico" or "Qualificação"
+        if (area is "Testes do emulador" or "Manutenção de Springs" or "Manutenção de Lockers" or "Histórico" or "Qualificação" or "Configurar controladores"
             && NavigationService.Current is not StaffSupervisionPage)
             await model.NavigateAsync<StaffSupervisionPage>();
         if (area == "API do catálogo" && NavigationService.Current is not StaffAllocationPage)
@@ -49,6 +49,7 @@ internal static class StaffNavigation
             case "Sincronização": await model.NavigateAsync<StaffSyncPage>(); break;
             case "Retiradas incertas": await model.NavigateAsync<StaffUncertainPage>(); break;
             case "Supervisão": await model.NavigateAsync<StaffSupervisionPage>(); break;
+            case "Configurar controladores": await model.NavigateAsync<StaffControllerConfigurationPage>(); break;
             case "Contas e créditos": await model.NavigateAsync<StaffAccountsPage>(); break;
             case "Testes do emulador": await model.NavigateAsync<StaffEmulatorPage>(); break;
             case "Manutenção de Springs": await model.NavigateAsync<StaffSpringMaintenancePage>(); break;

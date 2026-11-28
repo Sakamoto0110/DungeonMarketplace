@@ -1,0 +1,10 @@
+changelog:
+  categories:
+    - title: Marketplace and device behavior
+      labels: [feature, enhancement, bug]
+    - title: Documentation and adoption
+      labels: [documentation]
+    - title: Build and dependencies
+      labels: [dependencies, ci]
+    - title: Other changes
+      labels: ['*']

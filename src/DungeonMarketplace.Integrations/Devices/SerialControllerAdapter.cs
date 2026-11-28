@@ -75,8 +75,8 @@ public sealed class SerialControllerAdapter:IBoardAdapter,IIndicatorSignalAdapte
         if(items.Length is <1 or >2||items.Select(item=>item.BoardId).Distinct(StringComparer.Ordinal).Count()!=items.Length||items.Select(item=>item.Port).Distinct(StringComparer.OrdinalIgnoreCase).Count()!=items.Length||items.Select(item=>item.JournalPath).Distinct(StringComparer.OrdinalIgnoreCase).Count()!=items.Length)throw new ArgumentException("Boards must have distinct identities, ports and journal paths.");
         foreach(var config in items)
         {
-            if(config.BoardId is not ("PCB-A" or "PCB-B")||config.ResponseTimeoutMs is <50 or >10000||!System.Text.RegularExpressions.Regex.IsMatch(config.Port,"^COM[1-9][0-9]*$",System.Text.RegularExpressions.RegexOptions.CultureInvariant))throw new ArgumentException("Invalid serial board configuration.");
-            var transport=transportFactory?.Invoke(config.Port)??new SerialCommTransport(config.Port);transport.Configure(SerialPairProbe.Configuration(config.Port));var link=new Link(config,transport);
+            if(config.BoardId is not ("PCB-A" or "PCB-B")||config.ResponseTimeoutMs is <50 or >10000||!ControllerConnectionSettings.IsEndpoint(config.Port))throw new ArgumentException("Invalid controller configuration.");
+            var transport=transportFactory?.Invoke(config.Port)??ControllerConnectionSettings.CreateTransport(config.Port);transport.Configure(SerialPairProbe.Configuration(config.Port));var link=new Link(config,transport);
             Directory.CreateDirectory(Path.GetDirectoryName(Path.GetFullPath(config.JournalPath))!);
             if(File.Exists(config.JournalPath))
             {

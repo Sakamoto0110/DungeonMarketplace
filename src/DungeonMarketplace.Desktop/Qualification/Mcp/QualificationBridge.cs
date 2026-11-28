@@ -147,7 +147,7 @@ internal sealed class QualificationBridge : IAsyncDisposable
                 {
                     "history" => typeof(StaffHistoryPage), "spring-maintenance" => typeof(StaffSpringMaintenancePage), "locker-maintenance" => typeof(StaffLockerMaintenancePage),
                     "emulator" => typeof(StaffEmulatorPage), "stock" => typeof(StaffStockPage), "catalog" or "allocation" => typeof(StaffAllocationPage), "catalog-api" => typeof(StaffCatalogApiPage), "sync" => typeof(StaffSyncPage),
-                    "uncertain" => typeof(StaffUncertainPage), "supervision" => typeof(StaffSupervisionPage), "accounts" => typeof(StaffAccountsPage), _ => null
+                    "uncertain" => typeof(StaffUncertainPage), "supervision" => typeof(StaffSupervisionPage), "controllers" => typeof(StaffControllerConfigurationPage), "accounts" => typeof(StaffAccountsPage), _ => null
                 };
                 if (requestedType is null) return Reply(false, "RouteUnavailable", request.RequestId, new { });
                 var navigation = await NavigationService.SwitchPage(requestedType);
@@ -173,6 +173,7 @@ internal sealed class QualificationBridge : IAsyncDisposable
                 var currentArea = NavigationService.Current as StaffAreaPage;
                 var applied = targetField switch
                 {
+                    "controller-spring" or "controller-locker" => currentArea?.SetControllerConfigurationField(targetField, field, value) == true,
                     "history" => currentArea?.HistoryEditor?.SetField(field, value) == true,
                     "stock" => currentArea?.StockEditor?.TrySetNavigationDraft(field, value) == true,
                     "allocation" => currentArea?.AllocationEditor is { } allocationFields && (field == "product" ? value == "" ? allocationFields.ChooseProduct(null) : Guid.TryParse(value, out var catalogProduct) && allocationFields.ChooseProduct(catalogProduct) : allocationFields.SetField(field, value)),
@@ -252,6 +253,8 @@ internal sealed class QualificationBridge : IAsyncDisposable
                 var command = args.GetProperty("command").GetString(); var activeArea = NavigationService.Current as StaffAreaPage;
                 if (window.IsChromeBlocked && command is not ("auth.cancel" or "accounts.create-cancel")) return Reply(false, "ModalOpen", request.RequestId, new { });
                 if (command == "history.apply" && activeArea?.HistoryEditor is { } historyPanel) await historyPanel.ApplyAsync();
+                else if (command == "controllers.save" && activeArea is StaffControllerConfigurationPage controllerPage) await controllerPage.SaveControllerConfigurationForQualificationAsync();
+                else if (command == "controllers.cancel" && activeArea is StaffControllerConfigurationPage) await NavigationService.GoBackAsync();
                 else if (command == "history.load-more" && activeArea?.HistoryEditor is { } nextHistory) await nextHistory.LoadMoreAsync();
                 else if (command == "accounts.load-more" && activeArea?.AccountsEditor is { } nextAccounts) await nextAccounts.LoadMoreForQualificationAsync();
                 else if (command == "accounts.create-open" && activeArea?.AccountsEditor is { } createAccounts && createAccounts.BeginCreateForQualification()) await WaitForModalAsync(() => window.AccountDialog is not null);
@@ -382,6 +385,7 @@ internal sealed class QualificationBridge : IAsyncDisposable
             Accounts = NavigationService.Current is StaffAccountsPage accountPage && accountPage.AccountsEditor is { } accountEditor ? AccountSummary(accountEditor) : null,
             AccountDialog = window.AccountDialog?.QualificationFields(), StockNote = window.StockNoteDialog?.Evidence(),
             SupervisionButtons = (NavigationService.Current as StaffAreaPage)?.SupervisionEvidence(),
+            ControllerConfiguration = (NavigationService.Current as StaffAreaPage)?.ControllerConfigurationEvidence(),
             Menu = window.SystemMenuEvidence(), Modal = window.ModalEvidence(),
             Routes = context.Registry.AllDescriptors().Select(row => new { Page = row.PageType.Name, row.Name, Reuse = row.ReusePolicy.ToString(), Load = row.LoadMode.ToString(), row.IdleTimeoutSeconds, Guard = row.Guard?.GetType().Name }),
             BackCount = NavigationService.History.HistoryBack.Count, ForwardCount = NavigationService.History.HistoryForward.Count,
