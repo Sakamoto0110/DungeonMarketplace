@@ -1,53 +1,84 @@
-# DungeonMarketplace fresh-install demo
+# DungeonMarketplace
 
-NEKO MARKETPLACE is a Portuguese WPF application for Windows x64, targeting `net9.0-windows` with SDK 9.0.319 and exact NekoLib 2.0.0 NuGet packages. The delivered shell composes the durable Access authority, SQL replication, live SRD importer/cache, customer identity and wallet/history, stock administration, per-unit fulfillment/D10, Idle media, navigation and supervised operations.
+DungeonMarketplace is a Windows x64 WPF kiosk built with the published NekoLib packages. A customer buys supplies from a **Spring** channel or collects an individual item from a **Locker**. The application records inventory and wallet changes in Access and synchronizes events to SQL Server. The UI is in Brazilian Portuguese.
 
-The current migration artifact is `work/desktop-publish/fresh-demo-delivery-20261128-19`. It preserves the delivered Marketplace UI and behavior while moving all live direct and transitive NekoLib packages to stable 2.0.0. The required restore/package-list gate, actual runtime evidence, independent scoped review and five retained baseline failures are recorded in [the 2.0 walkthrough](docs/Nekolib-2.0-walkthrough/README.md). Earlier acceptance results retain their original scope; they are not new 2.0 coverage.
+This guide covers build 19 on `migration/nekolib-2.0`, validated at `c764245` with **NekoLib 2.0.0**. The original 1.4.0 baseline is `38612cb`. See the native kiosk screen, the resolved package versions and the five tests that already failed on 1.4 in the linked records. [WPF screenshot](docs/Nekolib-2.0-walkthrough/evidence/native/nekolib2-supervision.jpg) · [2.0 migration report](docs/Nekolib-2.0-walkthrough/FINAL-REPORT.md) · [1.4 walkthrough](docs/nekolib-v1.4-walkthrough/README.md)
 
-The revision12 organization/adoption follow-up physically groups authored C# files by feature and responsibility, without changing namespaces, public type identities or XAML/schema resource names. Its bounded behavior changes correct unit telemetry outcomes and add explicit catalog Accept/Accept-Language headers while retaining locale and spell-level query parameters. Locker cells share one guarded typed command. HardwareEngine/IHardwareProtocol and QueryBuilder remain isolated read-only experiments; the normal withdrawal adapter is byte-identical to revision11. The earlier delivery11 catalog correction and all prior verdicts retain their own scope. See `qualification/desktop/organization-adoption-20261125-01` for the move ledger, exact Release bindings and bounded evidence.
+## Choose what to test
 
-## NekoLib 2.0 migration branch
+| Goal | Requirements |
+| --- | --- |
+| Review the application | The Git checkout contains the walkthroughs, native screenshots and test reports. |
+| Build from source | Windows x64, Git LFS for the Idle video, the **.NET SDK 9.0.319** pinned in `global.json`, and NuGet access. [SDK downloads](https://dotnet.microsoft.com/en-us/download/dotnet/9.0) |
+| Run the kiosk | **.NET 9 Windows Desktop Runtime x64** and **ACE 16 x64**. A fresh installation also needs a SQL Server development instance on `127.0.0.1:1433`. Once provisioned, the kiosk can browse cached data while SQL is offline. Browsing works without an emulator or a COM driver. [Desktop Runtime](https://dotnet.microsoft.com/en-us/download/dotnet/9.0) · [Access Runtime](https://support.microsoft.com/en-us/office/download-and-install-microsoft-365-access-runtime-185c5a32-8ba9-491e-ac76-91cbe3ea09c9) |
+| Import products | A demo Superuser account and HTTPS access to the D&D 5e SRD API. |
+| Try the board protocols on their own | The Windows x64 self-contained **NekoPcbEmulator 1.2.1** release includes both boards and a TestClient for TCP or named pipes. These two modes work without com0com. [Emulator release](https://github.com/Sakamoto0110/NekoPcbEmulator/releases/tag/v1.2.1) |
+| Run a withdrawal or diagnostic through build 19 | The kiosk uses serial COM for its two emulated controllers. For this virtual serial setup, install **com0com** and configure the two pairs below. The emulator opens existing ports. [com0com project](https://sourceforge.net/projects/com0com/) |
 
-See [the migration walkthrough](docs/Nekolib-2.0-walkthrough/README.md) for the exact NuGet restore/resolved-version gate, API compatibility review, actual package-bound runtime checks and retained pre-existing baseline failures. The 1.4 walkthrough and earlier publications remain historical evidence. This branch does not merge or promote those historical results into 2.0 acceptance.
+## Hardware transports
 
-## Run the retained demonstration
+| Transport | PCB-A (Spring) | PCB-B (Locker) | Client in the documented setup |
+| --- | --- | --- | --- |
+| TCP on localhost | `127.0.0.1:5001` | `127.0.0.1:5002` | Emulator TestClient |
+| Windows named pipes | `\\.\pipe\pcb-a` | `\\.\pipe\pcb-b` | Emulator TestClient with `--pipe` |
+| Virtual serial | Kiosk **COM6** ↔ emulator **COM5** | Kiosk **COM3** ↔ emulator **COM4** | DungeonMarketplace build 19, 115200 baud, 8 data bits, no parity, 1 stop bit, no flow control |
+
+NekoLib Devices supplies `SerialCommTransport`, `TcpCommTransport` and `NamedPipeCommTransport` behind `ICommTransport`. Build 19 wires its withdrawal adapter to serial. A kiosk selector for all three transports is in development. The verification record above applies to the named build.
+
+**Try a board without a serial driver.** Extract the emulator release. In one PowerShell window, run `.\NekoPcbEmulator.App.exe --power all`. In another window in the same directory, run `.\NekoPcbEmulator.TestClient.exe a` and enter `SYS ID;` to identify PCB-A over TCP. For named pipes, restart the emulator with `--pipe --power all` and the TestClient with `a --pipe`. The `b` client opens the PCB-B prompt.
+
+## Run a compact distribution
+
+On a workstation with a provisioned installation, open `Start.cmd` to browse. To try the virtual hardware:
+
+1. Configure the two COM pairs in the table above. In the compact package directory, open **`Start-Emulator.cmd` first**, then **`Start.cmd`**. One emulator process hosts both boards. If the kiosk was open, close and reopen it through `Start.cmd` so the launcher can pass the emulator process ID.
+2. In `Sistema` → `Supervisão`, choose `Verificar conexão dos controladores`. As Superuser, open `Testes do emulador` and pulse a channel to see its LED. This diagnostic also works with an empty inventory.
+3. Close the kiosk and then the emulator. The 1.4 and 2.0 packages use the same serial endpoints, so run one serial demonstration at a time.
+
+The compact distribution includes the emulator and launchers. Its prepared Access file, SQL login and Windows CurrentUser DPAPI keys belong to the installation that created them. For a different Windows account or machine, create a fresh installation as described below.
+
+## Build and provision from the Git checkout
+
+Run in PowerShell from the repository root on `migration/nekolib-2.0`:
 
 ```powershell
-Set-Location C:\Users\Nekovih\dev\DungeonMarketplace
-.\tools\start-fresh-demo.ps1 -WithEmulator
+git lfs pull
+$publication = Join-Path $PWD 'work\review-publish'
+$data = Join-Path $PWD 'work\review-data'
+dotnet restore DungeonMarketplace.sln --configfile NuGet.Config --locked-mode
+dotnet build DungeonMarketplace.sln -c Release --no-restore
+dotnet publish src/DungeonMarketplace.Desktop/DungeonMarketplace.Desktop.csproj -c Release -r win-x64 --self-contained false --no-restore -o $publication
 ```
 
-This reopens `work/fresh-demo/installation-20261125-01` using its existing CurrentUser DPAPI configuration and identity. It does not seed, reset, expand or reprovision that prepared installation. Keep the same Access file, keys and SQL database between sessions. The launcher verifies the retained release-emulator hash, uses actual paired COM6/COM5 and COM3/COM4, owns the emulator across Watchdog replacements and closes it only after its exact application/Host family has exited. Preserve any already-running session. Close the application normally to end the launcher.
-
-One primary Marketplace shell starts maximized on the monitor containing physical point (2700,-200), with that restore anchor. A losing second executable with the same TerminalId, including a correctly paired copy at another path, exits before another shell. A genuine local-store/provider/configuration failure displays a safe unavailable state; it does not enable SQL-only sales.
-
-Without `-WithEmulator`, the application can browse cached data but sales require a configured, typed-ready controller. Missing media uses an accessible static Idle fallback. The included owner-supplied video loops only while Idle is active and stops decoding on leave/shutdown. Public catalog HTTP and SQL failures retain bounded visible recovery/status paths; the shared SQL server is never stopped by the application.
-
-`Sair da conta` uses the existing complete logout lifecycle. After five minutes (300000ms) without native app input, the terminal returns to Idle and clears both session layers, sensitive drafts/pages and history. Background work, synchronization and media do not renew this InputOnly clock. SQL synchronization remains on its separate 120-second schedule.
-
-## Staff stock and emulator controls
-
-In `Sistema` → `Estoque`, select Spring or Locker and then a physical position. Read current product, stock, reserved units, capacity and free space. An Operator can replenish the existing assignment using `Unidades que você está adicionando` and its live preview. Administrator/Superuser can select an approved, priced compatible product and assign an eligible empty position; an explicit action may configure one previously unmodeled physical position at zero stock. Importing or assigning a product adds no units. Use `Catálogo` → `Atualizar catálogo do servidor` or the live import/approval/price tools before assignment when products are unavailable.
-
-For a new API item, an Administrator/Superuser can use `Cadastrar novo item no Catálogo` from stock. Choose `Tipo de item` and the preferred language, press `Buscar itens na API`, select the desired `Item da API` and press `Importar item selecionado • zero unidades`. That exact imported ProductId stays selected in `Produto cadastrado`, with visible approval/current-price/stock-eligibility facts. Press `Aprovar produto selecionado`, enter an explicit positive whole-credit price and press `Salvar preço do produto selecionado`. `Usar produto no Estoque • escolher posição` preserves the chosen location and explains selecting an eligible empty position; allocation and replenishment are still explicit separate actions. Monsters require Locker; spells remain catalog-only. API responses may be English despite the preferred language; provenance is retained. Failed or obsolete asynchronous results cannot replace a newer target/session, and an empty selection/invalid price produces specific feedback.
-
-Routine stock actions generate a descriptive audit context automatically. `Observação (opcional)` may add context; it is never a required manual reason. Missing required product/capacity/quantity fields are reported together beside the fields, with the first focused and drafts preserved. Locker capacity is fixed at one; a name is required only when adding its unit. Category, HP and six labeled attributes are optional; imported values are prefilled only when available. Existing explicit D10/credit/physical-maintenance evidence and reasons remain required.
-
-`Sistema` → `Testes do emulador` is available to persisted Superusers with a verified owned release emulator even when development fault tools are OFF. Its 16 Spring and 25 Locker buttons, plus batch actions, light the actual emulator; WPF does not draw virtual lamps. Diagnostics includes stocked and unmapped physical addresses without changing stock, allocations, exemplars, balances or Enabled flags. Each finite green command is counted separately from withdrawals/status commands. Busy, held, Unknown, unhealthy or unverified channels are blocked. Cancel/logoff/shutdown stops future writes, drains an admitted ACK and preserves the finite pulse expiry. No retry or restart/sync replay is permitted. These emulator-only diagnostics do not authorize stocked physical-device maintenance.
-
-## Create another new installation
-
-Use a new empty dedicated path, an installed matching x64 ACE provider, the existing SQL instance at 127.0.0.1:1433, and the established `NEKOLIB_SQLSERVER_PASSWORD` provisioning environment route. Do not print or save its plaintext value.
+Use a new data directory for the first run. The provisioner uses SQL Server authentication with the local development `sa` account to create a dedicated database and application login. Supply its password through `NEKOLIB_SQLSERVER_PASSWORD` in the provisioning shell. Initialization exits when it finishes. Start the kiosk with the same data directory on subsequent runs.
 
 ```powershell
-.\tools\start-fresh-demo.ps1 -DataDirectory 'C:\Users\Nekovih\dev\DungeonMarketplace\work\fresh-demo\another-new-installation' -Initialize -WithEmulator
-# Later sessions: use the SAME path, without -Initialize.
-.\tools\start-fresh-demo.ps1 -DataDirectory 'C:\Users\Nekovih\dev\DungeonMarketplace\work\fresh-demo\another-new-installation' -WithEmulator
+# First run only, with the development SQL credential in the environment
+.\tools\start-fresh-demo.ps1 -Publication $publication -DataDirectory $data -Initialize
+
+# Reopen the same installation for browsing
+.\tools\start-fresh-demo.ps1 -Publication $publication -DataDirectory $data
 ```
 
-Initialization creates a distinct Access file, dedicated development SQL database/login and protected configuration. Staff provisioning occurs only when the local store was actually created; reopen never restores changed staff credentials or stock. Obtain the existing locally established staff credentials through the owner's protected route. Ordinary customer signup uses personal name, unique username, unique email and password; username is used for login. Repeated personal names/passwords are allowed. Exactly 1,000 welcome credits are committed with account creation once.
+To connect a **source-built kiosk** to visible board windows, close the browsing instance and extract the self-contained v1.2.1 release into `work\emulator`. After provisioning and configuring the COM pairs, run:
 
-Prior-installation maintenance is deferred and unavailable through this route. Do not point initialization at earlier installations or copy/reset their keys. The normal prepared fixture must not be used for destructive qualification; marked `functional-*` installations have separate retained identities and SQL stores.
+```powershell
+$emulator = (Resolve-Path 'work\emulator\NekoPcbEmulator.App.exe').Path
+Set-Content -LiteralPath (Join-Path $data 'emulator-release-path.txt') -Value $emulator -Encoding utf8
+$board = Start-Process -FilePath $emulator -ArgumentList '--serial','--com-a','COM5','--com-b','COM4','--power','all' -PassThru
+& (Join-Path $publication 'DungeonMarketplace.Desktop.exe') --data-dir $data --emulator-pid $board.Id
+```
+
+The kiosk checks the emulator executable identity. The workstation-specific `-WithEmulator` shortcut uses a fixed release path and `--no-main`. The explicit launch above works from an arbitrary checkout path. The standard source build uses the Watchdog sidecar; the compact publication uses SameExecutable supervision.
+
+## Walk through a sale
+
+1. As a Superuser, open `Sistema` → `Catálogo` → `Acessar API` and import a compatible product.
+2. In `Alocação`, an Administrator or Superuser assigns the product and its price to a Spring channel or Locker door. In `Estoque`, replenish that position and select `Salvar`. A fresh store has 16 Spring positions and 25 Locker doors, all initially empty.
+3. Register a customer, sign in with the username and use the 1,000 welcome credits. Choose a stocked Spring and quantity, or a stocked Locker door, then purchase. The selected Spring pulses for five seconds per unit. A Locker opens for 7.5 seconds.
+4. Staff can review the withdrawal and credit history in `Supervisão`. A missing reply keeps the original reservation open for reconciliation.
+
+Fresh provisioning creates the initial staff accounts. Use the credentials supplied for your demo installation. The UI returns to Idle after five minutes without user input and clears the session. Once SQL connectivity is available, the kiosk normally synchronizes committed events every 120 seconds. [Operating contract](contracts/CURRENT.md) · [Fulfillment timing](contracts/fresh-demo-20261125.md)
 
 ## Current fulfillment and indication
 
@@ -55,18 +86,7 @@ Spring supports up to 16 physical channels 0..15 and shows assigned products wit
 
 Confirmed proven-no-effect errors can produce a separately audited red 5000ms emulator status phase through the normal application handler. Eligible explicit waiting status is amber 5000ms. These are EXTRA LED frames using documented commands, and each replaces the previous emulated LED timer. They do not debit, fulfill, restock, refund or resend a withdrawal. NoReply is amber in UI; confirmed IO/protocol/validation failure is red even when physical outcome remains Unknown. An uncertain/quarantined link receives no status write or query-based rearm. Unknown retains original holds until authorized attempt-specific D10 evidence resolves them. Color alone is never physical evidence.
 
-Operator can replenish existing allocation and perform supported D10 reconciliation. Approval/import/allocation/price/credit/refund require Administrator or Superuser. Toggle and empty-slot physical test require Superuser, persisted reason and safe resolved/unheld state. Stocked maintenance/removal exceptions, staff reset and a physical spell representation remain pending policy; spells remain unallocatable/unsellable. Development faults and manual status controls additionally require explicit synthetic-fixture/deployment opt-in. Normal automatic error indication does not depend on that opt-in or optional observers.
-
-## Build and evidence
-
-```powershell
-dotnet restore DungeonMarketplace.sln --configfile NuGet.Config --locked-mode
-dotnet build DungeonMarketplace.sln -c Release --no-restore
-dotnet publish src/DungeonMarketplace.Desktop/DungeonMarketplace.Desktop.csproj -c Release -r win-x64 --self-contained false -o work/desktop-publish/a-new-candidate
-```
-
-Never replace a frozen delivery with a later build. See [current contract](contracts/CURRENT.md) and [current timing/status amendment](contracts/fresh-demo-20261125.md). Access remains the operational authority. SQL receives immutable effect groups and unique receipts, normally every 120 seconds, without driving hardware. Real ACE/SQL and actual release-emulator/COM cases are distinguished from explicit serial peers, substitute boards and accelerated clocks. Physical PCB hardware and native touch input were not observed. Preventive source isolation and complete independent read auditing remain UNKNOWN.
-
+Operator can replenish existing allocation and perform supported D10 reconciliation. API import requires Superuser. Allocation, price changes, credit adjustments and refunds require Administrator or Superuser. Toggle and empty-slot physical test require Superuser, persisted reason and safe resolved/unheld state. Stocked maintenance/removal exceptions, staff reset and a physical spell representation remain pending policy; spells remain unallocatable/unsellable. Development faults and manual status controls additionally require explicit synthetic-fixture/deployment opt-in. Normal automatic error indication does not depend on that opt-in or optional observers.
 
 ## Physical source map
 
