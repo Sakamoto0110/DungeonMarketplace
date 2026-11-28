@@ -186,6 +186,8 @@ All authored files are real disk files included by the SDK globs; solution folde
 
 The organization ledger maps historical source paths to live files; immutable reports/archives retain their original paths. No deferred old-installation scenario was run by this follow-up.
 
+The historical `tools/DungeonMarketplace.PositionOfferLegacyProbe` remains on disk as an archived qualification helper. It binds to a specific workstation's older published binaries and is excluded from the portable solution/CI. Its implementation and deferred maintenance scenarios are unchanged; normal source builds require no archived `work` output.
+
 ## CI, releases and local verification
 
 The [Windows workflow](https://github.com/Sakamoto0110/DungeonMarketplace/blob/main/.github/workflows/windows.yml) runs on `main` pushes, pull requests and version tags. It restores locked dependencies, checks the exact NekoLib family, builds the whole solution, runs protocol codecs and release-emulator TCP/named-pipe identification, then verifies/packages the compact distribution. Tags matching `version.json` publish the tested ZIP and SHA256 checksum to GitHub Releases.
