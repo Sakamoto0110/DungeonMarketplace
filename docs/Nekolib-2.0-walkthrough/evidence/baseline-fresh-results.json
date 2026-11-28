@@ -1,0 +1,71 @@
+{
+  "RunId": "neko2-baseline-20261128-01",
+  "GeneratedUtc": "2026-11-28T20:55:46.1327406+00:00",
+  "SqlDatabase": "DungeonMarketplace_CoreData_f1cfa4fd6d64",
+  "LoginName": "dmp_core_f1cfa4fd6d64",
+  "RunComplete": true,
+  "ExpectedCases": 5,
+  "Passed": false,
+  "Cases": [
+    {
+      "Id": "B02-WELCOME",
+      "Name": "Durable signup and one welcome effect",
+      "Passed": false,
+      "ElapsedMs": 2130,
+      "SafeError": "AssertionFailure",
+      "HResult": -2146233088,
+      "Assertion": "Only two public grants in SQL: expected 2, observed 0",
+      "Stage": null,
+      "StoreError": null,
+      "SqlNumber": null
+    },
+    {
+      "Id": "B03-ACCOUNT-CREATE",
+      "Name": "Authorized new-account creation and explicit initial-credit atomicity",
+      "Passed": false,
+      "ElapsedMs": 3125,
+      "SafeError": "AssertionFailure",
+      "HResult": -2146233088,
+      "Assertion": "Real SQL convergence for new account/credit events: expected 0, observed 2",
+      "Stage": null,
+      "StoreError": null,
+      "SqlNumber": null
+    },
+    {
+      "Id": "X17-PARTIAL",
+      "Name": "Real-store partial Spring and original-hold D10",
+      "Passed": false,
+      "ElapsedMs": 839,
+      "SafeError": "AssertionFailure",
+      "HResult": -2146233088,
+      "Assertion": "Import: expected Succeeded, observed Forbidden",
+      "Stage": null,
+      "StoreError": null,
+      "SqlNumber": null
+    },
+    {
+      "Id": "I-CATALOG-ROWS",
+      "Name": "Real SQL/local locale variants, source attributes and local authority",
+      "Passed": false,
+      "ElapsedMs": 826,
+      "SafeError": "AssertionFailure",
+      "HResult": -2146233088,
+      "Assertion": "Import: expected Succeeded, observed Forbidden",
+      "Stage": null,
+      "StoreError": null,
+      "SqlNumber": null
+    },
+    {
+      "Id": "I-HTTP-FIXTURES",
+      "Name": "NekoLib.Http faults, verified media repair and real-store cache preservation",
+      "Passed": false,
+      "ElapsedMs": 955,
+      "SafeError": "AssertionFailure",
+      "HResult": -2146233088,
+      "Assertion": "Actual NekoLib.Http fixture path: expected Succeeded, observed Forbidden",
+      "Stage": null,
+      "StoreError": null,
+      "SqlNumber": null
+    }
+  ]
+}

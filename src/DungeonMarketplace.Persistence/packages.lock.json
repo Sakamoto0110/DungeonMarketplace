@@ -23,9 +23,9 @@
       },
       "NekoLib.Data": {
         "type": "Direct",
-        "requested": "[1.4.0, 1.4.0]",
-        "resolved": "1.4.0",
-        "contentHash": "ll2w+otN94FxfvSimhspxCriJGaZ50NXV/3Zb0ocfi8WfWhqp7FkY9WO/gXgo8UWczpscmEMeF9m4DVugZr+fw=="
+        "requested": "[2.0.0, 2.0.0]",
+        "resolved": "2.0.0",
+        "contentHash": "0j0gfe1qA97Qft7JhQiyccqQs03p0HUlRf7Zd8q44gKA4Kxy2hvcowXah+bzPKgnbZaisv8rD4tgfQGRafkfzw=="
       },
       "System.Data.OleDb": {
         "type": "Direct",

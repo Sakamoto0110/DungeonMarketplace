@@ -1,0 +1,5 @@
+B02-WELCOME FAIL AssertionFailure Only two public grants in SQL: expected 2, observed 0
+B03-ACCOUNT-CREATE FAIL AssertionFailure Real SQL convergence for new account/credit events: expected 0, observed 2
+X17-PARTIAL FAIL AssertionFailure Import: expected Succeeded, observed Forbidden
+I-CATALOG-ROWS FAIL AssertionFailure Import: expected Succeeded, observed Forbidden
+I-HTTP-FIXTURES FAIL AssertionFailure Actual NekoLib.Http fixture path: expected Succeeded, observed Forbidden

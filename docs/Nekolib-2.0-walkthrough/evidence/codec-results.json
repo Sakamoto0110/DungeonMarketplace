@@ -1,0 +1,26 @@
+{
+  "RunId": "neko2-codecs-20261128-01",
+  "GeneratedUtc": "2026-11-28T21:16:12.5475097+00:00",
+  "RunComplete": true,
+  "ExpectedCases": 1,
+  "Passed": true,
+  "Cases": [
+    {
+      "Id": "I-CODECS",
+      "Passed": true,
+      "Evidence": {
+        "GoldenVectors": 5,
+        "SplitBoundaries": 73,
+        "Coalesced": true,
+        "NoiseCrcLengthBounds": true,
+        "WrongSequenceOpcodeRejected": true,
+        "SequenceWrap": true,
+        "FramingNakNotNoEffect": true,
+        "AsciiOverflowCases": 3,
+        "Hardware": "None",
+        "Provider": "None",
+        "Classification": "Consumer codec logic; ASCII parser safety model is a substitute, not emulator execution"
+      }
+    }
+  ]
+}

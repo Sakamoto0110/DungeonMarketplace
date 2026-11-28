@@ -1,0 +1,136 @@
+[
+  {
+    "Project": "src/DungeonMarketplace.Desktop/DungeonMarketplace.Desktop.csproj",
+    "Packages": [
+      {
+        "Include": "NekoLib.Core",
+        "Version": "[1.4.0]"
+      },
+      {
+        "Include": "NekoLib.Logging",
+        "Version": "[1.4.0]"
+      },
+      {
+        "Include": "NekoLib.Telemetry",
+        "Version": "[1.4.0]"
+      },
+      {
+        "Include": "NekoLib.Inspection",
+        "Version": "[1.4.0]"
+      },
+      {
+        "Include": "NekoLib.Diagnostics",
+        "Version": "[1.4.0]"
+      },
+      {
+        "Include": "NekoLib.Diagnostics.Windows",
+        "Version": "[1.4.0]"
+      },
+      {
+        "Include": "NekoLib.Http",
+        "Version": "[1.4.0]"
+      },
+      {
+        "Include": "NekoLib.Navigation",
+        "Version": "[1.4.0]"
+      },
+      {
+        "Include": "NekoLib.Navigation.Wpf",
+        "Version": "[1.4.0]"
+      },
+      {
+        "Include": "NekoLib.Data",
+        "Version": "[1.4.0]"
+      },
+      {
+        "Include": "NekoLib.Mvvm",
+        "Version": "[1.4.0]"
+      },
+      {
+        "Include": "NekoLib.Devices",
+        "Version": "[1.4.0]"
+      },
+      {
+        "Include": "NekoLib.Pipes",
+        "Version": "[1.4.0]"
+      },
+      {
+        "Include": "NekoLib.Watchdog",
+        "Version": "[1.4.0]"
+      },
+      {
+        "Include": "NekoLib.Watchdog.Host",
+        "Version": "[1.4.0]"
+      }
+    ],
+    "MigrationScope": "Active2.0 target"
+  },
+  {
+    "Project": "src/DungeonMarketplace.Integrations/DungeonMarketplace.Integrations.csproj",
+    "Packages": [
+      {
+        "Include": "NekoLib.Http",
+        "Version": "[1.4.0]"
+      },
+      {
+        "Include": "NekoLib.Devices",
+        "Version": "[1.4.0]"
+      }
+    ],
+    "MigrationScope": "Active2.0 target"
+  },
+  {
+    "Project": "src/DungeonMarketplace.Persistence/DungeonMarketplace.Persistence.csproj",
+    "Packages": [
+      {
+        "Include": "NekoLib.Data",
+        "Version": "[1.4.0]"
+      }
+    ],
+    "MigrationScope": "Active2.0 target"
+  },
+  {
+    "Project": "tools/DungeonMarketplace.FoundationProbe/DungeonMarketplace.FoundationProbe.csproj",
+    "Packages": [
+      {
+        "Include": "NekoLib.Data",
+        "Version": "[1.4.0]"
+      }
+    ],
+    "MigrationScope": "Active2.0 target"
+  },
+  {
+    "Project": "tools/DungeonMarketplace.FunctionalProbe/DungeonMarketplace.FunctionalProbe.csproj",
+    "Packages": [
+      {
+        "Include": "NekoLib.Watchdog",
+        "Version": "[1.4.0]"
+      },
+      {
+        "Include": "NekoLib.Pipes",
+        "Version": "[1.4.0]"
+      }
+    ],
+    "MigrationScope": "Active2.0 target"
+  },
+  {
+    "Project": "tools/DungeonMarketplace.McpServer/DungeonMarketplace.McpServer.csproj",
+    "Packages": [
+      {
+        "Include": "NekoLib.Pipes",
+        "Version": "[1.4.0]"
+      }
+    ],
+    "MigrationScope": "Active2.0 target"
+  },
+  {
+    "Project": "tools/DungeonMarketplace.PositionOfferLegacyProbe/DungeonMarketplace.PositionOfferLegacyProbe.csproj",
+    "Packages": [
+      {
+        "Include": "NekoLib.Data",
+        "Version": "[1.4.0]"
+      }
+    ],
+    "MigrationScope": "Historical frozen16b probe; preserve1.4"
+  }
+]

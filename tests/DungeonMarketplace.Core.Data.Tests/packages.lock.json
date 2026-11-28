@@ -144,21 +144,21 @@
       },
       "NekoLib.Data": {
         "type": "Transitive",
-        "resolved": "1.4.0",
-        "contentHash": "ll2w+otN94FxfvSimhspxCriJGaZ50NXV/3Zb0ocfi8WfWhqp7FkY9WO/gXgo8UWczpscmEMeF9m4DVugZr+fw=="
+        "resolved": "2.0.0",
+        "contentHash": "0j0gfe1qA97Qft7JhQiyccqQs03p0HUlRf7Zd8q44gKA4Kxy2hvcowXah+bzPKgnbZaisv8rD4tgfQGRafkfzw=="
       },
       "NekoLib.Devices": {
         "type": "Transitive",
-        "resolved": "1.4.0",
-        "contentHash": "Xx6dUlEZyPhVaNzCQCZw/U2zZNvpZeJpk9muHKZOQs/CojyL8speQFQR6gXFOgRoQSAcTMeFtj95zBqpnEKnVg==",
+        "resolved": "2.0.0",
+        "contentHash": "C+Gn6z+SjXKgXp4TiQB1JjvkWarUSzWNM93hgW6bSgjQf8+DJi7b8WHuPNohslhRKT6alyNpVn0LtTO7hrmQAQ==",
         "dependencies": {
           "System.IO.Ports": "9.0.0"
         }
       },
       "NekoLib.Http": {
         "type": "Transitive",
-        "resolved": "1.4.0",
-        "contentHash": "fBdwu9sp68fL54mdzi33gfUUZtp/+txZf/ECTcBf4M6oMjTf1btcdf3bPVsCkDLrTUTEBbZUr3Du8WMYW9k3Aw==",
+        "resolved": "2.0.0",
+        "contentHash": "vB5tbPrsWfVgk1Nq0zlrdwGoqdAsv+YWBxdF2LhUjJ8cuAXKEWE5E9MTLif0u7CSGo3Wx5xR3NxustbbmnBshA==",
         "dependencies": {
           "Newtonsoft.Json": "13.0.3"
         }
@@ -341,8 +341,8 @@
         "type": "Project",
         "dependencies": {
           "DungeonMarketplace.Core": "[1.0.0, )",
-          "NekoLib.Devices": "[1.4.0, 1.4.0]",
-          "NekoLib.Http": "[1.4.0, 1.4.0]"
+          "NekoLib.Devices": "[2.0.0, 2.0.0]",
+          "NekoLib.Http": "[2.0.0, 2.0.0]"
         }
       },
       "dungeonmarketplace.persistence": {
@@ -350,7 +350,7 @@
         "dependencies": {
           "DungeonMarketplace.Core": "[1.0.0, )",
           "Microsoft.Data.SqlClient": "[7.1.2, 7.1.2]",
-          "NekoLib.Data": "[1.4.0, 1.4.0]",
+          "NekoLib.Data": "[2.0.0, 2.0.0]",
           "System.Data.OleDb": "[9.0.23, 9.0.23]"
         }
       }

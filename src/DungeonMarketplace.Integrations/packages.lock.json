@@ -4,18 +4,18 @@
     "net9.0-windows7.0": {
       "NekoLib.Devices": {
         "type": "Direct",
-        "requested": "[1.4.0, 1.4.0]",
-        "resolved": "1.4.0",
-        "contentHash": "Xx6dUlEZyPhVaNzCQCZw/U2zZNvpZeJpk9muHKZOQs/CojyL8speQFQR6gXFOgRoQSAcTMeFtj95zBqpnEKnVg==",
+        "requested": "[2.0.0, 2.0.0]",
+        "resolved": "2.0.0",
+        "contentHash": "C+Gn6z+SjXKgXp4TiQB1JjvkWarUSzWNM93hgW6bSgjQf8+DJi7b8WHuPNohslhRKT6alyNpVn0LtTO7hrmQAQ==",
         "dependencies": {
           "System.IO.Ports": "9.0.0"
         }
       },
       "NekoLib.Http": {
         "type": "Direct",
-        "requested": "[1.4.0, 1.4.0]",
-        "resolved": "1.4.0",
-        "contentHash": "fBdwu9sp68fL54mdzi33gfUUZtp/+txZf/ECTcBf4M6oMjTf1btcdf3bPVsCkDLrTUTEBbZUr3Du8WMYW9k3Aw==",
+        "requested": "[2.0.0, 2.0.0]",
+        "resolved": "2.0.0",
+        "contentHash": "vB5tbPrsWfVgk1Nq0zlrdwGoqdAsv+YWBxdF2LhUjJ8cuAXKEWE5E9MTLif0u7CSGo3Wx5xR3NxustbbmnBshA==",
         "dependencies": {
           "Newtonsoft.Json": "13.0.3"
         }

@@ -1,0 +1,19 @@
+  DungeonMarketplace.Core -> C:\Users\Nekovih\dev\DungeonMarketplace\src\DungeonMarketplace.Core\bin\Release\net9.0-windows\win-x64\DungeonMarketplace.Core.dll
+  DungeonMarketplace.McpClient -> C:\Users\Nekovih\dev\DungeonMarketplace\tools\DungeonMarketplace.McpClient\bin\Release\net9.0-windows\win-x64\DungeonMarketplace.McpClient.dll
+  DungeonMarketplace.FoundationProbe -> C:\Users\Nekovih\dev\DungeonMarketplace\tools\DungeonMarketplace.FoundationProbe\bin\Release\net9.0-windows\win-x64\DungeonMarketplace.FoundationProbe.dll
+  DungeonMarketplace.PositionOfferLegacyProbe -> C:\Users\Nekovih\dev\DungeonMarketplace\tools\DungeonMarketplace.PositionOfferLegacyProbe\bin\Release\net9.0-windows\win-x64\DungeonMarketplace.PositionOfferLegacyProbe.dll
+  DungeonMarketplace.McpServer -> C:\Users\Nekovih\dev\DungeonMarketplace\tools\DungeonMarketplace.McpServer\bin\Release\net9.0-windows\win-x64\DungeonMarketplace.McpServer.dll
+  DungeonMarketplace.Integrations -> C:\Users\Nekovih\dev\DungeonMarketplace\src\DungeonMarketplace.Integrations\bin\Release\net9.0-windows\win-x64\DungeonMarketplace.Integrations.dll
+  DungeonMarketplace.Persistence -> C:\Users\Nekovih\dev\DungeonMarketplace\src\DungeonMarketplace.Persistence\bin\Release\net9.0-windows\win-x64\DungeonMarketplace.Persistence.dll
+  DungeonMarketplace.FreshFeatureTool -> C:\Users\Nekovih\dev\DungeonMarketplace\tools\DungeonMarketplace.FreshFeatureTool\bin\Release\net9.0-windows\win-x64\DungeonMarketplace.FreshFeatureTool.dll
+  DungeonMarketplace.FunctionalProbe -> C:\Users\Nekovih\dev\DungeonMarketplace\tools\DungeonMarketplace.FunctionalProbe\bin\Release\net9.0-windows\win-x64\DungeonMarketplace.FunctionalProbe.dll
+  DungeonMarketplace.PositionOfferCurrentProbe -> C:\Users\Nekovih\dev\DungeonMarketplace\tools\DungeonMarketplace.PositionOfferCurrentProbe\bin\Release\net9.0-windows\win-x64\DungeonMarketplace.PositionOfferCurrentProbe.dll
+  DungeonMarketplace.Core.Data.Tests -> C:\Users\Nekovih\dev\DungeonMarketplace\tests\DungeonMarketplace.Core.Data.Tests\bin\Release\net9.0-windows\win-x64\DungeonMarketplace.Core.Data.Tests.dll
+  DungeonMarketplace.Desktop -> C:\Users\Nekovih\dev\DungeonMarketplace\src\DungeonMarketplace.Desktop\bin\Release\net9.0-windows\win-x64\DungeonMarketplace.Desktop.dll
+  DungeonMarketplace.AdoptionProbe -> C:\Users\Nekovih\dev\DungeonMarketplace\tools\DungeonMarketplace.AdoptionProbe\bin\Release\net9.0-windows\win-x64\DungeonMarketplace.AdoptionProbe.dll
+
+Build succeeded.
+    0 Warning(s)
+    0 Error(s)
+
+Time Elapsed 00:00:09.78

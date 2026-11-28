@@ -1,0 +1,10 @@
+{
+  "StartedUtc": "2026-11-28T20:55:36.3415553Z",
+  "CompletedUtc": "2026-11-28T20:55:46.1818050Z",
+  "ExitCode": 1,
+  "Family": "1.4.0",
+  "Run": "neko2-baseline-20261128-01",
+  "Selector": "--fresh-cases B02-WELCOME,B03-ACCOUNT-CREATE,X17-PARTIAL,I-CATALOG-ROWS,I-HTTP-FIXTURES",
+  "Excluded": "Old-installation maintenance cases are not selected",
+  "PrivateWork": "work/core-data/neko2-baseline-20261128-01"
+}

@@ -48,14 +48,14 @@ internal sealed class QualificationBridge : IAsyncDisposable
         var executable = Path.GetFullPath(Environment.ProcessPath!);
         var allowedBuildRoot = Path.Combine(Repository, "work", "desktop-publish") + Path.DirectorySeparatorChar;
         var allowedFixtureRoot = Path.Combine(Repository, "work", "fresh-demo") + Path.DirectorySeparatorChar;
-        var allowedRunRoots = new[] { "mcp-navigation-history-20261128-01", "stock-inline-restock-20261128-01", "catalog-allocation-20261128-01" }.Select(name => Path.Combine(Repository, "qualification", "desktop", name) + Path.DirectorySeparatorChar);
+        var allowedRunRoots = new[] { "mcp-navigation-history-20261128-01", "stock-inline-restock-20261128-01", "catalog-allocation-20261128-01", "nekolib-2-migration-20261128-01" }.Select(name => Path.Combine(Repository, "qualification", "desktop", name) + Path.DirectorySeparatorChar);
         var lease = Path.GetFullPath(requestedLease); run = Path.GetFullPath(run);
         if (!DemoRuntime.IsMarkedSynthetic(fixture) || !fixture.StartsWith(allowedFixtureRoot, StringComparison.OrdinalIgnoreCase)
             || !executable.StartsWith(allowedBuildRoot, StringComparison.OrdinalIgnoreCase)
-            || !System.Text.RegularExpressions.Regex.IsMatch(Path.GetFileName(Path.GetDirectoryName(executable)!), @"^fresh-demo-delivery-20261128-(?:15b?|16b?|17|18)(?:-candidate\d+)?$", System.Text.RegularExpressions.RegexOptions.CultureInvariant)
+            || !System.Text.RegularExpressions.Regex.IsMatch(Path.GetFileName(Path.GetDirectoryName(executable)!), @"^fresh-demo-delivery-20261128-(?:15b?|16b?|17|18|19)(?:-candidate\d+)?$", System.Text.RegularExpressions.RegexOptions.CultureInvariant)
             || !allowedRunRoots.Any(root => run.StartsWith(root, StringComparison.OrdinalIgnoreCase))
             || !lease.StartsWith(run + Path.DirectorySeparatorChar, StringComparison.OrdinalIgnoreCase) || File.Exists(lease))
-            throw new InvalidOperationException("Bridge requires an explicit delivery15/16/17/18 publication, marked disposable fixture and new run-owned lease.");
+            throw new InvalidOperationException("Bridge requires an explicit delivery15/16/17/18/19 publication, marked disposable fixture and new run-owned lease.");
         var pipe = "DungeonMarketplace.Qualification." + Environment.ProcessId + "." + Guid.NewGuid().ToString("N");
         var bridge = new QualificationBridge(app, lease, pipe);
         var identities = new List<BridgeAssemblyIdentity>();

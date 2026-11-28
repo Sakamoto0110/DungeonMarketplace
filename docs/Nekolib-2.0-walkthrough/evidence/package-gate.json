@@ -1,0 +1,572 @@
+{
+  "Passed": true,
+  "Command": "dotnet restore, followed by dotnet list package --include-transitive at the solution root",
+  "ListedNekoLibRows": 45,
+  "ListedTransitiveNekoLibRows": 22,
+  "UniqueNekoLibPackages": [
+    "NekoLib.Core",
+    "NekoLib.Data",
+    "NekoLib.Devices",
+    "NekoLib.Diagnostics",
+    "NekoLib.Diagnostics.Windows",
+    "NekoLib.Http",
+    "NekoLib.Inspection",
+    "NekoLib.Logging",
+    "NekoLib.Mvvm",
+    "NekoLib.Navigation",
+    "NekoLib.Navigation.Wpf",
+    "NekoLib.Pipes",
+    "NekoLib.Telemetry",
+    "NekoLib.Watchdog",
+    "NekoLib.Watchdog.Host"
+  ],
+  "LiveDirectReferences": 23,
+  "AssetsPackageRows": 45,
+  "AllResolvedExactly": "2.0.0",
+  "AllUseNuGetPackages": true,
+  "ListRows": [
+    {
+      "Project": "DungeonMarketplace.Desktop",
+      "Kind": "direct",
+      "Package": "NekoLib.Core",
+      "Resolved": "2.0.0"
+    },
+    {
+      "Project": "DungeonMarketplace.Desktop",
+      "Kind": "direct",
+      "Package": "NekoLib.Data",
+      "Resolved": "2.0.0"
+    },
+    {
+      "Project": "DungeonMarketplace.Desktop",
+      "Kind": "direct",
+      "Package": "NekoLib.Devices",
+      "Resolved": "2.0.0"
+    },
+    {
+      "Project": "DungeonMarketplace.Desktop",
+      "Kind": "direct",
+      "Package": "NekoLib.Diagnostics",
+      "Resolved": "2.0.0"
+    },
+    {
+      "Project": "DungeonMarketplace.Desktop",
+      "Kind": "direct",
+      "Package": "NekoLib.Diagnostics.Windows",
+      "Resolved": "2.0.0"
+    },
+    {
+      "Project": "DungeonMarketplace.Desktop",
+      "Kind": "direct",
+      "Package": "NekoLib.Http",
+      "Resolved": "2.0.0"
+    },
+    {
+      "Project": "DungeonMarketplace.Desktop",
+      "Kind": "direct",
+      "Package": "NekoLib.Inspection",
+      "Resolved": "2.0.0"
+    },
+    {
+      "Project": "DungeonMarketplace.Desktop",
+      "Kind": "direct",
+      "Package": "NekoLib.Logging",
+      "Resolved": "2.0.0"
+    },
+    {
+      "Project": "DungeonMarketplace.Desktop",
+      "Kind": "direct",
+      "Package": "NekoLib.Mvvm",
+      "Resolved": "2.0.0"
+    },
+    {
+      "Project": "DungeonMarketplace.Desktop",
+      "Kind": "direct",
+      "Package": "NekoLib.Navigation",
+      "Resolved": "2.0.0"
+    },
+    {
+      "Project": "DungeonMarketplace.Desktop",
+      "Kind": "direct",
+      "Package": "NekoLib.Navigation.Wpf",
+      "Resolved": "2.0.0"
+    },
+    {
+      "Project": "DungeonMarketplace.Desktop",
+      "Kind": "direct",
+      "Package": "NekoLib.Pipes",
+      "Resolved": "2.0.0"
+    },
+    {
+      "Project": "DungeonMarketplace.Desktop",
+      "Kind": "direct",
+      "Package": "NekoLib.Telemetry",
+      "Resolved": "2.0.0"
+    },
+    {
+      "Project": "DungeonMarketplace.Desktop",
+      "Kind": "direct",
+      "Package": "NekoLib.Watchdog",
+      "Resolved": "2.0.0"
+    },
+    {
+      "Project": "DungeonMarketplace.Desktop",
+      "Kind": "direct",
+      "Package": "NekoLib.Watchdog.Host",
+      "Resolved": "2.0.0"
+    },
+    {
+      "Project": "DungeonMarketplace.FoundationProbe",
+      "Kind": "direct",
+      "Package": "NekoLib.Data",
+      "Resolved": "2.0.0"
+    },
+    {
+      "Project": "DungeonMarketplace.Persistence",
+      "Kind": "direct",
+      "Package": "NekoLib.Data",
+      "Resolved": "2.0.0"
+    },
+    {
+      "Project": "DungeonMarketplace.Core.Data.Tests",
+      "Kind": "transitive",
+      "Package": "NekoLib.Data",
+      "Resolved": "2.0.0"
+    },
+    {
+      "Project": "DungeonMarketplace.Core.Data.Tests",
+      "Kind": "transitive",
+      "Package": "NekoLib.Devices",
+      "Resolved": "2.0.0"
+    },
+    {
+      "Project": "DungeonMarketplace.Core.Data.Tests",
+      "Kind": "transitive",
+      "Package": "NekoLib.Http",
+      "Resolved": "2.0.0"
+    },
+    {
+      "Project": "DungeonMarketplace.Integrations",
+      "Kind": "direct",
+      "Package": "NekoLib.Devices",
+      "Resolved": "2.0.0"
+    },
+    {
+      "Project": "DungeonMarketplace.Integrations",
+      "Kind": "direct",
+      "Package": "NekoLib.Http",
+      "Resolved": "2.0.0"
+    },
+    {
+      "Project": "DungeonMarketplace.FunctionalProbe",
+      "Kind": "direct",
+      "Package": "NekoLib.Pipes",
+      "Resolved": "2.0.0"
+    },
+    {
+      "Project": "DungeonMarketplace.FunctionalProbe",
+      "Kind": "direct",
+      "Package": "NekoLib.Watchdog",
+      "Resolved": "2.0.0"
+    },
+    {
+      "Project": "DungeonMarketplace.FunctionalProbe",
+      "Kind": "transitive",
+      "Package": "NekoLib.Core",
+      "Resolved": "2.0.0"
+    },
+    {
+      "Project": "DungeonMarketplace.FunctionalProbe",
+      "Kind": "transitive",
+      "Package": "NekoLib.Data",
+      "Resolved": "2.0.0"
+    },
+    {
+      "Project": "DungeonMarketplace.AdoptionProbe",
+      "Kind": "transitive",
+      "Package": "NekoLib.Core",
+      "Resolved": "2.0.0"
+    },
+    {
+      "Project": "DungeonMarketplace.AdoptionProbe",
+      "Kind": "transitive",
+      "Package": "NekoLib.Data",
+      "Resolved": "2.0.0"
+    },
+    {
+      "Project": "DungeonMarketplace.AdoptionProbe",
+      "Kind": "transitive",
+      "Package": "NekoLib.Devices",
+      "Resolved": "2.0.0"
+    },
+    {
+      "Project": "DungeonMarketplace.AdoptionProbe",
+      "Kind": "transitive",
+      "Package": "NekoLib.Diagnostics",
+      "Resolved": "2.0.0"
+    },
+    {
+      "Project": "DungeonMarketplace.AdoptionProbe",
+      "Kind": "transitive",
+      "Package": "NekoLib.Diagnostics.Windows",
+      "Resolved": "2.0.0"
+    },
+    {
+      "Project": "DungeonMarketplace.AdoptionProbe",
+      "Kind": "transitive",
+      "Package": "NekoLib.Http",
+      "Resolved": "2.0.0"
+    },
+    {
+      "Project": "DungeonMarketplace.AdoptionProbe",
+      "Kind": "transitive",
+      "Package": "NekoLib.Inspection",
+      "Resolved": "2.0.0"
+    },
+    {
+      "Project": "DungeonMarketplace.AdoptionProbe",
+      "Kind": "transitive",
+      "Package": "NekoLib.Logging",
+      "Resolved": "2.0.0"
+    },
+    {
+      "Project": "DungeonMarketplace.AdoptionProbe",
+      "Kind": "transitive",
+      "Package": "NekoLib.Mvvm",
+      "Resolved": "2.0.0"
+    },
+    {
+      "Project": "DungeonMarketplace.AdoptionProbe",
+      "Kind": "transitive",
+      "Package": "NekoLib.Navigation",
+      "Resolved": "2.0.0"
+    },
+    {
+      "Project": "DungeonMarketplace.AdoptionProbe",
+      "Kind": "transitive",
+      "Package": "NekoLib.Navigation.Wpf",
+      "Resolved": "2.0.0"
+    },
+    {
+      "Project": "DungeonMarketplace.AdoptionProbe",
+      "Kind": "transitive",
+      "Package": "NekoLib.Pipes",
+      "Resolved": "2.0.0"
+    },
+    {
+      "Project": "DungeonMarketplace.AdoptionProbe",
+      "Kind": "transitive",
+      "Package": "NekoLib.Telemetry",
+      "Resolved": "2.0.0"
+    },
+    {
+      "Project": "DungeonMarketplace.AdoptionProbe",
+      "Kind": "transitive",
+      "Package": "NekoLib.Watchdog",
+      "Resolved": "2.0.0"
+    },
+    {
+      "Project": "DungeonMarketplace.AdoptionProbe",
+      "Kind": "transitive",
+      "Package": "NekoLib.Watchdog.Host",
+      "Resolved": "2.0.0"
+    },
+    {
+      "Project": "DungeonMarketplace.McpServer",
+      "Kind": "direct",
+      "Package": "NekoLib.Pipes",
+      "Resolved": "2.0.0"
+    },
+    {
+      "Project": "DungeonMarketplace.FreshFeatureTool",
+      "Kind": "transitive",
+      "Package": "NekoLib.Data",
+      "Resolved": "2.0.0"
+    },
+    {
+      "Project": "DungeonMarketplace.PositionOfferLegacyProbe",
+      "Kind": "direct",
+      "Package": "NekoLib.Data",
+      "Resolved": "2.0.0"
+    },
+    {
+      "Project": "DungeonMarketplace.PositionOfferCurrentProbe",
+      "Kind": "transitive",
+      "Package": "NekoLib.Data",
+      "Resolved": "2.0.0"
+    }
+  ],
+  "AssetsRows": [
+    {
+      "Project": "src/DungeonMarketplace.Desktop/DungeonMarketplace.Desktop.csproj",
+      "Package": "NekoLib.Core",
+      "Version": "2.0.0",
+      "Type": "package"
+    },
+    {
+      "Project": "src/DungeonMarketplace.Desktop/DungeonMarketplace.Desktop.csproj",
+      "Package": "NekoLib.Data",
+      "Version": "2.0.0",
+      "Type": "package"
+    },
+    {
+      "Project": "src/DungeonMarketplace.Desktop/DungeonMarketplace.Desktop.csproj",
+      "Package": "NekoLib.Devices",
+      "Version": "2.0.0",
+      "Type": "package"
+    },
+    {
+      "Project": "src/DungeonMarketplace.Desktop/DungeonMarketplace.Desktop.csproj",
+      "Package": "NekoLib.Diagnostics",
+      "Version": "2.0.0",
+      "Type": "package"
+    },
+    {
+      "Project": "src/DungeonMarketplace.Desktop/DungeonMarketplace.Desktop.csproj",
+      "Package": "NekoLib.Diagnostics.Windows",
+      "Version": "2.0.0",
+      "Type": "package"
+    },
+    {
+      "Project": "src/DungeonMarketplace.Desktop/DungeonMarketplace.Desktop.csproj",
+      "Package": "NekoLib.Http",
+      "Version": "2.0.0",
+      "Type": "package"
+    },
+    {
+      "Project": "src/DungeonMarketplace.Desktop/DungeonMarketplace.Desktop.csproj",
+      "Package": "NekoLib.Inspection",
+      "Version": "2.0.0",
+      "Type": "package"
+    },
+    {
+      "Project": "src/DungeonMarketplace.Desktop/DungeonMarketplace.Desktop.csproj",
+      "Package": "NekoLib.Logging",
+      "Version": "2.0.0",
+      "Type": "package"
+    },
+    {
+      "Project": "src/DungeonMarketplace.Desktop/DungeonMarketplace.Desktop.csproj",
+      "Package": "NekoLib.Mvvm",
+      "Version": "2.0.0",
+      "Type": "package"
+    },
+    {
+      "Project": "src/DungeonMarketplace.Desktop/DungeonMarketplace.Desktop.csproj",
+      "Package": "NekoLib.Navigation",
+      "Version": "2.0.0",
+      "Type": "package"
+    },
+    {
+      "Project": "src/DungeonMarketplace.Desktop/DungeonMarketplace.Desktop.csproj",
+      "Package": "NekoLib.Navigation.Wpf",
+      "Version": "2.0.0",
+      "Type": "package"
+    },
+    {
+      "Project": "src/DungeonMarketplace.Desktop/DungeonMarketplace.Desktop.csproj",
+      "Package": "NekoLib.Pipes",
+      "Version": "2.0.0",
+      "Type": "package"
+    },
+    {
+      "Project": "src/DungeonMarketplace.Desktop/DungeonMarketplace.Desktop.csproj",
+      "Package": "NekoLib.Telemetry",
+      "Version": "2.0.0",
+      "Type": "package"
+    },
+    {
+      "Project": "src/DungeonMarketplace.Desktop/DungeonMarketplace.Desktop.csproj",
+      "Package": "NekoLib.Watchdog",
+      "Version": "2.0.0",
+      "Type": "package"
+    },
+    {
+      "Project": "src/DungeonMarketplace.Desktop/DungeonMarketplace.Desktop.csproj",
+      "Package": "NekoLib.Watchdog.Host",
+      "Version": "2.0.0",
+      "Type": "package"
+    },
+    {
+      "Project": "src/DungeonMarketplace.Integrations/DungeonMarketplace.Integrations.csproj",
+      "Package": "NekoLib.Devices",
+      "Version": "2.0.0",
+      "Type": "package"
+    },
+    {
+      "Project": "src/DungeonMarketplace.Integrations/DungeonMarketplace.Integrations.csproj",
+      "Package": "NekoLib.Http",
+      "Version": "2.0.0",
+      "Type": "package"
+    },
+    {
+      "Project": "src/DungeonMarketplace.Persistence/DungeonMarketplace.Persistence.csproj",
+      "Package": "NekoLib.Data",
+      "Version": "2.0.0",
+      "Type": "package"
+    },
+    {
+      "Project": "tools/DungeonMarketplace.AdoptionProbe/DungeonMarketplace.AdoptionProbe.csproj",
+      "Package": "NekoLib.Core",
+      "Version": "2.0.0",
+      "Type": "package"
+    },
+    {
+      "Project": "tools/DungeonMarketplace.AdoptionProbe/DungeonMarketplace.AdoptionProbe.csproj",
+      "Package": "NekoLib.Data",
+      "Version": "2.0.0",
+      "Type": "package"
+    },
+    {
+      "Project": "tools/DungeonMarketplace.AdoptionProbe/DungeonMarketplace.AdoptionProbe.csproj",
+      "Package": "NekoLib.Devices",
+      "Version": "2.0.0",
+      "Type": "package"
+    },
+    {
+      "Project": "tools/DungeonMarketplace.AdoptionProbe/DungeonMarketplace.AdoptionProbe.csproj",
+      "Package": "NekoLib.Diagnostics",
+      "Version": "2.0.0",
+      "Type": "package"
+    },
+    {
+      "Project": "tools/DungeonMarketplace.AdoptionProbe/DungeonMarketplace.AdoptionProbe.csproj",
+      "Package": "NekoLib.Diagnostics.Windows",
+      "Version": "2.0.0",
+      "Type": "package"
+    },
+    {
+      "Project": "tools/DungeonMarketplace.AdoptionProbe/DungeonMarketplace.AdoptionProbe.csproj",
+      "Package": "NekoLib.Http",
+      "Version": "2.0.0",
+      "Type": "package"
+    },
+    {
+      "Project": "tools/DungeonMarketplace.AdoptionProbe/DungeonMarketplace.AdoptionProbe.csproj",
+      "Package": "NekoLib.Inspection",
+      "Version": "2.0.0",
+      "Type": "package"
+    },
+    {
+      "Project": "tools/DungeonMarketplace.AdoptionProbe/DungeonMarketplace.AdoptionProbe.csproj",
+      "Package": "NekoLib.Logging",
+      "Version": "2.0.0",
+      "Type": "package"
+    },
+    {
+      "Project": "tools/DungeonMarketplace.AdoptionProbe/DungeonMarketplace.AdoptionProbe.csproj",
+      "Package": "NekoLib.Mvvm",
+      "Version": "2.0.0",
+      "Type": "package"
+    },
+    {
+      "Project": "tools/DungeonMarketplace.AdoptionProbe/DungeonMarketplace.AdoptionProbe.csproj",
+      "Package": "NekoLib.Navigation",
+      "Version": "2.0.0",
+      "Type": "package"
+    },
+    {
+      "Project": "tools/DungeonMarketplace.AdoptionProbe/DungeonMarketplace.AdoptionProbe.csproj",
+      "Package": "NekoLib.Navigation.Wpf",
+      "Version": "2.0.0",
+      "Type": "package"
+    },
+    {
+      "Project": "tools/DungeonMarketplace.AdoptionProbe/DungeonMarketplace.AdoptionProbe.csproj",
+      "Package": "NekoLib.Pipes",
+      "Version": "2.0.0",
+      "Type": "package"
+    },
+    {
+      "Project": "tools/DungeonMarketplace.AdoptionProbe/DungeonMarketplace.AdoptionProbe.csproj",
+      "Package": "NekoLib.Telemetry",
+      "Version": "2.0.0",
+      "Type": "package"
+    },
+    {
+      "Project": "tools/DungeonMarketplace.AdoptionProbe/DungeonMarketplace.AdoptionProbe.csproj",
+      "Package": "NekoLib.Watchdog",
+      "Version": "2.0.0",
+      "Type": "package"
+    },
+    {
+      "Project": "tools/DungeonMarketplace.AdoptionProbe/DungeonMarketplace.AdoptionProbe.csproj",
+      "Package": "NekoLib.Watchdog.Host",
+      "Version": "2.0.0",
+      "Type": "package"
+    },
+    {
+      "Project": "tools/DungeonMarketplace.FoundationProbe/DungeonMarketplace.FoundationProbe.csproj",
+      "Package": "NekoLib.Data",
+      "Version": "2.0.0",
+      "Type": "package"
+    },
+    {
+      "Project": "tools/DungeonMarketplace.FreshFeatureTool/DungeonMarketplace.FreshFeatureTool.csproj",
+      "Package": "NekoLib.Data",
+      "Version": "2.0.0",
+      "Type": "package"
+    },
+    {
+      "Project": "tools/DungeonMarketplace.FunctionalProbe/DungeonMarketplace.FunctionalProbe.csproj",
+      "Package": "NekoLib.Core",
+      "Version": "2.0.0",
+      "Type": "package"
+    },
+    {
+      "Project": "tools/DungeonMarketplace.FunctionalProbe/DungeonMarketplace.FunctionalProbe.csproj",
+      "Package": "NekoLib.Data",
+      "Version": "2.0.0",
+      "Type": "package"
+    },
+    {
+      "Project": "tools/DungeonMarketplace.FunctionalProbe/DungeonMarketplace.FunctionalProbe.csproj",
+      "Package": "NekoLib.Pipes",
+      "Version": "2.0.0",
+      "Type": "package"
+    },
+    {
+      "Project": "tools/DungeonMarketplace.FunctionalProbe/DungeonMarketplace.FunctionalProbe.csproj",
+      "Package": "NekoLib.Watchdog",
+      "Version": "2.0.0",
+      "Type": "package"
+    },
+    {
+      "Project": "tools/DungeonMarketplace.McpServer/DungeonMarketplace.McpServer.csproj",
+      "Package": "NekoLib.Pipes",
+      "Version": "2.0.0",
+      "Type": "package"
+    },
+    {
+      "Project": "tools/DungeonMarketplace.PositionOfferCurrentProbe/DungeonMarketplace.PositionOfferCurrentProbe.csproj",
+      "Package": "NekoLib.Data",
+      "Version": "2.0.0",
+      "Type": "package"
+    },
+    {
+      "Project": "tools/DungeonMarketplace.PositionOfferLegacyProbe/DungeonMarketplace.PositionOfferLegacyProbe.csproj",
+      "Package": "NekoLib.Data",
+      "Version": "2.0.0",
+      "Type": "package"
+    },
+    {
+      "Project": "tests/DungeonMarketplace.Core.Data.Tests/DungeonMarketplace.Core.Data.Tests.csproj",
+      "Package": "NekoLib.Data",
+      "Version": "2.0.0",
+      "Type": "package"
+    },
+    {
+      "Project": "tests/DungeonMarketplace.Core.Data.Tests/DungeonMarketplace.Core.Data.Tests.csproj",
+      "Package": "NekoLib.Devices",
+      "Version": "2.0.0",
+      "Type": "package"
+    },
+    {
+      "Project": "tests/DungeonMarketplace.Core.Data.Tests/DungeonMarketplace.Core.Data.Tests.csproj",
+      "Package": "NekoLib.Http",
+      "Version": "2.0.0",
+      "Type": "package"
+    }
+  ],
+  "Failures": []
+}

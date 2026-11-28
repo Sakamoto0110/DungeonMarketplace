@@ -3,7 +3,7 @@
   <ItemGroup>
     <Reference Include="DungeonMarketplace.Core"><HintPath>../../work/desktop-publish/fresh-demo-delivery-20261128-16b/DungeonMarketplace.Core.dll</HintPath></Reference>
     <Reference Include="DungeonMarketplace.Persistence"><HintPath>../../work/desktop-publish/fresh-demo-delivery-20261128-16b/DungeonMarketplace.Persistence.dll</HintPath></Reference>
-    <PackageReference Include="NekoLib.Data" Version="[1.4.0]" />
+    <PackageReference Include="NekoLib.Data" Version="[$(NekoLibFamilyVersion)]" />
     <PackageReference Include="System.Data.OleDb" Version="[9.0.23]" />
     <PackageReference Include="Microsoft.Data.SqlClient" Version="[7.1.2]" />
   </ItemGroup>

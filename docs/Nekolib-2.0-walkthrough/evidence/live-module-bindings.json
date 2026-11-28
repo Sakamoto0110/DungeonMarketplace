@@ -1,0 +1,143 @@
+{
+  "Processes": [
+    {
+      "ProcessId": 31924,
+      "Name": "DungeonMarketplace.Desktop.exe",
+      "ExecutablePath": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\work\\desktop-publish\\fresh-demo-delivery-20261128-19\\DungeonMarketplace.Desktop.exe"
+    },
+    {
+      "ProcessId": 36728,
+      "Name": "NekoLib.Watchdog.Host.exe",
+      "ExecutablePath": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\work\\desktop-publish\\fresh-demo-delivery-20261128-19\\NekoLib.Watchdog.Host\\NekoLib.Watchdog.Host.exe"
+    }
+  ],
+  "Modules": [
+    {
+      "Pid": 31924,
+      "ProcessName": "DungeonMarketplace.Desktop.exe",
+      "File": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\work\\desktop-publish\\fresh-demo-delivery-20261128-19\\NekoLib.Watchdog.dll",
+      "AssemblyVersion": "2.0.0.0",
+      "Sha256": "A7F0D63B33476BE9E08A76C3C83CA92827478C145BE8814302ED14C9D5903DD0"
+    },
+    {
+      "Pid": 31924,
+      "ProcessName": "DungeonMarketplace.Desktop.exe",
+      "File": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\work\\desktop-publish\\fresh-demo-delivery-20261128-19\\NekoLib.Core.dll",
+      "AssemblyVersion": "2.0.0.0",
+      "Sha256": "99558C6DA2ABCD567D6C00B8B9AAC643CC992BEC765D262DB9BD30AC2DDBC5AD"
+    },
+    {
+      "Pid": 31924,
+      "ProcessName": "DungeonMarketplace.Desktop.exe",
+      "File": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\work\\desktop-publish\\fresh-demo-delivery-20261128-19\\NekoLib.Navigation.dll",
+      "AssemblyVersion": "2.0.0.0",
+      "Sha256": "4AC10CA9A60B8A3242FB47DEB62DE40CCD513F765CB5765F8FD6EC57061AE903"
+    },
+    {
+      "Pid": 31924,
+      "ProcessName": "DungeonMarketplace.Desktop.exe",
+      "File": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\work\\desktop-publish\\fresh-demo-delivery-20261128-19\\NekoLib.Navigation.Wpf.dll",
+      "AssemblyVersion": "2.0.0.0",
+      "Sha256": "FD9BC513741FAB4B6DC2A586FAE6C8E35247A5079C042E4F9256B5ACB6BC85E5"
+    },
+    {
+      "Pid": 31924,
+      "ProcessName": "DungeonMarketplace.Desktop.exe",
+      "File": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\work\\desktop-publish\\fresh-demo-delivery-20261128-19\\NekoLib.Mvvm.dll",
+      "AssemblyVersion": "2.0.0.0",
+      "Sha256": "F0D13ECED3E18027BCE59B58DFFFEE369BB5C389382915C93CBDBA522EAB12CA"
+    },
+    {
+      "Pid": 31924,
+      "ProcessName": "DungeonMarketplace.Desktop.exe",
+      "File": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\work\\desktop-publish\\fresh-demo-delivery-20261128-19\\NekoLib.Pipes.dll",
+      "AssemblyVersion": "2.0.0.0",
+      "Sha256": "A331C7577B1CBC8D5C68E8C2F0EAE5F3C82191605E138CD4629656F2FC004A45"
+    },
+    {
+      "Pid": 31924,
+      "ProcessName": "DungeonMarketplace.Desktop.exe",
+      "File": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\work\\desktop-publish\\fresh-demo-delivery-20261128-19\\NekoLib.Logging.dll",
+      "AssemblyVersion": "2.0.0.0",
+      "Sha256": "89D9993C3C7709421931FDC18421784DC0CAD3DD0AB9C0A4D914F558B2A587BB"
+    },
+    {
+      "Pid": 31924,
+      "ProcessName": "DungeonMarketplace.Desktop.exe",
+      "File": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\work\\desktop-publish\\fresh-demo-delivery-20261128-19\\NekoLib.Diagnostics.dll",
+      "AssemblyVersion": "2.0.0.0",
+      "Sha256": "05534CD0A3D712B93EAEE65C7A8AC93E62394185F39254FE6FFEC51BB5805324"
+    },
+    {
+      "Pid": 31924,
+      "ProcessName": "DungeonMarketplace.Desktop.exe",
+      "File": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\work\\desktop-publish\\fresh-demo-delivery-20261128-19\\NekoLib.Telemetry.dll",
+      "AssemblyVersion": "2.0.0.0",
+      "Sha256": "27418D9778EAD9BA65459DF1A2CFC7F949AE0DB19739C471506C491401FC3BC7"
+    },
+    {
+      "Pid": 31924,
+      "ProcessName": "DungeonMarketplace.Desktop.exe",
+      "File": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\work\\desktop-publish\\fresh-demo-delivery-20261128-19\\NekoLib.Inspection.dll",
+      "AssemblyVersion": "2.0.0.0",
+      "Sha256": "8258151A817134545691BA88A71F04545140E47EB7AD6C2D90FC055013A49647"
+    },
+    {
+      "Pid": 31924,
+      "ProcessName": "DungeonMarketplace.Desktop.exe",
+      "File": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\work\\desktop-publish\\fresh-demo-delivery-20261128-19\\NekoLib.Diagnostics.Windows.dll",
+      "AssemblyVersion": "2.0.0.0",
+      "Sha256": "A4060EEECE0A9FF5436CA9D0A1BE40AECD32CE3C891535E739C2540B9602A4C3"
+    },
+    {
+      "Pid": 31924,
+      "ProcessName": "DungeonMarketplace.Desktop.exe",
+      "File": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\work\\desktop-publish\\fresh-demo-delivery-20261128-19\\NekoLib.Devices.dll",
+      "AssemblyVersion": "2.0.0.0",
+      "Sha256": "1861C5B432E138FB2E646D63CB643E41CB9DCDC3D803298601299B9827981F5F"
+    },
+    {
+      "Pid": 31924,
+      "ProcessName": "DungeonMarketplace.Desktop.exe",
+      "File": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\work\\desktop-publish\\fresh-demo-delivery-20261128-19\\NekoLib.Data.dll",
+      "AssemblyVersion": "2.0.0.0",
+      "Sha256": "271A0F0C1C27BB1BD15FE044567388F898939C37E12FD228DF9A6052100C79FE"
+    },
+    {
+      "Pid": 31924,
+      "ProcessName": "DungeonMarketplace.Desktop.exe",
+      "File": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\work\\desktop-publish\\fresh-demo-delivery-20261128-19\\NekoLib.Http.dll",
+      "AssemblyVersion": "2.0.0.0",
+      "Sha256": "10494F6285CC6685BE7F37DDC873126705C797206045DABB67BEF1E398E40EA3"
+    },
+    {
+      "Pid": 36728,
+      "ProcessName": "NekoLib.Watchdog.Host.exe",
+      "File": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\work\\desktop-publish\\fresh-demo-delivery-20261128-19\\NekoLib.Watchdog.Host\\NekoLib.Watchdog.Host.dll",
+      "AssemblyVersion": "2.0.0.0",
+      "Sha256": "686D9796E36ECD40996406DF8D6388887D80E3D786565B2186A2269EC9351BE0"
+    },
+    {
+      "Pid": 36728,
+      "ProcessName": "NekoLib.Watchdog.Host.exe",
+      "File": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\work\\desktop-publish\\fresh-demo-delivery-20261128-19\\NekoLib.Watchdog.Host\\NekoLib.Watchdog.dll",
+      "AssemblyVersion": "2.0.0.0",
+      "Sha256": "A7F0D63B33476BE9E08A76C3C83CA92827478C145BE8814302ED14C9D5903DD0"
+    },
+    {
+      "Pid": 36728,
+      "ProcessName": "NekoLib.Watchdog.Host.exe",
+      "File": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\work\\desktop-publish\\fresh-demo-delivery-20261128-19\\NekoLib.Watchdog.Host\\NekoLib.Core.dll",
+      "AssemblyVersion": "2.0.0.0",
+      "Sha256": "99558C6DA2ABCD567D6C00B8B9AAC643CC992BEC765D262DB9BD30AC2DDBC5AD"
+    },
+    {
+      "Pid": 36728,
+      "ProcessName": "NekoLib.Watchdog.Host.exe",
+      "File": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\work\\desktop-publish\\fresh-demo-delivery-20261128-19\\NekoLib.Watchdog.Host\\NekoLib.Pipes.dll",
+      "AssemblyVersion": "2.0.0.0",
+      "Sha256": "A331C7577B1CBC8D5C68E8C2F0EAE5F3C82191605E138CD4629656F2FC004A45"
+    }
+  ],
+  "AllMappedNekoLibVersion2": true
+}

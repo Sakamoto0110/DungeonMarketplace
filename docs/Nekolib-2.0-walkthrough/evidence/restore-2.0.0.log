@@ -1,0 +1,14 @@
+  Determining projects to restore...
+  Restored C:\Users\Nekovih\dev\DungeonMarketplace\src\DungeonMarketplace.Core\DungeonMarketplace.Core.csproj (in 109 ms).
+  Restored C:\Users\Nekovih\dev\DungeonMarketplace\tools\DungeonMarketplace.McpClient\DungeonMarketplace.McpClient.csproj (in 189 ms).
+  Restored C:\Users\Nekovih\dev\DungeonMarketplace\tools\DungeonMarketplace.FreshFeatureTool\DungeonMarketplace.FreshFeatureTool.csproj (in 579 ms).
+  Restored C:\Users\Nekovih\dev\DungeonMarketplace\tools\DungeonMarketplace.PositionOfferCurrentProbe\DungeonMarketplace.PositionOfferCurrentProbe.csproj (in 579 ms).
+  Restored C:\Users\Nekovih\dev\DungeonMarketplace\src\DungeonMarketplace.Persistence\DungeonMarketplace.Persistence.csproj (in 579 ms).
+  Restored C:\Users\Nekovih\dev\DungeonMarketplace\tools\DungeonMarketplace.FoundationProbe\DungeonMarketplace.FoundationProbe.csproj (in 579 ms).
+  Restored C:\Users\Nekovih\dev\DungeonMarketplace\tools\DungeonMarketplace.PositionOfferLegacyProbe\DungeonMarketplace.PositionOfferLegacyProbe.csproj (in 579 ms).
+  Restored C:\Users\Nekovih\dev\DungeonMarketplace\src\DungeonMarketplace.Integrations\DungeonMarketplace.Integrations.csproj (in 600 ms).
+  Restored C:\Users\Nekovih\dev\DungeonMarketplace\tests\DungeonMarketplace.Core.Data.Tests\DungeonMarketplace.Core.Data.Tests.csproj (in 616 ms).
+  Restored C:\Users\Nekovih\dev\DungeonMarketplace\tools\DungeonMarketplace.FunctionalProbe\DungeonMarketplace.FunctionalProbe.csproj (in 702 ms).
+  Restored C:\Users\Nekovih\dev\DungeonMarketplace\tools\DungeonMarketplace.McpServer\DungeonMarketplace.McpServer.csproj (in 706 ms).
+  Restored C:\Users\Nekovih\dev\DungeonMarketplace\tools\DungeonMarketplace.AdoptionProbe\DungeonMarketplace.AdoptionProbe.csproj (in 1,01 sec).
+  Restored C:\Users\Nekovih\dev\DungeonMarketplace\src\DungeonMarketplace.Desktop\DungeonMarketplace.Desktop.csproj (in 1,01 sec).

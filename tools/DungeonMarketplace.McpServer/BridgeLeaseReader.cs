@@ -13,7 +13,7 @@ internal static class BridgeLeaseReader
     internal static async Task<BridgeLease> ReadAndVerifyAsync(string path)
     {
         var full = Path.GetFullPath(path);
-        var allowedRoots = new[] { "mcp-navigation-history-20261128-01", "stock-inline-restock-20261128-01", "catalog-allocation-20261128-01" }.Select(name => Path.Combine("C:\\Users\\Nekovih\\dev\\DungeonMarketplace", "qualification", "desktop", name) + Path.DirectorySeparatorChar);
+        var allowedRoots = new[] { "mcp-navigation-history-20261128-01", "stock-inline-restock-20261128-01", "catalog-allocation-20261128-01", "nekolib-2-migration-20261128-01" }.Select(name => Path.Combine("C:\\Users\\Nekovih\\dev\\DungeonMarketplace", "qualification", "desktop", name) + Path.DirectorySeparatorChar);
         if (!allowedRoots.Any(root => full.StartsWith(root, StringComparison.OrdinalIgnoreCase))) throw new InvalidOperationException("Qualification lease path required.");
         var bytes = ProtectedData.Unprotect(await File.ReadAllBytesAsync(full), null, DataProtectionScope.CurrentUser);
         BridgeLease descriptor;

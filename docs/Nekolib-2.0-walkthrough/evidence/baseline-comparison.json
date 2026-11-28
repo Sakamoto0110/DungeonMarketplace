@@ -1,0 +1,53 @@
+{
+  "BaselineCases": 5,
+  "NewPassingCases": 0,
+  "PreexistingFailuresUnchanged": true,
+  "Cases": [
+    {
+      "Id": "B02-WELCOME",
+      "Baseline14Passed": false,
+      "Migrated20Passed": false,
+      "SameSafeError": true,
+      "SameAssertion": true,
+      "BaselineAssertion": "Only two public grants in SQL: expected 2, observed 0",
+      "MigratedAssertion": "Only two public grants in SQL: expected 2, observed 0"
+    },
+    {
+      "Id": "B03-ACCOUNT-CREATE",
+      "Baseline14Passed": false,
+      "Migrated20Passed": false,
+      "SameSafeError": true,
+      "SameAssertion": true,
+      "BaselineAssertion": "Real SQL convergence for new account/credit events: expected 0, observed 2",
+      "MigratedAssertion": "Real SQL convergence for new account/credit events: expected 0, observed 2"
+    },
+    {
+      "Id": "X17-PARTIAL",
+      "Baseline14Passed": false,
+      "Migrated20Passed": false,
+      "SameSafeError": true,
+      "SameAssertion": true,
+      "BaselineAssertion": "Import: expected Succeeded, observed Forbidden",
+      "MigratedAssertion": "Import: expected Succeeded, observed Forbidden"
+    },
+    {
+      "Id": "I-CATALOG-ROWS",
+      "Baseline14Passed": false,
+      "Migrated20Passed": false,
+      "SameSafeError": true,
+      "SameAssertion": true,
+      "BaselineAssertion": "Import: expected Succeeded, observed Forbidden",
+      "MigratedAssertion": "Import: expected Succeeded, observed Forbidden"
+    },
+    {
+      "Id": "I-HTTP-FIXTURES",
+      "Baseline14Passed": false,
+      "Migrated20Passed": false,
+      "SameSafeError": true,
+      "SameAssertion": true,
+      "BaselineAssertion": "Actual NekoLib.Http fixture path: expected Succeeded, observed Forbidden",
+      "MigratedAssertion": "Actual NekoLib.Http fixture path: expected Succeeded, observed Forbidden"
+    }
+  ],
+  "Scope": "These are preserved failures, not five passing migration tests."
+}

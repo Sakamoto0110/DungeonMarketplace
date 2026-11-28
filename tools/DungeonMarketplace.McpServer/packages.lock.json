@@ -45,9 +45,9 @@
       },
       "NekoLib.Pipes": {
         "type": "Direct",
-        "requested": "[1.4.0, 1.4.0]",
-        "resolved": "1.4.0",
-        "contentHash": "/C6eXcSmB4vrfkQqQPAGaHvNrqC2Jng6LHrIC0XVy9m2KUCZ4bdQ9RuLeuEEiMceoLmj9nDUbMP9qxPvDmuDlg=="
+        "requested": "[2.0.0, 2.0.0]",
+        "resolved": "2.0.0",
+        "contentHash": "Rt2CziiMFIe5supIv5FqmBZI5wbES4h0UC9Lz9mYmRIIlwKT6LwlcEPO/iLF2DrnB3VJF08s9HVYge3Qci6xbQ=="
       },
       "System.Security.Cryptography.ProtectedData": {
         "type": "Direct",

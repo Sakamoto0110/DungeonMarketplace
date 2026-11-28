@@ -1,0 +1,7 @@
+{
+  "StartedUtc": "2026-11-28T21:12:29.5335797Z",
+  "CompletedUtc": "2026-11-28T21:12:39.5408729Z",
+  "ExitCode": 0,
+  "Command": "dotnet build DungeonMarketplace.sln -c Release --no-restore -v minimal",
+  "PackageGatePassedBeforeBuild": true
+}

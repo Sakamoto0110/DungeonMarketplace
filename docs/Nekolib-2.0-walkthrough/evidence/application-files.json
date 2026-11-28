@@ -1,0 +1,382 @@
+[
+  {
+    "Path": "Assets/Media/neko-idle-amber-4k60.mp4",
+    "Bytes": 155966270,
+    "Sha256": "6BD37F24391D953C8703F47A7EDA693CD2DA81C0F327BC39F0FEE1C136EFD9CC"
+  },
+  {
+    "Path": "cs/Microsoft.Data.SqlClient.resources.dll",
+    "Bytes": 139672,
+    "Sha256": "B6DD6D3FAB53D5DEEA43D73A82CD06B95BAE3CFBE8723CDF4F347578B7EA0A56"
+  },
+  {
+    "Path": "de/Microsoft.Data.SqlClient.resources.dll",
+    "Bytes": 144792,
+    "Sha256": "BC6B39F38C1B9826C03C4B8442D2375C37D80735717BFEFB295A38EB2C7146B3"
+  },
+  {
+    "Path": "DungeonMarketplace.Core.dll",
+    "Bytes": 159232,
+    "Sha256": "6C77CD9248384348C71116DC156FC1855B0B05F2D6D2B5C16AAB835146F60DE1"
+  },
+  {
+    "Path": "DungeonMarketplace.Desktop.deps.json",
+    "Bytes": 42693,
+    "Sha256": "60D89CFC5AC97B75F2344F369EB837C52B1FA24B48F1519884E498AFCC8D3E2B"
+  },
+  {
+    "Path": "DungeonMarketplace.Desktop.dll",
+    "Bytes": 1555456,
+    "Sha256": "AABDF00DF23AB764E7BD39F2EE6E98DE5B2F2F4645D1308E8FD6AB8D6768C9A3"
+  },
+  {
+    "Path": "DungeonMarketplace.Desktop.exe",
+    "Bytes": 156672,
+    "Sha256": "05D0ED9FC26EDE382F502D49C0268AB1056FD920916C8241E5F14F882189D322"
+  },
+  {
+    "Path": "DungeonMarketplace.Desktop.runtimeconfig.json",
+    "Bytes": 516,
+    "Sha256": "05917B409D59AF31BC8D3021BC06302A0C21C7D05B449603D6CC9F0301A2B66C"
+  },
+  {
+    "Path": "DungeonMarketplace.Integrations.dll",
+    "Bytes": 102400,
+    "Sha256": "A11FB9C975DA50966CA56CA220B532181318738579B3B519DD5CE400A27CB25C"
+  },
+  {
+    "Path": "DungeonMarketplace.Persistence.dll",
+    "Bytes": 521728,
+    "Sha256": "D75C3AD134C3FFE40CF6E33A6BB686A8437890FC6F7577C9DF5F8D9C9D6F8485"
+  },
+  {
+    "Path": "es/Microsoft.Data.SqlClient.resources.dll",
+    "Bytes": 141720,
+    "Sha256": "39334A280C50D93ADD362D72BF5918FEE95A96DBCCBBD8050E9CB118E084C9C9"
+  },
+  {
+    "Path": "fr/Microsoft.Data.SqlClient.resources.dll",
+    "Bytes": 147392,
+    "Sha256": "03DF8C51B3C0183B3E4D85001D821384B3FF5022E14C348645A5F55BD16614DC"
+  },
+  {
+    "Path": "it/Microsoft.Data.SqlClient.resources.dll",
+    "Bytes": 142232,
+    "Sha256": "3349BD32DDD9BE9236C8463D39EEB71B706DECF4E996C9B4E938E3B2DD82812C"
+  },
+  {
+    "Path": "ja/Microsoft.Data.SqlClient.resources.dll",
+    "Bytes": 156568,
+    "Sha256": "70C057A982DB701369D0F7DB6A21C2AE252F0606866B0B859861256F8A684320"
+  },
+  {
+    "Path": "ko/Microsoft.Data.SqlClient.resources.dll",
+    "Bytes": 144272,
+    "Sha256": "042B66940A42784EBD1F670638C9211954731FD02C3B89960D7EDC17E7738487"
+  },
+  {
+    "Path": "Microsoft.Bcl.Cryptography.dll",
+    "Bytes": 16168,
+    "Sha256": "E7C1072A8E23A72529CB98B6918F8CA849338FF6A956B04DF5C2720F5F58189B"
+  },
+  {
+    "Path": "Microsoft.Data.SqlClient.dll",
+    "Bytes": 1676184,
+    "Sha256": "8DC77DB19AE7F65EFC609E8989D4F4B720638529E1AF089B15469A52F019322D"
+  },
+  {
+    "Path": "Microsoft.Data.SqlClient.Extensions.Abstractions.dll",
+    "Bytes": 23488,
+    "Sha256": "335BDF70C3C90EEEAC9A34F703F1F5318FEB53C8BD33E22551E3B12A2AD7DF3E"
+  },
+  {
+    "Path": "Microsoft.Data.SqlClient.Internal.Logging.dll",
+    "Bytes": 53696,
+    "Sha256": "C3B9046D0C2481A4A35DCB9FC93669A0AF9D70586BDD0A00F04249680351C134"
+  },
+  {
+    "Path": "Microsoft.Data.SqlClient.SNI.dll",
+    "Bytes": 555416,
+    "Sha256": "148451836C0D3D5B2076C095140FC770062B93E0969C840C33446FFF6E528DE1"
+  },
+  {
+    "Path": "Microsoft.Extensions.Caching.Abstractions.dll",
+    "Bytes": 36136,
+    "Sha256": "63466921440BDBBFD72807373C83775A7A8C4CB74EA46EB12B7C333F40E9B56C"
+  },
+  {
+    "Path": "Microsoft.Extensions.Caching.Memory.dll",
+    "Bytes": 48464,
+    "Sha256": "2E7315065FD68E8FD5EDB160357C33691958B5CEBCD7D6E0DA53E28934C530F2"
+  },
+  {
+    "Path": "Microsoft.Extensions.DependencyInjection.Abstractions.dll",
+    "Bytes": 65872,
+    "Sha256": "89D5C3E6921ADD4190C1560953050DBD0D319AD928C2B2B7B057B81D7BBD2782"
+  },
+  {
+    "Path": "Microsoft.Extensions.Logging.Abstractions.dll",
+    "Bytes": 66896,
+    "Sha256": "D16C3D50A73A157A224AC6765C485E71A37CA08B0674C831BF78A17699D3E7D7"
+  },
+  {
+    "Path": "Microsoft.Extensions.Options.dll",
+    "Bytes": 65832,
+    "Sha256": "BFA1C470A5326ABD4F51DAC1A3634ADD6D7A084752005B37BB5F4E24EA9FC5DB"
+  },
+  {
+    "Path": "Microsoft.Extensions.Primitives.dll",
+    "Bytes": 44880,
+    "Sha256": "FD3AF3078083BB227526B8F91FC980DCB497002C9927DEE9FDC97034CD6FE782"
+  },
+  {
+    "Path": "Microsoft.IdentityModel.Abstractions.dll",
+    "Bytes": 19488,
+    "Sha256": "621B689A3F3567A7020B0D7EA34E40D5353B0F219831A4F374F397630B867EE0"
+  },
+  {
+    "Path": "Microsoft.IdentityModel.JsonWebTokens.dll",
+    "Bytes": 173088,
+    "Sha256": "3F4DE251B07B2AFB0E96DE356C4AD7030D9F7F73BDF1D13408C9DEC428175F29"
+  },
+  {
+    "Path": "Microsoft.IdentityModel.Logging.dll",
+    "Bytes": 38432,
+    "Sha256": "477EC89CC9F88C5558BC3EEB6CEF854374B5BF6B258B2732EA19DED4BCC98EA2"
+  },
+  {
+    "Path": "Microsoft.IdentityModel.Protocols.dll",
+    "Bytes": 53320,
+    "Sha256": "6A4CA6CCDD4D47150111D651A9EB46963C77D9366F8723C4F903C54885C31DF3"
+  },
+  {
+    "Path": "Microsoft.IdentityModel.Protocols.OpenIdConnect.dll",
+    "Bytes": 137240,
+    "Sha256": "FFBA379B3DA6061D8C8ABFB3F9853D327472FE902F0B8FC81182C65ADD126F5E"
+  },
+  {
+    "Path": "Microsoft.IdentityModel.Tokens.dll",
+    "Bytes": 391240,
+    "Sha256": "9B11ED6D0A0600ACE15F0BD34E830F2EE9326615B8F6592DFB0735B1C1318538"
+  },
+  {
+    "Path": "Microsoft.SqlServer.Server.dll",
+    "Bytes": 23976,
+    "Sha256": "A9DCA1B42BC875F966B78B2C0880E62B838F0ED6567166D7F1F07AE4B76EC4BF"
+  },
+  {
+    "Path": "NekoLib.Core.dll",
+    "Bytes": 17408,
+    "Sha256": "99558C6DA2ABCD567D6C00B8B9AAC643CC992BEC765D262DB9BD30AC2DDBC5AD"
+  },
+  {
+    "Path": "NekoLib.Data.dll",
+    "Bytes": 170496,
+    "Sha256": "271A0F0C1C27BB1BD15FE044567388F898939C37E12FD228DF9A6052100C79FE"
+  },
+  {
+    "Path": "NekoLib.Devices.dll",
+    "Bytes": 61952,
+    "Sha256": "1861C5B432E138FB2E646D63CB643E41CB9DCDC3D803298601299B9827981F5F"
+  },
+  {
+    "Path": "NekoLib.Diagnostics.dll",
+    "Bytes": 36352,
+    "Sha256": "05534CD0A3D712B93EAEE65C7A8AC93E62394185F39254FE6FFEC51BB5805324"
+  },
+  {
+    "Path": "NekoLib.Diagnostics.Windows.dll",
+    "Bytes": 10752,
+    "Sha256": "A4060EEECE0A9FF5436CA9D0A1BE40AECD32CE3C891535E739C2540B9602A4C3"
+  },
+  {
+    "Path": "NekoLib.Http.dll",
+    "Bytes": 26112,
+    "Sha256": "10494F6285CC6685BE7F37DDC873126705C797206045DABB67BEF1E398E40EA3"
+  },
+  {
+    "Path": "NekoLib.Inspection.dll",
+    "Bytes": 17920,
+    "Sha256": "8258151A817134545691BA88A71F04545140E47EB7AD6C2D90FC055013A49647"
+  },
+  {
+    "Path": "NekoLib.Logging.dll",
+    "Bytes": 12288,
+    "Sha256": "89D9993C3C7709421931FDC18421784DC0CAD3DD0AB9C0A4D914F558B2A587BB"
+  },
+  {
+    "Path": "NekoLib.Mvvm.dll",
+    "Bytes": 8704,
+    "Sha256": "F0D13ECED3E18027BCE59B58DFFFEE369BB5C389382915C93CBDBA522EAB12CA"
+  },
+  {
+    "Path": "NekoLib.Navigation.dll",
+    "Bytes": 293888,
+    "Sha256": "4AC10CA9A60B8A3242FB47DEB62DE40CCD513F765CB5765F8FD6EC57061AE903"
+  },
+  {
+    "Path": "NekoLib.Navigation.Wpf.dll",
+    "Bytes": 28160,
+    "Sha256": "FD9BC513741FAB4B6DC2A586FAE6C8E35247A5079C042E4F9256B5ACB6BC85E5"
+  },
+  {
+    "Path": "NekoLib.Pipes.dll",
+    "Bytes": 70144,
+    "Sha256": "A331C7577B1CBC8D5C68E8C2F0EAE5F3C82191605E138CD4629656F2FC004A45"
+  },
+  {
+    "Path": "NekoLib.Telemetry.dll",
+    "Bytes": 9728,
+    "Sha256": "27418D9778EAD9BA65459DF1A2CFC7F949AE0DB19739C471506C491401FC3BC7"
+  },
+  {
+    "Path": "NekoLib.Watchdog.dll",
+    "Bytes": 115200,
+    "Sha256": "A7F0D63B33476BE9E08A76C3C83CA92827478C145BE8814302ED14C9D5903DD0"
+  },
+  {
+    "Path": "NekoLib.Watchdog.Host/NekoLib.Core.dll",
+    "Bytes": 17408,
+    "Sha256": "99558C6DA2ABCD567D6C00B8B9AAC643CC992BEC765D262DB9BD30AC2DDBC5AD"
+  },
+  {
+    "Path": "NekoLib.Watchdog.Host/NekoLib.Core.pdb",
+    "Bytes": 16316,
+    "Sha256": "FE3EE74796165DF981C08A965B9F81BEFCD0095073FCBE3E384E2A6B3C085AEC"
+  },
+  {
+    "Path": "NekoLib.Watchdog.Host/NekoLib.Core.xml",
+    "Bytes": 44339,
+    "Sha256": "4021948A5A12E4D7C26F713E8F8286AB9CA227060EA0D2F32CA1AE79B9686658"
+  },
+  {
+    "Path": "NekoLib.Watchdog.Host/NekoLib.Pipes.dll",
+    "Bytes": 70144,
+    "Sha256": "A331C7577B1CBC8D5C68E8C2F0EAE5F3C82191605E138CD4629656F2FC004A45"
+  },
+  {
+    "Path": "NekoLib.Watchdog.Host/NekoLib.Pipes.pdb",
+    "Bytes": 29672,
+    "Sha256": "AED4D78FFE087EB4F679EF1A785A03736CC5C1F49929A71A0D487C0B1FE6AFC1"
+  },
+  {
+    "Path": "NekoLib.Watchdog.Host/NekoLib.Pipes.xml",
+    "Bytes": 52345,
+    "Sha256": "D23EC0A22AC349E702EC7DA7C3337EB2DE06C8C50C413F36DED25600314D419C"
+  },
+  {
+    "Path": "NekoLib.Watchdog.Host/NekoLib.Watchdog.dll",
+    "Bytes": 115200,
+    "Sha256": "A7F0D63B33476BE9E08A76C3C83CA92827478C145BE8814302ED14C9D5903DD0"
+  },
+  {
+    "Path": "NekoLib.Watchdog.Host/NekoLib.Watchdog.Host.deps.json",
+    "Bytes": 1651,
+    "Sha256": "5CC916BD55B863B9EFAD37C94E1E09A0B5677D51EBD67F6038B084D6D9DD5162"
+  },
+  {
+    "Path": "NekoLib.Watchdog.Host/NekoLib.Watchdog.Host.dll",
+    "Bytes": 10240,
+    "Sha256": "686D9796E36ECD40996406DF8D6388887D80E3D786565B2186A2269EC9351BE0"
+  },
+  {
+    "Path": "NekoLib.Watchdog.Host/NekoLib.Watchdog.Host.exe",
+    "Bytes": 156672,
+    "Sha256": "71A2D4A0D3558833EE95D11DD739D829E53301C74A858605886F86B68DA1B4E0"
+  },
+  {
+    "Path": "NekoLib.Watchdog.Host/NekoLib.Watchdog.Host.pdb",
+    "Bytes": 13320,
+    "Sha256": "F36565020D752F4E5B38FF8E7A0131C5AB3E974732613C988BA903F6B1CCF268"
+  },
+  {
+    "Path": "NekoLib.Watchdog.Host/NekoLib.Watchdog.Host.runtimeconfig.json",
+    "Bytes": 397,
+    "Sha256": "E3A9D5D0A25CA066E8B70401B5869B5CFC92D16F5FE89B83077CDFD4B7427711"
+  },
+  {
+    "Path": "NekoLib.Watchdog.Host/NekoLib.Watchdog.pdb",
+    "Bytes": 39460,
+    "Sha256": "886D5B5262BDFC5AFA46931F6B3F45CF2CBC7E1C69A503BA17BF16B986391342"
+  },
+  {
+    "Path": "NekoLib.Watchdog.Host/NekoLib.Watchdog.xml",
+    "Bytes": 37377,
+    "Sha256": "4FAB23E634A73E395B09E9952E3236AA8D6458B4CA9FBFF14784E1818B6FA84E"
+  },
+  {
+    "Path": "Newtonsoft.Json.dll",
+    "Bytes": 712464,
+    "Sha256": "22C649F75FCE5BE7C7CCDA8880473B634EF69ECF33F5D1AB8AD892CAF47D5A07"
+  },
+  {
+    "Path": "pl/Microsoft.Data.SqlClient.resources.dll",
+    "Bytes": 144792,
+    "Sha256": "88FD0A578F7D574832887A669753A7674965F99D3D9133C40D33390256C3DDE5"
+  },
+  {
+    "Path": "pt-BR/Microsoft.Data.SqlClient.resources.dll",
+    "Bytes": 138648,
+    "Sha256": "1E20C81756EDF95C2B491CA2C5197A6284542A9F099FEC794080438A005E0BD6"
+  },
+  {
+    "Path": "ru/Microsoft.Data.SqlClient.resources.dll",
+    "Bytes": 186776,
+    "Sha256": "CE676C909F1A2579406F7B8E3FA4C8EC1A2666D51522618F81B13CC3AF0388EB"
+  },
+  {
+    "Path": "System.Configuration.ConfigurationManager.dll",
+    "Bytes": 442664,
+    "Sha256": "0EA7759736CCFEAC8732DBBAAEDA4D67A18C459B99CA3985E88FBB15FF0DE2A8"
+  },
+  {
+    "Path": "System.Data.OleDb.dll",
+    "Bytes": 388904,
+    "Sha256": "2A7E12AC713CC673EBA7D5DCB55D383BC0E096595BE81AB4B7641C39E6C255BB"
+  },
+  {
+    "Path": "System.Diagnostics.EventLog.dll",
+    "Bytes": 174416,
+    "Sha256": "5562F4DF71A63620A0528ABDA8E245FC0D6391C52941CF87A9379474C38DC7FF"
+  },
+  {
+    "Path": "System.Diagnostics.PerformanceCounter.dll",
+    "Bytes": 138536,
+    "Sha256": "3716AF853E734FC893C8C850A189AD569603E4AACB0B8D729FB64BCE25C3BEFC"
+  },
+  {
+    "Path": "System.IdentityModel.Tokens.Jwt.dll",
+    "Bytes": 92192,
+    "Sha256": "64FD86C2F3A7762B124CE02215E5D00EE106A943E58BA3C01CC591747028283C"
+  },
+  {
+    "Path": "System.IO.Ports.dll",
+    "Bytes": 89392,
+    "Sha256": "A487D82F7293CE45A17DA8D770A65EFF62BA94332B0EFF7D65F53C344DAB01CB"
+  },
+  {
+    "Path": "System.Security.Cryptography.ProtectedData.dll",
+    "Bytes": 38224,
+    "Sha256": "8D96FE5C89305BD9361A84381E74C89C3396C9E0F1D93C24CBA90D0D327EAE40"
+  },
+  {
+    "Path": "System.Threading.RateLimiting.dll",
+    "Bytes": 69408,
+    "Sha256": "E818CF973F40EF47C86BF750BCDFE51EBDCAE5180236B3411540A5E8612810B9"
+  },
+  {
+    "Path": "tr/Microsoft.Data.SqlClient.resources.dll",
+    "Bytes": 135616,
+    "Sha256": "38B87E81E8EEF3E59F388B0F139D499387BB9395F0F1CE0AB55E848A774EC526"
+  },
+  {
+    "Path": "zh-Hans/Microsoft.Data.SqlClient.resources.dll",
+    "Bytes": 122304,
+    "Sha256": "FFE3693804A1F41D7EA47AC05A5E0203A72B7280B94FD880DB369802F696AA30"
+  },
+  {
+    "Path": "zh-Hant/Microsoft.Data.SqlClient.resources.dll",
+    "Bytes": 123800,
+    "Sha256": "01971B0AE675748076095F0210F7828E00C04AC9F48DD4A68D7A21C2EFF1F8FC"
+  }
+]

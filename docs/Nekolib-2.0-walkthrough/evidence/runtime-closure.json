@@ -1,0 +1,20 @@
+{
+  "Passed": true,
+  "RemainingMigrationProcesses": 0,
+  "AccessLockSidecars": 0,
+  "LeaseRemoved": true,
+  "AppExitCode": 0,
+  "SidecarFamilyClosed": true,
+  "OwnedEmulatorStopped": true,
+  "SharedSqlContainerReadOnlyStatus": [
+    "nekolib-sqlserver|Up 20 hours"
+  ],
+  "ApplicationCleanup": {
+    "Utc": "2026-11-28T18:22:12.2786848-03:00",
+    "ConsumerPid": 31924,
+    "CleanupCompletedBeforeWatchdogShutdown": true,
+    "PendingWorkers": 0,
+    "OpenProviderSessions": 0,
+    "ScrollChromeRegistrations": 0
+  }
+}

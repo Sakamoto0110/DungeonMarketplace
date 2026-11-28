@@ -1,0 +1,165 @@
+{
+  "Utc": "2026-11-28T21:16:12.3960098+00:00",
+  "Passed": true,
+  "Mode": "query",
+  "Pid": 22060,
+  "Bindings": [
+    {
+      "FullName": "DungeonMarketplace.Core, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null",
+      "LoadedPath": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\work\\desktop-publish\\nekolib2-tools\\adoption\\DungeonMarketplace.Core.dll",
+      "LoadedSha256": "6C77CD9248384348C71116DC156FC1855B0B05F2D6D2B5C16AAB835146F60DE1",
+      "DeliveredPath": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\work\\desktop-publish\\fresh-demo-delivery-20261128-19\\DungeonMarketplace.Core.dll",
+      "DeliveredSha256": "6C77CD9248384348C71116DC156FC1855B0B05F2D6D2B5C16AAB835146F60DE1"
+    },
+    {
+      "FullName": "DungeonMarketplace.Persistence, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null",
+      "LoadedPath": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\work\\desktop-publish\\nekolib2-tools\\adoption\\DungeonMarketplace.Persistence.dll",
+      "LoadedSha256": "D75C3AD134C3FFE40CF6E33A6BB686A8437890FC6F7577C9DF5F8D9C9D6F8485",
+      "DeliveredPath": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\work\\desktop-publish\\fresh-demo-delivery-20261128-19\\DungeonMarketplace.Persistence.dll",
+      "DeliveredSha256": "D75C3AD134C3FFE40CF6E33A6BB686A8437890FC6F7577C9DF5F8D9C9D6F8485"
+    },
+    {
+      "FullName": "DungeonMarketplace.Integrations, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null",
+      "LoadedPath": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\work\\desktop-publish\\nekolib2-tools\\adoption\\DungeonMarketplace.Integrations.dll",
+      "LoadedSha256": "A11FB9C975DA50966CA56CA220B532181318738579B3B519DD5CE400A27CB25C",
+      "DeliveredPath": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\work\\desktop-publish\\fresh-demo-delivery-20261128-19\\DungeonMarketplace.Integrations.dll",
+      "DeliveredSha256": "A11FB9C975DA50966CA56CA220B532181318738579B3B519DD5CE400A27CB25C"
+    },
+    {
+      "FullName": "DungeonMarketplace.Desktop, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null",
+      "LoadedPath": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\work\\desktop-publish\\nekolib2-tools\\adoption\\DungeonMarketplace.Desktop.dll",
+      "LoadedSha256": "AABDF00DF23AB764E7BD39F2EE6E98DE5B2F2F4645D1308E8FD6AB8D6768C9A3",
+      "DeliveredPath": "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\work\\desktop-publish\\fresh-demo-delivery-20261128-19\\DungeonMarketplace.Desktop.dll",
+      "DeliveredSha256": "AABDF00DF23AB764E7BD39F2EE6E98DE5B2F2F4645D1308E8FD6AB8D6768C9A3"
+    }
+  ],
+  "Result": {
+    "Passed": true,
+    "TerminalId": "DMP-FRESH-b86e2056eaa24aa8",
+    "DatabaseName": "DungeonMarketplace_FreshDemo_b86e2056eaa24aa8",
+    "SelectedIdentity": {
+      "ProductId": "3f65233d-4ec5-4d9a-bf1c-328eb453eef6",
+      "SourceKey": "dnd5eapi|2014|equipment|bagpipes",
+      "Name": "Bagpipes",
+      "Price": 0,
+      "Approved": 1
+    },
+    "Access": {
+      "Passed": true,
+      "Table": "ProductRow",
+      "Structured": {
+        "ProductId": "3f65233d-4ec5-4d9a-bf1c-328eb453eef6",
+        "SourceKey": "dnd5eapi|2014|equipment|bagpipes",
+        "Name": "Bagpipes",
+        "Price": 0,
+        "Approved": 1
+      },
+      "Parameterized": {
+        "ProductId": "3f65233d-4ec5-4d9a-bf1c-328eb453eef6",
+        "SourceKey": "dnd5eapi|2014|equipment|bagpipes",
+        "Name": "Bagpipes",
+        "Price": 0,
+        "Approved": 1
+      },
+      "SameSession": true,
+      "ReversedRawParameterEnumeration": true,
+      "ReadOnlyRepeatedProjection": {
+        "ProductId": "3f65233d-4ec5-4d9a-bf1c-328eb453eef6",
+        "SourceKey": "dnd5eapi|2014|equipment|bagpipes",
+        "Name": "Bagpipes",
+        "Price": 0,
+        "Approved": 1
+      },
+      "AbsentStructuredCount": 0,
+      "AbsentRawCount": 0,
+      "Translated": {
+        "Sql": "SELECT ProductId, SourceKey, Name, Price, Approved FROM ProductRow WHERE SourceKey = @p1 AND ProductId = @p2",
+        "Parameters": {
+          "@p1": "dnd5eapi|2014|equipment|bagpipes",
+          "@p2": "3f65233d-4ec5-4d9a-bf1c-328eb453eef6"
+        },
+        "LogicalParameters": [
+          {
+            "Name": "@p1",
+            "Value": "dnd5eapi|2014|equipment|bagpipes",
+            "Table": "ProductRow",
+            "Column": "SourceKey",
+            "SemanticType": "System.String"
+          },
+          {
+            "Name": "@p2",
+            "Value": "3f65233d-4ec5-4d9a-bf1c-328eb453eef6",
+            "Table": "ProductRow",
+            "Column": "ProductId",
+            "SemanticType": "System.String"
+          }
+        ]
+      },
+      "ParameterizedSql": "SELECT [ProductId],[SourceKey],[Name],[Price],[Approved] FROM [ProductRow] WHERE [SourceKey]=@p1 AND [ProductId]=@p2",
+      "ParameterizedValues": {
+        "@p2": "3f65233d-4ec5-4d9a-bf1c-328eb453eef6",
+        "@p1": "dnd5eapi|2014|equipment|bagpipes"
+      }
+    },
+    "SqlServer": {
+      "Passed": true,
+      "Table": "DmpProductRow",
+      "Structured": {
+        "ProductId": "3f65233d-4ec5-4d9a-bf1c-328eb453eef6",
+        "SourceKey": "dnd5eapi|2014|equipment|bagpipes",
+        "Name": "Bagpipes",
+        "Price": 0,
+        "Approved": 1
+      },
+      "Parameterized": {
+        "ProductId": "3f65233d-4ec5-4d9a-bf1c-328eb453eef6",
+        "SourceKey": "dnd5eapi|2014|equipment|bagpipes",
+        "Name": "Bagpipes",
+        "Price": 0,
+        "Approved": 1
+      },
+      "SameSession": true,
+      "ReversedRawParameterEnumeration": true,
+      "ReadOnlyRepeatedProjection": {
+        "ProductId": "3f65233d-4ec5-4d9a-bf1c-328eb453eef6",
+        "SourceKey": "dnd5eapi|2014|equipment|bagpipes",
+        "Name": "Bagpipes",
+        "Price": 0,
+        "Approved": 1
+      },
+      "AbsentStructuredCount": 0,
+      "AbsentRawCount": 0,
+      "Translated": {
+        "Sql": "SELECT ProductId, SourceKey, Name, Price, Approved FROM DmpProductRow WHERE SourceKey = @p1 AND ProductId = @p2",
+        "Parameters": {
+          "@p1": "dnd5eapi|2014|equipment|bagpipes",
+          "@p2": "3f65233d-4ec5-4d9a-bf1c-328eb453eef6"
+        },
+        "LogicalParameters": [
+          {
+            "Name": "@p1",
+            "Value": "dnd5eapi|2014|equipment|bagpipes",
+            "Table": "DmpProductRow",
+            "Column": "SourceKey",
+            "SemanticType": "System.String"
+          },
+          {
+            "Name": "@p2",
+            "Value": "3f65233d-4ec5-4d9a-bf1c-328eb453eef6",
+            "Table": "DmpProductRow",
+            "Column": "ProductId",
+            "SemanticType": "System.String"
+          }
+        ]
+      },
+      "ParameterizedSql": "SELECT [ProductId],[SourceKey],[Name],[Price],[Approved] FROM [DmpProductRow] WHERE [SourceKey]=@p1 AND [ProductId]=@p2",
+      "ParameterizedValues": {
+        "@p2": "3f65233d-4ec5-4d9a-bf1c-328eb453eef6",
+        "@p1": "dnd5eapi|2014|equipment|bagpipes"
+      }
+    },
+    "Dml": 0,
+    "HardwareTx": 0,
+    "Decision": "Keep QueryBuilder as an isolated adoption experiment: the equivalent parameterized simple read works on both providers/sessions; no normal query changed and no broad rewrite justified."
+  }
+}

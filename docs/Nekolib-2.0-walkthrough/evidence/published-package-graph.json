@@ -1,0 +1,34 @@
+{
+  "Passed": true,
+  "Graphs": [
+    {
+      "File": "DungeonMarketplace.Desktop.deps.json",
+      "NekoLibLibraries": [
+        "NekoLib.Core/2.0.0",
+        "NekoLib.Data/2.0.0",
+        "NekoLib.Devices/2.0.0",
+        "NekoLib.Diagnostics/2.0.0",
+        "NekoLib.Diagnostics.Windows/2.0.0",
+        "NekoLib.Http/2.0.0",
+        "NekoLib.Inspection/2.0.0",
+        "NekoLib.Logging/2.0.0",
+        "NekoLib.Mvvm/2.0.0",
+        "NekoLib.Navigation/2.0.0",
+        "NekoLib.Navigation.Wpf/2.0.0",
+        "NekoLib.Pipes/2.0.0",
+        "NekoLib.Telemetry/2.0.0",
+        "NekoLib.Watchdog/2.0.0",
+        "NekoLib.Watchdog.Host/2.0.0"
+      ]
+    },
+    {
+      "File": "NekoLib.Watchdog.Host/NekoLib.Watchdog.Host.deps.json",
+      "NekoLibLibraries": [
+        "NekoLib.Watchdog.Host/2.0.0",
+        "NekoLib.Core/2.0.0",
+        "NekoLib.Pipes/2.0.0",
+        "NekoLib.Watchdog/2.0.0"
+      ]
+    }
+  ]
+}

@@ -2,7 +2,7 @@
   <PropertyGroup><TargetFramework>net9.0-windows</TargetFramework><UseWPF>true</UseWPF></PropertyGroup>
   <ItemGroup>
     <ProjectReference Include="../DungeonMarketplace.Core/DungeonMarketplace.Core.csproj" />
-    <PackageReference Include="NekoLib.Http" Version="[1.4.0]" />
-    <PackageReference Include="NekoLib.Devices" Version="[1.4.0]" />
+    <PackageReference Include="NekoLib.Http" Version="[$(NekoLibFamilyVersion)]" />
+    <PackageReference Include="NekoLib.Devices" Version="[$(NekoLibFamilyVersion)]" />
   </ItemGroup>
 </Project>

@@ -144,111 +144,111 @@
       },
       "NekoLib.Core": {
         "type": "Transitive",
-        "resolved": "1.4.0",
-        "contentHash": "LClfSiYbTIqShTHfeby7AucLmMMPdrHSzH1lWh7tDcbiQ05K66vuYU91eCr8JKXpOoU7VLHhEEYC9+ad/jQBvw=="
+        "resolved": "2.0.0",
+        "contentHash": "ksRy6eAiSt5T5bAEFOkGA8v1MLd8wU1jOnbXKIEKt01NgCbn89UZ2pbbs5oDyEnk254WhvswVEDFA1ckJpT2nQ=="
       },
       "NekoLib.Data": {
         "type": "Transitive",
-        "resolved": "1.4.0",
-        "contentHash": "ll2w+otN94FxfvSimhspxCriJGaZ50NXV/3Zb0ocfi8WfWhqp7FkY9WO/gXgo8UWczpscmEMeF9m4DVugZr+fw=="
+        "resolved": "2.0.0",
+        "contentHash": "0j0gfe1qA97Qft7JhQiyccqQs03p0HUlRf7Zd8q44gKA4Kxy2hvcowXah+bzPKgnbZaisv8rD4tgfQGRafkfzw=="
       },
       "NekoLib.Devices": {
         "type": "Transitive",
-        "resolved": "1.4.0",
-        "contentHash": "Xx6dUlEZyPhVaNzCQCZw/U2zZNvpZeJpk9muHKZOQs/CojyL8speQFQR6gXFOgRoQSAcTMeFtj95zBqpnEKnVg==",
+        "resolved": "2.0.0",
+        "contentHash": "C+Gn6z+SjXKgXp4TiQB1JjvkWarUSzWNM93hgW6bSgjQf8+DJi7b8WHuPNohslhRKT6alyNpVn0LtTO7hrmQAQ==",
         "dependencies": {
           "System.IO.Ports": "9.0.0"
         }
       },
       "NekoLib.Diagnostics": {
         "type": "Transitive",
-        "resolved": "1.4.0",
-        "contentHash": "n/WD2TLnvSImKey7p9tMk5+OXpalP6j/Hr9slkesaSCBkiEVMwF/jmKyUMlNnKzLV42sbcCH0pOWaD0v1xTBkA==",
+        "resolved": "2.0.0",
+        "contentHash": "RkxY1YK1bIRcNMabz+0PceX/rtYWU+PCC0GyJ9Os8hNizkuteOBvhnVf2NTw3dLMlgAV/7oW4cXbK7Y58jXg6A==",
         "dependencies": {
-          "NekoLib.Core": "1.4.0"
+          "NekoLib.Core": "2.0.0"
         }
       },
       "NekoLib.Diagnostics.Windows": {
         "type": "Transitive",
-        "resolved": "1.4.0",
-        "contentHash": "AN0k+g7tROx2YkbmLGiRNBwaSjLC39DubI+lKUF6A5pLRJmBmIYeJFGK6xG/tX5O/dxF3b+rOvIUy31IReJdjw==",
+        "resolved": "2.0.0",
+        "contentHash": "Ua3ArkZ+tW2tKBNObC4uuribtHzgedkxHNhVGsOnewEF93Oj4ea2FuytUULA1Lp+nIzEcHPvIDGFwFkAcUUTEA==",
         "dependencies": {
-          "NekoLib.Diagnostics": "1.4.0"
+          "NekoLib.Diagnostics": "2.0.0"
         }
       },
       "NekoLib.Http": {
         "type": "Transitive",
-        "resolved": "1.4.0",
-        "contentHash": "fBdwu9sp68fL54mdzi33gfUUZtp/+txZf/ECTcBf4M6oMjTf1btcdf3bPVsCkDLrTUTEBbZUr3Du8WMYW9k3Aw==",
+        "resolved": "2.0.0",
+        "contentHash": "vB5tbPrsWfVgk1Nq0zlrdwGoqdAsv+YWBxdF2LhUjJ8cuAXKEWE5E9MTLif0u7CSGo3Wx5xR3NxustbbmnBshA==",
         "dependencies": {
           "Newtonsoft.Json": "13.0.3"
         }
       },
       "NekoLib.Inspection": {
         "type": "Transitive",
-        "resolved": "1.4.0",
-        "contentHash": "utWvVHj+mxBkz3HW41bOjjLuIKPQ9h6xDQWgq6FrRmBb3ByuRRB2MHcw2Covxygyox28r/MpfdLkriMnFggQpQ==",
+        "resolved": "2.0.0",
+        "contentHash": "h6SlYK0F/LU3bPFxySMhlFAtJ7hQ31ctWUoGiLY/+1vbM/zi8gISb+wN6IHFrmPqKXCLkpIku+XcbJHXOG5hIg==",
         "dependencies": {
-          "NekoLib.Core": "1.4.0"
+          "NekoLib.Core": "2.0.0"
         }
       },
       "NekoLib.Logging": {
         "type": "Transitive",
-        "resolved": "1.4.0",
-        "contentHash": "I+bWjMG8xJq8gVWNGKRG7ql4dRxLCC32RvXoFf9QpEUpDUWwOAoR29U7R614HOay8ojH+PhSXRcJskbLq6ysvw==",
+        "resolved": "2.0.0",
+        "contentHash": "xvEfJ4Ad73WcUFSArfwlcTgDZXH+eGHDnrJX4yQS8ZCd3X8ubpHlXiUAcLRMpaUDULWt3MEQ7qSOAC8Ff8d2qg==",
         "dependencies": {
-          "NekoLib.Core": "1.4.0"
+          "NekoLib.Core": "2.0.0"
         }
       },
       "NekoLib.Mvvm": {
         "type": "Transitive",
-        "resolved": "1.4.0",
-        "contentHash": "yk/kAQQwJWytCLjRMEMjTT86QxkxiLHW32wThfBzxIp3e5DbianXO0SnzYZnjWt2A2apsHWMHzDLy2MzBJeF/g=="
+        "resolved": "2.0.0",
+        "contentHash": "yMiCK2FvRYGwCXYWYMIiJnk3LzvRhsCe/B+dUWh/g0+QUpXLytBkvSchF6MHOgJSA+I8qsPXTOXupUxcxAd2fA=="
       },
       "NekoLib.Navigation": {
         "type": "Transitive",
-        "resolved": "1.4.0",
-        "contentHash": "IJuZIx4UzLL608SjJrEoZBBNrCrY0D4DGZATuwnNDIceguB1qtWJx/yTZVDvNuOgCZctbt4GAP20rzHFWTOYkA==",
+        "resolved": "2.0.0",
+        "contentHash": "KQtLhEAAongyKMHD8/+gmcz5jSj+0zLeWxGlvtc0t8WzFA6FxucQABcykpR02pAHUstcnBqj0AQxIB1dhUuxsA==",
         "dependencies": {
-          "NekoLib.Core": "1.4.0"
+          "NekoLib.Core": "2.0.0"
         }
       },
       "NekoLib.Navigation.Wpf": {
         "type": "Transitive",
-        "resolved": "1.4.0",
-        "contentHash": "wfY6a9VHf/ysvAqL8Pdh4AujSS4DJ8lyWCntIXz3X3bBvQdQUpiomKjuuHwia/Vg6WplyVsk3tNE+3XvWu89Ag==",
+        "resolved": "2.0.0",
+        "contentHash": "6azMCYmcxi2QsP4223JtU8LEu5sIYSYrHUiBahfGyg37fcum2hTce5zp1IRFVnvOqqFRNiEGb/SUTriYXaazTg==",
         "dependencies": {
-          "NekoLib.Navigation": "1.4.0"
+          "NekoLib.Navigation": "2.0.0"
         }
       },
       "NekoLib.Pipes": {
         "type": "Transitive",
-        "resolved": "1.4.0",
-        "contentHash": "/C6eXcSmB4vrfkQqQPAGaHvNrqC2Jng6LHrIC0XVy9m2KUCZ4bdQ9RuLeuEEiMceoLmj9nDUbMP9qxPvDmuDlg=="
+        "resolved": "2.0.0",
+        "contentHash": "Rt2CziiMFIe5supIv5FqmBZI5wbES4h0UC9Lz9mYmRIIlwKT6LwlcEPO/iLF2DrnB3VJF08s9HVYge3Qci6xbQ=="
       },
       "NekoLib.Telemetry": {
         "type": "Transitive",
-        "resolved": "1.4.0",
-        "contentHash": "cGQWn6rpsiy+TqYqnpLRuPbOzTCs3HIJlqaRGCpFzX8Gd0kONEXdeLKyWu2phOq+8Ch/x40fzzJfdhup9H7Ngw==",
+        "resolved": "2.0.0",
+        "contentHash": "K93stn6xMdlH7kjXpsHHOmD4DqxsL+X4Ax+K+4fXu2ulKFHhmYavI66ow5NmNKwz6cjRRSW75yLgGvwWbKA21w==",
         "dependencies": {
-          "NekoLib.Core": "1.4.0"
+          "NekoLib.Core": "2.0.0"
         }
       },
       "NekoLib.Watchdog": {
         "type": "Transitive",
-        "resolved": "1.4.0",
-        "contentHash": "prBBNCElcn+ZqHkiiSg17hKVSEQT87Dt0QZ67mHhvepjUtrC70VLDQmWWkWHdC2YwDFDNm6GlEyeedMyX7i2qA==",
+        "resolved": "2.0.0",
+        "contentHash": "FokPEYkz1/MbSB/Tb4BnCZD09XEAxK7fWjDGoHYHf6xb0X0P+fXfR/8SRTUNlkU7Z1T7m0lG1YK5ZuchAh1+WA==",
         "dependencies": {
-          "NekoLib.Core": "1.4.0",
-          "NekoLib.Pipes": "1.4.0"
+          "NekoLib.Core": "2.0.0",
+          "NekoLib.Pipes": "2.0.0"
         }
       },
       "NekoLib.Watchdog.Host": {
         "type": "Transitive",
-        "resolved": "1.4.0",
-        "contentHash": "SnXDdszLzQ14MzEifr5mQ+w9V3WF7muipYs/xcPR5n+ZCyec3t0FhFL4znvF+lUdwW/fDrcy8NkDOExZWbpjdQ==",
+        "resolved": "2.0.0",
+        "contentHash": "yMyNShFg/vPOp4ufi2tbDumF7sit0a0wcf8k+GKAJvo0YDbThCw1xNA5QYFYkcs6veqXovdLLu95+Iddgar0GQ==",
         "dependencies": {
-          "NekoLib.Watchdog": "1.4.0"
+          "NekoLib.Watchdog": "2.0.0"
         }
       },
       "Newtonsoft.Json": {
@@ -432,21 +432,21 @@
           "DungeonMarketplace.Integrations": "[1.0.0, )",
           "DungeonMarketplace.Persistence": "[1.0.0, )",
           "Microsoft.Data.SqlClient": "[7.1.2, 7.1.2]",
-          "NekoLib.Core": "[1.4.0, 1.4.0]",
-          "NekoLib.Data": "[1.4.0, 1.4.0]",
-          "NekoLib.Devices": "[1.4.0, 1.4.0]",
-          "NekoLib.Diagnostics": "[1.4.0, 1.4.0]",
-          "NekoLib.Diagnostics.Windows": "[1.4.0, 1.4.0]",
-          "NekoLib.Http": "[1.4.0, 1.4.0]",
-          "NekoLib.Inspection": "[1.4.0, 1.4.0]",
-          "NekoLib.Logging": "[1.4.0, 1.4.0]",
-          "NekoLib.Mvvm": "[1.4.0, 1.4.0]",
-          "NekoLib.Navigation": "[1.4.0, 1.4.0]",
-          "NekoLib.Navigation.Wpf": "[1.4.0, 1.4.0]",
-          "NekoLib.Pipes": "[1.4.0, 1.4.0]",
-          "NekoLib.Telemetry": "[1.4.0, 1.4.0]",
-          "NekoLib.Watchdog": "[1.4.0, 1.4.0]",
-          "NekoLib.Watchdog.Host": "[1.4.0, 1.4.0]",
+          "NekoLib.Core": "[2.0.0, 2.0.0]",
+          "NekoLib.Data": "[2.0.0, 2.0.0]",
+          "NekoLib.Devices": "[2.0.0, 2.0.0]",
+          "NekoLib.Diagnostics": "[2.0.0, 2.0.0]",
+          "NekoLib.Diagnostics.Windows": "[2.0.0, 2.0.0]",
+          "NekoLib.Http": "[2.0.0, 2.0.0]",
+          "NekoLib.Inspection": "[2.0.0, 2.0.0]",
+          "NekoLib.Logging": "[2.0.0, 2.0.0]",
+          "NekoLib.Mvvm": "[2.0.0, 2.0.0]",
+          "NekoLib.Navigation": "[2.0.0, 2.0.0]",
+          "NekoLib.Navigation.Wpf": "[2.0.0, 2.0.0]",
+          "NekoLib.Pipes": "[2.0.0, 2.0.0]",
+          "NekoLib.Telemetry": "[2.0.0, 2.0.0]",
+          "NekoLib.Watchdog": "[2.0.0, 2.0.0]",
+          "NekoLib.Watchdog.Host": "[2.0.0, 2.0.0]",
           "System.Data.OleDb": "[9.0.23, 9.0.23]"
         }
       },
@@ -454,8 +454,8 @@
         "type": "Project",
         "dependencies": {
           "DungeonMarketplace.Core": "[1.0.0, )",
-          "NekoLib.Devices": "[1.4.0, 1.4.0]",
-          "NekoLib.Http": "[1.4.0, 1.4.0]"
+          "NekoLib.Devices": "[2.0.0, 2.0.0]",
+          "NekoLib.Http": "[2.0.0, 2.0.0]"
         }
       },
       "dungeonmarketplace.persistence": {
@@ -463,7 +463,7 @@
         "dependencies": {
           "DungeonMarketplace.Core": "[1.0.0, )",
           "Microsoft.Data.SqlClient": "[7.1.2, 7.1.2]",
-          "NekoLib.Data": "[1.4.0, 1.4.0]",
+          "NekoLib.Data": "[2.0.0, 2.0.0]",
           "System.Data.OleDb": "[9.0.23, 9.0.23]"
         }
       }

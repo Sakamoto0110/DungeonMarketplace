@@ -1,0 +1,6 @@
+{
+  "StartedUtc": "2026-11-28T21:11:52.2921910Z",
+  "CompletedUtc": "2026-11-28T21:11:54.7885168Z",
+  "ExitCode": 0,
+  "Command": "dotnet restore DungeonMarketplace.sln --force-evaluate --no-cache --source https://api.nuget.org/v3/index.json -v minimal"
+}

@@ -1,0 +1,35 @@
+{
+  "FamilyVersion": "2.0.0",
+  "ExactVersionRange": "[$(NekoLibFamilyVersion)]",
+  "AllLiveProjectsIncludingLegacyProbe": true,
+  "Projects": [
+    {
+      "Project": "src/DungeonMarketplace.Desktop/DungeonMarketplace.Desktop.csproj",
+      "DirectReferencesUpdated": 15
+    },
+    {
+      "Project": "src/DungeonMarketplace.Integrations/DungeonMarketplace.Integrations.csproj",
+      "DirectReferencesUpdated": 2
+    },
+    {
+      "Project": "src/DungeonMarketplace.Persistence/DungeonMarketplace.Persistence.csproj",
+      "DirectReferencesUpdated": 1
+    },
+    {
+      "Project": "tools/DungeonMarketplace.FoundationProbe/DungeonMarketplace.FoundationProbe.csproj",
+      "DirectReferencesUpdated": 1
+    },
+    {
+      "Project": "tools/DungeonMarketplace.FunctionalProbe/DungeonMarketplace.FunctionalProbe.csproj",
+      "DirectReferencesUpdated": 2
+    },
+    {
+      "Project": "tools/DungeonMarketplace.McpServer/DungeonMarketplace.McpServer.csproj",
+      "DirectReferencesUpdated": 1
+    },
+    {
+      "Project": "tools/DungeonMarketplace.PositionOfferLegacyProbe/DungeonMarketplace.PositionOfferLegacyProbe.csproj",
+      "DirectReferencesUpdated": 1
+    }
+  ]
+}

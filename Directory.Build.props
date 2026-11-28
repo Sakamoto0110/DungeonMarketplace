@@ -1,6 +1,7 @@
 <Project>
   <PropertyGroup>
     <Nullable>enable</Nullable>
+    <NekoLibFamilyVersion>2.0.0</NekoLibFamilyVersion>
     <ImplicitUsings>enable</ImplicitUsings>
     <LangVersion>13.0</LangVersion>
     <PlatformTarget>x64</PlatformTarget>

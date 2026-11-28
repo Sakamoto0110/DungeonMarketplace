@@ -1,0 +1,21 @@
+{
+  "OnlyDocumentationAndPublicPackageMetadata": true,
+  "NoUpstreamImplementationSourceRead": true,
+  "Documents": [
+    {
+      "Path": "C:\\Users\\Nekovih\\dev\\NekoLib\\README.md",
+      "PublicUrl": "https://github.com/Sakamoto0110/NekoLib/blob/master/README.md",
+      "Sha256": "65FE4153DCE2602ED90C82E78F81EBF6A785E32933067C9A677F8F7C41D014CD"
+    },
+    {
+      "Path": "C:\\Users\\Nekovih\\dev\\NekoLib\\docs\\release-notes-2.0.0.md",
+      "PublicUrl": "https://github.com/Sakamoto0110/NekoLib/blob/master/docs/release-notes-2.0.0.md",
+      "Sha256": "401CA087AD1AE7C3D0874ABBAE4E94E61AF8F07B0C6A8A31A61AD3F391D8C503"
+    },
+    {
+      "Path": "C:\\Users\\Nekovih\\dev\\NekoLib\\docs\\modules\\Data\\migrations\\querybuilder-structured-api.md",
+      "PublicUrl": "https://github.com/Sakamoto0110/NekoLib/blob/master/docs/modules/Data/migrations/querybuilder-structured-api.md",
+      "Sha256": "4C56C0349F14DCFF19820674B64F113D78DABF2B4F808797F08945CFB880872B"
+    }
+  ]
+}

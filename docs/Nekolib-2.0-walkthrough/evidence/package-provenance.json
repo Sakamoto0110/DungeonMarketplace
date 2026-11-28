@@ -1,0 +1,243 @@
+{
+  "Passed": true,
+  "Packages": [
+    {
+      "Id": "NekoLib.Core",
+      "Version": "2.0.0",
+      "Source": "https://api.nuget.org/v3/index.json",
+      "ContentHash": "ksRy6eAiSt5T5bAEFOkGA8v1MLd8wU1jOnbXKIEKt01NgCbn89UZ2pbbs5oDyEnk254WhvswVEDFA1ckJpT2nQ==",
+      "ArchiveSha256": "CEBAAEA954BA12679A1D87ED12A2F24F688F0F587D9050F3363BA97E3AEA7F63",
+      "Repository": {
+        "type": "git",
+        "url": "https://github.com/Sakamoto0110/NekoLib",
+        "commit": "8f3184371148d70fe65736f74718adef05059fc7"
+      },
+      "XmlTargets": [
+        "net481",
+        "net9.0"
+      ]
+    },
+    {
+      "Id": "NekoLib.Data",
+      "Version": "2.0.0",
+      "Source": "https://api.nuget.org/v3/index.json",
+      "ContentHash": "0j0gfe1qA97Qft7JhQiyccqQs03p0HUlRf7Zd8q44gKA4Kxy2hvcowXah+bzPKgnbZaisv8rD4tgfQGRafkfzw==",
+      "ArchiveSha256": "586FB79355C1BF0AA9D5CB1D824E3DD2E3AA50B710EBDD3C7B4EF2A98636D4C5",
+      "Repository": {
+        "type": "git",
+        "url": "https://github.com/Sakamoto0110/NekoLib",
+        "commit": "8f3184371148d70fe65736f74718adef05059fc7"
+      },
+      "XmlTargets": [
+        "net481",
+        "net9.0"
+      ]
+    },
+    {
+      "Id": "NekoLib.Devices",
+      "Version": "2.0.0",
+      "Source": "https://api.nuget.org/v3/index.json",
+      "ContentHash": "C+Gn6z+SjXKgXp4TiQB1JjvkWarUSzWNM93hgW6bSgjQf8+DJi7b8WHuPNohslhRKT6alyNpVn0LtTO7hrmQAQ==",
+      "ArchiveSha256": "0C5CD0AC051996C268F609F4509585555B991F070520D9D4FBB50E29ECC16084",
+      "Repository": {
+        "type": "git",
+        "url": "https://github.com/Sakamoto0110/NekoLib",
+        "commit": "8f3184371148d70fe65736f74718adef05059fc7"
+      },
+      "XmlTargets": [
+        "net481",
+        "net9.0"
+      ]
+    },
+    {
+      "Id": "NekoLib.Diagnostics",
+      "Version": "2.0.0",
+      "Source": "https://api.nuget.org/v3/index.json",
+      "ContentHash": "RkxY1YK1bIRcNMabz+0PceX/rtYWU+PCC0GyJ9Os8hNizkuteOBvhnVf2NTw3dLMlgAV/7oW4cXbK7Y58jXg6A==",
+      "ArchiveSha256": "A3692F804A325D308779430F7FA2B3FC56FBBEBEA8FA2AEA7E184A07626AE88E",
+      "Repository": {
+        "type": "git",
+        "url": "https://github.com/Sakamoto0110/NekoLib",
+        "commit": "8f3184371148d70fe65736f74718adef05059fc7"
+      },
+      "XmlTargets": [
+        "net481",
+        "net9.0"
+      ]
+    },
+    {
+      "Id": "NekoLib.Diagnostics.Windows",
+      "Version": "2.0.0",
+      "Source": "https://api.nuget.org/v3/index.json",
+      "ContentHash": "Ua3ArkZ+tW2tKBNObC4uuribtHzgedkxHNhVGsOnewEF93Oj4ea2FuytUULA1Lp+nIzEcHPvIDGFwFkAcUUTEA==",
+      "ArchiveSha256": "3B3742BC91C6543A288D82EF5DB31C3E067975ABF89C623D0022CEC758C1C4C3",
+      "Repository": {
+        "type": "git",
+        "url": "https://github.com/Sakamoto0110/NekoLib",
+        "commit": "8f3184371148d70fe65736f74718adef05059fc7"
+      },
+      "XmlTargets": [
+        "net481",
+        "net9.0-windows7.0"
+      ]
+    },
+    {
+      "Id": "NekoLib.Http",
+      "Version": "2.0.0",
+      "Source": "https://api.nuget.org/v3/index.json",
+      "ContentHash": "vB5tbPrsWfVgk1Nq0zlrdwGoqdAsv+YWBxdF2LhUjJ8cuAXKEWE5E9MTLif0u7CSGo3Wx5xR3NxustbbmnBshA==",
+      "ArchiveSha256": "536BEF8BC6E574058767C7112E76C28EAD4E35D5351AE5B9D581132EBD647E8C",
+      "Repository": {
+        "type": "git",
+        "url": "https://github.com/Sakamoto0110/NekoLib",
+        "commit": "8f3184371148d70fe65736f74718adef05059fc7"
+      },
+      "XmlTargets": [
+        "net481",
+        "net9.0"
+      ]
+    },
+    {
+      "Id": "NekoLib.Inspection",
+      "Version": "2.0.0",
+      "Source": "https://api.nuget.org/v3/index.json",
+      "ContentHash": "h6SlYK0F/LU3bPFxySMhlFAtJ7hQ31ctWUoGiLY/+1vbM/zi8gISb+wN6IHFrmPqKXCLkpIku+XcbJHXOG5hIg==",
+      "ArchiveSha256": "BF12A2E86E942B259186639E6D4E1B3A35EE5FF403EB08D9A8BBD880488FCC5B",
+      "Repository": {
+        "type": "git",
+        "url": "https://github.com/Sakamoto0110/NekoLib",
+        "commit": "8f3184371148d70fe65736f74718adef05059fc7"
+      },
+      "XmlTargets": [
+        "net481",
+        "net9.0"
+      ]
+    },
+    {
+      "Id": "NekoLib.Logging",
+      "Version": "2.0.0",
+      "Source": "https://api.nuget.org/v3/index.json",
+      "ContentHash": "xvEfJ4Ad73WcUFSArfwlcTgDZXH+eGHDnrJX4yQS8ZCd3X8ubpHlXiUAcLRMpaUDULWt3MEQ7qSOAC8Ff8d2qg==",
+      "ArchiveSha256": "21A9ABFAEEADDB8F97E54B811435B1E374473EEAE9DE72644C0E59FE8B8101DE",
+      "Repository": {
+        "type": "git",
+        "url": "https://github.com/Sakamoto0110/NekoLib",
+        "commit": "8f3184371148d70fe65736f74718adef05059fc7"
+      },
+      "XmlTargets": [
+        "net481",
+        "net9.0"
+      ]
+    },
+    {
+      "Id": "NekoLib.Mvvm",
+      "Version": "2.0.0",
+      "Source": "https://api.nuget.org/v3/index.json",
+      "ContentHash": "yMiCK2FvRYGwCXYWYMIiJnk3LzvRhsCe/B+dUWh/g0+QUpXLytBkvSchF6MHOgJSA+I8qsPXTOXupUxcxAd2fA==",
+      "ArchiveSha256": "A90BFEA1C437B03294EE46D6D85DE38585D87842541F60ECD8DDDCC64DC56E10",
+      "Repository": {
+        "type": "git",
+        "url": "https://github.com/Sakamoto0110/NekoLib",
+        "commit": "8f3184371148d70fe65736f74718adef05059fc7"
+      },
+      "XmlTargets": [
+        "net481",
+        "net9.0"
+      ]
+    },
+    {
+      "Id": "NekoLib.Navigation",
+      "Version": "2.0.0",
+      "Source": "https://api.nuget.org/v3/index.json",
+      "ContentHash": "KQtLhEAAongyKMHD8/+gmcz5jSj+0zLeWxGlvtc0t8WzFA6FxucQABcykpR02pAHUstcnBqj0AQxIB1dhUuxsA==",
+      "ArchiveSha256": "09A7A50FD5E4BF023473D1971E1EADE5F8EA8DCD5F303B9C1F9A05A1D79352D8",
+      "Repository": {
+        "type": "git",
+        "url": "https://github.com/Sakamoto0110/NekoLib",
+        "commit": "8f3184371148d70fe65736f74718adef05059fc7"
+      },
+      "XmlTargets": [
+        "net481",
+        "net9.0"
+      ]
+    },
+    {
+      "Id": "NekoLib.Navigation.Wpf",
+      "Version": "2.0.0",
+      "Source": "https://api.nuget.org/v3/index.json",
+      "ContentHash": "6azMCYmcxi2QsP4223JtU8LEu5sIYSYrHUiBahfGyg37fcum2hTce5zp1IRFVnvOqqFRNiEGb/SUTriYXaazTg==",
+      "ArchiveSha256": "2270445ADE071DC81E51D3F0D7DCB2EB07290B2F298302F9B9EA639F02694830",
+      "Repository": {
+        "type": "git",
+        "url": "https://github.com/Sakamoto0110/NekoLib",
+        "commit": "8f3184371148d70fe65736f74718adef05059fc7"
+      },
+      "XmlTargets": [
+        "net481",
+        "net9.0-windows7.0"
+      ]
+    },
+    {
+      "Id": "NekoLib.Pipes",
+      "Version": "2.0.0",
+      "Source": "https://api.nuget.org/v3/index.json",
+      "ContentHash": "Rt2CziiMFIe5supIv5FqmBZI5wbES4h0UC9Lz9mYmRIIlwKT6LwlcEPO/iLF2DrnB3VJF08s9HVYge3Qci6xbQ==",
+      "ArchiveSha256": "2B061E515FA52DCBD1B34D593E8FC8983E7D8225F2E4D9C9305F28F7A76EB99A",
+      "Repository": {
+        "type": "git",
+        "url": "https://github.com/Sakamoto0110/NekoLib",
+        "commit": "8f3184371148d70fe65736f74718adef05059fc7"
+      },
+      "XmlTargets": [
+        "net481",
+        "net9.0"
+      ]
+    },
+    {
+      "Id": "NekoLib.Telemetry",
+      "Version": "2.0.0",
+      "Source": "https://api.nuget.org/v3/index.json",
+      "ContentHash": "K93stn6xMdlH7kjXpsHHOmD4DqxsL+X4Ax+K+4fXu2ulKFHhmYavI66ow5NmNKwz6cjRRSW75yLgGvwWbKA21w==",
+      "ArchiveSha256": "1E23E0A67E797B696F94B5B62FEEF5DB24B78624BB64CEE8C5516B5001B62B41",
+      "Repository": {
+        "type": "git",
+        "url": "https://github.com/Sakamoto0110/NekoLib",
+        "commit": "8f3184371148d70fe65736f74718adef05059fc7"
+      },
+      "XmlTargets": [
+        "net481",
+        "net9.0"
+      ]
+    },
+    {
+      "Id": "NekoLib.Watchdog",
+      "Version": "2.0.0",
+      "Source": "https://api.nuget.org/v3/index.json",
+      "ContentHash": "FokPEYkz1/MbSB/Tb4BnCZD09XEAxK7fWjDGoHYHf6xb0X0P+fXfR/8SRTUNlkU7Z1T7m0lG1YK5ZuchAh1+WA==",
+      "ArchiveSha256": "AF2660419C410B06819D995F720AADC65067932771BB1ED79C13C44E858A8913",
+      "Repository": {
+        "type": "git",
+        "url": "https://github.com/Sakamoto0110/NekoLib",
+        "commit": "8f3184371148d70fe65736f74718adef05059fc7"
+      },
+      "XmlTargets": [
+        "net481",
+        "net9.0-windows7.0"
+      ]
+    },
+    {
+      "Id": "NekoLib.Watchdog.Host",
+      "Version": "2.0.0",
+      "Source": "https://api.nuget.org/v3/index.json",
+      "ContentHash": "yMyNShFg/vPOp4ufi2tbDumF7sit0a0wcf8k+GKAJvo0YDbThCw1xNA5QYFYkcs6veqXovdLLu95+Iddgar0GQ==",
+      "ArchiveSha256": "102A4013803FF6D901A90832D62E2F1BA2DE4CB9CE9758C0B17FB06DCF9C61EE",
+      "Repository": {
+        "type": "git",
+        "url": "https://github.com/Sakamoto0110/NekoLib",
+        "commit": "8f3184371148d70fe65736f74718adef05059fc7"
+      },
+      "XmlTargets": []
+    }
+  ],
+  "Scope": "Official NuGet package/nuspec/XML metadata only. No implementation source or decompilation."
+}

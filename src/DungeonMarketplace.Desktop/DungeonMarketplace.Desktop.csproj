@@ -15,21 +15,21 @@
     <ProjectReference Include="../DungeonMarketplace.Core/DungeonMarketplace.Core.csproj" />
     <ProjectReference Include="../DungeonMarketplace.Persistence/DungeonMarketplace.Persistence.csproj" />
     <ProjectReference Include="../DungeonMarketplace.Integrations/DungeonMarketplace.Integrations.csproj" />
-    <PackageReference Include="NekoLib.Core" Version="[1.4.0]" />
-    <PackageReference Include="NekoLib.Logging" Version="[1.4.0]" />
-    <PackageReference Include="NekoLib.Telemetry" Version="[1.4.0]" />
-    <PackageReference Include="NekoLib.Inspection" Version="[1.4.0]" />
-    <PackageReference Include="NekoLib.Diagnostics" Version="[1.4.0]" />
-    <PackageReference Include="NekoLib.Diagnostics.Windows" Version="[1.4.0]" />
-    <PackageReference Include="NekoLib.Http" Version="[1.4.0]" />
-    <PackageReference Include="NekoLib.Navigation" Version="[1.4.0]" />
-    <PackageReference Include="NekoLib.Navigation.Wpf" Version="[1.4.0]" />
-    <PackageReference Include="NekoLib.Data" Version="[1.4.0]" />
-    <PackageReference Include="NekoLib.Mvvm" Version="[1.4.0]" />
-    <PackageReference Include="NekoLib.Devices" Version="[1.4.0]" />
-    <PackageReference Include="NekoLib.Pipes" Version="[1.4.0]" />
-    <PackageReference Include="NekoLib.Watchdog" Version="[1.4.0]" />
-    <PackageReference Include="NekoLib.Watchdog.Host" Version="[1.4.0]" />
+    <PackageReference Include="NekoLib.Core" Version="[$(NekoLibFamilyVersion)]" />
+    <PackageReference Include="NekoLib.Logging" Version="[$(NekoLibFamilyVersion)]" />
+    <PackageReference Include="NekoLib.Telemetry" Version="[$(NekoLibFamilyVersion)]" />
+    <PackageReference Include="NekoLib.Inspection" Version="[$(NekoLibFamilyVersion)]" />
+    <PackageReference Include="NekoLib.Diagnostics" Version="[$(NekoLibFamilyVersion)]" />
+    <PackageReference Include="NekoLib.Diagnostics.Windows" Version="[$(NekoLibFamilyVersion)]" />
+    <PackageReference Include="NekoLib.Http" Version="[$(NekoLibFamilyVersion)]" />
+    <PackageReference Include="NekoLib.Navigation" Version="[$(NekoLibFamilyVersion)]" />
+    <PackageReference Include="NekoLib.Navigation.Wpf" Version="[$(NekoLibFamilyVersion)]" />
+    <PackageReference Include="NekoLib.Data" Version="[$(NekoLibFamilyVersion)]" />
+    <PackageReference Include="NekoLib.Mvvm" Version="[$(NekoLibFamilyVersion)]" />
+    <PackageReference Include="NekoLib.Devices" Version="[$(NekoLibFamilyVersion)]" />
+    <PackageReference Include="NekoLib.Pipes" Version="[$(NekoLibFamilyVersion)]" />
+    <PackageReference Include="NekoLib.Watchdog" Version="[$(NekoLibFamilyVersion)]" />
+    <PackageReference Include="NekoLib.Watchdog.Host" Version="[$(NekoLibFamilyVersion)]" />
     <PackageReference Include="System.Data.OleDb" Version="[9.0.23]" />
     <PackageReference Include="Microsoft.Data.SqlClient" Version="[7.1.2]" />
   </ItemGroup>

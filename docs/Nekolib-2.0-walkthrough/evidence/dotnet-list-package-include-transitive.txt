@@ -1,0 +1,477 @@
+Project 'DungeonMarketplace.Core' has the following package references
+   [net9.0-windows7.0]: No packages were found for this framework.
+Project 'DungeonMarketplace.Desktop' has the following package references
+   [net9.0-windows7.0]: 
+   Top-level Package                  Requested   Resolved
+   > Microsoft.Data.SqlClient         [7.1.2]     7.1.2   
+   > NekoLib.Core                     [2.0.0]     2.0.0   
+   > NekoLib.Data                     [2.0.0]     2.0.0   
+   > NekoLib.Devices                  [2.0.0]     2.0.0   
+   > NekoLib.Diagnostics              [2.0.0]     2.0.0   
+   > NekoLib.Diagnostics.Windows      [2.0.0]     2.0.0   
+   > NekoLib.Http                     [2.0.0]     2.0.0   
+   > NekoLib.Inspection               [2.0.0]     2.0.0   
+   > NekoLib.Logging                  [2.0.0]     2.0.0   
+   > NekoLib.Mvvm                     [2.0.0]     2.0.0   
+   > NekoLib.Navigation               [2.0.0]     2.0.0   
+   > NekoLib.Navigation.Wpf           [2.0.0]     2.0.0   
+   > NekoLib.Pipes                    [2.0.0]     2.0.0   
+   > NekoLib.Telemetry                [2.0.0]     2.0.0   
+   > NekoLib.Watchdog                 [2.0.0]     2.0.0   
+   > NekoLib.Watchdog.Host            [2.0.0]     2.0.0   
+   > System.Data.OleDb                [9.0.23]    9.0.23  
+
+   Transitive Package                                               Resolved
+   > Microsoft.Bcl.Cryptography                                     9.0.21  
+   > Microsoft.Data.SqlClient.Extensions.Abstractions               7.1.2   
+   > Microsoft.Data.SqlClient.Internal.Logging                      7.1.2   
+   > Microsoft.Data.SqlClient.SNI.runtime                           7.1.2   
+   > Microsoft.Extensions.Caching.Abstractions                      9.0.21  
+   > Microsoft.Extensions.Caching.Memory                            9.0.21  
+   > Microsoft.Extensions.DependencyInjection.Abstractions          9.0.21  
+   > Microsoft.Extensions.Logging.Abstractions                      9.0.21  
+   > Microsoft.Extensions.Options                                   9.0.21  
+   > Microsoft.Extensions.Primitives                                9.0.21  
+   > Microsoft.IdentityModel.Abstractions                           8.16.0  
+   > Microsoft.IdentityModel.JsonWebTokens                          8.16.0  
+   > Microsoft.IdentityModel.Logging                                8.16.0  
+   > Microsoft.IdentityModel.Protocols                              8.16.0  
+   > Microsoft.IdentityModel.Protocols.OpenIdConnect                8.16.0  
+   > Microsoft.IdentityModel.Tokens                                 8.16.0  
+   > Microsoft.SqlServer.Server                                     1.0.0   
+   > Newtonsoft.Json                                                13.0.3  
+   > runtime.android-arm.runtime.native.System.IO.Ports             9.0.0   
+   > runtime.android-arm64.runtime.native.System.IO.Ports           9.0.0   
+   > runtime.android-x64.runtime.native.System.IO.Ports             9.0.0   
+   > runtime.android-x86.runtime.native.System.IO.Ports             9.0.0   
+   > runtime.linux-arm.runtime.native.System.IO.Ports               9.0.0   
+   > runtime.linux-arm64.runtime.native.System.IO.Ports             9.0.0   
+   > runtime.linux-bionic-arm64.runtime.native.System.IO.Ports      9.0.0   
+   > runtime.linux-bionic-x64.runtime.native.System.IO.Ports        9.0.0   
+   > runtime.linux-musl-arm.runtime.native.System.IO.Ports          9.0.0   
+   > runtime.linux-musl-arm64.runtime.native.System.IO.Ports        9.0.0   
+   > runtime.linux-musl-x64.runtime.native.System.IO.Ports          9.0.0   
+   > runtime.linux-x64.runtime.native.System.IO.Ports               9.0.0   
+   > runtime.maccatalyst-arm64.runtime.native.System.IO.Ports       9.0.0   
+   > runtime.maccatalyst-x64.runtime.native.System.IO.Ports         9.0.0   
+   > runtime.native.System.IO.Ports                                 9.0.0   
+   > runtime.osx-arm64.runtime.native.System.IO.Ports               9.0.0   
+   > runtime.osx-x64.runtime.native.System.IO.Ports                 9.0.0   
+   > System.Configuration.ConfigurationManager                      9.0.23  
+   > System.Diagnostics.EventLog                                    9.0.23  
+   > System.Diagnostics.PerformanceCounter                          9.0.23  
+   > System.IdentityModel.Tokens.Jwt                                8.16.0  
+   > System.IO.Ports                                                9.0.0   
+   > System.Security.Cryptography.Pkcs                              9.0.21  
+   > System.Security.Cryptography.ProtectedData                     9.0.23  
+   > System.Threading.RateLimiting                                  9.0.21  
+
+Project 'DungeonMarketplace.FoundationProbe' has the following package references
+   [net9.0-windows7.0]: 
+   Top-level Package               Requested   Resolved
+   > Microsoft.Data.SqlClient      [7.1.2]     7.1.2   
+   > NekoLib.Data                  [2.0.0]     2.0.0   
+   > System.Data.OleDb             [9.0.23]    9.0.23  
+
+   Transitive Package                                           Resolved
+   > Microsoft.Bcl.Cryptography                                 9.0.21  
+   > Microsoft.Data.SqlClient.Extensions.Abstractions           7.1.2   
+   > Microsoft.Data.SqlClient.Internal.Logging                  7.1.2   
+   > Microsoft.Data.SqlClient.SNI.runtime                       7.1.2   
+   > Microsoft.Extensions.Caching.Abstractions                  9.0.21  
+   > Microsoft.Extensions.Caching.Memory                        9.0.21  
+   > Microsoft.Extensions.DependencyInjection.Abstractions      9.0.21  
+   > Microsoft.Extensions.Logging.Abstractions                  9.0.21  
+   > Microsoft.Extensions.Options                               9.0.21  
+   > Microsoft.Extensions.Primitives                            9.0.21  
+   > Microsoft.IdentityModel.Abstractions                       8.16.0  
+   > Microsoft.IdentityModel.JsonWebTokens                      8.16.0  
+   > Microsoft.IdentityModel.Logging                            8.16.0  
+   > Microsoft.IdentityModel.Protocols                          8.16.0  
+   > Microsoft.IdentityModel.Protocols.OpenIdConnect            8.16.0  
+   > Microsoft.IdentityModel.Tokens                             8.16.0  
+   > Microsoft.SqlServer.Server                                 1.0.0   
+   > System.Configuration.ConfigurationManager                  9.0.23  
+   > System.Diagnostics.EventLog                                9.0.23  
+   > System.Diagnostics.PerformanceCounter                      9.0.23  
+   > System.IdentityModel.Tokens.Jwt                            8.16.0  
+   > System.Security.Cryptography.Pkcs                          9.0.21  
+   > System.Security.Cryptography.ProtectedData                 9.0.23  
+   > System.Threading.RateLimiting                              9.0.21  
+
+Project 'DungeonMarketplace.Persistence' has the following package references
+   [net9.0-windows7.0]: 
+   Top-level Package               Requested   Resolved
+   > Microsoft.Data.SqlClient      [7.1.2]     7.1.2   
+   > NekoLib.Data                  [2.0.0]     2.0.0   
+   > System.Data.OleDb             [9.0.23]    9.0.23  
+
+   Transitive Package                                           Resolved
+   > Microsoft.Bcl.Cryptography                                 9.0.21  
+   > Microsoft.Data.SqlClient.Extensions.Abstractions           7.1.2   
+   > Microsoft.Data.SqlClient.Internal.Logging                  7.1.2   
+   > Microsoft.Data.SqlClient.SNI.runtime                       7.1.2   
+   > Microsoft.Extensions.Caching.Abstractions                  9.0.21  
+   > Microsoft.Extensions.Caching.Memory                        9.0.21  
+   > Microsoft.Extensions.DependencyInjection.Abstractions      9.0.21  
+   > Microsoft.Extensions.Logging.Abstractions                  9.0.21  
+   > Microsoft.Extensions.Options                               9.0.21  
+   > Microsoft.Extensions.Primitives                            9.0.21  
+   > Microsoft.IdentityModel.Abstractions                       8.16.0  
+   > Microsoft.IdentityModel.JsonWebTokens                      8.16.0  
+   > Microsoft.IdentityModel.Logging                            8.16.0  
+   > Microsoft.IdentityModel.Protocols                          8.16.0  
+   > Microsoft.IdentityModel.Protocols.OpenIdConnect            8.16.0  
+   > Microsoft.IdentityModel.Tokens                             8.16.0  
+   > Microsoft.SqlServer.Server                                 1.0.0   
+   > System.Configuration.ConfigurationManager                  9.0.23  
+   > System.Diagnostics.EventLog                                9.0.23  
+   > System.Diagnostics.PerformanceCounter                      9.0.23  
+   > System.IdentityModel.Tokens.Jwt                            8.16.0  
+   > System.Security.Cryptography.Pkcs                          9.0.21  
+   > System.Security.Cryptography.ProtectedData                 9.0.23  
+   > System.Threading.RateLimiting                              9.0.21  
+
+Project 'DungeonMarketplace.Core.Data.Tests' has the following package references
+   [net9.0-windows7.0]: 
+   Transitive Package                                               Resolved
+   > Microsoft.Bcl.Cryptography                                     9.0.21  
+   > Microsoft.Data.SqlClient                                       7.1.2   
+   > Microsoft.Data.SqlClient.Extensions.Abstractions               7.1.2   
+   > Microsoft.Data.SqlClient.Internal.Logging                      7.1.2   
+   > Microsoft.Data.SqlClient.SNI.runtime                           7.1.2   
+   > Microsoft.Extensions.Caching.Abstractions                      9.0.21  
+   > Microsoft.Extensions.Caching.Memory                            9.0.21  
+   > Microsoft.Extensions.DependencyInjection.Abstractions          9.0.21  
+   > Microsoft.Extensions.Logging.Abstractions                      9.0.21  
+   > Microsoft.Extensions.Options                                   9.0.21  
+   > Microsoft.Extensions.Primitives                                9.0.21  
+   > Microsoft.IdentityModel.Abstractions                           8.16.0  
+   > Microsoft.IdentityModel.JsonWebTokens                          8.16.0  
+   > Microsoft.IdentityModel.Logging                                8.16.0  
+   > Microsoft.IdentityModel.Protocols                              8.16.0  
+   > Microsoft.IdentityModel.Protocols.OpenIdConnect                8.16.0  
+   > Microsoft.IdentityModel.Tokens                                 8.16.0  
+   > Microsoft.SqlServer.Server                                     1.0.0   
+   > NekoLib.Data                                                   2.0.0   
+   > NekoLib.Devices                                                2.0.0   
+   > NekoLib.Http                                                   2.0.0   
+   > Newtonsoft.Json                                                13.0.3  
+   > runtime.android-arm.runtime.native.System.IO.Ports             9.0.0   
+   > runtime.android-arm64.runtime.native.System.IO.Ports           9.0.0   
+   > runtime.android-x64.runtime.native.System.IO.Ports             9.0.0   
+   > runtime.android-x86.runtime.native.System.IO.Ports             9.0.0   
+   > runtime.linux-arm.runtime.native.System.IO.Ports               9.0.0   
+   > runtime.linux-arm64.runtime.native.System.IO.Ports             9.0.0   
+   > runtime.linux-bionic-arm64.runtime.native.System.IO.Ports      9.0.0   
+   > runtime.linux-bionic-x64.runtime.native.System.IO.Ports        9.0.0   
+   > runtime.linux-musl-arm.runtime.native.System.IO.Ports          9.0.0   
+   > runtime.linux-musl-arm64.runtime.native.System.IO.Ports        9.0.0   
+   > runtime.linux-musl-x64.runtime.native.System.IO.Ports          9.0.0   
+   > runtime.linux-x64.runtime.native.System.IO.Ports               9.0.0   
+   > runtime.maccatalyst-arm64.runtime.native.System.IO.Ports       9.0.0   
+   > runtime.maccatalyst-x64.runtime.native.System.IO.Ports         9.0.0   
+   > runtime.native.System.IO.Ports                                 9.0.0   
+   > runtime.osx-arm64.runtime.native.System.IO.Ports               9.0.0   
+   > runtime.osx-x64.runtime.native.System.IO.Ports                 9.0.0   
+   > System.Configuration.ConfigurationManager                      9.0.23  
+   > System.Data.OleDb                                              9.0.23  
+   > System.Diagnostics.EventLog                                    9.0.23  
+   > System.Diagnostics.PerformanceCounter                          9.0.23  
+   > System.IdentityModel.Tokens.Jwt                                8.16.0  
+   > System.IO.Ports                                                9.0.0   
+   > System.Security.Cryptography.Pkcs                              9.0.21  
+   > System.Security.Cryptography.ProtectedData                     9.0.23  
+   > System.Threading.RateLimiting                                  9.0.21  
+
+Project 'DungeonMarketplace.Integrations' has the following package references
+   [net9.0-windows7.0]: 
+   Top-level Package      Requested   Resolved
+   > NekoLib.Devices      [2.0.0]     2.0.0   
+   > NekoLib.Http         [2.0.0]     2.0.0   
+
+   Transitive Package                                               Resolved
+   > Newtonsoft.Json                                                13.0.3  
+   > runtime.android-arm.runtime.native.System.IO.Ports             9.0.0   
+   > runtime.android-arm64.runtime.native.System.IO.Ports           9.0.0   
+   > runtime.android-x64.runtime.native.System.IO.Ports             9.0.0   
+   > runtime.android-x86.runtime.native.System.IO.Ports             9.0.0   
+   > runtime.linux-arm.runtime.native.System.IO.Ports               9.0.0   
+   > runtime.linux-arm64.runtime.native.System.IO.Ports             9.0.0   
+   > runtime.linux-bionic-arm64.runtime.native.System.IO.Ports      9.0.0   
+   > runtime.linux-bionic-x64.runtime.native.System.IO.Ports        9.0.0   
+   > runtime.linux-musl-arm.runtime.native.System.IO.Ports          9.0.0   
+   > runtime.linux-musl-arm64.runtime.native.System.IO.Ports        9.0.0   
+   > runtime.linux-musl-x64.runtime.native.System.IO.Ports          9.0.0   
+   > runtime.linux-x64.runtime.native.System.IO.Ports               9.0.0   
+   > runtime.maccatalyst-arm64.runtime.native.System.IO.Ports       9.0.0   
+   > runtime.maccatalyst-x64.runtime.native.System.IO.Ports         9.0.0   
+   > runtime.native.System.IO.Ports                                 9.0.0   
+   > runtime.osx-arm64.runtime.native.System.IO.Ports               9.0.0   
+   > runtime.osx-x64.runtime.native.System.IO.Ports                 9.0.0   
+   > System.IO.Ports                                                9.0.0   
+
+Project 'DungeonMarketplace.FunctionalProbe' has the following package references
+   [net9.0-windows7.0]: 
+   Top-level Package       Requested   Resolved
+   > NekoLib.Pipes         [2.0.0]     2.0.0   
+   > NekoLib.Watchdog      [2.0.0]     2.0.0   
+
+   Transitive Package                                           Resolved
+   > Microsoft.Bcl.Cryptography                                 9.0.21  
+   > Microsoft.Data.SqlClient                                   7.1.2   
+   > Microsoft.Data.SqlClient.Extensions.Abstractions           7.1.2   
+   > Microsoft.Data.SqlClient.Internal.Logging                  7.1.2   
+   > Microsoft.Data.SqlClient.SNI.runtime                       7.1.2   
+   > Microsoft.Extensions.Caching.Abstractions                  9.0.21  
+   > Microsoft.Extensions.Caching.Memory                        9.0.21  
+   > Microsoft.Extensions.DependencyInjection.Abstractions      9.0.21  
+   > Microsoft.Extensions.Logging.Abstractions                  9.0.21  
+   > Microsoft.Extensions.Options                               9.0.21  
+   > Microsoft.Extensions.Primitives                            9.0.21  
+   > Microsoft.IdentityModel.Abstractions                       8.16.0  
+   > Microsoft.IdentityModel.JsonWebTokens                      8.16.0  
+   > Microsoft.IdentityModel.Logging                            8.16.0  
+   > Microsoft.IdentityModel.Protocols                          8.16.0  
+   > Microsoft.IdentityModel.Protocols.OpenIdConnect            8.16.0  
+   > Microsoft.IdentityModel.Tokens                             8.16.0  
+   > Microsoft.SqlServer.Server                                 1.0.0   
+   > NekoLib.Core                                               2.0.0   
+   > NekoLib.Data                                               2.0.0   
+   > System.Configuration.ConfigurationManager                  9.0.23  
+   > System.Data.OleDb                                          9.0.23  
+   > System.Diagnostics.EventLog                                9.0.23  
+   > System.Diagnostics.PerformanceCounter                      9.0.23  
+   > System.IdentityModel.Tokens.Jwt                            8.16.0  
+   > System.Security.Cryptography.Pkcs                          9.0.21  
+   > System.Security.Cryptography.ProtectedData                 9.0.23  
+   > System.Threading.RateLimiting                              9.0.21  
+
+Project 'DungeonMarketplace.AdoptionProbe' has the following package references
+   [net9.0-windows7.0]: 
+   Transitive Package                                               Resolved
+   > Microsoft.Bcl.Cryptography                                     9.0.21  
+   > Microsoft.Data.SqlClient                                       7.1.2   
+   > Microsoft.Data.SqlClient.Extensions.Abstractions               7.1.2   
+   > Microsoft.Data.SqlClient.Internal.Logging                      7.1.2   
+   > Microsoft.Data.SqlClient.SNI.runtime                           7.1.2   
+   > Microsoft.Extensions.Caching.Abstractions                      9.0.21  
+   > Microsoft.Extensions.Caching.Memory                            9.0.21  
+   > Microsoft.Extensions.DependencyInjection.Abstractions          9.0.21  
+   > Microsoft.Extensions.Logging.Abstractions                      9.0.21  
+   > Microsoft.Extensions.Options                                   9.0.21  
+   > Microsoft.Extensions.Primitives                                9.0.21  
+   > Microsoft.IdentityModel.Abstractions                           8.16.0  
+   > Microsoft.IdentityModel.JsonWebTokens                          8.16.0  
+   > Microsoft.IdentityModel.Logging                                8.16.0  
+   > Microsoft.IdentityModel.Protocols                              8.16.0  
+   > Microsoft.IdentityModel.Protocols.OpenIdConnect                8.16.0  
+   > Microsoft.IdentityModel.Tokens                                 8.16.0  
+   > Microsoft.SqlServer.Server                                     1.0.0   
+   > NekoLib.Core                                                   2.0.0   
+   > NekoLib.Data                                                   2.0.0   
+   > NekoLib.Devices                                                2.0.0   
+   > NekoLib.Diagnostics                                            2.0.0   
+   > NekoLib.Diagnostics.Windows                                    2.0.0   
+   > NekoLib.Http                                                   2.0.0   
+   > NekoLib.Inspection                                             2.0.0   
+   > NekoLib.Logging                                                2.0.0   
+   > NekoLib.Mvvm                                                   2.0.0   
+   > NekoLib.Navigation                                             2.0.0   
+   > NekoLib.Navigation.Wpf                                         2.0.0   
+   > NekoLib.Pipes                                                  2.0.0   
+   > NekoLib.Telemetry                                              2.0.0   
+   > NekoLib.Watchdog                                               2.0.0   
+   > NekoLib.Watchdog.Host                                          2.0.0   
+   > Newtonsoft.Json                                                13.0.3  
+   > runtime.android-arm.runtime.native.System.IO.Ports             9.0.0   
+   > runtime.android-arm64.runtime.native.System.IO.Ports           9.0.0   
+   > runtime.android-x64.runtime.native.System.IO.Ports             9.0.0   
+   > runtime.android-x86.runtime.native.System.IO.Ports             9.0.0   
+   > runtime.linux-arm.runtime.native.System.IO.Ports               9.0.0   
+   > runtime.linux-arm64.runtime.native.System.IO.Ports             9.0.0   
+   > runtime.linux-bionic-arm64.runtime.native.System.IO.Ports      9.0.0   
+   > runtime.linux-bionic-x64.runtime.native.System.IO.Ports        9.0.0   
+   > runtime.linux-musl-arm.runtime.native.System.IO.Ports          9.0.0   
+   > runtime.linux-musl-arm64.runtime.native.System.IO.Ports        9.0.0   
+   > runtime.linux-musl-x64.runtime.native.System.IO.Ports          9.0.0   
+   > runtime.linux-x64.runtime.native.System.IO.Ports               9.0.0   
+   > runtime.maccatalyst-arm64.runtime.native.System.IO.Ports       9.0.0   
+   > runtime.maccatalyst-x64.runtime.native.System.IO.Ports         9.0.0   
+   > runtime.native.System.IO.Ports                                 9.0.0   
+   > runtime.osx-arm64.runtime.native.System.IO.Ports               9.0.0   
+   > runtime.osx-x64.runtime.native.System.IO.Ports                 9.0.0   
+   > System.Configuration.ConfigurationManager                      9.0.23  
+   > System.Data.OleDb                                              9.0.23  
+   > System.Diagnostics.EventLog                                    9.0.23  
+   > System.Diagnostics.PerformanceCounter                          9.0.23  
+   > System.IdentityModel.Tokens.Jwt                                8.16.0  
+   > System.IO.Ports                                                9.0.0   
+   > System.Security.Cryptography.Pkcs                              9.0.21  
+   > System.Security.Cryptography.ProtectedData                     9.0.23  
+   > System.Threading.RateLimiting                                  9.0.21  
+
+Project 'DungeonMarketplace.McpServer' has the following package references
+   [net9.0-windows7.0]: 
+   Top-level Package                                 Requested   Resolved
+   > Microsoft.Extensions.Hosting                    [10.0.0]    10.0.0  
+   > ModelContextProtocol                            [2.4.0]     2.4.0   
+   > NekoLib.Pipes                                   [2.0.0]     2.0.0   
+   > System.Security.Cryptography.ProtectedData      [9.0.10]    9.0.10  
+
+   Transitive Package                                             Resolved
+   > Microsoft.Extensions.AI.Abstractions                         10.11.0 
+   > Microsoft.Extensions.Caching.Abstractions                    10.0.14 
+   > Microsoft.Extensions.Configuration                           10.0.0  
+   > Microsoft.Extensions.Configuration.Abstractions              10.0.14 
+   > Microsoft.Extensions.Configuration.Binder                    10.0.0  
+   > Microsoft.Extensions.Configuration.CommandLine               10.0.0  
+   > Microsoft.Extensions.Configuration.EnvironmentVariables      10.0.0  
+   > Microsoft.Extensions.Configuration.FileExtensions            10.0.0  
+   > Microsoft.Extensions.Configuration.Json                      10.0.0  
+   > Microsoft.Extensions.Configuration.UserSecrets               10.0.0  
+   > Microsoft.Extensions.DependencyInjection                     10.0.0  
+   > Microsoft.Extensions.DependencyInjection.Abstractions        10.0.14 
+   > Microsoft.Extensions.Diagnostics                             10.0.0  
+   > Microsoft.Extensions.Diagnostics.Abstractions                10.0.14 
+   > Microsoft.Extensions.FileProviders.Abstractions              10.0.14 
+   > Microsoft.Extensions.FileProviders.Physical                  10.0.0  
+   > Microsoft.Extensions.FileSystemGlobbing                      10.0.0  
+   > Microsoft.Extensions.Hosting.Abstractions                    10.0.14 
+   > Microsoft.Extensions.Logging                                 10.0.0  
+   > Microsoft.Extensions.Logging.Abstractions                    10.0.14 
+   > Microsoft.Extensions.Logging.Configuration                   10.0.0  
+   > Microsoft.Extensions.Logging.Console                         10.0.0  
+   > Microsoft.Extensions.Logging.Debug                           10.0.0  
+   > Microsoft.Extensions.Logging.EventLog                        10.0.0  
+   > Microsoft.Extensions.Logging.EventSource                     10.0.0  
+   > Microsoft.Extensions.Options                                 10.0.14 
+   > Microsoft.Extensions.Options.ConfigurationExtensions         10.0.0  
+   > Microsoft.Extensions.Primitives                              10.0.14 
+   > ModelContextProtocol.Core                                    2.4.0   
+   > System.Diagnostics.DiagnosticSource                          10.0.14 
+   > System.Diagnostics.EventLog                                  10.0.0  
+   > System.IO.Pipelines                                          10.0.13 
+   > System.Net.ServerSentEvents                                  10.0.14 
+   > System.Text.Encodings.Web                                    10.0.13 
+   > System.Text.Json                                             10.0.13 
+
+Project 'DungeonMarketplace.McpClient' has the following package references
+   [net9.0-windows7.0]: 
+   Top-level Package                                 Requested   Resolved
+   > ModelContextProtocol                            [2.4.0]     2.4.0   
+   > System.Security.Cryptography.ProtectedData      [9.0.10]    9.0.10  
+
+   Transitive Package                                           Resolved
+   > Microsoft.Extensions.AI.Abstractions                       10.11.0 
+   > Microsoft.Extensions.Caching.Abstractions                  10.0.14 
+   > Microsoft.Extensions.Configuration.Abstractions            10.0.14 
+   > Microsoft.Extensions.DependencyInjection.Abstractions      10.0.14 
+   > Microsoft.Extensions.Diagnostics.Abstractions              10.0.14 
+   > Microsoft.Extensions.FileProviders.Abstractions            10.0.14 
+   > Microsoft.Extensions.Hosting.Abstractions                  10.0.14 
+   > Microsoft.Extensions.Logging.Abstractions                  10.0.14 
+   > Microsoft.Extensions.Options                               10.0.14 
+   > Microsoft.Extensions.Primitives                            10.0.14 
+   > ModelContextProtocol.Core                                  2.4.0   
+   > System.Diagnostics.DiagnosticSource                        10.0.14 
+   > System.IO.Pipelines                                        10.0.13 
+   > System.Net.ServerSentEvents                                10.0.14 
+   > System.Text.Encodings.Web                                  10.0.13 
+   > System.Text.Json                                           10.0.13 
+
+Project 'DungeonMarketplace.FreshFeatureTool' has the following package references
+   [net9.0-windows7.0]: 
+   Transitive Package                                           Resolved
+   > Microsoft.Bcl.Cryptography                                 9.0.21  
+   > Microsoft.Data.SqlClient                                   7.1.2   
+   > Microsoft.Data.SqlClient.Extensions.Abstractions           7.1.2   
+   > Microsoft.Data.SqlClient.Internal.Logging                  7.1.2   
+   > Microsoft.Data.SqlClient.SNI.runtime                       7.1.2   
+   > Microsoft.Extensions.Caching.Abstractions                  9.0.21  
+   > Microsoft.Extensions.Caching.Memory                        9.0.21  
+   > Microsoft.Extensions.DependencyInjection.Abstractions      9.0.21  
+   > Microsoft.Extensions.Logging.Abstractions                  9.0.21  
+   > Microsoft.Extensions.Options                               9.0.21  
+   > Microsoft.Extensions.Primitives                            9.0.21  
+   > Microsoft.IdentityModel.Abstractions                       8.16.0  
+   > Microsoft.IdentityModel.JsonWebTokens                      8.16.0  
+   > Microsoft.IdentityModel.Logging                            8.16.0  
+   > Microsoft.IdentityModel.Protocols                          8.16.0  
+   > Microsoft.IdentityModel.Protocols.OpenIdConnect            8.16.0  
+   > Microsoft.IdentityModel.Tokens                             8.16.0  
+   > Microsoft.SqlServer.Server                                 1.0.0   
+   > NekoLib.Data                                               2.0.0   
+   > System.Configuration.ConfigurationManager                  9.0.23  
+   > System.Data.OleDb                                          9.0.23  
+   > System.Diagnostics.EventLog                                9.0.23  
+   > System.Diagnostics.PerformanceCounter                      9.0.23  
+   > System.IdentityModel.Tokens.Jwt                            8.16.0  
+   > System.Security.Cryptography.Pkcs                          9.0.21  
+   > System.Security.Cryptography.ProtectedData                 9.0.23  
+   > System.Threading.RateLimiting                              9.0.21  
+
+Project 'DungeonMarketplace.PositionOfferLegacyProbe' has the following package references
+   [net9.0-windows7.0]: 
+   Top-level Package               Requested   Resolved
+   > Microsoft.Data.SqlClient      [7.1.2]     7.1.2   
+   > NekoLib.Data                  [2.0.0]     2.0.0   
+   > System.Data.OleDb             [9.0.23]    9.0.23  
+
+   Transitive Package                                           Resolved
+   > Microsoft.Bcl.Cryptography                                 9.0.21  
+   > Microsoft.Data.SqlClient.Extensions.Abstractions           7.1.2   
+   > Microsoft.Data.SqlClient.Internal.Logging                  7.1.2   
+   > Microsoft.Data.SqlClient.SNI.runtime                       7.1.2   
+   > Microsoft.Extensions.Caching.Abstractions                  9.0.21  
+   > Microsoft.Extensions.Caching.Memory                        9.0.21  
+   > Microsoft.Extensions.DependencyInjection.Abstractions      9.0.21  
+   > Microsoft.Extensions.Logging.Abstractions                  9.0.21  
+   > Microsoft.Extensions.Options                               9.0.21  
+   > Microsoft.Extensions.Primitives                            9.0.21  
+   > Microsoft.IdentityModel.Abstractions                       8.16.0  
+   > Microsoft.IdentityModel.JsonWebTokens                      8.16.0  
+   > Microsoft.IdentityModel.Logging                            8.16.0  
+   > Microsoft.IdentityModel.Protocols                          8.16.0  
+   > Microsoft.IdentityModel.Protocols.OpenIdConnect            8.16.0  
+   > Microsoft.IdentityModel.Tokens                             8.16.0  
+   > Microsoft.SqlServer.Server                                 1.0.0   
+   > System.Configuration.ConfigurationManager                  9.0.23  
+   > System.Diagnostics.EventLog                                9.0.23  
+   > System.Diagnostics.PerformanceCounter                      9.0.23  
+   > System.IdentityModel.Tokens.Jwt                            8.16.0  
+   > System.Security.Cryptography.Pkcs                          9.0.21  
+   > System.Security.Cryptography.ProtectedData                 9.0.23  
+   > System.Threading.RateLimiting                              9.0.21  
+
+Project 'DungeonMarketplace.PositionOfferCurrentProbe' has the following package references
+   [net9.0-windows7.0]: 
+   Transitive Package                                           Resolved
+   > Microsoft.Bcl.Cryptography                                 9.0.21  
+   > Microsoft.Data.SqlClient                                   7.1.2   
+   > Microsoft.Data.SqlClient.Extensions.Abstractions           7.1.2   
+   > Microsoft.Data.SqlClient.Internal.Logging                  7.1.2   
+   > Microsoft.Data.SqlClient.SNI.runtime                       7.1.2   
+   > Microsoft.Extensions.Caching.Abstractions                  9.0.21  
+   > Microsoft.Extensions.Caching.Memory                        9.0.21  
+   > Microsoft.Extensions.DependencyInjection.Abstractions      9.0.21  
+   > Microsoft.Extensions.Logging.Abstractions                  9.0.21  
+   > Microsoft.Extensions.Options                               9.0.21  
+   > Microsoft.Extensions.Primitives                            9.0.21  
+   > Microsoft.IdentityModel.Abstractions                       8.16.0  
+   > Microsoft.IdentityModel.JsonWebTokens                      8.16.0  
+   > Microsoft.IdentityModel.Logging                            8.16.0  
+   > Microsoft.IdentityModel.Protocols                          8.16.0  
+   > Microsoft.IdentityModel.Protocols.OpenIdConnect            8.16.0  
+   > Microsoft.IdentityModel.Tokens                             8.16.0  
+   > Microsoft.SqlServer.Server                                 1.0.0   
+   > NekoLib.Data                                               2.0.0   
+   > System.Configuration.ConfigurationManager                  9.0.23  
+   > System.Data.OleDb                                          9.0.23  
+   > System.Diagnostics.EventLog                                9.0.23  
+   > System.Diagnostics.PerformanceCounter                      9.0.23  
+   > System.IdentityModel.Tokens.Jwt                            8.16.0  
+   > System.Security.Cryptography.Pkcs                          9.0.21  
+   > System.Security.Cryptography.ProtectedData                 9.0.23  
+   > System.Threading.RateLimiting                              9.0.21  
+

@@ -1,6 +1,6 @@
 param(
     [string]$DataDirectory = 'C:\Users\Nekovih\dev\DungeonMarketplace\work\fresh-demo\installation-20261125-01',
-    [string]$Publication = 'C:\Users\Nekovih\dev\DungeonMarketplace\work\desktop-publish\fresh-demo-delivery-20261128-18',
+    [string]$Publication = 'C:\Users\Nekovih\dev\DungeonMarketplace\work\desktop-publish\fresh-demo-delivery-20261128-19',
     [switch]$Initialize,
     [switch]$WithEmulator,
     [switch]$DevelopmentTools,
