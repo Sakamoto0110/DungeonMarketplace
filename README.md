@@ -170,7 +170,7 @@ Operator can replenish existing allocation and perform supported D10 reconciliat
 
 ## Physical source map
 
-All authored files are real disk files included by the SDK globs; solution folders only group the eight buildable projects. Entry points and the App/MainWindow XAML pairs stay at the Desktop project root.
+All authored files are real disk files included by the SDK globs; solution folders group the buildable projects. Entry points and the App/MainWindow XAML pairs stay at the Desktop project root.
 
 | Project | Responsibilities |
 |---|---|

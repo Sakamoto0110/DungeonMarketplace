@@ -54,5 +54,5 @@ $manifest | ConvertTo-Json -Depth 4 | Set-Content -LiteralPath (Join-Path $packa
 $archive = Join-Path $outputPath ($name + '.zip')
 [IO.Compression.ZipFile]::CreateFromDirectory($package, $archive, [IO.Compression.CompressionLevel]::Optimal, $false)
 ((Get-FileHash -LiteralPath $archive -Algorithm SHA256).Hash.ToLowerInvariant() + '  ' + [IO.Path]::GetFileName($archive)) | Set-Content -LiteralPath (Join-Path $outputPath 'SHA256SUMS.txt')
-Copy-Item -LiteralPath (Join-Path $repository 'docs/releases/0.1.0.md') -Destination (Join-Path $outputPath 'RELEASE-NOTES.md')
+Copy-Item -LiteralPath (Join-Path $repository ('docs/releases/' + $version.version + '.md')) -Destination (Join-Path $outputPath 'RELEASE-NOTES.md')
 Write-Output "RELEASE_PACKAGE_READY: $archive"
