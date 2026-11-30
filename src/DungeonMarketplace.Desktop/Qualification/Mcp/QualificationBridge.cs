@@ -254,6 +254,7 @@ internal sealed class QualificationBridge : IAsyncDisposable
                 if (window.IsChromeBlocked && command is not ("auth.cancel" or "accounts.create-cancel")) return Reply(false, "ModalOpen", request.RequestId, new { });
                 if (command == "history.apply" && activeArea?.HistoryEditor is { } historyPanel) await historyPanel.ApplyAsync();
                 else if (command == "controllers.save" && activeArea is StaffControllerConfigurationPage controllerPage) await controllerPage.SaveControllerConfigurationForQualificationAsync();
+                else if (command == "controllers.probe" && activeArea is StaffControllerConfigurationPage probePage) await probePage.ProbeControllerConnectionsForQualificationAsync();
                 else if (command == "controllers.cancel" && activeArea is StaffControllerConfigurationPage) await NavigationService.GoBackAsync();
                 else if (command == "history.load-more" && activeArea?.HistoryEditor is { } nextHistory) await nextHistory.LoadMoreAsync();
                 else if (command == "accounts.load-more" && activeArea?.AccountsEditor is { } nextAccounts) await nextAccounts.LoadMoreForQualificationAsync();

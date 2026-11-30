@@ -445,7 +445,7 @@
       "dungeonmarketplace.integrations": {
         "type": "Project",
         "dependencies": {
-          "DungeonMarketplace.Core": "[0.1.0, )",
+          "DungeonMarketplace.Core": "[0.1.1, )",
           "NekoLib.Devices": "[2.0.0, 2.0.0]",
           "NekoLib.Http": "[2.0.0, 2.0.0]"
         }
@@ -453,7 +453,7 @@
       "dungeonmarketplace.persistence": {
         "type": "Project",
         "dependencies": {
-          "DungeonMarketplace.Core": "[0.1.0, )",
+          "DungeonMarketplace.Core": "[0.1.1, )",
           "Microsoft.Data.SqlClient": "[7.1.2, 7.1.2]",
           "NekoLib.Data": "[2.0.0, 2.0.0]",
           "System.Data.OleDb": "[9.0.23, 9.0.23]"

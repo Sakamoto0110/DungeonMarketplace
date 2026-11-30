@@ -2,6 +2,7 @@ using System.Diagnostics;
 using System.Net;
 using System.Net.Sockets;
 using System.Security.Cryptography;
+using System.Text.Json;
 using DungeonMarketplace.Integrations;
 
 namespace DungeonMarketplace.Core.Data.Tests;
@@ -54,27 +55,58 @@ internal static class ControllerConfigurationQualification
                     catch (System.ComponentModel.Win32Exception) { }
                     if (!imageReady) await Task.Delay(50);
                 }
-                Check.True(imageReady, "Emulator process image is available before creating its verified anchor");
-                var anchor = new ProcessSerialAnchor(process.Id, emulator, expectedHash);
-                await using var adapter = new SerialControllerAdapter(settings.Boards(folder), anchor);
-                Stage = kind + ": controller identity";
-                var statuses = new List<Core.BoardStatus>();
-                foreach (var board in new[] { "PCB-A", "PCB-B" })
+                Check.True(imageReady, "Test-owned release emulator process is available before connection qualification");
+                // The emulator is already running. The consumer gets no PID, executable path or launcher proof.
+                Stage = kind + ": direct connection and clean reopen";
+                var sessions = new List<object>();
+                for (var session = 1; session <= 2; session++)
                 {
-                    Core.BoardStatus? status = null;
-                    var deadline = Stopwatch.StartNew();
-                    do
+                    await using var adapter = new SerialControllerAdapter(settings.Boards(folder), new ControllerConnectionSession());
+                    Check.True(!adapter.IsVerifiedEmulator, "Normal connection does not require emulator-only verification");
+                    var statuses = new List<Core.BoardStatus>();
+                    foreach (var board in new[] { "PCB-A", "PCB-B" })
                     {
-                        if (process.HasExited) throw new IOException("Isolated emulator exited before identification.");
-                        status = await adapter.ProbeAsync(board);
-                        if (!status.Ready) await Task.Delay(150);
-                    } while (!status.Ready && deadline.Elapsed < TimeSpan.FromSeconds(8));
-                    Check.True(status.Ready, kind + " real release identity " + board);
-                    Check.Equal(board == "PCB-A" ? 16 : 25, status.AddressCount, "Advertised physical address count");
-                    statuses.Add(status);
+                        Core.BoardStatus? status = null;
+                        var deadline = Stopwatch.StartNew();
+                        do
+                        {
+                            if (process.HasExited) throw new IOException("Isolated emulator exited before identification.");
+                            status = await adapter.ProbeAsync(board);
+                            if (!status.Ready) await Task.Delay(150);
+                        } while (!status.Ready && deadline.Elapsed < TimeSpan.FromSeconds(8));
+                        Check.True(status.Ready, kind + " real release identity " + board);
+                        Check.Equal(board == "PCB-A" ? 16 : 25, status.AddressCount, "Advertised physical address count");
+                        statuses.Add(status);
+                    }
+                    Check.True(adapter.Counters.All(row => row.ActuationCommands == 0 && row.StatusCommands == 0 && row.DiagnosticCommands == 0), "Identification sends no LED/motor/lock command");
+                    sessions.Add(new { Session = session, Identity = statuses, Counters = adapter.Counters });
                 }
-                Check.True(adapter.Counters.All(row => row.ActuationCommands == 0 && row.StatusCommands == 0 && row.DiagnosticCommands == 0), "Identification sends no LED/motor/lock command");
-                results.Add(new { Kind = kind.ToString(), Passed = true, SettingsPersisted = true, IncompleteRejected = true, Identity = statuses, Actuations = 0 });
+                Stage = kind + ": failed read-only query recovery";
+                foreach (var connection in new[] { settings.Spring, settings.Locker })
+                    await WriteJournalAsync(connection, folder, "Readiness", Guid.Empty);
+                await using (var recovered = new SerialControllerAdapter(settings.Boards(folder), new ControllerConnectionSession()))
+                {
+                    foreach (var board in new[] { "PCB-A", "PCB-B" })
+                        Check.True((await recovered.ProbeAsync(board)).Ready, "A new stream can identify after an earlier failed read-only request");
+                    Check.True(recovered.Counters.All(row => row.TotalLedCommands == 0), "Read-only recovery never sends LED commands");
+                }
+                Stage = kind + ": uncertain actuation remains quarantined";
+                var originalAttempt = Guid.NewGuid();
+                foreach (var connection in new[] { settings.Spring, settings.Locker })
+                {
+                    await WriteJournalAsync(connection, folder, "Actuation", originalAttempt);
+                    var before = await File.ReadAllBytesAsync(connection.JournalPath(folder));
+                    await using var blocked = new SerialControllerAdapter(settings.Boards(folder), new ControllerConnectionSession());
+                    Check.True(!(await blocked.ProbeAsync(connection.BoardId)).Ready, "Connection session cannot rearm an uncertain withdrawal");
+                    var workItem = new Core.DispatchWorkItem(Guid.NewGuid(), Guid.NewGuid(), connection.BoardId, 0,
+                        connection.BoardId == "PCB-A" ? Core.DispensingTiming.SpringMs : Core.DispensingTiming.LockerMs,
+                        connection.BoardId == "PCB-A" ? "PCB-A/ASCII-1.1" : "PCB-B/1");
+                    Check.Equal(Core.HardwareOutcome.NoEffectProven, (await blocked.ActuateOnceAsync(workItem)).Outcome, "Uncertain journal rejects another withdrawal before send");
+                    Check.True(blocked.Counters.All(row => row.ReadOnlyProbes == 0 && row.TotalLedCommands == 0), "Quarantine sends no probe or actuation");
+                    Check.True(before.SequenceEqual(await File.ReadAllBytesAsync(connection.JournalPath(folder))), "Original uncertain attempt journal remains byte-for-byte intact");
+                }
+                results.Add(new { Kind = kind.ToString(), Passed = true, NoPidOrLauncher = true, CleanReopen = true, ReadOnlyRecovery = true,
+                    UncertainActuationJournalPreserved = true, SettingsPersisted = true, IncompleteRejected = true, Sessions = sessions, Actuations = 0 });
             }
             finally
             {
@@ -84,4 +116,11 @@ internal static class ControllerConfigurationQualification
         }
         return new { Passed = true, Results = results, Scope = "Real release-emulator TCP/named-pipe identity and configuration persistence; no ACE, SQL, serial driver, withdrawal or credit mutation" };
     }
+
+    private static Task WriteJournalAsync(ControllerConnection connection, string folder, string kind, Guid attempt) =>
+        File.WriteAllTextAsync(connection.JournalPath(folder), JsonSerializer.Serialize(new
+        {
+            Version = 1, connection.BoardId, Port = connection.Endpoint, Dirty = true, Kind = kind,
+            Anchor = "previous-consumer-session", Attempt = attempt.ToString("D"), DirtyUtc = DateTimeOffset.UtcNow.AddMinutes(-10)
+        }));
 }

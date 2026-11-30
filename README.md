@@ -41,7 +41,7 @@ For a review of the versioned consumer, start with the [1.4 adoption walkthrough
 | Windows named pipes | Pipe name `pcb-a` | Pipe name `pcb-b` | `.\Emulator\NekoPcbEmulator.App.exe --pipe --power all` |
 | Virtual serial | Kiosk **COM6** ↔ emulator **COM5** | Kiosk **COM3** ↔ emulator **COM4** | `.\Start-Emulator.cmd` (115200 baud, 8N1, no flow control) |
 
-The public ZIP also supplies **`Start-Emulator-Tcp.cmd`** and **`Start-Emulator-Pipe.cmd`** for the first two rows. **com0com is required only for virtual serial.** TCP and named pipes work without a serial driver. Manually start one emulator with matching settings, then reopen the kiosk through `Start.cmd`; its PID/path binding requires the emulator from that **same package directory**. The launcher never automatically starts or stops an emulator. Opening the kiosk EXE directly does not supply the emulator PID.
+The public ZIP also supplies **`Start-Emulator-Tcp.cmd`** and **`Start-Emulator-Pipe.cmd`** for the first two rows. **com0com is required only for virtual serial.** TCP and named pipes work without a serial driver. Start the emulator manually with matching endpoints and power both boards. Open **`DungeonMarketplace.Desktop.exe` directly** or use `Start.cmd`; both connect to the saved endpoints without an emulator PID, launcher or executable-path binding. The launchers are conveniences and never automatically start or stop an emulator.
 
 ### Configure com0com for serial
 
@@ -54,7 +54,7 @@ Download [com0com](https://sourceforge.net/projects/com0com/) from its [official
 
 Confirm that all four ports are present and working in Device Manager. The emulator and kiosk open **opposite ends** of each pair, using **115200 baud, 8 data bits, no parity, 1 stop bit and no flow control**. Close other terminals/test clients holding these ports. The emulator opens existing ports; it does not create or configure the driver. If a compatible driver is unavailable, choose TCP or named pipes. Run one serial demonstration at a time.
 
-The updated kiosk creates the selected `TcpCommTransport`, `NamedPipeCommTransport` or `SerialCommTransport` for each board. Both boards answered identification requests over TCP and named pipes. The serial identification attempt in this update failed against an emulator started without serial mode or board power. Withdrawal and LED actuation were outside this check. [Controller test record](docs/Nekolib-2.0-walkthrough/controller-configuration.md)
+The kiosk creates the selected `TcpCommTransport`, `NamedPipeCommTransport` or `SerialCommTransport` for each board and verifies its typed protocol identity. PCB-A full and simplified layouts are supported. **Sistema → Supervisão → Configurar controladores → Testar conexões** retries identification with the active settings; save changed settings and reopen the kiosk to apply them first. This check sends no LED/motor/lock command. [Direct-connection fix and validation](docs/Nekolib-2.0-walkthrough/direct-controller-connections.md) · [Original controller test record](docs/Nekolib-2.0-walkthrough/controller-configuration.md)
 
 **Try a board without a serial driver.** Extract the emulator release. In one PowerShell window, run `.\NekoPcbEmulator.App.exe --power all`. In another window in the same directory, run `.\NekoPcbEmulator.TestClient.exe a` and enter `SYS ID;` to identify PCB-A over TCP. For named pipes, restart the emulator with `--pipe --power all` and the TestClient with `a --pipe`. The `b` client opens the PCB-B prompt.
 
@@ -63,7 +63,7 @@ The updated kiosk creates the selected `TcpCommTransport`, `NamedPipeCommTranspo
 On a workstation with a provisioned installation, open `Start.cmd` to browse. To try the virtual hardware:
 
 1. In the updated 2.0 kiosk, sign in as Operator or higher and open `Sistema` → `Supervisão` → `Configurar controladores`. Select a transport and endpoint for Spring and Locker. For a first driver-free trial, select TCP for both and use the defaults in the table. Select `Salvar` and close the kiosk. Cancel or Back discards edits.
-2. Start **one** emulator from this package with the command matching your selection above. The supplied launch commands set the same transport for both emulated boards. Run `Start.cmd` to reopen the kiosk with the saved settings and attach that emulator's process ID.
+2. Start **one** emulator with matching transport/endpoints and both boards powered. The supplied launch commands set the same transport for both emulated boards. Reopen `DungeonMarketplace.Desktop.exe` directly, or use `Start.cmd`, to apply the saved settings.
 3. When finished, close the kiosk and then the manually opened emulator. For a virtual serial session, reserve both COM pairs for this package.
 
 The compact distribution includes the emulator and launchers. Its local Access file, SQL login and Windows CurrentUser DPAPI keys are created by `Initialize.cmd` on the destination machine. They belong to that Windows account/installation. For a different account or machine, create another fresh installation rather than copying protected keys.
@@ -140,20 +140,19 @@ Use a new data directory for the first run. The provisioner uses SQL Server auth
 .\tools\start-fresh-demo.ps1 -Publication $publication -DataDirectory $data
 ```
 
-To connect a **source-built kiosk** to visible board windows, close the browsing instance and extract the self-contained v1.2.1 release into `work\emulator`. After provisioning and configuring the COM pairs, run:
+To connect a **source-built kiosk**, configure its endpoints in **Sistema → Supervisão → Configurar controladores**, save and close the browsing instance. Start an emulator manually with matching endpoints, then open the kiosk directly. For example, with TCP ports 5001/5002:
 
 ```powershell
 $emulator = (Resolve-Path 'work\emulator\NekoPcbEmulator.App.exe').Path
-Set-Content -LiteralPath (Join-Path $data 'emulator-release-path.txt') -Value $emulator -Encoding utf8
-$board = Start-Process -FilePath $emulator -ArgumentList '--serial','--com-a','COM5','--com-b','COM4','--power','all' -PassThru
-& (Join-Path $publication 'DungeonMarketplace.Desktop.exe') --data-dir $data --emulator-pid $board.Id
+Start-Process -FilePath $emulator -ArgumentList '--power','all'
+& (Join-Path $publication 'DungeonMarketplace.Desktop.exe') --data-dir $data
 ```
 
-The kiosk checks the emulator executable identity. The workstation-specific `-WithEmulator` shortcut uses a fixed release path and `--no-main`. The explicit launch above works from an arbitrary checkout path. The standard source build uses the Watchdog sidecar; the compact publication uses SameExecutable supervision.
+Normal controller connectivity depends on the configured endpoint and typed identity. The separate **emulator-only diagnostic panel** additionally requires verification of the bundled release process; this restriction never blocks normal connections. An optional `--emulator-pid` plus `emulator-release-path.txt` supports qualification with the pinned external release. The standard source build uses the Watchdog sidecar; the compact publication uses SameExecutable supervision.
 
 ## Walk through a sale
 
-1. As a Superuser, open `Sistema` → `Catálogo` → `Acessar API` and import a compatible product.
+1. As a Superuser, open `Sistema` → `Alocação` → `Acessar API` and import a compatible product.
 2. In `Alocação`, an Administrator or Superuser assigns the product and its price to a Spring channel or Locker door. In `Estoque`, replenish that position and select `Salvar`. A fresh store has 16 Spring positions and 25 Locker doors, all initially empty.
 3. Register a customer, sign in with the username and use the 1,000 welcome credits. Choose a stocked Spring and quantity, or a stocked Locker door, then purchase. The selected Spring pulses for five seconds per unit. A Locker opens for 7.5 seconds.
 4. Staff can review the withdrawal and credit history in `Supervisão`. A missing reply keeps the original reservation open for reconciliation.
@@ -212,7 +211,7 @@ Hosted CI does **not** claim ACE/SQL integration, virtual/physical serial, touch
 | Access initialization/opening fails | ACE **x64**, compatible Office installation and writable package directory. |
 | SQL provisioning fails | Server ready on localhost:1433, correct `sa` password and SQL authentication. |
 | Initialization refuses existing files | Use `Start.cmd` to reopen. Preserve existing data instead of resetting it. |
-| Controllers unavailable | Manually start this package's emulator, power both boards, match transport/endpoints and reopen through `Start.cmd`. |
+| Controllers unavailable | Power both boards and match the configured transport/endpoints. Open the EXE directly; use Configurar controladores → Testar conexões to retry active settings. Uncertain withdrawal journals remain quarantined for authorized reconciliation. |
 | TCP connection refused | Matching host/ports, powered emulator; defaults 5001/5002. |
 | Pipe connection fails | Match `pcb-a`/`pcb-b`, use `--pipe --power all` in the same Windows session. |
 | Serial missing or busy | Working com0com driver, both pairs, opposite endpoints and no competing owner. |

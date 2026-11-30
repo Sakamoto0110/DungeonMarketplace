@@ -1,4 +1,5 @@
 using System.IO;
+using System.Diagnostics;
 using System.Text.Json;
 using DungeonMarketplace.Core;
 using DungeonMarketplace.Integrations;
@@ -15,8 +16,9 @@ public sealed class DemoRuntime : IAsyncDisposable
     public DndCatalogSource Source { get; }
     public CatalogMediaCache Media { get; }
     public SerialControllerAdapter? Serial { get; }
+    public ControllerConnectionSettings? ActiveControllerConnections { get; private set; }
     public IReadOnlyList<BoardStatus> BoardReadiness { get; private set; } = [];
-    public string HardwareStatus => Serial is null ? "Controladores indisponíveis • compras bloqueadas" : BoardReadiness.Count == 2 && BoardReadiness.All(board => board.Ready) && Serial.Counters.All(board => !board.Quarantined) ? "Emulador de release • controladores prontos" : "Erro de comunicação • compras bloqueadas • consulte a operação";
+    public string HardwareStatus => Serial is null ? "Controladores indisponíveis • compras bloqueadas" : BoardReadiness.Count == 2 && BoardReadiness.All(board => board.Ready) && Serial.Counters.All(board => !board.Quarantined) ? "Controladores prontos para retiradas" : "Erro de comunicação • compras bloqueadas • consulte a operação";
     private readonly SqlEventSink _sql;
     private readonly DemoRemote _remote;
     private readonly CancellationTokenSource _shutdown = new();
@@ -78,24 +80,18 @@ public sealed class DemoRuntime : IAsyncDisposable
             source = new DndCatalogSource(media);
             sql = new SqlEventSink(config.SqlConnection);
             var remote = new DemoRemote(sql, syncObserver);
-            if (emulatorPid is not null)
-            {
-                var executable = "C:\\Users\\Nekovih\\dev\\DungeonMarketplace\\work\\integrations\\emulator-v1.2.1\\NekoPcbEmulator.App.exe";
-                // The launch route supplies the actual verified release path through a nonsecret file.
-                var pathFile = Path.Combine(directory, "emulator-release-path.txt");
-                if (File.Exists(pathFile)) executable = (await File.ReadAllTextAsync(pathFile)).Trim();
-                var anchor = new ProcessSerialAnchor(emulatorPid.Value, executable, "6B84A438463833AD76438AC0F63C675B8F6F2945AD9DA16C8B64E922638C5477");
-                var connections = await ControllerConnectionSettings.LoadAsync(directory);
-                serial = new SerialControllerAdapter(connections.Boards(directory), anchor);
-                serial.OutsideLocalTransaction = () => store.ActiveTransactions == 0;
-                serial.Observe = transportObserver;
-            }
+            var emulatorVerification = FindEmulatorVerification(directory, emulatorPid);
+            var connections = await ControllerConnectionSettings.LoadAsync(directory);
+            serial = new SerialControllerAdapter(connections.Boards(directory), new ControllerConnectionSession(), emulatorVerification: emulatorVerification);
+            serial.OutsideLocalTransaction = () => store.ActiveTransactions == 0;
+            serial.Observe = transportObserver;
             IBoardAdapter board = (IBoardAdapter?)serial ?? new UnavailableBoard();
             var development = enableDevelopmentTools && IsMarkedSynthetic(directory);
             market = new Marketplace(store, keys, clock, qualificationBoard?.Invoke(board) ?? board, source, sql, media, developmentFaultsEnabled: development);
             await market.RecoverAsync();
             if (store.CreatedNew) await market.ProvisionDemoStaffAsync();
             var runtime = new DemoRuntime(directory, config, market, new SyncService(store, remote, clock), source, media, sql, remote, serial);
+            runtime.ActiveControllerConnections = connections;
             runtime.DevelopmentToolsEnabled = development;
             await runtime.RefreshHardwareAsync();
             runtime._syncLoop = runtime.RunSyncAsync();
@@ -106,6 +102,30 @@ public sealed class DemoRuntime : IAsyncDisposable
             if (market is not null) await market.DisposeAsync(); else await store.DisposeAsync();
             if (serial is not null) await serial.DisposeAsync(); source?.Dispose(); media?.Dispose(); sql?.Dispose(); throw;
         }
+    }
+    private static IExternalSerialAnchor? FindEmulatorVerification(string directory, int? requestedPid)
+    {
+        // Optional proof for emulator-only diagnostics; normal hardware connectivity never depends on it.
+        var executable = Path.Combine(AppContext.BaseDirectory, "Emulator", "NekoPcbEmulator.App.exe");
+        try
+        {
+            if (requestedPid is not null)
+            {
+                var pathFile = Path.Combine(directory, "emulator-release-path.txt");
+                if (File.Exists(pathFile)) executable = File.ReadAllText(pathFile).Trim();
+                return new ProcessSerialAnchor(requestedPid.Value, executable, "6B84A438463833AD76438AC0F63C675B8F6F2945AD9DA16C8B64E922638C5477");
+            }
+            foreach (var process in Process.GetProcessesByName("NekoPcbEmulator.App"))
+            {
+                using (process)
+                {
+                    if (process.HasExited || !string.Equals(process.MainModule?.FileName, executable, StringComparison.OrdinalIgnoreCase)) continue;
+                    return new ProcessSerialAnchor(process.Id, executable, "6B84A438463833AD76438AC0F63C675B8F6F2945AD9DA16C8B64E922638C5477");
+                }
+            }
+        }
+        catch (Exception exception) when (exception is IOException or UnauthorizedAccessException or InvalidOperationException or ArgumentException or System.ComponentModel.Win32Exception) { }
+        return null;
     }
     public async Task<IReadOnlyList<BoardStatus>> RefreshHardwareAsync(CancellationToken token = default)
     {

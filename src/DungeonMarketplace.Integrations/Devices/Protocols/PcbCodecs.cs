@@ -6,7 +6,7 @@ namespace DungeonMarketplace.Integrations;
 
 public sealed record AsciiReply(string Text)
 {
-    public bool IsIdentity=>Text=="OK PCB-A ASCII/1.1 LIGHTS=16 LCD=20x4x5 PANEL=360x120";
+    public bool IsIdentity=>Text is "OK PCB-A ASCII/1.1 LIGHTS=16 LCD=20x4x5 PANEL=360x120" or "OK PCB-A ASCII/1.1 LIGHTS=16 LCD=27x8x0 PANEL=0x0";
     public bool IsAccepted=>Text=="OK";
     public string? ErrorCode=>Text.StartsWith("ERR ",StringComparison.Ordinal)?Text.Split(' ',StringSplitOptions.RemoveEmptyEntries).ElementAtOrDefault(1):null;
 }

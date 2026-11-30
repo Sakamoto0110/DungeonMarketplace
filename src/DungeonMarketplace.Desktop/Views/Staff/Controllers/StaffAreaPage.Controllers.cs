@@ -11,12 +11,15 @@ public abstract partial class StaffAreaPage
     private ControllerConnectionEditor? _controllerSpring, _controllerLocker;
     private TextBlock? _controllerNotice;
     private Func<Task>? _saveControllerConfiguration;
+    private Func<Task>? _probeControllerConnections;
     internal object? ControllerConfigurationEvidence() => Current && Area == "Configurar controladores"
-        ? new { Spring = _controllerSpring?.Read(), Locker = _controllerLocker?.Read(), Notice = _controllerNotice?.Text, ApplyOnReopen = true } : null;
+        ? new { Spring = _controllerSpring?.Read(), Locker = _controllerLocker?.Read(), Notice = _controllerNotice?.Text, ApplyOnReopen = true, Active = Ui.Model.Runtime.ActiveControllerConnections, Readiness = Ui.Model.Runtime.BoardReadiness } : null;
     internal bool SetControllerConfigurationField(string target, string field, string value) => Current && Area == "Configurar controladores"
         && (target == "controller-spring" ? _controllerSpring : _controllerLocker)?.Set(field, value) == true;
     internal Task SaveControllerConfigurationForQualificationAsync() => Current && Area == "Configurar controladores"
         ? _saveControllerConfiguration?.Invoke() ?? Task.CompletedTask : Task.CompletedTask;
+    internal Task ProbeControllerConnectionsForQualificationAsync() => Current && Area == "Configurar controladores"
+        ? _probeControllerConnections?.Invoke() ?? Task.CompletedTask : Task.CompletedTask;
 
     private void RenderControllerConfiguration(ControllerConnectionSettings settings)
     {
@@ -27,6 +30,17 @@ public abstract partial class StaffAreaPage
         _controllerSpring = spring; _controllerLocker = locker;
         form.Children.Add(Ui.Card(spring)); form.Children.Add(Ui.Card(locker));
         var notice = Ui.Text("", 15); _controllerNotice = notice; form.Children.Add(notice);
+        _probeControllerConnections = async () =>
+        {
+            if (!Current || Ui.Model.Session is not { Role: >= Role.Operator } actor) return;
+            if (new ControllerConnectionSettings(1, spring.Read(), locker.Read()) != Ui.Model.Runtime.ActiveControllerConnections)
+            { notice.Text = "Há alterações na conexão. Salve e reabra o Marketplace para aplicá-las antes de testar."; return; }
+            var authorization = await Ui.Model.Work(token => Ui.Model.Runtime.Market.AuthorizeControllerConfigurationAsync(actor.SessionId, token));
+            if (authorization.Code != ResultCode.Succeeded) { if (Current) notice.Text = MarketplaceViewModel.Explain(authorization.Code); return; }
+            var readiness = await Ui.Model.Work(token => Ui.Model.Runtime.RefreshHardwareAsync(token));
+            if (Current) notice.Text = string.Join(" • ", readiness.Select(board => (board.BoardId == "PCB-A" ? "Spring: " : "Locker: ") + (board.Ready ? "conectado" : "sem conexão (" + board.SafeError + ")")));
+        };
+        form.Children.Add(ActionButton("Testar conexões", _probeControllerConnections));
         var actions = new WrapPanel { HorizontalAlignment = HorizontalAlignment.Center };
         actions.Children.Add(ActionButton("Cancelar", () => NavigationService.GoBackAsync()));
         _saveControllerConfiguration = async () =>

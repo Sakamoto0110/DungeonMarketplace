@@ -24,6 +24,14 @@ internal static class CodecQualification
         {
             var decoder=new PcbAReplyDecoder();var replies=decoder.Feed(ascii.AsSpan(0,cut)).Concat(decoder.Feed(ascii.AsSpan(cut))).ToArray();Check.True(replies.Length==1&&replies[0].IsIdentity&&!decoder.HasPartial,"ASCII every split boundary");splits++;
         }
+        var simplified="OK PCB-A ASCII/1.1 LIGHTS=16 LCD=27x8x0 PANEL=0x0;\r\n"u8.ToArray();
+        for(var cut=0;cut<=simplified.Length;cut++)
+        {
+            var decoder=new PcbAReplyDecoder();var replies=decoder.Feed(simplified.AsSpan(0,cut)).Concat(decoder.Feed(simplified.AsSpan(cut))).ToArray();
+            Check.True(replies.Length==1&&replies[0].IsIdentity&&!decoder.HasPartial,"Simplified PCB-A identity at every split boundary");splits++;
+        }
+        foreach(var invalid in new[]{"OK PCB-A ASCII/1.1 LIGHTS=15 LCD=27x8x0 PANEL=0x0;","OK PCB-A ASCII/2 LIGHTS=16 LCD=27x8x0 PANEL=0x0;","OK PCB-A ASCII/1.1 LIGHTS=16 LCD=27x9x0 PANEL=0x0;"})
+            Check.True(!new PcbAReplyDecoder().Feed(Encoding.ASCII.GetBytes(invalid)).Single().IsIdentity,"Unsupported identity remains rejected");
         var batch=new PcbBReplyDecoder();var coalesced=batch.Feed(ack.Concat(identity).ToArray());Check.True(coalesced.Count==2&&coalesced[0].IsAck(7,1)&&coalesced[1].IsIdentity(1),"Coalesced complete frames");
         Check.True(!coalesced[0].IsAck(8,1)&&!coalesced[0].IsAck(7,2),"Wrong sequence/opcode never accepts");
         var corrupt=ack.ToArray();corrupt[^1]^=1;var noisy=new PcbBReplyDecoder();var survived=noisy.Feed(new byte[]{0,1,0xa5,1}.Concat(corrupt).Concat(identity).ToArray());Check.True(noisy.InvalidCrc>0&&noisy.NoiseBytes>0&&survived.Any(frame=>frame.IsIdentity(1)),"Noise/CRC scanning preserves inner valid frame but exposes error");
